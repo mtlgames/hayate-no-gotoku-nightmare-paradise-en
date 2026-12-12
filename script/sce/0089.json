@@ -7,7 +7,7 @@
    "speaker": "Mikage?",
    "voice": 397,
    "jp": "どこ……。",
-   "en": ""
+   "en": "Where...?"
   },
   {
    "id": "0089.001",
@@ -15,7 +15,7 @@
    "speaker": "Mikage?",
    "voice": 398,
    "jp": "どこにいるの……？",
-   "en": ""
+   "en": "Where are you...?"
   },
   {
    "id": "0089.002",
@@ -23,7 +23,7 @@
    "speaker": "Mikage?",
    "voice": 399,
    "jp": "見える……姿が……。",
-   "en": ""
+   "en": "I can see... your shapes..."
   },
   {
    "id": "0089.003",
@@ -31,7 +31,7 @@
    "speaker": "Mikage?",
    "voice": 400,
    "jp": "みんな……来てくれたんだね……。",
-   "en": ""
+   "en": "Everyone... You came for me..."
   },
   {
    "id": "0089.004",
@@ -39,7 +39,7 @@
    "speaker": "Mikage?",
    "voice": 401,
    "jp": "そうか、もうすぐ……。",
-   "en": ""
+   "en": "I see. Soon, then..."
   },
   {
    "id": "0089.005",
@@ -47,7 +47,7 @@
    "speaker": "Mikage?",
    "voice": 402,
    "jp": "もうすぐ、会えるんだね……、\n私の、お友達……。",
-   "en": ""
+   "en": "Soon I'll get to meet you... my... friends..."
   },
   {
    "id": "0089.006",
@@ -55,7 +55,7 @@
    "speaker": "Mikage?",
    "voice": 403,
    "jp": "フフ……ウフフ……ウフフ……。",
-   "en": ""
+   "en": "Hehe... Ufufu... Ufufufu..."
   },
   {
    "id": "0089.007",
@@ -63,14 +63,14 @@
    "speaker": "Nagi",
    "voice": 425,
    "jp": "まだなのか、ハヤテ？",
-   "en": ""
+   "en": "Are we there yet, Hayate?"
   },
   {
    "id": "0089.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "も、もうすぐ……だと思いますけど、\nですよね、マリアさん。",
-   "en": ""
+   "en": "W-We should be almost there...\nI think. Right, Maria-san?"
   },
   {
    "id": "0089.009",
@@ -78,14 +78,14 @@
    "speaker": "Maria",
    "voice": 368,
    "jp": "はい、多分。",
-   "en": ""
+   "en": "Yes, probably."
   },
   {
    "id": "0089.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いや、多分って……。",
-   "en": ""
+   "en": "Um, \"probably\"...?"
   },
   {
    "id": "0089.011",
@@ -93,28 +93,28 @@
    "speaker": "Maria",
    "voice": 369,
    "jp": "ここですね……\nでは、お願いしますハヤテ君。",
-   "en": ""
+   "en": "Here we are... Go ahead, Hayate-kun."
   },
   {
    "id": "0089.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……、\nなんか、随分固そうな扉ですけど……。\nせーのぉ！",
-   "en": ""
+   "en": "O-Okay... This door looks awfully\nsturdy, though... One, two...!"
   },
   {
    "id": "0089.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でえりゃあ！",
-   "en": ""
+   "en": "Hyaaah!"
   },
   {
    "id": "0089.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ひ、開きましたよ、お嬢様。",
-   "en": ""
+   "en": "I-It's open, Milady."
   },
   {
    "id": "0089.015",
@@ -122,7 +122,7 @@
    "speaker": "Nagi",
    "voice": 426,
    "jp": "うむ、ご苦労だぞ、ハヤテ。",
-   "en": ""
+   "en": "Mm. Good work, Hayate."
   },
   {
    "id": "0089.016",
@@ -130,7 +130,7 @@
    "speaker": "Maria",
    "voice": 370,
    "jp": "電気のスイッチは……、\nここだったかしら……。",
-   "en": ""
+   "en": "The light switch was... here, wasn't it...?"
   },
   {
    "id": "0089.017",
@@ -138,7 +138,7 @@
    "speaker": "(misc)",
    "voice": 329,
    "jp": "うわぁぁーーーーー！",
-   "en": ""
+   "en": "Whoaaaaaa!"
   },
   {
    "id": "0089.018",
@@ -146,14 +146,14 @@
    "speaker": "Ayumu",
    "voice": 313,
    "jp": "うわー！　すごい、すごいよっ！\n見渡す限り本棚だよ！",
-   "en": ""
+   "en": "Wow! Amazing, this is amazing!\nBookshelves as far as the eye can see!"
   },
   {
    "id": "0089.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね、\nまさか三千院家のお屋敷に\nこんな書庫があったなんて……。",
-   "en": ""
+   "en": "It really is. Who'd have thought the\nSanzenin mansion had a library like this..."
   },
   {
    "id": "0089.020",
@@ -161,7 +161,7 @@
    "speaker": "Hinagiku",
    "voice": 331,
    "jp": "ねえ、それはいいんだけど、\nいったい何なの、ここって……。",
-   "en": ""
+   "en": "Okay, that's great and all, but\nwhat exactly is this place?"
   },
   {
    "id": "0089.021",
@@ -169,7 +169,7 @@
    "speaker": "Maria",
    "voice": 372,
    "jp": "あ、私がご説明します。",
-   "en": ""
+   "en": "Oh, allow me to explain."
   },
   {
    "id": "0089.022",
@@ -177,7 +177,7 @@
    "speaker": "Maria",
    "voice": 373,
    "jp": "この三千院邸は\nその時々で\n増改築を繰り返していましたから……。",
-   "en": ""
+   "en": "The Sanzenin estate has been\nextended and remodeled over\nand over through the years..."
   },
   {
    "id": "0089.023",
@@ -185,7 +185,7 @@
    "speaker": "Maria",
    "voice": 374,
    "jp": "敷地内に造られたまま\n忘れ去られた建物や部屋が\n数多くあるんですよ。",
-   "en": ""
+   "en": "so the grounds are full of buildings and\nrooms that were built and then forgotten."
   },
   {
    "id": "0089.024",
@@ -193,7 +193,7 @@
    "speaker": "Nagi",
    "voice": 428,
    "jp": "そういうわけなのだ。",
-   "en": ""
+   "en": "That's how it is."
   },
   {
    "id": "0089.025",
@@ -201,7 +201,7 @@
    "speaker": "Maria",
    "voice": 375,
    "jp": "ですから、私は、\n時間が空いた時には、散策しながら\nそれらを地図にしているんです。",
-   "en": ""
+   "en": "So whenever I have some free time, I\nexplore them and put them on a map."
   },
   {
    "id": "0089.026",
@@ -209,7 +209,7 @@
    "speaker": "Nagi",
    "voice": 429,
    "jp": "で、今日は気が向いたから、\n私も一緒に来てやった、と。\nそういう事だ。",
-   "en": ""
+   "en": "And today I felt like it, so I\ngraciously came along. That's all."
   },
   {
    "id": "0089.027",
@@ -217,7 +217,7 @@
    "speaker": "Sakuya",
    "voice": 472,
    "jp": "つまり、オマケやな。",
-   "en": ""
+   "en": "So you're just the tag-along, huh."
   },
   {
    "id": "0089.028",
@@ -225,14 +225,14 @@
    "speaker": "Nagi",
    "voice": 430,
    "jp": "ふんっ、失敬な。\nオマケではない！",
-   "en": ""
+   "en": "Hmph, how rude! I am not a tag-along!"
   },
   {
    "id": "0089.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ははは。",
-   "en": ""
+   "en": "Hahaha."
   },
   {
    "id": "0089.030",
@@ -240,21 +240,21 @@
    "speaker": "Maria",
    "voice": 376,
    "jp": "ほら、見て下さい。\n地図はここまで出来てるんですよ。",
-   "en": ""
+   "en": "Here, take a look. This is\nhow far the map's gotten."
   },
   {
    "id": "0089.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……これ、\n東京の路線図か何かに見えますね……。",
-   "en": ""
+   "en": "...It looks like a Tokyo\nsubway map or something..."
   },
   {
    "id": "0089.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……しかもまだ未踏の地が\n結構、残ってますし……。",
-   "en": ""
+   "en": "...And there's still a lot of\nuncharted territory left..."
   },
   {
    "id": "0089.033",
@@ -262,7 +262,7 @@
    "speaker": "Maria",
    "voice": 377,
    "jp": "フフッ。　では、始めましょうか。",
-   "en": ""
+   "en": "Hehe. Well then, shall we begin?"
   },
   {
    "id": "0089.034",
@@ -270,7 +270,7 @@
    "speaker": "Hinagiku",
    "voice": 332,
    "jp": "……始めるって、何をですか？",
-   "en": ""
+   "en": "...Begin what?"
   },
   {
    "id": "0089.035",
@@ -278,7 +278,7 @@
    "speaker": "Maria",
    "voice": 378,
    "jp": "ここのお掃除ですよ。",
-   "en": ""
+   "en": "Cleaning this place, of course."
   },
   {
    "id": "0089.036",
@@ -286,7 +286,7 @@
    "speaker": "Maria",
    "voice": 379,
    "jp": "この広い三千院家の\n全ての部屋を探し当てて\n地図を作り、掃除をする……。\n",
-   "en": ""
+   "en": "Finding every room in this vast Sanzenin\nestate, mapping it, and cleaning it..."
   },
   {
    "id": "0089.037",
@@ -294,7 +294,7 @@
    "speaker": "Maria",
    "voice": 380,
    "jp": "それが三千院家のメイドとしての\n私の使命なのですから！",
-   "en": ""
+   "en": "That is my mission as the\nSanzenin family's maid!"
   },
   {
    "id": "0089.038",
@@ -302,7 +302,7 @@
    "speaker": "Sakuya",
    "voice": 473,
    "jp": "ほとんど冒険家やな……。",
-   "en": ""
+   "en": "She's practically an explorer..."
   },
   {
    "id": "0089.039",
@@ -310,7 +310,7 @@
    "speaker": "Ayumu",
    "voice": 314,
    "jp": "でも、楽しそうだよね、とっても！",
-   "en": ""
+   "en": "But it sounds like a lot of fun, right?"
   },
   {
    "id": "0089.040",
@@ -318,14 +318,14 @@
    "speaker": "Isumi",
    "voice": 348,
    "jp": "私も冒険してみたいです。",
-   "en": ""
+   "en": "I would like to go on an adventure too."
   },
   {
    "id": "0089.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…それは絶対やめといた方が\nいいと思いますけど。",
-   "en": ""
+   "en": "...I really think you'd better not."
   },
   {
    "id": "0089.042",
@@ -333,7 +333,7 @@
    "speaker": "Sakuya",
    "voice": 474,
    "jp": "で、いったいここは\nなんの本をしまっとるんや？",
-   "en": ""
+   "en": "So what kinda books do they\nkeep down here, anyway?"
   },
   {
    "id": "0089.043",
@@ -341,7 +341,7 @@
    "speaker": "Nagi",
    "voice": 431,
    "jp": "んー、昔、\n聞いた事があるようなないような……。",
-   "en": ""
+   "en": "Hmm, I feel like I heard about\nit once... or maybe not..."
   },
   {
    "id": "0089.044",
@@ -349,14 +349,14 @@
    "speaker": "Nagi",
    "voice": 432,
    "jp": "屋敷のどこかに……\n世界各国の危険な書物が集められた、\nヤバい書庫がある……と。",
-   "en": ""
+   "en": "That somewhere in the mansion...\nthere's a shady library full of dangerous\nbooks from all over the world."
   },
   {
    "id": "0089.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それがこの書庫なんですか？",
-   "en": ""
+   "en": "And this is that library?"
   },
   {
    "id": "0089.046",
@@ -364,7 +364,7 @@
    "speaker": "Nagi",
    "voice": 433,
    "jp": "んー、例えばだな、\n近くの本棚から\n一冊、本を取ってみると……。",
-   "en": ""
+   "en": "Well, for example, if I take\na book off a nearby shelf..."
   },
   {
    "id": "0089.047",
@@ -372,14 +372,14 @@
    "speaker": "Nagi",
    "voice": 434,
    "jp": "なになに、『Ｖ作戦操縦マニュアル』？\n著者……。",
-   "en": ""
+   "en": "Let's see... \"Operation V: Mobile\nSuit Pilot's Manual\"? Written by..."
   },
   {
    "id": "0089.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様！\nそ、それ以上はヤバイです……！！",
-   "en": ""
+   "en": "Milady! D-Don't read any\nfurther, that's dangerous...!!"
   },
   {
    "id": "0089.049",
@@ -387,7 +387,7 @@
    "speaker": "Isumi",
    "voice": 349,
    "jp": "なんだか面白そうですけど\nそれって危ない本なんでしょうか？",
-   "en": ""
+   "en": "It sounds rather interesting...\nIs it a dangerous book?"
   },
   {
    "id": "0089.050",
@@ -395,7 +395,7 @@
    "speaker": "Sakuya",
    "voice": 475,
    "jp": "まあ。　大人の事情としては\nある意味でヤバい本やな。",
-   "en": ""
+   "en": "Let's just say it's dangerous\nfor, uh, grown-up legal reasons."
   },
   {
    "id": "0089.051",
@@ -403,7 +403,7 @@
    "speaker": "Nagi",
    "voice": 435,
    "jp": "って、それよりもだな……！",
-   "en": ""
+   "en": "Wait, more importantly...!"
   },
   {
    "id": "0089.052",
@@ -411,7 +411,7 @@
    "speaker": "Sakuya",
    "voice": 476,
    "jp": "ん、何や？",
-   "en": ""
+   "en": "Hm? What?"
   },
   {
    "id": "0089.053",
@@ -419,7 +419,7 @@
    "speaker": "Nagi",
    "voice": 436,
    "jp": "何でお前たちまでここにおるのだ？\n咲夜と伊澄はまだしも……\nヒナギクにハムスターまで！",
-   "en": ""
+   "en": "Why are all of you here too? Sakuya\nand Isumi I can understand... but\nHinagiku and the Hamster too!"
   },
   {
    "id": "0089.054",
@@ -427,7 +427,7 @@
    "speaker": "Ayumu",
    "voice": 315,
    "jp": "むむっ！　確かにお邪魔してるけど\nハムスターはひどいんじゃないかな！",
-   "en": ""
+   "en": "Hey! Okay, I'm intruding, but isn't\n\"Hamster\" kind of mean, maybe?!"
   },
   {
    "id": "0089.055",
@@ -435,7 +435,7 @@
    "speaker": "Sakuya",
    "voice": 477,
    "jp": "なに言うてんねん、ナギ。\nこんな楽しい事、皆で楽しまんと\nもったいないやないか？",
-   "en": ""
+   "en": "What are ya saying, Nagi? Fun like this is\nwasted unless we all enjoy it together!"
   },
   {
    "id": "0089.056",
@@ -443,7 +443,7 @@
    "speaker": "Sakuya",
    "voice": 478,
    "jp": "ウチも、三千院家のお屋敷の地下には\nずーっと前から興味があったしな。",
-   "en": ""
+   "en": "Besides, I've been curious about what's\nunder the Sanzenin mansion for ages."
   },
   {
    "id": "0089.057",
@@ -451,7 +451,7 @@
    "speaker": "Nagi",
    "voice": 437,
    "jp": "そろいもそろって\nヒマをもてあましておるのだな……。",
-   "en": ""
+   "en": "Every last one of you has\nway too much free time..."
   },
   {
    "id": "0089.058",
@@ -459,7 +459,7 @@
    "speaker": "Sakuya",
    "voice": 479,
    "jp": "まぁまぁ、せっかく来たんやし\n探検ぐらいせんと損やないか。\nなぁ、伊澄さん。",
-   "en": ""
+   "en": "Aw, c'mon. We came all this way, it'd be a\nwaste not to explore. Right, Isumi-san?"
   },
   {
    "id": "0089.059",
@@ -467,14 +467,14 @@
    "speaker": "Isumi",
    "voice": 350,
    "jp": "はい。\n私、探検には興味があります。",
-   "en": ""
+   "en": "Yes. I am interested in exploring."
   },
   {
    "id": "0089.060",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は…ははは……。",
-   "en": ""
+   "en": "Ha... hahaha..."
   },
   {
    "id": "0089.061",
@@ -482,7 +482,7 @@
    "speaker": "Hinagiku",
    "voice": 333,
    "jp": "まあ、せっかく来たんだし\n何か面白い本でもないか、\n探しにいくのもいいかな。ね、歩。",
-   "en": ""
+   "en": "Well, since we're here, I guess I\ncould look for something\ninteresting to read. Right, Ayumu?"
   },
   {
    "id": "0089.062",
@@ -490,7 +490,7 @@
    "speaker": "Ayumu",
    "voice": 316,
    "jp": "えへへ……ヒナさんと一緒なら！",
-   "en": ""
+   "en": "Ehehe... As long as I'm with you, Hina-san!"
   },
   {
    "id": "0089.063",
@@ -498,21 +498,21 @@
    "speaker": "Nagi",
    "voice": 438,
    "jp": "ハヤテ、お前はどうするのだ？",
-   "en": ""
+   "en": "Hayate, what about you?"
   },
   {
    "id": "0089.064",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、僕は、ここでマリアさんの\nお手伝いをします。",
-   "en": ""
+   "en": "Oh, I'll stay here and help Maria-san."
   },
   {
    "id": "0089.065",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "執事として\nほこりっぽい部屋を見て\nほっとくわけにはいきませんからね！",
-   "en": ""
+   "en": "As a butler, I can't just\nleave a dusty room alone!"
   },
   {
    "id": "0089.066",
@@ -520,7 +520,7 @@
    "speaker": "Hinagiku",
    "voice": 334,
    "jp": "さ……さすがね。",
-   "en": ""
+   "en": "Y-You really are something."
   },
   {
    "id": "0089.067",
@@ -528,14 +528,14 @@
    "speaker": "Isumi",
    "voice": 351,
    "jp": "はい、ハヤテさまは\n『執事の飾り』です。",
-   "en": ""
+   "en": "Yes. Hayate-sama is a true\nmodel... butler figurine."
   },
   {
    "id": "0089.068",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "0089.069",
@@ -543,7 +543,7 @@
    "speaker": "Isumi",
    "voice": 352,
    "jp": "あうっ……",
-   "en": ""
+   "en": "Auu..."
   },
   {
    "id": "0089.070",
@@ -551,7 +551,7 @@
    "speaker": "Sakuya",
    "voice": 480,
    "jp": "それを言うなら、『執事の鑑』や！\nそれやと、ハヤテが執事の飾りモン\nみたいに聞こえるやないか！",
-   "en": ""
+   "en": "You mean a model butler! Saying\n\"figurine\" makes Hayate sound\nlike a knickknack on a shelf!"
   },
   {
    "id": "0089.071",
@@ -559,14 +559,14 @@
    "speaker": "Nagi",
    "voice": 439,
    "jp": "じゃ、行ってくるぞ、ハヤテ！",
-   "en": ""
+   "en": "Well, we're off, Hayate!"
   },
   {
    "id": "0089.072",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お気をつけて。",
-   "en": ""
+   "en": "Yes, please be careful."
   },
   {
    "id": "0089.073",
@@ -580,14 +580,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うーん……。",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "0089.075",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……なぜだろう、\nそこはかとなく、不安が……\nやっぱり一緒に行くべきだったかな。",
-   "en": ""
+   "en": "...Why do I have this vague sense\nof unease...? Maybe I should've\ngone with them after all."
   },
   {
    "id": "0089.076",
@@ -595,14 +595,14 @@
    "speaker": "Maria",
    "voice": 381,
    "jp": "ハヤテ君、手伝ってくださーい！",
-   "en": ""
+   "en": "Hayate-kun, come help me, please!"
   },
   {
    "id": "0089.077",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、はーい！",
-   "en": ""
+   "en": "Oh, coming!"
   },
   {
    "id": "0089.078",
@@ -610,7 +610,7 @@
    "speaker": "Mikage?",
    "voice": 404,
    "jp": "………。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0089.079",
@@ -618,7 +618,7 @@
    "speaker": "Mikage?",
    "voice": 405,
    "jp": "みーつけた……。",
-   "en": ""
+   "en": "Found you..."
   },
   {
    "id": "0089.080",
@@ -626,7 +626,7 @@
    "speaker": "Nagi",
    "voice": 440,
    "jp": "うむむ……\n……こまった……。",
-   "en": ""
+   "en": "Hmmm... This is a problem..."
   },
   {
    "id": "0089.081",
@@ -634,7 +634,7 @@
    "speaker": "Nagi",
    "voice": 441,
    "jp": "どこにいるのか……\nわからん。",
-   "en": ""
+   "en": "I have no idea... where I am."
   },
   {
    "id": "0089.082",
@@ -642,7 +642,7 @@
    "speaker": "Mikage?",
    "voice": 406,
    "jp": "ひとーり……。",
-   "en": ""
+   "en": "Oooone..."
   },
   {
    "id": "0089.083",
@@ -650,7 +650,7 @@
    "speaker": "Maria",
    "voice": 382,
    "jp": "ふぅ……ここは片づきましたね。",
-   "en": ""
+   "en": "Phew... This area's all tidied up."
   },
   {
    "id": "0089.084",
@@ -658,7 +658,7 @@
    "speaker": "Maria",
    "voice": 383,
    "jp": "ハヤテ君、そちらはどうですか？",
-   "en": ""
+   "en": "Hayate-kun, how's it going over there?"
   },
   {
    "id": "0089.085",
@@ -666,7 +666,7 @@
    "speaker": "Maria",
    "voice": 384,
    "jp": "ハヤテ君？",
-   "en": ""
+   "en": "Hayate-kun?"
   },
   {
    "id": "0089.086",
@@ -674,7 +674,7 @@
    "speaker": "Mikage?",
    "voice": 407,
    "jp": "ふたーり……。",
-   "en": ""
+   "en": "Twooo..."
   },
   {
    "id": "0089.087",
@@ -682,7 +682,7 @@
    "speaker": "Hinagiku",
    "voice": 335,
    "jp": "あら、こんな所に\nテニスに関する本が……！",
-   "en": ""
+   "en": "Oh, a book about tennis,\nhere of all places...!"
   },
   {
    "id": "0089.088",
@@ -690,7 +690,7 @@
    "speaker": "Hinagiku",
    "voice": 336,
    "jp": "随分、古いみたいだけど……。",
-   "en": ""
+   "en": "It looks really old, though..."
   },
   {
    "id": "0089.089",
@@ -698,7 +698,7 @@
    "speaker": "Hinagiku",
    "voice": 337,
    "jp": "………。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0089.090",
@@ -706,7 +706,7 @@
    "speaker": "Hinagiku",
    "voice": 338,
    "jp": "って……そういえば……。",
-   "en": ""
+   "en": "Wait... now that I think about it..."
   },
   {
    "id": "0089.091",
@@ -714,7 +714,7 @@
    "speaker": "Hinagiku",
    "voice": 339,
    "jp": "……みんなはどうしたのかしら。",
-   "en": ""
+   "en": "...Where did everyone go?"
   },
   {
    "id": "0089.092",
@@ -722,7 +722,7 @@
    "speaker": "Mikage?",
    "voice": 408,
    "jp": "さんにーん……。",
-   "en": ""
+   "en": "Threeee..."
   },
   {
    "id": "0089.093",
@@ -730,7 +730,7 @@
    "speaker": "Sakuya",
    "voice": 481,
    "jp": "あかん、\nウチとした事が迷ってしもうた……。",
-   "en": ""
+   "en": "Aw, man. Can't believe\nI went and got lost..."
   },
   {
    "id": "0089.094",
@@ -738,7 +738,7 @@
    "speaker": "Sakuya",
    "voice": 482,
    "jp": "……ま、ええか。",
-   "en": ""
+   "en": "...Eh, whatever."
   },
   {
    "id": "0089.095",
@@ -746,7 +746,7 @@
    "speaker": "Sakuya",
    "voice": 483,
    "jp": "このインカ文明や\nユカタン半島のお笑いの歴史が\n読めるってだけで本望や！",
-   "en": ""
+   "en": "Getting to read the history of comedy\nin the Inca civilization and the Yucatan\nPeninsula makes it all worth it!"
   },
   {
    "id": "0089.096",
@@ -754,7 +754,7 @@
    "speaker": "Mikage?",
    "voice": 409,
    "jp": "よにーん……。",
-   "en": ""
+   "en": "Fouuur..."
   },
   {
    "id": "0089.097",
@@ -770,7 +770,7 @@
    "speaker": "Isumi",
    "voice": 354,
    "jp": "……迷ってしまいました。",
-   "en": ""
+   "en": "...I seem to have gotten lost."
   },
   {
    "id": "0089.099",
@@ -778,7 +778,7 @@
    "speaker": "Isumi",
    "voice": 355,
    "jp": "……あら、この本。",
-   "en": ""
+   "en": "...Oh my, this book."
   },
   {
    "id": "0089.100",
@@ -786,7 +786,7 @@
    "speaker": "Isumi",
    "voice": 356,
    "jp": "……『猫の生活　イースター島篇』。",
-   "en": ""
+   "en": "...\"The Life of Cats: Easter Island Edition.\""
   },
   {
    "id": "0089.101",
@@ -802,7 +802,7 @@
    "speaker": "Mikage?",
    "voice": 410,
    "jp": "ごにーん……。",
-   "en": ""
+   "en": "Fiiive..."
   },
   {
    "id": "0089.103",
@@ -810,7 +810,7 @@
    "speaker": "Ayumu",
    "voice": 317,
    "jp": "うっ……ううっ……。",
-   "en": ""
+   "en": "Ugh... *sniff*..."
   },
   {
    "id": "0089.104",
@@ -818,7 +818,7 @@
    "speaker": "Ayumu",
    "voice": 318,
    "jp": "やだ、やだよぉ\nこんなの……ひくっ。",
-   "en": ""
+   "en": "No, no, this is too much... *hic*"
   },
   {
    "id": "0089.105",
@@ -826,7 +826,7 @@
    "speaker": "Ayumu",
    "voice": 319,
    "jp": "ううっ……昔の少女漫画って、\nどうしてこんなに悲しいお話が\n多いのかな……ぐすんっ。",
-   "en": ""
+   "en": "*Sob*... Why do old shoujo manga\nhave so many sad stories...? *Sniffle*"
   },
   {
    "id": "0089.106",
@@ -834,7 +834,7 @@
    "speaker": "Ayumu",
    "voice": 4475,
    "jp": "………。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0089.107",
@@ -842,7 +842,7 @@
    "speaker": "Ayumu",
    "voice": 320,
    "jp": "でも、たくさん泣いたら\nおなかが空いてきたかな……",
-   "en": ""
+   "en": "But all that crying made me\nkind of hungry, I guess..."
   },
   {
    "id": "0089.108",
@@ -850,7 +850,7 @@
    "speaker": "Ayumu",
    "voice": 321,
    "jp": "そろそろ戻ろっかなー……？",
-   "en": ""
+   "en": "Maybe I should head back soon...?"
   },
   {
    "id": "0089.109",
@@ -858,7 +858,7 @@
    "speaker": "Ayumu",
    "voice": 4475,
    "jp": "………。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0089.110",
@@ -866,7 +866,7 @@
    "speaker": "Ayumu",
    "voice": 322,
    "jp": "やっぱり……もう一冊、いいかな？",
-   "en": ""
+   "en": "Actually... one more book\nwouldn't hurt, would it?"
   },
   {
    "id": "0089.111",
@@ -874,49 +874,49 @@
    "speaker": "Mikage?",
    "voice": 411,
    "jp": "ろくにーん……。",
-   "en": ""
+   "en": "Siiix..."
   },
   {
    "id": "0089.112",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あーっ、年季が入りすぎてて\n汚れが取れませんっ！",
-   "en": ""
+   "en": "Argh, this grime has been here\nfor ages, it won't come off!"
   },
   {
    "id": "0089.113",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だめだ……。\n手持ちの掃除道具では\nこの部屋の汚れには勝てないっ！",
-   "en": ""
+   "en": "It's no use... My cleaning supplies are\nno match for the dirt in this room!"
   },
   {
    "id": "0089.114",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、あれ、マリアさん？",
-   "en": ""
+   "en": "Huh? Maria-san?"
   },
   {
    "id": "0089.115",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（おかしいなぁ……\nさっきまで、そばにいたのに……）",
-   "en": ""
+   "en": "(That's strange... She was right\nnext to me a minute ago...)"
   },
   {
    "id": "0089.116",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そういえば、他のみんなの声も\n聞こえなくなったけど……\n探してみるか……）",
-   "en": ""
+   "en": "(Come to think of it, I can't\nhear anyone else either... Maybe\nI should go look for them...)"
   },
   {
    "id": "0089.117",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あれ！\nあれは……お嬢様？",
-   "en": ""
+   "en": "...Huh! Is that... Milady?"
   },
   {
    "id": "0089.118",
@@ -924,77 +924,77 @@
    "speaker": "Mikage?",
    "voice": 404,
    "jp": "………。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0089.119",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あれ？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "0089.120",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "今のお嬢様……ですよね？",
-   "en": ""
+   "en": "That was Milady... wasn't it?"
   },
   {
    "id": "0089.121",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "けど、なんだかちょっと\n……雰囲気が違うようにも……",
-   "en": ""
+   "en": "But something about her\nseemed a little... different..."
   },
   {
    "id": "0089.122",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、ここに僕たち以外の人が\nいるはずないし……。",
-   "en": ""
+   "en": "Then again, there shouldn't\nbe anyone here except us..."
   },
   {
    "id": "0089.123",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "と、とにかく……\nお嬢様を……",
-   "en": ""
+   "en": "A-Anyway... I'd better go after Milady..."
   },
   {
    "id": "0089.124",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "待って下さい、お嬢様ー！",
-   "en": ""
+   "en": "Please wait, Milady!"
   },
   {
    "id": "0089.125",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "真っ暗だ……。",
-   "en": ""
+   "en": "It's pitch-black..."
   },
   {
    "id": "0089.126",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様ーーー！",
-   "en": ""
+   "en": "Miladyyy!"
   },
   {
    "id": "0089.127",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "0089.128",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様……じゃない……。",
-   "en": ""
+   "en": "You're not... Milady..."
   },
   {
    "id": "0089.129",
@@ -1002,14 +1002,14 @@
    "speaker": "Mikage?",
    "voice": 404,
    "jp": "………。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0089.130",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー、キミは……いったい誰？",
-   "en": ""
+   "en": "Um, who... who are you?"
   },
   {
    "id": "0089.131",
@@ -1017,7 +1017,7 @@
    "speaker": "Mikage?",
    "voice": 412,
    "jp": "見つけた……。",
-   "en": ""
+   "en": "Found you..."
   },
   {
    "id": "0089.132",
@@ -1032,35 +1032,35 @@
    "speaker": "Mikage?",
    "voice": 413,
    "jp": "あなたなのね……。",
-   "en": ""
+   "en": "So it's you..."
   },
   {
    "id": "0089.134",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あのー……。",
-   "en": ""
+   "en": "...Um..."
   },
   {
    "id": "0089.135",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……。\nお嬢様のお友達ですか？",
-   "en": ""
+   "en": "Um... Are you a friend of Milady's?"
   },
   {
    "id": "0089.136",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "じゃないですよね……？\n初めてお会いしますし……。",
-   "en": ""
+   "en": "No, you're not, are you...?\nWe've never met before..."
   },
   {
    "id": "0089.137",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうやって\n入ってきたんですか？",
-   "en": ""
+   "en": "How did you get in here?"
   },
   {
    "id": "0089.138",
@@ -1068,7 +1068,7 @@
    "speaker": "Mikage?",
    "voice": 414,
    "jp": "やっと……。",
-   "en": ""
+   "en": "At last..."
   },
   {
    "id": "0089.139",
@@ -1076,14 +1076,14 @@
    "speaker": "Mikage?",
    "voice": 415,
    "jp": "やっと、会える……！",
-   "en": ""
+   "en": "At last, we can meet...!"
   },
   {
    "id": "0089.140",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あなた……は……？",
-   "en": ""
+   "en": "Who... are you...?"
   },
   {
    "id": "0089.141",
@@ -1091,14 +1091,14 @@
    "speaker": "Mikage?",
    "voice": 416,
    "jp": "私の、友達……。",
-   "en": ""
+   "en": "My... friend..."
   },
   {
    "id": "0089.142",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……っ！！",
-   "en": ""
+   "en": "...!!"
   },
   {
    "id": "0089.143",
@@ -1106,14 +1106,14 @@
    "speaker": "Nagi",
    "voice": 1998,
    "jp": "ハヤテ！",
-   "en": ""
+   "en": "Hayate!"
   },
   {
    "id": "0089.144",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はいっ！",
-   "en": ""
+   "en": "Y-Yes!"
   },
   {
    "id": "0089.145",
@@ -1121,21 +1121,21 @@
    "speaker": "Nagi",
    "voice": 442,
    "jp": "気が付いたな、ハヤテ。",
-   "en": ""
+   "en": "You've come to, Hayate."
   },
   {
    "id": "0089.146",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……ナっ……",
-   "en": ""
+   "en": "...Na-..."
   },
   {
    "id": "0089.147",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様！\n良かった、無事だったんですね！",
-   "en": ""
+   "en": "Milady! Thank goodness, you're all right!"
   },
   {
    "id": "0089.148",
@@ -1143,14 +1143,14 @@
    "speaker": "Nagi",
    "voice": 443,
    "jp": "何を言ってるのだ？\n倒れていたのはハヤテの方ではないか。",
-   "en": ""
+   "en": "What are you talking about? You're\nthe one who collapsed, Hayate."
   },
   {
    "id": "0089.149",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　僕が？",
-   "en": ""
+   "en": "Huh? Me?"
   },
   {
    "id": "0089.150",
@@ -1158,14 +1158,14 @@
    "speaker": "Maria",
    "voice": 385,
    "jp": "そうですよ、ちょっと目を離したら\nハヤテ君が倒れていて、\nナギが見つけてくれたんです。",
-   "en": ""
+   "en": "That's right. I looked away for a\nsecond and there you were on the\nfloor, Hayate-kun. Nagi found you."
   },
   {
    "id": "0089.151",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー、ここに倒れてたんですか？\n奥の別の部屋にいたんじゃ……。",
-   "en": ""
+   "en": "Um, I collapsed here? Wasn't I\nin another room further in...?"
   },
   {
    "id": "0089.152",
@@ -1173,14 +1173,14 @@
    "speaker": "Nagi",
    "voice": 444,
    "jp": "別の部屋だと？\n頭でも打ったのか？　ハヤテ。",
-   "en": ""
+   "en": "Another room? Did you\nhit your head, Hayate?"
   },
   {
    "id": "0089.153",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うーん……\n夢だったのかな……。",
-   "en": ""
+   "en": "Hmm... Was it a dream...?"
   },
   {
    "id": "0089.154",
@@ -1188,7 +1188,7 @@
    "speaker": "Nagi",
    "voice": 445,
    "jp": "……だらしないぞ！　ハヤテ！\nやっぱり、私がいなきゃ\nハヤテはだめなのだな、うん。",
-   "en": ""
+   "en": "...How pathetic, Hayate! You really are\nhopeless without me, aren't you? Yes."
   },
   {
    "id": "0089.155",
@@ -1196,7 +1196,7 @@
    "speaker": "Sakuya",
    "voice": 484,
    "jp": "こらこら、何言っとるんや自分。",
-   "en": ""
+   "en": "Hey now, listen to yourself."
   },
   {
    "id": "0089.156",
@@ -1204,7 +1204,7 @@
    "speaker": "Sakuya",
    "voice": 485,
    "jp": "ずーっと\nハヤテー、ハヤテーって\n心配しとったやないか。",
-   "en": ""
+   "en": "You were the one going \"Hayate!\nHayate!\" all worried the whole time."
   },
   {
    "id": "0089.157",
@@ -1212,7 +1212,7 @@
    "speaker": "Nagi",
    "voice": 446,
    "jp": "と、とにかく！\nみんな集まった事だし\nここから出るぞ！",
-   "en": ""
+   "en": "A-Anyway! Now that\neveryone's here, we're leaving!"
   },
   {
    "id": "0089.158",
@@ -1220,7 +1220,7 @@
    "speaker": "Nagi",
    "voice": 447,
    "jp": "もう良いだろ、マリア？",
-   "en": ""
+   "en": "That's enough for today, right, Maria?"
   },
   {
    "id": "0089.159",
@@ -1228,14 +1228,14 @@
    "speaker": "Maria",
    "voice": 386,
    "jp": "ええ、次に来た時は、\nもっと本格的に掃除しますから。",
-   "en": ""
+   "en": "Yes. Next time we come, I'll\ngive it a proper cleaning."
   },
   {
    "id": "0089.160",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……って、あれ？\nなんだ、この本。",
-   "en": ""
+   "en": "...Huh? What's this book?"
   },
   {
    "id": "0089.161",
@@ -1243,14 +1243,14 @@
    "speaker": "Nagi",
    "voice": 448,
    "jp": "なんだじゃないだろ？\n倒れてたときからずっと\n手に持っていたぞ？",
-   "en": ""
+   "en": "What do you mean, \"what's this\"? You've\nbeen holding it since we found you."
   },
   {
    "id": "0089.162",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、いえ、\nぜんぜん知りませんけど……。",
-   "en": ""
+   "en": "What? No, I've never seen it before..."
   },
   {
    "id": "0089.163",
@@ -1258,7 +1258,7 @@
    "speaker": "Maria",
    "voice": 387,
    "jp": "何だか、ずいぶん分厚い本ですね……\nそれに古そう。",
-   "en": ""
+   "en": "What a thick book... And it looks old, too."
   },
   {
    "id": "0089.164",
@@ -1266,7 +1266,7 @@
    "speaker": "Sakuya",
    "voice": 486,
    "jp": "おー、革張りのハードカバーやないか。\n結構、値が張るんやないかな。",
-   "en": ""
+   "en": "Ooh, leather-bound hardcover.\nBet that's worth a pretty penny."
   },
   {
    "id": "0089.165",
@@ -1274,7 +1274,7 @@
    "speaker": "Isumi",
    "voice": 357,
    "jp": "何だか、本全体から……\n強い想いを感じます。",
-   "en": ""
+   "en": "I sense... strong feelings\ncoming from the whole book."
   },
   {
    "id": "0089.166",
@@ -1282,7 +1282,7 @@
    "speaker": "Hinagiku",
    "voice": 340,
    "jp": "へぇ、とっても\n大切にされていたみたいね。",
-   "en": ""
+   "en": "Huh. Someone must have\nreally treasured it."
   },
   {
    "id": "0089.167",
@@ -1290,7 +1290,7 @@
    "speaker": "Nagi",
    "voice": 449,
    "jp": "えーっと、なんだ、これは……。",
-   "en": ""
+   "en": "Let's see, what is this..."
   },
   {
    "id": "0089.168",
@@ -1298,7 +1298,7 @@
    "speaker": "Nagi",
    "voice": 450,
    "jp": "人は夢をみる……\n私も夢をみる……",
-   "en": ""
+   "en": "\"People dream... I dream too...\""
   },
   {
    "id": "0089.169",
@@ -1306,7 +1306,7 @@
    "speaker": "Nagi",
    "voice": 451,
    "jp": "夢とは何……？\n人々の希望がつくりだすもの……",
-   "en": ""
+   "en": "\"What are dreams...? Things\nmade from people's hopes...\""
   },
   {
    "id": "0089.170",
@@ -1314,7 +1314,7 @@
    "speaker": "Nagi",
    "voice": 452,
    "jp": "だとしたら、現実とは何……？\n人々の絶望がつくりだすものなの？",
-   "en": ""
+   "en": "\"Then what is reality...? Is it\nmade from people's despair?\""
   },
   {
    "id": "0089.171",
@@ -1322,7 +1322,7 @@
    "speaker": "(misc)",
    "voice": 470,
    "jp": "ならば、私はたゆたう……\n夢と現実のはざまで……",
-   "en": ""
+   "en": "\"Then I shall drift... between\ndream and reality...\""
   },
   {
    "id": "0089.172",
@@ -1330,7 +1330,7 @@
    "speaker": "Mikage?",
    "voice": 420,
    "jp": "この本の中ならば\n私の願いは叶うのだから……。",
-   "en": ""
+   "en": "\"For within this book, my\nwish will come true...\""
   },
   {
    "id": "0089.173",
@@ -1338,14 +1338,14 @@
    "speaker": "Mikage?",
    "voice": 421,
    "jp": "これは、夢を見る本……\nこの本を開く者もまた\n大いなる夢を見られるのだから……。",
-   "en": ""
+   "en": "\"This is a book that dreams...\nand whoever opens it shall\ndream a great dream as well...\""
   },
   {
    "id": "0089.174",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "夢を見る本？",
-   "en": ""
+   "en": "A book that dreams?"
   },
   {
    "id": "0089.175",
@@ -1353,7 +1353,7 @@
    "speaker": "Hinagiku",
    "voice": 341,
    "jp": "な、何か凄く壮大な\nお話みたいね……。",
-   "en": ""
+   "en": "S-Sounds like some kind of epic story..."
   },
   {
    "id": "0089.176",
@@ -1361,7 +1361,7 @@
    "speaker": "Isumi",
    "voice": 358,
    "jp": "わくわくします……とても。",
-   "en": ""
+   "en": "How exciting... Truly."
   },
   {
    "id": "0089.177",
@@ -1369,7 +1369,7 @@
    "speaker": "Sakuya",
    "voice": 487,
    "jp": "面白そうやないか、それに\nコレ、ツッコミにぴったりやな。\n重さも硬さもちょうどええし。",
-   "en": ""
+   "en": "Sounds like fun! Plus this thing's\nperfect for smackin' people. Just\nthe right weight and hardness."
   },
   {
    "id": "0089.178",
@@ -1377,14 +1377,14 @@
    "speaker": "Sakuya",
    "voice": 488,
    "jp": "きっとええ夢見られるで〜",
-   "en": ""
+   "en": "You'll have sweet dreams for sure~"
   },
   {
    "id": "0089.179",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "確実に永遠の夢……\nの方向ですけれど……。",
-   "en": ""
+   "en": "The eternal kind of sleep, for sure..."
   },
   {
    "id": "0089.180",
@@ -1392,14 +1392,14 @@
    "speaker": "Nagi",
    "voice": 456,
    "jp": "よしっ、\nこの本、もって帰るぞ、ハヤテ！",
-   "en": ""
+   "en": "All right, we're taking\nthis book home, Hayate!"
   },
   {
    "id": "0089.181",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "0089.182",
@@ -1407,7 +1407,7 @@
    "speaker": "Nagi",
    "voice": 457,
    "jp": "漫画のネタに使えるだろ？\nそうだな、例えば……。",
-   "en": ""
+   "en": "I can use it as material for my\nmanga! Let's see, for example..."
   },
   {
    "id": "0089.183",
@@ -1415,14 +1415,14 @@
    "speaker": "Nagi",
    "voice": 458,
    "jp": "マジカルデストロイ、\nブリトニーと永遠の夢！　どうだ？",
-   "en": ""
+   "en": "Magical Destroy: Britney and\nthe Eternal Dream! How's that?"
   },
   {
    "id": "0089.184",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様……。",
-   "en": ""
+   "en": "M-Milady..."
   },
   {
    "id": "0089.185",
@@ -1430,7 +1430,7 @@
    "speaker": "Sakuya",
    "voice": 489,
    "jp": "内容が想像できるような、\nできんような……。",
-   "en": ""
+   "en": "I can kinda picture what it's\nabout... or maybe I can't..."
   },
   {
    "id": "0089.186",
@@ -1438,7 +1438,7 @@
    "speaker": "Isumi",
    "voice": 359,
    "jp": "わくわく。",
-   "en": ""
+   "en": "How exciting."
   },
   {
    "id": "0089.187",
@@ -1446,7 +1446,7 @@
    "speaker": "Nagi",
    "voice": 459,
    "jp": "じゃ、行くか。",
-   "en": ""
+   "en": "Well, let's go."
   },
   {
    "id": "0089.188",
@@ -1454,14 +1454,14 @@
    "speaker": "Nagi",
    "voice": 460,
    "jp": "ち、ちょっと、重かったな……。",
-   "en": ""
+   "en": "I-It was a little heavy..."
   },
   {
    "id": "0089.189",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だから言ったでしょう、\n重いから僕が持って行くって……。",
-   "en": ""
+   "en": "I told you, it's heavy, so I'd carry it..."
   },
   {
    "id": "0089.190",
@@ -1469,7 +1469,7 @@
    "speaker": "Nagi",
    "voice": 461,
    "jp": "さーて、ではちょっと\n中身を読んでみるか……。",
-   "en": ""
+   "en": "Now then, let's have a little look inside..."
   },
   {
    "id": "0089.191",
@@ -1477,7 +1477,7 @@
    "speaker": "Nagi",
    "voice": 6143,
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0089.192",
@@ -1485,7 +1485,7 @@
    "speaker": "Maria",
    "voice": 388,
    "jp": "……白紙？",
-   "en": ""
+   "en": "...Blank?"
   },
   {
    "id": "0089.193",
@@ -1493,7 +1493,7 @@
    "speaker": "Hinagiku",
    "voice": 342,
    "jp": "白紙ね。",
-   "en": ""
+   "en": "It's blank."
   },
   {
    "id": "0089.194",
@@ -1501,7 +1501,7 @@
    "speaker": "Sakuya",
    "voice": 490,
    "jp": "白紙やな。",
-   "en": ""
+   "en": "Yep, blank."
   },
   {
    "id": "0089.195",
@@ -1509,7 +1509,7 @@
    "speaker": "Isumi",
    "voice": 360,
    "jp": "白紙ですね。",
-   "en": ""
+   "en": "It's blank."
   },
   {
    "id": "0089.196",
@@ -1517,7 +1517,7 @@
    "speaker": "Ayumu",
    "voice": 323,
    "jp": "えーっと……白紙だね。",
-   "en": ""
+   "en": "Um... It's blank, I guess."
   },
   {
    "id": "0089.197",
@@ -1525,14 +1525,14 @@
    "speaker": "Nagi",
    "voice": 462,
    "jp": "な、なんだと！？\nさっきまで、色々と\n書いてあったではないか！？",
-   "en": ""
+   "en": "Wh-What?! It was full\nof writing a minute ago!"
   },
   {
    "id": "0089.198",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "た、確かにそうです……\nな、なんで白紙なんでしょう……？",
-   "en": ""
+   "en": "Y-You're right... Wh-Why is it blank...?"
   },
   {
    "id": "0089.199",
@@ -1540,7 +1540,7 @@
    "speaker": "Mikage?",
    "voice": 422,
    "jp": "……フフ……。",
-   "en": ""
+   "en": "...Hehe..."
   },
   {
    "id": "0089.200",
@@ -1548,7 +1548,7 @@
    "speaker": "Nagi",
    "voice": 3387,
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "0089.201",
@@ -1556,7 +1556,7 @@
    "speaker": "Mikage?",
    "voice": 423,
    "jp": "……フフ、ウフフ……。",
-   "en": ""
+   "en": "...Hehe, ufufu..."
   },
   {
    "id": "0089.202",
@@ -1564,7 +1564,7 @@
    "speaker": "Maria",
    "voice": 389,
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0089.203",
@@ -1572,7 +1572,7 @@
    "speaker": "Sakuya",
    "voice": 491,
    "jp": "なんや聞こえんかったか？",
-   "en": ""
+   "en": "Didn't ya hear that just now?"
   },
   {
    "id": "0089.204",
@@ -1580,7 +1580,7 @@
    "speaker": "Isumi",
    "voice": 361,
    "jp": "はい、この声……。",
-   "en": ""
+   "en": "Yes, that voice..."
   },
   {
    "id": "0089.205",
@@ -1588,7 +1588,7 @@
    "speaker": "Nagi",
    "voice": 463,
    "jp": "こ、こら、ハムスター！　\n気持ちの悪い笑い声はやめるのだ！",
-   "en": ""
+   "en": "H-Hey, Hamster! Stop\nthat creepy laughing!"
   },
   {
    "id": "0089.206",
@@ -1596,7 +1596,7 @@
    "speaker": "Ayumu",
    "voice": 324,
    "jp": "わ、私じゃないよぉ！",
-   "en": ""
+   "en": "I-It wasn't me!"
   },
   {
    "id": "0089.207",
@@ -1604,7 +1604,7 @@
    "speaker": "Nagi",
    "voice": 464,
    "jp": "じゃあ、誰なのだ？",
-   "en": ""
+   "en": "Then who was it?"
   },
   {
    "id": "0089.208",
@@ -1612,7 +1612,7 @@
    "speaker": "Mikage?",
    "voice": 424,
    "jp": "……わちき……。",
-   "en": ""
+   "en": "...'Twas I..."
   },
   {
    "id": "0089.209",
@@ -1620,14 +1620,14 @@
    "speaker": "Hinagiku",
    "voice": 343,
    "jp": "誰！？",
-   "en": ""
+   "en": "Who's there?!"
   },
   {
    "id": "0089.210",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "0089.211",
@@ -1635,7 +1635,7 @@
    "speaker": "Ayumu",
    "voice": 325,
    "jp": "あれ……！？",
-   "en": ""
+   "en": "What...?!"
   },
   {
    "id": "0089.212",
@@ -1643,7 +1643,7 @@
    "speaker": "Ayumu",
    "voice": 326,
    "jp": "今、何か通り過ぎた？",
-   "en": ""
+   "en": "Did something just go past us?"
   },
   {
    "id": "0089.213",
@@ -1651,7 +1651,7 @@
    "speaker": "Sakuya",
    "voice": 492,
    "jp": "せやな、一瞬やけど……\n近くに何かいたような気が……。",
-   "en": ""
+   "en": "Yeah, only for a second... but it felt\nlike something was right here..."
   },
   {
    "id": "0089.214",
@@ -1659,7 +1659,7 @@
    "speaker": "Isumi",
    "voice": 362,
    "jp": "この気配……なんでしょうか、\nこれは、まるで……！",
-   "en": ""
+   "en": "This presence... What is it? It's as if...!"
   },
   {
    "id": "0089.215",
@@ -1667,7 +1667,7 @@
    "speaker": "Nagi",
    "voice": 465,
    "jp": "別に、何もないぞ……ん……？",
-   "en": ""
+   "en": "I don't see anything... Hm...?"
   },
   {
    "id": "0089.216",
@@ -1675,7 +1675,7 @@
    "speaker": "Maria",
    "voice": 390,
    "jp": "どうかしましたか、ナギ？",
-   "en": ""
+   "en": "What's wrong, Nagi?"
   },
   {
    "id": "0089.217",
@@ -1683,7 +1683,7 @@
    "speaker": "Nagi",
    "voice": 466,
    "jp": "何だ、おかしいな……急に……。",
-   "en": ""
+   "en": "What... That's odd... All of a sudden..."
   },
   {
    "id": "0089.218",
@@ -1698,14 +1698,14 @@
    "speaker": "Nagi",
    "voice": 467,
    "jp": "くーっ……んー……くぅ。",
-   "en": ""
+   "en": "Mmm... nnn... zzz."
   },
   {
    "id": "0089.220",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ね……寝てますね。",
-   "en": ""
+   "en": "Sh... She's asleep."
   },
   {
    "id": "0089.221",
@@ -1713,7 +1713,7 @@
    "speaker": "Maria",
    "voice": 391,
    "jp": "ちょっと、ナギ！\nこんな所で寝ないでください！",
-   "en": ""
+   "en": "Honestly, Nagi! Don't fall\nasleep in a place like this!"
   },
   {
    "id": "0089.222",
@@ -1721,7 +1721,7 @@
    "speaker": "Sakuya",
    "voice": 493,
    "jp": "あ、あれ、へんやな……。",
-   "en": ""
+   "en": "H-Huh, that's weird..."
   },
   {
    "id": "0089.223",
@@ -1729,14 +1729,14 @@
    "speaker": "Sakuya",
    "voice": 494,
    "jp": "なんや、急に……\nええ気持ちに……。",
-   "en": ""
+   "en": "What the... All of a\nsudden I feel... real nice..."
   },
   {
    "id": "0089.224",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん！",
-   "en": ""
+   "en": "Sakuya-san!"
   },
   {
    "id": "0089.225",
@@ -1744,14 +1744,14 @@
    "speaker": "Hinagiku",
    "voice": 344,
    "jp": "ち、ちょっと二人とも、\nいくら何でもこんな所で\n寝るなんて……。",
-   "en": ""
+   "en": "H-Hey, you two, falling asleep in\na place like this is going too far..."
   },
   {
    "id": "0089.226",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒ、ヒナギクさんも！",
-   "en": ""
+   "en": "H-Hinagiku-san too!"
   },
   {
    "id": "0089.227",
@@ -1759,7 +1759,7 @@
    "speaker": "Hinagiku",
    "voice": 345,
    "jp": "すー……。",
-   "en": ""
+   "en": "Zzz..."
   },
   {
    "id": "0089.228",
@@ -1767,14 +1767,14 @@
    "speaker": "Isumi",
    "voice": 363,
    "jp": "これは……何かの力が……。",
-   "en": ""
+   "en": "This is... some kind of power..."
   },
   {
    "id": "0089.229",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "力！？　\n伊澄さん、それって……。",
-   "en": ""
+   "en": "Power?! Isumi-san, you mean..."
   },
   {
    "id": "0089.230",
@@ -1782,14 +1782,14 @@
    "speaker": "Isumi",
    "voice": 364,
    "jp": "怨霊ではなく、妖怪でもなく……。",
-   "en": ""
+   "en": "Not a vengeful spirit, nor a yokai..."
   },
   {
    "id": "0089.231",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "じゃあ、いったい何の……。",
-   "en": ""
+   "en": "Then what in the world..."
   },
   {
    "id": "0089.232",
@@ -1805,14 +1805,14 @@
    "speaker": "Isumi",
    "voice": 366,
    "jp": "……ぐぅ。",
-   "en": ""
+   "en": "...Zzz."
   },
   {
    "id": "0089.234",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、伊澄さぁん！\n立ったままで寝ないでくださぁい！",
-   "en": ""
+   "en": "I-Isumi-saaan! Please don't\nfall asleep standing up!"
   },
   {
    "id": "0089.235",
@@ -1820,13 +1820,13 @@
    "speaker": "Ayumu",
    "voice": 327,
    "jp": "ふにゅうう……ハヤテくんんん……。",
-   "en": ""
+   "en": "Mmmnn... Hayate-kun... nnn..."
   },
   {
    "id": "0089.236",
    "form": "msg",
    "jp": "話す間もなく寝てる人もいるしっ！",
-   "en": ""
+   "en": "And some people fell asleep before\nthey could even say anything!"
   },
   {
    "id": "0089.237",
@@ -1834,14 +1834,14 @@
    "speaker": "Maria",
    "voice": 392,
    "jp": "ハヤテ君！",
-   "en": ""
+   "en": "Hayate-kun!"
   },
   {
    "id": "0089.238",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん！　良かった、無事ですね！",
-   "en": ""
+   "en": "Maria-san! Thank\ngoodness, you're all right!"
   },
   {
    "id": "0089.239",
@@ -1849,21 +1849,21 @@
    "speaker": "Maria",
    "voice": 393,
    "jp": "ベッドも部屋も６人分あるから、\nみんなを運んで寝かせてあげてくださいね。",
-   "en": ""
+   "en": "There are beds and rooms for six\npeople, so please carry everyone\nthere and let them sleep."
   },
   {
    "id": "0089.240",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……あれ？",
-   "en": ""
+   "en": "Y-Yes, ma'am... Huh?"
   },
   {
    "id": "0089.241",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ひぃ、ふぅ、みぃ、よぉ……、\n５人なのに６人分……。",
-   "en": ""
+   "en": "One, two, three, four... Five\npeople, but enough for six..."
   },
   {
    "id": "0089.242",
@@ -1871,7 +1871,7 @@
    "speaker": "Maria",
    "voice": 394,
    "jp": "ごめんなさい、ハヤテ君。",
-   "en": ""
+   "en": "I'm sorry, Hayate-kun."
   },
   {
    "id": "0089.243",
@@ -1886,14 +1886,14 @@
    "speaker": "Maria",
    "voice": 395,
    "jp": "……すぅ。",
-   "en": ""
+   "en": "...Zzz."
   },
   {
    "id": "0089.245",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マママ、マリアさんまでぇ！！",
-   "en": ""
+   "en": "M-M-M-Maria-san, you too?!"
   },
   {
    "id": "0089.246",
@@ -1901,14 +1901,14 @@
    "speaker": "(misc)",
    "voice": 469,
    "jp": "くぅぅ……。",
-   "en": ""
+   "en": "Zzzz..."
   },
   {
    "id": "0089.247",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あーっ、もう！\nどーなってるんですかぁぁーーーーー！",
-   "en": ""
+   "en": "Argh, come on! What is going ooon?!"
   },
   {
    "id": "0089.248",
@@ -1916,7 +1916,7 @@
    "speaker": "Mikage?",
    "voice": 551,
    "jp": "ここまでは、予定通りじゃ……",
-   "en": ""
+   "en": "So far, all goes according to plan..."
   },
   {
    "id": "0089.249",
@@ -1924,7 +1924,7 @@
    "speaker": "Mikage?",
    "voice": 552,
    "jp": "あと３冊じゃな……\nこればかりは、わちきでは\n無理じゃからの……",
-   "en": ""
+   "en": "Three more books, methinks...\nThat part, alas, is beyond me..."
   },
   {
    "id": "0089.250",
@@ -1932,7 +1932,7 @@
    "speaker": "Mikage?",
    "voice": 553,
    "jp": "わちきでは、夢を紡げても\n夢は見られぬからの……",
-   "en": ""
+   "en": "For though I can spin dreams,\nI cannot dream them myself..."
   }
  ]
 }

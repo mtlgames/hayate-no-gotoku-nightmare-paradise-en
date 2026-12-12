@@ -1,38 +1,94 @@
 # Glossary - Hayate no Gotoku!! Nightmare Paradise
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
+`tools/batches.py check` enforces every table row (JP form in the line -> EN form in the English; Avoid forms fail).
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: kept, hyphenated (Hayate-kun, Maria-san). How Hayate's お嬢さま is rendered: phase 6 decides (official releases use "Milady"/"Mistress"; check). Name order: Western (given name first).
-- Romanisation source: official English names (Hayate the Combat Butler, Viz Media / Sentai), else Hepburn without macrons.
+- Honorifics: kept, hyphenated, after a name (Hayate-kun, Maria-san, Hayate-sama, Nagi-chan). Name order: Western
+  (given name first). Kept honorifics are only -san -kun -chan -sama -sensei -senpai; titles are translated.
+- Hayate's お嬢様 / お嬢さま for Nagi: "Milady" (also Klaus and the household; capitalised as a form of address,
+  "milady" mid-sentence when not addressing her: "Where did milady go?"). Not a table row, because お嬢様 also means
+  "rich girl" (お嬢様学校). (D8)
+- Romanisation source: official English names (Hayate the Combat Butler, Viz Media / Sentai), else Hepburn without
+  macrons.
 - Credits: English.
-- Register / flavour: keep the series' light JP flavour; each character's voice (Nagi's bossy otaku, Maria's polite, Isumi's airy) matters.
+- Register / flavour: keep the series' light JP flavour; each character's voice (table below) matters.
 - Abbreviations: full names and terms everywhere; prefer engine changes over shortening.
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...' (titles: italics unavailable, use quotes), …… -> ..., ！？ -> ?!, ーーー (drawn-out vowel) -> repeat the letter.
+- Punctuation map: 「」 -> "...", 『』 -> "..." (titles and quoted phrases: italics unavailable), …… -> ..., ！？ -> ?!,
+  ーーー (drawn-out vowel) -> repeat the letter ("Hayateee!"), 〜 at a line end -> a drawn-out word or "~" (the font
+  has ~), ♪ -> drop it or "~". No curly quotes needed (the build maps ’ “ ” to ASCII); — and – and é are in the font.
+- Hayate's inner thoughts are in （ ）: keep them in parentheses: "(Something feels off...)".
+- Lines of only dots or punctuation (………, ！？, ……！) become "...", "?!", "...!" - never empty.
+- Sound effects and laughs: English ones ("Hehe...", "Ufufu..." for Mikage's creepy laugh, "Zzz..." for sleep).
+- Wordplay and the series' parody jokes (Gundam, Dragon Quest, Mario, Evangelion references the narrator dodges)
+  keep their punch; a JP pun that can't survive becomes an English joke of the same kind.
 - 757 (－) is the game's alternate chōon; treat as ー.
 
-## Characters (official English spellings; confirm against the official manga/anime releases in phase 6)
+## Character voices (who says what; the devices that carry it into English)
+| Character | JP markers | English |
+|---|---|---|
+| Hayate | polite です/ます to everyone, 僕, tsukkomi retorts, お嬢様 | polite, earnest, quick deadpan comebacks; "Milady"; never crude |
+| Nagi | だ/のだ/ぞ, 私, bossy, otaku references | imperious little lady: "I", commands, "Hmph!", "fool"; geeky references kept |
+| Maria | polite ですね/ますよ, 私, calls Nagi ナギ | gentle, polite, teasing elder-sister; "Hayate-kun" |
+| Hinagiku | casual feminine わよ/のね, 私 | confident, brisk, a bit tsundere; "Hayate-kun" |
+| Sakuya | Kansai: や, やん, あかん, ウチ, せや, ほんま | fast, slangy comic: "ya", "gonna", "ain't", "c'mon", "seriously?" - no phonetic accent spelling |
+| Isumi | slow ultra-polite です, ハヤテさま | airy, soft, formal, slightly off-beat; "Hayate-sama" |
+| Ayumu | かな？ tic, えへへ, ハヤテ君 | bubbly, self-aware "...I guess?", "...right?" for her かな; Nagi calls her "Hamster" |
+| Mikage | わちき, おぬし, じゃ, のう, ぞえ, ～かえ (old-fashioned spirit) | archaic-lite and grand: "thou"/"thee" never; "ye", "'tis", "methinks", "I daresay", "dear boy"; calls Hayate "boy"/"you there" |
+| Klaus | formal, stern old butler | stiff, pompous: "Hayate Ayasaki!" |
+| Narrator | ナレーション, meta asides | wry, deadpan aside to the player |
+
+## Characters (official English spellings)
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 綾崎ハヤテ | Hayate Ayasaki | | protagonist, butler | |
+| 綾崎 | Ayasaki | | | |
+| ハヤテ | Hayate | | | |
 | 三千院ナギ | Nagi Sanzenin | | | Sanzen'in |
+| ナギ | Nagi | | | |
 | マリア | Maria | | head maid | |
-| 桂ヒナギク | Hinagiku Katsura | | ヒナ = Hina | |
+| 桂ヒナギク | Hinagiku Katsura | | | |
+| ヒナギク | Hinagiku | | | |
+| ヒナ | Hina | | Ayumu's and friends' short form (ヒナさん = Hina-san) | |
 | 鷺ノ宮伊澄 | Isumi Saginomiya | | | |
+| 伊澄 | Isumi | | | |
 | 愛沢咲夜 | Sakuya Aizawa | | | |
+| 咲夜 | Sakuya | | | |
 | 西沢歩 | Ayumu Nishizawa | | | |
+| 西沢 | Nishizawa | | Hayate calls her 西沢さん = Nishizawa-san | |
+| ハムスター | Hamster | | Nagi's nickname for Ayumu (keep it even when she isn't one) | |
 | 桂雪路 | Yukiji Katsura | | | |
-| ミカゲ | Mikage | | (this game) | |
+| 雪路 | Yukiji | | | |
+| 桂先生 | Ms. Katsura | | Yukiji as a teacher | |
+| 渡良瀬ミカゲ | Mikage Watarase | | this game's original character, spirit of the dream books | |
+| ミカゲ | Mikage | | | |
+| クラウス | Klaus | | Sanzenin family's head butler | Claus |
+| タマ | Tama | | Nagi's white tiger | |
+| ワタル | Wataru | | Wataru Tachibana | |
+| サキ | Saki | | Saki Kijima, Wataru's maid | |
+| 瀬川 | Segawa | | Izumi Segawa | |
+| 花菱 | Hanabishi | | Miki Hanabishi | |
+| 朝風 | Asakaze | | Risa Asakaze | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 白皇学院 | Hakuo Academy | | | |
+| 白皇学院 | Hakuo Academy | | | Hakuoh |
+| 白皇 | Hakuo | | | Hakuoh |
+| 三千院家 | Sanzenin | | "the Sanzenin family/household/mansion" | |
+| 書庫 | library | | the mansion's forgotten book vault; 第一書庫 First Library, 第二書庫 Second Library | archive |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 夢の本 | Dream Book | | ナギの夢の本 = Nagi's Dream Book | |
+| 夢物語 | Dream Tale | | story extras: ナギの夢物語 = Nagi's Dream Tale | |
+| キーワード | keyword | | the second kind of collectible (pause menu) | |
+| 執事 | butler | | | |
+| 生徒会長 | student council president | | Hinagiku | |
+| 魔王 | Demon Lord | | Nagi's dream (fantasy RPG) | Maou |
+| 勇者 | hero | | | |
 
 ## Decisions from earlier batches

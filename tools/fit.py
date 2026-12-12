@@ -133,8 +133,10 @@ def bar_problems(e, g, widths):
     if [p for p, _ in jp] != [p for p, _ in en]:
         return [f"{e['id']} ({g}): button bar needs the JP 　 runs {[p for p, _ in jp]}, has {[p for p, _ in en]}"]
     out = []
-    for (_, j), (_, t) in zip(jp, en):
+    for k, ((_, j), (_, t)) in enumerate(zip(jp, en)):
         px = measure(t, widths)[0][0]
+        if k == len(jp) - 1 and px <= 120:     # the last label has no icon after it: free to the right
+            continue
         if px > 16 * len(j):
             out.append(f"{e['id']} ({g}): label {t!r} is {px} px, slot {16 * len(j)} ({j})")
     return out
