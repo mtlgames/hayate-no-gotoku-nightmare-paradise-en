@@ -4,7 +4,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Commands (run from repo root)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone; pre-commit runs the check)
-- Build:    `python -X utf8 build.py` -> build/hayate_np_en.iso (checks the dump against `rom.sha1` first) — not written yet
+- Build:    `python -X utf8 build.py` -> build/hayate_np_en.iso (checks the dump against `rom.sha1` first; `--repack-all` repacks every archive; edits go in `apply_edits`)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayate_np_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/debug/warp.py <scene|0072-0420> [--iso build/hayate_np_en.iso] [--shot-every N] [--mash N]` (cold boot to any scene: `tools/debug/scenes.tsv` names, or sNNNN = data.lba sce file; `docs/re/debug.md`; never ask the user to play to a scene)

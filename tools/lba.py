@@ -15,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "work" / "iso" / "PSP_GAME" / "USRDIR" / "data"
 ARCHIVES = ["data", "data2", "data3", "bgm"]
+ISO_DATA = "PSP_GAME/USRDIR/data/"
 
 
 def pac_split(d):
@@ -42,15 +43,64 @@ def hed_tables(cmn):
     return out
 
 
-def files(data_dir=DATA):
-    """{archive: [bytes,...]} for every .lba."""
-    tabs = hed_tables((data_dir / "cmn.bin").read_bytes())
+def files(data_dir=DATA, read=None, names=ARCHIVES):
+    """{archive: [bytes,...]} for the named .lba archives. `read(filename)` -> bytes overrides reading data_dir
+    (build.py reads straight from the ISO)."""
+    read = read or (lambda fn: (data_dir / fn).read_bytes())
+    tabs = hed_tables(read("cmn.bin"))
     res = {}
     for name, tab in zip(ARCHIVES, tabs):
-        blob = (data_dir / f"{name}.lba").read_bytes()
+        if name not in names:
+            continue
+        blob = read(f"{name}.lba")
         assert tab[-1] == len(blob), (name, hex(tab[-1]), hex(len(blob)))
         res[name] = [blob[tab[i]:tab[i + 1]] for i in range(len(tab) - 1)]
     return res
+
+
+def pad(b, align):
+    return b + b"\0" * (-len(b) % align)
+
+
+def pac_join(entries, align=0x20):
+    """Inverse of pac_split for cmn.bin: header and every entry but the last zero-padded to `align` (the last
+    offset is the end of the last entry's data; cmn.bin's 0x800 tail padding comes after it)."""
+    entries = [pad(e, align) for e in entries[:-1]] + entries[-1:]
+    head = pad(struct.pack("<I", len(entries)) + b"\0" * 4 * (len(entries) + 1), align)
+    offs = [len(head)]
+    for e in entries:
+        offs.append(offs[-1] + len(e))
+    head = struct.pack("<I%dI" % len(offs), len(entries), *offs) + head[4 + 4 * len(offs):]
+    return head + b"".join(entries)
+
+
+def hed_build(tab):
+    """HED table for a list of count+1 byte offsets; zero-padded to 0x20 like the originals."""
+    cnt = len(tab) - 1
+    return pad(b"HED\0" + bytes([5, 6, 6, 0]) + struct.pack("<II%dI" % len(tab), cnt, 0, *tab), 0x20)
+
+
+def lba_join(fl):
+    """Files -> (.lba bytes, HED offsets). Each file zero-padded to 0x800 (the originals' slots already are)."""
+    fl = [pad(f, 0x800) for f in fl]
+    tab = [0]
+    for f in fl:
+        tab.append(tab[-1] + len(f))
+    return b"".join(fl), tab
+
+
+def pack(cmn, archives):
+    """Rebuild cmn.bin and the archives named in `archives` ({name: [file bytes]}).
+    Returns {iso path: bytes}; archives not named keep their bytes and HED table."""
+    subs = pac_split(cmn)
+    out = {}
+    for k, name in enumerate(ARCHIVES):
+        if name in archives:
+            blob, tab = lba_join(archives[name])
+            subs[k] = hed_build(tab)
+            out[ISO_DATA + f"{name}.lba"] = blob
+    out[ISO_DATA + "cmn.bin"] = pad(pac_join(subs), 0x800)
+    return out
 
 
 def magic(b):

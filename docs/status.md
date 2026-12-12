@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build next (phase 2 debug tool done). Last build: none yet.
+- **Phase:** 4. Extract next (phase 3 identity build done). Last build: identity (no edits), SHA-1 = dump.
 - **Done:**
   - Step 0: template wired, hooks (`core.hooksPath tools/hooks`), `tools/check.py`, PPSSPP v2.0 + xdelta3 in `tools/`,
     selfcheck passes (`--mash-key circle`), `tools/routes/boot.txt` reaches the title menu, smoke passes, guard canary blocked.
@@ -34,9 +34,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Decrypted EBOOT: `work/elf/eboot.elf` (regenerate: see docs/skill-gotchas.md line 1). Module RAM image for
     disassembly: `work/re/mod_0089.bin` (base 0x08804000). Unpacked archives: `python -X utf8 tools/lba.py x work/lba`
     (needs `work/iso` from `iso9660.py x rom/hayate_np.iso work/iso`); `warp.py` reads `work/lba/data/*.sce`.
-- **Next (phase 3, identity build):** `build.py`: unpack (iso9660 + `tools/lba.py`), repack every .lba/HED and cmn.bin
-  with no edits, `iso9660.patch` into `build/hayate_np_en.iso`; a test that the rebuilt image is byte-identical to the
-  original. Then phase 4 extract (`references/pipeline.md` §Extract).
+  - Phase 3 identity build: `build.py` reads cmn.bin + the 4 .lba straight from the dump, `apply_edits(cmn, archives)`
+    (empty), repacks changed archives (`lba.pack`: files padded to 0x800, HED tables rebuilt, cmn.bin PAC rejoined),
+    `tools/iso9660.py` patch -> `build/hayate_np_en.iso`. `tests/test_identity.py` (runs in check, ~2 s): `--repack-all`
+    image SHA-1 == `rom.sha1`, cmn.bin/data/data3 repack exact, a grown data file reparses.
+- **Next (phase 4, extract; `references/pipeline.md` §Extract):** sce message extractor + table codec over `tbl/cells.txt`
+  with a roundtrip test (`encode(decode(b)) == b`) for every string of every range in `docs/re/text.md` (349 sce,
+  cmn.bin sub 5, data.lba string tables 0003/0004, 0022-0062), EBOOT UTF-8 strings; coverage test on the original;
+  mark non-text as `data`; script JSON in `script/`. Edits that change a PAC inside an .lba need a data-PAC join
+  (check its header/entry alignment first, then an identity test like cmn.bin's).
 - **Open bugs:** none.
 - **Debug-tool limits:** a bare sNNNN warp keeps book 0, so dream scripts draw the real-world text window; each
   dream has its own window style (see dreamN_intro, items_bookN): add `book:N` to the setup when QA needs the real

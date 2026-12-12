@@ -21,7 +21,9 @@ No earlier fan translation found (web search 2026-12-13).
 ## PAC (verified: parses cmn.bin and data PACs; `tools/lba.py pac_split`)
 
 `u32 count`, then `count+1` u32 offsets relative to the PAC start (first offset = header end, 0x20 aligned in
-cmn.bin); entry i = `[off[i], off[i+1])`.
+cmn.bin); entry i = `[off[i], off[i+1])`. In cmn.bin every entry but the last is zero-padded to 0x20; the last offset
+is the end of the last entry's data, and the file is then zero-padded to 0x800 (verified: `lba.pac_join` rebuilds it
+byte-identically, `tests/test_identity.py`). Data-archive PACs are not repacked yet: check their alignment first.
 
 ## HED tables -> .lba (verified: last offset == archive size for all four)
 
