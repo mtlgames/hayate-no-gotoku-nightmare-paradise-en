@@ -116,6 +116,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `tools/outfix.py FIX.tsv` patches unmerged out files.
   - Per-batch review: `tools/review.py NAME bNNN..` (pairs + review_agent.py claude) -> work/review/NAME.md; fixes via
     `batches.py fix`, Minors to docs/polish.md; then story pass per chapter (qa_gate.py).
+  - All 77 batches translated and merged; `batches.py lint` 0 problems, no empty `en`. Every batch review done
+    (last r_b074b: 主 "the hero" -> "a master" in 0076.267/0077.283/0078.277); Critical/Important fixed
+    (work/tl/fix_*.tsv), Minors in docs/polish.md. Story pass: 27 chapters (dreams split ~100 KB, docs/synopsis.md);
+    `tools/review.py story CHAPTER` -> work/qa/story/reports/, then `qa_gate.py verdict REPORT
+    work/qa/story/verdicts/<chapter>.tsv --polish docs/polish.md`; a misparsed verdict gets a later line in
+    verdicts/zz_overrides.tsv. Queues q1-q6 (work/qa/story/qN.log) cover all 27 chapters.
+  - Phase 7 notes: eboot.132684 (歩の夢, 11-byte slot) is "Ayumu Dream": relocate the string to say "Ayumu's Dream";
+    eboot.132588 / 0076.220 keep a trailing 　 (present now; edit tools strip it, so write it with `batches.py fix`).
 - **Next (phase 6):**
   - Button bars: the build must pad each English label to its JP label width (VWF moves labels off their icons):
     implement in phase 7 insertion (fit.bar_labels gives the slots); `opt_value` budgets differ per row (45 px is the

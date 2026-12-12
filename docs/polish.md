@@ -166,3 +166,41 @@ Reviewer Minors, fixed in one pass at the end of phase 6 (`batches.py fix`); tic
 - [ ] 0415.006 - そんな♪マークつきでは - a meta joke about the ♪ in her text box; "singsong" keeps the sense but drops the gag (her lines show "~"). - "Um, saying that with a little musical tilde on the end isn't very convincing..." (review r_b069)
 - [ ] 0073.259 おぬしだろうが、執事だろうが → "master or the butler": this is right. It matches Maria's parallel line 0074.285 主だろうと、執事だろうと. (review r_b069)
 - [ ] 0081.005 → "What am I, MacGyver?": a good catch of 冒険野郎 (MacGyver's Japanese title). (review r_b069)
+- [ ] **d0043-3.002** - ＳＥ音量 (SE volume) - "SE" is a Japanese-English term that English players won't recognise. - `SFX Volume` (review r_b003)
+- [ ] **d0043-3.019** - 普通 (normal) - "Mid" reads oddly next to "Slow" and "Fast". - `Normal` (if it fits) (review r_b003)
+- [ ] **d0051-0.002** - 魔物のエサ（コンソメ味）(monster feed, consommé flavour) - The name drops the joke flavour; only the description (.033) keeps it. - `Monster Chow (Consommé)` if it fits in 180 px (review r_b003)
+- [ ] **d0051-0.037** - 返事のできない姿になってしまった戦士 (a warrior reduced to a state where he can't reply) - This alludes to Dragon Quest's "No response. It's just a corpse." The current line is accurate but the joke is faint. - `Sword of a warrior now in no state to reply. It snapped when drawn.` (review r_b003)
+- [ ] **d0051-0.072** - 魔王はお嬢様！？ (the Demon Lord is Milady?!) - "Demon Lord Milady?!" is awkward. - `Milady's the Demon Lord?!` (review r_b003)
+- [ ] **d0051-0.081** - 魔王はアノ人！？ (the Demon Lord is *that* person?!) - `The Demon Lord Is... Them?!` (review r_b003)
+- [ ] **d0051-0.117** - 『序盤から出てて意外な人物じゃないか？』 (isn't it someone unexpected who's been around since early on?) - The current line is stiff. - `Milady said, "Isn't it someone unexpected who's been around since the start?"` (review r_b003)
+- [ ] **d0052-0.038** - 古城の先代城主が残した日記 (diary left by the castle's previous lord) - 先代 means "previous", not "late". - `The diary of the castle's previous lord. Age has made parts unreadable.` (review r_b003)
+- [ ] **d0052-0.073** - お嬢の匂いと温もり (Missy's scent and warmth) - The keyword name drops "Missy". - `Missy's Scent & Warmth` if it fits (review r_b003)
+- [ ] **d0052-0.075** - 早くクラウスを……真犯人は…… (hurry, Klaus… the real culprit is…) - "It's..." loses the culprit beat. - `Hurry, Klaus... The Culprit...` (review r_b003)
+- [ ] **d0052-0.113** - 白い影を見た (saw a white figure) - "white shadow" is a calque. - `Wataru-kun said, "I saw a white figure."` (review r_b003)
+- [ ] **d0053-0.064 / .065 / .067** - "Hide It: Maria-san", "Hinagiku-san, Solo" - Both are terse to the point of being unclear. - `Hiding It from Maria-san` / `Hinagiku-san Trains Alone` (review r_b003)
+- [ ] **d0056-0.124** - 『壁が塞がれて動けないのではないか』 (what if the way is walled off and we can't move?) - The current line is stilted, and the trailing `"...` is odd. - `Isumi-san was scared: "What if we're walled in and can't get out...?"` (review r_b003)
+- [ ] **d0057-3.003 / .004** - サウンドを鑑賞します - "Listen to the sounds." is flat. - `Listen to the music and voices.` (review r_b003)
+- [ ] **d0058-10.030** - 怪盗義賊団、参上！ (the Phantom Thieves have arrived!) - The title drops 参上. - `Phantom Thieves Arrive!` if it fits (review r_b003)
+- [ ] **d0061-10.000** - キャラ変更 (change character) - "Change" alone is vague. - `Character` or `Switch Char.` → prefer `Character` (review r_b003)
+- [ ] **0077.310** - 名探偵だった事も、です。 ("That I was a great detective, too.") (review r_b074b)
+- [ ] **0077.207** - 僕たち取り巻く氷が……。……このままじゃ…… (review r_b074b)
+- [ ] **0077.154** - ……っていうか！部屋がすぐそこまで凍りついて！ (review r_b074b)
+- [ ] **0078.228** (Mikage) - そんなん、いやじゃ……。楽しい時間を過ごすのじゃ！！ (review r_b074b)
+- [ ] **0078.260** - そう……そうかな…… (review r_b074b)
+- [ ] **0086.011** - ……た、たぶん喜んでくれますよ！ (review r_b074b)
+- [ ] **0075.073** (Hinagiku) - 探しましょう！ (review r_b074b)
+- [ ] **0078.021** (Ayumu) - 呼んだかな？ (review r_b074b)
+- [ ] 0089.193 / 0089.195 - 白紙ね。/ 白紙ですね。 (in the round of "it's blank" lines, each girl says it in her own way) - Hinagiku and Isumi both say "It's blank.", so the round-robin gag loses a voice. Isumi's line also uses a contraction, which her style row rules out. - Hinagiku: "Blank, all right." / Isumi: "It is blank."
+- [ ] 0087.087 - ……ヒトゴトですね……思いきり。 (Hayate repeats Mikage's 思いきり "to the fullest" from 0087.086) - the comeback is still deadpan, but the echo of her word is lost. - "...You're treating this as someone else's problem... to the fullest."
+- [ ] 0089.146 - ……ナっ…… (Hayate, startled awake, sees Nagi) - "...Na-..." reads as if he's about to call her plain "Nagi", which Hayate never does; he calls her "Milady". - "...Wh-..."
+- [ ] 0088.016 - は、ハヤテが！？ (reacting to "He'd collapsed!") - "H-Hayate did?!" is stiff for Nagi's panic. - "H-Hayate collapsed?!"
+- [ ] 0088.005 / 0088.007 / 0088.009 - 夢物語 (Mikage's dream tale) - the glossary's banner term "Tale" is capitalised mid-dialogue ("one more Tale", "My own Tale", "a dazzling Tale of dreams"), which reads oddly in speech. Use lowercase "tale" in dialogue if the glossary check allows it, e.g. "Ye shall keep me company for one more tale!"
+- [ ] 0089.249 - あと３冊じゃな…… - "methinks" doesn't fit じゃな, which confirms a fact rather than giving an opinion. - "Three more books, then..."
+- [ ] 0153.025, 0153.059 - はい、お嬢様。 (Hayate simply agreeing to "Onward!") - the EN "Yes, Milady?" ends in a stray question mark, so Hayate sounds confused instead of agreeing. Every other copy of this line ends in "." or "!". - "Yes, Milady."
+- [ ] 0149.017 - 大人の事情が許さん (meta joke: rights and licensing would never allow it) - "grown-up reasons" is vague and the meta joke goes soft. - "Even if heaven allowed such a thing, the grown-ups' business reasons never would!"
+- [ ] 0153.009 - ハムスター幻人、全滅だ！ (Nagi's tokusatsu-style battle cry) - "Hamster-Man, total annihilation!" reads stiffly. - "Watch this! Hamster-Man, you're finished!"
+- [ ] 0157.017 - ハハ！この通り。 (a mock-humble bow, "Yes, sir!") - "Ha-ah!" reads like a laugh or a noise. - "Yes, ma'am! See? I'm quitting the Demon Lord's gang."
+- [ ] 0158.048 - 昔のサンデーにあった一発ギャグ (an old gag from the magazine Weekly Shonen Sunday) - "an old issue of Sunday" won't mean anything to English players. - "Um, it's a one-liner gag from an old issue of Shonen Sunday."
+- [ ] 0155.034 - フフフ……冗談ですよ (Maria teasing) - "Ufufu..." is the laugh the glossary lists for Mikage's creepy laugh. Using it for Maria blurs the two characters. - "Fufu... I'm only joking."
+- [ ] 0152.021 - ええい！これでもくらえ！ (Nagi exasperated) - "Hmph!" is Nagi's smug sound, not her exasperated one; 0153.014 uses "Gah!" for the same word. - "Gah! Then eat this!"
+- [ ] 0158.022/060/070 - 咲 (Nagi calling Sakuya by a short form) - "Saku" is a fair rendering. Check that the nickname is used the same way anywhere else Nagi says 咲. - no change if consistent.
