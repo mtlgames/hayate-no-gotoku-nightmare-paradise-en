@@ -15,7 +15,7 @@
    "speaker": "Hinagiku",
    "voice": 7309,
    "jp": "こ、これは……！？",
-   "en": ""
+   "en": "Wh-What is this...?!"
   },
   {
    "id": "0415.002",
@@ -23,7 +23,7 @@
    "speaker": "Ayumu",
    "voice": 7289,
    "jp": "ま、マリアさん……\nどうしちゃったのかなっ？",
-   "en": ""
+   "en": "M-Maria-san... what's\ngotten into her, I wonder?"
   },
   {
    "id": "0415.003",
@@ -31,7 +31,7 @@
    "speaker": "Hayate",
    "voice": 7294,
    "jp": "なにかに取り憑かれたように\n歌ってますね……。",
-   "en": ""
+   "en": "She's singing like she's\npossessed by something..."
   },
   {
    "id": "0415.004",
@@ -39,7 +39,7 @@
    "speaker": "Nagi",
    "voice": 7332,
    "jp": "しかも……案外楽しそうだな。",
-   "en": ""
+   "en": "And... she actually seems to be enjoying it."
   },
   {
    "id": "0415.005",
@@ -47,7 +47,7 @@
    "speaker": "Maria",
    "voice": 7327,
    "jp": "た、楽しくなんてありませんわ〜♪",
-   "en": ""
+   "en": "I-I'm not enjoying this one bit~"
   },
   {
    "id": "0415.006",
@@ -55,7 +55,7 @@
    "speaker": "Hayate",
    "voice": 7295,
    "jp": "マリアさん！？\n……あの、そんな♪マークつきでは\nあまり説得力がありませんけど……。",
-   "en": ""
+   "en": "Maria-san?! ...Um, saying it in a\nsingsong like that isn't very convincing..."
   },
   {
    "id": "0415.007",
@@ -63,7 +63,7 @@
    "speaker": "Maria",
    "voice": 7328,
    "jp": "わ、私の意志じゃありません〜♪\n体が勝手に歌ってしまうんです〜♪",
-   "en": ""
+   "en": "Th-This isn't my own doing~ My\nbody just keeps singing on its own~"
   },
   {
    "id": "0415.008",
@@ -71,7 +71,7 @@
    "speaker": "Ayumu",
    "voice": 7290,
    "jp": "す、すごい！\n言葉を巧みにメロディに乗せて\n替え歌として歌うなんて……！",
-   "en": ""
+   "en": "W-Wow! She's fitting the words so cleverly\nto the melody, like her own parody song...!"
   },
   {
    "id": "0415.009",
@@ -79,7 +79,7 @@
    "speaker": "Nagi",
    "voice": 7333,
    "jp": "いやいや…\nほめるとこじゃないだろ。",
-   "en": ""
+   "en": "No, no... That's not something to praise."
   },
   {
    "id": "0415.010",
@@ -87,7 +87,7 @@
    "speaker": "Isumi",
    "voice": 7315,
    "jp": "……これは遺跡に仕掛けられた\n罠のせいです。",
-   "en": ""
+   "en": "...This is the work of a\ntrap set in the ruins."
   },
   {
    "id": "0415.011",
@@ -103,7 +103,7 @@
    "speaker": "Isumi",
    "voice": 7316,
    "jp": "台座に触れたことで、\nよみがえってしまった\n古代の悪霊の怨念により……",
-   "en": ""
+   "en": "Touching the pedestal awakened\nthe grudge of an ancient evil\nspirit, and by its power..."
   },
   {
    "id": "0415.013",
@@ -111,7 +111,7 @@
    "speaker": "Isumi",
    "voice": 7317,
    "jp": "マイクを握った者は誰でも\n朝までエンドレスに\n歌いたくなってしまうのです。",
-   "en": ""
+   "en": "...whoever holds the microphone\nis seized by the urge to sing,\nendlessly, until morning."
   },
   {
    "id": "0415.014",
@@ -119,7 +119,7 @@
    "speaker": "Hayate",
    "voice": 7297,
    "jp": "そ、そんな……！\nマリアさん……！",
-   "en": ""
+   "en": "N-No way...! Maria-san...!"
   },
   {
    "id": "0415.015",
@@ -127,7 +127,7 @@
    "speaker": "Isumi",
    "voice": 7318,
    "jp": "それに……秘宝は\nこの部屋にはないようです。",
-   "en": ""
+   "en": "Also... the secret treasure does\nnot appear to be in this room."
   },
   {
    "id": "0415.016",
@@ -135,7 +135,7 @@
    "speaker": "Hinagiku",
    "voice": 7310,
    "jp": "選択を誤ったっていうこと？",
-   "en": ""
+   "en": "You mean we chose wrong?"
   },
   {
    "id": "0415.017",
@@ -143,7 +143,7 @@
    "speaker": "Nagi",
    "voice": 7334,
    "jp": "わ、私のせいなのか！？\n私がこの道を選んだから\nマリアが……。",
-   "en": ""
+   "en": "I-Is this my fault?! Because\nI chose this path, Maria..."
   },
   {
    "id": "0415.018",
@@ -151,7 +151,7 @@
    "speaker": "Maria",
    "voice": 7329,
    "jp": "ナギ〜♪\nどうか落ち込まないで〜♪",
-   "en": ""
+   "en": "Nagi~ Please don't feel so down~"
   },
   {
    "id": "0415.019",
@@ -159,7 +159,7 @@
    "speaker": "Nagi",
    "voice": 7335,
    "jp": "……マリア？",
-   "en": ""
+   "en": "...Maria?"
   },
   {
    "id": "0415.020",
@@ -167,7 +167,7 @@
    "speaker": "Maria",
    "voice": 7330,
    "jp": "誰も悪くなんてありませんわ〜♪\nさあ、勇気を出して\n未来へ一歩踏みだしましょう〜♪",
-   "en": ""
+   "en": "No one is to blame at all~ Now, take\nheart and step forward into the future~"
   },
   {
    "id": "0415.021",
@@ -175,7 +175,7 @@
    "speaker": "Hayate",
    "voice": 7298,
    "jp": "……な、なんか\nやっぱり楽しそうですね、\nマリアさん",
-   "en": ""
+   "en": "...S-Somehow you really do seem\nto be having fun, Maria-san."
   },
   {
    "id": "0415.022",
@@ -183,7 +183,7 @@
    "speaker": "Hayate",
    "voice": 7299,
    "jp": "そ、それで伊澄さん、\nこの罠からマリアさんを救うには\nいったいどうすれば……？",
-   "en": ""
+   "en": "S-So, Isumi-san, what on earth do we\ndo to save Maria-san from this trap...?"
   },
   {
    "id": "0415.023",
@@ -191,7 +191,7 @@
    "speaker": "Isumi",
    "voice": 7319,
    "jp": "……その方法は\nひとつしかありません。\nそれは……。",
-   "en": ""
+   "en": "...There is only one way. And that is..."
   },
   {
    "id": "0415.024",
@@ -199,7 +199,7 @@
    "speaker": "Hayate",
    "voice": 7300,
    "jp": "そ、それは……？",
-   "en": ""
+   "en": "A-And that is...?"
   },
   {
    "id": "0415.025",
@@ -207,7 +207,7 @@
    "speaker": "Isumi",
    "voice": 7320,
    "jp": "それは……悪霊が満足するまで\nとことん歌わせることです。",
-   "en": ""
+   "en": "That is... to let her sing as much as she\nlikes, until the evil spirit is satisfied."
   },
   {
    "id": "0415.026",
@@ -215,7 +215,7 @@
    "speaker": "Hayate",
    "voice": 7301,
    "jp": "そ、そんな……。",
-   "en": ""
+   "en": "N-No way..."
   },
   {
    "id": "0415.027",
@@ -223,7 +223,7 @@
    "speaker": "Nagi",
    "voice": 7336,
    "jp": "……まあ、良いんじゃないか？\nマリアもあんなに楽しそうに\n歌っていることだし。",
-   "en": ""
+   "en": "...Well, why not? Maria is\nsinging so happily, after all."
   },
   {
    "id": "0415.028",
@@ -231,7 +231,7 @@
    "speaker": "Hinagiku",
    "voice": 7311,
    "jp": "……たしかに\nこうしてると、心から楽しそうに\n歌っているようにも見えるわね。",
-   "en": ""
+   "en": "...True, looking at her now, she does\nseem to be singing from the heart."
   },
   {
    "id": "0415.029",
@@ -239,7 +239,7 @@
    "speaker": "Ayumu",
    "voice": 7291,
    "jp": "……なんだか、こっちまで\n楽しくなってきちゃったよ。",
-   "en": ""
+   "en": "...Somehow it's making me feel happy too."
   },
   {
    "id": "0415.030",
@@ -247,7 +247,7 @@
    "speaker": "Hayate",
    "voice": 7302,
    "jp": "み、皆さん……\nそんな無責任な……。",
-   "en": ""
+   "en": "E-Everyone... That's so irresponsible..."
   },
   {
    "id": "0415.031",
@@ -255,7 +255,7 @@
    "speaker": "Maria",
    "voice": 7331,
    "jp": "……じゃあみなさん\nご一緒に♪",
-   "en": ""
+   "en": "...Now then, everyone, all together~"
   },
   {
    "id": "0415.032",
@@ -263,7 +263,7 @@
    "speaker": "Hayate",
    "voice": 7303,
    "jp": "ま、マリアさんも楽しく！？",
-   "en": ""
+   "en": "M-Maria-san, now you're having fun too?!"
   },
   {
    "id": "0415.033",
@@ -271,7 +271,7 @@
    "speaker": "Isumi",
    "voice": 7321,
    "jp": "……ハヤテ様",
-   "en": ""
+   "en": "...Hayate-sama."
   },
   {
    "id": "0415.034",
@@ -279,7 +279,7 @@
    "speaker": "Isumi",
    "voice": 7322,
    "jp": "かなり強力な悪霊です。\n少し、ハヤテ様の力を\n貸してください……",
-   "en": ""
+   "en": "It is a very powerful evil spirit.\nPlease lend me a little of your\nstrength, Hayate-sama..."
   },
   {
    "id": "0415.035",
@@ -287,7 +287,7 @@
    "speaker": "Hayate",
    "voice": 7304,
    "jp": "……伊澄さん。\nわかりました！　僕の力でよければ\n使ってください！",
-   "en": ""
+   "en": "...Isumi-san. Understood! If my\nstrength is any use, please use it!"
   },
   {
    "id": "0415.036",
@@ -295,7 +295,7 @@
    "speaker": "Isumi",
    "voice": 7323,
    "jp": "ありがとうございますハヤテ様。\n……では！",
-   "en": ""
+   "en": "Thank you, Hayate-sama. ...Now!"
   },
   {
    "id": "0415.037",
@@ -303,7 +303,7 @@
    "speaker": "Nagi",
    "voice": 7337,
    "jp": "こ、こら、ハヤテ！\nな、なんで伊澄の手を\n握っているのだ！",
-   "en": ""
+   "en": "H-Hey, Hayate! Wh-Why are\nyou holding Isumi's hand?!"
   },
   {
    "id": "0415.038",
@@ -311,7 +311,7 @@
    "speaker": "Hayate",
    "voice": 7305,
    "jp": "いやいや、お嬢様！\n今のやりとりを\n聞いてなかったんですか？",
-   "en": ""
+   "en": "Come on, Milady! Weren't you\nlistening to what we just said?"
   },
   {
    "id": "0415.039",
@@ -319,7 +319,7 @@
    "speaker": "Ayumu",
    "voice": 7292,
    "jp": "そんなことを言いながら\n自分もハヤテ君の手を握っちゃうのは\nず…ずるくないかな？",
-   "en": ""
+   "en": "Saying that while you grab\nHayate-kun's hand yourself...\nisn't that k-kind of sneaky?"
   },
   {
    "id": "0415.040",
@@ -327,7 +327,7 @@
    "speaker": "Ayumu",
    "voice": 7293,
    "jp": "こうなったら私も！\n……えい！",
-   "en": ""
+   "en": "Then I'm doing it too! ...Hup!"
   },
   {
    "id": "0415.041",
@@ -335,7 +335,7 @@
    "speaker": "Hayate",
    "voice": 7306,
    "jp": "ちょ！　お嬢様！　西沢さん！\nな、なんで僕の手を握るんですか！",
-   "en": ""
+   "en": "Wha-! Milady! Nishizawa-san!\nWh-Why are you holding my hands?!"
   },
   {
    "id": "0415.042",
@@ -343,7 +343,7 @@
    "speaker": "Hinagiku",
    "voice": 7312,
    "jp": "ちょっと、みんな！\nなんでそんな事してるのよ！\n早くマリアさんを助けないと！",
-   "en": ""
+   "en": "Hey, everyone! Why are you doing that?!\nWe have to save Maria-san, quick!"
   },
   {
    "id": "0415.043",
@@ -351,7 +351,7 @@
    "speaker": "Nagi",
    "voice": 7338,
    "jp": "そんなこと言って…\nヒナギク！　お前も\nハヤテの手を握りたいんじゃないのか？",
-   "en": ""
+   "en": "Says you... Hinagiku! Don't you\nwant to hold Hayate's hand too?"
   },
   {
    "id": "0415.044",
@@ -359,7 +359,7 @@
    "speaker": "Hinagiku",
    "voice": 7313,
    "jp": "そ…！！\nそんなわけないじゃない！\nなんで私がハヤテ君の手なんか……",
-   "en": ""
+   "en": "Wh...!! Of course not! Why would I\nwant to hold Hayate-kun's hand..."
   },
   {
    "id": "0415.045",
@@ -367,7 +367,7 @@
    "speaker": "Isumi",
    "voice": 7324,
    "jp": "思ったよりも強い悪霊です……\nみなさんの意識もなんだかおかしく……。",
-   "en": ""
+   "en": "The spirit is stronger than I thought...\nEveryone's minds are going strange..."
   },
   {
    "id": "0415.046",
@@ -375,7 +375,7 @@
    "speaker": "Hinagiku",
    "voice": 7314,
    "jp": "わ！！　わかったわよ！\n握ればいいんでしょ！？",
-   "en": ""
+   "en": "F-Fine!! I get it! I just\nhave to hold it, right?!"
   },
   {
    "id": "0415.047",
@@ -383,7 +383,7 @@
    "speaker": "Isumi",
    "voice": 7325,
    "jp": "……私の意識も……\nは、ハヤテ様……。",
-   "en": ""
+   "en": "...My mind too... H-Hayate-sama..."
   },
   {
    "id": "0415.048",
@@ -391,7 +391,7 @@
    "speaker": "Hayate",
    "voice": 7307,
    "jp": "い、伊澄さん、気を確かに！\n……だ、だめだ、\n気が……遠くなって……。",
-   "en": ""
+   "en": "I-Isumi-san, hang in there! ...I-It's\nno good, I'm... blacking out..."
   },
   {
    "id": "0415.049",
@@ -431,7 +431,7 @@
    "speaker": "Isumi",
    "voice": 7326,
    "jp": "あの、ハヤテ様、\nすこし性急なのでは……？",
-   "en": ""
+   "en": "Um, Hayate-sama, is that\nnot a little hasty...?"
   },
   {
    "id": "0415.054",
@@ -439,7 +439,7 @@
    "speaker": "Hayate",
    "voice": 7308,
    "jp": "そ、そうだったんですか。\n失礼しました。",
-   "en": ""
+   "en": "I-Is that so? My apologies."
   }
  ]
 }

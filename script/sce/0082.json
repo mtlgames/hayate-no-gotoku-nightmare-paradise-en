@@ -7,7 +7,7 @@
    "speaker": "Maria",
    "voice": 1661,
    "jp": "どうですか、ハヤテ君、私のダンス。",
-   "en": ""
+   "en": "How is it, Hayate-kun? My dancing?"
   },
   {
    "id": "0082.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 1654,
    "jp": "は、はい、マリアさん、すごく\nお上手です、ていうか……。",
-   "en": ""
+   "en": "Y-Yes, Maria-san, you're\nvery good, I mean..."
   },
   {
    "id": "0082.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 1655,
    "jp": "普段はマリアさんのそういう所って\n見たことなかったので、\nちょっと意外でした。",
-   "en": ""
+   "en": "I'd never seen that side of you before,\nMaria-san, so it was a bit of a surprise."
   },
   {
    "id": "0082.003",
@@ -31,7 +31,7 @@
    "speaker": "Maria",
    "voice": 1662,
    "jp": "ふふ、私、三千院家のメイドですから。\nダンスだって、結構自信があるんですよ。",
-   "en": ""
+   "en": "Hehe, I am the Sanzenin family's\nmaid, after all. I'm quite\nconfident in my dancing, too."
   },
   {
    "id": "0082.004",
@@ -39,7 +39,7 @@
    "speaker": "Nagi",
    "voice": 1672,
    "jp": "似合ってるぞ、マリア。\nどこかのお姫様みたいじゃないか。",
-   "en": ""
+   "en": "It suits you, Maria. You look\nlike a princess from somewhere."
   },
   {
    "id": "0082.005",
@@ -47,7 +47,7 @@
    "speaker": "Maria",
    "voice": 1663,
    "jp": "でもナギ。\nいいんでしょうか？\n私がこんな……",
-   "en": ""
+   "en": "But Nagi, is this really\nall right? Me, like this..."
   },
   {
    "id": "0082.006",
@@ -55,7 +55,7 @@
    "speaker": "Nagi",
    "voice": 1673,
    "jp": "もちろんだ。\nマリアにはいつも世話になってるから、\nこういう時こそ恩返ししなくてはな",
-   "en": ""
+   "en": "Of course. You always take care\nof me, Maria, so this is exactly\nwhen I should repay you."
   },
   {
    "id": "0082.007",
@@ -63,7 +63,7 @@
    "speaker": "Nagi",
    "voice": 1674,
    "jp": "そうだろ、ハヤテ！",
-   "en": ""
+   "en": "Right, Hayate?!"
   },
   {
    "id": "0082.008",
@@ -71,7 +71,7 @@
    "speaker": "Hayate",
    "voice": 1656,
    "jp": "はい！　そうですね。",
-   "en": ""
+   "en": "Yes! That's right."
   },
   {
    "id": "0082.009",
@@ -79,7 +79,7 @@
    "speaker": "Maria",
    "voice": 1664,
    "jp": "まぁ……ありがとうございます。",
-   "en": ""
+   "en": "My... thank you very much."
   },
   {
    "id": "0082.010",
@@ -87,28 +87,28 @@
    "speaker": "Hayate",
    "voice": 677,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0082.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（だけど。不思議です……）\n",
-   "en": ""
+   "en": "(But. It's strange...)"
   },
   {
    "id": "0082.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（このお城、今まで\n来た事もなかったはずなのに……\n何だか前にも来た事があるような。）\n",
-   "en": ""
+   "en": "(I've never been to this castle before...\nand yet somehow I feel like I've been here.)"
   },
   {
    "id": "0082.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いえ、それだけではなく……\nマリアさんと一緒に……。）\n",
-   "en": ""
+   "en": "(No, not only that...\nTogether with Maria-san...)"
   },
   {
    "id": "0082.014",
@@ -116,7 +116,7 @@
    "speaker": "Maria",
    "voice": 1665,
    "jp": "あの……ハヤテ君。",
-   "en": ""
+   "en": "Um... Hayate-kun."
   },
   {
    "id": "0082.015",
@@ -124,7 +124,7 @@
    "speaker": "Maria",
    "voice": 1666,
    "jp": "……ドレスの裾、踏んでますよ？",
-   "en": ""
+   "en": "...You're stepping on the hem of my dress?"
   },
   {
    "id": "0082.016",
@@ -132,7 +132,7 @@
    "speaker": "Hayate",
    "voice": 1657,
    "jp": "あっ……！　ご、ごめんなさい、",
-   "en": ""
+   "en": "Ah...! I-I'm sorry,"
   },
   {
    "id": "0082.017",
@@ -140,7 +140,7 @@
    "speaker": "Maria",
    "voice": 1667,
    "jp": "まったくハヤテ君ったら。\nこうなったら……",
-   "en": ""
+   "en": "Honestly, Hayate-kun. In that case..."
   },
   {
    "id": "0082.018",
@@ -148,7 +148,7 @@
    "speaker": "Maria",
    "voice": 1668,
    "jp": "執事として、みっちりダンスの特訓を\nしていただきます！",
-   "en": ""
+   "en": "As a butler, you'll be getting\nsome intensive dance training!"
   },
   {
    "id": "0082.019",
@@ -156,7 +156,7 @@
    "speaker": "Hayate",
    "voice": 1658,
    "jp": "と、特訓！？",
-   "en": ""
+   "en": "I-Intensive training?!"
   },
   {
    "id": "0082.020",
@@ -164,7 +164,7 @@
    "speaker": "Maria",
    "voice": 1669,
    "jp": "昨日は色々あって、お城で\n楽しめませんでしたからね、\n今日はハヤテ君に思う存分付き合って……",
-   "en": ""
+   "en": "So much happened yesterday that I couldn't\nenjoy the castle, so today, Hayate-kun,\nyou'll keep me company as much as I like..."
   },
   {
    "id": "0082.021",
@@ -172,7 +172,7 @@
    "speaker": "Maria",
    "voice": 1051,
    "jp": "……あら？",
-   "en": ""
+   "en": "...Oh?"
   },
   {
    "id": "0082.022",
@@ -180,7 +180,7 @@
    "speaker": "Hayate",
    "voice": 1659,
    "jp": "え？　マリアさん、それって……？",
-   "en": ""
+   "en": "Huh? Maria-san, you mean...?"
   },
   {
    "id": "0082.023",
@@ -188,7 +188,7 @@
    "speaker": "Hayate",
    "voice": 1660,
    "jp": "い、いええ！！\nそ、それじゃマリアさん、\nよろしくお願いします！",
-   "en": ""
+   "en": "N-No, nothing!! W-Well then,\nMaria-san, I'm in your hands!"
   },
   {
    "id": "0082.024",
@@ -196,7 +196,7 @@
    "speaker": "Maria",
    "voice": 1670,
    "jp": "はい、もちろん……喜んで。",
-   "en": ""
+   "en": "Yes, of course... with pleasure."
   },
   {
    "id": "0082.025",
@@ -204,7 +204,7 @@
    "speaker": "Maria",
    "voice": 1671,
    "jp": "……ふふっ。",
-   "en": ""
+   "en": "...Hehe."
   }
  ]
 }

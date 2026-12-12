@@ -7,7 +7,7 @@
    "speaker": "Nagi",
    "voice": 1609,
    "jp": "いったい昨日の夜は何があったのだ\nハヤテ？",
-   "en": ""
+   "en": "What on earth happened\nlast night, Hayate?"
   },
   {
    "id": "0080.001",
@@ -15,7 +15,7 @@
    "speaker": "Nagi",
    "voice": 1610,
    "jp": "書庫で倒れていたときには\nおどろいたぞ……",
-   "en": ""
+   "en": "It gave me quite a shock, finding\nyou collapsed in the library..."
   },
   {
    "id": "0080.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 1571,
    "jp": "……すみません、お嬢様",
-   "en": ""
+   "en": "...I'm sorry, Milady."
   },
   {
    "id": "0080.003",
@@ -31,7 +31,7 @@
    "speaker": "Maria",
    "voice": 1592,
    "jp": "でも、そんなに疲れてたんですか？\nいくら地下が広いっていっても……\n書庫の床で寝ることもないでしょう？",
-   "en": ""
+   "en": "But were you really that tired? Even if\nthe basement is huge... there's no need\nto sleep on the library floor, is there?"
   },
   {
    "id": "0080.004",
@@ -39,7 +39,7 @@
    "speaker": "Hayate",
    "voice": 1572,
    "jp": "い、いえ、別に疲れてたって\nわけじゃなくて……\n今はすっごく元気ですし……",
-   "en": ""
+   "en": "N-No, it's not that I was tired... I'm\nfeeling great right now, actually..."
   },
   {
    "id": "0080.005",
@@ -47,7 +47,7 @@
    "speaker": "Hayate",
    "voice": 1573,
    "jp": "って言うか、僕もなんで書庫なんかで\n寝てたか、ぜんぜんわからないんです\nけど……",
-   "en": ""
+   "en": "I mean, I have no idea why I was sleeping\nin the library in the first place..."
   },
   {
    "id": "0080.006",
@@ -55,7 +55,7 @@
    "speaker": "Hayate",
    "voice": 1574,
    "jp": "うーん……あ、そうだ、お嬢様！",
-   "en": ""
+   "en": "Hmm... Oh, that's right, Milady!"
   },
   {
    "id": "0080.007",
@@ -63,7 +63,7 @@
    "speaker": "Nagi",
    "voice": 1852,
    "jp": "ん、どうしたのだ、ハヤテ？",
-   "en": ""
+   "en": "Hm? What is it, Hayate?"
   },
   {
    "id": "0080.008",
@@ -71,7 +71,7 @@
    "speaker": "Hayate",
    "voice": 1575,
    "jp": "確か、言っておいてほしいって\n言われたんですけど……",
-   "en": ""
+   "en": "I'm pretty sure I was asked to\npass something on to you..."
   },
   {
    "id": "0080.009",
@@ -79,7 +79,7 @@
    "speaker": "Hayate",
    "voice": 1576,
    "jp": "『ごめんなさい』って。\n他のみなさんにも……",
-   "en": ""
+   "en": "\"I'm sorry.\" To everyone else, too..."
   },
   {
    "id": "0080.010",
@@ -87,7 +87,7 @@
    "speaker": "Nagi",
    "voice": 1611,
    "jp": "ふむ、誰からだ？",
-   "en": ""
+   "en": "Hmm. From whom?"
   },
   {
    "id": "0080.011",
@@ -95,7 +95,7 @@
    "speaker": "Hayate",
    "voice": 1577,
    "jp": "え、それは……あれ……？",
-   "en": ""
+   "en": "Huh? That was... Wait...?"
   },
   {
    "id": "0080.012",
@@ -103,7 +103,7 @@
    "speaker": "Hayate",
    "voice": 1578,
    "jp": "誰、だったかな……",
-   "en": ""
+   "en": "Who was it, again...?"
   },
   {
    "id": "0080.013",
@@ -111,7 +111,7 @@
    "speaker": "Nagi",
    "voice": 1612,
    "jp": "変な奴だな……\nいったいどうしたのだ？",
-   "en": ""
+   "en": "You're acting strange...\nWhat on earth is the matter?"
   },
   {
    "id": "0080.014",
@@ -119,7 +119,7 @@
    "speaker": "Hayate",
    "voice": 1579,
    "jp": "いえ、言われたような気が\nしたんですけど……って……。",
-   "en": ""
+   "en": "No, I just have this feeling\nsomeone told me... Huh...?"
   },
   {
    "id": "0080.015",
@@ -127,7 +127,7 @@
    "speaker": "Hayate",
    "voice": 1580,
    "jp": "この本……",
-   "en": ""
+   "en": "This book..."
   },
   {
    "id": "0080.016",
@@ -135,7 +135,7 @@
    "speaker": "Nagi",
    "voice": 1613,
    "jp": "ああ、その本か。\nあの書庫にもあったんだな",
-   "en": ""
+   "en": "Ah, that book. So there was\na copy in that library too."
   },
   {
    "id": "0080.017",
@@ -143,7 +143,7 @@
    "speaker": "Hayate",
    "voice": 1581,
    "jp": "……この作者……！？",
-   "en": ""
+   "en": "...This author...?!"
   },
   {
    "id": "0080.018",
@@ -151,7 +151,7 @@
    "speaker": "Hayate",
    "voice": 1582,
    "jp": "そうです！　この本を書いた人に\n言われたんです……！",
-   "en": ""
+   "en": "That's it! The person who wrote\nthis book is the one who told me...!"
   },
   {
    "id": "0080.019",
@@ -159,7 +159,7 @@
    "speaker": "Nagi",
    "voice": 1614,
    "jp": "そんなはずないだろう？\nそれは私たちが生まれるずいぶん前に\n書かれた本なのだぞ？",
-   "en": ""
+   "en": "That can't be right. That book was written\nlong before we were born, you know."
   },
   {
    "id": "0080.020",
@@ -167,7 +167,7 @@
    "speaker": "Hayate",
    "voice": 1583,
    "jp": "そう……なんですか？",
-   "en": ""
+   "en": "It... was?"
   },
   {
    "id": "0080.021",
@@ -175,7 +175,7 @@
    "speaker": "Nagi",
    "voice": 1615,
    "jp": "ってハヤテ、まさか知らないのか、\nその作家？",
-   "en": ""
+   "en": "Wait, Hayate, don't tell me\nyou don't know that author?"
   },
   {
    "id": "0080.022",
@@ -183,7 +183,7 @@
    "speaker": "Hayate",
    "voice": 1584,
    "jp": "お嬢様は知ってるんですか？",
-   "en": ""
+   "en": "You know her, Milady?"
   },
   {
    "id": "0080.023",
@@ -191,7 +191,7 @@
    "speaker": "Nagi",
    "voice": 1616,
    "jp": "もちろんだ。\n有名な作家だからな。",
-   "en": ""
+   "en": "Of course. She's a famous author, after all."
   },
   {
    "id": "0080.024",
@@ -199,7 +199,7 @@
    "speaker": "Nagi",
    "voice": 1617,
    "jp": "なんでも子供のころから病弱で、\n家から出ることもできなかった\nそうなのだが……。",
-   "en": ""
+   "en": "They say she was sickly from childhood,\nand couldn't even leave her house..."
   },
   {
    "id": "0080.025",
@@ -207,7 +207,7 @@
    "speaker": "Nagi",
    "voice": 1618,
    "jp": "でも、それを克服して\n元気になって世界中を回り……。",
-   "en": ""
+   "en": "But she overcame it, got well,\nand traveled all over the world..."
   },
   {
    "id": "0080.026",
@@ -215,7 +215,7 @@
    "speaker": "Nagi",
    "voice": 1619,
    "jp": "いろんな人と友達になって、\nいろんな冒険をして……。",
-   "en": ""
+   "en": "Made friends with all sorts of\npeople, had all sorts of adventures..."
   },
   {
    "id": "0080.027",
@@ -223,7 +223,7 @@
    "speaker": "Nagi",
    "voice": 1620,
    "jp": "それを元にいろんな物語を書いて、\n世界的大作家になったんだそうだ。",
-   "en": ""
+   "en": "And wrote all sorts of stories from them,\nuntil she became a world-famous author."
   },
   {
    "id": "0080.028",
@@ -231,7 +231,7 @@
    "speaker": "Nagi",
    "voice": 1621,
    "jp": "とくにその本は\n初期の代表作だな。",
-   "en": ""
+   "en": "That book in particular is one\nof her best-known early works."
   },
   {
    "id": "0080.029",
@@ -239,7 +239,7 @@
    "speaker": "Maria",
    "voice": 1593,
    "jp": "夢の中に閉じこもった女の子が、\n素敵な王子様の助けでいろんな冒険をした後、\n夢の中から出てくるお話……でしたね。",
-   "en": ""
+   "en": "A girl shut in a dream has adventures with\nthe help of a wonderful prince, then comes\nback out of it... That's the story, isn't it?"
   },
   {
    "id": "0080.030",
@@ -247,7 +247,7 @@
    "speaker": "Nagi",
    "voice": 1622,
    "jp": "こういうのは一般常識だからな、\n私の執事ならば知っておいて\nほしいものだ……",
-   "en": ""
+   "en": "This sort of thing is common knowledge,\nyou know. I'd expect my butler to know it..."
   },
   {
    "id": "0080.031",
@@ -255,13 +255,13 @@
    "speaker": "Nagi",
    "voice": 6143,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0080.032",
    "form": "msg",
    "jp": "……？",
-   "en": ""
+   "en": "...?"
   },
   {
    "id": "0080.033",
@@ -269,7 +269,7 @@
    "speaker": "Nagi",
    "voice": 1623,
    "jp": "おかしいな、ずっと前から\n知っているはずなんだが……。",
-   "en": ""
+   "en": "That's odd. I'm sure I've\nknown it for ages..."
   },
   {
    "id": "0080.034",
@@ -277,7 +277,7 @@
    "speaker": "Nagi",
    "voice": 1624,
    "jp": "何でかな。ついこないだまで\n知らなかったような気もする……。",
-   "en": ""
+   "en": "Why is that? I also feel like I didn't\nknow it until just the other day..."
   },
   {
    "id": "0080.035",
@@ -285,7 +285,7 @@
    "speaker": "Nagi",
    "voice": 1625,
    "jp": "うーーーーーん……",
-   "en": ""
+   "en": "Hmmmmmm..."
   },
   {
    "id": "0080.036",
@@ -293,7 +293,7 @@
    "speaker": "Hayate",
    "voice": 1585,
    "jp": "あれ？　この本……。",
-   "en": ""
+   "en": "Huh? This book..."
   },
   {
    "id": "0080.037",
@@ -301,7 +301,7 @@
    "speaker": "Hayate",
    "voice": 1586,
    "jp": "手紙が抉んである……？",
-   "en": ""
+   "en": "There's a letter tucked inside...?"
   },
   {
    "id": "0080.038",
@@ -309,7 +309,7 @@
    "speaker": "Mikage?",
    "voice": 1596,
    "jp": "『綾崎ハヤテ様へ。』",
-   "en": ""
+   "en": "\"To Hayate Ayasaki-sama.\""
   },
   {
    "id": "0080.039",
@@ -317,7 +317,7 @@
    "speaker": "Hayate",
    "voice": 1587,
    "jp": "……僕宛て！？",
-   "en": ""
+   "en": "...It's for me?!"
   },
   {
    "id": "0080.040",
@@ -325,7 +325,7 @@
    "speaker": "Mikage?",
    "voice": 1597,
    "jp": "『息災であるか、おぬし？』",
-   "en": ""
+   "en": "\"Are ye keeping well, boy?\""
   },
   {
    "id": "0080.041",
@@ -333,7 +333,7 @@
    "speaker": "Mikage?",
    "voice": 1598,
    "jp": "『なんてね。』",
-   "en": ""
+   "en": "\"Just kidding.\""
   },
   {
    "id": "0080.042",
@@ -341,7 +341,7 @@
    "speaker": "Mikage?",
    "voice": 1599,
    "jp": "『色々、手を尽くして、\nキミたちを探したけど……。』",
-   "en": ""
+   "en": "\"I tried everything I could\nto find you all, but...\""
   },
   {
    "id": "0080.043",
@@ -349,7 +349,7 @@
    "speaker": "Mikage?",
    "voice": 1600,
    "jp": "『わかったのは、私の時代に、\nキミたちがいないことだけだったの。』",
-   "en": ""
+   "en": "\"All I found out was that\nnone of you exist in my time.\""
   },
   {
    "id": "0080.044",
@@ -357,7 +357,7 @@
    "speaker": "Mikage?",
    "voice": 1601,
    "jp": "『だから、この手紙が\nいつかキミたちの目に\n触れることを願います。』",
-   "en": ""
+   "en": "\"So I'm hoping that someday, this\nletter will find its way to you.\""
   },
   {
    "id": "0080.045",
@@ -365,7 +365,7 @@
    "speaker": "Mikage?",
    "voice": 1602,
    "jp": "『私は今、自分の現実に向き合って\nなんとかやっています。』",
-   "en": ""
+   "en": "\"These days I'm facing my own\nreality, and getting by somehow.\""
   },
   {
    "id": "0080.046",
@@ -373,7 +373,7 @@
    "speaker": "Mikage?",
    "voice": 1603,
    "jp": "『本も何冊か出したんだよ。\nすごいでしょ？』",
-   "en": ""
+   "en": "\"I've even put out a few books.\nPretty amazing, right?\""
   },
   {
    "id": "0080.047",
@@ -381,7 +381,7 @@
    "speaker": "Mikage?",
    "voice": 1604,
    "jp": "『将来は世界的大作家かな？\nなんてね。』",
-   "en": ""
+   "en": "\"Maybe I'll be a world-famous\nauthor someday? Just kidding.\""
   },
   {
    "id": "0080.048",
@@ -389,7 +389,7 @@
    "speaker": "Mikage?",
    "voice": 1605,
    "jp": "『ごめんなさいっていうのは、\nキミが伝えてくれただろうけど、\nもうひとつ、言い忘れてたから……、』",
-   "en": ""
+   "en": "\"I'm sure you passed on my 'I'm sorry,' but\nthere was one more thing I forgot to say...\""
   },
   {
    "id": "0080.049",
@@ -397,7 +397,7 @@
    "speaker": "Mikage?",
    "voice": 1606,
    "jp": "『ありがとう、楽しかったよ。\n少女より愛を込めて。』",
-   "en": ""
+   "en": "\"Thank you. It was fun.\nFrom a girl, with love.\""
   },
   {
    "id": "0080.050",
@@ -405,7 +405,7 @@
    "speaker": "Nagi",
    "voice": 1626,
    "jp": "ハヤテ、\nその手紙はなんだ？\nまさかラブレターじゃ……。",
-   "en": ""
+   "en": "Hayate, what's that letter?\nDon't tell me it's a love letter..."
   },
   {
    "id": "0080.051",
@@ -413,7 +413,7 @@
    "speaker": "Maria",
    "voice": 1594,
    "jp": "ん〜。ハヤテ君\nなにをそんなに慌ててるんですか〜？",
-   "en": ""
+   "en": "Hmm~? Hayate-kun, why\nare you so flustered~?"
   },
   {
    "id": "0080.052",
@@ -421,7 +421,7 @@
    "speaker": "Nagi",
    "voice": 1627,
    "jp": "…怪しいな。",
-   "en": ""
+   "en": "...Suspicious."
   },
   {
    "id": "0080.053",
@@ -429,7 +429,7 @@
    "speaker": "Hayate",
    "voice": 1588,
    "jp": "ちょ…！！　お二人とも何を…！！",
-   "en": ""
+   "en": "Wha-...!! What are you two...!!"
   },
   {
    "id": "0080.054",
@@ -437,7 +437,7 @@
    "speaker": "Sakuya",
    "voice": 1629,
    "jp": "ナギー、ハヤテー！",
-   "en": ""
+   "en": "Nagiii! Hayateee!"
   },
   {
    "id": "0080.055",
@@ -445,7 +445,7 @@
    "speaker": "Isumi",
    "voice": 1591,
    "jp": "遊びに来ました。",
-   "en": ""
+   "en": "We have come to visit."
   },
   {
    "id": "0080.056",
@@ -453,7 +453,7 @@
    "speaker": "Hinagiku",
    "voice": 1590,
    "jp": "こんにちは…って、あれ？\nずいぶん人がいっぱいね…？",
-   "en": ""
+   "en": "Hello... Huh? Quite a crowd here...?"
   },
   {
    "id": "0080.057",
@@ -461,7 +461,7 @@
    "speaker": "Ayumu",
    "voice": 1570,
    "jp": "なんかわからないけど…\n不思議と足がここに向いちゃったんだよね。",
-   "en": ""
+   "en": "I don't really know why... but my feet\njust kind of brought me here, I guess?"
   },
   {
    "id": "0080.058",
@@ -469,7 +469,7 @@
    "speaker": "Maria",
    "voice": 1595,
    "jp": "あらあら、お客様がこんなにいっぱい…\nハヤテ君、お出迎えをお願いしますわ",
-   "en": ""
+   "en": "My, my, so many guests... Hayate-kun,\nplease go and greet them."
   },
   {
    "id": "0080.059",
@@ -477,7 +477,7 @@
    "speaker": "Hayate",
    "voice": 1589,
    "jp": "は…はい！！",
-   "en": ""
+   "en": "Y-Yes, ma'am!!"
   },
   {
    "id": "0080.060",
@@ -485,7 +485,7 @@
    "speaker": "Nagi",
    "voice": 1628,
    "jp": "こらハヤテ！\nごまかすなーー！\n誰からの手紙だったのだーー！？",
-   "en": ""
+   "en": "Hey, Hayate! Don't you dodge the\nquestion! Who was that letter frooom?!"
   },
   {
    "id": "0080.061",
@@ -493,7 +493,7 @@
    "speaker": "Mikage?",
    "voice": 1607,
    "jp": "『Ｐ．Ｓ．……忘れないぞ……。』",
-   "en": ""
+   "en": "\"P.S. ...I shall not forget...\""
   },
   {
    "id": "0080.062",
@@ -501,7 +501,7 @@
    "speaker": "Mikage?",
    "voice": 1608,
    "jp": "『おぬしの想い、ずっと……。』",
-   "en": ""
+   "en": "\"The heart ye showed me... ever...\""
   }
  ]
 }

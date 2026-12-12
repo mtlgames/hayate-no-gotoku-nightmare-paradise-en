@@ -2,6 +2,9 @@
 that has no reviewer subagents. Writes the pairs file, runs the skill's review_agent.py read-only, saves the report.
 
     python -X utf8 tools/review.py NAME bNNN [bNNN ..] [--spec claude:claude-opus-5-5:high] [--report FILE]
+    python -X utf8 tools/review.py story work/qa/story/chapters/NN_x.txt [SPEC]   story pass of one chapter ->
+                                          work/qa/story/reports/NN_x.md (then qa_gate.py verdict)
+    python -X utf8 tools/review.py minors NAME ..   file a batch report's Minors in docs/polish.md
 
 -> work/review/NAME.txt (pairs), work/review/NAME.md (the reviewer's report). --report: the translator's report
 (unverified claims) to show the reviewer. Exit 1 when the reviewer returned nothing.
@@ -22,6 +25,26 @@ Read docs/reviewer-brief.md and follow it. Inputs:
 {report}
 Return only the report in the brief's format as your final message.
 """
+
+
+STORY = """You are the read-only story reviewer for this repo ({root}).
+Read docs/story-reviewer-brief.md and follow it. Inputs:
+- chapter file: {chapter} (read ALL of it, in parts with offset/limit of about 80 lines: a plugin cuts whole reads of
+  files over ~4 KB; stop at its last line `## END - N entries`)
+- docs/synopsis.md, docs/style-reference.md, glossary.md
+Return only the report in the brief's format as your final message.
+"""
+
+
+def story(chapter, spec):
+    """One story-pass review of a chapter file -> work/qa/story/reports/<chapter>.md (then qa_gate.py verdict)."""
+    path = (ROOT / chapter).resolve()
+    out = ROOT / "work/qa/story/reports"
+    out.mkdir(parents=True, exist_ok=True)
+    prompt = STORY.format(root=ROOT.as_posix(), chapter=path.relative_to(ROOT).as_posix())
+    return subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/review_agent.py"), spec,
+                           "--out", str(out / f"{path.stem}.md")], input=prompt, text=True, encoding="utf-8",
+                          cwd=ROOT).returncode
 
 
 def minors(name):
@@ -46,6 +69,8 @@ def main(argv):
     args = list(argv)
     if args[:1] == ["minors"]:
         return max(minors(n) for n in args[1:])
+    if args[:1] == ["story"]:
+        return story(args[1], args[2] if len(args) > 2 else "claude:claude-opus-5-5:high")
     spec = "claude:claude-opus-5-5:high"
     report = ""
     if "--spec" in args:

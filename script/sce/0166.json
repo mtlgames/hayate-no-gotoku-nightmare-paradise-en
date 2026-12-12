@@ -189,7 +189,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい。",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "0166.025",
@@ -418,7 +418,7 @@
    "speaker": "Maria",
    "voice": 3271,
    "jp": "ナギ……。",
-   "en": ""
+   "en": "Nagi..."
   },
   {
    "id": "0166.055",
@@ -493,7 +493,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん……。",
-   "en": ""
+   "en": "Maria-san..."
   },
   {
    "id": "0166.065",

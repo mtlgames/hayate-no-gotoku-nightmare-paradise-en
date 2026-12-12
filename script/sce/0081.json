@@ -7,7 +7,7 @@
    "speaker": "Nagi",
    "voice": 1642,
    "jp": "いくぞーー！\nハヤテ！",
-   "en": ""
+   "en": "Here I come! Hayate!"
   },
   {
    "id": "0081.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 1631,
    "jp": "お、お嬢様〜。\nや、やめてくださいよ〜。",
-   "en": ""
+   "en": "M-Milady~ P-Please stop~"
   },
   {
    "id": "0081.002",
@@ -23,7 +23,7 @@
    "speaker": "Nagi",
    "voice": 1643,
    "jp": "どうだ、海中からの水鉄砲は？\nエネルギーは無限大、地形効果も抜群だ。\n海中戦で、私に勝てると思うなよ！",
-   "en": ""
+   "en": "How's my underwater water gun? Infinite\nenergy, unbeatable terrain bonus. Don't\nthink you can beat me in a sea battle!"
   },
   {
    "id": "0081.003",
@@ -31,7 +31,7 @@
    "speaker": "Hayate",
    "voice": 1632,
    "jp": "勝てるも何も、\n僕は丸腰です…。",
-   "en": ""
+   "en": "Beat you? I'm unarmed..."
   },
   {
    "id": "0081.004",
@@ -39,7 +39,7 @@
    "speaker": "Nagi",
    "voice": 1644,
    "jp": "そこはお前、武装を工夫するのだ。\n貝殻で手投げ弾を作るなり、\n海草をヌンチャクにするなり……。",
-   "en": ""
+   "en": "That's where you get creative with your\nweapons. Make grenades out of\nseashells, or nunchucks out of seaweed..."
   },
   {
    "id": "0081.005",
@@ -47,7 +47,7 @@
    "speaker": "Hayate",
    "voice": 1633,
    "jp": "どこの冒険野郎ですか？",
-   "en": ""
+   "en": "What am I, MacGyver?"
   },
   {
    "id": "0081.006",
@@ -55,7 +55,7 @@
    "speaker": "Nagi",
    "voice": 1645,
    "jp": "ボーっと立ってると、\n狙い撃ちだぞ！　それ！\n……ん？",
-   "en": ""
+   "en": "Stand around like that and you're\na sitting duck! Take that! ...Hm?"
   },
   {
    "id": "0081.007",
@@ -63,7 +63,7 @@
    "speaker": "Hayate",
    "voice": 1634,
    "jp": "どうしました？",
-   "en": ""
+   "en": "What's wrong?"
   },
   {
    "id": "0081.008",
@@ -71,7 +71,7 @@
    "speaker": "Nagi",
    "voice": 1646,
    "jp": "うわっ、あ、足がつかん！",
-   "en": ""
+   "en": "Whoa, m-my feet can't touch the bottom!"
   },
   {
    "id": "0081.009",
@@ -79,7 +79,7 @@
    "speaker": "Hayate",
    "voice": 1635,
    "jp": "お嬢様、ただいま参ります！",
-   "en": ""
+   "en": "Milady, I'm coming right now!"
   },
   {
    "id": "0081.010",
@@ -87,7 +87,7 @@
    "speaker": "Nagi",
    "voice": 1647,
    "jp": "いや、待て、\nこんな時こそ……！",
-   "en": ""
+   "en": "No, wait! This is exactly the time to...!"
   },
   {
    "id": "0081.011",
@@ -95,7 +95,7 @@
    "speaker": "Hayate",
    "voice": 903,
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0081.012",
@@ -103,7 +103,7 @@
    "speaker": "Nagi",
    "voice": 1648,
    "jp": "へんしー……ガボガボガボ。",
-   "en": ""
+   "en": "Transfor— *glub glub glub*"
   },
   {
    "id": "0081.013",
@@ -111,7 +111,7 @@
    "speaker": "Hayate",
    "voice": 1636,
    "jp": "うわぁー、お嬢様ー！",
-   "en": ""
+   "en": "Waaah, Milady!"
   },
   {
    "id": "0081.014",
@@ -119,7 +119,7 @@
    "speaker": "Nagi",
    "voice": 1649,
    "jp": "………ふぅ。\n助かったぞ、ハヤテ。",
-   "en": ""
+   "en": "...Phew. You saved me, Hayate."
   },
   {
    "id": "0081.015",
@@ -127,7 +127,7 @@
    "speaker": "Hayate",
    "voice": 1637,
    "jp": "大丈夫ですか？　お嬢様。",
-   "en": ""
+   "en": "Are you all right, Milady?"
   },
   {
    "id": "0081.016",
@@ -135,7 +135,7 @@
    "speaker": "Nagi",
    "voice": 1650,
    "jp": "いやあ、今なら変身できる気がしたのだ。\nなにかこう、武装神姫的なものに。",
-   "en": ""
+   "en": "Well, I had a feeling I could\ntransform just then. Into something,\nyou know, Busou Shinki-ish."
   },
   {
    "id": "0081.017",
@@ -143,7 +143,7 @@
    "speaker": "Hayate",
    "voice": 1638,
    "jp": "……そんなまさか。\nとにかくおぶりますから、\nしっかりつかまっててください。",
-   "en": ""
+   "en": "...As if. Anyway, I'll carry you\non my back, so hold on tight."
   },
   {
    "id": "0081.018",
@@ -151,7 +151,7 @@
    "speaker": "Nagi",
    "voice": 1651,
    "jp": "ウム！\n流石、我が騎士ハヤテだ。",
-   "en": ""
+   "en": "Mm! As expected of my knight, Hayate."
   },
   {
    "id": "0081.019",
@@ -159,7 +159,7 @@
    "speaker": "Hayate",
    "voice": 1639,
    "jp": "あの……、\n僕は騎士じゃなくて執事ですけど。",
-   "en": ""
+   "en": "Um... I'm not a knight, I'm a butler."
   },
   {
    "id": "0081.020",
@@ -167,7 +167,7 @@
    "speaker": "Nagi",
    "voice": 1652,
    "jp": "あれ？\nそうだったか？\nいつジョブチェンジしたのだ？",
-   "en": ""
+   "en": "Huh? Is that so? When\ndid you change classes?"
   },
   {
    "id": "0081.021",
@@ -175,7 +175,7 @@
    "speaker": "Hayate",
    "voice": 1640,
    "jp": "もう！\nふざけないで下さいよ、お嬢様。",
-   "en": ""
+   "en": "Come on! Stop fooling around, Milady."
   },
   {
    "id": "0081.022",
@@ -183,7 +183,7 @@
    "speaker": "Nagi",
    "voice": 1653,
    "jp": "ははは……まあ、いいか。\nゆけ、我が執事騎士ハヤテよ。\n目的地はもうすぐそこだ。",
-   "en": ""
+   "en": "Hahaha... Oh well. Onward,\nmy Butler Knight Hayate! Our\ndestination is just ahead."
   },
   {
    "id": "0081.023",
@@ -191,7 +191,7 @@
    "speaker": "Hayate",
    "voice": 1641,
    "jp": "はいはい。",
-   "en": ""
+   "en": "Yes, yes."
   }
  ]
 }

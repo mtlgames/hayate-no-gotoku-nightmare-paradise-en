@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 636,
    "jp": "ここがあの子の夢の中？\nでも、とくに何も変わらないような……。",
-   "en": ""
+   "en": "So this is that girl's dream? But\nnothing really seems any different..."
   },
   {
    "id": "0073.001",
@@ -15,42 +15,42 @@
    "speaker": "Hayate",
    "voice": 891,
    "jp": "どうしたらいいんでしょうか\n僕は……？",
-   "en": ""
+   "en": "What should I do...?"
   },
   {
    "id": "0073.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも……思い出します……こんな時……）",
-   "en": ""
+   "en": "(But... at a time like this... I remember...)"
   },
   {
    "id": "0073.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢さまたちの、六つの夢物語……\n今までその中で、いろんな冒険を\n繰り広げましたけど）",
-   "en": ""
+   "en": "(The six Tales of Milady and the\nothers... I've been through all\nkinds of adventures in them...)"
   },
   {
    "id": "0073.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢さまやみなさんが\n夢の中で僕を助けてくれた。\nその中で一番、僕を助けてくれた人……）",
-   "en": ""
+   "en": "(Milady and everyone helped me in\ntheir dreams. And of them all, the\none who helped me the most...)"
   },
   {
    "id": "0073.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そして今、一番ここにいて欲しい人を……）",
-   "en": ""
+   "en": "(And the one I most want\nhere with me right now...)"
   },
   {
    "id": "0073.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（その人は……！）",
-   "en": ""
+   "en": "(That person is...!)"
   },
   {
    "id": "0073.007",
@@ -58,7 +58,7 @@
    "speaker": "Nagi",
    "voice": 2526,
    "jp": "……ハヤテ！？",
-   "en": ""
+   "en": "...Hayate?!"
   },
   {
    "id": "0073.008",
@@ -66,7 +66,7 @@
    "speaker": "Maria",
    "voice": 925,
    "jp": "ナギ、どうしました？",
-   "en": ""
+   "en": "Nagi, what's wrong?"
   },
   {
    "id": "0073.009",
@@ -74,7 +74,7 @@
    "speaker": "Nagi",
    "voice": 979,
    "jp": "今、ハヤテの声が聞こえたんだ！",
-   "en": ""
+   "en": "I just heard Hayate's voice!"
   },
   {
    "id": "0073.010",
@@ -82,7 +82,7 @@
    "speaker": "Maria",
    "voice": 926,
    "jp": "私には何も……",
-   "en": ""
+   "en": "I didn't hear anything..."
   },
   {
    "id": "0073.011",
@@ -90,14 +90,14 @@
    "speaker": "Nagi",
    "voice": 980,
    "jp": "いいや！\n今のは絶対、ハヤテだ。\n私にはわかる！！",
-   "en": ""
+   "en": "No! That was Hayate,\nI'm sure of it. I can tell!!"
   },
   {
    "id": "0073.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様……）",
-   "en": ""
+   "en": "(Milady...)"
   },
   {
    "id": "0073.013",
@@ -105,7 +105,7 @@
    "speaker": "Nagi",
    "voice": 981,
    "jp": "ハヤテ！　ハヤテか！？",
-   "en": ""
+   "en": "Hayate! Is that you, Hayate?!"
   },
   {
    "id": "0073.014",
@@ -113,7 +113,7 @@
    "speaker": "Maria",
    "voice": 927,
    "jp": "聞こえるんですか、ハヤテ君の声が？",
-   "en": ""
+   "en": "You can hear Hayate-kun's voice?"
   },
   {
    "id": "0073.015",
@@ -121,7 +121,7 @@
    "speaker": "Nagi",
    "voice": 982,
    "jp": "ウム。聞こえる！\nはっきり聞こえるぞ！\n本の中からだ！",
-   "en": ""
+   "en": "Mm. I can hear it! I can hear it clearly!\nIt's coming from inside the book!"
   },
   {
    "id": "0073.016",
@@ -129,7 +129,7 @@
    "speaker": "Maria",
    "voice": 928,
    "jp": "ナギ！\nハヤテ君がナギを呼んでいるなら、\nすぐ側に行ってあげないと！",
-   "en": ""
+   "en": "Nagi! If Hayate-kun is calling for you,\nyou have to go to his side right away!"
   },
   {
    "id": "0073.017",
@@ -137,7 +137,7 @@
    "speaker": "Nagi",
    "voice": 983,
    "jp": "ああ。\n今、行くぞ！\n待っていろ！　ハヤテ！",
-   "en": ""
+   "en": "Right. I'm coming now! Wait for me, Hayate!"
   },
   {
    "id": "0073.018",
@@ -145,7 +145,7 @@
    "speaker": "Hayate",
    "voice": 892,
    "jp": "……お嬢様。",
-   "en": ""
+   "en": "...Milady."
   },
   {
    "id": "0073.019",
@@ -153,7 +153,7 @@
    "speaker": "Mikage?",
    "voice": 929,
    "jp": "何をしてもだめじゃ。\nおぬしを助けてくれる人なぞおらん。\n一緒にいられるのはわちきだけじゃ……。",
-   "en": ""
+   "en": "'Tis no use, whatever ye do. No\none will come to save ye. I am the\nonly one who can be with ye..."
   },
   {
    "id": "0073.020",
@@ -161,7 +161,7 @@
    "speaker": "Hayate",
    "voice": 697,
    "jp": "お嬢様……！",
-   "en": ""
+   "en": "Milady...!"
   },
   {
    "id": "0073.021",
@@ -169,7 +169,7 @@
    "speaker": "Nagi",
    "voice": 984,
    "jp": "呼んだか！？　ハヤテ。",
-   "en": ""
+   "en": "Did you call, Hayate?!"
   },
   {
    "id": "0073.022",
@@ -177,7 +177,7 @@
    "speaker": "Hayate",
    "voice": 893,
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "0073.023",
@@ -185,7 +185,7 @@
    "speaker": "Mikage?",
    "voice": 930,
    "jp": "何……？",
-   "en": ""
+   "en": "What...?"
   },
   {
    "id": "0073.024",
@@ -193,7 +193,7 @@
    "speaker": "Nagi",
    "voice": 985,
    "jp": "待たせたな、ハヤテ！",
-   "en": ""
+   "en": "Sorry to keep you waiting, Hayate!"
   },
   {
    "id": "0073.025",
@@ -201,7 +201,7 @@
    "speaker": "(misc)",
    "voice": 924,
    "jp": "えっ！",
-   "en": ""
+   "en": "Wha-!"
   },
   {
    "id": "0073.026",
@@ -209,7 +209,7 @@
    "speaker": "Hayate",
    "voice": 895,
    "jp": "お、お嬢様、どうして……",
-   "en": ""
+   "en": "M-Milady, how did you..."
   },
   {
    "id": "0073.027",
@@ -217,7 +217,7 @@
    "speaker": "Mikage?",
    "voice": 932,
    "jp": "なんでじゃ！？\nここはわちきの夢、なんで貴様が\nこられるのじゃ！？",
-   "en": ""
+   "en": "How?! This is my dream! How\ncould ye of all people come here?!"
   },
   {
    "id": "0073.028",
@@ -225,7 +225,7 @@
    "speaker": "Nagi",
    "voice": 986,
    "jp": "フッ、\nハヤテが呼んだからに決まっている。",
-   "en": ""
+   "en": "Heh. Because Hayate called me, obviously."
   },
   {
    "id": "0073.029",
@@ -233,7 +233,7 @@
    "speaker": "Mikage?",
    "voice": 933,
    "jp": "そ……それだけかえ！？",
-   "en": ""
+   "en": "Th-That is all?!"
   },
   {
    "id": "0073.030",
@@ -241,7 +241,7 @@
    "speaker": "Nagi",
    "voice": 987,
    "jp": "ああ、\nそれが主と執事の絆というものだ。",
-   "en": ""
+   "en": "Yes. That's what you call the\nbond between master and butler."
   },
   {
    "id": "0073.031",
@@ -249,7 +249,7 @@
    "speaker": "Hayate",
    "voice": 896,
    "jp": "だ、そうですよ。",
-   "en": ""
+   "en": "So there you have it."
   },
   {
    "id": "0073.032",
@@ -257,7 +257,7 @@
    "speaker": "Mikage?",
    "voice": 934,
    "jp": "だ、誰が来たって一緒じゃ！\nハヤテは絶対に夢から出さん！\nハヤテはわちきのもんじゃ！",
-   "en": ""
+   "en": "I-It matters not who comes! I'll never let\nHayate out of this dream! Hayate is mine!"
   },
   {
    "id": "0073.033",
@@ -265,7 +265,7 @@
    "speaker": "Nagi",
    "voice": 988,
    "jp": "何を言う！\nハヤテは私の執事だ！",
-   "en": ""
+   "en": "What are you saying?! Hayate is my butler!"
   },
   {
    "id": "0073.034",
@@ -273,7 +273,7 @@
    "speaker": "Mikage?",
    "voice": 935,
    "jp": "フン、まあよい。どうせ、\nぬしもわちきの夢から出られんのじゃ、\nわちきの夢の脇役を務めるがよい！",
-   "en": ""
+   "en": "Hmph, very well. Ye cannot\nleave my dream either, so ye\ncan play a supporting role in it!"
   },
   {
    "id": "0073.035",
@@ -281,7 +281,7 @@
    "speaker": "Mikage?",
    "voice": 936,
    "jp": "それとも、ここに引きこもって、\n自分の夢の続きを見るかえ？",
-   "en": ""
+   "en": "Or will ye shut yourself away in here, and\ndream on where your own dream left off?"
   },
   {
    "id": "0073.036",
@@ -289,7 +289,7 @@
    "speaker": "Nagi",
    "voice": 989,
    "jp": "ふん、そんなのはご免だ！",
-   "en": ""
+   "en": "Hmph, no thank you!"
   },
   {
    "id": "0073.037",
@@ -297,7 +297,7 @@
    "speaker": "Nagi",
    "voice": 990,
    "jp": "私の日常は……\n私とハヤテの現実は、\nもっと面白いからな。",
-   "en": ""
+   "en": "My everyday life... the reality Hayate\nand I share is far more interesting."
   },
   {
    "id": "0073.038",
@@ -305,7 +305,7 @@
    "speaker": "Mikage?",
    "voice": 937,
    "jp": "うそじゃうそじゃうそじゃ！\n現実なぞ、面白くもなんともない！\nそんなはずがあるかえ！",
-   "en": ""
+   "en": "Lies, lies, lies! Reality is no fun\nat all! How could it possibly be?!"
   },
   {
    "id": "0073.039",
@@ -313,7 +313,7 @@
    "speaker": "Nagi",
    "voice": 991,
    "jp": "一つ、聞いてやろう。",
-   "en": ""
+   "en": "Let me ask you one thing."
   },
   {
    "id": "0073.040",
@@ -321,7 +321,7 @@
    "speaker": "Nagi",
    "voice": 992,
    "jp": "私は漫画を描くのが好きだが、\nお前はどうして\n物語を作っている？",
-   "en": ""
+   "en": "I like drawing manga, but\nwhy is it you make stories?"
   },
   {
    "id": "0073.041",
@@ -329,7 +329,7 @@
    "speaker": "Mikage?",
    "voice": 938,
    "jp": "わちきだって、物語が好きじゃ。\n当たり前じゃ！",
-   "en": ""
+   "en": "Because I love stories too,\nof course! What else?"
   },
   {
    "id": "0073.042",
@@ -337,7 +337,7 @@
    "speaker": "Nagi",
    "voice": 993,
    "jp": "……本当か？",
-   "en": ""
+   "en": "...Is that so?"
   },
   {
    "id": "0073.043",
@@ -345,7 +345,7 @@
    "speaker": "Mikage?",
    "voice": 939,
    "jp": "どういう意味じゃ？",
-   "en": ""
+   "en": "What do ye mean by that?"
   },
   {
    "id": "0073.044",
@@ -353,7 +353,7 @@
    "speaker": "Nagi",
    "voice": 994,
    "jp": "お前の物語は、\nいつも現実に戻りたがっていたぞ。",
-   "en": ""
+   "en": "Your stories were always wishing\nthey could return to reality."
   },
   {
    "id": "0073.045",
@@ -361,7 +361,7 @@
    "speaker": "Mikage?",
    "voice": 940,
    "jp": "……何！？",
-   "en": ""
+   "en": "...What?!"
   },
   {
    "id": "0073.046",
@@ -369,7 +369,7 @@
    "speaker": "Nagi",
    "voice": 995,
    "jp": "私の夢は、いつもハッピーエンドだった。\nダンジョンを抜け出て、新たな冒険に旅立つ。\nそんな話ばっかりだっただろ。",
-   "en": ""
+   "en": "My dream always ended happily. Escape\nthe dungeon, set off on a new adventure.\nIt was always that kind of story."
   },
   {
    "id": "0073.047",
@@ -377,7 +377,7 @@
    "speaker": "Hayate",
    "voice": 897,
    "jp": "僕もそう思います。\nあなたの物語を\nいくつも見てきましたけど……。",
-   "en": ""
+   "en": "I think so too. I've seen a\ngood many of your stories..."
   },
   {
    "id": "0073.048",
@@ -385,7 +385,7 @@
    "speaker": "Hayate",
    "voice": 898,
    "jp": "本の外に出て、いろんな事を見て、\n楽しんで……",
-   "en": ""
+   "en": "Getting out of the book, seeing\nall sorts of things, having fun..."
   },
   {
    "id": "0073.049",
@@ -393,7 +393,7 @@
    "speaker": "Hayate",
    "voice": 899,
    "jp": "それってあなたの望み、\nそのものだと思いますけど。",
-   "en": ""
+   "en": "I think that's exactly what\nyou wish for yourself."
   },
   {
    "id": "0073.050",
@@ -401,7 +401,7 @@
    "speaker": "Mikage?",
    "voice": 743,
    "jp": "……違う！",
-   "en": ""
+   "en": "...No!"
   },
   {
    "id": "0073.051",
@@ -409,7 +409,7 @@
    "speaker": "Mikage?",
    "voice": 744,
    "jp": "物語は物語じゃ、\nわちきのことなぞ、関係ありんせん！",
-   "en": ""
+   "en": "A story is a story! It has\nnaught to do with me!"
   },
   {
    "id": "0073.052",
@@ -417,7 +417,7 @@
    "speaker": "Hayate",
    "voice": 657,
    "jp": "じゃあ、どうしてお嬢様たちを\n夢の中に招いたんですか？",
-   "en": ""
+   "en": "Then why did you invite Milady\nand the others into the dreams?"
   },
   {
    "id": "0073.053",
@@ -425,7 +425,7 @@
    "speaker": "Mikage?",
    "voice": 745,
    "jp": "そ、それはぁ……。",
-   "en": ""
+   "en": "W-Well, that is..."
   },
   {
    "id": "0073.054",
@@ -433,7 +433,7 @@
    "speaker": "Nagi",
    "voice": 996,
    "jp": "決まっておろう。\n貴様が寂しがりやだったからだ。",
-   "en": ""
+   "en": "Isn't it obvious? Because you were lonely."
   },
   {
    "id": "0073.055",
@@ -441,7 +441,7 @@
    "speaker": "Mikage?",
    "voice": 746,
    "jp": "うそじゃ！\nわちきは寂しくなんぞありんせん！",
-   "en": ""
+   "en": "Lies! I am not lonely in the least!"
   },
   {
    "id": "0073.056",
@@ -449,7 +449,7 @@
    "speaker": "Mikage?",
    "voice": 747,
    "jp": "わちきは一人でいいんじゃ！\n夢の中だけでいいんじゃ！",
-   "en": ""
+   "en": "I am fine alone! The dream is all I need!"
   },
   {
    "id": "0073.057",
@@ -457,7 +457,7 @@
    "speaker": "Mikage?",
    "voice": 748,
    "jp": "だって……だって……\n出られないんじゃから……",
-   "en": ""
+   "en": "Because... because... I cannot get out..."
   },
   {
    "id": "0073.058",
@@ -465,7 +465,7 @@
    "speaker": "Mikage?",
    "voice": 749,
    "jp": "わちきは出られないんじゃーーーー！",
-   "en": ""
+   "en": "I cannot get ouuut!"
   },
   {
    "id": "0073.059",
@@ -473,7 +473,7 @@
    "speaker": "Mikage?",
    "voice": 942,
    "jp": "ぬしらは、ずーっとそこにいたらええ！",
-   "en": ""
+   "en": "Ye can all stay right there\nforever, for all I care!"
   },
   {
    "id": "0073.060",
@@ -481,7 +481,7 @@
    "speaker": "Hayate",
    "voice": 659,
    "jp": "あの子が……！",
-   "en": ""
+   "en": "She's...!"
   },
   {
    "id": "0073.061",
@@ -489,7 +489,7 @@
    "speaker": "Nagi",
    "voice": 878,
    "jp": "本になった！",
-   "en": ""
+   "en": "She turned into a book!"
   },
   {
    "id": "0073.062",
@@ -497,7 +497,7 @@
    "speaker": "Mikage?",
    "voice": 752,
    "jp": "絶交じゃーーーー！",
-   "en": ""
+   "en": "I'll never speak to ye agaaain!"
   },
   {
    "id": "0073.063",
@@ -505,7 +505,7 @@
    "speaker": "Hayate",
    "voice": 1249,
    "jp": "待ってくださーーーい！！！",
-   "en": ""
+   "en": "Please waaait!!!"
   },
   {
    "id": "0073.064",
@@ -513,7 +513,7 @@
    "speaker": "Hayate",
    "voice": 661,
    "jp": "本が飛んでいってしまいました。",
-   "en": ""
+   "en": "The book went flying off."
   },
   {
    "id": "0073.065",
@@ -521,7 +521,7 @@
    "speaker": "Hayate",
    "voice": 900,
    "jp": "どうしましょう、お嬢様……？",
-   "en": ""
+   "en": "What do we do, Milady...?"
   },
   {
    "id": "0073.066",
@@ -529,7 +529,7 @@
    "speaker": "Nagi",
    "voice": 997,
    "jp": "決まっている。あいつを探すぞ。",
-   "en": ""
+   "en": "Obviously, we go find her."
   },
   {
    "id": "0073.067",
@@ -537,7 +537,7 @@
    "speaker": "Hayate",
    "voice": 901,
    "jp": "そうですけど、でも……。",
-   "en": ""
+   "en": "That's true, but..."
   },
   {
    "id": "0073.068",
@@ -545,7 +545,7 @@
    "speaker": "Mikage?",
    "voice": 943,
    "jp": "…………ん……",
-   "en": ""
+   "en": "......Mm..."
   },
   {
    "id": "0073.069",
@@ -553,7 +553,7 @@
    "speaker": "Mikage?",
    "voice": 944,
    "jp": "……好かん……",
-   "en": ""
+   "en": "...I hate ye..."
   },
   {
    "id": "0073.070",
@@ -561,7 +561,7 @@
    "speaker": "Mikage?",
    "voice": 944,
    "jp": "……好かん……",
-   "en": ""
+   "en": "...I hate ye..."
   },
   {
    "id": "0073.071",
@@ -569,7 +569,7 @@
    "speaker": "Hayate",
    "voice": 902,
    "jp": "だめです、\n書庫のあちこちから声が聞こえて……\nどこにいるかぜんぜん分かりません！",
-   "en": ""
+   "en": "It's no good. Her voice is coming\nfrom all over the library... I\ncan't tell where she is at all!"
   },
   {
    "id": "0073.072",
@@ -577,7 +577,7 @@
    "speaker": "Nagi",
    "voice": 998,
    "jp": "……大丈夫だ。",
-   "en": ""
+   "en": "...It's all right."
   },
   {
    "id": "0073.073",
@@ -585,7 +585,7 @@
    "speaker": "Hayate",
    "voice": 903,
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0073.074",
@@ -593,7 +593,7 @@
    "speaker": "Nagi",
    "voice": 999,
    "jp": "ハヤテならきっと\nアイツを見つけられる！！",
-   "en": ""
+   "en": "I know you can find her, Hayate!!"
   },
   {
    "id": "0073.075",
@@ -601,7 +601,7 @@
    "speaker": "Hayate",
    "voice": 904,
    "jp": "お嬢様……",
-   "en": ""
+   "en": "Milady..."
   },
   {
    "id": "0073.076",
@@ -609,7 +609,7 @@
    "speaker": "Nagi",
    "voice": 1000,
    "jp": "だって、泣いている女の子を\nお前がほっとくわけないだろ？",
-   "en": ""
+   "en": "After all, there's no way you'd\nleave a crying girl alone, right?"
   },
   {
    "id": "0073.077",
@@ -617,7 +617,7 @@
    "speaker": "Hayate",
    "voice": 905,
    "jp": "もちろんです！　お嬢様！！",
-   "en": ""
+   "en": "Of course not! Milady!!"
   },
   {
    "id": "0073.078",
@@ -625,7 +625,7 @@
    "speaker": "Nagi",
    "voice": 1001,
    "jp": "だから……\nたのむぞ、ハヤテ！",
-   "en": ""
+   "en": "So... I'm counting on you, Hayate!"
   },
   {
    "id": "0073.079",
@@ -633,7 +633,7 @@
    "speaker": "Mikage?",
    "voice": 753,
    "jp": "『どうして……？』",
-   "en": ""
+   "en": "\"Why...?\""
   },
   {
    "id": "0073.080",
@@ -641,7 +641,7 @@
    "speaker": "Mikage?",
    "voice": 754,
    "jp": "『どうしてお外に出ちゃ、\nいけないの……？』",
-   "en": ""
+   "en": "\"Why aren't I allowed to go outside...?\""
   },
   {
    "id": "0073.081",
@@ -649,7 +649,7 @@
    "speaker": "Mikage?",
    "voice": 755,
    "jp": "『みんな、私の体が弱いからって……\nかわいそうだって……！』",
-   "en": ""
+   "en": "\"Everyone says it's because I'm sickly...\nthat they feel sorry for me...!\""
   },
   {
    "id": "0073.082",
@@ -657,7 +657,7 @@
    "speaker": "Mikage?",
    "voice": 756,
    "jp": "『私、何ともないよ？』",
-   "en": ""
+   "en": "\"But I'm fine, see?\""
   },
   {
    "id": "0073.083",
@@ -665,7 +665,7 @@
    "speaker": "Mikage?",
    "voice": 757,
    "jp": "『お父様やお母様は\nわかってくれないけど……』",
-   "en": ""
+   "en": "\"Father and Mother\ndon't understand, but...\""
   },
   {
    "id": "0073.084",
@@ -673,7 +673,7 @@
    "speaker": "Mikage?",
    "voice": 758,
    "jp": "『私、元気になれるんだから……！』",
-   "en": ""
+   "en": "\"I can get better, I know I can...!\""
   },
   {
    "id": "0073.085",
@@ -681,7 +681,7 @@
    "speaker": "Mikage?",
    "voice": 759,
    "jp": "『なのに……』",
-   "en": ""
+   "en": "\"And still...\""
   },
   {
    "id": "0073.086",
@@ -689,7 +689,7 @@
    "speaker": "Mikage?",
    "voice": 760,
    "jp": "『どうして……！』",
-   "en": ""
+   "en": "\"Why...!\""
   },
   {
    "id": "0073.087",
@@ -697,7 +697,7 @@
    "speaker": "Mikage?",
    "voice": 761,
    "jp": "『ここっていろんなご本があるんだよ？』",
-   "en": ""
+   "en": "\"There are all kinds of\nbooks here, you know?\""
   },
   {
    "id": "0073.088",
@@ -705,7 +705,7 @@
    "speaker": "Mikage?",
    "voice": 762,
    "jp": "『体が弱いからって、\nお外には出してもらえないけど……\nでも、平気だよ？』",
-   "en": ""
+   "en": "\"They won't let me go outside because\nI'm sickly... but I don't mind, see?\""
   },
   {
    "id": "0073.089",
@@ -713,7 +713,7 @@
    "speaker": "Mikage?",
    "voice": 763,
    "jp": "『だって、本にはお外の\nいろんな事が描いてあって、\n何でも勉強する事ができて……』",
-   "en": ""
+   "en": "\"Because books tell me all about\nthe world outside, and I can\nlearn anything from them...\""
   },
   {
    "id": "0073.090",
@@ -721,7 +721,7 @@
    "speaker": "Mikage?",
    "voice": 764,
    "jp": "『寂しくないもの。』",
-   "en": ""
+   "en": "\"So I'm not lonely.\""
   },
   {
    "id": "0073.091",
@@ -729,7 +729,7 @@
    "speaker": "Mikage?",
    "voice": 765,
    "jp": "『………………』",
-   "en": ""
+   "en": "\"...\""
   },
   {
    "id": "0073.092",
@@ -737,7 +737,7 @@
    "speaker": "Mikage?",
    "voice": 766,
    "jp": "『本当に……寂しくないから……』",
-   "en": ""
+   "en": "\"I'm really... not lonely...\""
   },
   {
    "id": "0073.093",
@@ -745,7 +745,7 @@
    "speaker": "Mikage?",
    "voice": 767,
    "jp": "『本当に……』",
-   "en": ""
+   "en": "\"Really...\""
   },
   {
    "id": "0073.094",
@@ -753,7 +753,7 @@
    "speaker": "Hayate",
    "voice": 906,
    "jp": "……本があった！",
-   "en": ""
+   "en": "...There's the book!"
   },
   {
    "id": "0073.095",
@@ -761,7 +761,7 @@
    "speaker": "Mikage?",
    "voice": 768,
    "jp": "『誰……？』",
-   "en": ""
+   "en": "\"Who's there...?\""
   },
   {
    "id": "0073.096",
@@ -769,7 +769,7 @@
    "speaker": "Mikage?",
    "voice": 769,
    "jp": "『何だ、じいやか……。』",
-   "en": ""
+   "en": "\"Oh... it's just the old butler...\""
   },
   {
    "id": "0073.097",
@@ -777,7 +777,7 @@
    "speaker": "Hayate",
    "voice": 664,
    "jp": "え……！？",
-   "en": ""
+   "en": "Huh...?!"
   },
   {
    "id": "0073.098",
@@ -785,7 +785,7 @@
    "speaker": "Hayate",
    "voice": 907,
    "jp": "あなたは……ミカゲさん？\nでも、言葉遣いが……？",
-   "en": ""
+   "en": "Are you... Mikage-san?\nBut the way you talk...?"
   },
   {
    "id": "0073.099",
@@ -793,7 +793,7 @@
    "speaker": "Mikage?",
    "voice": 770,
    "jp": "『これは私の作った、物語……』",
-   "en": ""
+   "en": "\"This is a story I made...\""
   },
   {
    "id": "0073.100",
@@ -801,7 +801,7 @@
    "speaker": "Mikage?",
    "voice": 771,
    "jp": "『新しい、物語……』",
-   "en": ""
+   "en": "\"A new story...\""
   },
   {
    "id": "0073.101",
@@ -809,7 +809,7 @@
    "speaker": "Mikage?",
    "voice": 945,
    "jp": "『物語の中なら……\n私は外に出られる……』",
-   "en": ""
+   "en": "\"Inside a story... I can go outside...\""
   },
   {
    "id": "0073.102",
@@ -817,7 +817,7 @@
    "speaker": "Mikage?",
    "voice": 773,
    "jp": "『ううん、外より楽しい世界で、\nいろいろな事ができる……』",
-   "en": ""
+   "en": "\"No, I can do all sorts of things, in a\nworld that's more fun than outside...\""
   },
   {
    "id": "0073.103",
@@ -825,7 +825,7 @@
    "speaker": "Mikage?",
    "voice": 774,
    "jp": "『だから、私は物語を作るの……』",
-   "en": ""
+   "en": "\"That's why I make stories...\""
   },
   {
    "id": "0073.104",
@@ -833,7 +833,7 @@
    "speaker": "Mikage?",
    "voice": 946,
    "jp": "『この世界にいた……証に……\n私の世界を……作るの……』",
-   "en": ""
+   "en": "\"To prove... I was here in this world...\nI'm making... my own world...\""
   },
   {
    "id": "0073.105",
@@ -841,7 +841,7 @@
    "speaker": "Mikage?",
    "voice": 776,
    "jp": "『……作る……の……』",
-   "en": ""
+   "en": "\"...I'm... making it...\""
   },
   {
    "id": "0073.106",
@@ -849,7 +849,7 @@
    "speaker": "Hayate",
    "voice": 666,
    "jp": "ど、どうしたんですか！\nしっかり……！？",
-   "en": ""
+   "en": "Wh-What's wrong?! Hang on...!"
   },
   {
    "id": "0073.107",
@@ -857,7 +857,7 @@
    "speaker": "Nagi",
    "voice": 1002,
    "jp": "それは幻だ、ハヤテ！",
-   "en": ""
+   "en": "That's an illusion, Hayate!"
   },
   {
    "id": "0073.108",
@@ -865,7 +865,7 @@
    "speaker": "Hayate",
    "voice": 908,
    "jp": "幻……？",
-   "en": ""
+   "en": "An illusion...?"
   },
   {
    "id": "0073.109",
@@ -873,7 +873,7 @@
    "speaker": "Mikage?",
    "voice": 947,
    "jp": "それが、わちき……",
-   "en": ""
+   "en": "That is me..."
   },
   {
    "id": "0073.110",
@@ -881,7 +881,7 @@
    "speaker": "Hayate",
    "voice": 667,
    "jp": "……！？",
-   "en": ""
+   "en": "...?!"
   },
   {
    "id": "0073.111",
@@ -889,7 +889,7 @@
    "speaker": "Mikage?",
    "voice": 948,
    "jp": "六つのころから体が弱くての、\nずっと家の中に閉じ込められておった……\nじゃから……",
-   "en": ""
+   "en": "I was sickly from the age of six, ye\nsee, and kept shut up inside the\nhouse all that time... And so..."
   },
   {
    "id": "0073.112",
@@ -897,7 +897,7 @@
    "speaker": "Mikage?",
    "voice": 949,
    "jp": "わちきは屋敷の中で\nたくさんの物語を読んで……\n夢を見るしかなかったんじゃ……",
-   "en": ""
+   "en": "I read many, many stories inside that\nmansion... Dreaming was all I could do..."
   },
   {
    "id": "0073.113",
@@ -905,7 +905,7 @@
    "speaker": "Mikage?",
    "voice": 781,
    "jp": "そんで、わちきは自分の物語を書き始めた……。",
-   "en": ""
+   "en": "And so I began to write stories of my own..."
   },
   {
    "id": "0073.114",
@@ -913,7 +913,7 @@
    "speaker": "Mikage?",
    "voice": 782,
    "jp": "いくつも、いくつも書いて……\n楽しかったの……",
-   "en": ""
+   "en": "I wrote one after another,\nso many... 'Twas such fun..."
   },
   {
    "id": "0073.115",
@@ -921,7 +921,7 @@
    "speaker": "Mikage?",
    "voice": 783,
    "jp": "物語の中なら、わちきは何でもできる……\n何でも作れるんじゃ……",
-   "en": ""
+   "en": "Within a story, I could do anything...\nI could make anything at all..."
   },
   {
    "id": "0073.116",
@@ -929,7 +929,7 @@
    "speaker": "Hayate",
    "voice": 668,
    "jp": "だから……物語の中に\n入ってしまったんですか？",
-   "en": ""
+   "en": "So... you went inside a story?"
   },
   {
    "id": "0073.117",
@@ -937,7 +937,7 @@
    "speaker": "Mikage?",
    "voice": 784,
    "jp": "そうじゃ……わちきは物語の中に入って、\nえらく楽しゅうて、じゃから……\n入ったまま、外のことを忘れてしもうた。",
-   "en": ""
+   "en": "Aye... I went inside a story, and 'twas\nsuch great fun that... I stayed inside,\nand forgot all about the world outside."
   },
   {
    "id": "0073.118",
@@ -945,7 +945,7 @@
    "speaker": "Mikage?",
    "voice": 785,
    "jp": "そんで、わちきはずっと、遊び続けた……。",
-   "en": ""
+   "en": "And so I played on and on..."
   },
   {
    "id": "0073.119",
@@ -953,7 +953,7 @@
    "speaker": "Mikage?",
    "voice": 786,
    "jp": "ずっと、ずっとこの本の中で……。",
-   "en": ""
+   "en": "On and on, inside this book..."
   },
   {
    "id": "0073.120",
@@ -961,7 +961,7 @@
    "speaker": "Mikage?",
    "voice": 787,
    "jp": "そして、ハヤテよ……。",
-   "en": ""
+   "en": "And now, Hayate..."
   },
   {
    "id": "0073.121",
@@ -969,7 +969,7 @@
    "speaker": "Mikage?",
    "voice": 950,
    "jp": "ぬしは、わちきが認めたんじゃ、\nわちきの物語の主として。",
-   "en": ""
+   "en": "I have chosen ye, boy, to\nbe the lead of my story."
   },
   {
    "id": "0073.122",
@@ -977,7 +977,7 @@
    "speaker": "Mikage?",
    "voice": 789,
    "jp": "じゃから、一緒におってくりゃれ。\nずっと一緒に……。",
-   "en": ""
+   "en": "So stay with me, I beg\nye. Forever, together..."
   },
   {
    "id": "0073.123",
@@ -985,7 +985,7 @@
    "speaker": "Mikage?",
    "voice": 790,
    "jp": "一緒に物語を作って、\n一緒にそん中で遊んで……。",
-   "en": ""
+   "en": "We shall make stories together,\nand play in them together..."
   },
   {
    "id": "0073.124",
@@ -993,7 +993,7 @@
    "speaker": "Mikage?",
    "voice": 951,
    "jp": "ずっと、ハヤテは\nわちきと一緒なのじゃ。",
-   "en": ""
+   "en": "Hayate shall be with me forever and ever."
   },
   {
    "id": "0073.125",
@@ -1001,7 +1001,7 @@
    "speaker": "Nagi",
    "voice": 1003,
    "jp": "しかし、ハヤテは私の執事だ。\nそんな真似は、主である私が許さない！",
-   "en": ""
+   "en": "But Hayate is my butler. As his\nmaster, I won't allow any such thing!"
   },
   {
    "id": "0073.126",
@@ -1009,7 +1009,7 @@
    "speaker": "Hayate",
    "voice": 909,
    "jp": "お、お嬢様！？",
-   "en": ""
+   "en": "M-Milady?!"
   },
   {
    "id": "0073.127",
@@ -1017,7 +1017,7 @@
    "speaker": "Nagi",
    "voice": 1004,
    "jp": "第一、お前にだっているだろう。\nお前を心配してくれるヤツが。",
-   "en": ""
+   "en": "Besides, you must have someone too.\nSomeone who worries about you."
   },
   {
    "id": "0073.128",
@@ -1025,7 +1025,7 @@
    "speaker": "Mikage?",
    "voice": 792,
    "jp": "おらん！",
-   "en": ""
+   "en": "There is no one!"
   },
   {
    "id": "0073.129",
@@ -1033,7 +1033,7 @@
    "speaker": "Mikage?",
    "voice": 793,
    "jp": "わちきには……そんなん……おらんのじゃ。",
-   "en": ""
+   "en": "I have... no one like that."
   },
   {
    "id": "0073.130",
@@ -1041,7 +1041,7 @@
    "speaker": "Mikage?",
    "voice": 794,
    "jp": "そんなん……おらん……。",
-   "en": ""
+   "en": "No one... at all..."
   },
   {
    "id": "0073.131",
@@ -1049,7 +1049,7 @@
    "speaker": "Mikage?",
    "voice": 795,
    "jp": "わちきは、一人じゃ……\nわちきのこと、想うてくれる者なんぞ……！",
-   "en": ""
+   "en": "I am alone... There is no\none who thinks of me...!"
   },
   {
    "id": "0073.132",
@@ -1057,7 +1057,7 @@
    "speaker": "Hayate",
    "voice": 639,
    "jp": "そんなことありません！",
-   "en": ""
+   "en": "That's not true!"
   },
   {
    "id": "0073.133",
@@ -1065,7 +1065,7 @@
    "speaker": "Mikage?",
    "voice": 796,
    "jp": "おらんのじゃ！",
-   "en": ""
+   "en": "No one at all!"
   },
   {
    "id": "0073.134",
@@ -1073,7 +1073,7 @@
    "speaker": "Hayate",
    "voice": 671,
    "jp": "あ、あれ！？",
-   "en": ""
+   "en": "Wh-What?!"
   },
   {
    "id": "0073.135",
@@ -1081,7 +1081,7 @@
    "speaker": "Hayate",
    "voice": 910,
    "jp": "足が動きません……っていうか！",
-   "en": ""
+   "en": "My feet won't move... I mean, wait!"
   },
   {
    "id": "0073.136",
@@ -1089,7 +1089,7 @@
    "speaker": "Nagi",
    "voice": 1005,
    "jp": "……ハヤテ！　足元が凍ったぞ！",
-   "en": ""
+   "en": "...Hayate! The floor's\nfrozen around your feet!"
   },
   {
    "id": "0073.137",
@@ -1097,7 +1097,7 @@
    "speaker": "Mikage?",
    "voice": 797,
    "jp": "誰も……誰も……",
-   "en": ""
+   "en": "No one... No one..."
   },
   {
    "id": "0073.138",
@@ -1105,7 +1105,7 @@
    "speaker": "Hayate",
    "voice": 673,
    "jp": "ま、待ってください、ちょっとぉ！？",
-   "en": ""
+   "en": "W-Wait, please, hold on?!"
   },
   {
    "id": "0073.139",
@@ -1113,7 +1113,7 @@
    "speaker": "Mikage?",
    "voice": 798,
    "jp": "おらんのじゃーーーー！",
-   "en": ""
+   "en": "There is no one at aaall!"
   },
   {
    "id": "0073.140",
@@ -1121,7 +1121,7 @@
    "speaker": "Nagi",
    "voice": 1006,
    "jp": "うわっ……！",
-   "en": ""
+   "en": "Waah...!"
   },
   {
    "id": "0073.141",
@@ -1129,7 +1129,7 @@
    "speaker": "Hayate",
    "voice": 1252,
    "jp": "わぁぁぁーーー！",
-   "en": ""
+   "en": "Waaaaah!"
   },
   {
    "id": "0073.142",
@@ -1137,7 +1137,7 @@
    "speaker": "Hayate",
    "voice": 675,
    "jp": "か……体が……動かない……",
-   "en": ""
+   "en": "M-My body... won't move..."
   },
   {
    "id": "0073.143",
@@ -1145,7 +1145,7 @@
    "speaker": "Hayate",
    "voice": 676,
    "jp": "それに……すごく、寒く……て……！",
-   "en": ""
+   "en": "And it's... so... cold...!"
   },
   {
    "id": "0073.144",
@@ -1153,7 +1153,7 @@
    "speaker": "Hayate",
    "voice": 677,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0073.145",
@@ -1161,7 +1161,7 @@
    "speaker": "Hayate",
    "voice": 678,
    "jp": "とても……寂しいです……。",
-   "en": ""
+   "en": "It's so... lonely..."
   },
   {
    "id": "0073.146",
@@ -1169,7 +1169,7 @@
    "speaker": "Nagi",
    "voice": 1007,
    "jp": "は……ハヤテ！",
-   "en": ""
+   "en": "H... Hayate!"
   },
   {
    "id": "0073.147",
@@ -1177,7 +1177,7 @@
    "speaker": "Hayate",
    "voice": 7108,
    "jp": "お嬢様……。",
-   "en": ""
+   "en": "Milady..."
   },
   {
    "id": "0073.148",
@@ -1185,7 +1185,7 @@
    "speaker": "Mikage?",
    "voice": 800,
    "jp": "『わかってた……。』",
-   "en": ""
+   "en": "\"I knew it...\""
   },
   {
    "id": "0073.149",
@@ -1193,7 +1193,7 @@
    "speaker": "Mikage?",
    "voice": 801,
    "jp": "『わかってた……そんなの……。』",
-   "en": ""
+   "en": "\"I knew it... all along...\""
   },
   {
    "id": "0073.150",
@@ -1201,7 +1201,7 @@
    "speaker": "Mikage?",
    "voice": 802,
    "jp": "『思い出してたもの……』",
-   "en": ""
+   "en": "\"Because I remembered...\""
   },
   {
    "id": "0073.151",
@@ -1209,7 +1209,7 @@
    "speaker": "Mikage?",
    "voice": 803,
    "jp": "『全部……あの物語は私の想い。』",
-   "en": ""
+   "en": "\"All of them... those\nstories are my feelings.\""
   },
   {
    "id": "0073.152",
@@ -1217,7 +1217,7 @@
    "speaker": "Mikage?",
    "voice": 952,
    "jp": "『全部……外に出たいって……もっと、\nもっと、いろんな事がしてみたいっていう……\n私の想い……』",
-   "en": ""
+   "en": "\"All of them... wanting to go\noutside... wanting to try more\nand more things... my feelings...\""
   },
   {
    "id": "0073.153",
@@ -1225,7 +1225,7 @@
    "speaker": "Mikage?",
    "voice": 953,
    "jp": "『マリアの物語は……私の家族……\nお父様、お母様への愛情……。』",
-   "en": ""
+   "en": "\"Maria's story is... my love for my\nfamily... for Father and Mother...\""
   },
   {
    "id": "0073.154",
@@ -1233,7 +1233,7 @@
    "speaker": "Mikage?",
    "voice": 954,
    "jp": "『ヒナギクの物語は……\n思いっきり体を動かして\n競い合いたいという競争心……。』",
-   "en": ""
+   "en": "\"Hinagiku's story is... my competitive\nspirit, wanting to move my body as\nhard as I can and compete...\""
   },
   {
    "id": "0073.155",
@@ -1241,7 +1241,7 @@
    "speaker": "Mikage?",
    "voice": 955,
    "jp": "『咲夜の物語は……\n友達を大切にしたい……\n友情……。』",
-   "en": ""
+   "en": "\"Sakuya's story is... friendship...\nwanting to treasure my friends...\""
   },
   {
    "id": "0073.156",
@@ -1249,7 +1249,7 @@
    "speaker": "Mikage?",
    "voice": 956,
    "jp": "『伊澄の物語は……\nいろんな物を見たい……\n好奇心……。』",
-   "en": ""
+   "en": "\"Isumi's story is... curiosity...\nwanting to see all sorts of things...\""
   },
   {
    "id": "0073.157",
@@ -1257,7 +1257,7 @@
    "speaker": "Mikage?",
    "voice": 957,
    "jp": "『歩の物語は……\nロマンティックな冒険がしたい……\n探究心……。』",
-   "en": ""
+   "en": "\"Ayumu's story is... my spirit\nof discovery... wanting to go\non a romantic adventure...\""
   },
   {
    "id": "0073.158",
@@ -1265,7 +1265,7 @@
    "speaker": "Mikage?",
    "voice": 958,
    "jp": "『そして、ナギの物語は……\n外に出て、思いきり遊びたいという\n私の願望……。』",
-   "en": ""
+   "en": "\"And Nagi's story is... my longing to go\noutside and play as much as I like...\""
   },
   {
    "id": "0073.159",
@@ -1273,7 +1273,7 @@
    "speaker": "Mikage?",
    "voice": 959,
    "jp": "『そう、全部、私の想いを託した……\nそんな物語たちだったわ……』",
-   "en": ""
+   "en": "\"Yes, every one of them was a\nstory I put my feelings into...\""
   },
   {
    "id": "0073.160",
@@ -1281,7 +1281,7 @@
    "speaker": "Hayate",
    "voice": 680,
    "jp": "……やっぱり、そうだったんですね……",
-   "en": ""
+   "en": "...So it was just as I thought..."
   },
   {
    "id": "0073.161",
@@ -1289,7 +1289,7 @@
    "speaker": "Nagi",
    "voice": 1008,
    "jp": "ハヤテ……！！\nアイツの言葉遣いが……。",
-   "en": ""
+   "en": "Hayate...!! The way she's talking..."
   },
   {
    "id": "0073.162",
@@ -1297,7 +1297,7 @@
    "speaker": "Hayate",
    "voice": 911,
    "jp": "はい。",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "0073.163",
@@ -1305,7 +1305,7 @@
    "speaker": "Mikage?",
    "voice": 813,
    "jp": "『でも……、\n思い出したくなかった……！』",
-   "en": ""
+   "en": "\"But... I didn't want to remember...!\""
   },
   {
    "id": "0073.164",
@@ -1313,7 +1313,7 @@
    "speaker": "Hayate",
    "voice": 682,
    "jp": "どうして！？",
-   "en": ""
+   "en": "Why not?!"
   },
   {
    "id": "0073.165",
@@ -1321,7 +1321,7 @@
    "speaker": "Mikage?",
    "voice": 814,
    "jp": "『……物語は物語……本当じゃないもの。』",
-   "en": ""
+   "en": "\"...Stories are just\nstories... They aren't real.\""
   },
   {
    "id": "0073.166",
@@ -1329,7 +1329,7 @@
    "speaker": "Mikage?",
    "voice": 815,
    "jp": "『どんなに想いを込めても、\n物語を書いても……\nそれが本当にかなうわけ、ないもの……！』",
-   "en": ""
+   "en": "\"No matter how much I put my heart into\nthem, no matter how many stories I write...\nthey could never really come true...!\""
   },
   {
    "id": "0073.167",
@@ -1337,7 +1337,7 @@
    "speaker": "Hayate",
    "voice": 683,
    "jp": "こ、氷が、厚く……！",
-   "en": ""
+   "en": "Th-The ice is getting thicker...!"
   },
   {
    "id": "0073.168",
@@ -1345,7 +1345,7 @@
    "speaker": "Mikage?",
    "voice": 816,
    "jp": "わちきには……\nどこにも居場所などありはせぬ……。",
-   "en": ""
+   "en": "For me... there is no place\nto belong, anywhere..."
   },
   {
    "id": "0073.169",
@@ -1353,7 +1353,7 @@
    "speaker": "Mikage?",
    "voice": 817,
    "jp": "目が覚めても、一人で屋敷の中……\n外になんぞ出してもらえんかった……",
-   "en": ""
+   "en": "Even awake, I was alone in that mansion...\nThey would never let me outside..."
   },
   {
    "id": "0073.170",
@@ -1361,7 +1361,7 @@
    "speaker": "Mikage?",
    "voice": 818,
    "jp": "夢の中は、最初はよかった……",
-   "en": ""
+   "en": "Inside the dream, 'twas fine at first..."
   },
   {
    "id": "0073.171",
@@ -1369,7 +1369,7 @@
    "speaker": "Mikage?",
    "voice": 819,
    "jp": "けど、\nそこにおるんはわちきだけ……",
-   "en": ""
+   "en": "But I was the only one there..."
   },
   {
    "id": "0073.172",
@@ -1377,7 +1377,7 @@
    "speaker": "Mikage?",
    "voice": 820,
    "jp": "どんなに他の子を呼んでも、\nそいで仲良うなれるはずもない……\nわちきは物語を見とる、そんだけじゃ……",
-   "en": ""
+   "en": "However many other girls I call in,\nI can never truly be their friend... I\nonly watch the story. That is all..."
   },
   {
    "id": "0073.173",
@@ -1385,7 +1385,7 @@
    "speaker": "Mikage?",
    "voice": 821,
    "jp": "だから、忘れとった……、\nわちきが一人なんを。\n覚えとると、辛うて辛うて……",
-   "en": ""
+   "en": "So I had forgotten... that I was alone.\nRemembering it hurt so, so much..."
   },
   {
    "id": "0073.174",
@@ -1393,7 +1393,7 @@
    "speaker": "Mikage?",
    "voice": 822,
    "jp": "自分で忘れとうて……忘れとったんじゃ……！",
-   "en": ""
+   "en": "I wanted to forget... so\nI made myself forget...!"
   },
   {
    "id": "0073.175",
@@ -1401,7 +1401,7 @@
    "speaker": "Hayate",
    "voice": 684,
    "jp": "ちょっと……それじゃ……！",
-   "en": ""
+   "en": "Wait... then...!"
   },
   {
    "id": "0073.176",
@@ -1409,7 +1409,7 @@
    "speaker": "Hayate",
    "voice": 685,
    "jp": "どうして、僕を閉じ込めようと\nするんですか！？",
-   "en": ""
+   "en": "Why are you trying to trap me here?!"
   },
   {
    "id": "0073.177",
@@ -1417,7 +1417,7 @@
    "speaker": "Hayate",
    "voice": 686,
    "jp": "僕だって、あなたにとっては\n他の人でしょう！？\n一緒にいてもどうしようもないですよ！",
-   "en": ""
+   "en": "I'm just another person to you too, aren't\nI?! Keeping me here won't change anything!"
   },
   {
    "id": "0073.178",
@@ -1425,7 +1425,7 @@
    "speaker": "Mikage?",
    "voice": 823,
    "jp": "……おぬしは違う！",
-   "en": ""
+   "en": "...Ye are different!"
   },
   {
    "id": "0073.179",
@@ -1433,7 +1433,7 @@
    "speaker": "Mikage?",
    "voice": 824,
    "jp": "おぬしの心、見たんじゃ……",
-   "en": ""
+   "en": "I saw your heart..."
   },
   {
    "id": "0073.180",
@@ -1441,7 +1441,7 @@
    "speaker": "Mikage?",
    "voice": 825,
    "jp": "心の奥にしまっとった辛さ、\n悲しさ、いろいろあった……\nわちきと一緒じゃ……。",
-   "en": ""
+   "en": "The pain, the sorrow ye kept locked deep in\nyour heart, all of it... Ye are just like me..."
   },
   {
    "id": "0073.181",
@@ -1449,7 +1449,7 @@
    "speaker": "Mikage?",
    "voice": 826,
    "jp": "わちきのこと、\nわかってくれるんじゃないかって。",
-   "en": ""
+   "en": "I thought... surely ye would understand me."
   },
   {
    "id": "0073.182",
@@ -1457,7 +1457,7 @@
    "speaker": "Mikage?",
    "voice": 827,
    "jp": "だから、一緒におってくりゃれ……。\nずっと、ずっと……",
-   "en": ""
+   "en": "So stay with me, I beg\nye... Forever and ever..."
   },
   {
    "id": "0073.183",
@@ -1465,7 +1465,7 @@
    "speaker": "Hayate",
    "voice": 687,
    "jp": "あなたの気持ち、わかります……\nっていうか、\nわかりたいとは思います……けどっ……",
-   "en": ""
+   "en": "I understand how you feel... I mean,\nI want to understand... but...!"
   },
   {
    "id": "0073.184",
@@ -1473,7 +1473,7 @@
    "speaker": "Hayate",
    "voice": 688,
    "jp": "夢の中に閉じ込めるのは\nやっぱりいけない事なんじゃないかと、\nそうでしょ、ね！",
-   "en": ""
+   "en": "Trapping someone in a dream is still\nwrong, isn't it? Right? Don't you think?!"
   },
   {
    "id": "0073.185",
@@ -1481,7 +1481,7 @@
    "speaker": "Mikage?",
    "voice": 828,
    "jp": "うるさーい！",
-   "en": ""
+   "en": "Be quiiiet!"
   },
   {
    "id": "0073.186",
@@ -1489,7 +1489,7 @@
    "speaker": "Hayate",
    "voice": 689,
    "jp": "わぁぁっ！？",
-   "en": ""
+   "en": "Waaah?!"
   },
   {
    "id": "0073.187",
@@ -1497,7 +1497,7 @@
    "speaker": "Hayate",
    "voice": 690,
    "jp": "ま……ますます氷が\n厚くなっちゃいました……。",
-   "en": ""
+   "en": "Th-The ice... just got even thicker..."
   },
   {
    "id": "0073.188",
@@ -1505,7 +1505,7 @@
    "speaker": "Hayate",
    "voice": 691,
    "jp": "……このままじゃ……\n本当に、閉じ込められたまま……！",
-   "en": ""
+   "en": "...At this rate... I really will\nbe trapped in here forever...!"
   },
   {
    "id": "0073.189",
@@ -1513,7 +1513,7 @@
    "speaker": "Hayate",
    "voice": 692,
    "jp": "というか……寒くて\n凍えそうなんですけど……！",
-   "en": ""
+   "en": "Not to mention... it's cold\nenough to freeze me solid...!"
   },
   {
    "id": "0073.190",
@@ -1521,7 +1521,7 @@
    "speaker": "Mikage?",
    "voice": 829,
    "jp": "お願いじゃ……。",
-   "en": ""
+   "en": "Please..."
   },
   {
    "id": "0073.191",
@@ -1529,7 +1529,7 @@
    "speaker": "Hayate",
    "voice": 667,
    "jp": "……！？",
-   "en": ""
+   "en": "...?!"
   },
   {
    "id": "0073.192",
@@ -1537,7 +1537,7 @@
    "speaker": "Mikage?",
    "voice": 960,
    "jp": "わちきとおってくりゃれ……\n夢の中なら、いい子でおるから……\nおぬしの望むまんまの物語を書くから！",
-   "en": ""
+   "en": "Stay with me... In the dream, I'll be good...\nI'll write whatever story ye wish for!"
   },
   {
    "id": "0073.193",
@@ -1545,7 +1545,7 @@
    "speaker": "Mikage?",
    "voice": 961,
    "jp": "金持ちでも、勇者でも、\nおぬしの望むまんまの役で、\nええんじゃから……。",
-   "en": ""
+   "en": "Rich man or hero, ye can\nbe any part ye wish for..."
   },
   {
    "id": "0073.194",
@@ -1553,7 +1553,7 @@
    "speaker": "Mikage?",
    "voice": 831,
    "jp": "じゃから、一人にせんでくれ……！",
-   "en": ""
+   "en": "So please, don't leave me alone...!"
   },
   {
    "id": "0073.195",
@@ -1561,7 +1561,7 @@
    "speaker": "Nagi",
    "voice": 1009,
    "jp": "おい！！",
-   "en": ""
+   "en": "Hey!!"
   },
   {
    "id": "0073.196",
@@ -1569,7 +1569,7 @@
    "speaker": "Mikage?",
    "voice": 962,
    "jp": "……何じゃ。",
-   "en": ""
+   "en": "...What?"
   },
   {
    "id": "0073.197",
@@ -1577,7 +1577,7 @@
    "speaker": "Nagi",
    "voice": 1010,
    "jp": "お前の言っていることは\nただの一人よがりに過ぎん！！",
-   "en": ""
+   "en": "All you're saying is just\nselfishness, pure and simple!!"
   },
   {
    "id": "0073.198",
@@ -1585,7 +1585,7 @@
    "speaker": "Nagi",
    "voice": 1011,
    "jp": "その証拠に、ハヤテの気持ちなど\nこれっぽっちも考えていないではないか！",
-   "en": ""
+   "en": "And the proof is, you haven't given one\nsingle thought to how Hayate feels!"
   },
   {
    "id": "0073.199",
@@ -1593,7 +1593,7 @@
    "speaker": "Hayate",
    "voice": 904,
    "jp": "お嬢様……",
-   "en": ""
+   "en": "Milady..."
   },
   {
    "id": "0073.200",
@@ -1601,7 +1601,7 @@
    "speaker": "Hayate",
    "voice": 694,
    "jp": "うわぁぁぁ！",
-   "en": ""
+   "en": "Waaaah!"
   },
   {
    "id": "0073.201",
@@ -1609,7 +1609,7 @@
    "speaker": "Mikage?",
    "voice": 832,
    "jp": "認めん、\nそんなん……絶対……絶対に！",
-   "en": ""
+   "en": "I'll not allow it... Never... Never, ever!"
   },
   {
    "id": "0073.202",
@@ -1617,7 +1617,7 @@
    "speaker": "Hayate",
    "voice": 912,
    "jp": "あの、冷たい、ていうか苦しいです……\n早く、出して………！",
-   "en": ""
+   "en": "Um, it's cold, or rather, I can't\nbreathe... Let me out, quick...!"
   },
   {
    "id": "0073.203",
@@ -1625,7 +1625,7 @@
    "speaker": "Hayate",
    "voice": 913,
    "jp": "だから寒いですぅーーーーー……！！",
-   "en": ""
+   "en": "Like I said, it's freeziiing...!!"
   },
   {
    "id": "0073.204",
@@ -1633,7 +1633,7 @@
    "speaker": "Mikage?",
    "voice": 963,
    "jp": "うるさい、うるさい、うるさぁーい！",
-   "en": ""
+   "en": "Be quiet, be quiet, be quiiiet!"
   },
   {
    "id": "0073.205",
@@ -1641,7 +1641,7 @@
    "speaker": "Nagi",
    "voice": 6143,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0073.206",
@@ -1649,7 +1649,7 @@
    "speaker": "Nagi",
    "voice": 6143,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0073.207",
@@ -1657,7 +1657,7 @@
    "speaker": "Nagi",
    "voice": 1012,
    "jp": "いい加減にしろ！！！！！",
-   "en": ""
+   "en": "That's enough!!!!!"
   },
   {
    "id": "0073.208",
@@ -1665,7 +1665,7 @@
    "speaker": "Mikage?",
    "voice": 964,
    "jp": "ええっ！？",
-   "en": ""
+   "en": "Wha?!"
   },
   {
    "id": "0073.209",
@@ -1673,7 +1673,7 @@
    "speaker": "Hayate",
    "voice": 914,
    "jp": "こ、氷に、ヒビが！？",
-   "en": ""
+   "en": "Th-The ice is cracking?!"
   },
   {
    "id": "0073.210",
@@ -1681,7 +1681,7 @@
    "speaker": "Nagi",
    "voice": 1013,
    "jp": "お前の気持ちは、\nわからんではない。\n……だが！",
-   "en": ""
+   "en": "I'm not saying I don't\nunderstand how you feel. ...But!"
   },
   {
    "id": "0073.211",
@@ -1689,7 +1689,7 @@
    "speaker": "Nagi",
    "voice": 1014,
    "jp": "ハヤテは……",
-   "en": ""
+   "en": "Hayate is..."
   },
   {
    "id": "0073.212",
@@ -1697,7 +1697,7 @@
    "speaker": "Mikage?",
    "voice": 965,
    "jp": "そんな……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "0073.213",
@@ -1705,7 +1705,7 @@
    "speaker": "Nagi",
    "voice": 1015,
    "jp": "これからも……ずっと……",
-   "en": ""
+   "en": "Now and forever..."
   },
   {
    "id": "0073.214",
@@ -1713,7 +1713,7 @@
    "speaker": "Mikage?",
    "voice": 966,
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "0073.215",
@@ -1721,7 +1721,7 @@
    "speaker": "Nagi",
    "voice": 1016,
    "jp": "私の執事なんだーー！！！",
-   "en": ""
+   "en": "My butler!!!"
   },
   {
    "id": "0073.216",
@@ -1729,7 +1729,7 @@
    "speaker": "Mikage?",
    "voice": 737,
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0073.217",
@@ -1737,7 +1737,7 @@
    "speaker": "Mikage?",
    "voice": 967,
    "jp": "いや……いやじゃ……わちき……\nまた……一人ぼっち……",
-   "en": ""
+   "en": "No... No, no... I'll be... all alone again..."
   },
   {
    "id": "0073.218",
@@ -1745,7 +1745,7 @@
    "speaker": "Hayate",
    "voice": 915,
    "jp": "あの……ミカゲさんの気持ち、分かります。",
-   "en": ""
+   "en": "Um... I understand how\nyou feel, Mikage-san."
   },
   {
    "id": "0073.219",
@@ -1753,7 +1753,7 @@
    "speaker": "Hayate",
    "voice": 916,
    "jp": "そりゃ僕だって、\n今まで何度もイヤなことはありました……",
-   "en": ""
+   "en": "Believe me, I've been through\nplenty of awful things myself..."
   },
   {
    "id": "0073.220",
@@ -1761,7 +1761,7 @@
    "speaker": "Hayate",
    "voice": 917,
    "jp": "でも、今は……\n好きになれそうなんです。",
-   "en": ""
+   "en": "But now... I think I can come to love my life."
   },
   {
    "id": "0073.221",
@@ -1769,7 +1769,7 @@
    "speaker": "Hayate",
    "voice": 918,
    "jp": "僕の周りには大切に思える人が\nたくさんいますから……。",
-   "en": ""
+   "en": "Because I have so many people\naround me who are precious to me..."
   },
   {
    "id": "0073.222",
@@ -1777,7 +1777,7 @@
    "speaker": "Hayate",
    "voice": 919,
    "jp": "それに……。",
-   "en": ""
+   "en": "And besides..."
   },
   {
    "id": "0073.223",
@@ -1785,7 +1785,7 @@
    "speaker": "Hayate",
    "voice": 920,
    "jp": "お嬢様が、僕を必要としてくれるから。",
-   "en": ""
+   "en": "Milady needs me."
   },
   {
    "id": "0073.224",
@@ -1793,7 +1793,7 @@
    "speaker": "Hayate",
    "voice": 921,
    "jp": "僕たちを、現実に帰して下さい！！！",
-   "en": ""
+   "en": "Please, send us back to reality!!!"
   },
   {
    "id": "0073.225",
@@ -1801,7 +1801,7 @@
    "speaker": "Mikage?",
    "voice": 968,
    "jp": "……………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0073.226",
@@ -1809,7 +1809,7 @@
    "speaker": "Mikage?",
    "voice": 969,
    "jp": "……暖かい……",
-   "en": ""
+   "en": "...It's warm..."
   },
   {
    "id": "0073.227",
@@ -1817,7 +1817,7 @@
    "speaker": "Mikage?",
    "voice": 839,
    "jp": "……暖かかった……",
-   "en": ""
+   "en": "...It was warm..."
   },
   {
    "id": "0073.228",
@@ -1825,7 +1825,7 @@
    "speaker": "Mikage?",
    "voice": 840,
    "jp": "何だか、すごく……暖かかった……",
-   "en": ""
+   "en": "Somehow... it was so warm..."
   },
   {
    "id": "0073.229",
@@ -1833,7 +1833,7 @@
    "speaker": "Mikage?",
    "voice": 841,
    "jp": "そうだ……",
-   "en": ""
+   "en": "That's right..."
   },
   {
    "id": "0073.230",
@@ -1841,7 +1841,7 @@
    "speaker": "Mikage?",
    "voice": 842,
    "jp": "いつも感じてた……こんな想い……",
-   "en": ""
+   "en": "I always felt it... this feeling..."
   },
   {
    "id": "0073.231",
@@ -1849,7 +1849,7 @@
    "speaker": "Mikage?",
    "voice": 741,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0073.232",
@@ -1857,7 +1857,7 @@
    "speaker": "Mikage?",
    "voice": 845,
    "jp": "ああ……そっか……",
-   "en": ""
+   "en": "Oh... I see..."
   },
   {
    "id": "0073.233",
@@ -1865,7 +1865,7 @@
    "speaker": "Mikage?",
    "voice": 846,
    "jp": "想ってくれる人……いたんだ……。",
-   "en": ""
+   "en": "There was someone who\ncared about me... after all..."
   },
   {
    "id": "0073.234",
@@ -1873,7 +1873,7 @@
    "speaker": "Mikage?",
    "voice": 847,
    "jp": "『寂しくて泣いていた私を\nいつも心配してくれてた、執事のじいや……』",
-   "en": ""
+   "en": "\"The old butler who always worried about\nme, whenever I cried because I was lonely...\""
   },
   {
    "id": "0073.235",
@@ -1881,7 +1881,7 @@
    "speaker": "Mikage?",
    "voice": 848,
    "jp": "お父様とお母様も……ずっと忙しくて、\n一緒にいられなかったけど……私を\n想ってくれてないわけじゃなかった……",
-   "en": ""
+   "en": "Father and Mother were always busy,\ntoo... we could never be together... but it\nwasn't that they didn't care about me..."
   },
   {
    "id": "0073.236",
@@ -1889,7 +1889,7 @@
    "speaker": "Mikage?",
    "voice": 849,
    "jp": "それなのに……私は……",
-   "en": ""
+   "en": "And yet... I..."
   },
   {
    "id": "0073.237",
@@ -1897,7 +1897,7 @@
    "speaker": "Mikage?",
    "voice": 850,
    "jp": "……ごめんなさい……",
-   "en": ""
+   "en": "...I'm sorry..."
   },
   {
    "id": "0073.238",
@@ -1905,7 +1905,7 @@
    "speaker": "Mikage?",
    "voice": 851,
    "jp": "戻りたい……大切な人の所に……",
-   "en": ""
+   "en": "I want to go back... to the people I love..."
   },
   {
    "id": "0073.239",
@@ -1913,7 +1913,7 @@
    "speaker": "Mikage?",
    "voice": 737,
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0073.240",
@@ -1921,7 +1921,7 @@
    "speaker": "Mikage?",
    "voice": 852,
    "jp": "だめ……戻っても……私……",
-   "en": ""
+   "en": "It's no use... even if I go back... I..."
   },
   {
    "id": "0073.241",
@@ -1929,7 +1929,7 @@
    "speaker": "Hayate",
    "voice": 700,
    "jp": "大丈夫、\nあなたは自分で外に出られますから……",
-   "en": ""
+   "en": "It's all right. You can go\noutside on your own..."
   },
   {
    "id": "0073.242",
@@ -1937,7 +1937,7 @@
    "speaker": "Mikage?",
    "voice": 853,
    "jp": "本当に……？",
-   "en": ""
+   "en": "Really...?"
   },
   {
    "id": "0073.243",
@@ -1945,7 +1945,7 @@
    "speaker": "Nagi",
    "voice": 1017,
    "jp": "……夢の物語、なかなかだったぞ。",
-   "en": ""
+   "en": "...Your dream stories\nweren't half bad, you know."
   },
   {
    "id": "0073.244",
@@ -1953,7 +1953,7 @@
    "speaker": "Mikage?",
    "voice": 854,
    "jp": "そう……そうかな……。",
-   "en": ""
+   "en": "Really... You think so...?"
   },
   {
    "id": "0073.245",
@@ -1961,7 +1961,7 @@
    "speaker": "Mikage?",
    "voice": 855,
    "jp": "大好きだったじいやも、\nそう言ってくれてた……。",
-   "en": ""
+   "en": "My dear old butler, who I loved so\nmuch, used to tell me that too..."
   },
   {
    "id": "0073.246",
@@ -1969,7 +1969,7 @@
    "speaker": "Hayate",
    "voice": 702,
    "jp": "だから……あなたの世界で……\n本当にあなたが大切にしている\n人たちの所で……。",
-   "en": ""
+   "en": "So... in your own world... with\nthe people you truly hold dear..."
   },
   {
    "id": "0073.247",
@@ -1977,7 +1977,7 @@
    "speaker": "Nagi",
    "voice": 1018,
    "jp": "目を覚ましてやれ……。",
-   "en": ""
+   "en": "...wake up, for their sake."
   },
   {
    "id": "0073.248",
@@ -1985,7 +1985,7 @@
    "speaker": "Mikage?",
    "voice": 856,
    "jp": "……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "0073.249",
@@ -1993,7 +1993,7 @@
    "speaker": "Mikage?",
    "voice": 857,
    "jp": "そうだ……思い出した……",
-   "en": ""
+   "en": "That's right... I remember now..."
   },
   {
    "id": "0073.250",
@@ -2001,7 +2001,7 @@
    "speaker": "Mikage?",
    "voice": 1273,
    "jp": "『……その名前……』",
-   "en": ""
+   "en": "\"...That name...\""
   },
   {
    "id": "0073.251",
@@ -2009,7 +2009,7 @@
    "speaker": "Mikage?",
    "voice": 859,
    "jp": "『私の、本当の………』",
-   "en": ""
+   "en": "\"My real...\""
   },
   {
    "id": "0073.252",
@@ -2017,7 +2017,7 @@
    "speaker": "Mikage?",
    "voice": 970,
    "jp": "目覚める時間……？",
-   "en": ""
+   "en": "Time to wake up...?"
   },
   {
    "id": "0073.253",
@@ -2025,7 +2025,7 @@
    "speaker": "Hayate",
    "voice": 704,
    "jp": "ええ、そうですよ。",
-   "en": ""
+   "en": "Yes, that's right."
   },
   {
    "id": "0073.254",
@@ -2033,7 +2033,7 @@
    "speaker": "Mikage?",
    "voice": 971,
    "jp": "……やっぱり……。\n本当は、戻りたかった……。",
-   "en": ""
+   "en": "...After all... I really did want to go back..."
   },
   {
    "id": "0073.255",
@@ -2041,7 +2041,7 @@
    "speaker": "Nagi",
    "voice": 1019,
    "jp": "ところで、お前。\nインチキ花魁言葉はどうした？",
-   "en": ""
+   "en": "By the way, you. What happened\nto that phony old-timey talk?"
   },
   {
    "id": "0073.256",
@@ -2049,7 +2049,7 @@
    "speaker": "Mikage?",
    "voice": 862,
    "jp": "あ、あ、あ！\nほ、本当は戻りたかったんじゃ！",
-   "en": ""
+   "en": "Ah, ah, ah! I-In truth, I did wish to go back!"
   },
   {
    "id": "0073.257",
@@ -2057,7 +2057,7 @@
    "speaker": "Hayate",
    "voice": 706,
    "jp": "別に言い直さなくても。",
-   "en": ""
+   "en": "You don't have to say it over again."
   },
   {
    "id": "0073.h00",
@@ -2065,7 +2065,7 @@
    "speaker": "Mikage?",
    "voice": 972,
    "jp": "だってだってだって！\nそういう役がやりたかったんだもん！",
-   "en": "",
+   "en": "But, but, but! I wanted\nto play that kind of part!",
    "notes": "no message header (0000 0006 idx)"
   },
   {
@@ -2074,7 +2074,7 @@
    "speaker": "Nagi",
    "voice": 1020,
    "jp": "言っておくがな。\n自分の中に閉じこもっていても、\n誰も助けになど来てくれんぞ。",
-   "en": ""
+   "en": "Let me tell you something. If you\nstay shut up inside yourself, no one\nis ever going to come and save you."
   },
   {
    "id": "0073.259",
@@ -2082,7 +2082,7 @@
    "speaker": "Nagi",
    "voice": 1021,
    "jp": "おぬしだろうが、執事だろうがな。",
-   "en": ""
+   "en": "Doesn't matter if you're\nthe master or the butler."
   },
   {
    "id": "0073.260",
@@ -2090,7 +2090,7 @@
    "speaker": "Hayate",
    "voice": 7108,
    "jp": "お嬢様……。",
-   "en": ""
+   "en": "Milady..."
   },
   {
    "id": "0073.261",
@@ -2098,7 +2098,7 @@
    "speaker": "Mikage?",
    "voice": 973,
    "jp": "これからは、素直な自分にならなきゃ。",
-   "en": ""
+   "en": "From now on, I have to\nbe honest with myself."
   },
   {
    "id": "0073.262",
@@ -2106,7 +2106,7 @@
    "speaker": "Hayate",
    "voice": 708,
    "jp": "はい、元のあなたに戻らないと。",
-   "en": ""
+   "en": "Yes. You have to go back\nto being the real you."
   },
   {
    "id": "0073.263",
@@ -2114,7 +2114,7 @@
    "speaker": "Mikage?",
    "voice": 974,
    "jp": "……うん、わかった。",
-   "en": ""
+   "en": "...Okay, I understand."
   },
   {
    "id": "0073.264",
@@ -2122,7 +2122,7 @@
    "speaker": "Mikage?",
    "voice": 975,
    "jp": "それにナギ……ありがとう。",
-   "en": ""
+   "en": "And Nagi... thank you."
   },
   {
    "id": "0073.265",
@@ -2130,7 +2130,7 @@
    "speaker": "Nagi",
    "voice": 1022,
    "jp": "まあそれなりに楽しかったぞ。",
-   "en": ""
+   "en": "Well, it was fun enough, in its way."
   },
   {
    "id": "0073.266",
@@ -2138,7 +2138,7 @@
    "speaker": "Mikage?",
    "voice": 865,
    "jp": "みんなに言っといてね、ごめんねって……。",
-   "en": ""
+   "en": "Tell everyone for me,\nokay? That I'm sorry..."
   },
   {
    "id": "0073.267",
@@ -2146,7 +2146,7 @@
    "speaker": "Mikage?",
    "voice": 866,
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "0073.268",
@@ -2154,7 +2154,7 @@
    "speaker": "Mikage?",
    "voice": 976,
    "jp": "もう一つ、ごめんね、二人とも。",
-   "en": ""
+   "en": "One more thing. I'm sorry, both of you."
   },
   {
    "id": "0073.269",
@@ -2162,7 +2162,7 @@
    "speaker": "Mikage?",
    "voice": 868,
    "jp": "起きたら、みんな忘れちゃうんだ……\nこれは夢だもの。",
-   "en": ""
+   "en": "When you wake up, you'll all\nforget... Because this is a dream."
   },
   {
    "id": "0073.270",
@@ -2170,7 +2170,7 @@
    "speaker": "Mikage?",
    "voice": 869,
    "jp": "だから、みんなにお礼も、\n謝る事もできない……。",
-   "en": ""
+   "en": "So I can't thank everyone, or say I'm sorry..."
   },
   {
    "id": "0073.271",
@@ -2178,7 +2178,7 @@
    "speaker": "Mikage?",
    "voice": 870,
    "jp": "私も、もう会えないかもしれないし……\nううん、会ったとしても、もう分からないし。",
-   "en": ""
+   "en": "And I might never see you again... No, even\nif I did, I wouldn't know you anymore."
   },
   {
    "id": "0073.272",
@@ -2186,7 +2186,7 @@
    "speaker": "Mikage?",
    "voice": 871,
    "jp": "私も、忘れちゃうから……。",
-   "en": ""
+   "en": "Because I'll forget too..."
   },
   {
    "id": "0073.273",
@@ -2194,7 +2194,7 @@
    "speaker": "Hayate",
    "voice": 709,
    "jp": "大丈夫ですよ。",
-   "en": ""
+   "en": "It's all right."
   },
   {
    "id": "0073.274",
@@ -2202,7 +2202,7 @@
    "speaker": "Nagi",
    "voice": 1023,
    "jp": "ウム、大丈夫だ。",
-   "en": ""
+   "en": "Mm, it'll be fine."
   },
   {
    "id": "0073.275",
@@ -2210,7 +2210,7 @@
    "speaker": "Mikage?",
    "voice": 872,
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0073.276",
@@ -2218,7 +2218,7 @@
    "speaker": "Nagi",
    "voice": 1024,
    "jp": "そんなの忘れないかもしれないだろ。",
-   "en": ""
+   "en": "We might not forget at all, you know."
   },
   {
    "id": "0073.277",
@@ -2226,7 +2226,7 @@
    "speaker": "Mikage?",
    "voice": 977,
    "jp": "ナギ、ハヤテ……。",
-   "en": ""
+   "en": "Nagi, Hayate..."
   },
   {
    "id": "0073.278",
@@ -2234,7 +2234,7 @@
    "speaker": "Hayate",
    "voice": 922,
    "jp": "だから……\nきっと、また会えます。",
-   "en": ""
+   "en": "So... I'm sure we'll meet again."
   },
   {
    "id": "0073.279",
@@ -2242,7 +2242,7 @@
    "speaker": "Mikage?",
    "voice": 874,
    "jp": "うん……！",
-   "en": ""
+   "en": "Okay...!"
   },
   {
    "id": "0073.280",
@@ -2250,7 +2250,7 @@
    "speaker": "Mikage?",
    "voice": 875,
    "jp": "私も……忘れない……忘れないから……！",
-   "en": ""
+   "en": "I won't forget either... I won't forget...!"
   },
   {
    "id": "0073.281",
@@ -2258,7 +2258,7 @@
    "speaker": "Mikage?",
    "voice": 978,
    "jp": "大好き……二人とも……！",
-   "en": ""
+   "en": "I love you... both of you...!"
   },
   {
    "id": "0073.282",
@@ -2266,7 +2266,7 @@
    "speaker": "Nagi",
    "voice": 1025,
    "jp": "……ハヤテ。",
-   "en": ""
+   "en": "...Hayate."
   },
   {
    "id": "0073.283",
@@ -2274,7 +2274,7 @@
    "speaker": "Nagi",
    "voice": 1026,
    "jp": "忘れない。",
-   "en": ""
+   "en": "I won't forget."
   },
   {
    "id": "0073.284",
@@ -2282,7 +2282,7 @@
    "speaker": "Nagi",
    "voice": 1027,
    "jp": "夢の中でお前と冒険したこと……",
-   "en": ""
+   "en": "The adventures I had\nwith you in the dream..."
   },
   {
    "id": "0073.285",
@@ -2290,7 +2290,7 @@
    "speaker": "Nagi",
    "voice": 1028,
    "jp": "絶対に忘れない。",
-   "en": ""
+   "en": "I'll never forget them."
   },
   {
    "id": "0073.286",
@@ -2298,7 +2298,7 @@
    "speaker": "Hayate",
    "voice": 923,
    "jp": "はい！！",
-   "en": ""
+   "en": "Yes!!"
   }
  ]
 }

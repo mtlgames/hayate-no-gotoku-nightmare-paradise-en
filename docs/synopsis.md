@@ -31,39 +31,85 @@ scripts: sce/0089.json sce/0087.json sce/0088.json sce/0418.json sce/0419.json s
 falls asleep. 0087: Hayate meets Mikage in the real-world mansion (hub); she explains the rules. 0088: the library,
 choosing a dream book. 0418-0420: small leftovers (destinations, "Meanwhile, in the 36th dimension...").
 
-## Nagi's dream: the Demon Lord's dungeon
-scripts: sce/0094.json sce/009[6-9].json sce/01[0-5][0-9].json sce/0160.json
-A fantasy-RPG parody (Dragon Quest jokes the narrator disowns): Nagi is a heroine raiding the Demon Lord's four-floor
-dungeon with Hayate; traps, monsters, mid-bosses, a thief, an orb; Nagi transforms ("Busou Shinki" figure parody,
-"Sieg Nagin"). 0094 is the intro/outro around entering her dream.
+Each dream is split into parts of about 100 KB for the story pass (one reviewer reads one part); the intro/outro
+script around entering the dream (0090-0095) opens part 1.
 
-## Maria's dream, part 1: the castle
-scripts: sce/0093.json sce/016[1-9].json sce/01[7-8][0-9].json
-The Sanzenin party visits a castle Nagi just bought abroad; Hinagiku greets them as staff; a ghost, towers, dungeon,
-portraits, a hidden treasure and a "real culprit" mystery; Maria prepares a surprise party.
+**Nagi's dream: the Demon Lord's dungeon.** A fantasy-RPG parody (Dragon Quest jokes the narrator disowns): Nagi is
+the Lady Hero raiding the Demon Lord's four-floor dungeon with Hayate; traps, monsters, mid-bosses, a thief, an orb;
+Nagi transforms ("Busou Shinki" figure parody, "Sieg Nagin").
 
-## Maria's dream, part 2
-scripts: sce/019[0-9].json sce/020[0-9].json sce/021[0-8].json
+## Nagi's dream, part 1 (0094, 0096-0111)
+scripts: sce/0094.json sce/0096.json sce/0097.json sce/0098.json sce/0099.json sce/010[0-9].json sce/0110.json sce/0111.json
 
-## Hinagiku's dream: the tennis tournament
-scripts: sce/0091.json sce/0219.json sce/02[2-4][0-9].json sce/025[0-6].json
-At Hakuo Academy, Hinagiku enters a tennis tournament with a lavish prize; practice, doubles partners, an injured
-wrist, the final.
+## Nagi's dream, part 2 (0112-0147)
+scripts: sce/0112.json sce/0113.json sce/0114.json sce/0115.json sce/0116.json sce/0117.json sce/0118.json sce/0119.json sce/012[0-9].json sce/013[0-9].json sce/0140.json sce/0141.json sce/0142.json sce/0143.json sce/0144.json sce/0145.json sce/0146.json sce/0147.json
 
-## Sakuya's dream: the gentleman thieves
-scripts: sce/0095.json sce/025[7-9].json sce/02[6-9][0-9].json sce/030[0-9].json sce/031[0-6].json
-An escape-and-heist comedy: Sakuya leads a band of chivalrous phantom thieves (怪盗義賊) breaking out of a building
-(rooftop, elevators, conference rooms), with gags, harisen paper fans and robots.
+## Nagi's dream, part 3 (0148-0160)
+scripts: sce/0148.json sce/0149.json sce/015[0-9].json sce/0160.json
 
-## Isumi's dream: the great detective at the World's Fair
-scripts: sce/0092.json sce/031[7-9].json sce/03[2-5][0-9].json sce/036[0-5].json
-Paris, a World's Fair with the Eiffel Tower still being built; Isumi is a great detective and Hayate her assistant;
-pavilions, robots, "over-technology", a culprit to catch.
+**Maria's dream: the castle.** The Sanzenin party visits a castle Nagi just bought abroad; Hinagiku greets them as
+staff; a ghost, towers, dungeon, portraits, a hidden treasure and a "real culprit" mystery (the caped culprit is
+Klaus, unmasked in 0216); Maria prepares a surprise party.
 
-## Ayumu's dream: the jungle treasure
-scripts: sce/0090.json sce/036[6-9].json sce/03[7-9][0-9].json sce/040[0-9].json sce/041[0-5].json
-It starts as an ordinary school life (Hayate is back at Ayumu's school, shopping for the culture festival) and turns
-into a jungle adventure: ruins, a treasure (the "Romantic Stone"), mafia, codenames, a happy end.
+## Maria's dream, part 1 (0093, 0161-0167)
+scripts: sce/0093.json sce/0161.json sce/0162.json sce/0163.json sce/0164.json sce/0165.json sce/0166.json sce/0167.json
+
+## Maria's dream, part 2 (0168-0184)
+scripts: sce/0168.json sce/0169.json sce/017[0-9].json sce/0180.json sce/0181.json sce/0182.json sce/0183.json sce/0184.json
+
+## Maria's dream, part 3 (0185-0203)
+scripts: sce/0185.json sce/0186.json sce/0187.json sce/0188.json sce/0189.json sce/019[0-9].json sce/0200.json sce/0201.json sce/0202.json sce/0203.json
+
+## Maria's dream, part 4 (0204-0218)
+scripts: sce/0204.json sce/0205.json sce/0206.json sce/0207.json sce/0208.json sce/0209.json sce/0210.json sce/0211.json sce/0212.json sce/0213.json sce/0214.json sce/0215.json sce/0216.json sce/0217.json sce/0218.json
+
+**Hinagiku's dream: the tennis tournament.** At Hakuo Academy, Hinagiku enters a tennis tournament with a lavish
+prize; practice, doubles partners, an injured wrist, the final.
+
+## Hinagiku's dream, part 1 (0091, 0219-0235)
+scripts: sce/0091.json sce/0219.json sce/022[0-9].json sce/0230.json sce/0231.json sce/0232.json sce/0233.json sce/0234.json sce/0235.json
+
+## Hinagiku's dream, part 2 (0236-0256)
+scripts: sce/0236.json sce/0237.json sce/0238.json sce/0239.json sce/024[0-9].json sce/0250.json sce/0251.json sce/0252.json sce/0253.json sce/0254.json sce/0255.json sce/0256.json
+
+**Sakuya's dream: the Phantom Thieves.** An escape-and-heist comedy: Sakuya leads the Phantom Thieves (怪盗義賊団, a
+Robin Hood-style gang; by day the Phantom Thief Club) breaking out of a building (rooftop, elevators, conference
+rooms), with gags, harisen paper fans and robots.
+
+## Sakuya's dream, part 1 (0095, 0257-0270)
+scripts: sce/0095.json sce/0257.json sce/0258.json sce/0259.json sce/026[0-9].json sce/0270.json
+
+## Sakuya's dream, part 2 (0271-0296)
+scripts: sce/0271.json sce/0272.json sce/0273.json sce/0274.json sce/0275.json sce/0276.json sce/0277.json sce/0278.json sce/0279.json sce/028[0-9].json sce/0290.json sce/0291.json sce/0292.json sce/0293.json sce/0294.json sce/0295.json sce/0296.json
+
+## Sakuya's dream, part 3 (0297-0316)
+scripts: sce/0297.json sce/0298.json sce/0299.json sce/030[0-9].json sce/0310.json sce/0311.json sce/0312.json sce/0313.json sce/0314.json sce/0315.json sce/0316.json
+
+**Isumi's dream: the great detective at the World's Fair.** Paris, a World's Fair with the Eiffel Tower still being
+built; Isumi is a great detective and Hayate her assistant; pavilions, the Nagi Fair, robots, "over-technology", a
+culprit to catch.
+
+## Isumi's dream, part 1 (0092, 0317-0329)
+scripts: sce/0092.json sce/0317.json sce/0318.json sce/0319.json sce/032[0-9].json
+
+## Isumi's dream, part 2 (0330-0349)
+scripts: sce/033[0-9].json sce/034[0-9].json
+
+## Isumi's dream, part 3 (0350-0365)
+scripts: sce/035[0-9].json sce/0360.json sce/0361.json sce/0362.json sce/0363.json sce/0364.json sce/0365.json
+
+**Ayumu's dream: the jungle treasure.** It starts as an ordinary school life (Hayate is back at Ayumu's school,
+shopping for the culture festival) and turns into a jungle adventure: ruins, a treasure (the "Romantic Stone"), the
+Sanzenin Family mafia, Maria as sniper Code Name 0017, a happy end.
+
+## Ayumu's dream, part 1 (0090, 0366-0376)
+scripts: sce/0090.json sce/0366.json sce/0367.json sce/0368.json sce/0369.json sce/0370.json sce/0371.json sce/0372.json sce/0373.json sce/0374.json sce/0375.json sce/0376.json
+
+## Ayumu's dream, part 2 (0377-0398)
+scripts: sce/0377.json sce/0378.json sce/0379.json sce/038[0-9].json sce/0390.json sce/0391.json sce/0392.json sce/0393.json sce/0394.json sce/0395.json sce/0396.json sce/0397.json sce/0398.json
+
+## Ayumu's dream, part 3 (0399-0415)
+scripts: sce/0399.json sce/040[0-9].json sce/0410.json sce/0411.json sce/0412.json sce/0413.json sce/0414.json sce/0415.json
 
 ## Mikage's dream: the finale (common route)
 scripts: sce/0080.json sce/0072.json sce/0079.json
