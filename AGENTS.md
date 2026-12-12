@@ -7,7 +7,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 build.py` -> build/hayate_np_en.iso (checks the dump against `rom.sha1` first) — not written yet
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayate_np_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayate_np_en.iso --out work/qa/warp --state-in work/states/<scene>.ppst ...` (PPSSPP has no Lua; scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 tools/debug/warp.py <scene|0072-0420> [--iso build/hayate_np_en.iso] [--shot-every N] [--mash N]` (cold boot to any scene: `tools/debug/scenes.tsv` names, or sNNNN = data.lba sce file; `docs/re/debug.md`; never ask the user to play to a scene)
+- States:   `python -X utf8 tools/debug/regen.py [--iso ...] [--jobs 4]` -> `work/states/<scene>.ppst` + `work/qa/shots/<scene>.png`, exit 1 on any miss; then `emu.py ISO --state-in work/states/<scene>.ppst ...` (rerun after code/font/graphics changes)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 

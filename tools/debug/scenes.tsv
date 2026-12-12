@@ -1,0 +1,60 @@
+name	setup	route	frames	mash	proof	note
+title_menu	title	-	60	0	label:title menu task	title menu: はじめから / つづきから / オプション
+title_options	title	10 down;30 -;10 down;30 -;10 circle;240 -	30	0	label:option task	options from the title
+title_continue	title	10 down;30 -;10 circle;240 -	30	0	label:title menu task	つづきから: system load dialog on an empty memstick
+prologue	sce:89	-	360	0		New Game: first story scene (no swap needed, kept for the name)
+extras_menu	extras	10 down;30 -;10 down;30 -;10 down;30 -;10 circle;300 -	30	0	label:omake menu	おまけメニュー (title item 4, unlocked by the extras poke)
+extras_cg	extras	10 down;30 -;10 down;30 -;10 down;30 -;10 circle;300 -;10 circle;240 -	30	0	label:omakeCG task	CG鑑賞 list
+extras_cg_view	extras	10 down;30 -;10 down;30 -;10 down;30 -;10 circle;300 -;10 circle;240 -;10 circle;240 -	30	0	label:omakeCG task	one CG opened
+extras_story	extras	10 down;30 -;10 down;30 -;10 down;30 -;10 circle;300 -;10 down;60 -;10 circle;240 -	30	0	label:omake book	ストーリー鑑賞: book list
+extras_storymap	extras	10 down;30 -;10 down;30 -;10 down;30 -;10 circle;300 -;10 down;60 -;10 circle;240 -;10 circle;240 -	30	0	label:storymap task	story map of book 1
+extras_story_play	extras	10 down;30 -;10 down;30 -;10 down;30 -;10 circle;300 -;10 down;60 -;10 circle;240 -;10 circle;240 -;10 circle;300 -	30	0	label:cSceMgr	a story scene replayed in the viewer (its own text window)
+extras_anime	extras	10 down;30 -;10 down;30 -;10 down;30 -;10 circle;300 -;10 down;60 -;10 down;60 -;10 circle;240 -	30	0	label:omakeAnime task	アニメーション鑑賞 list
+extras_anime_play	extras	10 down;30 -;10 down;30 -;10 down;30 -;10 circle;300 -;10 down;60 -;10 down;60 -;10 circle;240 -;10 circle;300 -	30	0	label:omakeAnime task	one animation playing
+extras_sound	extras	10 down;30 -;10 down;30 -;10 down;30 -;10 circle;300 -;10 up;60 -;10 circle;240 -	30	0	label:omake sound	サウンド鑑賞: VOICE / BGM
+extras_sound_voice	extras	10 down;30 -;10 down;30 -;10 down;30 -;10 circle;300 -;10 up;60 -;10 circle;240 -;10 circle;120 -	30	0	label:omake sound	voice list
+extras_sound_bgm	extras	10 down;30 -;10 down;30 -;10 down;30 -;10 circle;300 -;10 up;60 -;10 circle;240 -;10 down;30 -;10 circle;120 -	30	0	label:omake sound	BGM list
+pause_menu	sce:87,items	200 -;10 start;120 -	30	0	label:system menu	pause menu (start) in the real-world room
+pause_items	sce:87,items	200 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	アイテム: real-world items (dream books), first description
+pause_storymap	sce:87	200 -;10 start;120 -;10 down;20 -;10 circle;180 -	30	0	label:storymap task	ストーリーマップ
+pause_options	sce:87	200 -;10 start;120 -;10 down;20 -;10 down;20 -;10 circle;180 -	30	0	label:sce option	オプション
+pause_save	sce:90	300 -;10 start;120 -;10 down;20 -;10 down;20 -;10 down;20 -;10 circle;180 -	30	0	label:system menu	セーブ: system save dialog (greyed out in the real-world room, so from a dream room)
+pause_load	sce:87	200 -;10 start;120 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 circle;180 -	30	0	label:system menu	ロード: system load dialog, no data
+pause_delete	sce:87	200 -;10 start;120 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 circle;180 -	30	0	label:system menu	データ削除: memory stick space message
+pause_title	sce:87	200 -;10 start;120 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 circle;120 -	30	0	label:system menu	タイトルに戻る: confirm dialog
+items_book1	sce:96,book:1,items	200 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	item list and description, dream book 1
+items_book2	sce:96,book:2,items	200 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 2
+items_book3	sce:96,book:3,items	200 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 3
+items_book4	sce:96,book:4,items	200 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 4
+items_book5	sce:96,book:5,items	200 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 5
+items_book6	sce:96,book:6,items	200 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 6
+booksel	sce:88,books:111111,pc:220	900 -	60	0	label:book sel	book select in the library: 0088 entry 5 (\booksel), all six books open (system data +0x1BCC)
+dream1_intro	sce:88,books:111111,pc:220	900 -;10 circle;60 -	1500	60	book:1	book select > book 1 (Nagi), the dream's opening scene, as the game enters it
+dream2_intro	sce:88,books:111111,pc:220	900 -;10 down;20 -;10 circle;60 -	1500	60	book:2	book select > book 2 (Maria)
+dream3_intro	sce:88,books:111111,pc:220	900 -;10 down;20 -;10 down;20 -;10 circle;60 -	1500	60	book:3	book select > book 3 (Hinagiku)
+dream4_intro	sce:88,books:111111,pc:220	900 -;10 down;20 -;10 down;20 -;10 down;20 -;10 circle;60 -	1500	60	book:4	book select > book 4 (Sakuya)
+dream5_intro	sce:88,books:111111,pc:220	900 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 circle;60 -	1500	60	book:5	book select > book 5 (Isumi)
+dream6_intro	sce:88,books:111111,pc:220	900 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 circle;60 -	1500	60	book:6	book select > book 6 (Ayumu)
+fa_block1	sce:152	-	600	0		FA conversation battle (faInit), dream block 0096-0115/0116-0174
+fa_block2	sce:211	-	600	0		FA battle
+fa_block3	sce:250	-	600	0		FA battle
+fa_block4	sce:309	-	600	0		FA battle
+fa_block5	sce:357	-	600	0		FA battle
+fa_block6	sce:408	-	600	0		FA battle
+fa_lost	sce:152	-	1500	30		FA battle mashed to its failure screen
+ending_dispatch	sce:80	-	600	0		ending selector (\ending, then sceJump 0081-0086)
+ending_81	sce:81	-	360	0		ending event scene
+ending_82	sce:82	-	360	0		ending event scene
+ending_83	sce:83	-	360	0		ending event scene
+ending_84	sce:84	-	360	0		ending event scene
+ending_85	sce:85	-	360	0		ending event scene
+ending_86	sce:86	-	360	0		ending event scene
+credits_72	sce:72,pc:7670	-	600	0	label:staff	staff roll (\staff, last op of 0072)
+credits_73	sce:73,pc:8768	-	600	0	label:staff	staff roll from 0073
+credits_74	sce:74,pc:9524	-	600	0	label:staff	staff roll from 0074
+credits_75	sce:75,pc:8e84	-	600	0	label:staff	staff roll from 0075
+credits_76	sce:76,pc:8e30	-	600	0	label:staff	staff roll from 0076
+credits_77	sce:77,pc:9304	-	600	0	label:staff	staff roll from 0077
+credits_78	sce:78,pc:90a8	-	600	0	label:staff	staff roll from 0078
+credits_79	sce:79,pc:1464	-	600	0	label:staff	staff roll from 0079
+end_card	sce:417	-	360	0		end card

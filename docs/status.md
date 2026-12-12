@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool next (phase 1 research and recon done). Last build: none yet.
+- **Phase:** 3. Identity build next (phase 2 debug tool done). Last build: none yet.
 - **Done:**
   - Step 0: template wired, hooks (`core.hooksPath tools/hooks`), `tools/check.py`, PPSSPP v2.0 + xdelta3 in `tools/`,
     selfcheck passes (`--mash-key circle`), `tools/routes/boot.txt` reaches the title menu, smoke passes, guard canary blocked.
@@ -18,16 +18,31 @@ Updated at the end of every session. Keep it to what the next session needs; his
       string tables, 0057-0062 extras); EBOOT UTF-8 system strings.
     - graphics survey: `docs/re/graphics.md` + `graphics_survey.tsv` (every texture read by the review agent; tour of
       title, options, pause menu, story map; XMB; movies have no Japanese).
-  - Decrypted EBOOT: `work/elf/eboot.elf` (regenerate: see docs/skill-gotchas.md line 1). Unpacked archives:
-    `python -X utf8 tools/lba.py x work/lba` (needs `work/iso` from `iso9660.py x rom/hayate_np.iso work/iso`).
-  - Useful routes: boot -> title menu = `tools/routes/boot.txt`; then `10 circle;1300 -` starts New Game (first line of
-    0089.sce at ~frame 3300); `start` in a story scene opens the pause menu (アイテム, ストーリーマップ, オプション, セーブ...).
-- **Next (phase 2, debug tool):** reach every scene, menu and ending from a cold boot without a user save.
-  Ideas: the story map (ストーリーマップ) and the extras galleries (story/CG/animation viewers in data 0057-0062) may
-  replay scenes; a save editor (PPSSPP memstick save, the game autosaves) or a RAM poke via the PPSSPP WebSocket
-  debugger (`emu.py --debugger`) for story flags; `cmn.bin` sub 5 has a debug test message (てすとめせーじ), so look for
-  a leftover debug menu in the EBOOT. Then `tools/debug/scenes.tsv` + `scene_states.py regen`.
+  - Phase 2 debug tool (`tools/debug/`, notes `docs/re/debug.md`): `warp.py <scene|NNNN>` cold-boots to any scene;
+    `regen.py` rebuilds `work/states/<scene>.ppst` + proof shots `work/qa/shots/<scene>.png` for every
+    `tools/debug/scenes.tsv` row plus sNNNN for every sce file 0072-0420, exit 1 on a miss. Last full run (original ISO, `--jobs 4`, ~35 min): 408 scenes, 408 ok.
+    - Warp = exec breakpoint on the archive loader rewriting New Game's first script load (0089) to any file; all 349
+      scripts run clean (`work/qa/survey/`). Setup pokes: `extras` (every extras entry open), `items` (every item),
+      `book:N`, `books:HEX` (book select list), `booksel` (manager state 8), `pc:OFF` (script PC).
+    - Named scenes: title menu/options/continue, extras (menu, CG list/view, story books/map/replay, animation, sound
+      voice/BGM), pause menu and every submenu (items, story map, options, save, load, delete, return to title), item
+      lists of all 7 books, book select, the six dream entries through book select (Nagi, Maria, Hinagiku, Sakuya,
+      Isumi, Ayumu), FA battles of each dream + the lost-FA screen, ending selector + endings 0081-0086, the staff roll
+      from each of 0072-0079, end card.
+    - Proof per scene: loaded script = target (sce), live named heap block (`label:`), current book (`book:N`), final
+      frame not blank. No save editor needed: everything is RAM pokes on a cold boot.
+  - Decrypted EBOOT: `work/elf/eboot.elf` (regenerate: see docs/skill-gotchas.md line 1). Module RAM image for
+    disassembly: `work/re/mod_0089.bin` (base 0x08804000). Unpacked archives: `python -X utf8 tools/lba.py x work/lba`
+    (needs `work/iso` from `iso9660.py x rom/hayate_np.iso work/iso`); `warp.py` reads `work/lba/data/*.sce`.
+- **Next (phase 3, identity build):** `build.py`: unpack (iso9660 + `tools/lba.py`), repack every .lba/HED and cmn.bin
+  with no edits, `iso9660.patch` into `build/hayate_np_en.iso`; a test that the rebuilt image is byte-identical to the
+  original. Then phase 4 extract (`references/pipeline.md` §Extract).
 - **Open bugs:** none.
+- **Debug-tool limits:** a bare sNNNN warp keeps book 0, so dream scripts draw the real-world text window; each
+  dream has its own window style (see dreamN_intro, items_bookN): add `book:N` to the setup when QA needs the real
+  window width/style for a dream's text (phase 5 width gate). Script entries other than 0 only via `pc:` (one sceJump in the game uses entry 1: file 220);
+  PSP system save/load/message dialogs are drawn by PPSSPP (English buttons), not game text; the script map in
+  `docs/re/debug.md` (which file is which ending) is from op positions and shots, to confirm in phase 4.
 - **Waiting on the user:** none blocking (owner answers are in docs/decisions.md D1-D7). Non-blocking, defaults taken:
   - Background signage painted into 3D rooms and scenery (おでん lantern, 消火栓, talismans, grave, unreadable notices;
     graphics.md last row) stays Japanese by default (diegetic, mostly unreadable at game resolution); item pictures,
