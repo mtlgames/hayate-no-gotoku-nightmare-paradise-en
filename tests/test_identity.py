@@ -30,7 +30,7 @@ class Identity(unittest.TestCase):
     def test_repack_all_is_identical(self):
         with tempfile.TemporaryDirectory(dir=ROOT / "work" if (ROOT / "work").is_dir() else None) as d:
             out = Path(d) / "identity.iso"
-            swapped = build.build(out, repack_all=True)
+            swapped = build.build(out, repack_all=True, edits=False)
             self.assertEqual(len(swapped), 5)  # cmn.bin + 4 archives
             want = (ROOT / "rom.sha1").read_text(encoding="utf-8").split()[-2]
             self.assertEqual(build.sha1(out), want)

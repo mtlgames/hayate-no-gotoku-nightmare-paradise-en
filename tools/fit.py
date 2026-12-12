@@ -1,0 +1,137 @@
+"""fit.py: text groups (which box each entry is drawn in) and the pixel lint for the VWF boxes.
+
+Every script/ entry belongs to one group; docs/boxes.tsv has one row per group (format: the skill's boxes.py). For
+`px` rows the budget is: line_max = px per line, note `lines=N` (lines per box) and `glyphs=N` (sprites per message:
+the dialogue window's glyph pool, tools/eboot.py POOL; a space is a glyph too). Widths: tools/engfont.py.
+
+    python -X utf8 tools/fit.py export [OUT.tsv] [--marker]  # id, group, jp, en (default work/text.tsv) for boxes.py
+    python -X utf8 tools/fit.py check                        # every non-empty en against its group's px budget
+"""
+import csv
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import engfont  # noqa: E402
+
+SCRIPT = ROOT / "script"
+BOXES = ROOT / "docs" / "boxes.tsv"
+ITEM_TABLES = {f"d{n:04d}-0" for n in range(50, 57)}
+ITEM_PARTS = [(0, "item_name"), (31, "item_desc"), (62, "kw_name"), (108, "kw_desc")]   # first index of each part
+# tables that hold two kinds of string (index ranges found with the marker build, docs/boxes.tsv notes)
+SPLIT = {}
+
+
+def group(rel, i, e):
+    if rel.startswith("sce/"):
+        return e["form"]                      # msg (dialogue window) or place
+    name = rel[4:-5]
+    if name in ITEM_TABLES:
+        return [g for k, g in ITEM_PARTS if i >= k][-1]
+    parts =[g for lo, g in SPLIT.get(name, []) if i >= lo]
+    return parts[-1] if parts else f"tab.{name}"
+
+
+def entries():
+    """-> [(rel, index, entry)] over script/ (sce, tab; EBOOT and SFO are not drawn by the game font)."""
+    out = []
+    for p in sorted(SCRIPT.rglob("*.json")):
+        rel = p.relative_to(SCRIPT).as_posix()
+        if not (rel.startswith("sce/") or rel.startswith("tab/")):
+            continue
+        for i, e in enumerate(json.loads(p.read_text(encoding="utf-8"))["entries"]):
+            out.append((rel, i, e))
+    return out
+
+
+def read_boxes(path=BOXES):
+    rows = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        f = line.split("\t")
+        note = f[4] if len(f) > 4 else ""
+        kv = dict(re.findall(r"(\w+)=(\d+)", note))
+        rows[f[0]] = {"wrap": f[1], "line_max": f[2], "shot": f[3], "note": note,
+                      "lines": int(kv["lines"]) if "lines" in kv else None,
+                      "glyphs": int(kv["glyphs"]) if "glyphs" in kv else None}
+    return rows
+
+
+def measure(text, widths):
+    """-> (px of each line, glyph count). A character with no English width counts as a JP cell (18 px)."""
+    for k, v in engfont.SUBST.items():
+        text = text.replace(k, v)
+    lines = text.split("\n")
+    return [sum(widths.get(c, 18) for c in ln) for ln in lines], sum(len(ln) for ln in lines)
+
+
+def problems(boxes=None):
+    boxes = boxes or read_boxes()
+    widths = {ch: w for ch, w in engfont.char_widths().items()}
+    out = []
+    for rel, i, e in entries():
+        en = e.get("en") or ""
+        if not en:
+            continue
+        g = group(rel, i, e)
+        b = boxes.get(g)
+        if b is None:
+            out.append(f"{e['id']}: group {g} has no row in {BOXES.name}")
+            continue
+        if b["wrap"] != "px":
+            continue
+        px, n = measure(en.rstrip("\n"), widths)
+        lim = int(b["line_max"])
+        for k, w in enumerate(px):
+            if w > lim:
+                out.append(f"{e['id']} ({g}): line {k + 1} is {w} px, box {lim}")
+        if b["lines"] and len(px) > b["lines"]:
+            out.append(f"{e['id']} ({g}): {len(px)} lines, box {b['lines']}")
+        if b["glyphs"] and n > b["glyphs"]:
+            out.append(f"{e['id']} ({g}): {n} glyphs, window pool {b['glyphs']}")
+    return out
+
+
+def export(out, marker=False):
+    rows = []
+    pick = None
+    if marker:
+        import marker as marker_mod
+        import text
+        pick = marker_mod.pick_factory(engfont.widths(), text.Codec(lang="en").enc)
+    for rel, i, e in entries():
+        if not e["jp"].strip("\n　"):
+            continue
+        en = (pick(e) if pick else e.get("en")) or ""
+        rows.append([e["id"], group(rel, i, e), e["jp"].replace("\n", "\\n"), en.replace("\n", "\\n")])
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with open(out, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, delimiter="\t", quoting=csv.QUOTE_NONE, escapechar=None, lineterminator="\n")
+        for r in rows:
+            assert all("\t" not in x for x in r)
+            w.writerow(r)
+    groups = sorted({r[1] for r in rows})
+    print(f"{out}: {len(rows)} strings, {len(groups)} groups: {' '.join(groups)}")
+
+
+def main(argv):
+    if argv[:1] == ["export"]:
+        rest = [a for a in argv[1:] if not a.startswith("--")]
+        export(Path(rest[0]) if rest else ROOT / "work" / "text.tsv", "--marker" in argv)
+        return 0
+    if argv[:1] == ["check"]:
+        probs = problems()
+        for p in probs:
+            print(p)
+        print(f"{len(probs)} problems")
+        return 1 if probs else 0
+    print(__doc__)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

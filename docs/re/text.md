@@ -34,8 +34,7 @@ duplicate reading was settled on a 6x zoom and by script context (惑/感, 聞/�
 a chōon in マシ－ン, エンドロ－ル: the game's own inconsistency). Risk: a look-alike misread (e.g. 末/未, 士/土)
 in a rarely used cell; phase 4 should skim the decoded script for words that don't read.
 
-The game's own dialogue renderer: fixed 18 px cells? (guess; measure in the marker build). English needs either a new
-Latin glyph set in these cells (one letter per code) or digraphs; decide in phase 5.
+English (phase 5): a Latin set in the free page-2 cells 1797+ with a VWF hook (docs/re/vwf.md, tools/engfont.py).
 
 ## Scripts: `sce` files (data.lba 0072-0420; 349 files) (partly verified)
 
@@ -64,6 +63,8 @@ op-specific u32 args, all 4-byte aligned (`python -X utf8 tools/sce.py ops` list
   instruction starts (checked absolute, from 0x20, from the bytecode start, from the instruction itself and from the
   next one, `tools/sce.py jumps`); the old 0xA2 "jump" guess is wrong (arg0 is always 4). Control flow must be
   structured (paired ops such as 0xA4/0xA5, 0xB4/0xB5, 0x23/0x24/0x26) or by id.
+- **Entry points (verified, phase 5):** the header list at +0x20 holds entry offsets after all: growing text must
+  move them (`text.sce_rebuild` does; docs/re/vwf.md). The growth test below grew a line before no entry.
 - **Growth test (verified):** 0089.sce (first story scene after New Game) with its first line doubled (+8 bytes,
   every later instruction shifted) shows `どこ……。どこ……。` and the next four lines and the scene play frame-identical to
   the original (`work/qa/growsce` vs `work/qa/grow_hayate_np`). So longer English needs no fixups inside a script;

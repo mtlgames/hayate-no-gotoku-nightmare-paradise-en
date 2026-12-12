@@ -54,9 +54,24 @@ SPEAKERS = {0: "Hayate", 1: "Nagi", 2: "Maria", 3: "Hinagiku", 4: "Sakuya", 5: "
 
 # ---- codec ----
 
+class Jp(str):
+    """Original Japanese text re-encoded next to English (an untranslated table entry): no English substitutions."""
+
+
 class Codec:
-    def __init__(self, table=None):
-        self.dec = table or cells.load()
+    """JP cell table codec. lang="en" adds the English glyph cells (tools/engfont.py: ASCII and a few extras in
+    free font cells) and draws typographic forms with ASCII (engfont.SUBST: … -> ...), so JP text still encodes to
+    exactly its original codes."""
+
+    def __init__(self, table=None, lang="jp"):
+        self.dec = dict(table or cells.load())
+        self.subst = {}
+        if lang == "en":
+            import engfont
+            en = engfont.table()
+            assert not set(en.values()) & set(self.dec.values()), "an English glyph shadows a JP reading"
+            self.dec.update(en)
+            self.subst = dict(engfont.SUBST)
         self.enc = {c: n for n, c in self.dec.items()}
         assert len(self.enc) == len(self.dec), "a reading is used twice"
 
@@ -75,6 +90,8 @@ class Codec:
         return "".join(out)
 
     def codes(self, text):
+        if self.subst and not isinstance(text, Jp):
+            text = "".join(self.subst.get(ch, ch) for ch in text)
         out, i = [], 0
         while i < len(text):
             m = TOKEN.match(text, i)
@@ -186,14 +203,29 @@ def sce_slots(codec, d, name):
 
 
 def sce_rebuild(codec, d, name, texts):
-    """New sce bytes. Text slots shift freely: the bytecode holds no byte offsets (docs/re/text.md)."""
+    """New sce bytes. Text slots shift freely: the bytecode holds no byte offsets (docs/re/text.md), but the header's
+    entry list (u32 count at +8, offsets at +0x20, each 2 below its entry's instruction) does: each is moved by the
+    growth of the text before its instruction."""
     slots = sce_slots(codec, d, name)
     out, p = bytearray(), 0
+    moves = []                                  # (old end of a slot, new end): positions after it shift
     for e in slots:
         out += d[p:e["start"]]
         out += encode_run(codec, texts[e["id"]], len(out)) if e["id"] in texts else d[e["start"]:e["end"]]
         p = e["end"]
+        moves.append((p, len(out)))
     out += d[p:]
+
+    def shift(pos):
+        new = pos
+        for old_end, new_end in moves:
+            if old_end <= pos:
+                new = pos - old_end + new_end
+        return new
+    for k in range(u32(d, 8)):
+        v = u32(d, 0x20 + 4 * k)
+        if 0x20 + 4 * u32(d, 8) <= v < len(d):
+            struct.pack_into("<I", out, 0x20 + 4 * k, shift(v + 2) - 2)
     return bytes(out)
 
 
@@ -395,7 +427,7 @@ def apply(cmn, archives, docs, pick, codec=None, elf=None):
                 data[i] = new
                 changed.add("data")
         elif rel.startswith("tab/"):
-            strings = [texts.get(e["id"], e["jp"]) for e in doc["entries"]]
+            strings = [texts.get(e["id"], Jp(e["jp"])) for e in doc["entries"]]
             for key in [doc["source"]] + doc["copies"]:
                 arch, *rest = key.split("/")
                 if arch == "cmn":

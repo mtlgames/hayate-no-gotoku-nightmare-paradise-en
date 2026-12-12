@@ -72,12 +72,15 @@ def load_scenes(path=SCENES):
 
 
 def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='circle', shot_every=0,
-              state_out=None, shot_out=None):
-    """Cold boot, apply SETUP, play ROUTE, run FRAMES, check PROOF. Returns (code, message)."""
+              state_out=None, shot_out=None, hooks=()):
+    """Cold boot, apply SETUP, play ROUTE, run FRAMES, check PROOF. Returns (code, message).
+    hooks: [(address, fn(session, regs))] exec breakpoints set from boot (tools/debug/textprobe.py)."""
     setup = [x.strip() for x in setup.split(',') if x.strip()]
     proof = [x.strip() for x in proof.split(',') if x.strip()]
     target = next((int(x[4:]) for x in setup if x.startswith('sce:')), None)
     s = hnp.Session(iso, out)
+    for addr, fn in hooks:
+        s.on_exec(addr, fn)
     swapped = []
 
     def on_load(s, r):

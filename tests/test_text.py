@@ -69,6 +69,22 @@ class Original(unittest.TestCase):
         self.assertEqual(back[:8], subs[:8])
         self.assertEqual([CODEC.decode(v) for _, _, v in text.tab_strings(CODEC, back[8])], strings)
 
+    def test_grown_sce_keeps_entry_points(self):
+        """Every header entry (2 below an instruction) still lands on the same instruction after every text grows
+        (the hub 0087 hung on 'Now Loading' when the entries were left in place)."""
+        data = self.archives["data"]
+        for i in text.SCE_FILES:
+            d = data[i]
+            slots = text.sce_slots(CODEC, d, f"{i:04d}")
+            texts = {e["id"]: e["jp"] * 2 for e in slots}
+            new = text.sce_rebuild(CODEC, d, f"{i:04d}", texts)
+            n = struct.unpack_from("<I", d, 8)[0]
+            for k in range(n):
+                v = struct.unpack_from("<I", d, 0x20 + 4 * k)[0]
+                w = struct.unpack_from("<I", new, 0x20 + 4 * k)[0]
+                if 0x20 + 4 * n <= v < len(d) and d[v + 2:v + 4] == b"\x10\x00":
+                    self.assertEqual(new[w + 2:w + 10], d[v + 2:v + 10], f"{i:04d} entry {k}")
+
     def test_apply_jp_is_identity(self):
         archives = {"data": list(self.archives["data"])}
         docs = text.extract(self.cmn, self.archives, CODEC)

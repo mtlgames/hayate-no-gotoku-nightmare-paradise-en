@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build next (phase 4 extract done). Last build: identity (no `en` yet), SHA-1 = dump.
+- **Phase:** 5. Engine spike done (English glyphs + VWF + dialogue pool in game); marker build boots; width gate in
+  progress (R1 field capacities, boxes.tsv). Last build: `build/marker.iso` (marker text, `build.py --marker`).
 - **Done:**
   - Step 0: template wired, hooks (`core.hooksPath tools/hooks`), `tools/check.py`, PPSSPP v2.0 + xdelta3 in `tools/`,
     selfcheck passes (`--mash-key circle`), `tools/routes/boot.txt` reaches the title menu, smoke passes, guard canary blocked.
@@ -48,16 +49,43 @@ Updated at the end of every session. Keep it to what the next session needs; his
     dump, EBOOT slot roundtrip. `build.py apply_edits` now inserts every non-empty `en` (sce, tables incl. copies,
     cmn.bin sub 5; EBOOT/SFO wait for phase 7). In-game proof: a grown 0089 line and a grown title help string
     display in full (`work/qa/instest/`).
-- **Next (phase 5, engine spike + marker build; `references/pipeline.md` §Marker):**
-  - English glyphs: the font is 7 TTH styles of 1797 fixed 18x18 cells, encoded only by the cell table. Options:
-    add Latin glyphs in free/reused cells (fullwidth Ａ-ｚ cells 72-116 exist but are 18 px wide), or VWF in the
-    renderer (find the draw loop in `work/elf/eboot.elf`, MIPS). Measure the dialogue box (chars per line, lines)
-    and every table's box first. `Codec` needs an English table (target language as a parameter).
-  - Marker build: every entry's `en` = `[id]`-style marker through `build.py` (a pick function, not by writing
-    script/), boot, warp scenes, `boxes.py` width gate per text group (msg, place, each table).
-  - Punctuation-only lines (~300, e.g. ………, ！？) have no Japanese, so `batches.py needs_english` skips them: phase 6
-    must give them English punctuation (a rule in the adapter, or translate them as normal entries).
-  - Copy `assets/batches.py` into tools/ and fit its ADAPTER (NEWLINE is a real "\n" in this JSON; TOKEN `[XXXX]`).
+  - Phase 5 so far (notes `docs/re/vwf.md`):
+    - English glyphs: `tools/engfont.py` draws ASCII + — – é from M+ Rounded 1c (OFL, `fonts/`, docs/fonts.md) into
+      the free page-2 cells 1797+ of all 7 font styles (palette-matched, outlined or not). `text.Codec(lang="en")`
+      adds them (… ’ “ ” -> ASCII; untranslated JP inside a table stays byte-identical via `text.Jp`).
+    - `tools/eboot.py`: VWF hooks in both renderers (R1 strings 0x08850E94, R3 dialogue 0x088C331C; width table in a
+      cave at the end of .eh_frame), dialogue glyph pool 96 -> 160. Build writes the patched **plain ELF** as
+      EBOOT.BIN (PPSSPP only; signing is phase 7). `build.py`: `--marker [FACTOR]`, `--qa ID=TEXT`, env HNP_ONLY
+      (bisect by id prefix), HNP_POOL; `build(edits=False)` = identity (test).
+    - Fixed a phase-4 insert bug: sce header entry offsets now move with grown text (`text.sce_rebuild`; test
+      `test_grown_sce_keeps_entry_points`); the marker build hung the hub 0087 on Now Loading before.
+    - Dialogue window measured (ruler build, `work/qa/ruler`): x0 = 75 px, 360 px budget, 3 lines, 160 glyphs per
+      message (pool; a space is a glyph), no auto-wrap.
+    - `tools/debug/textprobe.py SCENE..` logs every R1/R3 text object (x, y, wrap, pitch, marker id) + shots to
+      `work/qa/probe/<scene>/`; `warp.run_scene(hooks=...)` takes exec breakpoints. Probed: title, options, extras
+      (CG, story, map, anime, sound voice/BGM), pause menu + items/map/options/title, save, prologue, dream 1/4 intro,
+      0116, FA battle 1, ending 81. `tools/fit.py export|check`: text groups (msg, place, item_name/item_desc/
+      kw_name/kw_desc, tab.<table>) and the px lint against docs/boxes.tsv (not written yet).
+- **Next (phase 5, finish the width gate; `references/pipeline.md` §Width gate):**
+  - R1 field capacities: each R1 text object has a glyph capacity set by `0x08852690(obj, count)` from a constant at
+    41 call sites (docs/re/vwf.md); the marker shows cuts (list rows 10 glyphs, option values 3). Hook 0x08852690 in
+    textprobe (log ra, a1, a0), map every probed R1 object to its call site and capacity, then raise the ones English
+    needs by patching `addiu $a1, $zero, N` in `tools/eboot.py` (672 heap bytes per glyph: retest heavy scenes —
+    hub pause menu, FA battles, dreams — after each raise). Record per group `glyphs=N` in docs/boxes.tsv.
+  - Write docs/boxes.tsv (group, px, line_max px, shot, `lines= glyphs=`) for every group `fit.py export` lists;
+    split mixed tables in `fit.SPLIT` by index (d0022-8: pause list 0-7, help 9+; d0043-3: labels 0-6, help 7-15,
+    values 16-24; cmn5: button bars c001.., book list c010-c015, notices). Button bars (cmn5 c001.., d0058-13,
+    d0059-3, d0061-10) align labels to icon graphics with full-width spaces: budget each label between icons.
+    Help bars at y=98 x0=-220 (pause help 0x011 at x=270: a scrolling ticker? check). Measure each from the probe
+    shots (`work/qa/probe/*/final.png`, crops with sheet.py --zoom).
+  - Place names (sce form `place`, ops 0x80C/0x804): not drawn by R1/R3 in s0116; find where they show (map screen?).
+  - Scenes that miss their proof on the marker build (route timing with longer text): items_book1/3/5 (s0096+book),
+    credits_72 (staff roll). Lengthen waits or mash in scenes.tsv; dream 2/3/5/6 windows still to probe.
+  - Torture line in game (all ASCII, double spaces) on both renderers; check thin styles (0008/0011) spacing.
+  - Then `boxes.py work/text.tsv docs/boxes.tsv` exit 0 = phase 5 done.
+  - Phase 6 notes: punctuation-only lines (~300, ………, ！？) need English punctuation (batches.py `needs_english`
+    skips them); copy `assets/batches.py` into tools/ and fit its ADAPTER (NEWLINE is a real "\n"; TOKEN `[XXXX]`);
+    translators get px budgets from docs/boxes.tsv and `fit.py check` as the fit lint.
 - **Open bugs:** none.
 - **Debug-tool limits:** a bare sNNNN warp keeps book 0, so dream scripts draw the real-world text window; each
   dream has its own window style (see dreamN_intro, items_bookN): add `book:N` to the setup when QA needs the real
