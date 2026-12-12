@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さて、次のパビリオンに\n来てみましたが……",
-   "en": ""
+   "en": "Well, I've come to the next pavilion, but..."
   },
   {
    "id": "0319.001",
@@ -14,14 +14,14 @@
    "speaker": "Isumi",
    "voice": 5405,
    "jp": "……あら？",
-   "en": ""
+   "en": "...Oh my?"
   },
   {
    "id": "0319.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうしたんですか？　伊澄さん",
-   "en": ""
+   "en": "What's wrong, Isumi-san?"
   },
   {
    "id": "0319.003",
@@ -29,14 +29,14 @@
    "speaker": "Isumi",
    "voice": 5406,
    "jp": "なにやら、後ろの方から気配が……",
-   "en": ""
+   "en": "I sense something... from\nsomewhere behind us..."
   },
   {
    "id": "0319.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……ヒナギクさん！？",
-   "en": ""
+   "en": "...Hinagiku-san?!"
   },
   {
    "id": "0319.005",
@@ -44,7 +44,7 @@
    "speaker": "Isumi",
    "voice": 5407,
    "jp": "やっぱり、ヒナギクさん……",
-   "en": ""
+   "en": "As I thought, Hinagiku-san..."
   },
   {
    "id": "0319.006",
@@ -52,14 +52,14 @@
    "speaker": "Hinagiku",
    "voice": 5387,
    "jp": "奇遇ね、こんな所で会うなんて。",
-   "en": ""
+   "en": "What a coincidence, running into you here."
   },
   {
    "id": "0319.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、奇遇も何も……",
-   "en": ""
+   "en": "Well, I wouldn't call it a coincidence..."
   },
   {
    "id": "0319.008",
@@ -67,7 +67,7 @@
    "speaker": "Isumi",
    "voice": 5408,
    "jp": "思いきりこちらを\n見てらしたようですけど……",
-   "en": ""
+   "en": "You seemed to be looking\nright at us, though..."
   },
   {
    "id": "0319.009",
@@ -75,7 +75,7 @@
    "speaker": "Hinagiku",
    "voice": 5388,
    "jp": "た、たまたまここにいただけよ！\n……えーっと……",
-   "en": ""
+   "en": "I-I just happened to be\nhere, that's all! ...Um..."
   },
   {
    "id": "0319.010",
@@ -83,7 +83,7 @@
    "speaker": "Hinagiku",
    "voice": 5389,
    "jp": "そ、そう、事件！\n私も最近の事件のこと気になるから！",
-   "en": ""
+   "en": "R-Right, the case! I'm curious\nabout these recent incidents too!"
   },
   {
    "id": "0319.011",
@@ -91,35 +91,35 @@
    "speaker": "Hinagiku",
    "voice": 5390,
    "jp": "だから、私は私でその、\n独自に調査しようとしてたのよ！",
-   "en": ""
+   "en": "So I was, um, going to\ninvestigate them on my own!"
   },
   {
    "id": "0319.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（って、そういえば……）",
-   "en": ""
+   "en": "(Wait, come to think of it...)"
   },
   {
    "id": "0319.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ヒナギクさんって\nナギスポの技術主任その二だって\n言われてたよなぁ……）",
-   "en": ""
+   "en": "(Hinagiku-san was supposed to\nbe Technical Chief Number Two\nof the Nagi Fair, wasn't she...?)"
   },
   {
    "id": "0319.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（もしかしたら何か新しい\n手がかりを教えてもらえるかも……）",
-   "en": ""
+   "en": "(Maybe she can give us some new clues...)"
   },
   {
    "id": "0319.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの、ヒナギクさん？\n盗難事件について、気になることって\nありませんか？",
-   "en": ""
+   "en": "Um, Hinagiku-san? Is there anything about\nthe thefts that's been bothering you?"
   },
   {
    "id": "0319.016",
@@ -127,14 +127,14 @@
    "speaker": "Hinagiku",
    "voice": 5391,
    "jp": "気になることねぇ……\nそういえば、盗まれるものは\n金属系のものが多い気がするの……",
-   "en": ""
+   "en": "Bothering me, huh... Come to\nthink of it, I feel like most of the\nstolen things are made of metal..."
   },
   {
    "id": "0319.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "やはり……。",
-   "en": ""
+   "en": "Just as I thought..."
   },
   {
    "id": "0319.018",
@@ -142,14 +142,14 @@
    "speaker": "Hinagiku",
    "voice": 5392,
    "jp": "『やはり』って……\nなにか、思うところでもあるの？",
-   "en": ""
+   "en": "\"Just as you thought\"? Do\nyou have something in mind?"
   },
   {
    "id": "0319.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえっ……\nな、なんとなくです……それに\nまだ、捜査中ですから、ね、伊澄さん？",
-   "en": ""
+   "en": "N-No... J-Just a hunch...\nBesides, the investigation is\nstill ongoing. Right, Isumi-san?"
   },
   {
    "id": "0319.020",
@@ -157,14 +157,14 @@
    "speaker": "Isumi",
    "voice": 5409,
    "jp": "そうですね\nたしかに、あのステッキは\n金属製でした。",
-   "en": ""
+   "en": "That is right. Indeed, that\nwalking stick was made of metal."
   },
   {
    "id": "0319.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、伊澄さんっ！",
-   "en": ""
+   "en": "I-Isumi-san!"
   },
   {
    "id": "0319.022",
@@ -172,14 +172,14 @@
    "speaker": "Hinagiku",
    "voice": 5393,
    "jp": "ふーん、もう、犯人の手がかりに\n行き着いているのね……",
-   "en": ""
+   "en": "Hmm, so you're already onto\na clue about the culprit..."
   },
   {
    "id": "0319.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いやぁ……ははは",
-   "en": ""
+   "en": "W-Well... hahaha."
   },
   {
    "id": "0319.024",
@@ -187,7 +187,7 @@
    "speaker": "Hinagiku",
    "voice": 5394,
    "jp": "まぁ、いいわ……\nこのナギスポには、私だって\n凄く力を入れてるんだから。",
-   "en": ""
+   "en": "Well, fine... I've put a lot of effort\ninto this Nagi Fair too, you know."
   },
   {
    "id": "0319.025",
@@ -195,28 +195,28 @@
    "speaker": "Hinagiku",
    "voice": 5395,
    "jp": "妨害する犯人は許せない。\nだから、私も犯人を捕まえたいって\n思っているの……。",
-   "en": ""
+   "en": "I can't forgive anyone who'd\nsabotage it. That's why I want\nto catch the culprit too..."
   },
   {
    "id": "0319.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん……",
-   "en": ""
+   "en": "Hinagiku-san..."
   },
   {
    "id": "0319.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そうですね……ヒナギクさんも\nナギスポの成功を願っている一人\nなんですよね……）",
-   "en": ""
+   "en": "(That's right... Hinagiku-san is one of the\npeople hoping the Nagi Fair will succeed...)"
   },
   {
    "id": "0319.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わかりました……",
-   "en": ""
+   "en": "I understand..."
   },
   {
    "id": "0319.029",
@@ -224,7 +224,7 @@
    "speaker": "Ayumu",
    "voice": 5373,
    "jp": "ふんふん、それで……？\n他に犯人の情報はないのかな？",
-   "en": ""
+   "en": "Uh-huh, uh-huh, and then...? Isn't there\nany other info on the culprit, maybe?"
   },
   {
    "id": "0319.030",
@@ -232,7 +232,7 @@
    "speaker": "Hinagiku",
    "voice": 5396,
    "jp": "……って",
-   "en": ""
+   "en": "...Wait."
   },
   {
    "id": "0319.031",
@@ -240,7 +240,7 @@
    "speaker": "Hinagiku",
    "voice": 5397,
    "jp": "あ、歩！？",
-   "en": ""
+   "en": "A-Ayumu?!"
   },
   {
    "id": "0319.032",
@@ -248,7 +248,7 @@
    "speaker": "Ayumu",
    "voice": 5374,
    "jp": "ヒナさん、おじゃましてます。",
-   "en": ""
+   "en": "Hi, Hina-san. Sorry to barge in."
   },
   {
    "id": "0319.033",
@@ -256,7 +256,7 @@
    "speaker": "Hinagiku",
    "voice": 5398,
    "jp": "あなた、なんでここにいるの？\n部外者は立ち入り禁止なのよ？",
-   "en": ""
+   "en": "What are you doing here?\nOutsiders aren't allowed in!"
   },
   {
    "id": "0319.034",
@@ -264,7 +264,7 @@
    "speaker": "Ayumu",
    "voice": 5375,
    "jp": "もちろん、取材ですよ\nほら、報道の自由ってやつかな。",
-   "en": ""
+   "en": "I'm covering the story, of course. You\nknow, freedom of the press, I guess?"
   },
   {
    "id": "0319.035",
@@ -272,14 +272,14 @@
    "speaker": "Ayumu",
    "voice": 5376,
    "jp": "私、これでも新聞記者なんだから。",
-   "en": ""
+   "en": "I may not look it, but I'm\na newspaper reporter!"
   },
   {
    "id": "0319.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さんが新聞記者！？）",
-   "en": ""
+   "en": "(Nishizawa-san is a newspaper reporter?!)"
   },
   {
    "id": "0319.037",
@@ -287,7 +287,7 @@
    "speaker": "Ayumu",
    "voice": 5377,
    "jp": "まあ、それはともかく……\nやっぱり、事件の手がかりについて\n三人で話してたのかな？",
-   "en": ""
+   "en": "Anyway, setting that aside...\nWere the three of you talking\nabout clues to the case, maybe?"
   },
   {
    "id": "0319.038",
@@ -295,7 +295,7 @@
    "speaker": "Hinagiku",
    "voice": 5399,
    "jp": "べ、別に何でもないわよ。\nそれより、歩、他の人に見つかる前に\n出て行ったほうがいいわよ？",
-   "en": ""
+   "en": "I-It's nothing. More importantly,\nAyumu, you'd better leave before\nanyone else finds you, okay?"
   },
   {
    "id": "0319.039",
@@ -303,7 +303,7 @@
    "speaker": "Ayumu",
    "voice": 5378,
    "jp": "えーっ、そんなぁ……",
-   "en": ""
+   "en": "Whaaat? Aw, come on..."
   },
   {
    "id": "0319.040",
@@ -311,7 +311,7 @@
    "speaker": "Ayumu",
    "voice": 5379,
    "jp": "せっかく、苦労して\n会場に潜り込んだのに……",
-   "en": ""
+   "en": "And after all the trouble I went\nto sneaking into the grounds..."
   },
   {
    "id": "0319.041",
@@ -319,14 +319,14 @@
    "speaker": "Ayumu",
    "voice": 5380,
    "jp": "ね、ハヤテくんからも\n何か言ってくれないかな？",
-   "en": ""
+   "en": "Hey, Hayate-kun, couldn't you\nsay something for me too, maybe?"
   },
   {
    "id": "0319.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ぼ、僕はただの探偵助手で……",
-   "en": ""
+   "en": "Huh? W-Well, I'm just a\ndetective's assistant..."
   },
   {
    "id": "0319.043",
@@ -334,14 +334,14 @@
    "speaker": "Ayumu",
    "voice": 5381,
    "jp": "……だめ？",
-   "en": ""
+   "en": "...No good?"
   },
   {
    "id": "0319.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えーっと……。\nそんなに見つめられても……",
-   "en": ""
+   "en": "Um... Even if you stare at me like that..."
   },
   {
    "id": "0319.045",
@@ -349,7 +349,7 @@
    "speaker": "Hinagiku",
    "voice": 5400,
    "jp": "だ、だめよ、いくら歩でも\n規則は規則なんだから……。\nもしも、他の人に見つかったら……",
-   "en": ""
+   "en": "N-No, Ayumu, not even for you. Rules are\nrules... If anyone else were to find you..."
   },
   {
    "id": "0319.046",
@@ -357,7 +357,7 @@
    "speaker": "Ayumu",
    "voice": 5382,
    "jp": "ヒナさん……\n私の事、心配してくれてるんだね……",
-   "en": ""
+   "en": "Hina-san... You're worried\nabout me, aren't you..."
   },
   {
    "id": "0319.047",
@@ -365,7 +365,7 @@
    "speaker": "Isumi",
    "voice": 5410,
    "jp": "ご一緒しましょうか、西沢さん。",
-   "en": ""
+   "en": "Shall we go together, Nishizawa-san?"
   },
   {
    "id": "0319.048",
@@ -373,7 +373,7 @@
    "speaker": "Hinagiku",
    "voice": 5401,
    "jp": "ええっ！？",
-   "en": ""
+   "en": "Whaaat?!"
   },
   {
    "id": "0319.049",
@@ -381,7 +381,7 @@
    "speaker": "Ayumu",
    "voice": 5383,
    "jp": "ホントに？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "0319.050",
@@ -389,7 +389,7 @@
    "speaker": "Isumi",
    "voice": 5411,
    "jp": "はい、大勢の方が\n楽しいですから。",
-   "en": ""
+   "en": "Yes. It is more fun with a crowd."
   },
   {
    "id": "0319.051",
@@ -397,7 +397,7 @@
    "speaker": "Ayumu",
    "voice": 5384,
    "jp": "やったー！　あ、だったら\nヒナさんのパビリオンに\n行ってみようよ、すぐ近くだし！",
-   "en": ""
+   "en": "Yay! Oh, then let's go see Hina-san's\npavilion! It's right nearby!"
   },
   {
    "id": "0319.052",
@@ -405,7 +405,7 @@
    "speaker": "Isumi",
    "voice": 5412,
    "jp": "それは素敵な提案ですね。\nそれじゃ、行きましょうか。",
-   "en": ""
+   "en": "What a lovely suggestion.\nWell then, shall we go?"
   },
   {
    "id": "0319.053",
@@ -413,7 +413,7 @@
    "speaker": "Hinagiku",
    "voice": 5402,
    "jp": "ち、ちょっと！？\n何勝手に決めてるのよ！",
-   "en": ""
+   "en": "H-Hold on?! Who said\nyou could decide that?!"
   },
   {
    "id": "0319.054",
@@ -421,7 +421,7 @@
    "speaker": "Hinagiku",
    "voice": 5403,
    "jp": "（で、でも\n　歩なら、私の事を考えて\n　きっと、別の提案を……）",
-   "en": ""
+   "en": "(B-But Ayumu will think of me and\nsuggest something else, I'm sure...)"
   },
   {
    "id": "0319.055",
@@ -429,7 +429,7 @@
    "speaker": "Ayumu",
    "voice": 5385,
    "jp": "みんな、こっちだよー、\nヒナギクさんのパビリオン！",
-   "en": ""
+   "en": "Everyone, this way!\nHinagiku-san's pavilion!"
   },
   {
    "id": "0319.056",
@@ -437,7 +437,7 @@
    "speaker": "Hinagiku",
    "voice": 5404,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0319.057",
@@ -445,7 +445,7 @@
    "speaker": "Isumi",
    "voice": 5413,
    "jp": "さあ、ハヤテさま\n私たちも行きましょう。",
-   "en": ""
+   "en": "Come, Hayate-sama, let us go as well."
   },
   {
    "id": "0319.058",
@@ -459,7 +459,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（なんか、すごく嫌がってますが……\nごめんなさい、ヒナギクさん……。）",
-   "en": ""
+   "en": "(She really seems to hate this...\nI'm sorry, Hinagiku-san...)"
   }
  ]
 }

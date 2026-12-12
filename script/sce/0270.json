@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ココが指定された場所……",
-   "en": ""
+   "en": "So this is the place they named..."
   },
   {
    "id": "0270.001",
@@ -14,7 +14,7 @@
    "speaker": "Nagi",
    "voice": 4829,
    "jp": "遅いぞ！　ハヤテ！",
-   "en": ""
+   "en": "You're late, Hayate!"
   },
   {
    "id": "0270.002",
@@ -22,14 +22,14 @@
    "speaker": "Sakuya",
    "voice": 4833,
    "jp": "なにやっとんねん！　ハヤテ！\n遅いやないか？",
-   "en": ""
+   "en": "What're ya doing, Hayate?!\nYou're late, ain't ya?"
   },
   {
    "id": "0270.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、遅いも何も……\n皆さん無事なんですか？",
-   "en": ""
+   "en": "L-Late or not... Are you all all right?"
   },
   {
    "id": "0270.004",
@@ -37,14 +37,14 @@
    "speaker": "Sakuya",
    "voice": 4817,
    "jp": "大丈夫も大丈夫や！\nこの通りピンピンしとるで。",
-   "en": ""
+   "en": "All right? Better than all\nright! See? Fit as a fiddle."
   },
   {
    "id": "0270.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……じゃあ、この予告状は……",
-   "en": ""
+   "en": "Huh... Then this calling card was..."
   },
   {
    "id": "0270.006",
@@ -52,14 +52,14 @@
    "speaker": "Sakuya",
    "voice": 4818,
    "jp": "ふふふ……自分、素直やな……",
-   "en": ""
+   "en": "Hehehe... You're a trusting one, ain't ya..."
   },
   {
    "id": "0270.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "0270.008",
@@ -67,14 +67,14 @@
    "speaker": "Sakuya",
    "voice": 4819,
    "jp": "はじめから、助けなんて\n必要なかったんや……",
-   "en": ""
+   "en": "I never needed rescuing in the first place..."
   },
   {
    "id": "0270.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な……僕をだましたんですね！？",
-   "en": ""
+   "en": "Wha... You tricked me?!"
   },
   {
    "id": "0270.010",
@@ -82,14 +82,14 @@
    "speaker": "Sakuya",
    "voice": 4820,
    "jp": "まぁ、平たくいうとそうやけど……\nただ、自分に伝えたいことがあってな……\n一人で来てもらいたかったんや……",
-   "en": ""
+   "en": "Well, to put it plain, yeah... But\nthere's something I wanted to tell\nya... so I needed ya to come alone..."
   },
   {
    "id": "0270.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕に伝えたいことって……",
-   "en": ""
+   "en": "Something you wanted to tell me...?"
   },
   {
    "id": "0270.012",
@@ -97,7 +97,7 @@
    "speaker": "Sakuya",
    "voice": 4821,
    "jp": "それはな……",
-   "en": ""
+   "en": "It's this..."
   },
   {
    "id": "0270.013",
@@ -105,14 +105,14 @@
    "speaker": "Nagi",
    "voice": 4830,
    "jp": "ハヤテが私たちをなかなか\n捕まえられないから\n鍛えようと思ってな……",
-   "en": ""
+   "en": "You're having so much trouble\ncatching us, Hayate, that I\nthought I'd toughen you up..."
   },
   {
    "id": "0270.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　き、鍛える？\n何かイヤな予感がする……",
-   "en": ""
+   "en": "Huh? T-Toughen me up? I've\ngot a bad feeling about this..."
   },
   {
    "id": "0270.015",
@@ -120,7 +120,7 @@
    "speaker": "Sakuya",
    "voice": 4834,
    "jp": "ウチらとハヤテは永遠のライバルや\nもっと、パワーアップしてもらわんとな。",
-   "en": ""
+   "en": "Us and Hayate are eternal rivals.\nWe need ya to power up a bit more."
   },
   {
    "id": "0270.016",
@@ -128,14 +128,14 @@
    "speaker": "Nagi",
    "voice": 4831,
    "jp": "ハヤテのために\nとっておきの猛獣を用意したぞ！\nほら、ハヤテがきたぞ！",
-   "en": ""
+   "en": "I've prepared a special wild beast just for\nyou, Hayate! Look, here comes Hayate!"
   },
   {
    "id": "0270.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "！？　……タマ！！",
-   "en": ""
+   "en": "?! ...Tama!!"
   },
   {
    "id": "0270.018",
@@ -143,14 +143,14 @@
    "speaker": "Tama?",
    "voice": 4836,
    "jp": "グッドイブニング、ハヤテ！\nまさか、堂々とお前をヤれる日が\n来るとはな！？",
-   "en": ""
+   "en": "Good evening, Hayate! Who'd have\nthought the day would come when I\ncould take you out fair and square?!"
   },
   {
    "id": "0270.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、何で日本語しゃべってるんですか！！\n少女の夢を壊さないためにも\n普段は喋らないはずじゃ……",
-   "en": ""
+   "en": "Wait, why are you speaking Japanese?!\nYou're not supposed to talk normally, so\nyou don't shatter a young girl's dreams..."
   },
   {
    "id": "0270.020",
@@ -158,14 +158,14 @@
    "speaker": "Tama?",
    "voice": 4837,
    "jp": "何言ってんだお前？\nこの世界では、動物といえども\n喋るのが常識だっつーの。",
-   "en": ""
+   "en": "The heck are you talking about?\nIn this world, even animals\ntalk. That's common sense, duh."
   },
   {
    "id": "0270.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ダァぁ〜！！　そうか、ココは\n咲夜さんの夢の中、何でもアリなのか！！）",
-   "en": ""
+   "en": "(Gaaah~!! Right, this is Sakuya-san's\ndream, so anything goes!!)"
   },
   {
    "id": "0270.022",
@@ -173,14 +173,14 @@
    "speaker": "Tama?",
    "voice": 4838,
    "jp": "でも、そんな事を言っていられるのも\n今のウチだけどな……\nすぐに、楽にしてやるよ……",
-   "en": ""
+   "en": "But you can only say stuff like\nthat while you still can... I'll put\nyou out of your misery real soon..."
   },
   {
    "id": "0270.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（え、ええと、完全に\n目がイっちゃってますけど……）",
-   "en": ""
+   "en": "(U-Um, his eyes have totally gone crazy...)"
   },
   {
    "id": "0270.024",
@@ -188,14 +188,14 @@
    "speaker": "Sakuya",
    "voice": 4835,
    "jp": "たまには追いかけられるのも\nええんとちゃうか？",
-   "en": ""
+   "en": "Being the one who's chased for\na change ain't so bad, right?"
   },
   {
    "id": "0270.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "よ、よくないですって！\nこ、こっちに来るな！　タマ！",
-   "en": ""
+   "en": "I-It's not good at all! D-Don't\ncome over here, Tama!"
   },
   {
    "id": "0270.026",
@@ -203,21 +203,21 @@
    "speaker": "Nagi",
    "voice": 4832,
    "jp": "タマもハヤテが好きなんだな！\nさすが、ハヤテだ！",
-   "en": ""
+   "en": "Tama loves Hayate too,\nI see! That's my Hayate!"
   },
   {
    "id": "0270.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、えーと\nとても好きなようには見えな……",
-   "en": ""
+   "en": "U-Um, he really doesn't\nlook like he loves m..."
   },
   {
    "id": "0270.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "た、助けて〜！！",
-   "en": ""
+   "en": "H-Help meee!!"
   },
   {
    "id": "0270.029",
@@ -225,7 +225,7 @@
    "speaker": "(narrator/system)",
    "voice": 4839,
    "jp": "ハヤテと猛獣の宴は\nこれからも毎晩のように続くのだった。\nお・し・ま・い。",
-   "en": ""
+   "en": "And so Hayate's feast with the wild beast\nwent on night after night. The. End."
   }
  ]
 }

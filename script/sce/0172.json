@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "黒マントの男……真犯人は\nいったいどこへ？",
-   "en": ""
+   "en": "The man in the black cape...\nWhere did the real culprit go?"
   },
   {
    "id": "0172.001",
@@ -14,14 +14,14 @@
    "speaker": "Maria",
    "voice": 3343,
    "jp": "残念ながら、闇夜の中へ\n姿を消しました。",
-   "en": ""
+   "en": "Unfortunately, he vanished\ninto the dark of night."
   },
   {
    "id": "0172.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃ、事件の真相は\n分からずじまいですか……。",
-   "en": ""
+   "en": "Then we'll never find out\nthe truth behind this case..."
   },
   {
    "id": "0172.003",
@@ -29,14 +29,14 @@
    "speaker": "Maria",
    "voice": 3344,
    "jp": "でも、ナギも無事に\n見つかったことですし。",
-   "en": ""
+   "en": "But at least Nagi has been found safe."
   },
   {
    "id": "0172.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ！　いったい今まで\nお嬢様はどこにいたんですか？",
-   "en": ""
+   "en": "Ah! Milady, where on earth\nwere you this whole time?"
   },
   {
    "id": "0172.005",
@@ -44,7 +44,7 @@
    "speaker": "Nagi",
    "voice": 3350,
    "jp": "そ、それはだな……。",
-   "en": ""
+   "en": "W-Well, you see..."
   },
   {
    "id": "0172.006",
@@ -52,14 +52,14 @@
    "speaker": "Maria",
    "voice": 3345,
    "jp": "どうやら、ずっと大広間に\nいたみたいなんです。",
-   "en": ""
+   "en": "It seems she was in the\ngreat hall the entire time."
   },
   {
    "id": "0172.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ？　でも、大広間は\n何度も探しましたけど、\nお嬢様の姿はありませんでしたよ。",
-   "en": ""
+   "en": "Huh? But we searched the great hall\nover and over, and Milady wasn't there."
   },
   {
    "id": "0172.008",
@@ -67,7 +67,7 @@
    "speaker": "Nagi",
    "voice": 3351,
    "jp": "こ、細かいことは気にするな！",
-   "en": ""
+   "en": "D-Don't worry about the details!"
   },
   {
    "id": "0172.009",
@@ -75,7 +75,7 @@
    "speaker": "(narrator/system)",
    "voice": 3360,
    "jp": "実は、大広間のソファの後ろに\n落ちたマリアへのプレゼントを\n取ろうとした時に……",
-   "en": ""
+   "en": "The truth is, when she tried to grab\nMaria's present, which had fallen\nbehind the sofa in the great hall..."
   },
   {
    "id": "0172.010",
@@ -83,7 +83,7 @@
    "speaker": "(narrator/system)",
    "voice": 3361,
    "jp": "勢いあまって壁に激突！\nマリア達に発見されるまで\n気を失っていたナギであった。",
-   "en": ""
+   "en": "...she overdid it and slammed into\nthe wall! Nagi was out cold until\nMaria and the others found her."
   },
   {
    "id": "0172.011",
@@ -91,7 +91,7 @@
    "speaker": "(narrator/system)",
    "voice": 3362,
    "jp": "ふぅ〜やれやれなヤツらだぜ〜。",
-   "en": ""
+   "en": "Phew~ What a bunch, I tell ya~"
   },
   {
    "id": "0172.012",
@@ -99,7 +99,7 @@
    "speaker": "Sakuya",
    "voice": 3421,
    "jp": "……ちゅうことで、\n前ふりはここまでや。さっさと\nサプライズパーティーしよか〜。",
-   "en": ""
+   "en": "...So anyway, that's enough warm-up.\nLet's hurry up and do the surprise party~"
   },
   {
    "id": "0172.013",
@@ -107,14 +107,14 @@
    "speaker": "Nagi",
    "voice": 3417,
    "jp": "さ、咲夜っ！",
-   "en": ""
+   "en": "S-Sakuya!"
   },
   {
    "id": "0172.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん、ぶっちゃけましたね……。",
-   "en": ""
+   "en": "Sakuya-san, you just blurted it out..."
   },
   {
    "id": "0172.015",
@@ -122,7 +122,7 @@
    "speaker": "Sakuya",
    "voice": 3422,
    "jp": "可哀想やけど、計画のネタばらしは\nもう済んどるんや、ナギ。",
-   "en": ""
+   "en": "Sorry to say it, but the plan's\nalready been spilled, Nagi."
   },
   {
    "id": "0172.016",
@@ -130,7 +130,7 @@
    "speaker": "Nagi",
    "voice": 3418,
    "jp": "咲夜ー！\n何ということをしてくれたのだっ！\nお前のせいで台無しではないかっ！",
-   "en": ""
+   "en": "Sakuyaaa! What have you done?!\nYou've ruined everything!"
   },
   {
    "id": "0172.017",
@@ -138,7 +138,7 @@
    "speaker": "Isumi",
    "voice": 3414,
    "jp": "計画のことを話したのは私です。\n咲夜は悪くありません。",
-   "en": ""
+   "en": "I am the one who told them about\nthe plan. It is not Sakuya's fault."
   },
   {
    "id": "0172.018",
@@ -146,7 +146,7 @@
    "speaker": "Nagi",
    "voice": 3419,
    "jp": "むむむ……！！",
-   "en": ""
+   "en": "Mmmgh...!!"
   },
   {
    "id": "0172.019",
@@ -154,7 +154,7 @@
    "speaker": "Sakuya",
    "voice": 3423,
    "jp": "せっかくのパーティーなんやし、\nカリカリするなや、ナギ。",
-   "en": ""
+   "en": "It's a party, so don't\nget all worked up, Nagi."
   },
   {
    "id": "0172.020",
@@ -162,7 +162,7 @@
    "speaker": "Sakuya",
    "voice": 3424,
    "jp": "サプライズにはならへん\nかったけど、マリアさんのために\n頑張ったことに変わりはないやろ。",
-   "en": ""
+   "en": "It wasn't much of a surprise,\nbut ya still worked hard for\nMaria-san. That ain't changed."
   },
   {
    "id": "0172.021",
@@ -170,7 +170,7 @@
    "speaker": "Nagi",
    "voice": 3420,
    "jp": "……分かった。\n今夜の主役はマリアだ。\n文句は言わないでおこう。",
-   "en": ""
+   "en": "...Fine. Tonight's star is Maria.\nI'll keep my complaints to myself."
   },
   {
    "id": "0172.022",
@@ -178,7 +178,7 @@
    "speaker": "Sakuya",
    "voice": 3425,
    "jp": "えらいで、ナギ！\nマリアさんも、ええ主を持ったな！",
-   "en": ""
+   "en": "Good on ya, Nagi! Maria-san,\nya got yourself a fine master!"
   },
   {
    "id": "0172.023",
@@ -186,7 +186,7 @@
    "speaker": "Maria",
    "voice": 3416,
    "jp": "えぇ。ナギは世界一の\nご主人様です！",
-   "en": ""
+   "en": "Yes. Nagi is the best master in the world!"
   },
   {
    "id": "0172.024",
@@ -194,7 +194,7 @@
    "speaker": "Nagi",
    "voice": 3411,
    "jp": "気を取り直して……\nマリアに捧げる\nサプライズパーティーを開催する！",
-   "en": ""
+   "en": "Let's start over... I hereby open the\nsurprise party in Maria's honor!"
   },
   {
    "id": "0172.025",
@@ -202,7 +202,7 @@
    "speaker": "Nagi",
    "voice": 3355,
    "jp": "マリア、いつもありがとう。\nこれは私からの感謝の気持ちだ。\nありがたく受け取るがいい！",
-   "en": ""
+   "en": "Maria, thank you for everything. This\nis my gratitude. Accept it with thanks!"
   },
   {
    "id": "0172.026",
@@ -210,7 +210,7 @@
    "speaker": "Maria",
    "voice": 3348,
    "jp": "ナギ……嬉しい。\n本当にありがとう！",
-   "en": ""
+   "en": "Nagi... I'm so happy. Thank you so much!"
   },
   {
    "id": "0172.027",
@@ -218,14 +218,14 @@
    "speaker": "Isumi",
    "voice": 3415,
    "jp": "ふふっ。色々ありましたが、\nこれで一件落着ですね。",
-   "en": ""
+   "en": "Hehe. A lot happened, but\nnow the case is closed."
   },
   {
    "id": "0172.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕もいつかマリアさんみたいに\nお嬢様にサプライズパーティーを\n開いてほしいですね〜。",
-   "en": ""
+   "en": "Someday I'd like Milady to throw me a\nsurprise party too, like Maria-san~"
   },
   {
    "id": "0172.029",
@@ -233,14 +233,14 @@
    "speaker": "Sakuya",
    "voice": 3426,
    "jp": "アホ！　十年早いわ！\nもっと笑いのスキルを磨いてから、\n出直してこいや！",
-   "en": ""
+   "en": "Ya dummy! Ten years too early! Go polish\nyour comedy skills and come back after!"
   },
   {
    "id": "0172.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いだっ！\n本気モードで\nしばかないでくださいっ！",
-   "en": ""
+   "en": "Ow! Please don't smack\nme in full-power mode!"
   },
   {
    "id": "0172.031",
@@ -248,21 +248,21 @@
    "speaker": "Sakuya",
    "voice": 3427,
    "jp": "これは愛の鞭や！\n有り難くしばかれとけや！",
-   "en": ""
+   "en": "This is tough love! Be grateful\nand take your smackin'!"
   },
   {
    "id": "0172.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわぁっ！　脳天に直撃したぁ！\nフラフラする……だんだん視界が\nぼやけて……えっ？　えぇっ！？",
-   "en": ""
+   "en": "Waah! Right on the noggin! I'm\nall woozy... My vision's getting\nblurry... Huh? Whaaat?!"
   },
   {
    "id": "0172.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、ここは……どこだ？",
-   "en": ""
+   "en": "Wh-Where... am I?"
   },
   {
    "id": "0172.034",
@@ -270,14 +270,14 @@
    "speaker": "Sakuya",
    "voice": 3428,
    "jp": "気が付いたか？　ハヤテ。",
-   "en": ""
+   "en": "Ya awake, Hayate?"
   },
   {
    "id": "0172.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、咲夜さんっ。\n気のせいか地面が揺れてるような……\nここはいったいどこなんですか？",
-   "en": ""
+   "en": "S-Sakuya-san. Is it just me, or is the\nground swaying...? Where on earth are we?"
   },
   {
    "id": "0172.036",
@@ -285,21 +285,21 @@
    "speaker": "Sakuya",
    "voice": 3429,
    "jp": "『タイ』タニック号の上や。",
-   "en": ""
+   "en": "On board the \"Tie\"-tanic."
   },
   {
    "id": "0172.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えぇっ！？\n確か沈没したはずじゃ……！\nこ、これはデジャブ！？",
-   "en": ""
+   "en": "Whaaat?! Didn't that\nsink...?! Th-This is deja vu?!"
   },
   {
    "id": "0172.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわぁっ！\n壁が破れて水がぁーー！！",
-   "en": ""
+   "en": "Waaah! The wall's burst and\nthe water's coming iiin!!"
   },
   {
    "id": "0172.039",
@@ -307,14 +307,14 @@
    "speaker": "Sakuya",
    "voice": 3430,
    "jp": "……悪いが、酸素ボンベは\nウチの分しかあらへんねん。\n達者でな〜、ハヤテ！",
-   "en": ""
+   "en": "...Sorry, but there's only one oxygen tank,\nand it's mine. Take care now, Hayate~!"
   },
   {
    "id": "0172.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そんなぁーーー！！\nゴボゴボゴボゴボーー！！",
-   "en": ""
+   "en": "N-No waaay!! Glub glub glub glub!!"
   },
   {
    "id": "0172.041",
@@ -322,7 +322,7 @@
    "speaker": "(narrator/system)",
    "voice": 3363,
    "jp": "かくして、迷探偵ハヤテの\n悪夢は果てしなく\n続いていくのだった……。",
-   "en": ""
+   "en": "And so, the nightmare of Hayate, the\ngreat defective, went on without end..."
   }
  ]
 }

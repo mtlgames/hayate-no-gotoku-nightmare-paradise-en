@@ -5,33 +5,33 @@
    "id": "0179.n00",
    "form": "place",
    "jp": "東廊下\n",
-   "en": ""
+   "en": "East Corridor"
   },
   {
    "id": "0179.n01",
    "form": "place",
    "jp": "広間兼リビング\n",
-   "en": ""
+   "en": "Hall and Living Room"
   },
   {
    "id": "0179.n02",
    "form": "place",
    "jp": "西廊下\n",
-   "en": ""
+   "en": "West Corridor"
   },
   {
    "id": "0179.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "東廊下に来ましたが、\n……静まり返ってますね。",
-   "en": ""
+   "en": "We've reached the East\nCorridor, but... it's dead silent."
   },
   {
    "id": "0179.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここまでひと気がないと、\n心細くなっちゃいますね。",
-   "en": ""
+   "en": "With nobody around at all,\nit starts to feel lonely."
   },
   {
    "id": "0179.002",
@@ -39,21 +39,21 @@
    "speaker": "Maria",
    "voice": 3495,
    "jp": "四姉妹の他に、数名の使用人が\nいるとうかがっていたのですが、\n見当たりませんね。",
-   "en": ""
+   "en": "I heard there were a few servants besides\nthe four sisters, but I don't see any."
   },
   {
    "id": "0179.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いったい、この城は\nどうなってるんでしょう……。",
-   "en": ""
+   "en": "What on earth is going\non with this castle..."
   },
   {
    "id": "0179.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ひぇっ！　\n今、嗚き声が……！\nま、まさか……化け猫！？",
-   "en": ""
+   "en": "Eek! Just now, a cry...! D-Don't\ntell me... a ghost cat?!"
   },
   {
    "id": "0179.005",
@@ -61,7 +61,7 @@
    "speaker": "Isumi",
    "voice": 3472,
    "jp": "は、ハヤテさま！",
-   "en": ""
+   "en": "H-Hayate-sama!"
   },
   {
    "id": "0179.006",
@@ -76,21 +76,21 @@
    "speaker": "Isumi",
    "voice": 3473,
    "jp": "今、窓の外に人影が……",
-   "en": ""
+   "en": "Just now, there was a figure\noutside the window..."
   },
   {
    "id": "0179.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは三階ですよ？\n人影があるわけ……",
-   "en": ""
+   "en": "This is the third floor, you know?\nThere's no way a figure could be..."
   },
   {
    "id": "0179.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわっ！！\n今、本当に人影が……！",
-   "en": ""
+   "en": "Whoa!! There really was\na figure just now...!"
   },
   {
    "id": "0179.010",
@@ -98,14 +98,14 @@
    "speaker": "Maria",
    "voice": 3496,
    "jp": "私は何も見えませんでした。\n気のせいじゃありません？",
-   "en": ""
+   "en": "I didn't see anything. Isn't\nit just your imagination?"
   },
   {
    "id": "0179.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "気のせいならいいのですが……。",
-   "en": ""
+   "en": "I hope it is just my imagination..."
   },
   {
    "id": "0179.012",
@@ -113,35 +113,35 @@
    "speaker": "Maria",
    "voice": 3497,
    "jp": "この先は行き止まりのようです。\n引き返しますか？",
-   "en": ""
+   "en": "It looks like this is a dead\nend. Shall we turn back?"
   },
   {
    "id": "0179.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "闇雲に探すよりも\nもう少し情報を集めることにします。",
-   "en": ""
+   "en": "Rather than searching blindly, I'll\ngather a little more information."
   },
   {
    "id": "0179.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とにかく、この城の構造を\n知る必要がありますね。",
-   "en": ""
+   "en": "Anyway, we need to know\nthe layout of this castle."
   },
   {
    "id": "0179.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "この城に詳しい人物に\n話を聞いてみましょう。",
-   "en": ""
+   "en": "Let's ask someone who\nknows this castle well."
   },
   {
    "id": "0179.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん、城の構造を\n簡単に説明してくれませんか？",
-   "en": ""
+   "en": "Isumi-san, could you briefly\nexplain the layout of the castle?"
   },
   {
    "id": "0179.017",
@@ -149,7 +149,7 @@
    "speaker": "Isumi",
    "voice": 3474,
    "jp": "中庭を囲んで、四方に\n北棟、東塔、南棟、西塔が\n建っています。",
-   "en": ""
+   "en": "Around the courtyard, on its four sides,\nstand the North Wing, the East Tower,\nthe South Wing and the West Tower."
   },
   {
    "id": "0179.018",
@@ -157,28 +157,28 @@
    "speaker": "Maria",
    "voice": 3498,
    "jp": "ここは東廊下ですから、\nどこかに東塔へつながる扉が\nあるはずです。",
-   "en": ""
+   "en": "This is the East Corridor, so there should\nbe a door to the East Tower somewhere."
   },
   {
    "id": "0179.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、この先は行き止まりです。\n隠し扉でもない限り……。",
-   "en": ""
+   "en": "But this is a dead end. Unless\nthere's some hidden door..."
   },
   {
    "id": "0179.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ？　ここの壁だけ\n音の響きが違います。",
-   "en": ""
+   "en": "Huh? Only this part of the\nwall sounds different."
   },
   {
    "id": "0179.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "壁が薄いようですね。",
-   "en": ""
+   "en": "The wall seems to be thin."
   },
   {
    "id": "0179.022",
@@ -186,21 +186,21 @@
    "speaker": "Maria",
    "voice": 3499,
    "jp": "その壁の向こうに、\n隠し扉でもあるんでしょうか。",
-   "en": ""
+   "en": "Could there be a hidden\ndoor behind that wall?"
   },
   {
    "id": "0179.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おそらくそうだと思います。\nベニヤ板で出来ているようなので、\n簡単に破れそうですけど……。",
-   "en": ""
+   "en": "I think there probably is. It\nlooks like it's made of plywood,\nso it should break easily, but..."
   },
   {
    "id": "0179.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ！　破れた！",
-   "en": ""
+   "en": "Ah! It broke!"
   },
   {
    "id": "0179.025",
@@ -208,14 +208,14 @@
    "speaker": "Maria",
    "voice": 3500,
    "jp": "壁の向こうに、何かあります。",
-   "en": ""
+   "en": "There's something behind the wall."
   },
   {
    "id": "0179.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "扉ですね！",
-   "en": ""
+   "en": "It's a door!"
   },
   {
    "id": "0179.027",
@@ -223,7 +223,7 @@
    "speaker": "Sakuya",
    "voice": 3518,
    "jp": "方向から見て、\nこの隠し扉は東塔に\n繋がっとるようやな。",
-   "en": ""
+   "en": "Judgin' by the direction, this hidden door\nlooks like it leads to the East Tower."
   },
   {
    "id": "0179.028",
@@ -231,21 +231,21 @@
    "speaker": "Maria",
    "voice": 3501,
    "jp": "ハヤテ君、とりあえず\nその扉、開けてみましょうか？",
-   "en": ""
+   "en": "Hayate-kun, why don't we try\nopening that door for now?"
   },
   {
    "id": "0179.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わ、わかりましたっ。\n……えいっ！",
-   "en": ""
+   "en": "R-Right. ...Hup!"
   },
   {
    "id": "0179.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……開きません。\nこの扉にも\n鍵がかかってますね。",
-   "en": ""
+   "en": "...It won't open. This door is locked too."
   },
   {
    "id": "0179.031",
@@ -253,14 +253,14 @@
    "speaker": "Maria",
    "voice": 3502,
    "jp": "西塔と東塔には、\n鍵がなければ行けないと\nいうことですか。",
-   "en": ""
+   "en": "So we can't get into the West Tower\nor the East Tower without keys."
   },
   {
    "id": "0179.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それにしても、\nいったい、ヒナギクさんは\nどこへ行ったんでしょうか？",
-   "en": ""
+   "en": "Still, where on earth did Hinagiku-san go?"
   },
   {
    "id": "0179.033",
@@ -268,14 +268,14 @@
    "speaker": "Maria",
    "voice": 3503,
    "jp": "残るは北棟と南棟です。\n二手に別れて、\n手分けして探しましょう。",
-   "en": ""
+   "en": "That leaves the North Wing\nand the South Wing. Let's split\ninto two groups and search."
   },
   {
    "id": "0179.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね！",
-   "en": ""
+   "en": "You're right!"
   }
  ]
 }

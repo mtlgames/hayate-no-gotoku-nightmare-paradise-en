@@ -5,46 +5,46 @@
    "id": "0248.n00",
    "form": "place",
    "jp": "選手控え室\n",
-   "en": ""
+   "en": "Players' Locker Room"
   },
   {
    "id": "0248.n01",
    "form": "place",
    "jp": "選手控え室前\n",
-   "en": ""
+   "en": "Outside the Locker Room"
   },
   {
    "id": "0248.n02",
    "form": "place",
    "jp": "テニスコート脇\n",
-   "en": ""
+   "en": "Courtside"
   },
   {
    "id": "0248.n03",
    "form": "place",
    "jp": "テニスコート\n",
-   "en": ""
+   "en": "Tennis Court"
   },
   {
    "id": "0248.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "控え室に戻ってきたけど……\nあ、ヒナギクさんがいる……。",
-   "en": ""
+   "en": "I'm back at the locker room...\nOh, Hinagiku-san is here..."
   },
   {
    "id": "0248.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ヒナギクさんが来る前に\nテーピングをしておきたかったけど）",
-   "en": ""
+   "en": "(I wanted to get my wrist taped\nbefore Hinagiku-san got here, but...)"
   },
   {
    "id": "0248.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ケガのことを知られるわけには\nいかないからな……\nテーピングは後にしよう……）",
-   "en": ""
+   "en": "(I can't let her find out about my\ninjury... I'll do the taping later...)"
   },
   {
    "id": "0248.003",
@@ -59,7 +59,7 @@
    "speaker": "Hinagiku",
    "voice": 4391,
    "jp": "あら、ハヤテ君、早いわね。\nあ、そうだ！",
-   "en": ""
+   "en": "Oh, Hayate-kun, you're early. Oh, right!"
   },
   {
    "id": "0248.005",
@@ -67,14 +67,14 @@
    "speaker": "Hinagiku",
    "voice": 4392,
    "jp": "さっき、歩と愛沢さんが来て\nこれをハヤテ君に渡して欲しいって",
-   "en": ""
+   "en": "Ayumu and Aizawa-san came\nby a bit ago and asked me to\ngive you these, Hayate-kun."
   },
   {
    "id": "0248.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、これは……？",
-   "en": ""
+   "en": "Wh-What are these...?"
   },
   {
    "id": "0248.007",
@@ -82,21 +82,21 @@
    "speaker": "Hinagiku",
    "voice": 4393,
    "jp": "お守りは歩からで\nラケットは愛沢さんからよ。",
-   "en": ""
+   "en": "The good-luck charm is from Ayumu,\nand the racket is from Aizawa-san."
   },
   {
    "id": "0248.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "へぇ。",
-   "en": ""
+   "en": "Wow."
   },
   {
    "id": "0248.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（二人には、後で会ったら\nお礼をいっておかなきゃ。）",
-   "en": ""
+   "en": "(I'll have to thank them\nboth when I see them later.)"
   },
   {
    "id": "0248.010",
@@ -104,26 +104,26 @@
    "speaker": "Hinagiku",
    "voice": 4394,
    "jp": "みんなも応援してくれてるし\n頑張らなくちゃね、ハヤテ君！",
-   "en": ""
+   "en": "Everyone's cheering for us, so we\nhave to do our best, Hayate-kun!"
   },
   {
    "id": "0248.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、頑張りましょう！",
-   "en": ""
+   "en": "Yes, let's do our best!"
   },
   {
    "id": "0248.012",
    "form": "msg",
    "jp": "試合前で道具が散乱している……。",
-   "en": ""
+   "en": "Gear is scattered everywhere\nbefore the matches..."
   },
   {
    "id": "0248.013",
    "form": "msg",
    "jp": "どのロッカーも使われている\nみたいで空いてないみたいだ……。",
-   "en": ""
+   "en": "Every locker seems to be in\nuse. None of them are free..."
   }
  ]
 }

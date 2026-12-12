@@ -6,28 +6,28 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とりあえず、お嬢様の件は\nあの作戦が上手くいってくれれば……）",
-   "en": ""
+   "en": "(As for Milady... I just hope\nthat plan works out...)"
   },
   {
    "id": "0220.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……でも\n本当にお嬢様はやる気になって\nくれるんでしょうか……",
-   "en": ""
+   "en": "Sigh... But will Milady really\nget fired up about this?"
   },
   {
    "id": "0220.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いけない、今は\nヒナギクさんとの練習に集中しなきゃ……）",
-   "en": ""
+   "en": "(No, I need to focus on practice\nwith Hinagiku-san right now...)"
   },
   {
    "id": "0220.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お待たせしました\nヒナギクさん。",
-   "en": ""
+   "en": "Sorry to keep you waiting, Hinagiku-san."
   },
   {
    "id": "0220.004",
@@ -35,21 +35,21 @@
    "speaker": "Hinagiku",
    "voice": 4128,
    "jp": "遅いわよ。ハヤテ君。",
-   "en": ""
+   "en": "You're late, Hayate-kun."
   },
   {
    "id": "0220.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "す、すみません\nちょっと準備に手間取ってしまって。",
-   "en": ""
+   "en": "S-Sorry. Getting ready took me\na little longer than I expected."
   },
   {
    "id": "0220.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（それにしても、ヒナギクさん、\nテニスウェア似合うな……）",
-   "en": ""
+   "en": "(Still... that tennis wear\nreally suits Hinagiku-san...)"
   },
   {
    "id": "0220.007",
@@ -57,14 +57,14 @@
    "speaker": "Hinagiku",
    "voice": 4129,
    "jp": "ん？　どうしたの？",
-   "en": ""
+   "en": "Hm? What's wrong?"
   },
   {
    "id": "0220.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いや、テニスウェアが\n似合いますね、ヒナギクさん。",
-   "en": ""
+   "en": "N-Nothing, it's just... your tennis\nwear looks great on you, Hinagiku-san."
   },
   {
    "id": "0220.009",
@@ -72,14 +72,14 @@
    "speaker": "Hinagiku",
    "voice": 4130,
    "jp": "ちょ、ちょっと！\nまじめに練習する気あるの？",
-   "en": ""
+   "en": "H-Hey! Are you even\nserious about practicing?"
   },
   {
    "id": "0220.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "す、すみません……",
-   "en": ""
+   "en": "S-Sorry..."
   },
   {
    "id": "0220.011",
@@ -87,14 +87,14 @@
    "speaker": "Hinagiku",
    "voice": 4131,
    "jp": "そ、それじゃ……\n早速、練習を始めるわよ。",
-   "en": ""
+   "en": "W-Well then... Let's get practice started."
   },
   {
    "id": "0220.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0220.013",
@@ -102,21 +102,21 @@
    "speaker": "Hinagiku",
    "voice": 4132,
    "jp": "ハヤテ君って\nテニスの経験はあるの？",
-   "en": ""
+   "en": "Hayate-kun, have you ever played tennis?"
   },
   {
    "id": "0220.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、一応、テニスのコーチの\nアルバイトをしてました！",
-   "en": ""
+   "en": "Yes, sort of! I used to work\npart-time as a tennis coach!"
   },
   {
    "id": "0220.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まぁ、アルバイトなんで\nお子さんとか、初心者の担当でしたけど。",
-   "en": ""
+   "en": "Well, it was only part-time, so I\nmostly handled kids and beginners."
   },
   {
    "id": "0220.016",
@@ -124,7 +124,7 @@
    "speaker": "Hinagiku",
    "voice": 4133,
    "jp": "そ、そうなんだ……",
-   "en": ""
+   "en": "O-Oh, really..."
   },
   {
    "id": "0220.017",
@@ -132,14 +132,14 @@
    "speaker": "Hinagiku",
    "voice": 4134,
    "jp": "ハヤテ君が経験者なら話は早いわ。\nじゃあ、練習もかねて\n一回ゲームしましょ。",
-   "en": ""
+   "en": "If you've played before, Hayate-kun,\nthat makes things easy. Then let's\nplay a game, as practice."
   },
   {
    "id": "0220.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0220.019",
@@ -147,7 +147,7 @@
    "speaker": "Hinagiku",
    "voice": 4135,
    "jp": "それじゃ、サーブは\n私からでいいかしら？",
-   "en": ""
+   "en": "Then, mind if I serve first?"
   },
   {
    "id": "0220.020",
@@ -162,14 +162,14 @@
    "speaker": "Hinagiku",
    "voice": 4136,
    "jp": "それじゃ、行くわよ！",
-   "en": ""
+   "en": "Here I come!"
   },
   {
    "id": "0220.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあっ！",
-   "en": ""
+   "en": "Hah!"
   },
   {
    "id": "0220.023",
@@ -177,14 +177,14 @@
    "speaker": "Hinagiku",
    "voice": 4137,
    "jp": "ナイスレシーブ！",
-   "en": ""
+   "en": "Nice return!"
   },
   {
    "id": "0220.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いやぁ、久々で\n力が入り過ぎちゃいました。",
-   "en": ""
+   "en": "W-Well, it's been a while, so I\nput a little too much into it."
   },
   {
    "id": "0220.025",
@@ -192,21 +192,21 @@
    "speaker": "Hinagiku",
    "voice": 4138,
    "jp": "あんなリターンを返されたら\n私もがんばらないといけないわね。",
-   "en": ""
+   "en": "If you're going to send back returns\nlike that, I'll have to try harder too."
   },
   {
    "id": "0220.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ははは、それじゃ\n今度は僕がサーブを……",
-   "en": ""
+   "en": "Hahaha, then it's my turn to serve..."
   },
   {
    "id": "0220.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いきますっ！",
-   "en": ""
+   "en": "Here goes!"
   },
   {
    "id": "0220.028",
@@ -214,14 +214,14 @@
    "speaker": "Hinagiku",
    "voice": 4139,
    "jp": "やぁっ！",
-   "en": ""
+   "en": "Hyah!"
   },
   {
    "id": "0220.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "すごいリターンですね！\nさすが、ヒナギクさんです！",
-   "en": ""
+   "en": "What a return! That's\nHinagiku-san for you!"
   },
   {
    "id": "0220.030",
@@ -229,14 +229,14 @@
    "speaker": "Hinagiku",
    "voice": 4140,
    "jp": "まだまだこれからよ。",
-   "en": ""
+   "en": "I'm just getting started."
   },
   {
    "id": "0220.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ははは…\n手加減してくださいね……。",
-   "en": ""
+   "en": "Hahaha... Please go easy on me..."
   },
   {
    "id": "0220.032",
@@ -244,7 +244,7 @@
    "speaker": "Hinagiku",
    "voice": 4141,
    "jp": "ふふふ、私は練習でも\n手を抜いたりはしないわよ。",
-   "en": ""
+   "en": "Hehe, I never hold back,\nnot even in practice."
   },
   {
    "id": "0220.033",
@@ -258,7 +258,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（大会まで僕の身がもつかな……）",
-   "en": ""
+   "en": "(Will I even survive until\nthe tournament...?)"
   },
   {
    "id": "0220.035",
@@ -266,7 +266,7 @@
    "speaker": "Hinagiku",
    "voice": 4142,
    "jp": "さぁ、まだまだ行くわよ！",
-   "en": ""
+   "en": "Come on, there's plenty\nmore where that came from!"
   },
   {
    "id": "0220.036",
@@ -274,7 +274,7 @@
    "speaker": "Hinagiku",
    "voice": 4143,
    "jp": "さすが、ハヤテ君ね。\nなかなか楽しめたわ。",
-   "en": ""
+   "en": "That's Hayate-kun for\nyou. That was pretty fun."
   },
   {
    "id": "0220.037",
@@ -289,14 +289,14 @@
    "speaker": "Hinagiku",
    "voice": 4144,
    "jp": "でも、まだまだ練習が必要ね。",
-   "en": ""
+   "en": "But you still need a lot more practice."
   },
   {
    "id": "0220.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "といいますと？",
-   "en": ""
+   "en": "Meaning...?"
   },
   {
    "id": "0220.040",
@@ -304,14 +304,14 @@
    "speaker": "Hinagiku",
    "voice": 4145,
    "jp": "ハヤテ君が不得意な戦略や\nそれに付随する技術の部分を\nこれから、重点的に練習しましょ。",
-   "en": ""
+   "en": "From now on, let's focus on strategy,\nyour weak point, Hayate-kun, and\nthe technique that goes with it."
   },
   {
    "id": "0220.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はは……が、がんばります。",
-   "en": ""
+   "en": "Haha... I-I'll do my best."
   },
   {
    "id": "0220.042",
@@ -319,21 +319,21 @@
    "speaker": "Hinagiku",
    "voice": 4146,
    "jp": "それじゃ、今日の練習は\nこれぐらいにして、明日から\nまた、頑張りましょう！",
-   "en": ""
+   "en": "Okay, let's call it a day for\npractice. Starting tomorrow,\nlet's keep working hard!"
   },
   {
    "id": "0220.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、よろしくお願いします！",
-   "en": ""
+   "en": "Yes, I'll be counting on you!"
   },
   {
    "id": "0220.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ヒナギクさんと、毎日テニスの練習か…\nけ…結構、大変そうだなあ……）",
-   "en": ""
+   "en": "(Tennis practice with Hinagiku-san every\nday, huh... Th-That sounds pretty rough...)"
   }
  ]
 }

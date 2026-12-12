@@ -5,60 +5,60 @@
    "id": "0236.n00",
    "form": "place",
    "jp": "テニスコート脇\n",
-   "en": ""
+   "en": "Courtside"
   },
   {
    "id": "0236.n01",
    "form": "place",
    "jp": "選手控え室\n",
-   "en": ""
+   "en": "Players' Locker Room"
   },
   {
    "id": "0236.n02",
    "form": "place",
    "jp": "テニスコート内\n",
-   "en": ""
+   "en": "On the Tennis Court"
   },
   {
    "id": "0236.n03",
    "form": "place",
    "jp": "三千院邸内\n",
-   "en": ""
+   "en": "Sanzenin Mansion"
   },
   {
    "id": "0236.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここが、テニスコートか……",
-   "en": ""
+   "en": "So this is the tennis court..."
   },
   {
    "id": "0236.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（さすが、設備は充実してるなぁ……）",
-   "en": ""
+   "en": "(The facilities here really are top-notch...)"
   },
   {
    "id": "0236.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、ここには誰もいないみたいだな……",
-   "en": ""
+   "en": "But it doesn't look like anyone's here..."
   },
   {
    "id": "0236.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ、咲夜さんがいる……）",
-   "en": ""
+   "en": "(Oh, there's Sakuya-san...)"
   },
   {
    "id": "0236.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん。",
-   "en": ""
+   "en": "Sakuya-san."
   },
   {
    "id": "0236.005",
@@ -66,14 +66,14 @@
    "speaker": "Sakuya",
    "voice": 4345,
    "jp": "なんや、ハヤテやないか。\nこないなところでどないしたんや？",
-   "en": ""
+   "en": "Well, if it ain't Hayate. What're\nya doin' in a place like this?"
   },
   {
    "id": "0236.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "実は、ヒナギクさんと\n練習をすることになったんですが……",
-   "en": ""
+   "en": "Actually, I'm supposed to practice\nwith Hinagiku-san, but..."
   },
   {
    "id": "0236.007",
@@ -81,14 +81,14 @@
    "speaker": "Sakuya",
    "voice": 4346,
    "jp": "そいつは\n気合いがはいっとるな。",
-   "en": ""
+   "en": "Sounds like she's real fired up."
   },
   {
    "id": "0236.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、\nお嬢様が大会に\n乗り気でないのが気になって。",
-   "en": ""
+   "en": "But I'm worried that Milady\nisn't keen on the tournament."
   },
   {
    "id": "0236.009",
@@ -96,14 +96,14 @@
    "speaker": "Sakuya",
    "voice": 4347,
    "jp": "まぁ、ナギをその気にさすんは\n難しいやろうな……。",
-   "en": ""
+   "en": "Well, gettin' Nagi in the\nmood is gonna be tough..."
   },
   {
    "id": "0236.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……\nなにか良い方法は\nないでしょうか？",
-   "en": ""
+   "en": "Y-Yes... Is there some good way to do it?"
   },
   {
    "id": "0236.011",
@@ -111,14 +111,14 @@
    "speaker": "Sakuya",
    "voice": 4348,
    "jp": "うーん、せやなぁ……\nナギの食指が動きそうな\nスポ根物のアニメを見せるのはどうや？",
-   "en": ""
+   "en": "Hmm, lemme see... How 'bout\nshowin' her a sports anime,\nthe kinda thing Nagi'd go for?"
   },
   {
    "id": "0236.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "アニメですか……。",
-   "en": ""
+   "en": "An anime, huh..."
   },
   {
    "id": "0236.013",
@@ -126,14 +126,14 @@
    "speaker": "Sakuya",
    "voice": 4349,
    "jp": "せや、効果は一時的かもしれへんが\nあれこれヘタを打つよりは\nずっと効果的やと思うで。",
-   "en": ""
+   "en": "Yup. It might only work for a while,\nbut I bet it'll work way better than\nfumblin' around with other stuff."
   },
   {
    "id": "0236.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういわれると\nそうかもしれませんね。",
-   "en": ""
+   "en": "When you put it that way, you may be right."
   },
   {
    "id": "0236.015",
@@ -141,21 +141,21 @@
    "speaker": "Sakuya",
    "voice": 4350,
    "jp": "ワタルにでも\n相談したらどや？",
-   "en": ""
+   "en": "Why don'tcha ask Wataru about it?"
   },
   {
    "id": "0236.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ありがとうございます。\nワタル君に相談してみます。",
-   "en": ""
+   "en": "Thank you. I'll ask Wataru-kun."
   },
   {
    "id": "0236.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そういえば、ワタル君は\nビデオを返してもらうために\nお屋敷に来るってマリアさんが……）",
-   "en": ""
+   "en": "(Come to think of it, Maria-san\nsaid Wataru-kun was coming to the\nmansion to get his videos back...)"
   },
   {
    "id": "0236.018",
@@ -163,14 +163,14 @@
    "speaker": "Sakuya",
    "voice": 4351,
    "jp": "それはそうと、なぁ自分\n生徒会長さん、豪華賞品について\n何かいうてなかったか？",
-   "en": ""
+   "en": "By the way, pal, did Madam President\nsay anything to ya about a luxury prize?"
   },
   {
    "id": "0236.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "豪華賞品？",
-   "en": ""
+   "en": "A luxury prize?"
   },
   {
    "id": "0236.020",
@@ -178,14 +178,14 @@
    "speaker": "Sakuya",
    "voice": 4352,
    "jp": "せや、噂によると\n大会の優勝者には、豪華賞品が\n与えられるらしいんや。",
-   "en": ""
+   "en": "Yup. Rumor has it the tournament\nwinner gets a luxury prize."
   },
   {
    "id": "0236.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうなんですか？",
-   "en": ""
+   "en": "Is that so?"
   },
   {
    "id": "0236.022",
@@ -193,14 +193,14 @@
    "speaker": "Sakuya",
    "voice": 4353,
    "jp": "なにせ、白皇学院主催の大会で\n豪華賞品というくらいやから……\nきっと、国宝級のお宝に違いないで！",
-   "en": ""
+   "en": "I mean, if a tournament run by Hakuo\nAcademy is callin' it a luxury prize... it's\ngotta be national-treasure-level loot!"
   },
   {
    "id": "0236.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "0236.024",
@@ -208,14 +208,14 @@
    "speaker": "Sakuya",
    "voice": 4354,
    "jp": "なんや、興味ないんか？",
-   "en": ""
+   "en": "What, ya ain't interested?"
   },
   {
    "id": "0236.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そういうわけでもないんですが……\nとりあえず、お屋敷にもどってみるか……）",
-   "en": ""
+   "en": "(It's not that I'm not... Anyway, I'd\nbetter head back to the mansion...)"
   },
   {
    "id": "0236.026",
@@ -223,19 +223,19 @@
    "speaker": "Sakuya",
    "voice": 4355,
    "jp": "なんや、自分。\nワタルには相談したんか？",
-   "en": ""
+   "en": "Hey, you. Did ya talk to Wataru yet?"
   },
   {
    "id": "0236.027",
    "form": "msg",
    "jp": "ここからだと\nテニスコート全体がよく見えるな……。",
-   "en": ""
+   "en": "From here I can see the\nwhole tennis court..."
   },
   {
    "id": "0236.028",
    "form": "msg",
    "jp": "こういう木の裏って\n誰かが隠れてたりして……。",
-   "en": ""
+   "en": "Someone could be hiding\nbehind a tree like this..."
   }
  ]
 }

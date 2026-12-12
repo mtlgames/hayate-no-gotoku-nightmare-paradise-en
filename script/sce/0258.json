@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん、昨日の夜\n本当は何をしてました？",
-   "en": ""
+   "en": "Sakuya-san, what were you\nreally doing last night?"
   },
   {
    "id": "0258.001",
@@ -14,14 +14,14 @@
    "speaker": "Sakuya",
    "voice": 4658,
    "jp": "自分、どうしたんや？\nいきなり、そないな質問して……",
-   "en": ""
+   "en": "What's with you? Hitting me with a\nquestion like that outta nowhere..."
   },
   {
    "id": "0258.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえっ！\nな、なんとなく聞いてみただけです。\nははは……",
-   "en": ""
+   "en": "N-No reason! I-I was just\nasking, that's all. Hahaha..."
   },
   {
    "id": "0258.003",
@@ -29,14 +29,14 @@
    "speaker": "Sakuya",
    "voice": 4659,
    "jp": "自分、いくら、ウチかて、\nレディや、そないな質問は失礼やで？",
-   "en": ""
+   "en": "C'mon, even I'm a lady, ya know.\nAsking that kinda thing is rude!"
   },
   {
    "id": "0258.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうですよね……\nし、失礼しました。",
-   "en": ""
+   "en": "R-Right... I-I'm sorry."
   },
   {
    "id": "0258.005",
@@ -44,21 +44,21 @@
    "speaker": "Sakuya",
    "voice": 4660,
    "jp": "まぁ、わかればいいんや……\nで、なんで昨日の夜のことが\n聞きたいんや？",
-   "en": ""
+   "en": "Well, long as ya get it... So why\nd'ya wanna know about last night?"
   },
   {
    "id": "0258.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それが、気になることがあって……",
-   "en": ""
+   "en": "Well, something's been bothering me..."
   },
   {
    "id": "0258.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん、確か昨日の夜は\nお嬢様と電話してたと\n言ってましたよね。",
-   "en": ""
+   "en": "Sakuya-san, you said you were on the\nphone with Milady last night, didn't you?"
   },
   {
    "id": "0258.008",
@@ -66,7 +66,7 @@
    "speaker": "Sakuya",
    "voice": 4661,
    "jp": "そ、そうやけど……",
-   "en": ""
+   "en": "Y-Yeah, so what..."
   },
   {
    "id": "0258.009",
@@ -74,21 +74,21 @@
    "speaker": "Sakuya",
    "voice": 4662,
    "jp": "昨日は楽しかったで！\nナギとは普段からよく話しとるけど\nあんなに長電話したのは久しぶりや！",
-   "en": ""
+   "en": "Last night was a blast! Me and\nNagi talk all the time, but it's been\nages since we had a call that long!"
   },
   {
    "id": "0258.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……\nその件なんですけど……",
-   "en": ""
+   "en": "Um... About that..."
   },
   {
    "id": "0258.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様は、ずっとひとりで\n携帯ゲームをしていたと\n言ってるんですよね……",
-   "en": ""
+   "en": "Milady says she was playing a handheld\ngame by herself the whole time..."
   },
   {
    "id": "0258.012",
@@ -96,14 +96,14 @@
    "speaker": "Sakuya",
    "voice": 4663,
    "jp": "え？　ほんまに？",
-   "en": ""
+   "en": "Huh? Seriously?"
   },
   {
    "id": "0258.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さっき、そう言ってましたよ……",
-   "en": ""
+   "en": "That's what she told me just now..."
   },
   {
    "id": "0258.014",
@@ -111,14 +111,14 @@
    "speaker": "Sakuya",
    "voice": 4664,
    "jp": "自分も人が悪いわぁ……\nそれならそうと、\nはよ言ってくれたらええのに！",
-   "en": ""
+   "en": "Aw, you're a sneaky one... If that's\nhow it is, ya shoulda said so sooner!"
   },
   {
    "id": "0258.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういう問題でも\nないと思うんですが……",
-   "en": ""
+   "en": "I don't think that's really the issue..."
   },
   {
    "id": "0258.016",
@@ -126,7 +126,7 @@
    "speaker": "Sakuya",
    "voice": 4665,
    "jp": "甘いで、自分。\n芸人にとってアドリブは命なんやで！",
-   "en": ""
+   "en": "Too naive, you. For a comedian,\nad-libbing is everything!"
   },
   {
    "id": "0258.017",
@@ -134,7 +134,7 @@
    "speaker": "Sakuya",
    "voice": 4666,
    "jp": "その……アドリブを\nもてあそばれるやなんて……",
-   "en": ""
+   "en": "And to have my ad-libs\ntoyed with like that..."
   },
   {
    "id": "0258.018",
@@ -142,7 +142,7 @@
    "speaker": "(narrator/system)",
    "voice": 4683,
    "jp": "要は、スターが驚かされて\nマジリアクションをしているのを\n高みの見物したようなものだな",
-   "en": ""
+   "en": "In other words, it's like sitting\nback and watching a star get\npranked into a genuine reaction."
   },
   {
    "id": "0258.019",
@@ -150,14 +150,14 @@
    "speaker": "Sakuya",
    "voice": 4667,
    "jp": "ものすごく、おいしい……\nもとい、傷つくもんなんやで？",
-   "en": ""
+   "en": "It's comedy gold... I mean,\nit really hurts, ya know?"
   },
   {
    "id": "0258.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ええと、この場合……\n普通はウソという物では……",
-   "en": ""
+   "en": "U-Um, in this case... wouldn't\nthat normally be called a lie..."
   },
   {
    "id": "0258.021",
@@ -165,14 +165,14 @@
    "speaker": "Sakuya",
    "voice": 4668,
    "jp": "甘い！　甘いで自分！\nネタや！　ネタ！",
-   "en": ""
+   "en": "Naive! Way too naive! It's a bit! A bit!"
   },
   {
    "id": "0258.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ネ、ネタですか……",
-   "en": ""
+   "en": "A-A bit, huh..."
   },
   {
    "id": "0258.023",
@@ -180,14 +180,14 @@
    "speaker": "Sakuya",
    "voice": 4669,
    "jp": "そうや！\nどんな話にもオチがつかなあかん！",
-   "en": ""
+   "en": "That's right! Every story's\ngotta have a punchline!"
   },
   {
    "id": "0258.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういうものなのですか……",
-   "en": ""
+   "en": "Is that how it works..."
   },
   {
    "id": "0258.025",
@@ -195,7 +195,7 @@
    "speaker": "Sakuya",
    "voice": 4670,
    "jp": "そういうもんや！\nそれが関西に生まれた女の宿命や！",
-   "en": ""
+   "en": "That's how it works! It's the\ndestiny of every gal born in Kansai!"
   },
   {
    "id": "0258.026",
@@ -203,14 +203,14 @@
    "speaker": "Sakuya",
    "voice": 4671,
    "jp": "せやのに、重要なオチを\n奪ってしまったんやで、自分！\n責任はとってもらうで？",
-   "en": ""
+   "en": "And you went and stole my big punchline!\nYou're gonna take responsibility, got it?"
   },
   {
    "id": "0258.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "責任をとるといっても……",
-   "en": ""
+   "en": "Take responsibility? But how..."
   },
   {
    "id": "0258.028",
@@ -218,7 +218,7 @@
    "speaker": "Sakuya",
    "voice": 4672,
    "jp": "ということで、昨日、ウチは\n一人で読書しておったということで\n手を打っとこか。",
-   "en": ""
+   "en": "So here's the deal: last night I was reading\na book all by myself. Let's leave it at that."
   },
   {
    "id": "0258.029",
@@ -226,14 +226,14 @@
    "speaker": "Sakuya",
    "voice": 4673,
    "jp": "ええな？",
-   "en": ""
+   "en": "Got it?"
   },
   {
    "id": "0258.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（『ええな？』と言われましても……）",
-   "en": ""
+   "en": "(\"Got it?\" she says...)"
   },
   {
    "id": "0258.031",
@@ -241,14 +241,14 @@
    "speaker": "Sakuya",
    "voice": 4674,
    "jp": "ああ、ええ本やった！\nホンマ、感動したで！",
-   "en": ""
+   "en": "Ah, what a great book!\nSeriously, it moved me!"
   },
   {
    "id": "0258.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ、あからさまに\n嘘なんですが……）",
-   "en": ""
+   "en": "(Th-That's an obvious lie...)"
   },
   {
    "id": "0258.033",
@@ -256,7 +256,7 @@
    "speaker": "Ayumu",
    "voice": 4647,
    "jp": "おはようございます\n咲夜さん！",
-   "en": ""
+   "en": "Good morning, Sakuya-san!"
   },
   {
    "id": "0258.034",
@@ -264,7 +264,7 @@
    "speaker": "Sakuya",
    "voice": 4675,
    "jp": "お、西沢さんやないか！\nおはようさん！",
-   "en": ""
+   "en": "Oh, if it ain't Nishizawa-san! Mornin'!"
   },
   {
    "id": "0258.035",
@@ -272,7 +272,7 @@
    "speaker": "Isumi",
    "voice": 4652,
    "jp": "皆様、お揃いのようで……",
-   "en": ""
+   "en": "It seems everyone is gathered..."
   },
   {
    "id": "0258.036",
@@ -280,7 +280,7 @@
    "speaker": "Sakuya",
    "voice": 4676,
    "jp": "伊澄さんもおったんか\nとりあえず、おはようさん！",
-   "en": ""
+   "en": "Isumi-san, you're here\ntoo, huh. Anyway, mornin'!"
   },
   {
    "id": "0258.037",
@@ -288,7 +288,7 @@
    "speaker": "Ayumu",
    "voice": 4648,
    "jp": "ところで、なんの話をしてたのかな？",
-   "en": ""
+   "en": "So, what were you two\ntalking about, I wonder?"
   },
   {
    "id": "0258.038",
@@ -296,7 +296,7 @@
    "speaker": "Sakuya",
    "voice": 4677,
    "jp": "それがな……ハヤテが\n昨日の夜のこと聞いてくるねん！",
-   "en": ""
+   "en": "Well, see... Hayate keeps\nasking about last night!"
   },
   {
    "id": "0258.039",
@@ -304,7 +304,7 @@
    "speaker": "Ayumu",
    "voice": 4649,
    "jp": "昨日の夜のことですか？\n楽しかったですよね、咲夜さん！",
-   "en": ""
+   "en": "About last night? That was so\nmuch fun, wasn't it, Sakuya-san!"
   },
   {
    "id": "0258.040",
@@ -312,7 +312,7 @@
    "speaker": "Sakuya",
    "voice": 4678,
    "jp": "なっ！\nい、イキナリ何ゆうとんねん！",
-   "en": ""
+   "en": "Wha?! Wh-What're ya\nsaying all of a sudden?!"
   },
   {
    "id": "0258.041",
@@ -320,7 +320,7 @@
    "speaker": "Isumi",
    "voice": 4653,
    "jp": "あの……西沢さん……",
-   "en": ""
+   "en": "Um... Nishizawa-san..."
   },
   {
    "id": "0258.042",
@@ -328,7 +328,7 @@
    "speaker": "Isumi",
    "voice": 4654,
    "jp": "昨日の夜のことは、ほら……\nたしか、六人だけの秘密だと……",
-   "en": ""
+   "en": "Last night was, you will recall... supposed\nto be a secret among the six of us..."
   },
   {
    "id": "0258.043",
@@ -336,7 +336,7 @@
    "speaker": "Sakuya",
    "voice": 4679,
    "jp": "せやせや！\nって、何、追い討ちかけとるんや！",
-   "en": ""
+   "en": "Yeah, yeah! Wait, why're ya piling on?!"
   },
   {
    "id": "0258.044",
@@ -352,7 +352,7 @@
    "speaker": "Sakuya",
    "voice": 4680,
    "jp": "と、とにかくや……\nウチは用事があるさかい……",
-   "en": ""
+   "en": "A-Anyway... I got stuff to do, so..."
   },
   {
    "id": "0258.046",
@@ -360,7 +360,7 @@
    "speaker": "Sakuya",
    "voice": 4681,
    "jp": "うまく、ハヤテに嘘つくんやで！\nええな？",
-   "en": ""
+   "en": "Make sure ya lie to Hayate\nreal smooth! Got it?"
   },
   {
    "id": "0258.047",
@@ -368,7 +368,7 @@
    "speaker": "Ayumu",
    "voice": 4650,
    "jp": "う、うん、がんばってみる！",
-   "en": ""
+   "en": "O-Okay, I'll give it a try!"
   },
   {
    "id": "0258.048",
@@ -376,14 +376,14 @@
    "speaker": "Isumi",
    "voice": 4656,
    "jp": "うーん、どうしたものでしょうか……",
-   "en": ""
+   "en": "Hmm, whatever shall I do..."
   },
   {
    "id": "0258.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（えーと、小声のつもりでも\nしっかり聞こえてるんですけど……）",
-   "en": ""
+   "en": "(Umm, they may think they're\nwhispering, but I can hear every word...)"
   },
   {
    "id": "0258.050",
@@ -391,7 +391,7 @@
    "speaker": "(narrator/system)",
    "voice": 4684,
    "jp": "小さいことは気にするな、少年",
-   "en": ""
+   "en": "Don't sweat the small stuff, young man."
   },
   {
    "id": "0258.051",
@@ -399,7 +399,7 @@
    "speaker": "Sakuya",
    "voice": 4682,
    "jp": "ほな、ウチは先を急ぐで！",
-   "en": ""
+   "en": "Okay, I gotta run!"
   },
   {
    "id": "0258.052",
@@ -407,7 +407,7 @@
    "speaker": "Ayumu",
    "voice": 4651,
    "jp": "ちょ、ちょっと！\nま、待ってくれないかな！",
-   "en": ""
+   "en": "H-Hey! C-Could you wait up, maybe?!"
   },
   {
    "id": "0258.053",
@@ -415,21 +415,21 @@
    "speaker": "Isumi",
    "voice": 4657,
    "jp": "あわわ……\n皆さん、私も参ります〜",
-   "en": ""
+   "en": "Oh dear... Everyone, I am coming too..."
   },
   {
    "id": "0258.054",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……西沢さんも伊澄さんも、\nいなくなっちゃったけど……）",
-   "en": ""
+   "en": "(...Now Nishizawa-san and\nIsumi-san are gone too...)"
   },
   {
    "id": "0258.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とりあえず、二人を探して、\n昨日の夜のこと聞いてみるか……）",
-   "en": ""
+   "en": "(For now, I guess I'll find those two\nand ask them about last night...)"
   }
  ]
 }

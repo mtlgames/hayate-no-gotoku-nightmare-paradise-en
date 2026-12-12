@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっと……",
-   "en": ""
+   "en": "Ummm..."
   },
   {
    "id": "0260.001",
@@ -14,7 +14,7 @@
    "speaker": "Ayumu",
    "voice": 4704,
    "jp": "もしかして自転車のこと？\nこれはね、こうやって伸ばして\n組み立てると……",
-   "en": ""
+   "en": "Are you wondering about the bike,\nmaybe? See, you extend it like\nthis and put it together and..."
   },
   {
    "id": "0260.002",
@@ -22,14 +22,14 @@
    "speaker": "Ayumu",
    "voice": 4705,
    "jp": "ほら、自転車！",
-   "en": ""
+   "en": "Ta-da, a bicycle!"
   },
   {
    "id": "0260.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ち、小さい……\nどこからどうみても\n三輪車と同じくらいだよな……）",
-   "en": ""
+   "en": "(Sm-Small... No matter how you look at\nit, it's about the size of a tricycle...)"
   },
   {
    "id": "0260.004",
@@ -37,14 +37,14 @@
    "speaker": "Ayumu",
    "voice": 4706,
    "jp": "凄いでしょ！",
-   "en": ""
+   "en": "Pretty cool, right?"
   },
   {
    "id": "0260.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、そんなに小さい自転車\n乗れるんですか？",
-   "en": ""
+   "en": "But can you actually ride a bike that small?"
   },
   {
    "id": "0260.006",
@@ -52,7 +52,7 @@
    "speaker": "Ayumu",
    "voice": 4707,
    "jp": "うん！　もちろんだよ！\nちょっと乗りにくいけど、\nこうやってまたげば……",
-   "en": ""
+   "en": "Yep! Of course! It's a little hard to\nride, but if you straddle it like this..."
   },
   {
    "id": "0260.007",
@@ -60,21 +60,21 @@
    "speaker": "Ayumu",
    "voice": 4708,
    "jp": "ほら！　ちゃんと乗れるでしょ！",
-   "en": ""
+   "en": "See! I can totally ride it, right?"
   },
   {
    "id": "0260.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（確かに乗れてるけど……）",
-   "en": ""
+   "en": "(She's riding it, all right, but...)"
   },
   {
    "id": "0260.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（まるでサーカスでよく見る、\n動物が自転車に乗ってる芸みたい……）",
-   "en": ""
+   "en": "(It's just like one of those circus acts\nwhere an animal rides a bicycle...)"
   },
   {
    "id": "0260.010",
@@ -82,14 +82,14 @@
    "speaker": "Ayumu",
    "voice": 4709,
    "jp": "昨日の夜も大活躍したんだよ。\nこれでみんなを助けたんだ。",
-   "en": ""
+   "en": "It was a huge help last night,\ntoo. I used it to save everybody."
   },
   {
    "id": "0260.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "昨日の夜？　みんなを助けた？",
-   "en": ""
+   "en": "Last night? Save everybody?"
   },
   {
    "id": "0260.012",
@@ -97,14 +97,14 @@
    "speaker": "Ayumu",
    "voice": 4710,
    "jp": "あっ、あ、ちがう、ちがう！\nなんでもない……かな、えへへ",
-   "en": ""
+   "en": "Ah, n-no, no, that's wrong! It's\nnothing... I guess? Ehehe..."
   },
   {
    "id": "0260.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、昨日の夜のこと……",
-   "en": ""
+   "en": "Nishizawa-san, about last night..."
   },
   {
    "id": "0260.014",
@@ -112,35 +112,35 @@
    "speaker": "Ayumu",
    "voice": 4711,
    "jp": "あ、授業が始まっちゃうよ！\n急ごう、ハヤテ君！",
-   "en": ""
+   "en": "Oh, class is gonna start!\nLet's hurry, Hayate-kun!"
   },
   {
    "id": "0260.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（結局、肝心な所が聞けなかった……\n仕方がない……\n放課後にまた聞いてみるか）",
-   "en": ""
+   "en": "(In the end, I couldn't ask her the\nimportant part... Oh well... I'll\ntry asking again after school.)"
   },
   {
    "id": "0260.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って……クラウスさんに約束したのに\n結局、遅刻するんですね、僕……",
-   "en": ""
+   "en": "Wait... I promised Klaus-san, and I'm\nstill going to be late after all, aren't I..."
   },
   {
    "id": "0260.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さてと、放課後になったし\n捜査を再開するかな……",
-   "en": ""
+   "en": "Well then, school's out, so I guess\nI'll resume my investigation..."
   },
   {
    "id": "0260.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まずは、西沢さんを探しに\n部室にいってみるか……。",
-   "en": ""
+   "en": "First, I'll go look for\nNishizawa-san in the club room..."
   },
   {
    "id": "0260.019",
@@ -148,7 +148,7 @@
    "speaker": "Sakuya",
    "voice": 4718,
    "jp": "みんな、今日も『怪盗倶楽部』に\n集まってくれてありがとな！",
-   "en": ""
+   "en": "Everybody, thanks for showing up at\nthe \"Phantom Thief Club\" again today!"
   },
   {
    "id": "0260.020",
@@ -156,7 +156,7 @@
    "speaker": "Sakuya",
    "voice": 4719,
    "jp": "今日、集まってもらったのは他でもない\n今夜の仕事についての打ち合わせや！",
-   "en": ""
+   "en": "The reason I called ya here today is none\nother than to go over tonight's job!"
   },
   {
    "id": "0260.021",
@@ -164,7 +164,7 @@
    "speaker": "Nagi",
    "voice": 4716,
    "jp": "うむ！　さっさと片付けてしまおう！",
-   "en": ""
+   "en": "Mm! Let's get it over with quickly!"
   },
   {
    "id": "0260.022",
@@ -172,7 +172,7 @@
    "speaker": "Maria",
    "voice": 4713,
    "jp": "あの……前から思ってたんですけど\n人のものを盗むのって\nあんまりよくないと思いますけど……",
-   "en": ""
+   "en": "Um... I've been thinking this for a\nwhile, but I don't think stealing\nother people's things is very nice..."
   },
   {
    "id": "0260.023",
@@ -180,7 +180,7 @@
    "speaker": "Sakuya",
    "voice": 4720,
    "jp": "なにゆうとんねん！　マリアさん！\nウチらが盗んどるお宝は\n不当な手段で奪われたものばかりや",
-   "en": ""
+   "en": "What're ya saying, Maria-san?!\nEvery treasure we steal was taken\nby crooked means in the first place!"
   },
   {
    "id": "0260.024",
@@ -188,7 +188,7 @@
    "speaker": "Nagi",
    "voice": 4717,
    "jp": "うむ。　正義を貫くためには\n時として強引な手段をとらざるを\n得ないこともある……",
-   "en": ""
+   "en": "Mm. To uphold justice, one must\nsometimes resort to forceful methods..."
   },
   {
    "id": "0260.025",
@@ -196,7 +196,7 @@
    "speaker": "Sakuya",
    "voice": 4721,
    "jp": "さすがナギ！\n話しがわかるやないか！",
-   "en": ""
+   "en": "That's Nagi for ya! You get it!"
   },
   {
    "id": "0260.026",
@@ -204,7 +204,7 @@
    "speaker": "Maria",
    "voice": 4714,
    "jp": "とりあえず、今日の作戦について\nご説明いたしますね！",
-   "en": ""
+   "en": "Well then, let me explain today's plan!"
   },
   {
    "id": "0260.027",
@@ -212,7 +212,7 @@
    "speaker": "Sakuya",
    "voice": 4722,
    "jp": "マリアさんも人がわるいわぁ、\nきちんと準備してるやないか……",
-   "en": ""
+   "en": "Aw, Maria-san, you're a sly one. Ya\nwent and got everything ready..."
   },
   {
    "id": "0260.028",
@@ -220,21 +220,21 @@
    "speaker": "Maria",
    "voice": 4715,
    "jp": "私にできることは、\nキッチリと準備をして、皆さんの危険を\n少しでも回避することですから……",
-   "en": ""
+   "en": "What I can do is prepare thoroughly, so you\ncan all avoid even a little bit of danger..."
   },
   {
    "id": "0260.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さんを探しに部室に来てみたら\nとんでもないところに出くわしたぞ……）",
-   "en": ""
+   "en": "(I came to the club room looking\nfor Nishizawa-san, and I've\nstumbled onto something huge...)"
   },
   {
    "id": "0260.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（怪しいと思って覗いてみたら……\nやっぱり咲夜さんたちが……）",
-   "en": ""
+   "en": "(I thought it looked suspicious,\nso I peeked in... and sure enough,\nit's Sakuya-san and the others...)"
   },
   {
    "id": "0260.031",
@@ -242,7 +242,7 @@
    "speaker": "Isumi",
    "voice": 4712,
    "jp": "咲夜、なにやら\n人の気配を感じます……",
-   "en": ""
+   "en": "Sakuya, I sense someone's presence..."
   },
   {
    "id": "0260.032",
@@ -250,14 +250,14 @@
    "speaker": "Sakuya",
    "voice": 4724,
    "jp": "な、なんやて！\n今の話、聞かれたらまずいで！",
-   "en": ""
+   "en": "Wh-What'd ya say?! It's bad news\nif anyone heard what we just said!"
   },
   {
    "id": "0260.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ま、まずい！　見つかった！\n　いったん逃げよう！）",
-   "en": ""
+   "en": "(Uh-oh! They found me! I'd\nbetter get out of here for now!)"
   }
  ]
 }

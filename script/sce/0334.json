@@ -5,74 +5,74 @@
    "id": "0334.n00",
    "form": "place",
    "jp": "鷲ノ宮探偵事務所\n",
-   "en": ""
+   "en": "Saginomiya Detectives"
   },
   {
    "id": "0334.n01",
    "form": "place",
    "jp": "万博会場・ロボット前\n",
-   "en": ""
+   "en": "Fairgrounds: By the Robot"
   },
   {
    "id": "0334.n02",
    "form": "place",
    "jp": "歴史パビリオン\n",
-   "en": ""
+   "en": "History Pavilion"
   },
   {
    "id": "0334.n03",
    "form": "place",
    "jp": "万博会場・エントランス\n",
-   "en": ""
+   "en": "Fairgrounds: Entrance"
   },
   {
    "id": "0334.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず\n万博会場に来てはみたけど……",
-   "en": ""
+   "en": "Well, I came to the\nfairgrounds for now, but..."
   },
   {
    "id": "0334.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれは\nお嬢様とマリアさん……",
-   "en": ""
+   "en": "Ah, that's Milady and Maria-san..."
   },
   {
    "id": "0334.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さんが見つかるまで\n話しかけられないな……）",
-   "en": ""
+   "en": "(I can't talk to them\nuntil I find Isumi-san...)"
   },
   {
    "id": "0334.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まずは、伊澄さんを探そう……",
-   "en": ""
+   "en": "First, let's look for Isumi-san..."
   },
   {
    "id": "0334.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さんが見つかるまで\n話しかけられないな……）",
-   "en": ""
+   "en": "(I can't talk to them\nuntil I find Isumi-san...)"
   },
   {
    "id": "0334.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まずは、伊澄さんを探そう……",
-   "en": ""
+   "en": "First, let's look for Isumi-san..."
   },
   {
    "id": "0334.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、マリアさん！",
-   "en": ""
+   "en": "Milady, Maria-san!"
   },
   {
    "id": "0334.007",
@@ -80,42 +80,42 @@
    "speaker": "Nagi",
    "voice": 5725,
    "jp": "おお、やっと来たか！\n待ちくたびれたぞ。",
-   "en": ""
+   "en": "Oh, you're finally here!\nI'm tired of waiting."
   },
   {
    "id": "0334.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "すみません、お嬢様\n準備に手間取りまして……",
-   "en": ""
+   "en": "I'm sorry, Milady. The\npreparations took a while..."
   },
   {
    "id": "0334.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、よく見るとここって……",
-   "en": ""
+   "en": "Wait, now that I look closely, this place..."
   },
   {
    "id": "0334.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー、何でマジカルデストロイの\n巨大像があったりするんですか？",
-   "en": ""
+   "en": "Um, why is there a giant statue\nfrom Magical Destroy here?"
   },
   {
    "id": "0334.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おまけにジェットコースターや\nアクション専用のステージまで……",
-   "en": ""
+   "en": "Plus a roller coaster, and even\na stage just for action shows..."
   },
   {
    "id": "0334.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "思いきりお嬢様専用のにおいが\nしますけど……？",
-   "en": ""
+   "en": "This reeks of being made\njust for you, Milady...?"
   },
   {
    "id": "0334.013",
@@ -123,7 +123,7 @@
    "speaker": "Nagi",
    "voice": 5726,
    "jp": "うん？　今さら何を言っているのだ？",
-   "en": ""
+   "en": "Hm? What are you saying at this point?"
   },
   {
    "id": "0334.014",
@@ -131,7 +131,7 @@
    "speaker": "Nagi",
    "voice": 5727,
    "jp": "いいか、この万博は三千院ナギの個人万博！\nその名もナギスポなんだからな！",
-   "en": ""
+   "en": "Listen, this World's Fair is Nagi\nSanzenin's personal World's\nFair! Its name is the Nagi Fair!"
   },
   {
    "id": "0334.015",
@@ -139,14 +139,14 @@
    "speaker": "Isumi",
    "voice": 5666,
    "jp": "ナギスポ……\nなんて素敵な万博なんでしょう。",
-   "en": ""
+   "en": "The Nagi Fair... What a lovely World's Fair."
   },
   {
    "id": "0334.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええと……ぜ、ぜんぜん\n万博じゃないんですけど……",
-   "en": ""
+   "en": "Um... Th-This isn't a World's\nFair at all, though..."
   },
   {
    "id": "0334.017",
@@ -154,7 +154,7 @@
    "speaker": "Nagi",
    "voice": 5728,
    "jp": "私が万博と言ってるんだから\n万博でよいのだ！",
-   "en": ""
+   "en": "If I say it's a World's Fair,\nthen it's a World's Fair!"
   },
   {
    "id": "0334.018",
@@ -162,14 +162,14 @@
    "speaker": "Nagi",
    "voice": 5729,
    "jp": "いいか、ハヤテ。　万博で\n世界のみんなと握手をする事は\n現代っ子の大いなる夢なんだからな！",
-   "en": ""
+   "en": "Listen, Hayate. Shaking hands with\neveryone in the world at a World's Fair\nis the great dream of every modern kid!"
   },
   {
    "id": "0334.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いつの現代っ子なんですか……",
-   "en": ""
+   "en": "M-Modern kids from what era...?"
   },
   {
    "id": "0334.020",
@@ -177,14 +177,14 @@
    "speaker": "Nagi",
    "voice": 5730,
    "jp": "こまかい事は言いっこ無しだ！\nさあ、それでは行くぞ！",
-   "en": ""
+   "en": "Spare me the details! Now, let's go!"
   },
   {
    "id": "0334.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "行くって……どこに？",
-   "en": ""
+   "en": "Go... where?"
   },
   {
    "id": "0334.022",
@@ -192,14 +192,14 @@
    "speaker": "Nagi",
    "voice": 5731,
    "jp": "当然、まずは\n私の一押しのパビリオンだ！",
-   "en": ""
+   "en": "Naturally, to my\ntop-recommended pavilion first!"
   },
   {
    "id": "0334.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な……何ですか。これっ！？",
-   "en": ""
+   "en": "Wh-What on earth is this?!"
   },
   {
    "id": "0334.024",
@@ -207,7 +207,7 @@
    "speaker": "Maria",
    "voice": 5714,
    "jp": "まぁ、ロボットというモノですね。",
-   "en": ""
+   "en": "My, it's what they call a robot."
   },
   {
    "id": "0334.025",
@@ -215,7 +215,7 @@
    "speaker": "Nagi",
    "voice": 5732,
    "jp": "うむ、これぞ私が最も力を入れている\n大アトラクションなのだ！",
-   "en": ""
+   "en": "Mm! This is the grand attraction\nI've put the most effort into!"
   },
   {
    "id": "0334.026",
@@ -223,7 +223,7 @@
    "speaker": "Nagi",
    "voice": 5733,
    "jp": "フランス中の優秀な技術者の\n技術を結集して造り上げた至高の結晶だ！",
-   "en": ""
+   "en": "The supreme fruit of the combined skills\nof the finest engineers in all of France!"
   },
   {
    "id": "0334.027",
@@ -231,21 +231,21 @@
    "speaker": "Nagi",
    "voice": 5734,
    "jp": "名付けて……メカニカルデストロイ・\nアンジェリーナ８号なのだ！",
-   "en": ""
+   "en": "I call it... Mechanical\nDestroy Angelina No. 8!"
   },
   {
    "id": "0334.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様らしいというか……\nでも、形がエイトとは……\n嫌な予感がする……）",
-   "en": ""
+   "en": "(That's so like Milady... But shaped like\nEight... I have a bad feeling about this...)"
   },
   {
    "id": "0334.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そもそも、フランスって\n感じではないんですけど……。）",
-   "en": ""
+   "en": "(It doesn't feel very French\nto begin with, either...)"
   },
   {
    "id": "0334.030",
@@ -253,7 +253,7 @@
    "speaker": "Isumi",
    "voice": 5667,
    "jp": "かっこいい……",
-   "en": ""
+   "en": "How cool..."
   },
   {
    "id": "0334.031",
@@ -261,7 +261,7 @@
    "speaker": "Nagi",
    "voice": 5735,
    "jp": "さすが、伊澄\nこのセンスがわかるとは。",
-   "en": ""
+   "en": "As expected of Isumi, to\nappreciate this sense of style."
   },
   {
    "id": "0334.032",
@@ -269,7 +269,7 @@
    "speaker": "Nagi",
    "voice": 5736,
    "jp": "だが、各パビリオンの中で一番最初に\n部品をごっそり盗まれてしまったのだ……",
-   "en": ""
+   "en": "But of all the pavilions, it was the very\nfirst to have its parts stolen wholesale..."
   },
   {
    "id": "0334.033",
@@ -277,14 +277,14 @@
    "speaker": "Nagi",
    "voice": 5737,
    "jp": "本来であれば、明日\n起動デモンストレーションをする\n予定だったのだが……",
-   "en": ""
+   "en": "It was supposed to have its startup\ndemonstration tomorrow, but..."
   },
   {
    "id": "0334.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "と、とにかく……\nそうなると最初の被害者として\nお話を聞かなきゃいけませんね……",
-   "en": ""
+   "en": "A-Anyway... In that case, as the first\nvictim, we'll need to hear what you know..."
   },
   {
    "id": "0334.035",
@@ -292,13 +292,13 @@
    "speaker": "Nagi",
    "voice": 5738,
    "jp": "うむ、まずは現場でもある\nロボの中に案内するぞ！",
-   "en": ""
+   "en": "Mm! First I'll show you inside the\nrobot, which is also the crime scene!"
   },
   {
    "id": "0334.n04",
    "form": "place",
    "jp": "ロボット・操縦室\n",
-   "en": ""
+   "en": "Robot: Cockpit"
   },
   {
    "id": "0334.036",
@@ -306,14 +306,14 @@
    "speaker": "Nagi",
    "voice": 5739,
    "jp": "どうだ、ここがロボの操縦室だ！\n男ならぐっとくるだろ？",
-   "en": ""
+   "en": "How about it? This is the robot's cockpit!\nAny man would get excited, right?"
   },
   {
    "id": "0334.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いやぁ……\n僕はちょっと……",
-   "en": ""
+   "en": "W-Well... I'm not really..."
   },
   {
    "id": "0334.038",
@@ -321,7 +321,7 @@
    "speaker": "Isumi",
    "voice": 5668,
    "jp": "まあ、ハンドルで運転するのですね！？",
-   "en": ""
+   "en": "My, so you drive it with a steering wheel?!"
   },
   {
    "id": "0334.039",
@@ -329,14 +329,14 @@
    "speaker": "Nagi",
    "voice": 5740,
    "jp": "その通り、４ＷＤの１２気筒、\n最新のレーシングカーにも負けない\nテクノロジーだぞ！",
-   "en": ""
+   "en": "Exactly! 4WD, 12 cylinders, technology\non par with the latest racing cars!"
   },
   {
    "id": "0334.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、畳とちゃぶ台まであるのは\nどうかと……。",
-   "en": ""
+   "en": "But I'm not sure about the\ntatami and the low table..."
   },
   {
    "id": "0334.041",
@@ -344,14 +344,14 @@
    "speaker": "Nagi",
    "voice": 5741,
    "jp": "分かってないな、ハヤテ……\nそれが大正ロマンというものなのだ！",
-   "en": ""
+   "en": "You don't get it, Hayate... That's\nwhat they call Taisho Romance!"
   },
   {
    "id": "0334.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（え、えーと、\n微妙に主旨が違うような気が……。）",
-   "en": ""
+   "en": "(U-Um, I feel like that\nslightly misses the point...)"
   },
   {
    "id": "0334.043",
@@ -359,7 +359,7 @@
    "speaker": "Nagi",
    "voice": 5742,
    "jp": "おい、だれかいないのか？",
-   "en": ""
+   "en": "Hey, isn't anybody here?"
   },
   {
    "id": "0334.044",
@@ -367,7 +367,7 @@
    "speaker": "Yukiji?",
    "voice": 5774,
    "jp": "んー、だれぇー？\nって、これはこれは\nスポンサーさま！",
-   "en": ""
+   "en": "Mmm, who izzit? Oh, well,\nif it isn't our sponsor!"
   },
   {
    "id": "0334.045",
@@ -375,7 +375,7 @@
    "speaker": "Nagi",
    "voice": 5743,
    "jp": "うむ、元気でやっているようだな。",
-   "en": ""
+   "en": "Mm, I see you're keeping well."
   },
   {
    "id": "0334.046",
@@ -383,7 +383,7 @@
    "speaker": "Nagi",
    "voice": 5744,
    "jp": "この者がロボットの\n開発主任の桂先生だ\n詳しい事はなんでも……",
-   "en": ""
+   "en": "This is the robot's chief developer, Ms.\nKatsura. For details, anything you..."
   },
   {
    "id": "0334.047",
@@ -391,14 +391,14 @@
    "speaker": "Yukiji?",
    "voice": 5775,
    "jp": "あー、私、そういうの苦手……\nめんどくさいからパスで……",
-   "en": ""
+   "en": "Ahh, I'm no good with that stuff...\nToo much of a pain, so I'll pass..."
   },
   {
    "id": "0334.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ！！　そ、そんな……\n桂先生、一応、主任じゃ……",
-   "en": ""
+   "en": "Whaaat?! B-But... Ms. Katsura,\nyou're the chief, technically..."
   },
   {
    "id": "0334.049",
@@ -406,14 +406,14 @@
    "speaker": "Nagi",
    "voice": 5745,
    "jp": "うむ……まあ、桂先生は\n仕事が苦手だからな。",
-   "en": ""
+   "en": "Mm... Well, Ms. Katsura is\nno good at work, after all."
   },
   {
    "id": "0334.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ！？\nお嬢様、承知済みなんですか？",
-   "en": ""
+   "en": "Huh?! Milady, you already knew that?"
   },
   {
    "id": "0334.051",
@@ -421,7 +421,7 @@
    "speaker": "Yukiji?",
    "voice": 5776,
    "jp": "そーいうわけだからー\nあんたたち、やっといて。",
-   "en": ""
+   "en": "So yeah, that's how it\nis. You girls handle it."
   },
   {
    "id": "0334.052",
@@ -429,7 +429,7 @@
    "speaker": "(misc)",
    "voice": 5706,
    "jp": "はーーーい！",
-   "en": ""
+   "en": "Okaaay!"
   },
   {
    "id": "0334.053",
@@ -437,7 +437,7 @@
    "speaker": "Nagi",
    "voice": 5746,
    "jp": "右から瀬川泉に\n花菱美希、朝風理沙だ。",
-   "en": ""
+   "en": "From the right: Izumi Segawa,\nMiki Hanabishi and Risa Asakaze."
   },
   {
    "id": "0334.054",
@@ -445,14 +445,14 @@
    "speaker": "Izumi?",
    "voice": 5693,
    "jp": "ハヤ太くん、よろしくっ",
-   "en": ""
+   "en": "Hayata-kun, nice to meetcha!"
   },
   {
    "id": "0334.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "と、とにかく、聞き込み聞き込み！\nえっと、皆さん！",
-   "en": ""
+   "en": "A-Anyway, time to ask\naround! Um, everyone!"
   },
   {
    "id": "0334.056",
@@ -460,7 +460,7 @@
    "speaker": "Izumi?",
    "voice": 5694,
    "jp": "ごめーん、知らないよ〜〜",
-   "en": ""
+   "en": "Sorry, no idea~~"
   },
   {
    "id": "0334.057",
@@ -468,7 +468,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5717,
    "jp": "答えようがないな",
-   "en": ""
+   "en": "No way to answer that."
   },
   {
    "id": "0334.058",
@@ -476,14 +476,14 @@
    "speaker": "Miki or Risa?",
    "voice": 5751,
    "jp": "右に同じだ",
-   "en": ""
+   "en": "Same here."
   },
   {
    "id": "0334.059",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まだ、聞いてないんですけど……",
-   "en": ""
+   "en": "I haven't even asked yet..."
   },
   {
    "id": "0334.060",
@@ -491,7 +491,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5718,
    "jp": "私たち、いつも作業に没頭しているから、\n何かあったとしても気付いてないしー",
-   "en": ""
+   "en": "We're always so absorbed in\nour work, we wouldn't notice\neven if something did happen."
   },
   {
    "id": "0334.061",
@@ -499,14 +499,14 @@
    "speaker": "Izumi?",
    "voice": 5695,
    "jp": "それよりも……ハヤ太くん！",
-   "en": ""
+   "en": "More importantly... Hayata-kun!"
   },
   {
    "id": "0334.062",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい",
-   "en": ""
+   "en": "Y-Yes?"
   },
   {
    "id": "0334.063",
@@ -514,14 +514,14 @@
    "speaker": "Izumi?",
    "voice": 5696,
    "jp": "からくり、好きだよねー！",
-   "en": ""
+   "en": "You like gadgets, right?"
   },
   {
    "id": "0334.064",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "0334.065",
@@ -529,14 +529,14 @@
    "speaker": "Risa or Miki?",
    "voice": 5719,
    "jp": "ふむ、そういう顔をしているな、君は",
-   "en": ""
+   "en": "Hmm, you certainly have\nthat look about you."
   },
   {
    "id": "0334.066",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、そりゃ興味はありますけど。",
-   "en": ""
+   "en": "Well, sure, I'm interested, but..."
   },
   {
    "id": "0334.067",
@@ -544,14 +544,14 @@
    "speaker": "Izumi?",
    "voice": 5697,
    "jp": "だよね！　ほら見てよ、\nこの巨大な蒸気タンク！",
-   "en": ""
+   "en": "Right?! Look, check out\nthis giant steam tank!"
   },
   {
    "id": "0334.068",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って……あれ？\n伊澄さん、どこでしょうか？",
-   "en": ""
+   "en": "Wait... huh? Where did Isumi-san go?"
   },
   {
    "id": "0334.069",
@@ -566,7 +566,7 @@
    "speaker": "Izumi?",
    "voice": 5698,
    "jp": "ほぇ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0334.071",
@@ -574,7 +574,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5720,
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "0334.072",
@@ -582,7 +582,7 @@
    "speaker": "Miki or Risa?",
    "voice": 5752,
    "jp": "なんだ？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "0334.073",
@@ -590,14 +590,14 @@
    "speaker": "(misc)",
    "voice": 5758,
    "jp": "ええええええ！？",
-   "en": ""
+   "en": "Whaaaaaat?!"
   },
   {
    "id": "0334.074",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん！？\nなにかしましたか？",
-   "en": ""
+   "en": "Isumi-san?! Did you do something?"
   },
   {
    "id": "0334.075",
@@ -605,7 +605,7 @@
    "speaker": "Isumi",
    "voice": 5669,
    "jp": "ここのボタンをポチッと……",
-   "en": ""
+   "en": "I just pressed this button here..."
   },
   {
    "id": "0334.076",
@@ -613,7 +613,7 @@
    "speaker": "Izumi?",
    "voice": 5699,
    "jp": "そ、そこは……\n立ち入り禁止エリアだよぉー！",
-   "en": ""
+   "en": "Th-That's... a restricted area!"
   },
   {
    "id": "0334.077",
@@ -621,7 +621,7 @@
    "speaker": "Isumi",
    "voice": 5670,
    "jp": "すみません。\nでは、もう一度押しますね。",
-   "en": ""
+   "en": "I am sorry. Then I will press it once more."
   },
   {
    "id": "0334.078",
@@ -629,14 +629,14 @@
    "speaker": "Izumi?",
    "voice": 5700,
    "jp": "だ、だからいじっちゃだめ〜〜〜！",
-   "en": ""
+   "en": "L-Like I said, don't touch it~~~!"
   },
   {
    "id": "0334.079",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あわわわわわわわ。",
-   "en": ""
+   "en": "Wawawawawawa..."
   },
   {
    "id": "0334.080",
@@ -644,7 +644,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5721,
    "jp": "回っている。",
-   "en": ""
+   "en": "It's spinning."
   },
   {
    "id": "0334.081",
@@ -652,7 +652,7 @@
    "speaker": "Miki or Risa?",
    "voice": 5753,
    "jp": "回っているな。",
-   "en": ""
+   "en": "It sure is spinning."
   },
   {
    "id": "0334.082",
@@ -660,14 +660,14 @@
    "speaker": "Izumi?",
    "voice": 5701,
    "jp": "と、とにかくいじらないで〜〜〜！",
-   "en": ""
+   "en": "A-Anyway, just don't touch anything~~~!"
   },
   {
    "id": "0334.083",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "や、やっと……止まりました……",
-   "en": ""
+   "en": "I-It finally... stopped..."
   },
   {
    "id": "0334.084",
@@ -683,7 +683,7 @@
    "speaker": "Hinagiku",
    "voice": 5655,
    "jp": "ちょっと、あなたたち何やってるのっ！",
-   "en": ""
+   "en": "Hey, what do you think you're doing?!"
   },
   {
    "id": "0334.086",
@@ -691,7 +691,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5722,
    "jp": "やあ、技術責任者、その二。",
-   "en": ""
+   "en": "Why, hello, Technical Chief Number Two."
   },
   {
    "id": "0334.087",
@@ -699,7 +699,7 @@
    "speaker": "Miki or Risa?",
    "voice": 5754,
    "jp": "わざわざ\n責任を取りに来てくれたのか？",
-   "en": ""
+   "en": "Did you come all the way\nhere to take responsibility?"
   },
   {
    "id": "0334.088",
@@ -707,7 +707,7 @@
    "speaker": "Hinagiku",
    "voice": 5656,
    "jp": "なんで私が！\nこれはお姉ちゃんの管轄！",
-   "en": ""
+   "en": "Why would I?! This is my\nsister's department!"
   },
   {
    "id": "0334.089",
@@ -715,7 +715,7 @@
    "speaker": "Izumi?",
    "voice": 5702,
    "jp": "桂ちゃんは\nもう、とっくに逃げてるけどね〜",
-   "en": ""
+   "en": "Katsura-chan already ran\noff ages ago, though~"
   },
   {
    "id": "0334.090",
@@ -723,7 +723,7 @@
    "speaker": "Hinagiku",
    "voice": 5657,
    "jp": "それより！\nまた、あなたたちのミスで\nロボが暴走したんでしょう？",
-   "en": ""
+   "en": "Never mind that! The robot went\nhaywire because of another one\nof your mistakes, didn't it?"
   },
   {
    "id": "0334.091",
@@ -731,7 +731,7 @@
    "speaker": "Hinagiku",
    "voice": 5658,
    "jp": "あんまり度が過ぎると\n私だけじゃなくて、みんなに迷惑よ？",
-   "en": ""
+   "en": "If you go too far, it won't just be me\nyou're bothering, it'll be everyone, okay?"
   },
   {
    "id": "0334.092",
@@ -739,7 +739,7 @@
    "speaker": "Izumi?",
    "voice": 5703,
    "jp": "わ、私たちじゃないよぉ！",
-   "en": ""
+   "en": "I-It wasn't us!"
   },
   {
    "id": "0334.093",
@@ -747,21 +747,21 @@
    "speaker": "Miki or Risa?",
    "voice": 5755,
    "jp": "今回の原因は\nほら、そっちにいる。",
-   "en": ""
+   "en": "The cause this time is right over there."
   },
   {
    "id": "0334.094",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ぼ、僕は何もしていないんですが……）",
-   "en": ""
+   "en": "(B-But I didn't do anything...)"
   },
   {
    "id": "0334.095",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……ヒナギクさん、どうも",
-   "en": ""
+   "en": "...Hello, Hinagiku-san."
   },
   {
    "id": "0334.096",
@@ -769,7 +769,7 @@
    "speaker": "Hinagiku",
    "voice": 5659,
    "jp": "あ、ハヤテくん！？",
-   "en": ""
+   "en": "Oh, Hayate-kun?!"
   },
   {
    "id": "0334.097",
@@ -777,21 +777,21 @@
    "speaker": "Hinagiku",
    "voice": 5660,
    "jp": "ナギスポの調査？",
-   "en": ""
+   "en": "Investigating the Nagi Fair?"
   },
   {
    "id": "0334.098",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ええ、そうなんです、けど……",
-   "en": ""
+   "en": "Y-Yes, that's right, but..."
   },
   {
    "id": "0334.099",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "すみません……\nその、いきなりいろいろ\n騒動を巻き起こしてしまって……",
-   "en": ""
+   "en": "I'm sorry... We barged in and suddenly\ncaused all kinds of trouble..."
   },
   {
    "id": "0334.100",
@@ -799,7 +799,7 @@
    "speaker": "Hinagiku",
    "voice": 5661,
    "jp": "ね、ハヤテくん？",
-   "en": ""
+   "en": "Hey, Hayate-kun?"
   },
   {
    "id": "0334.101",
@@ -814,14 +814,14 @@
    "speaker": "Hinagiku",
    "voice": 5662,
    "jp": "調査って事は……ハヤテくんたち、\nやっぱりナギスポのパビリオン全部\n見て回るんでしょ？",
-   "en": ""
+   "en": "If you're investigating... then Hayate-kun,\nyou and Isumi-san are going around every\npavilion in the Nagi Fair, aren't you?"
   },
   {
    "id": "0334.103",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、それは……",
-   "en": ""
+   "en": "Huh? Well..."
   },
   {
    "id": "0334.104",
@@ -829,7 +829,7 @@
    "speaker": "Isumi",
    "voice": 5672,
    "jp": "お仕事ですから。",
-   "en": ""
+   "en": "It is our job."
   },
   {
    "id": "0334.105",
@@ -837,7 +837,7 @@
    "speaker": "Hinagiku",
    "voice": 5663,
    "jp": "……来ないでね。",
-   "en": ""
+   "en": "...Don't come."
   },
   {
    "id": "0334.106",
@@ -852,7 +852,7 @@
    "speaker": "Hinagiku",
    "voice": 5664,
    "jp": "いい、私の担当のパビリオンには\n来なくてもいいからね。",
-   "en": ""
+   "en": "Listen, you don't have to come to\nthe pavilion I'm in charge of, okay?"
   },
   {
    "id": "0334.108",
@@ -860,7 +860,7 @@
    "speaker": "Isumi",
    "voice": 5673,
    "jp": "どうしてですか？",
-   "en": ""
+   "en": "Why is that?"
   },
   {
    "id": "0334.109",
@@ -868,7 +868,7 @@
    "speaker": "(misc)",
    "voice": 5707,
    "jp": "んーーー？\nふふーん？",
-   "en": ""
+   "en": "Hmmmm? Oh-hooo?"
   },
   {
    "id": "0334.110",
@@ -876,14 +876,14 @@
    "speaker": "Hinagiku",
    "voice": 5665,
    "jp": "と、とにかく\n絶対来たらだめなんだから！\nいいわね！",
-   "en": ""
+   "en": "A-Anyway, you are absolutely\nnot allowed to come! Got it?!"
   },
   {
    "id": "0334.111",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "0334.112",
@@ -891,21 +891,21 @@
    "speaker": "Isumi",
    "voice": 5674,
    "jp": "行ってしまいましたね……",
-   "en": ""
+   "en": "She has gone..."
   },
   {
    "id": "0334.113",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、そうだ！",
-   "en": ""
+   "en": "Wait, that's right!"
   },
   {
    "id": "0334.114",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様にあやまらないと！\nせっかくのアトラクションを\n台無しにする所でした……",
-   "en": ""
+   "en": "I have to apologize to Milady! I\nnearly ruined her prize attraction..."
   },
   {
    "id": "0334.115",
@@ -913,14 +913,14 @@
    "speaker": "Nagi",
    "voice": 5747,
    "jp": "な、なんてダイナミックな動きなのだ！\nこのロボットがあれば\nナギスポは世界を席巻できる！",
-   "en": ""
+   "en": "Wh-What dynamic movement! With this\nrobot, the Nagi Fair can conquer the world!"
   },
   {
    "id": "0334.116",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、なんだか……\n好評みたいですね……",
-   "en": ""
+   "en": "S-Somehow... it seems to be a hit..."
   },
   {
    "id": "0334.117",
@@ -928,7 +928,7 @@
    "speaker": "Nagi",
    "voice": 5748,
    "jp": "というわけだから\n完成、急ぐのだ！",
-   "en": ""
+   "en": "So there you have it! Hurry up and finish it!"
   },
   {
    "id": "0334.118",
@@ -936,7 +936,7 @@
    "speaker": "(misc)",
    "voice": 5708,
    "jp": "ラジャー！",
-   "en": ""
+   "en": "Roger!"
   },
   {
    "id": "0334.119",
@@ -944,7 +944,7 @@
    "speaker": "Nagi",
    "voice": 5749,
    "jp": "では、引き続き調査を頼むぞ！\n期待しているからな！",
-   "en": ""
+   "en": "Now, keep up the investigation!\nI'm counting on you!"
   },
   {
    "id": "0334.120",
@@ -952,7 +952,7 @@
    "speaker": "Maria",
    "voice": 5715,
    "jp": "がんばってくださいね\nお二人とも。",
-   "en": ""
+   "en": "Do your best, both of you."
   },
   {
    "id": "0334.121",
@@ -974,7 +974,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（捜査が始まったのはいいんですけど……\nこれから、どうしたものか……）",
-   "en": ""
+   "en": "(It's good that the investigation has\nstarted, but... what do I do now...)"
   },
   {
    "id": "0334.124",
@@ -982,14 +982,14 @@
    "speaker": "Isumi",
    "voice": 5675,
    "jp": "ハヤテさま",
-   "en": ""
+   "en": "Hayate-sama."
   },
   {
    "id": "0334.125",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……はい？",
-   "en": ""
+   "en": "...Yes?"
   },
   {
    "id": "0334.126",
@@ -997,49 +997,49 @@
    "speaker": "Isumi",
    "voice": 5676,
    "jp": "がんばりましょう。",
-   "en": ""
+   "en": "Let us do our best."
   },
   {
    "id": "0334.127",
    "form": "msg",
    "jp": "（この床の模様……\n魔法陣みたいだな……）",
-   "en": ""
+   "en": "(The pattern on this floor...\nIt looks like a magic circle...)"
   },
   {
    "id": "0334.128",
    "form": "msg",
    "jp": "（このオブジェは何かのシンボルですかね。）",
-   "en": ""
+   "en": "(Is this object some kind of symbol?)"
   },
   {
    "id": "0334.129",
    "form": "msg",
    "jp": "（どうやら、会場への入り口みたいですね。）",
-   "en": ""
+   "en": "(It looks like the entrance\nto the fairgrounds.)"
   },
   {
    "id": "0334.130",
    "form": "msg",
    "jp": "（エッフェル塔が描かれている……\nやっぱり、ここはフランスなんでしょうか？）",
-   "en": ""
+   "en": "(There's a drawing of the Eiffel\nTower... So this really is France?)"
   },
   {
    "id": "0334.131",
    "form": "msg",
    "jp": "（このスクリーンに外の景色が\n映し出されるんでしょうか？）",
-   "en": ""
+   "en": "(I wonder if the view outside\nis shown on this screen?)"
   },
   {
    "id": "0334.132",
    "form": "msg",
    "jp": "（このパネルを使って\nロボットを操縦するんでしょうか？）",
-   "en": ""
+   "en": "(I wonder if this panel is\nused to pilot the robot?)"
   },
   {
    "id": "0334.133",
    "form": "msg",
    "jp": "（いろいろと、数字がでてきているけど\nなんのことやらさっぱり……）",
-   "en": ""
+   "en": "(All sorts of numbers are coming up, but\nI have no idea what any of it means...)"
   }
  ]
 }

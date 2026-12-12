@@ -5,39 +5,39 @@
    "id": "0243.n00",
    "form": "place",
    "jp": "選手控え室\n",
-   "en": ""
+   "en": "Players' Locker Room"
   },
   {
    "id": "0243.n01",
    "form": "place",
    "jp": "選手控え室前\n",
-   "en": ""
+   "en": "Outside the Locker Room"
   },
   {
    "id": "0243.n02",
    "form": "place",
    "jp": "テニスコート脇\n",
-   "en": ""
+   "en": "Courtside"
   },
   {
    "id": "0243.n03",
    "form": "place",
    "jp": "テニスコート\n",
-   "en": ""
+   "en": "Tennis Court"
   },
   {
    "id": "0243.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とうとう、大会の日の朝か……）",
-   "en": ""
+   "en": "(So it's finally the morning\nof the tournament...)"
   },
   {
    "id": "0243.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ケガをした手首は\n大分、良くなりましたし\nこれなら試合も大丈夫そうですね。）",
-   "en": ""
+   "en": "(My injured wrist has gotten a lot better,\nso it looks like I'll be fine for the matches.)"
   },
   {
    "id": "0243.002",
@@ -45,35 +45,35 @@
    "speaker": "Maria",
    "voice": 4405,
    "jp": "どうしました、ハヤテ君？",
-   "en": ""
+   "en": "What's the matter, Hayate-kun?"
   },
   {
    "id": "0243.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえっ！\nなんでもありませんっ！",
-   "en": ""
+   "en": "N-No! It's nothing!"
   },
   {
    "id": "0243.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（マリアさんも\nお嬢様と一緒に大会にでるんだし……）",
-   "en": ""
+   "en": "(Maria-san is entering the\ntournament with Milady, so...)"
   },
   {
    "id": "0243.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ケガをしていることは\nなるべく隠しておかないと……）",
-   "en": ""
+   "en": "(I need to keep my injury\nhidden as much as I can...)"
   },
   {
    "id": "0243.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それじゃ！\n僕は先に行きますね！",
-   "en": ""
+   "en": "W-Well then! I'll be going on ahead!"
   },
   {
    "id": "0243.007",
@@ -81,14 +81,14 @@
    "speaker": "Maria",
    "voice": 4406,
    "jp": "はい、今日はお互いに\nがんばりましょうね！",
-   "en": ""
+   "en": "Okay. Let's both do our best today!"
   },
   {
    "id": "0243.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0243.009",
@@ -96,7 +96,7 @@
    "speaker": "Maria",
    "voice": 4407,
    "jp": "何だか慌ててましたけど……\nこんな時間から\n学校へいってどうするんでしょう？",
-   "en": ""
+   "en": "He seemed in quite a rush... What is\nhe going to do at school this early?"
   },
   {
    "id": "0243.010",
@@ -110,33 +110,33 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "学校に来たのは良いけど\n開会式までかなり時間があるな……。",
-   "en": ""
+   "en": "I made it to school, but there's still plenty\nof time before the opening ceremony..."
   },
   {
    "id": "0243.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "当然、ヒナギクさんは\nまだ来ていないですし……",
-   "en": ""
+   "en": "Of course, Hinagiku-san isn't here yet..."
   },
   {
    "id": "0243.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（うーん、仕方がない\nヒナギクさんが来る前に\n大会の情報を集めてみるか……。）",
-   "en": ""
+   "en": "(Hmm, oh well. I'll gather some\ninfo on the tournament before\nHinagiku-san gets here...)"
   },
   {
    "id": "0243.014",
    "form": "msg",
    "jp": "試合前で道具が散乱している……。",
-   "en": ""
+   "en": "Gear is scattered everywhere\nbefore the matches..."
   },
   {
    "id": "0243.015",
    "form": "msg",
    "jp": "どのロッカーも使われている\nみたいで空いてないみたいだ……。",
-   "en": ""
+   "en": "Every locker seems to be in\nuse. None of them are free..."
   }
  ]
 }

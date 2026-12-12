@@ -5,25 +5,25 @@
    "id": "0347.n00",
    "form": "place",
    "jp": "万博会場広場\n",
-   "en": ""
+   "en": "Fairgrounds Plaza"
   },
   {
    "id": "0347.n01",
    "form": "place",
    "jp": "万博会場・ロボット前\n",
-   "en": ""
+   "en": "Fairgrounds: By the Robot"
   },
   {
    "id": "0347.n02",
    "form": "place",
    "jp": "歴史パビリオン\n",
-   "en": ""
+   "en": "History Pavilion"
   },
   {
    "id": "0347.n03",
    "form": "place",
    "jp": "万博会場・エントランス\n",
-   "en": ""
+   "en": "Fairgrounds: Entrance"
   },
   {
    "id": "0347.000",
@@ -234,25 +234,25 @@
    "id": "0347.027",
    "form": "msg",
    "jp": "（この床の模様……\n魔法陣みたいだな……）",
-   "en": ""
+   "en": "(The pattern on this floor...\nIt looks like a magic circle...)"
   },
   {
    "id": "0347.028",
    "form": "msg",
    "jp": "（このオブジェは何かのシンボルですかね。）",
-   "en": ""
+   "en": "(Is this object some kind of symbol?)"
   },
   {
    "id": "0347.029",
    "form": "msg",
    "jp": "（どうやら、会場への入り口みたいですね。）",
-   "en": ""
+   "en": "(It looks like the entrance\nto the fairgrounds.)"
   },
   {
    "id": "0347.030",
    "form": "msg",
    "jp": "（エッフェル塔が描かれている……\nやっぱり、ここはフランスなんでしょうか？）",
-   "en": ""
+   "en": "(There's a drawing of the Eiffel\nTower... So this really is France?)"
   }
  ]
 }

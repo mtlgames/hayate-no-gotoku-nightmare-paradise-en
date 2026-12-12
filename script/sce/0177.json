@@ -5,19 +5,19 @@
    "id": "0177.n00",
    "form": "place",
    "jp": "広間兼リビング\n",
-   "en": ""
+   "en": "Hall and Living Room"
   },
   {
    "id": "0177.n01",
    "form": "place",
    "jp": "西廊下\n",
-   "en": ""
+   "en": "West Corridor"
   },
   {
    "id": "0177.n02",
    "form": "place",
    "jp": "東廊下\n",
-   "en": ""
+   "en": "East Corridor"
   },
   {
    "id": "0177.000",
@@ -25,14 +25,14 @@
    "speaker": "Maria",
    "voice": 3475,
    "jp": "とりあえず、\n皆さんには大広間に\n集合して頂きました。",
-   "en": ""
+   "en": "For now, I've had everyone\ngather in the great hall."
   },
   {
    "id": "0177.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "全員で協力して、\nヒナギクさんを探しましょう！",
-   "en": ""
+   "en": "Let's all work together\nand find Hinagiku-san!"
   },
   {
    "id": "0177.002",
@@ -40,7 +40,7 @@
    "speaker": "Maria",
    "voice": 3476,
    "jp": "え、えぇ……\nでも、どこを探せばいいのかしら？",
-   "en": ""
+   "en": "Y-Yes... But where should we look?"
   },
   {
    "id": "0177.003",
@@ -48,7 +48,7 @@
    "speaker": "Isumi",
    "voice": 3469,
    "jp": "いったい\nどこへ行ってしまったのでしょう？",
-   "en": ""
+   "en": "Where on earth could she have gone?"
   },
   {
    "id": "0177.004",
@@ -56,7 +56,7 @@
    "speaker": "Nagi",
    "voice": 3504,
    "jp": "曰くありげな古城に、\nうさん臭い四姉妹プラス出涸らしと\n来れば、展開はまさに火サス！",
-   "en": ""
+   "en": "An ancient castle with a dark past,\nfour shady sisters plus one dud...\nThis is a TV crime drama, all right!"
   },
   {
    "id": "0177.005",
@@ -64,7 +64,7 @@
    "speaker": "Ayumu",
    "voice": 3465,
    "jp": "だ、誰が出涸らしなのかな！？",
-   "en": ""
+   "en": "Wh-Who's the dud, huh?!"
   },
   {
    "id": "0177.006",
@@ -72,14 +72,14 @@
    "speaker": "Nagi",
    "voice": 3505,
    "jp": "犯人は……崖にいる！",
-   "en": ""
+   "en": "The culprit... will be on a cliff!"
   },
   {
    "id": "0177.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ちょ、ちょっと待って下さいっ。\n犯人なんて物騒なこと、\n言わないで下さいよっ。",
-   "en": ""
+   "en": "P-Please wait a second. Please don't\nsay scary things like \"culprit.\""
   },
   {
    "id": "0177.008",
@@ -87,7 +87,7 @@
    "speaker": "Maria",
    "voice": 3477,
    "jp": "そうですよ。\nヒナギクさんが誘拐されたとは、\n決まっていません。",
-   "en": ""
+   "en": "That's right. We don't know that\nHinagiku-san was kidnapped."
   },
   {
    "id": "0177.009",
@@ -95,28 +95,28 @@
    "speaker": "Maria",
    "voice": 3478,
    "jp": "今はまず、情報を集めることから\n始める方がいいと思います。",
-   "en": ""
+   "en": "I think it's best that we start\nby gathering information."
   },
   {
    "id": "0177.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね！",
-   "en": ""
+   "en": "You're right!"
   },
   {
    "id": "0177.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それでは、まず\nマリアさんに話をうかがいます。",
-   "en": ""
+   "en": "Then first, I'll ask you\nsome questions, Maria-san."
   },
   {
    "id": "0177.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさんは、自発的に\nヒナギクさんが姿を消したと、\n思いますか？",
-   "en": ""
+   "en": "Maria-san, do you think Hinagiku-san\ndisappeared of her own accord?"
   },
   {
    "id": "0177.013",
@@ -124,7 +124,7 @@
    "speaker": "Maria",
    "voice": 3479,
    "jp": "さぁ、そこまでは……。\nこちらのお城は広大ですし、\n迷路のように入り組んでいます。",
-   "en": ""
+   "en": "Well, I couldn't say... This castle is\nhuge, and it's as tangled as a maze."
   },
   {
    "id": "0177.014",
@@ -132,7 +132,7 @@
    "speaker": "Maria",
    "voice": 3480,
    "jp": "いくら住人といえど、\n迷う可能性はあります。",
-   "en": ""
+   "en": "Even someone who lives here could get lost."
   },
   {
    "id": "0177.015",
@@ -140,14 +140,14 @@
    "speaker": "Maria",
    "voice": 3481,
    "jp": "ただ、一つだけ\n気になることが……。",
-   "en": ""
+   "en": "There's just one thing that bothers me..."
   },
   {
    "id": "0177.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "気になること？",
-   "en": ""
+   "en": "Something that bothers you?"
   },
   {
    "id": "0177.017",
@@ -155,14 +155,14 @@
    "speaker": "Maria",
    "voice": 3482,
    "jp": "以前、このお城の中で、\n世にも恐ろしい殺人事件が\n起こったと聞いています。",
-   "en": ""
+   "en": "I've heard that a truly horrifying murder\nonce took place inside this castle."
   },
   {
    "id": "0177.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "殺人事件！？",
-   "en": ""
+   "en": "A murder?!"
   },
   {
    "id": "0177.019",
@@ -170,14 +170,14 @@
    "speaker": "Maria",
    "voice": 3483,
    "jp": "その時に命を落とした方の\n亡霊が、夜な夜なお城中を\n徘徊しているという噂も……。",
-   "en": ""
+   "en": "There are rumors that the ghost\nof the person who died wanders\nthe castle night after night..."
   },
   {
    "id": "0177.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ぼ、亡霊！？\nヒナギクさんはひょっとして\nその亡霊に……！！？",
-   "en": ""
+   "en": "G-Ghost?! Could Hinagiku-san\nhave been taken by that ghost...?!"
   },
   {
    "id": "0177.021",
@@ -185,14 +185,14 @@
    "speaker": "Maria",
    "voice": 3484,
    "jp": "ハヤテ君、\nなんだか胸騒ぎがします……。\n何か悪いことが起きる予感が……。",
-   "en": ""
+   "en": "Hayate-kun, I have a bad feeling...\nA feeling that something terrible\nis going to happen..."
   },
   {
    "id": "0177.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "その予感が当たらないように、\n早くヒナギクさんを見つけないと！",
-   "en": ""
+   "en": "We have to find Hinagiku-san quickly\nso that feeling doesn't come true!"
   },
   {
    "id": "0177.023",
@@ -200,28 +200,28 @@
    "speaker": "Maria",
    "voice": 3485,
    "jp": "とにかく、もっと情報を\n集めましょう。",
-   "en": ""
+   "en": "Anyway, let's gather more information."
   },
   {
    "id": "0177.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0177.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "次は、咲夜さんに\nお話をうかがいます。",
-   "en": ""
+   "en": "Next, I'll ask you some\nquestions, Sakuya-san."
   },
   {
    "id": "0177.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん、\nこちらの四人姉妹のなかで、\n長女は誰なんでしょうか？",
-   "en": ""
+   "en": "Sakuya-san, which of you\nfour sisters is the eldest?"
   },
   {
    "id": "0177.027",
@@ -229,14 +229,14 @@
    "speaker": "Sakuya",
    "voice": 3511,
    "jp": "……知らん。",
-   "en": ""
+   "en": "...Dunno."
   },
   {
    "id": "0177.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ガクっ！\n自分の家族構成くらいは\n知っておきましょうよっ！",
-   "en": ""
+   "en": "*Stumble*! You should at least\nknow your own family tree!"
   },
   {
    "id": "0177.029",
@@ -244,7 +244,7 @@
    "speaker": "Sakuya",
    "voice": 3512,
    "jp": "長女が誰かゆうんは、\n全然重要やないねん。",
-   "en": ""
+   "en": "Who's the eldest ain't important at all."
   },
   {
    "id": "0177.030",
@@ -252,14 +252,14 @@
    "speaker": "Sakuya",
    "voice": 3513,
    "jp": "誰がこの城に\n一番先に着いたかの方が、\n重要ってことや。",
-   "en": ""
+   "en": "What matters is who\ngot to this castle first."
   },
   {
    "id": "0177.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どういうことですか？",
-   "en": ""
+   "en": "What do you mean?"
   },
   {
    "id": "0177.032",
@@ -267,7 +267,7 @@
    "speaker": "Maria",
    "voice": 3486,
    "jp": "皆さんは、このお城に代々仕える\n使用人だと聞いておりますが……。",
-   "en": ""
+   "en": "I heard you were all servants\nwhose families have served\nthis castle for generations..."
   },
   {
    "id": "0177.033",
@@ -275,7 +275,7 @@
    "speaker": "Sakuya",
    "voice": 3514,
    "jp": "代々ねぇ……ふふっ。\n血は水よりも濃いとは限らん\nとだけ言っといたるわ。",
-   "en": ""
+   "en": "For generations, huh... Heheh. All I'll say\nis, blood ain't always thicker than water."
   },
   {
    "id": "0177.034",
@@ -283,7 +283,7 @@
    "speaker": "(narrator/system)",
    "voice": 3519,
    "jp": "謎の美人姉妹に秘められた過去！\nまさにいかにもな展開！",
-   "en": ""
+   "en": "The hidden past of the\nmysterious beautiful sisters!\nWhat a textbook plot twist!"
   },
   {
    "id": "0177.035",
@@ -291,14 +291,14 @@
    "speaker": "(narrator/system)",
    "voice": 3520,
    "jp": "ここまで来ると、\n下駄をはいたボサボサ頭の\n探偵のおでましか！？",
-   "en": ""
+   "en": "At this rate, could it be time for\nthat shaggy-haired detective in\nwooden geta to make his entrance?!"
   },
   {
    "id": "0177.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ……？\n今、かすかに下駄の音が……！",
-   "en": ""
+   "en": "Huh...? Just now, I faintly\nheard the clack of geta...!"
   },
   {
    "id": "0177.037",
@@ -306,14 +306,14 @@
    "speaker": "Maria",
    "voice": 3487,
    "jp": "下駄……ですか？\n私には下駄の音など、\n聞こえませんでしたが……。",
-   "en": ""
+   "en": "Geta...? I didn't hear any geta..."
   },
   {
    "id": "0177.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えぇっ！？\n確かに聞こえたんですけど……\nまさか……亡霊！？",
-   "en": ""
+   "en": "Whaaat?! I definitely heard\nit... Don't tell me... a ghost?!"
   },
   {
    "id": "0177.039",
@@ -321,7 +321,7 @@
    "speaker": "Sakuya",
    "voice": 3515,
    "jp": "自分らもついてへんな〜。\nこんな曰くありげな城で\n休暇過ごそうなんて思わんと、",
-   "en": ""
+   "en": "You folks sure are outta luck.\nInstead of thinkin' of spendin' your\nvacation in a creepy castle like this,"
   },
   {
    "id": "0177.040",
@@ -329,28 +329,28 @@
    "speaker": "Sakuya",
    "voice": 3516,
    "jp": "南の島でアロハ〜しとけば、\n良かったんや。",
-   "en": ""
+   "en": "ya shoulda just gone for\nsome aloha on an island~"
   },
   {
    "id": "0177.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "う〜ん、ますます謎が\n深まってしまったような気が。",
-   "en": ""
+   "en": "Hmm, I feel like the mystery's\nonly gotten deeper."
   },
   {
    "id": "0177.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それでは、次は\nお嬢様にお話をうかがいます。",
-   "en": ""
+   "en": "Then next, I'll ask you\nsome questions, Milady."
   },
   {
    "id": "0177.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、\n失踪前、ヒナギクさんは何かを\n言い残していませんでしたか？",
-   "en": ""
+   "en": "Milady, before she disappeared,\ndid Hinagiku-san say anything?"
   },
   {
    "id": "0177.044",
@@ -358,14 +358,14 @@
    "speaker": "Nagi",
    "voice": 3506,
    "jp": "う〜ん、確か……この城に昔から\n伝わる名刀がどうのこうのと、\n言っていたような気も……。",
-   "en": ""
+   "en": "Hmm, let's see... I think she said\nsomething or other about a famous\nsword handed down in this castle..."
   },
   {
    "id": "0177.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "名刀？\nそれとヒナギクさんの失踪と、\n何か関係があるんでしょうか？",
-   "en": ""
+   "en": "A famous sword? Could that\nhave something to do with\nHinagiku-san's disappearance?"
   },
   {
    "id": "0177.046",
@@ -373,14 +373,14 @@
    "speaker": "Nagi",
    "voice": 3507,
    "jp": "さあ。\nそれを調べるのは、お前の仕事だろ。",
-   "en": ""
+   "en": "Who knows. Finding that\nout is your job, isn't it?"
   },
   {
    "id": "0177.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わ、わかってますって！",
-   "en": ""
+   "en": "I-I know that!"
   },
   {
    "id": "0177.048",
@@ -388,7 +388,7 @@
    "speaker": "Maria",
    "voice": 3488,
    "jp": "これでは埒があきません。\nお城内の探索に\n踏み切りましょう。",
-   "en": ""
+   "en": "We're getting nowhere like this.\nLet's go ahead and search the castle."
   },
   {
    "id": "0177.049",
@@ -396,7 +396,7 @@
    "speaker": "Ayumu",
    "voice": 3466,
    "jp": "え〜と、私の話は\n聞かなくていいのかな？",
-   "en": ""
+   "en": "Umm, you don't need to\nhear my story, maybe?"
   },
   {
    "id": "0177.050",
@@ -404,7 +404,7 @@
    "speaker": "Isumi",
    "voice": 3470,
    "jp": "私も聞かれていませんけど……。",
-   "en": ""
+   "en": "I have not been asked either..."
   },
   {
    "id": "0177.051",
@@ -412,7 +412,7 @@
    "speaker": "Nagi",
    "voice": 3508,
    "jp": "ハムスター、\nお前まだいたのか？",
-   "en": ""
+   "en": "Hamster, you were still here?"
   },
   {
    "id": "0177.052",
@@ -420,14 +420,14 @@
    "speaker": "Ayumu",
    "voice": 3467,
    "jp": "ひっどぉ〜い！\nここに呼び出したのは……\nな、何でもないよっ。",
-   "en": ""
+   "en": "That's so meeean! You're the one\nwho called me here... N-Never mind!"
   },
   {
    "id": "0177.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっと、今何かを\n言いかけましたよね？",
-   "en": ""
+   "en": "Um, you were about to say\nsomething just now, weren't you?"
   },
   {
    "id": "0177.054",
@@ -435,7 +435,7 @@
    "speaker": "Nagi",
    "voice": 3509,
    "jp": "ハムスターの話を聞いている\n時間などない。\nヒナギクを探さなくてはっ！",
-   "en": ""
+   "en": "There's no time to listen to the\nHamster. We have to find Hinagiku!"
   },
   {
    "id": "0177.055",
@@ -443,32 +443,32 @@
    "speaker": "Maria",
    "voice": 3489,
    "jp": "そうですね。\nまずは、西廊下と東廊下を\n探してみましょう。",
-   "en": ""
+   "en": "That's right. First, let's search the\nWest Corridor and the East Corridor."
   },
   {
    "id": "0177.056",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0177.057",
    "form": "msg",
    "jp": "（だ、大理石でできている！\nす、すごいテーブルだな……。）",
-   "en": ""
+   "en": "(I-It's made of marble!\nWh-What an amazing table...)"
   },
   {
    "id": "0177.058",
    "form": "msg",
    "jp": "（この絵は……。）",
-   "en": ""
+   "en": "(This painting is...)"
   },
   {
    "id": "0177.059",
    "form": "msg",
    "jp": "（周辺の農村の風景でしょうか？）",
-   "en": ""
+   "en": "(Is it a landscape of the\nsurrounding farm villages?)"
   }
  ]
 }

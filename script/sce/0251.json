@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 4447,
    "jp": "ヒナギクさん、\n休憩中なのにどうしたんですか？",
-   "en": ""
+   "en": "Hinagiku-san, what are you\ndoing? Aren't you on break?"
   },
   {
    "id": "0251.001",
@@ -15,7 +15,7 @@
    "speaker": "Hinagiku",
    "voice": 4460,
    "jp": "は、ハヤテ君こそ\nどうしたのよ？",
-   "en": ""
+   "en": "Wh-What about you, Hayate-kun?"
   },
   {
    "id": "0251.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 4448,
    "jp": "クラブハウスに行ってみたら\nヒナギクさんがいなかったので\nもしかしたらと思って……",
-   "en": ""
+   "en": "I went to the clubhouse and you weren't\nthere, Hinagiku-san, so I thought maybe..."
   },
   {
    "id": "0251.003",
@@ -31,7 +31,7 @@
    "speaker": "Hayate",
    "voice": 4449,
    "jp": "でも、どうしたんですか？\n休憩しようって言ったのは\nヒナギクさんなのに……。",
-   "en": ""
+   "en": "But what's going on? You're\nthe one who said we should\ntake a break, Hinagiku-san..."
   },
   {
    "id": "0251.004",
@@ -39,25 +39,25 @@
    "speaker": "Hinagiku",
    "voice": 4461,
    "jp": "…えっと、それは……",
-   "en": ""
+   "en": "...Um, well, that's..."
   },
   {
    "id": "0251.005",
    "form": "msg",
    "jp": "（やっぱり、ヒナギクさんは\n何か焦っているみたいだけど……）",
-   "en": ""
+   "en": "(Hinagiku-san does seem\nanxious about something...)"
   },
   {
    "id": "0251.006",
    "form": "msg",
    "jp": "（でも、何に焦っているんだろう？\n聞いた方がいいのかな……）",
-   "en": ""
+   "en": "(But anxious about what? Should I ask...?)"
   },
   {
    "id": "0251.007",
    "form": "msg",
    "jp": "（いや、やめておこう\nあまり詮索するのは\nヒナギクさんもイヤだろうし……）",
-   "en": ""
+   "en": "(No, better not. Hinagiku-san probably\nwouldn't like me prying too much...)"
   },
   {
    "id": "0251.008",
@@ -65,7 +65,7 @@
    "speaker": "Hayate",
    "voice": 4450,
    "jp": "じゃあ休憩は終わりと\n言うことにして、\n練習を再開しましょうか。",
-   "en": ""
+   "en": "Then let's call the break over\nand get back to practice."
   },
   {
    "id": "0251.009",
@@ -73,7 +73,7 @@
    "speaker": "Hayate",
    "voice": 4451,
    "jp": "２人一緒じゃないと、\nチームプレーの練習には\nなりませんからね。",
-   "en": ""
+   "en": "It's not teamwork practice unless\nwe're both together, after all."
   },
   {
    "id": "0251.010",
@@ -81,7 +81,7 @@
    "speaker": "Hinagiku",
    "voice": 4462,
    "jp": "え…でもいいの？",
-   "en": ""
+   "en": "Huh... But are you sure?"
   },
   {
    "id": "0251.011",
@@ -89,7 +89,7 @@
    "speaker": "Hayate",
    "voice": 4452,
    "jp": "？　なにがですか？",
-   "en": ""
+   "en": "? Sure about what?"
   },
   {
    "id": "0251.012",
@@ -97,7 +97,7 @@
    "speaker": "Hinagiku",
    "voice": 4463,
    "jp": "ハヤテ君、へばってたみたいだから…",
-   "en": ""
+   "en": "Well, you looked pretty\nworn out, Hayate-kun..."
   },
   {
    "id": "0251.013",
@@ -105,7 +105,7 @@
    "speaker": "Hinagiku",
    "voice": 4464,
    "jp": "……試合まではまだあるんだし、\nあんまり無理して\nかっこつけなくてもいいわよ？",
-   "en": ""
+   "en": "...We've still got time before the\nmatches, so you don't have to push\nyourself just to look cool, okay?"
   },
   {
    "id": "0251.014",
@@ -113,7 +113,7 @@
    "speaker": "Hayate",
    "voice": 4453,
    "jp": "は……ははは…",
-   "en": ""
+   "en": "Ha... hahaha..."
   },
   {
    "id": "0251.015",
@@ -121,7 +121,7 @@
    "speaker": "Hinagiku",
    "voice": 4465,
    "jp": "それじゃ、気を取り直して\n練習しよっか！",
-   "en": ""
+   "en": "Okay then, let's shake it off and practice!"
   },
   {
    "id": "0251.016",
@@ -135,7 +135,7 @@
    "id": "0251.017",
    "form": "msg",
    "jp": "（やっぱり、理由を聞いたほうが\nいいかもしれないな……）",
-   "en": ""
+   "en": "(Maybe I should ask her\nthe reason after all...)"
   },
   {
    "id": "0251.018",
@@ -143,7 +143,7 @@
    "speaker": "Hayate",
    "voice": 4455,
    "jp": "ヒナギクさん\n一人で練習していたみたいですけど\nどうしたんですか？",
-   "en": ""
+   "en": "Hinagiku-san, it looked like you were\npracticing by yourself. What's up?"
   },
   {
    "id": "0251.019",
@@ -151,7 +151,7 @@
    "speaker": "Hinagiku",
    "voice": 4466,
    "jp": "え、見てたの？",
-   "en": ""
+   "en": "Huh, you saw that?"
   },
   {
    "id": "0251.020",
@@ -159,7 +159,7 @@
    "speaker": "Hinagiku",
    "voice": 4467,
    "jp": "なんかしっくりこないから、\nちょっとラケット振ってただけよ",
-   "en": ""
+   "en": "Something just felt off, so I was\nswinging my racket a little, that's all."
   },
   {
    "id": "0251.021",
@@ -167,7 +167,7 @@
    "speaker": "Hayate",
    "voice": 4456,
    "jp": "でしたら\n練習、つきあいますよ",
-   "en": ""
+   "en": "In that case, I'll practice with you."
   },
   {
    "id": "0251.022",
@@ -175,7 +175,7 @@
    "speaker": "Hinagiku",
    "voice": 4462,
    "jp": "え…でもいいの？",
-   "en": ""
+   "en": "Huh... But are you sure?"
   },
   {
    "id": "0251.023",
@@ -183,7 +183,7 @@
    "speaker": "Hayate",
    "voice": 4452,
    "jp": "？　なにがですか？",
-   "en": ""
+   "en": "? Sure about what?"
   },
   {
    "id": "0251.024",
@@ -191,7 +191,7 @@
    "speaker": "Hinagiku",
    "voice": 4463,
    "jp": "ハヤテ君、へばってたみたいだから…",
-   "en": ""
+   "en": "Well, you looked pretty\nworn out, Hayate-kun..."
   },
   {
    "id": "0251.025",
@@ -199,7 +199,7 @@
    "speaker": "Hinagiku",
    "voice": 4464,
    "jp": "……試合まではまだあるんだし、\nあんまり無理して\nかっこつけなくてもいいわよ？",
-   "en": ""
+   "en": "...We've still got time before the\nmatches, so you don't have to push\nyourself just to look cool, okay?"
   },
   {
    "id": "0251.026",
@@ -207,7 +207,7 @@
    "speaker": "Hayate",
    "voice": 4457,
    "jp": "い、いえいえ！\n全然平気ですから！！",
-   "en": ""
+   "en": "N-No, no! I'm totally fine!!"
   },
   {
    "id": "0251.027",
@@ -215,7 +215,7 @@
    "speaker": "Hinagiku",
    "voice": 4468,
    "jp": "それじゃ、練習メニューを考えるから\nすこしだけ、時間をもらえるかしら？",
-   "en": ""
+   "en": "Okay then, I'll work out a practice\nmenu, so could you give me a little time?"
   },
   {
    "id": "0251.028",
@@ -229,7 +229,7 @@
    "id": "0251.029",
    "form": "msg",
    "jp": "（うーん……。\nやっぱり僕、頼りなく見えるのかな……）",
-   "en": ""
+   "en": "(Hmm... Do I really look that unreliable...?)"
   },
   {
    "id": "0251.030",
@@ -237,7 +237,7 @@
    "speaker": "Hinagiku",
    "voice": 4469,
    "jp": "どうしたの？",
-   "en": ""
+   "en": "What's wrong?"
   },
   {
    "id": "0251.031",
@@ -245,7 +245,7 @@
    "speaker": "Hayate",
    "voice": 4458,
    "jp": "い、いえ……。\nなんでもありません。",
-   "en": ""
+   "en": "N-No... It's nothing."
   },
   {
    "id": "0251.032",
@@ -253,7 +253,7 @@
    "speaker": "Hinagiku",
    "voice": 4470,
    "jp": "それがどうかしたの。　ハヤテ君？",
-   "en": ""
+   "en": "What about it, Hayate-kun?"
   },
   {
    "id": "0251.033",
@@ -261,7 +261,7 @@
    "speaker": "Hayate",
    "voice": 4459,
    "jp": "い、いえ……\nなんとなく……。",
-   "en": ""
+   "en": "N-Nothing... Just wondering..."
   }
  ]
 }

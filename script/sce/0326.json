@@ -7,7 +7,7 @@
    "speaker": "Wataru?",
    "voice": 5518,
    "jp": "んー、なんかこう\nグッとくるものがねぇなぁ。",
-   "en": ""
+   "en": "Hmm, it just doesn't\nreally grab ya, y'know?"
   },
   {
    "id": "0326.001",
@@ -15,14 +15,14 @@
    "speaker": "Saki?",
    "voice": 5515,
    "jp": "イマイチな終わり方でしたね、若。",
-   "en": ""
+   "en": "That was a rather lackluster\nending, young master."
   },
   {
    "id": "0326.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれ？　ここは……？\n真っ暗で何も見えませんね……",
-   "en": ""
+   "en": "Huh? Wh-Where am I...? It's\npitch dark, I can't see a thing..."
   },
   {
    "id": "0326.003",
@@ -30,14 +30,14 @@
    "speaker": "Isumi",
    "voice": 5510,
    "jp": "どうやら……\nビデオテープの中のようですね。",
-   "en": ""
+   "en": "It seems... we are inside a videotape."
   },
   {
    "id": "0326.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そんな冷静に……\nでも、なんでこんな所に\n居るんでしょう？",
-   "en": ""
+   "en": "Y-You're so calm about it... But why\nwould we be in a place like this?"
   },
   {
    "id": "0326.005",
@@ -45,14 +45,14 @@
    "speaker": "Isumi",
    "voice": 5511,
    "jp": "どうやら、今までのことはすべて、\n映像作品だったというオチのようです。",
-   "en": ""
+   "en": "It seems the punchline is that\neverything so far was just a video."
   },
   {
    "id": "0326.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃあボクらは一体、\nどうなるんですか！？",
-   "en": ""
+   "en": "Then what on earth is\ngoing to happen to us?!"
   },
   {
    "id": "0326.007",
@@ -60,7 +60,7 @@
    "speaker": "Isumi",
    "voice": 5512,
    "jp": "さぁ、どうなるんでしょう……",
-   "en": ""
+   "en": "Hmm, what will happen, I wonder..."
   },
   {
    "id": "0326.008",
@@ -68,7 +68,7 @@
    "speaker": "Saki?",
    "voice": 5516,
    "jp": "それより、若、\nそろそろ、お休みの時間ですよ。",
-   "en": ""
+   "en": "More importantly, young\nmaster, it's almost time for bed."
   },
   {
    "id": "0326.009",
@@ -76,7 +76,7 @@
    "speaker": "Wataru?",
    "voice": 5519,
    "jp": "わかったわかった。\nその前に深夜アニメの録画予約を、と",
-   "en": ""
+   "en": "Fine, fine. But first, let me set it\nto record the late-night anime..."
   },
   {
    "id": "0326.010",
@@ -84,7 +84,7 @@
    "speaker": "Wataru?",
    "voice": 5520,
    "jp": "ん、ハードディスクレコーダーに\n空き容量が無い……。",
-   "en": ""
+   "en": "Hm? The hard disk\nrecorder's out of space..."
   },
   {
    "id": "0326.011",
@@ -92,14 +92,14 @@
    "speaker": "Wataru?",
    "voice": 5521,
    "jp": "しょうがねえなー。\nじゃあ、今の話に上書きするかぁ……。",
-   "en": ""
+   "en": "Oh well, can't be helped. Guess\nI'll record over that last show..."
   },
   {
    "id": "0326.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええ！　ちょっとおー！\nワタルさーん、サキさーん！",
-   "en": ""
+   "en": "Whaaat?! Hey, waaait!\nWataru-saaan, Saki-saaan!"
   },
   {
    "id": "0326.013",
@@ -107,14 +107,14 @@
    "speaker": "Isumi",
    "voice": 5513,
    "jp": "聞こえてないみたいです……",
-   "en": ""
+   "en": "They do not seem to hear us..."
   },
   {
    "id": "0326.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "このままじゃ僕ら、深夜アニメに\n上書きされてしまいますよ！\nどうしましょう！？",
-   "en": ""
+   "en": "At this rate we're going to get\nrecorded over with late-night\nanime! What do we do?!"
   },
   {
    "id": "0326.015",
@@ -122,7 +122,7 @@
    "speaker": "Isumi",
    "voice": 5514,
    "jp": "どうしようもありません。\nしくしく……。",
-   "en": ""
+   "en": "There is nothing we can do. *sniff sniff*..."
   },
   {
    "id": "0326.016",
@@ -130,7 +130,7 @@
    "speaker": "(narrator/system)",
    "voice": 5517,
    "jp": "まあ、ＢＡＤ　ＥＮＤだからな。",
-   "en": ""
+   "en": "Well, it IS the BAD END."
   }
  ]
 }

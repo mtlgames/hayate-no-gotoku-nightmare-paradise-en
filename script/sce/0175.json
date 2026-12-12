@@ -7,14 +7,14 @@
    "speaker": "Nagi",
    "voice": 3449,
    "jp": "ふふふ。\nさぁ、始めるとするか！",
-   "en": ""
+   "en": "Hehehe. Now, let's get started!"
   },
   {
    "id": "0175.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……張り切ってるなぁ……）",
-   "en": ""
+   "en": "(...She's sure fired up...)"
   },
   {
    "id": "0175.002",
@@ -22,7 +22,7 @@
    "speaker": "Maria",
    "voice": 3448,
    "jp": "私たち、\n部屋の外で待ってますから、\nハヤテ君、ナギをお願いしますね。",
-   "en": ""
+   "en": "We'll wait outside the room, so\nplease look after Nagi, Hayate-kun."
   },
   {
    "id": "0175.003",
@@ -37,14 +37,14 @@
    "speaker": "Nagi",
    "voice": 3450,
    "jp": "……こ、これは！",
-   "en": ""
+   "en": "...Th-This is...!"
   },
   {
    "id": "0175.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ど、どうしたんですか？！",
-   "en": ""
+   "en": "Wh-What's wrong?!"
   },
   {
    "id": "0175.006",
@@ -52,14 +52,14 @@
    "speaker": "Nagi",
    "voice": 3451,
    "jp": "……小奇麗な部屋だな。",
-   "en": ""
+   "en": "...A rather tidy room."
   },
   {
    "id": "0175.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……お約束ですか……。",
-   "en": ""
+   "en": "...The classic setup, huh..."
   },
   {
    "id": "0175.008",
@@ -67,7 +67,7 @@
    "speaker": "Nagi",
    "voice": 3452,
    "jp": "この部屋には何もないな。\n次、行ってみよう。",
-   "en": ""
+   "en": "There's nothing in this\nroom. Let's try the next one."
   },
   {
    "id": "0175.009",
@@ -75,14 +75,14 @@
    "speaker": "Tama?",
    "voice": 3457,
    "jp": "（で、何でこの部屋に\n入れるんだよ！）",
-   "en": ""
+   "en": "(So why'd you let her into this room?!)"
   },
   {
    "id": "0175.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（仕方ないだろ！\n止めようとして止まるような\n人じゃないんだから！）",
-   "en": ""
+   "en": "(What choice did I have?! She's\nnot the kind of person who\nstops when you try to stop her!)"
   },
   {
    "id": "0175.011",
@@ -90,7 +90,7 @@
    "speaker": "Tama?",
    "voice": 3458,
    "jp": "（あああ……もうちょっとで、\nヤツを捕まえられたのに……。）",
-   "en": ""
+   "en": "(Aaagh... I was this close\nto catching that thing...)"
   },
   {
    "id": "0175.012",
@@ -98,14 +98,14 @@
    "speaker": "Nagi",
    "voice": 3453,
    "jp": "……？\nハヤテ、何か言ったか？",
-   "en": ""
+   "en": "...? Hayate, did you say something?"
   },
   {
    "id": "0175.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ！　何も！",
-   "en": ""
+   "en": "N-No! Nothing!"
   },
   {
    "id": "0175.014",
@@ -113,7 +113,7 @@
    "speaker": "Nagi",
    "voice": 3454,
    "jp": "……ふむ。この部屋も、\n特に怪しいものはないようだ。",
-   "en": ""
+   "en": "...Hmm. Nothing particularly\nsuspicious in this room either."
   },
   {
    "id": "0175.015",
@@ -128,14 +128,14 @@
    "speaker": "Nagi",
    "voice": 3455,
    "jp": "……どうやら、\n北棟には、何もないようだ。",
-   "en": ""
+   "en": "...It seems there's nothing\nin the North Wing."
   },
   {
    "id": "0175.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ご納得いただけましたか……。",
-   "en": ""
+   "en": "Are you satisfied now..."
   },
   {
    "id": "0175.018",
@@ -143,14 +143,14 @@
    "speaker": "Nagi",
    "voice": 3456,
    "jp": "うむ！\n改めて、南棟へ行くぞ！",
-   "en": ""
+   "en": "Mm! Now, on to the South Wing!"
   },
   {
    "id": "0175.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……かしこまりました。",
-   "en": ""
+   "en": "...As you wish."
   }
  ]
 }

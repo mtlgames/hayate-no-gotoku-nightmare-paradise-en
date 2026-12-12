@@ -6,21 +6,21 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "結局、歴史パビリオンは\nセキュリティ装置のミサイルで大破。",
-   "en": ""
+   "en": "In the end, the History Pavilion\nwas wrecked by the missiles of\nits security system."
   },
   {
    "id": "0325.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "犯人はつかまらず\nパビリオンの部品も行方不明……。",
-   "en": ""
+   "en": "The culprit wasn't caught, and the\npavilion parts are still missing..."
   },
   {
    "id": "0325.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（はぁ、そして気が付いたら\n一日が終わろうとしています……）",
-   "en": ""
+   "en": "(Sigh... And before I knew\nit, the day is almost over...)"
   },
   {
    "id": "0325.003",
@@ -34,14 +34,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さんの望みを叶えて\n　目を覚ましてもらうためには\n　一体どうしたらいいのか……）",
-   "en": ""
+   "en": "(What on earth do I have to\ndo to grant Isumi-san's wish\nand get her to wake up...?)"
   },
   {
    "id": "0325.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さんの望みは名探偵になって\n　夢の中の事件を解決する事だ……って\n　思ってたんですが……）",
-   "en": ""
+   "en": "(I thought Isumi-san's wish was\nto be a great detective and\nsolve a case in her dream, but...)"
   },
   {
    "id": "0325.006",
@@ -49,7 +49,7 @@
    "speaker": "Isumi",
    "voice": 5466,
    "jp": "ハヤテさま？",
-   "en": ""
+   "en": "Hayate-sama?"
   },
   {
    "id": "0325.007",
@@ -64,7 +64,7 @@
    "speaker": "Isumi",
    "voice": 5467,
    "jp": "……行きましょう、ハヤテさま",
-   "en": ""
+   "en": "...Let us go, Hayate-sama."
   },
   {
    "id": "0325.009",
@@ -72,14 +72,14 @@
    "speaker": "Isumi",
    "voice": 5468,
    "jp": "今日行ってない、最後の場所に……",
-   "en": ""
+   "en": "To the last place we\nhave not visited today..."
   },
   {
    "id": "0325.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "最後の場所？",
-   "en": ""
+   "en": "The last place?"
   },
   {
    "id": "0325.011",
@@ -87,7 +87,7 @@
    "speaker": "Isumi",
    "voice": 5469,
    "jp": "はい、最後です。",
-   "en": ""
+   "en": "Yes, the last one."
   },
   {
    "id": "0325.012",
@@ -95,21 +95,21 @@
    "speaker": "Isumi",
    "voice": 5470,
    "jp": "行っていただけますでしょうか？",
-   "en": ""
+   "en": "Would you come with me?"
   },
   {
    "id": "0325.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いや、まあ……別にいいですけど",
-   "en": ""
+   "en": "Well, sure... I don't mind."
   },
   {
    "id": "0325.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……観覧車！？",
-   "en": ""
+   "en": "...The Ferris wheel?!"
   },
   {
    "id": "0325.015",
@@ -117,7 +117,7 @@
    "speaker": "Isumi",
    "voice": 5471,
    "jp": "はい、乗ってみたいです。",
-   "en": ""
+   "en": "Yes. I would like to ride it."
   },
   {
    "id": "0325.016",
@@ -132,7 +132,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さん……ずっと\n外を見ているままだな……）",
-   "en": ""
+   "en": "(Isumi-san... She hasn't\nstopped looking outside...)"
   },
   {
    "id": "0325.018",
@@ -140,14 +140,14 @@
    "speaker": "Isumi",
    "voice": 5472,
    "jp": "いい眺めですね。",
-   "en": ""
+   "en": "What a lovely view."
   },
   {
    "id": "0325.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、そ、そうですね……",
-   "en": ""
+   "en": "Huh? Y-Yes, it is..."
   },
   {
    "id": "0325.020",
@@ -155,7 +155,7 @@
    "speaker": "Isumi",
    "voice": 5473,
    "jp": "……ナギが言っていました。",
-   "en": ""
+   "en": "...Nagi told me."
   },
   {
    "id": "0325.021",
@@ -163,7 +163,7 @@
    "speaker": "Isumi",
    "voice": 5474,
    "jp": "この観覧車はロボットと同じくらい\n力を入れて作ってたものだそうです。",
-   "en": ""
+   "en": "She said she put as much effort\ninto building this Ferris wheel\nas she did into the robot."
   },
   {
    "id": "0325.022",
@@ -171,7 +171,7 @@
    "speaker": "Isumi",
    "voice": 5475,
    "jp": "やっぱり万博といえば\nロボットと観覧車だろう……って。",
-   "en": ""
+   "en": "\"When you think World's Fair, it has to\nbe robots and a Ferris wheel,\" she said."
   },
   {
    "id": "0325.023",
@@ -179,7 +179,7 @@
    "speaker": "Isumi",
    "voice": 5476,
    "jp": "ハヤテさまも\nそう思われますよね？",
-   "en": ""
+   "en": "You think so too, do you not, Hayate-sama?"
   },
   {
    "id": "0325.024",
@@ -194,7 +194,7 @@
    "speaker": "Isumi",
    "voice": 4207,
    "jp": "…………",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0325.026",
@@ -202,7 +202,7 @@
    "speaker": "Isumi",
    "voice": 5477,
    "jp": "……ありがとうございます\nハヤテさま",
-   "en": ""
+   "en": "...Thank you very much, Hayate-sama."
   },
   {
    "id": "0325.027",
@@ -210,14 +210,14 @@
    "speaker": "Isumi",
    "voice": 5478,
    "jp": "今日は……\nとても楽しかったです……",
-   "en": ""
+   "en": "Today was... a great deal of fun..."
   },
   {
    "id": "0325.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうでしょうか……？",
-   "en": ""
+   "en": "W-Was it...?"
   },
   {
    "id": "0325.029",
@@ -225,7 +225,7 @@
    "speaker": "Isumi",
    "voice": 5479,
    "jp": "はい、とても。",
-   "en": ""
+   "en": "Yes, very much."
   },
   {
    "id": "0325.030",
@@ -233,21 +233,21 @@
    "speaker": "Isumi",
    "voice": 5480,
    "jp": "咲夜もいっしょで、とても\n販やかでしたし……",
-   "en": ""
+   "en": "Sakuya was with us too,\nso it was very lively..."
   },
   {
    "id": "0325.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……はい……。",
-   "en": ""
+   "en": "...Yes..."
   },
   {
    "id": "0325.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（というか、二人でパビリオンを\n荒らし回っていたような気も……）",
-   "en": ""
+   "en": "(Or rather, I feel like the two of them\nwere wrecking pavilions left and right...)"
   },
   {
    "id": "0325.033",
@@ -255,14 +255,14 @@
    "speaker": "Isumi",
    "voice": 5481,
    "jp": "でも……楽しかったのは\nハヤテさまが一緒だったから……",
-   "en": ""
+   "en": "But... it was fun because you\nwere with me, Hayate-sama..."
   },
   {
    "id": "0325.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……伊澄さん……。",
-   "en": ""
+   "en": "...Isumi-san..."
   },
   {
    "id": "0325.035",
@@ -270,21 +270,21 @@
    "speaker": "Isumi",
    "voice": 5482,
    "jp": "でも……\nもう終わってしまうんですね",
-   "en": ""
+   "en": "But... it is already coming\nto an end, is it not?"
   },
   {
    "id": "0325.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "また来ましょう、伊澄さん",
-   "en": ""
+   "en": "Let's come again, Isumi-san."
   },
   {
    "id": "0325.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "万博はこれから始まるんですから\n事件解決してから、また来れば……",
-   "en": ""
+   "en": "The World's Fair is only just\nstarting, so once we've solved\nthe case, we can come back..."
   },
   {
    "id": "0325.038",
@@ -292,7 +292,7 @@
    "speaker": "Isumi",
    "voice": 5483,
    "jp": "いいえ、今日で終わりです……",
-   "en": ""
+   "en": "No. It ends today..."
   },
   {
    "id": "0325.039",
@@ -307,14 +307,14 @@
    "speaker": "Isumi",
    "voice": 5484,
    "jp": "もうすぐ……終わります。",
-   "en": ""
+   "en": "Soon... it will be over."
   },
   {
    "id": "0325.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの、それってどういう事ですか？",
-   "en": ""
+   "en": "Um, what do you mean by that?"
   },
   {
    "id": "0325.042",
@@ -322,7 +322,7 @@
    "speaker": "Isumi",
    "voice": 5485,
    "jp": "……私、名探偵ですから。",
-   "en": ""
+   "en": "...I am a great detective, after all."
   },
   {
    "id": "0325.043",
@@ -330,7 +330,7 @@
    "speaker": "Isumi",
    "voice": 5486,
    "jp": "……ほら",
-   "en": ""
+   "en": "...Look."
   },
   {
    "id": "0325.044",
@@ -338,35 +338,35 @@
    "speaker": "Isumi",
    "voice": 5487,
    "jp": "犯人さんは、そこに……。",
-   "en": ""
+   "en": "Mister Culprit is right there..."
   },
   {
    "id": "0325.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "0325.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "窓の外に……って観覧車の！？",
-   "en": ""
+   "en": "Outside the window... of the Ferris wheel?!"
   },
   {
    "id": "0325.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………！？",
-   "en": ""
+   "en": "......?!"
   },
   {
    "id": "0325.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええええーーーーーっ！",
-   "en": ""
+   "en": "Whaaaaaaat?!"
   },
   {
    "id": "0325.049",
@@ -374,14 +374,14 @@
    "speaker": "(enemy)",
    "voice": 5461,
    "jp": "破壊、破壊、破壊……",
-   "en": ""
+   "en": "Destroy, destroy, destroy..."
   },
   {
    "id": "0325.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ろ、ろ、ろ……\nロボットぉぉぉ！？",
-   "en": ""
+   "en": "A-A-A... A robooot?!"
   },
   {
    "id": "0325.051",
@@ -389,21 +389,21 @@
    "speaker": "Isumi",
    "voice": 5488,
    "jp": "……完成したのですね。\nこれでナギも喜びます。",
-   "en": ""
+   "en": "...So it has been completed.\nNow Nagi will be happy."
   },
   {
    "id": "0325.052",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いや、喜ぶのはいいんですけど\nロボットのセリフがかなり危険ですよっ！！",
-   "en": ""
+   "en": "Her being happy is fine and all,\nbut what the robot's saying\nsounds really dangerous!!"
   },
   {
    "id": "0325.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "っていうか、こっちに近づいて\nきてるんですけどっ！",
-   "en": ""
+   "en": "Actually, it's coming this way!"
   },
   {
    "id": "0325.054",
@@ -411,14 +411,14 @@
    "speaker": "Isumi",
    "voice": 5489,
    "jp": "……はい",
-   "en": ""
+   "en": "...Yes."
   },
   {
    "id": "0325.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、『はい』じゃなくって……",
-   "en": ""
+   "en": "No, I don't mean \"yes\"..."
   },
   {
    "id": "0325.056",
@@ -426,7 +426,7 @@
    "speaker": "(enemy)",
    "voice": 5462,
    "jp": "幸せそうなカップルは……殲滅！！",
-   "en": ""
+   "en": "Happy-looking couples...\nmust be annihilated!!"
   },
   {
    "id": "0325.057",
@@ -440,14 +440,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あああ、観覧車に手をかけてます！\nものすごい力で思いきり揺れてますっ！",
-   "en": ""
+   "en": "Aaah, it's grabbed the Ferris wheel!\nIt's shaking it with incredible force!"
   },
   {
    "id": "0325.059",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうしましょう、伊澄さん！？",
-   "en": ""
+   "en": "What do we do, Isumi-san?!"
   },
   {
    "id": "0325.060",
@@ -455,7 +455,7 @@
    "speaker": "Isumi",
    "voice": 5504,
    "jp": "ハヤテさま、落ち着いて下さい……。",
-   "en": ""
+   "en": "Hayate-sama, please calm down..."
   },
   {
    "id": "0325.061",
@@ -463,21 +463,21 @@
    "speaker": "Nagi",
    "voice": 5507,
    "jp": "こら！何をするのだ\n放すのだ！",
-   "en": ""
+   "en": "Hey! What do you think\nyou're doing? Let go of me!"
   },
   {
    "id": "0325.062",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、その声はお嬢様！",
-   "en": ""
+   "en": "Th-That voice... Milady!"
   },
   {
    "id": "0325.063",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（くっ、お嬢様を助けなければ……）",
-   "en": ""
+   "en": "(Ngh, I have to save Milady...)"
   },
   {
    "id": "0325.064",
@@ -485,14 +485,14 @@
    "speaker": "Maria",
    "voice": 5505,
    "jp": "きゃぁっ！",
-   "en": ""
+   "en": "Kyaaah!"
   },
   {
    "id": "0325.065",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、マリアさんもつかまってるのか！",
-   "en": ""
+   "en": "Huh? Maria-san's been caught too!"
   },
   {
    "id": "0325.066",
@@ -500,14 +500,14 @@
    "speaker": "Isumi",
    "voice": 5503,
    "jp": "ロボットがお二人を\nさらっていってしまいました。",
-   "en": ""
+   "en": "The robot has carried the two of them off."
   },
   {
    "id": "0325.067",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、どうして二人とも\n観覧車に乗ったんですか？",
-   "en": ""
+   "en": "Wait, why did you two get\non the Ferris wheel anyway?"
   },
   {
    "id": "0325.068",
@@ -515,7 +515,7 @@
    "speaker": "Nagi",
    "voice": 5508,
    "jp": "そ、そんなこと……\nわ、私の口からは言えん……！",
-   "en": ""
+   "en": "Th-That's... I-I can't say\nsuch a thing myself...!"
   },
   {
    "id": "0325.069",
@@ -523,21 +523,21 @@
    "speaker": "Maria",
    "voice": 5506,
    "jp": "私は、ナギに付き添っただけ\nですので……",
-   "en": ""
+   "en": "I only came along with Nagi, so..."
   },
   {
    "id": "0325.070",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも、伊澄さんの口ぶりは\nまるで、ロボットがここに来ることを\n分かっていたみたいで……）",
-   "en": ""
+   "en": "(But the way Isumi-san talked, it was as\nif she knew the robot would come here...)"
   },
   {
    "id": "0325.071",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん、まさか……！\n伊澄さんは、犯人がココに来ると\n踏んでたんですか？",
-   "en": ""
+   "en": "Isumi-san, don't tell me...! Did you\nfigure the culprit would come here?"
   },
   {
    "id": "0325.072",
@@ -545,14 +545,14 @@
    "speaker": "Isumi",
    "voice": 5494,
    "jp": "もちろんです。",
-   "en": ""
+   "en": "Of course."
   },
   {
    "id": "0325.073",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ホントですかー！？）",
-   "en": ""
+   "en": "(Seriously?!)"
   },
   {
    "id": "0325.074",
@@ -560,21 +560,21 @@
    "speaker": "Nagi",
    "voice": 5509,
    "jp": "ハヤテ！　危ないぞっ！！",
-   "en": ""
+   "en": "Hayate! Look out!!"
   },
   {
    "id": "0325.075",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ……わぁっ！",
-   "en": ""
+   "en": "Huh... Whoa!"
   },
   {
    "id": "0325.076",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ロ、ロボットの手が！？\nちょっ、ちょっと待ってください！",
-   "en": ""
+   "en": "Th-The robot's hand?!\nW-Wait, hold on a second!"
   },
   {
    "id": "0325.077",
@@ -582,14 +582,14 @@
    "speaker": "(enemy)",
    "voice": 5464,
    "jp": "くっくっく……",
-   "en": ""
+   "en": "Heh heh heh..."
   },
   {
    "id": "0325.078",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わぁっ！！　タンマ、\nタンマですーーー！",
-   "en": ""
+   "en": "Whoa!! Time out, time ouuut!"
   },
   {
    "id": "0325.079",
@@ -597,7 +597,7 @@
    "speaker": "(enemy)",
    "voice": 5465,
    "jp": "問答無用っ！！",
-   "en": ""
+   "en": "No arguments!!"
   }
  ]
 }

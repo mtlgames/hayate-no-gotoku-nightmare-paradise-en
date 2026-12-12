@@ -7,14 +7,14 @@
    "speaker": "Sakuya",
    "voice": 4775,
    "jp": "西沢さん！　おるか？\n助けにきたで！",
-   "en": ""
+   "en": "Nishizawa-san! Ya in there?\nWe came to rescue ya!"
   },
   {
    "id": "0265.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、どこですか？",
-   "en": ""
+   "en": "Nishizawa-san, where are you?"
   },
   {
    "id": "0265.002",
@@ -22,7 +22,7 @@
    "speaker": "Ayumu",
    "voice": 4770,
    "jp": "ここだよ、ハヤテ君！",
-   "en": ""
+   "en": "Over here, Hayate-kun!"
   },
   {
    "id": "0265.003",
@@ -30,14 +30,14 @@
    "speaker": "Sakuya",
    "voice": 4761,
    "jp": "こ、この状況は……あかんで。",
-   "en": ""
+   "en": "Th-This situation is... bad news."
   },
   {
    "id": "0265.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さんが警備ロボットに\n囲まれている……",
-   "en": ""
+   "en": "Nishizawa-san is surrounded\nby security robots..."
   },
   {
    "id": "0265.005",
@@ -45,7 +45,7 @@
    "speaker": "Sakuya",
    "voice": 4762,
    "jp": "一斉にこっちに来るで！",
-   "en": ""
+   "en": "They're all comin' at us at once!"
   },
   {
    "id": "0265.006",
@@ -53,14 +53,14 @@
    "speaker": "Sakuya",
    "voice": 4776,
    "jp": "ハヤテ、その自転車を\n西沢さんに向って投げるんや！\n西沢さんならそれを使って脱出できる！",
-   "en": ""
+   "en": "Hayate, throw that bike to\nNishizawa-san! She can use it to escape!"
   },
   {
    "id": "0265.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わかりました！\n西沢さん！　自転車です！",
-   "en": ""
+   "en": "Got it! Nishizawa-san! Here's your bike!"
   },
   {
    "id": "0265.008",
@@ -68,14 +68,14 @@
    "speaker": "Ayumu",
    "voice": 4771,
    "jp": "ありがとう！　ハヤテ君！\nよーし、これに乗って……",
-   "en": ""
+   "en": "Thanks, Hayate-kun! Okay,\nI'll just hop on this and..."
   },
   {
    "id": "0265.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、なんか様子がおかしい……",
-   "en": ""
+   "en": "S-Something seems off..."
   },
   {
    "id": "0265.010",
@@ -83,7 +83,7 @@
    "speaker": "Sakuya",
    "voice": 4777,
    "jp": "気にせんといてや\nいつものことやから……",
-   "en": ""
+   "en": "Don't worry about it.\nHappens all the time..."
   },
   {
    "id": "0265.011",
@@ -91,14 +91,14 @@
    "speaker": "Ayumu",
    "voice": 4772,
    "jp": "ど、どいて〜〜！\n自転車が暴走してるよ〜！！",
-   "en": ""
+   "en": "M-Move~! The bike's out of control~!!"
   },
   {
    "id": "0265.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、危ないですよ！",
-   "en": ""
+   "en": "L-Look out!"
   },
   {
    "id": "0265.013",
@@ -106,14 +106,14 @@
    "speaker": "Sakuya",
    "voice": 4778,
    "jp": "心配せんでええで\nあれはあれで、絶妙なバランスなんや！",
-   "en": ""
+   "en": "No need to worry. That's her own\nweird kinda perfect balance!"
   },
   {
    "id": "0265.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "た、確かに……\nなぜか、ピンポイントで\nメカを破壊して行きますね……",
-   "en": ""
+   "en": "Y-You're right... Somehow she's taking\nout the mecha with pinpoint accuracy..."
   },
   {
    "id": "0265.015",
@@ -121,14 +121,14 @@
    "speaker": "Ayumu",
    "voice": 4773,
    "jp": "ふう〜、やっと止まったかな……\nありがとう、とにかく助かったよ……",
-   "en": ""
+   "en": "Phew~, it finally stopped, I guess...\nThanks, you really saved me..."
   },
   {
    "id": "0265.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫ですか、西沢さん？",
-   "en": ""
+   "en": "Are you all right, Nishizawa-san?"
   },
   {
    "id": "0265.017",
@@ -136,7 +136,7 @@
    "speaker": "Ayumu",
    "voice": 4774,
    "jp": "うん、なんとか大丈夫かな。",
-   "en": ""
+   "en": "Yeah, I'm okay, I guess."
   },
   {
    "id": "0265.018",
@@ -144,7 +144,7 @@
    "speaker": "Sakuya",
    "voice": 4769,
    "jp": "よっしゃ、この調子で\nじゃんじゃん助けるで！",
-   "en": ""
+   "en": "All right! Let's keep it up and\nrescue 'em one after another!"
   },
   {
    "id": "0265.019",

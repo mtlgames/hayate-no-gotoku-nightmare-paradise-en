@@ -7,7 +7,7 @@
    "speaker": "Hinagiku",
    "voice": 4571,
    "jp": "ハヤテ君……\nひとつだけお願いがあるの。",
-   "en": ""
+   "en": "Hayate-kun... I have just one favor to ask."
   },
   {
    "id": "0255.001",
@@ -15,7 +15,7 @@
    "speaker": "Hinagiku",
    "voice": 4572,
    "jp": "せっかくのペアなんだから\nハヤテ君がつらい分は私ががんばる！",
-   "en": ""
+   "en": "We're a pair, after all, so whatever's hard\nfor you, Hayate-kun, I'll pick up the slack!"
   },
   {
    "id": "0255.002",
@@ -23,7 +23,7 @@
    "speaker": "Hinagiku",
    "voice": 4573,
    "jp": "だから、本当に痛かったら\n隠さずに言うこと！\nいいわね？",
-   "en": ""
+   "en": "So if it really hurts, don't\nhide it, tell me! Got it?"
   },
   {
    "id": "0255.003",
@@ -31,7 +31,7 @@
    "speaker": "Hayate",
    "voice": 4564,
    "jp": "ヒナギクさん……",
-   "en": ""
+   "en": "Hinagiku-san..."
   },
   {
    "id": "0255.004",
@@ -39,7 +39,7 @@
    "speaker": "Hinagiku",
    "voice": 4574,
    "jp": "必ず勝つわよ、ハヤテ君！",
-   "en": ""
+   "en": "We're winning this for sure, Hayate-kun!"
   },
   {
    "id": "0255.005",
@@ -47,7 +47,7 @@
    "speaker": "Hayate",
    "voice": 4565,
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0255.006",
@@ -55,7 +55,7 @@
    "speaker": "Maria",
    "voice": 4580,
    "jp": "これは、強力なライバルですね。",
-   "en": ""
+   "en": "They'll be formidable rivals."
   },
   {
    "id": "0255.007",
@@ -69,13 +69,13 @@
    "id": "0255.008",
    "form": "msg",
    "jp": "（ヒナギクさん、二人で頑張って……\n優勝しましょう。）",
-   "en": ""
+   "en": "(Hinagiku-san, let's give it\nour all together... and win.)"
   },
   {
    "id": "0255.009",
    "form": "msg",
    "jp": "（できるだけ足を引っ張らないよう\nがんばります……！）",
-   "en": ""
+   "en": "(I'll do my best not to hold you back...!)"
   },
   {
    "id": "0255.010",
@@ -83,7 +83,7 @@
    "speaker": "Maria",
    "voice": 4581,
    "jp": "それじゃ、伊澄さん\nコートに向かいましょうか。",
-   "en": ""
+   "en": "Well then, Isumi-san, shall\nwe head to the court?"
   },
   {
    "id": "0255.011",
@@ -99,7 +99,7 @@
    "speaker": "Hinagiku",
    "voice": 4575,
    "jp": "ありがとう……、ハヤテくん……",
-   "en": ""
+   "en": "Thank you... Hayate-kun..."
   },
   {
    "id": "0255.013",
@@ -107,7 +107,7 @@
    "speaker": "Hayate",
    "voice": 4566,
    "jp": "え？　なんですか。",
-   "en": ""
+   "en": "Huh? What was that?"
   },
   {
    "id": "0255.014",
@@ -115,7 +115,7 @@
    "speaker": "Hinagiku",
    "voice": 4576,
    "jp": "なんでもないわ。さあ、行きましょ！",
-   "en": ""
+   "en": "Nothing. Come on, let's go!"
   },
   {
    "id": "0255.015",
@@ -123,7 +123,7 @@
    "speaker": "Maria",
    "voice": 4581,
    "jp": "それじゃ、伊澄さん\nコートに向かいましょうか。",
-   "en": ""
+   "en": "Well then, Isumi-san, shall\nwe head to the court?"
   },
   {
    "id": "0255.016",
@@ -139,7 +139,7 @@
    "speaker": "Hayate",
    "voice": 4567,
    "jp": "待って下さい、マリアさん。",
-   "en": ""
+   "en": "Please wait, Maria-san."
   },
   {
    "id": "0255.018",
@@ -147,7 +147,7 @@
    "speaker": "Maria",
    "voice": 4582,
    "jp": "なんですか？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "0255.019",
@@ -155,7 +155,7 @@
    "speaker": "Hayate",
    "voice": 4568,
    "jp": "マリアさんからもらった\nこのラケットで執事の底力を\nお見せしますね。",
-   "en": ""
+   "en": "With this racket you gave me,\nMaria-san, I'll show you what\na butler is really made of."
   },
   {
    "id": "0255.020",
@@ -163,7 +163,7 @@
    "speaker": "Maria",
    "voice": 4583,
    "jp": "ふふふ……\n楽しみにしてますね。",
-   "en": ""
+   "en": "Hehe... I'm looking forward to it."
   },
   {
    "id": "0255.021",
@@ -171,7 +171,7 @@
    "speaker": "Hinagiku",
    "voice": 4577,
    "jp": "それ、いまは関係ないんじゃ……？",
-   "en": ""
+   "en": "Does that really matter right now...?"
   },
   {
    "id": "0255.022",
@@ -179,7 +179,7 @@
    "speaker": "Hayate",
    "voice": 4569,
    "jp": "そ、それもそうですね……。",
-   "en": ""
+   "en": "Y-You have a point..."
   },
   {
    "id": "0255.023",
@@ -187,7 +187,7 @@
    "speaker": "Hinagiku",
    "voice": 4578,
    "jp": "それがどうかしたの？",
-   "en": ""
+   "en": "What about it?"
   },
   {
    "id": "0255.024",
@@ -195,7 +195,7 @@
    "speaker": "Hayate",
    "voice": 4570,
    "jp": "い、いえ、何でもありません……",
-   "en": ""
+   "en": "N-No, it's nothing..."
   },
   {
    "id": "0255.025",
@@ -203,7 +203,7 @@
    "speaker": "Hinagiku",
    "voice": 4579,
    "jp": "それは……",
-   "en": ""
+   "en": "That's..."
   }
  ]
 }

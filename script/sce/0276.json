@@ -5,33 +5,33 @@
    "id": "0276.n00",
    "form": "place",
    "jp": "校門前\n",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "0276.n01",
    "form": "place",
    "jp": "市街地\n",
-   "en": ""
+   "en": "City Streets"
   },
   {
    "id": "0276.n02",
    "form": "place",
    "jp": "テニスコート\n",
-   "en": ""
+   "en": "Tennis Court"
   },
   {
    "id": "0276.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここが、僕たちが通っている学校……\n雰囲気は白皇学院に近いな……",
-   "en": ""
+   "en": "So this is the school we go to... The\natmosphere is a lot like Hakuo Academy..."
   },
   {
    "id": "0276.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず、周辺を調べてみるか……",
-   "en": ""
+   "en": "For now, I'll look around the area..."
   },
   {
    "id": "0276.002",
@@ -39,14 +39,14 @@
    "speaker": "Sakuya",
    "voice": 4916,
    "jp": "なんや、自分？\nまだ、こんなところにおるんか？",
-   "en": ""
+   "en": "What's this? You're still\nhanging around here?"
   },
   {
    "id": "0276.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、咲夜さん。",
-   "en": ""
+   "en": "Ah, Sakuya-san."
   },
   {
    "id": "0276.004",
@@ -54,14 +54,14 @@
    "speaker": "Sakuya",
    "voice": 4917,
    "jp": "それにしても大丈夫か、自分？\nだいぶ顔色悪いで……\n夜通しでバイトでもしてたんか？",
-   "en": ""
+   "en": "Anyway, are ya okay? You're looking\npretty pale... Were ya working some\nall-night part-time job or something?"
   },
   {
    "id": "0276.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　まぁ、そんなところですが\n咲夜さんなんでそのことを？",
-   "en": ""
+   "en": "Huh? Well, something like that...\nbut how did you know, Sakuya-san?"
   },
   {
    "id": "0276.006",
@@ -69,14 +69,14 @@
    "speaker": "Sakuya",
    "voice": 4918,
    "jp": "当てずっぽうで言ってみただけや！\nまぁ、がんばりや！　人生いろいろや！",
-   "en": ""
+   "en": "Just a lucky guess! Well, hang in\nthere! Life's full of ups and downs!"
   },
   {
    "id": "0276.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういう咲夜さんも\n目の下にクマができてますよ。",
-   "en": ""
+   "en": "You've got bags under your\neyes too, Sakuya-san."
   },
   {
    "id": "0276.008",
@@ -84,7 +84,7 @@
    "speaker": "Sakuya",
    "voice": 4919,
    "jp": "せ、せやな……ウチも\n昨日の夜はいろいろあってな！\nま、なにがあったかは聞かんといてな。",
-   "en": ""
+   "en": "Y-Yeah... A lotta stuff happened to me last\nnight too! But don't go asking what, okay?"
   },
   {
    "id": "0276.009",
@@ -92,7 +92,7 @@
    "speaker": "Nagi",
    "voice": 4896,
    "jp": "おはよう！　咲夜！",
-   "en": ""
+   "en": "Good morning, Sakuya!"
   },
   {
    "id": "0276.010",
@@ -100,14 +100,14 @@
    "speaker": "Sakuya",
    "voice": 4920,
    "jp": "お、ナギやないか！\nおはようさん！",
-   "en": ""
+   "en": "Oh, if it ain't Nagi! Mornin'!"
   },
   {
    "id": "0276.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おはようございます！\nお嬢様！",
-   "en": ""
+   "en": "Good morning, Milady!"
   },
   {
    "id": "0276.012",
@@ -115,14 +115,14 @@
    "speaker": "Nagi",
    "voice": 4897,
    "jp": "お嬢様？　なぜ、私をお嬢様と呼ぶのだ？\nただのクラスメイトではないか、ハヤテ？",
-   "en": ""
+   "en": "Milady? Why do you call me \"Milady\"?\nWe're just classmates, aren't we, Hayate?"
   },
   {
    "id": "0276.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そうか、\nこの世界ではクラスメイトなのか……）",
-   "en": ""
+   "en": "(I see, in this world we're classmates...)"
   },
   {
    "id": "0276.014",
@@ -130,7 +130,7 @@
    "speaker": "Sakuya",
    "voice": 4921,
    "jp": "ええやないか！\nナギはホンマにお嬢様なんやから！",
-   "en": ""
+   "en": "Ah, what's the harm? Nagi\nreally is a fancy young lady!"
   },
   {
    "id": "0276.015",
@@ -138,7 +138,7 @@
    "speaker": "Nagi",
    "voice": 4898,
    "jp": "咲夜だって、十分、お嬢様ではないか？",
-   "en": ""
+   "en": "Aren't you plenty fancy a\nyoung lady yourself, Sakuya?"
   },
   {
    "id": "0276.016",
@@ -146,7 +146,7 @@
    "speaker": "Sakuya",
    "voice": 4922,
    "jp": "そうやな。ウチもお嬢様やな",
-   "en": ""
+   "en": "True. I'm a fancy young lady too."
   },
   {
    "id": "0276.017",
@@ -154,7 +154,7 @@
    "speaker": "(narrator/system)",
    "voice": 4929,
    "jp": "この二人は正真正銘\nお嬢様中のお嬢様です。",
-   "en": ""
+   "en": "These two are the genuine article:\nthe fanciest of fancy young ladies."
   },
   {
    "id": "0276.018",
@@ -162,14 +162,14 @@
    "speaker": "Nagi",
    "voice": 4899,
    "jp": "まあよい。\n不思議とハヤテにそう呼ばれるのは、\n悪い気分ではない。好きにするがよい。",
-   "en": ""
+   "en": "Very well. Strangely, I don't\nmind being called that by you,\nHayate. Do as you please."
   },
   {
    "id": "0276.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ありがとうございます。お嬢様！",
-   "en": ""
+   "en": "Thank you very much, Milady!"
   },
   {
    "id": "0276.020",
@@ -177,14 +177,14 @@
    "speaker": "Nagi",
    "voice": 4900,
    "jp": "ところでハヤテ、どうしたのだその顔は？\nひどく疲れてるみたいだぞ？",
-   "en": ""
+   "en": "By the way, Hayate, what's with\nthat face? You look terribly tired."
   },
   {
    "id": "0276.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "実は、昨日は徹夜をしてしまって……",
-   "en": ""
+   "en": "Actually, I ended up staying up all night..."
   },
   {
    "id": "0276.022",
@@ -192,7 +192,7 @@
    "speaker": "Nagi",
    "voice": 4901,
    "jp": "そうなのか。奇遇だな。\n実は私たちもほとんど寝てないのだ。\nなあ、咲夜？",
-   "en": ""
+   "en": "Is that so? What a coincidence. Actually,\nwe hardly slept either. Right, Sakuya?"
   },
   {
    "id": "0276.023",
@@ -200,7 +200,7 @@
    "speaker": "Sakuya",
    "voice": 4923,
    "jp": "な、なにゆうてんねん！\nそのことは秘密やで！",
-   "en": ""
+   "en": "Wh-What're ya saying?! That's\nsupposed to be a secret!"
   },
   {
    "id": "0276.024",
@@ -208,28 +208,28 @@
    "speaker": "Nagi",
    "voice": 4902,
    "jp": "そ、そうか。",
-   "en": ""
+   "en": "O-Oh, right."
   },
   {
    "id": "0276.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ちゃんと聞いちゃいましたけど……",
-   "en": ""
+   "en": "I heard that loud and clear, though..."
   },
   {
    "id": "0276.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（二人は、あまり寝てないのか。\n昨日の夜、何かあったのかな？\nもう少し聞いてみよう）",
-   "en": ""
+   "en": "(So those two didn't get much\nsleep. Did something happen last\nnight? I'll ask a little more.)"
   },
   {
    "id": "0276.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ところで、お嬢様\n怪盗義賊団ってご存知ですか？",
-   "en": ""
+   "en": "By the way, Milady, have you\nheard of the Phantom Thieves?"
   },
   {
    "id": "0276.028",
@@ -237,14 +237,14 @@
    "speaker": "Nagi",
    "voice": 4903,
    "jp": "し、知るわけないではないか！\nちなみに昨日の夜はずっとゲームを\nしてたのだ。　これで。",
-   "en": ""
+   "en": "O-Of course I haven't! And for the record, I\nwas playing games all last night. With this."
   },
   {
    "id": "0276.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "へぇ、最新型の携帯ゲーム機ですね。",
-   "en": ""
+   "en": "Oh, that's the latest handheld console."
   },
   {
    "id": "0276.030",
@@ -252,14 +252,14 @@
    "speaker": "Nagi",
    "voice": 4904,
    "jp": "うむ、今、話題の……\nモンスターの肉を焼きながら\n世界を旅して回る料理人猫の物語だ！",
-   "en": ""
+   "en": "Mm, it's the hot new title... the\nstory of a chef cat who travels\nthe world grilling monster meat!"
   },
   {
    "id": "0276.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（なんか、微妙に違う気が……）",
-   "en": ""
+   "en": "(Somehow I feel like that's a little off...)"
   },
   {
    "id": "0276.032",
@@ -267,7 +267,7 @@
    "speaker": "(narrator/system)",
    "voice": 4930,
    "jp": "少年よ、そこは\n察してほしいところだ",
-   "en": ""
+   "en": "Young man, that's a point you\nshould just quietly let slide."
   },
   {
    "id": "0276.033",
@@ -275,7 +275,7 @@
    "speaker": "Nagi",
    "voice": 4905,
    "jp": "だが、なぜだか無性に\nこの感動をハヤテにも伝えなければ\nいけない気がするのだ……",
-   "en": ""
+   "en": "But for some reason, I feel an overwhelming\nurge to share this thrill with you, Hayate..."
   },
   {
    "id": "0276.034",
@@ -283,14 +283,14 @@
    "speaker": "Nagi",
    "voice": 4906,
    "jp": "だから、これはハヤテにやるぞ。",
-   "en": ""
+   "en": "So I'm giving this to you, Hayate."
   },
   {
    "id": "0276.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いいんですか？\nこんなに高そうなもの？\n",
-   "en": ""
+   "en": "A-Are you sure? Something this expensive?"
   },
   {
    "id": "0276.036",
@@ -298,14 +298,14 @@
    "speaker": "Nagi",
    "voice": 4907,
    "jp": "気にするな、どうせ、明日には\n後継機が手に入る予定だからな。\n大事に使うのだぞ！",
-   "en": ""
+   "en": "Never mind that. I'm getting\nthe successor model tomorrow\nanyway. Take good care of it!"
   },
   {
    "id": "0276.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ありがとうございます、お嬢様！",
-   "en": ""
+   "en": "Thank you very much, Milady!"
   },
   {
    "id": "0276.038",
@@ -313,34 +313,34 @@
    "speaker": "Nagi",
    "voice": 4908,
    "jp": "ハヤテ、大事に使うのだぞ！",
-   "en": ""
+   "en": "Hayate, take good care of it!"
   },
   {
    "id": "0276.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "もちろんです。",
-   "en": ""
+   "en": "Of course."
   },
   {
    "id": "0276.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（せっかく、お嬢様が来たし\nまず、お嬢様の話をきいてみたいな……。）",
-   "en": ""
+   "en": "(Since Milady's here, I'd like to\nhear what she has to say first...)"
   },
   {
    "id": "0276.041",
    "form": "msg",
    "jp": "（もう一度、\nお嬢様に話をきいてみようかな……。）",
-   "en": ""
+   "en": "(Maybe I should ask Milady\nabout it one more time...)"
   },
   {
    "id": "0276.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん\n怪盗義賊団ってご存知ですか？",
-   "en": ""
+   "en": "Sakuya-san, have you heard\nof the Phantom Thieves?"
   },
   {
    "id": "0276.043",
@@ -348,14 +348,14 @@
    "speaker": "Sakuya",
    "voice": 4924,
    "jp": "か、怪盗義賊団？\nし、しらんで、そんな名前！　初耳や！\nなんでそんなこと聞くんや？",
-   "en": ""
+   "en": "Ph-Phantom Thieves? N-Never\nheard of 'em! First I've heard that\nname! Why're ya asking me that?"
   },
   {
    "id": "0276.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "情報通の咲夜さんなら\n何か知ってると思って。",
-   "en": ""
+   "en": "I thought you might know\nsomething, Sakuya-san, since\nyou're always so well informed."
   },
   {
    "id": "0276.045",
@@ -363,14 +363,14 @@
    "speaker": "Sakuya",
    "voice": 4925,
    "jp": "そ、そんなもん\n知ってるわけないやろ！",
-   "en": ""
+   "en": "Wh-Why would I know\nanything about that?!"
   },
   {
    "id": "0276.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ……そ、そのハリセン\nこ、黄金色に輝いてますね……\nそれってもしかして……",
-   "en": ""
+   "en": "Ah... Th-That harisen... It's\nsh-shining gold... Could that be..."
   },
   {
    "id": "0276.047",
@@ -378,14 +378,14 @@
    "speaker": "Sakuya",
    "voice": 4926,
    "jp": "こ、これか？　そこで拾ったんや！\nたまたまや、たまたま。\nそ、そうや！　ハヤテにあげるわ！",
-   "en": ""
+   "en": "Th-This? I picked it up over there!\nTotal coincidence, I swear. Oh, I\nknow! I'll give it to ya, Hayate!"
   },
   {
    "id": "0276.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いいんですか？",
-   "en": ""
+   "en": "A-Are you sure?"
   },
   {
    "id": "0276.049",
@@ -393,7 +393,7 @@
    "speaker": "Sakuya",
    "voice": 4927,
    "jp": "ええんや！　もらっとき！",
-   "en": ""
+   "en": "Sure I'm sure! Take it!"
   },
   {
    "id": "0276.050",
@@ -406,19 +406,19 @@
    "id": "0276.051",
    "form": "msg",
    "jp": "（防犯情報が掲示されているようですね。）",
-   "en": ""
+   "en": "(Looks like crime prevention\nnotices are posted here.)"
   },
   {
    "id": "0276.052",
    "form": "msg",
    "jp": "（車は進入禁止みたいですね。）",
-   "en": ""
+   "en": "(Looks like cars aren't allowed in.)"
   },
   {
    "id": "0276.053",
    "form": "msg",
    "jp": "（ここが、この夢で\n僕たちが通っている学校みたいですね。）",
-   "en": ""
+   "en": "(This seems to be the school\nwe go to in this dream.)"
   }
  ]
 }

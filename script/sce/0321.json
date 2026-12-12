@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さて、これからどうしましょう……",
-   "en": ""
+   "en": "So, what should we do now..."
   },
   {
    "id": "0321.001",
@@ -14,21 +14,21 @@
    "speaker": "Isumi",
    "voice": 5432,
    "jp": "んー、そうですねぇ\nまだ見てないパビリオンは……",
-   "en": ""
+   "en": "Hmm, let me see... The pavilions\nwe have not seen yet are..."
   },
   {
    "id": "0321.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（え、えーと、主題は\nパビリオン見物ではない気が……ん？）",
-   "en": ""
+   "en": "(U-Um, I don't think the point is to\ngo sightseeing at pavilions... Hm?)"
   },
   {
    "id": "0321.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは、ヒナギクさんに西沢さん？",
-   "en": ""
+   "en": "Isn't that Hinagiku-san\nand Nishizawa-san?"
   },
   {
    "id": "0321.004",
@@ -36,7 +36,7 @@
    "speaker": "Hinagiku",
    "voice": 5429,
    "jp": "ハヤテくん、やっぱり私たちも\n捜査に協力するわ。",
-   "en": ""
+   "en": "Hayate-kun, we've decided to help\nwith the investigation after all."
   },
   {
    "id": "0321.005",
@@ -44,14 +44,14 @@
    "speaker": "Ayumu",
    "voice": 5424,
    "jp": "私も新聞記者として\nしっかり取材しようかな。",
-   "en": ""
+   "en": "As a newspaper reporter, I'm gonna\nget a proper scoop too, I guess!"
   },
   {
    "id": "0321.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、え！？",
-   "en": ""
+   "en": "Huh? Huh?!"
   },
   {
    "id": "0321.007",
@@ -59,7 +59,7 @@
    "speaker": "Hinagiku",
    "voice": 5430,
    "jp": "ここからが本番だからね！\n私たちで絶対、事件を\n解決しましょう！",
-   "en": ""
+   "en": "This is where the real work starts! Let's\nsolve this case ourselves, no matter what!"
   },
   {
    "id": "0321.008",
@@ -67,14 +67,14 @@
    "speaker": "Ayumu",
    "voice": 5425,
    "jp": "そうだね、ヒナさん！\n一緒に頑張ろう！",
-   "en": ""
+   "en": "You said it, Hina-san!\nLet's do our best together!"
   },
   {
    "id": "0321.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……なんか、いきなり\n前向きになりましたね……。",
-   "en": ""
+   "en": "...They've suddenly gotten\nvery upbeat, haven't they..."
   },
   {
    "id": "0321.010",
@@ -82,14 +82,14 @@
    "speaker": "Isumi",
    "voice": 5433,
    "jp": "素敵です、女の人の友情って。",
-   "en": ""
+   "en": "How lovely, friendship between women."
   },
   {
    "id": "0321.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それはともかく\n次の捜査なんですけど。\nどのパビリオンに行きましょう？",
-   "en": ""
+   "en": "A-Anyway, about our next move\nin the investigation. Which\npavilion should we go to?"
   },
   {
    "id": "0321.012",
@@ -97,14 +97,14 @@
    "speaker": "Ayumu",
    "voice": 5426,
    "jp": "はーい、提案です！\nこの先のパビリオン、私のお薦め！\n行って損はないと思いまーす！",
-   "en": ""
+   "en": "Okaaay, I have a suggestion! The\npavilion up ahead is my top pick!\nI don't think you'll regret going!"
   },
   {
    "id": "0321.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お薦め！？",
-   "en": ""
+   "en": "Y-Your top pick?!"
   },
   {
    "id": "0321.014",
@@ -119,7 +119,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……って、いきなり捜査から\n遠のいてるような気が……",
-   "en": ""
+   "en": "...Wait, I feel like we're suddenly\ndrifting away from the investigation..."
   },
   {
    "id": "0321.016",
@@ -127,14 +127,14 @@
    "speaker": "Hinagiku",
    "voice": 5431,
    "jp": "なにをいってるの、ハヤテくん\n伊澄さんがいい気分で捜査するには\n気分転換も必要なのよ？",
-   "en": ""
+   "en": "What are you saying, Hayate-kun?\nIsumi-san needs a change of pace to\ninvestigate in a good mood, right?"
   },
   {
    "id": "0321.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……。",
-   "en": ""
+   "en": "U-Um..."
   },
   {
    "id": "0321.018",
@@ -142,14 +142,14 @@
    "speaker": "Ayumu",
    "voice": 5428,
    "jp": "そうそう！　こういう時は\nまず気分を変えて、それから\n捜査をするのがいいと思うな。",
-   "en": ""
+   "en": "Yeah, yeah! At times like this, I\nthink it's best to refresh your mood\nfirst, then investigate, maybe?"
   },
   {
    "id": "0321.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、変えるっていうか……",
-   "en": ""
+   "en": "No, I mean, \"refresh\"..."
   },
   {
    "id": "0321.020",
@@ -157,14 +157,14 @@
    "speaker": "Isumi",
    "voice": 5434,
    "jp": "いいのではないでしょうか……\n参りましょう、ハヤテさま……",
-   "en": ""
+   "en": "I think that would be nice...\nLet us go, Hayate-sama..."
   },
   {
    "id": "0321.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん！？",
-   "en": ""
+   "en": "Isumi-san?!"
   },
   {
    "id": "0321.022",
@@ -172,14 +172,14 @@
    "speaker": "Isumi",
    "voice": 5435,
    "jp": "ハヤテさま。せっかくですから\n行ってみましょう。",
-   "en": ""
+   "en": "Hayate-sama. Since we have\nthe chance, let us go and see."
   },
   {
    "id": "0321.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（この……事件……\nいったい、どうなるんですか……？）",
-   "en": ""
+   "en": "(This... case... What on earth\nis going to happen to it...?)"
   }
  ]
 }

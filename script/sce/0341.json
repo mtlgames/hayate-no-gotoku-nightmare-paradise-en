@@ -5,32 +5,32 @@
    "id": "0341.n00",
    "form": "place",
    "jp": "演芸パビリオン\n",
-   "en": ""
+   "en": "Entertainment Pavilion"
   },
   {
    "id": "0341.n01",
    "form": "place",
    "jp": "教育パビリオン\n",
-   "en": ""
+   "en": "Education Pavilion"
   },
   {
    "id": "0341.n02",
    "form": "place",
    "jp": "万博会場・ロボット前\n",
-   "en": ""
+   "en": "Fairgrounds: By the Robot"
   },
   {
    "id": "0341.n03",
    "form": "place",
    "jp": "万博会場広場\n",
-   "en": ""
+   "en": "Fairgrounds Plaza"
   },
   {
    "id": "0341.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さてと、この近くにあるのは\n演芸パビリオンと教育パビリオン……",
-   "en": ""
+   "en": "Okay, the ones near here are\nthe Entertainment Pavilion\nand the Education Pavilion..."
   },
   {
    "id": "0341.001",
@@ -45,7 +45,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さんが自分から……\nなにか理由があるのかな……）",
-   "en": ""
+   "en": "(Isumi-san asking on her own...\nI wonder if there's a reason...)"
   },
   {
    "id": "0341.003",
@@ -60,19 +60,19 @@
    "speaker": "Isumi",
    "voice": 5797,
    "jp": "ありがとうございます。",
-   "en": ""
+   "en": "Thank you very much."
   },
   {
    "id": "0341.005",
    "form": "msg",
    "jp": "（へぇ、万博会場には\n観覧車があるのか……）",
-   "en": ""
+   "en": "(Huh, the fairgrounds\nhave a Ferris wheel...)"
   },
   {
    "id": "0341.006",
    "form": "msg",
    "jp": "（いかにも、欧風の建物が並んでいますね。）",
-   "en": ""
+   "en": "(A row of very European-looking buildings.)"
   }
  ]
 }

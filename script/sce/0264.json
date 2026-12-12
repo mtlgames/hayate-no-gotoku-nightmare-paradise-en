@@ -7,14 +7,14 @@
    "speaker": "Sakuya",
    "voice": 4760,
    "jp": "ナギ！　おるか？\n助けにきたで！",
-   "en": ""
+   "en": "Nagi! Ya in there? We came to rescue ya!"
   },
   {
    "id": "0264.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、どこですか？",
-   "en": ""
+   "en": "Milady, where are you?"
   },
   {
    "id": "0264.002",
@@ -22,7 +22,7 @@
    "speaker": "Nagi",
    "voice": 4751,
    "jp": "その声は咲夜か？\nここだ！　早く助けてくれ！",
-   "en": ""
+   "en": "That voice... Sakuya? Over\nhere! Hurry up and save me!"
   },
   {
    "id": "0264.003",
@@ -30,14 +30,14 @@
    "speaker": "Sakuya",
    "voice": 4761,
    "jp": "こ、この状況は……あかんで。",
-   "en": ""
+   "en": "Th-This situation is... bad news."
   },
   {
    "id": "0264.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様が警備ロボットに\n囲まれている……",
-   "en": ""
+   "en": "Milady is surrounded by security robots..."
   },
   {
    "id": "0264.005",
@@ -45,7 +45,7 @@
    "speaker": "Sakuya",
    "voice": 4762,
    "jp": "一斉にこっちに来るで！",
-   "en": ""
+   "en": "They're all comin' at us at once!"
   },
   {
    "id": "0264.006",
@@ -53,7 +53,7 @@
    "speaker": "Sakuya",
    "voice": 4763,
    "jp": "ハヤテ、その携帯ゲーム機を\nナギに向って投げるんや！\nナギならそれを使って脱出できる！",
-   "en": ""
+   "en": "Hayate, throw that handheld console\nto Nagi! Nagi can use it to escape!"
   },
   {
    "id": "0264.007",
@@ -61,14 +61,14 @@
    "speaker": "Nagi",
    "voice": 4752,
    "jp": "何、私の携帯ゲーム機があるのか！？",
-   "en": ""
+   "en": "What, you have my handheld console?!"
   },
   {
    "id": "0264.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんで、携帯ゲーム機が\n有効なのかわかりませんが…\n行きますよ、お嬢様！！",
-   "en": ""
+   "en": "I have no idea why a handheld console\nwould help... but here it comes, Milady!!"
   },
   {
    "id": "0264.009",
@@ -76,7 +76,7 @@
    "speaker": "Sakuya",
    "voice": 4764,
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "0264.010",
@@ -84,14 +84,14 @@
    "speaker": "Nagi",
    "voice": 4753,
    "jp": "ハヤテ！！\n私がキャッチできると思っておるのか！？",
-   "en": ""
+   "en": "Hayate!! Did you really\nthink I could catch that?!"
   },
   {
    "id": "0264.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そんなに堂々と言われましても……",
-   "en": ""
+   "en": "Y-You don't have to say it so proudly..."
   },
   {
    "id": "0264.012",
@@ -99,21 +99,21 @@
    "speaker": "Sakuya",
    "voice": 4765,
    "jp": "漫才なんてやっとる暇あらへん！\nとにかくナギが危ない！",
-   "en": ""
+   "en": "No time for a comedy\nroutine! Nagi's in danger!"
   },
   {
    "id": "0264.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええいこうなったら！\n強行突破です！　お嬢様〜〜！",
-   "en": ""
+   "en": "Ah, forget it! I'll force my\nway through! Milady~!!"
   },
   {
    "id": "0264.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（と、思ったけど……\nさすがにこの数は……やられる）",
-   "en": ""
+   "en": "(Or so I thought... but there's no way\nagainst this many... I'm done for.)"
   },
   {
    "id": "0264.015",
@@ -121,7 +121,7 @@
    "speaker": "Nagi",
    "voice": 4754,
    "jp": "やめろ！　ハヤテを……\nハヤテを殴るんじゃない！",
-   "en": ""
+   "en": "Stop it! Don't... Don't you dare hit Hayate!"
   },
   {
    "id": "0264.016",
@@ -129,7 +129,7 @@
    "speaker": "Sakuya",
    "voice": 4766,
    "jp": "待たせたな、ナギ！！\n『携帯ゲーム機』や！",
-   "en": ""
+   "en": "Sorry for the wait, Nagi!!\nYour \"Handheld Console\"!"
   },
   {
    "id": "0264.017",
@@ -137,7 +137,7 @@
    "speaker": "Nagi",
    "voice": 4755,
    "jp": "さ、咲夜！　礼を言うぞ！",
-   "en": ""
+   "en": "S-Sakuya! You have my thanks!"
   },
   {
    "id": "0264.018",
@@ -145,14 +145,14 @@
    "speaker": "Sakuya",
    "voice": 4767,
    "jp": "礼は後でええて\nまずは、機械を止めるんや！",
-   "en": ""
+   "en": "Thank me later! First,\nstop those machines!"
   },
   {
    "id": "0264.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様！　危ない！",
-   "en": ""
+   "en": "M-Milady! Look out!"
   },
   {
    "id": "0264.020",
@@ -160,14 +160,14 @@
    "speaker": "Nagi",
    "voice": 4756,
    "jp": "！？",
-   "en": ""
+   "en": "?!"
   },
   {
    "id": "0264.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、コレは……",
-   "en": ""
+   "en": "Wh-What is this..."
   },
   {
    "id": "0264.022",
@@ -175,14 +175,14 @@
    "speaker": "Nagi",
    "voice": 4757,
    "jp": "危なかったが、私にかかれば\nざっとこんなものだな。",
-   "en": ""
+   "en": "That was close, but for someone\nlike me, it's a piece of cake."
   },
   {
    "id": "0264.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、どうして\n機械が止まったんですか？",
-   "en": ""
+   "en": "But why did the machines stop?"
   },
   {
    "id": "0264.024",
@@ -190,14 +190,14 @@
    "speaker": "Sakuya",
    "voice": 4768,
    "jp": "表向き『携帯ゲーム機』に見えるけど\n実は高機能なコンピュータ端末なんやで！",
-   "en": ""
+   "en": "It looks like a \"Handheld Console\"\non the outside, but it's actually a\nhigh-powered computer terminal!"
   },
   {
    "id": "0264.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうだったんですか！？",
-   "en": ""
+   "en": "R-Really?!"
   },
   {
    "id": "0264.026",
@@ -205,14 +205,14 @@
    "speaker": "Nagi",
    "voice": 4758,
    "jp": "うむ、特に対メカに対しては\n絶大な威力を誇る特殊兵器も\n内蔵されておるのだ！",
-   "en": ""
+   "en": "Mm. It even has a built-in special\nweapon with tremendous power,\nespecially against mecha!"
   },
   {
    "id": "0264.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、なんだか\n詳しく聞いたら大人の事情が\n絡んで来そうな話ですね……",
-   "en": ""
+   "en": "S-Somehow I feel like if I asked for details,\nwe'd get into \"grown-up reasons\"..."
   },
   {
    "id": "0264.028",
@@ -220,14 +220,14 @@
    "speaker": "Nagi",
    "voice": 4759,
    "jp": "そうだな、だから、これ以上は\n聞かないようにするのだぞ！",
-   "en": ""
+   "en": "Indeed. So don't ask any further!"
   },
   {
    "id": "0264.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わ、わかりました……",
-   "en": ""
+   "en": "U-Understood..."
   },
   {
    "id": "0264.030",
@@ -235,7 +235,7 @@
    "speaker": "Sakuya",
    "voice": 4769,
    "jp": "よっしゃ、この調子で\nじゃんじゃん助けるで！",
-   "en": ""
+   "en": "All right! Let's keep it up and\nrescue 'em one after another!"
   },
   {
    "id": "0264.031",

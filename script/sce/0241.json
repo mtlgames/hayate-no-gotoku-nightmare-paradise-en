@@ -5,39 +5,39 @@
    "id": "0241.n00",
    "form": "place",
    "jp": "テニスコート脇\n",
-   "en": ""
+   "en": "Courtside"
   },
   {
    "id": "0241.n01",
    "form": "place",
    "jp": "第１テニスコート\n",
-   "en": ""
+   "en": "Tennis Court 1"
   },
   {
    "id": "0241.n02",
    "form": "place",
    "jp": "第２テニスコート\n",
-   "en": ""
+   "en": "Tennis Court 2"
   },
   {
    "id": "0241.n03",
    "form": "place",
    "jp": "テニスクラブ建物ロビー\n",
-   "en": ""
+   "en": "Tennis Club Lobby"
   },
   {
    "id": "0241.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（コート脇に来たけど……\nあれは、瀬川さんたちだ……）",
-   "en": ""
+   "en": "(I came over to courtside... and\nthat's Segawa-san and the others...)"
   },
   {
    "id": "0241.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ、皆さん\n何をしているんですか？",
-   "en": ""
+   "en": "Huh, what are you all doing?"
   },
   {
    "id": "0241.002",
@@ -45,7 +45,7 @@
    "speaker": "Izumi?",
    "voice": 4382,
    "jp": "あ、ハヤ太くんだ〜。\nえと、一応大会の準備をしてるんだよ〜。",
-   "en": ""
+   "en": "Oh, it's Hayata-kun~ Um, we're kinda\ngetting ready for the tournament~"
   },
   {
    "id": "0241.003",
@@ -53,7 +53,7 @@
    "speaker": "Risa or Miki?",
    "voice": 4386,
    "jp": "生徒会主催の大会だから\n私たちが準備をするのは当然だろ？",
-   "en": ""
+   "en": "It's a tournament run by the\nstudent council, so naturally\nwe're the ones preparing it, right?"
   },
   {
    "id": "0241.004",
@@ -61,14 +61,14 @@
    "speaker": "Miki or Risa?",
    "voice": 4388,
    "jp": "ヒナには、練習に\n集中してもらいたいしな。",
-   "en": ""
+   "en": "Plus, we want Hina to\nfocus on her practice."
   },
   {
    "id": "0241.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……\nいったいどうしたんですか……？",
-   "en": ""
+   "en": "Um... What's gotten into you all...?"
   },
   {
    "id": "0241.006",
@@ -76,7 +76,7 @@
    "speaker": "Izumi?",
    "voice": 4383,
    "jp": "ヒナちゃんには\n試合に向けて練習してもらってー♪",
-   "en": ""
+   "en": "We have Hina-chan\npractice for her matches~"
   },
   {
    "id": "0241.007",
@@ -84,7 +84,7 @@
    "speaker": "Miki or Risa?",
    "voice": 4389,
    "jp": "その姿を、バッチリ\nカメラに収めさせていただく！",
-   "en": ""
+   "en": "And we capture every bit of it on camera!"
   },
   {
    "id": "0241.008",
@@ -92,7 +92,7 @@
    "speaker": "Risa or Miki?",
    "voice": 4387,
    "jp": "あとは焼き増しして売り放題…\nというわけだ。",
-   "en": ""
+   "en": "Then we make copies and sell as\nmany as we like... That's the plan."
   },
   {
    "id": "0241.009",
@@ -100,14 +100,14 @@
    "speaker": "Izumi?",
    "voice": 4384,
    "jp": "だから、練習がんばるのだよ！\nハヤ太くん！",
-   "en": ""
+   "en": "So practice hard, okay?! Hayata-kun!"
   },
   {
    "id": "0241.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……。",
-   "en": ""
+   "en": "U-Um..."
   },
   {
    "id": "0241.011",
@@ -115,26 +115,26 @@
    "speaker": "Izumi?",
    "voice": 4385,
    "jp": "練習がんばるのだよ！\nハヤ太くん！",
-   "en": ""
+   "en": "Practice hard, okay?! Hayata-kun!"
   },
   {
    "id": "0241.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "がんばります……",
-   "en": ""
+   "en": "I'll do my best..."
   },
   {
    "id": "0241.013",
    "form": "msg",
    "jp": "ここからだと\nテニスコート全体がよく見えるな……。",
-   "en": ""
+   "en": "From here I can see the\nwhole tennis court..."
   },
   {
    "id": "0241.014",
    "form": "msg",
    "jp": "こういう木の裏って\n誰かが隠れてたりして……。",
-   "en": ""
+   "en": "Someone could be hiding\nbehind a tree like this..."
   }
  ]
 }

@@ -14,7 +14,7 @@
    "speaker": "Isumi",
    "voice": 5522,
    "jp": "……助かりましたね。",
-   "en": ""
+   "en": "...We were saved."
   },
   {
    "id": "0330.002",
@@ -22,14 +22,14 @@
    "speaker": "Ayumu",
    "voice": 5602,
    "jp": "本当に、ありがとうハヤテ君！",
-   "en": ""
+   "en": "Thank you so much, Hayate-kun!"
   },
   {
    "id": "0330.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……ですけど……\nロボット、壊れちゃいましたね……",
-   "en": ""
+   "en": "Y-Yes... but... the robot got wrecked..."
   },
   {
    "id": "0330.004",
@@ -37,7 +37,7 @@
    "speaker": "Ayumu",
    "voice": 5603,
    "jp": "何、言ってるのかな。\nロボットをキックで倒すなんて\nさすが、ハヤテ君だよ！",
-   "en": ""
+   "en": "What are you talking about?\nTaking down a robot with a kick...\nThat's so you, Hayate-kun, right?"
   },
   {
    "id": "0330.005",
@@ -45,14 +45,14 @@
    "speaker": "Nagi",
    "voice": 5558,
    "jp": "そうだぞ、ハヤテ！\n見事な一撃だった！",
-   "en": ""
+   "en": "That's right, Hayate!\nThat was a splendid blow!"
   },
   {
    "id": "0330.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様！　すいません……",
-   "en": ""
+   "en": "M-Milady! I'm sorry..."
   },
   {
    "id": "0330.007",
@@ -60,7 +60,7 @@
    "speaker": "Nagi",
    "voice": 5559,
    "jp": "あやまることはない！\n私は今、感動しているのだから！",
-   "en": ""
+   "en": "There's no need to apologize!\nI'm deeply moved right now!"
   },
   {
    "id": "0330.008",
@@ -75,7 +75,7 @@
    "speaker": "Nagi",
    "voice": 5560,
    "jp": "巨大ロボットに立ち向かう\n正義の味方……必殺技でロボットと戦い\nヒロインを救い出す……",
-   "en": ""
+   "en": "A hero of justice who stands up to a\ngiant robot... fights it with a special\nmove and rescues the heroine..."
   },
   {
    "id": "0330.010",
@@ -83,7 +83,7 @@
    "speaker": "Nagi",
    "voice": 5561,
    "jp": "ものすごく\nシビれる物語ではないか！",
-   "en": ""
+   "en": "Isn't that a thrilling story?!"
   },
   {
    "id": "0330.011",
@@ -91,7 +91,7 @@
    "speaker": "Maria",
    "voice": 5549,
    "jp": "ナギも、満足しているようですし。",
-   "en": ""
+   "en": "And Nagi seems satisfied, too."
   },
   {
    "id": "0330.012",
@@ -99,7 +99,7 @@
    "speaker": "Nagi",
    "voice": 5562,
    "jp": "うむ、ロボットはまた作ればいいが\n戦いまでは作ることはできないからな！",
-   "en": ""
+   "en": "Mm! A robot can always be built again,\nbut a battle like that can't be built!"
   },
   {
    "id": "0330.013",
@@ -107,21 +107,21 @@
    "speaker": "Isumi",
    "voice": 5523,
    "jp": "よかったですね……ハヤテさま",
-   "en": ""
+   "en": "Isn't that wonderful... Hayate-sama."
   },
   {
    "id": "0330.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい。",
-   "en": ""
+   "en": "Y-Yes."
   },
   {
    "id": "0330.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ほ、本当にこれでよかったのかな？）",
-   "en": ""
+   "en": "(I-Is this really okay?)"
   },
   {
    "id": "0330.016",
@@ -129,7 +129,7 @@
    "speaker": "Nagi",
    "voice": 5563,
    "jp": "よし、それじゃ私は行くぞ！\nまたロボットの作り直しだな！",
-   "en": ""
+   "en": "Right, I'm off, then! Time\nto rebuild the robot!"
   },
   {
    "id": "0330.017",
@@ -137,7 +137,7 @@
    "speaker": "Maria",
    "voice": 5550,
    "jp": "そうですね。",
-   "en": ""
+   "en": "Indeed."
   },
   {
    "id": "0330.018",
@@ -145,14 +145,14 @@
    "speaker": "Nagi",
    "voice": 5564,
    "jp": "では、さらばだ！",
-   "en": ""
+   "en": "Farewell, then!"
   },
   {
    "id": "0330.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とにかく、お嬢様たちには\nご満足いただけたようですね。",
-   "en": ""
+   "en": "Anyway, it looks like Milady\nand the others are satisfied."
   },
   {
    "id": "0330.020",
@@ -160,7 +160,7 @@
    "speaker": "Isumi",
    "voice": 5609,
    "jp": "はい……。\nハヤテさま……素敵でしたよ。",
-   "en": ""
+   "en": "Yes... Hayate-sama... you were wonderful."
   },
   {
    "id": "0330.021",
@@ -168,7 +168,7 @@
    "speaker": "(narrator/system)",
    "voice": 5600,
    "jp": "そして、時は流れ……",
-   "en": ""
+   "en": "And time passed..."
   },
   {
    "id": "0330.022",
@@ -176,14 +176,14 @@
    "speaker": "Ayumu",
    "voice": 5604,
    "jp": "さぁ、ハヤテ君\n歴史パビリオンが\n完成したみたいだよ！",
-   "en": ""
+   "en": "Look, Hayate-kun, seems like\nthe History Pavilion is finished!"
   },
   {
    "id": "0330.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、これは一体……",
-   "en": ""
+   "en": "Nishizawa-san, what exactly is this..."
   },
   {
    "id": "0330.024",
@@ -191,14 +191,14 @@
    "speaker": "Ayumu",
    "voice": 5605,
    "jp": "大冒険にはいけないけど……\nちょっと冒険気分を味わいたいかなって。",
-   "en": ""
+   "en": "I can't go on a big adventure...\nbut I kinda wanted to feel a\nlittle adventurous, I guess."
   },
   {
    "id": "0330.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だからって、こんな泥棒みたいに\nパビリオンに潜入しなくても……",
-   "en": ""
+   "en": "Even so, you don't have to sneak\ninto the pavilion like a burglar..."
   },
   {
    "id": "0330.026",
@@ -206,14 +206,14 @@
    "speaker": "Ayumu",
    "voice": 5606,
    "jp": "だって、私、新聞記者で\nパビリオンの関係者じゃないから……",
-   "en": ""
+   "en": "But I'm a newspaper reporter,\nnot someone with the pavilion..."
   },
   {
    "id": "0330.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それはそうなんですけど……",
-   "en": ""
+   "en": "W-Well, that's true, but..."
   },
   {
    "id": "0330.028",
@@ -221,7 +221,7 @@
    "speaker": "Ayumu",
    "voice": 5607,
    "jp": "あ、あれ？",
-   "en": ""
+   "en": "Huh? What?"
   },
   {
    "id": "0330.029",
@@ -229,14 +229,14 @@
    "speaker": "(narrator/system)",
    "voice": 5610,
    "jp": "警告だ、警告……",
-   "en": ""
+   "en": "Warning, warning..."
   },
   {
    "id": "0330.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、なんか……\nどこかで聞いたことがあるような……",
-   "en": ""
+   "en": "Wh-Why does that sound...\nsomehow familiar..."
   },
   {
    "id": "0330.031",
@@ -244,14 +244,14 @@
    "speaker": "(narrator/system)",
    "voice": 5611,
    "jp": "くせ者は殲滅あるのみだ！",
-   "en": ""
+   "en": "Intruders shall be annihilated, period!"
   },
   {
    "id": "0330.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、この嫌な警告メッセージは……",
-   "en": ""
+   "en": "Th-This nasty warning message..."
   },
   {
    "id": "0330.033",
@@ -259,14 +259,14 @@
    "speaker": "Ayumu",
    "voice": 5608,
    "jp": "なんか、変な装置が出てきたよ……",
-   "en": ""
+   "en": "Some weird device just popped out..."
   },
   {
    "id": "0330.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、まずいっ！？\nこれは、侵入者撃退装置です！",
-   "en": ""
+   "en": "Oh no?! It's an intruder repulsion system!"
   },
   {
    "id": "0330.035",
@@ -274,14 +274,14 @@
    "speaker": "(narrator/system)",
    "voice": 5612,
    "jp": "ファイエル！",
-   "en": ""
+   "en": "Feuer!"
   },
   {
    "id": "0330.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんで、こうなるんですかー！",
-   "en": ""
+   "en": "How did it come to thiiis?!"
   },
   {
    "id": "0330.037",
@@ -289,7 +289,7 @@
    "speaker": "(narrator/system)",
    "voice": 5613,
    "jp": "かくして、轟音とともに\nパビリオンは崩壊し……\nその後、彼らを見たものは……",
-   "en": ""
+   "en": "And so, with a mighty roar, the\npavilion collapsed... and as for\nanyone who saw them after that..."
   }
  ]
 }

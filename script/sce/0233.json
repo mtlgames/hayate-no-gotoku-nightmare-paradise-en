@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん！",
-   "en": ""
+   "en": "Isumi-san!"
   },
   {
    "id": "0233.001",
@@ -14,14 +14,14 @@
    "speaker": "Isumi",
    "voice": 4322,
    "jp": "ハヤテさま。\n優勝、おめでとうございます。",
-   "en": ""
+   "en": "Hayate-sama. Congratulations\non your victory."
   },
   {
    "id": "0233.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さんこそ、最後まで\n本気で試合をしてくれて\nありがとうございました……",
-   "en": ""
+   "en": "And thank you, Isumi-san, for playing\nfor real right to the very end..."
   },
   {
    "id": "0233.003",
@@ -29,14 +29,14 @@
    "speaker": "Isumi",
    "voice": 4323,
    "jp": "そ、それは……",
-   "en": ""
+   "en": "W-Well, that is..."
   },
   {
    "id": "0233.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、僕がフォルトした、あのサーブ……\n伊澄さんのポジション取りには\n迷いが有りました。",
-   "en": ""
+   "en": "But on that serve I faulted... you hesitated\nwhen you took your position, Isumi-san."
   },
   {
    "id": "0233.005",
@@ -44,14 +44,14 @@
    "speaker": "Isumi",
    "voice": 4324,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0233.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ひょっとして……\n僕のケガを気遣ってくれたんじゃ\nないですか？",
-   "en": ""
+   "en": "Could it be... you were\nworried about my injury?"
   },
   {
    "id": "0233.007",
@@ -59,7 +59,7 @@
    "speaker": "Isumi",
    "voice": 4325,
    "jp": "確かに、迷いました。\nでも、それが無かったとしても\n私たちは負けていたと思いますよ。",
-   "en": ""
+   "en": "It is true that I hesitated. But even if\nI had not, I believe we would have lost."
   },
   {
    "id": "0233.008",
@@ -74,7 +74,7 @@
    "speaker": "Isumi",
    "voice": 4326,
    "jp": "だって……\nハヤテさまと生徒会長さんのペア\nとても素敵なペアでしたから……",
-   "en": ""
+   "en": "For... you and Madam President were\nsuch a lovely pair, Hayate-sama..."
   },
   {
    "id": "0233.010",
@@ -89,14 +89,14 @@
    "speaker": "Isumi",
    "voice": 4327,
    "jp": "さあ、ハヤテさま、\n表彰式が始まります……。",
-   "en": ""
+   "en": "Now, Hayate-sama, the awards\nceremony is beginning..."
   },
   {
    "id": "0233.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、そうですね。",
-   "en": ""
+   "en": "Yes, I'd say so."
   },
   {
    "id": "0233.013",
@@ -104,7 +104,7 @@
    "speaker": "Isumi",
    "voice": 4328,
    "jp": "さぁ、参りましょう。",
-   "en": ""
+   "en": "Come, let us go."
   }
  ]
 }

@@ -5,46 +5,46 @@
    "id": "0245.n00",
    "form": "place",
    "jp": "テニスコート脇\n",
-   "en": ""
+   "en": "Courtside"
   },
   {
    "id": "0245.n01",
    "form": "place",
    "jp": "選手控え室\n",
-   "en": ""
+   "en": "Players' Locker Room"
   },
   {
    "id": "0245.n02",
    "form": "place",
    "jp": "選手控え室前\n",
-   "en": ""
+   "en": "Outside the Locker Room"
   },
   {
    "id": "0245.n03",
    "form": "place",
    "jp": "テニスコート\n",
-   "en": ""
+   "en": "Tennis Court"
   },
   {
    "id": "0245.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "テニスコート脇に来たけど……\n話をできそうな人はいないな……",
-   "en": ""
+   "en": "I came to courtside... but there's\nno one around to talk to..."
   },
   {
    "id": "0245.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "テニスコート脇に来たけど……\nあ、桂先生がいる……",
-   "en": ""
+   "en": "I came to courtside... Oh,\nthere's Ms. Katsura..."
   },
   {
    "id": "0245.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "瀬川さんたちから聞いたんですが、\n桂先生も大会に出場するって本当ですか？",
-   "en": ""
+   "en": "I heard from Segawa-san and the\nothers... Are you really entering\nthe tournament too, Ms. Katsura?"
   },
   {
    "id": "0245.003",
@@ -52,14 +52,14 @@
    "speaker": "Yukiji?",
    "voice": 4419,
    "jp": "さすが綾崎君！\n耳が早いわねー。",
-   "en": ""
+   "en": "That's Ayasaki-kun for you!\nYou sure hear things fast!"
   },
   {
    "id": "0245.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "や、やっぱ本当なんですね……。\nでも、なんで先生がテニスなんか…？",
-   "en": ""
+   "en": "S-So it's true... But why would\nyou play tennis of all things...?"
   },
   {
    "id": "0245.005",
@@ -67,7 +67,7 @@
    "speaker": "Yukiji?",
    "voice": 4420,
    "jp": "ふっふっふっふっふ！\nなんとこの大会、優勝者には\n豪華賞品が出るらしいのよ！！",
-   "en": ""
+   "en": "Fufufufufu! Get this: the winner of\nthis tournament gets a luxury prize!!"
   },
   {
    "id": "0245.006",
@@ -82,21 +82,21 @@
    "speaker": "Yukiji?",
    "voice": 4421,
    "jp": "それはもう、この私に出場してくれ！\nそして豪華賞品をもらってくれ！って\nことじゃない！？",
-   "en": ""
+   "en": "That's basically begging ME to enter! And\nto take home the luxury prize! Right?!"
   },
   {
    "id": "0245.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（相変わらずメチャクチャだ……）",
-   "en": ""
+   "en": "(As outrageous as ever...)"
   },
   {
    "id": "0245.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ところで、桂先生は\n誰と組んで出るんですか？",
-   "en": ""
+   "en": "By the way, Ms. Katsura, who\nare you teaming up with?"
   },
   {
    "id": "0245.010",
@@ -104,14 +104,14 @@
    "speaker": "(enemy)",
    "voice": 4396,
    "jp": "それは……このオレだ！",
-   "en": ""
+   "en": "That would be... ME!"
   },
   {
    "id": "0245.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え！？\n……人間以外も出場できるんですか？\nこの大会……",
-   "en": ""
+   "en": "Huh?! ...Non-humans can\nenter this tournament?"
   },
   {
    "id": "0245.012",
@@ -119,7 +119,7 @@
    "speaker": "(enemy)",
    "voice": 4397,
    "jp": "ふっふっふ……。\n試合が楽しみだぜ……",
-   "en": ""
+   "en": "Heh heh heh... I can't wait for the match..."
   },
   {
    "id": "0245.013",
@@ -127,14 +127,14 @@
    "speaker": "Yukiji?",
    "voice": 4422,
    "jp": "科学の力で優勝はいただきよ！",
-   "en": ""
+   "en": "With the power of science,\nthe championship is ours!"
   },
   {
    "id": "0245.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（な、なんか意外と強敵……\nなのかな？）",
-   "en": ""
+   "en": "(Wh-Which makes them... surprisingly\ntough opponents, maybe?)"
   },
   {
    "id": "0245.015",
@@ -142,7 +142,7 @@
    "speaker": "(enemy)",
    "voice": 4397,
    "jp": "ふっふっふ……。\n試合が楽しみだぜ……",
-   "en": ""
+   "en": "Heh heh heh... I can't wait for the match..."
   },
   {
    "id": "0245.016",
@@ -150,26 +150,26 @@
    "speaker": "Yukiji?",
    "voice": 4422,
    "jp": "科学の力で優勝はいただきよ！",
-   "en": ""
+   "en": "With the power of science,\nthe championship is ours!"
   },
   {
    "id": "0245.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（な、なんか意外と強敵……\nなのかな？）",
-   "en": ""
+   "en": "(Wh-Which makes them... surprisingly\ntough opponents, maybe?)"
   },
   {
    "id": "0245.018",
    "form": "msg",
    "jp": "ここからだと\nテニスコート全体がよく見えるな……。",
-   "en": ""
+   "en": "From here I can see the\nwhole tennis court..."
   },
   {
    "id": "0245.019",
    "form": "msg",
    "jp": "こういう木の裏って\n誰かが隠れてたりして……。",
-   "en": ""
+   "en": "Someone could be hiding\nbehind a tree like this..."
   }
  ]
 }

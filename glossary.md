@@ -8,7 +8,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
   (given name first). Kept honorifics are only -san -kun -chan -sama -sensei -senpai; titles are translated.
 - Hayate's お嬢様 / お嬢さま for Nagi: "Milady" (also Klaus and the household; capitalised as a form of address,
   "milady" mid-sentence when not addressing her: "Where did milady go?"). Not a table row, because お嬢様 also means
-  "rich girl" (お嬢様学校). (D8)
+  "rich girl" (お嬢様学校). (D8) Tama's お嬢 = "Missy"; Saki's and Tama's ナギお嬢様 = "Lady Nagi"; Klaus's
+  伊澄お嬢様 = "Lady Isumi".
 - Romanisation source: official English names (Hayate the Combat Butler, Viz Media / Sentai), else Hepburn without
   macrons.
 - Credits: English.
@@ -33,7 +34,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | Nagi | だ/のだ/ぞ, 私, bossy, otaku references | imperious little lady: "I", commands, "Hmph!", "fool"; geeky references kept |
 | Maria | polite ですね/ますよ, 私, calls Nagi ナギ | gentle, polite, teasing elder-sister; "Hayate-kun" |
 | Hinagiku | casual feminine わよ/のね, 私 | confident, brisk, a bit tsundere; "Hayate-kun" |
-| Sakuya | Kansai: や, やん, あかん, ウチ, せや, ほんま | fast, slangy comic: "ya", "gonna", "ain't", "c'mon", "seriously?" - no phonetic accent spelling |
+| Sakuya | Kansai: や, やん, あかん, ウチ, せや, ほんま | fast, slangy comic: "ya", "gonna", "ain't", "c'mon", "seriously?", light g-drops ("nothin'") fine - no regional dialect spelling (no "y'all", "fer", "dat") |
 | Isumi | slow ultra-polite です, ハヤテさま | airy, soft, formal, slightly off-beat; "Hayate-sama" |
 | Ayumu | かな？ tic, えへへ, ハヤテ君 | bubbly, self-aware "...I guess?", "...right?" for her かな; Nagi calls her "Hamster" |
 | Mikage | わちき, おぬし, じゃ, のう, ぞえ, ～かえ (old-fashioned spirit) | archaic-lite and grand: "thou"/"thee" never; "ye", "'tis", "methinks", "I daresay", "dear boy"; calls Hayate "boy"/"you there" |
@@ -87,8 +88,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 夢物語 | Tale | | story extras banner (130 px): ナギの夢物語 = "Nagi's Tale" | |
 | キーワード | keyword | | the second kind of collectible (pause menu) | |
 | 執事 | butler | | | |
-| 生徒会長 | student council president | | Hinagiku | |
-| 魔王 | Demon Lord | | Nagi's dream (fantasy RPG) | Maou |
+| 生徒会長 | student council president / President | | Hinagiku | |
+| 生徒会長さん | Madam President / Miss President | | as a form of address (not "president-san") | || 魔王 | Demon Lord | | Nagi's dream (fantasy RPG) | Maou |
 | 勇者 | hero | | | |
 | お嬢様勇者 | Lady Hero | | Nagi's title in her RPG dream | |
 | 武装神姫 | Busou Shinki / Shinki | | real figure line (Konami) Nagi parodies when she transforms; "Shinki" alone only in the 135 px anime list | |
@@ -98,6 +99,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | エイト | Eight | | the robot from the series | |
 | 怪盗義賊団 | Phantom Thieves | | Sakuya's dream: her gang of Robin Hood-style thieves ("noble" where the line stresses it) | |
 | 怪盗 | phantom thief | | | |
+| 怪盗倶楽部 | Phantom Thief Club | | the girls' club by day (Sakuya's dream) | |
+| 予告状 | calling card | | | |
+| ハヤ太 | Hayata | | the student council trio's nickname for Hayate: ハヤ太くん = Hayata-kun | |
+| 黄金のハリセン | Golden Harisen | | | |
+| ナギスポ | Nagi Fair | | Nagi's own expo inside the World's Fair (Isumi's dream) | Nagi Expo |
+| 伊澄・ナギ探偵団 | Isumi & Nagi Detective Squad | | | |
+| マジカルデストロイ | Magical Destroy | | Nagi's manga title | |
 | 名探偵 | great detective | | Isumi's dream | |
 | 万博 | World's Fair | | Isumi's dream (Paris); 万博会場 = the fairgrounds | Expo |
 | ロマンチックストーン | Romantic Stone | | Ayumu's dream treasure (also a 3D prop); 甲 = A, 乙 = B | |

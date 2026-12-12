@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん。\nありがとうございました",
-   "en": ""
+   "en": "Maria-san. Thank you so much."
   },
   {
    "id": "0232.001",
@@ -14,14 +14,14 @@
    "speaker": "Maria",
    "voice": 4314,
    "jp": "どうしたんですか、ハヤテ君。",
-   "en": ""
+   "en": "What's this all of a sudden, Hayate-kun?"
   },
   {
    "id": "0232.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、最後まで\n本気で試合をしてくれて…\n本当に感謝しています。",
-   "en": ""
+   "en": "Well, you played for real right to\nthe very end... I'm truly grateful."
   },
   {
    "id": "0232.003",
@@ -29,14 +29,14 @@
    "speaker": "Maria",
    "voice": 4315,
    "jp": "私は当たり前の事をしただけですよ。",
-   "en": ""
+   "en": "I only did what was natural."
   },
   {
    "id": "0232.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも……\nなんだかすみません…！！\nあんな勝ち方になってしまって！！",
-   "en": ""
+   "en": "But... I'm so sorry...!! That we\nended up winning like that!!"
   },
   {
    "id": "0232.005",
@@ -44,14 +44,14 @@
    "speaker": "Maria",
    "voice": 4316,
    "jp": "まあ、確かに……\n納得はいきませんよね。",
-   "en": ""
+   "en": "Well, it's true... It's\nhard to accept, isn't it?"
   },
   {
    "id": "0232.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "すみません！　ホントすみません！",
-   "en": ""
+   "en": "I'm sorry! I'm really, really sorry!"
   },
   {
    "id": "0232.007",
@@ -59,7 +59,7 @@
    "speaker": "Maria",
    "voice": 4317,
    "jp": "でも、ハヤテ君が\n悪いわけではありませんし……",
-   "en": ""
+   "en": "But it isn't your fault, Hayate-kun..."
   },
   {
    "id": "0232.008",
@@ -67,7 +67,7 @@
    "speaker": "Maria",
    "voice": 4318,
    "jp": "……それが無くても\n負けていたかもしれません……。",
-   "en": ""
+   "en": "...And even without that, we\nmight have lost anyway..."
   },
   {
    "id": "0232.009",
@@ -82,7 +82,7 @@
    "speaker": "Maria",
    "voice": 4319,
    "jp": "だって…優勝にかける熱意では、\nハヤテ君とヒナギクさんには\n負けていましたから。",
-   "en": ""
+   "en": "After all... when it came to the\npassion to win, Hayate-kun\nand Hinagiku-san had us beat."
   },
   {
    "id": "0232.011",
@@ -97,14 +97,14 @@
    "speaker": "Maria",
    "voice": 4320,
    "jp": "お二人を見てて、\nハヤテくんとペアを組んでみたい\nって思っちゃいましたよ♪",
-   "en": ""
+   "en": "Watching you two, it made me want to try\npairing up with you myself, Hayate-kun~"
   },
   {
    "id": "0232.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……は？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "0232.014",
@@ -112,14 +112,14 @@
    "speaker": "Maria",
    "voice": 4321,
    "jp": "ふふふ、そろそろ\n表彰式が始まりますよ。",
-   "en": ""
+   "en": "Hehe, the awards ceremony\nis about to start."
   },
   {
    "id": "0232.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あ！\nは、はい！",
-   "en": ""
+   "en": "...Ah! Y-Yes!"
   }
  ]
 }

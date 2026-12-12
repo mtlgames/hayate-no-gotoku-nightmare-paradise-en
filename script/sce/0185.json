@@ -23,7 +23,7 @@
    "id": "0185.n03",
    "form": "place",
    "jp": "広間兼リビング\n",
-   "en": ""
+   "en": "Hall and Living Room"
   },
   {
    "id": "0185.000",
@@ -194,7 +194,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですか……。",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "0185.023",
@@ -285,7 +285,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なるほど……。",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "0185.035",
@@ -352,14 +352,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0185.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0185.045",
@@ -373,7 +373,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何だろう、この鍵？\n伊澄さんか西沢さんなら、\nもしかして知ってるかな……？",
-   "en": ""
+   "en": "What is this key? Maybe Isumi-san\nor Nishizawa-san would know...?"
   },
   {
    "id": "0185.047",
@@ -395,7 +395,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……というわけで、\nこの鍵なんですが……。",
-   "en": ""
+   "en": "...So, about this key..."
   },
   {
    "id": "0185.050",

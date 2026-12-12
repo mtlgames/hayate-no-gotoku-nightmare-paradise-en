@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ココが指定された場所……",
-   "en": ""
+   "en": "So this is the place they named..."
   },
   {
    "id": "0271.001",
@@ -14,14 +14,14 @@
    "speaker": "Sakuya",
    "voice": 4816,
    "jp": "ハヤテ、来てくれたんやな……",
-   "en": ""
+   "en": "Hayate, so ya came after all..."
   },
   {
    "id": "0271.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、咲夜さん！！\n大丈夫ですか？",
-   "en": ""
+   "en": "S-Sakuya-san!! Are you all right?"
   },
   {
    "id": "0271.003",
@@ -29,14 +29,14 @@
    "speaker": "Sakuya",
    "voice": 4817,
    "jp": "大丈夫も大丈夫や！\nこの通りピンピンしとるで。",
-   "en": ""
+   "en": "All right? Better than all\nright! See? Fit as a fiddle."
   },
   {
    "id": "0271.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……じゃあ、この予告状は……",
-   "en": ""
+   "en": "Huh... Then this calling card was..."
   },
   {
    "id": "0271.005",
@@ -44,14 +44,14 @@
    "speaker": "Sakuya",
    "voice": 4818,
    "jp": "ふふふ……自分、素直やな……",
-   "en": ""
+   "en": "Hehehe... You're a trusting one, ain't ya..."
   },
   {
    "id": "0271.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "0271.007",
@@ -59,14 +59,14 @@
    "speaker": "Sakuya",
    "voice": 4819,
    "jp": "はじめから、助けなんて\n必要なかったんや……",
-   "en": ""
+   "en": "I never needed rescuing in the first place..."
   },
   {
    "id": "0271.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な……僕をだましたんですね！？",
-   "en": ""
+   "en": "Wha... You tricked me?!"
   },
   {
    "id": "0271.009",
@@ -74,14 +74,14 @@
    "speaker": "Sakuya",
    "voice": 4820,
    "jp": "まぁ、平たくいうとそうやけど……\nただ、自分に伝えたいことがあってな……\n一人で来てもらいたかったんや……",
-   "en": ""
+   "en": "Well, to put it plain, yeah... But\nthere's something I wanted to tell\nya... so I needed ya to come alone..."
   },
   {
    "id": "0271.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕に伝えたいことって……",
-   "en": ""
+   "en": "Something you wanted to tell me...?"
   },
   {
    "id": "0271.011",
@@ -89,7 +89,7 @@
    "speaker": "Sakuya",
    "voice": 4821,
    "jp": "それはな……",
-   "en": ""
+   "en": "It's this..."
   },
   {
    "id": "0271.012",
@@ -97,14 +97,14 @@
    "speaker": "Ayumu",
    "voice": 4840,
    "jp": "限定品のお菓子がいっぱい\n手に入ったから……\n一緒に食べようかなって……",
-   "en": ""
+   "en": "I got a whole bunch of\nlimited-edition snacks... so I thought\nmaybe we could eat them together..."
   },
   {
    "id": "0271.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……ええと、一応\n僕は警察の人間なんですが……",
-   "en": ""
+   "en": "...Um, I'm technically with\nthe police, you know..."
   },
   {
    "id": "0271.014",
@@ -112,14 +112,14 @@
    "speaker": "Ayumu",
    "voice": 4841,
    "jp": "ハヤテ君が待てって言ったら\n待ってればいいのかな？",
-   "en": ""
+   "en": "If you tell me to wait, Hayate-kun,\nshould I just wait, maybe?"
   },
   {
    "id": "0271.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ええと。\nそう言われてしまうと逆に\n逮捕しにくい……",
-   "en": ""
+   "en": "U-Um. When you put it that way,\nit's actually harder to arrest you..."
   },
   {
    "id": "0271.016",
@@ -127,7 +127,7 @@
    "speaker": "Ayumu",
    "voice": 4842,
    "jp": "あ、そうだ、ハヤテ君、\nジュースもあるんだよ！",
-   "en": ""
+   "en": "Oh, right, Hayate-kun, there's juice too!"
   },
   {
    "id": "0271.017",
@@ -135,7 +135,7 @@
    "speaker": "Sakuya",
    "voice": 4845,
    "jp": "あかん……\n完全にお友達モードや\n",
-   "en": ""
+   "en": "Aw, man... She's gone full buddy mode..."
   },
   {
    "id": "0271.018",
@@ -143,14 +143,14 @@
    "speaker": "Ayumu",
    "voice": 4843,
    "jp": "それからね、それからね……",
-   "en": ""
+   "en": "And then, and then..."
   },
   {
    "id": "0271.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……\n逮捕しちゃいますよ？",
-   "en": ""
+   "en": "Um... I'm going to arrest you, okay?"
   },
   {
    "id": "0271.020",
@@ -158,14 +158,14 @@
    "speaker": "Ayumu",
    "voice": 4844,
    "jp": "ハヤテ君！　これは限定品なんだよ！\nとっても美味しいんだから！\nそれからね、それからね……",
-   "en": ""
+   "en": "Hayate-kun! These are limited\nedition, you know! They're super\nyummy! And then, and then..."
   },
   {
    "id": "0271.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（全然、聞いてないですね……）",
-   "en": ""
+   "en": "(She's not listening at all...)"
   },
   {
    "id": "0271.022",
@@ -173,7 +173,7 @@
    "speaker": "(narrator/system)",
    "voice": 4846,
    "jp": "西沢さんのホームパーティは\nこれから毎晩のように続くのだった。\nお・し・ま・い。",
-   "en": ""
+   "en": "And so Nishizawa-san's home party\nwent on night after night. The. End."
   }
  ]
 }

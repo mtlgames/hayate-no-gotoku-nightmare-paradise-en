@@ -5,25 +5,25 @@
    "id": "0348.n00",
    "form": "place",
    "jp": "万博会場広場\n",
-   "en": ""
+   "en": "Fairgrounds Plaza"
   },
   {
    "id": "0348.n01",
    "form": "place",
    "jp": "万博会場・ロボット前\n",
-   "en": ""
+   "en": "Fairgrounds: By the Robot"
   },
   {
    "id": "0348.n02",
    "form": "place",
    "jp": "万博会場・エントランス\n",
-   "en": ""
+   "en": "Fairgrounds: Entrance"
   },
   {
    "id": "0348.n03",
    "form": "place",
    "jp": "歴史パビリオン\n",
-   "en": ""
+   "en": "History Pavilion"
   },
   {
    "id": "0348.000",
@@ -240,7 +240,7 @@
    "speaker": "Isumi",
    "voice": 5858,
    "jp": "……はい",
-   "en": ""
+   "en": "...Yes."
   },
   {
    "id": "0348.029",
@@ -384,7 +384,7 @@
    "speaker": "Isumi",
    "voice": 5868,
    "jp": "ハヤテさま？",
-   "en": ""
+   "en": "Hayate-sama?"
   },
   {
    "id": "0348.048",
@@ -616,13 +616,13 @@
    "id": "0348.078",
    "form": "msg",
    "jp": "（いろいろと、展示物に関する説明が\n書かれているみたいですね）",
-   "en": ""
+   "en": "(Looks like there are all kinds of\nexplanations of the exhibits written here.)"
   },
   {
    "id": "0348.079",
    "form": "msg",
    "jp": "（『展示物にはさわらないでください』\n……どうやら注意書きみたいですね。）",
-   "en": ""
+   "en": "(\"Please do not touch the exhibits\"...\nLooks like a warning sign.)"
   }
  ]
 }

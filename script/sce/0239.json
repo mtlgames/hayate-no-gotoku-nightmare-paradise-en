@@ -5,25 +5,25 @@
    "id": "0239.n00",
    "form": "place",
    "jp": "第１テニスコート\n",
-   "en": ""
+   "en": "Tennis Court 1"
   },
   {
    "id": "0239.n01",
    "form": "place",
    "jp": "第２テニスコート\n",
-   "en": ""
+   "en": "Tennis Court 2"
   },
   {
    "id": "0239.n02",
    "form": "place",
    "jp": "テニスコート脇\n",
-   "en": ""
+   "en": "Courtside"
   },
   {
    "id": "0239.n03",
    "form": "place",
    "jp": "テニスクラブ建物ロビー\n",
-   "en": ""
+   "en": "Tennis Club Lobby"
   },
   {
    "id": "0239.000",
@@ -31,14 +31,14 @@
    "speaker": "Hinagiku",
    "voice": 4364,
    "jp": "ふぅ、大分動きが良くなってきたわね。",
-   "en": ""
+   "en": "Phew, you're moving a lot better now."
   },
   {
    "id": "0239.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ありがとうございます！\nやっぱりパートナーが良いからですよ。",
-   "en": ""
+   "en": "Thank you! It must be because\nI have a great partner."
   },
   {
    "id": "0239.002",
@@ -46,7 +46,7 @@
    "speaker": "Hinagiku",
    "voice": 4365,
    "jp": "もう、ハヤテ君ったら。",
-   "en": ""
+   "en": "Oh, come on, Hayate-kun."
   },
   {
    "id": "0239.003",
@@ -54,14 +54,14 @@
    "speaker": "Hinagiku",
    "voice": 4366,
    "jp": "でも、ハヤテ君\nまだまだ、力に頼りすぎじゃ\nないかな。",
-   "en": ""
+   "en": "But Hayate-kun, aren't you still\nrelying too much on power?"
   },
   {
    "id": "0239.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "力に頼りすぎ…ですか？",
-   "en": ""
+   "en": "Relying too much on power...?"
   },
   {
    "id": "0239.005",
@@ -69,7 +69,7 @@
    "speaker": "Hinagiku",
    "voice": 4367,
    "jp": "ダブルスは、二人で一つのコートを\n守備するわけだから、一人当たりの\n守備範囲が狭くなるわよね？",
-   "en": ""
+   "en": "In doubles, two people cover one court, so\neach player has less ground to cover, right?"
   },
   {
    "id": "0239.006",
@@ -77,14 +77,14 @@
    "speaker": "Hinagiku",
    "voice": 4368,
    "jp": "ということは、シングルスと違って\n力任せに打ち込んでも、返球される\n可能性が高いの。",
-   "en": ""
+   "en": "Which means that, unlike singles,\neven if you smash it with all your\nstrength, it's likely to come back."
   },
   {
    "id": "0239.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "たしかにそうです。",
-   "en": ""
+   "en": "That's true."
   },
   {
    "id": "0239.008",
@@ -92,14 +92,14 @@
    "speaker": "Hinagiku",
    "voice": 4369,
    "jp": "だから、前衛のボレーで\nタイミングをずらしたり、ローボレーを\n相手に打たせることも重要なの。",
-   "en": ""
+   "en": "So it's important for the net player to\nthrow off their timing with volleys,\nand to force low volleys out of them."
   },
   {
    "id": "0239.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なるほど。意識してみますね",
-   "en": ""
+   "en": "I see. I'll keep that in mind."
   },
   {
    "id": "0239.010",
@@ -107,14 +107,14 @@
    "speaker": "Hinagiku",
    "voice": 4370,
    "jp": "それじゃ、少し休憩しましょ。",
-   "en": ""
+   "en": "Okay, let's take a little break."
   },
   {
    "id": "0239.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね。\nさすがに、ずっと練習してたので\n疲れました……",
-   "en": ""
+   "en": "Good idea. After practicing all\nthis time, I'm pretty tired..."
   },
   {
    "id": "0239.012",
@@ -122,14 +122,14 @@
    "speaker": "Hinagiku",
    "voice": 4371,
    "jp": "でも、さすがハヤテ君、\nコーチのバイトを\nしていただけのことはあるわね〜",
-   "en": ""
+   "en": "But that's Hayate-kun for you.\nWorking as a coach really shows~"
   },
   {
    "id": "0239.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんな、僕はまだまだですよ。",
-   "en": ""
+   "en": "Oh, no, I've still got a long way to go."
   },
   {
    "id": "0239.014",
@@ -137,7 +137,7 @@
    "speaker": "Hinagiku",
    "voice": 4372,
    "jp": "またまた謙遜しちゃって。\nそれじゃ、私は、クラブハウスで\n休んでるわね。",
-   "en": ""
+   "en": "There you go being modest again.\nWell, I'll be resting in the clubhouse."
   },
   {
    "id": "0239.015",
@@ -151,58 +151,58 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（さて、僕はどうしようかな……）",
-   "en": ""
+   "en": "(Now, what should I do...?)"
   },
   {
    "id": "0239.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは、ヒナギクさん……。",
-   "en": ""
+   "en": "That's Hinagiku-san..."
   },
   {
    "id": "0239.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（自分から休憩と言いだしたのに\n一人で練習をしている……。）",
-   "en": ""
+   "en": "(She's the one who said to take a\nbreak, but she's practicing alone...)"
   },
   {
    "id": "0239.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（なんで、そこまで練習を……。）",
-   "en": ""
+   "en": "(Why is she practicing that hard...?)"
   },
   {
    "id": "0239.020",
    "form": "msg",
    "jp": "（テニスコートがみえる。）",
-   "en": ""
+   "en": "(I can see the tennis courts.)"
   },
   {
    "id": "0239.021",
    "form": "msg",
    "jp": "（緑に囲まれたテニスコートって\nなんだか素敵ですね。）",
-   "en": ""
+   "en": "(A tennis court surrounded\nby greenery is kind of lovely.)"
   },
   {
    "id": "0239.022",
    "form": "msg",
    "jp": "（車両止めがありますけど……\nテニスコートに車が突入なんて話\n夢でもありえないですよね。）",
-   "en": ""
+   "en": "(There are bollards here... but a car\ncrashing into a tennis court? That\ncouldn't happen even in a dream.)"
   },
   {
    "id": "0239.023",
    "form": "msg",
    "jp": "（………。）",
-   "en": ""
+   "en": "(......)"
   },
   {
    "id": "0239.024",
    "form": "msg",
    "jp": "（ゆ、夢ですけど、車が突入なんて\nありえないですよね。　ははは……。）",
-   "en": ""
+   "en": "(I-It is a dream, but a car crashing in\ncouldn't happen, right? Hahaha...)"
   }
  ]
 }

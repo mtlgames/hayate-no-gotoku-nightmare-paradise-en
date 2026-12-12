@@ -5,33 +5,33 @@
    "id": "0279.n00",
    "form": "place",
    "jp": "テニスコート\n",
-   "en": ""
+   "en": "Tennis Court"
   },
   {
    "id": "0279.n01",
    "form": "place",
    "jp": "校門前\n",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "0279.n02",
    "form": "place",
    "jp": "部室\n",
-   "en": ""
+   "en": "Club Room"
   },
   {
    "id": "0279.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（瀬川さんたち、まだいるみたいだ……\n伊澄さんと、西沢さんを見なかったか\n聞いてみようか……）",
-   "en": ""
+   "en": "(Looks like Segawa-san and the others\nare still here... I'll ask if they've seen\nIsumi-san or Nishizawa-san...)"
   },
   {
    "id": "0279.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの、皆さん\n伊澄さんか西沢さんを\n見かけませんでしたか？",
-   "en": ""
+   "en": "Um, everyone, have you seen\nIsumi-san or Nishizawa-san?"
   },
   {
    "id": "0279.002",
@@ -39,7 +39,7 @@
    "speaker": "Izumi?",
    "voice": 4932,
    "jp": "うーん、私はみてないけど\n誰かみてるかな？",
-   "en": ""
+   "en": "Hmm, I didn't see them,\nbut did anybody else?"
   },
   {
    "id": "0279.003",
@@ -47,14 +47,14 @@
    "speaker": "Miki or Risa?",
    "voice": 4941,
    "jp": "そうだな、部室の方に\n鷲ノ宮さんらしき人が\n走っていくのはみたぞ……",
-   "en": ""
+   "en": "Well, I did see someone who\nlooked like Saginomiya-san\nrunning toward the club room..."
   },
   {
    "id": "0279.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "本当ですか！\nありがとうございます！",
-   "en": ""
+   "en": "Really?! Thank you very much!"
   },
   {
    "id": "0279.005",
@@ -62,14 +62,14 @@
    "speaker": "Risa or Miki?",
    "voice": 4937,
    "jp": "それに、こんな物も\n落としていったぞ。",
-   "en": ""
+   "en": "And she dropped this, too."
   },
   {
    "id": "0279.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、これは、お札ですね……",
-   "en": ""
+   "en": "Th-This is a talisman..."
   },
   {
    "id": "0279.007",
@@ -77,21 +77,21 @@
    "speaker": "Risa or Miki?",
    "voice": 4938,
    "jp": "うん、多分\n鷲ノ宮さんの物じゃないかな？",
-   "en": ""
+   "en": "Yeah. It's probably\nSaginomiya-san's, right?"
   },
   {
    "id": "0279.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "多分、そうですね……",
-   "en": ""
+   "en": "Probably, yes..."
   },
   {
    "id": "0279.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ、ちょうど\n伊澄さんを探しているんで\nこれ渡しておきますね。",
-   "en": ""
+   "en": "Oh, I'm looking for Isumi-san\nanyway, so I'll give this back to her."
   },
   {
    "id": "0279.010",
@@ -99,14 +99,14 @@
    "speaker": "Izumi?",
    "voice": 4933,
    "jp": "おっ、ハヤ太くん！\nやっぱり一緒に練習したいのかな？",
-   "en": ""
+   "en": "Oh, Hayata-kun! So you DO want\nto practice with us after all?"
   },
   {
    "id": "0279.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ……\nそういうわけでは……",
-   "en": ""
+   "en": "N-No... That's not it..."
   },
   {
    "id": "0279.012",
@@ -114,14 +114,14 @@
    "speaker": "Izumi?",
    "voice": 4934,
    "jp": "あっ、ハヤ太くん！\nさっき、歩ちゃんが走ってったよ〜",
-   "en": ""
+   "en": "Oh, Hayata-kun! Ayumu-chan\nran past just a minute ago~"
   },
   {
    "id": "0279.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ、本当ですか？",
-   "en": ""
+   "en": "Huh? Really?"
   },
   {
    "id": "0279.014",
@@ -129,7 +129,7 @@
    "speaker": "Miki or Risa?",
    "voice": 4942,
    "jp": "ああ、部室の方に\n逃げるように走っていったぞ。",
-   "en": ""
+   "en": "Yeah, toward the club room, like she\nwas running away from something."
   },
   {
    "id": "0279.015",
@@ -137,14 +137,14 @@
    "speaker": "Risa or Miki?",
    "voice": 4939,
    "jp": "それに、デジャヴのようだけど\nこんな物を落としていったのだ……",
-   "en": ""
+   "en": "And, though it feels like\ndeja vu, she dropped this..."
   },
   {
    "id": "0279.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、これは一体なんでしょう……",
-   "en": ""
+   "en": "Wh-What on earth is this..."
   },
   {
    "id": "0279.017",
@@ -240,7 +240,7 @@
    "id": "0279.029",
    "form": "msg",
    "jp": "ハードコートって\n転ぶと痛いんですよね",
-   "en": ""
+   "en": "Hard courts really hurt\nwhen you fall on them."
   },
   {
    "id": "0279.030",
@@ -252,7 +252,7 @@
    "id": "0279.031",
    "form": "msg",
    "jp": "緑に囲まれたテニスコートって\nなんだか素敵ですね。",
-   "en": ""
+   "en": "A tennis court surrounded\nby greenery is kind of lovely."
   }
  ]
 }

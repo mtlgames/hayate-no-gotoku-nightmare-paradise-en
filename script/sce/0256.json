@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 4584,
    "jp": "咲夜さん。",
-   "en": ""
+   "en": "Sakuya-san."
   },
   {
    "id": "0256.001",
@@ -15,7 +15,7 @@
    "speaker": "Sakuya",
    "voice": 4597,
    "jp": "なんや、どないしたん？",
-   "en": ""
+   "en": "What's up? What's the matter?"
   },
   {
    "id": "0256.002",
@@ -31,7 +31,7 @@
    "speaker": "Sakuya",
    "voice": 4598,
    "jp": "あ、あほ！\nなんや照れるやないか！",
-   "en": ""
+   "en": "Y-You dummy! Now you're makin' me blush!"
   },
   {
    "id": "0256.004",
@@ -39,7 +39,7 @@
    "speaker": "Sakuya",
    "voice": 4599,
    "jp": "さ、さっきもいうたやろ？\n豪華賞品のためやて！",
-   "en": ""
+   "en": "I-I told ya before, didn't I?\nIt's for the luxury prize!"
   },
   {
    "id": "0256.005",
@@ -47,7 +47,7 @@
    "speaker": "Isumi",
    "voice": 4593,
    "jp": "ハヤテさま\n試合再開の時間です。",
-   "en": ""
+   "en": "Hayate-sama, it is time\nfor the match to resume."
   },
   {
    "id": "0256.006",
@@ -55,7 +55,7 @@
    "speaker": "Hayate",
    "voice": 4586,
    "jp": "あ、はい\nそれじゃ、咲夜さん\n僕、頑張ってきます！",
-   "en": ""
+   "en": "Ah, yes. Well then, Sakuya-san,\nI'm off to do my best!"
   },
   {
    "id": "0256.007",
@@ -63,7 +63,7 @@
    "speaker": "Sakuya",
    "voice": 4600,
    "jp": "期待して、待っとるで！",
-   "en": ""
+   "en": "I'll be expectin' big things!"
   },
   {
    "id": "0256.008",
@@ -71,7 +71,7 @@
    "speaker": "Hayate",
    "voice": 4587,
    "jp": "この咲夜さんがくれた\nラケットに誓って僕は頑張ります！",
-   "en": ""
+   "en": "I swear on this racket you gave\nme, Sakuya-san, I'll do my best!"
   },
   {
    "id": "0256.009",
@@ -79,7 +79,7 @@
    "speaker": "Sakuya",
    "voice": 4601,
    "jp": "あ、アホ！　い、いきなり\n何をいいだすんや！",
-   "en": ""
+   "en": "Y-You dummy! Wh-Where'd that\ncome from all of a sudden?!"
   },
   {
    "id": "0256.010",
@@ -87,7 +87,7 @@
    "speaker": "Sakuya",
    "voice": 4602,
    "jp": "う、ウチは、豪華賞品に\n興味があるだけや！",
-   "en": ""
+   "en": "I-I'm only interested in the luxury prize!"
   },
   {
    "id": "0256.011",
@@ -95,7 +95,7 @@
    "speaker": "Hayate",
    "voice": 4588,
    "jp": "ふふふ、そうですね。",
-   "en": ""
+   "en": "Hehe, of course."
   },
   {
    "id": "0256.012",
@@ -103,7 +103,7 @@
    "speaker": "Sakuya",
    "voice": 4603,
    "jp": "がんばってな、ハヤテ。",
-   "en": ""
+   "en": "Good luck, Hayate."
   },
   {
    "id": "0256.013",
@@ -119,7 +119,7 @@
    "speaker": "Sakuya",
    "voice": 4604,
    "jp": "ほな、ウチは行くで！",
-   "en": ""
+   "en": "Well, I'm off!"
   },
   {
    "id": "0256.015",
@@ -127,7 +127,7 @@
    "speaker": "Hayate",
    "voice": 4590,
    "jp": "あ、はい、咲夜さん\n僕、頑張ってきます！",
-   "en": ""
+   "en": "Ah, yes, Sakuya-san. I'm off to do my best!"
   },
   {
    "id": "0256.016",
@@ -135,7 +135,7 @@
    "speaker": "Sakuya",
    "voice": 4600,
    "jp": "期待して、待っとるで！",
-   "en": ""
+   "en": "I'll be expectin' big things!"
   },
   {
    "id": "0256.017",
@@ -143,7 +143,7 @@
    "speaker": "Isumi",
    "voice": 4594,
    "jp": "えっと、それが何か……？",
-   "en": ""
+   "en": "Um, is something the matter with that...?"
   },
   {
    "id": "0256.018",
@@ -151,7 +151,7 @@
    "speaker": "Hayate",
    "voice": 4591,
    "jp": "な、何でもないです……。",
-   "en": ""
+   "en": "N-Nothing..."
   },
   {
    "id": "0256.019",
@@ -159,7 +159,7 @@
    "speaker": "Isumi",
    "voice": 4595,
    "jp": "えっと、それは\nいま、話すことなのでしょうか？。",
-   "en": ""
+   "en": "Um, is that something to\ntalk about right now?"
   },
   {
    "id": "0256.020",
@@ -167,7 +167,7 @@
    "speaker": "Hayate",
    "voice": 4592,
    "jp": "い、いえ……。",
-   "en": ""
+   "en": "N-No..."
   },
   {
    "id": "0256.021",
@@ -175,13 +175,13 @@
    "speaker": "Isumi",
    "voice": 4596,
    "jp": "そうですねぇ……。",
-   "en": ""
+   "en": "Let me see..."
   },
   {
    "id": "0256.022",
    "form": "msg",
    "jp": "（これのことだよな……きっと……）",
-   "en": ""
+   "en": "(She must mean this... I'm sure of it...)"
   }
  ]
 }

@@ -6,35 +6,35 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "控え室に戻ってきたけど……\nまだヒナギクさんは\n来ていないみたいだ……。",
-   "en": ""
+   "en": "I'm back at the locker room... Looks\nlike Hinagiku-san isn't here yet..."
   },
   {
    "id": "0249.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうだ、ヒナギクさんが来る前に\nテーピングを巻いておこう……",
-   "en": ""
+   "en": "That's right, I'll tape up my wrist\nbefore Hinagiku-san gets here..."
   },
   {
    "id": "0249.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "0249.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（しまった、手が滑って\nテーピングを落としてしまった。）",
-   "en": ""
+   "en": "(Oops, my hand slipped\nand I dropped the tape.)"
   },
   {
    "id": "0249.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "0249.005",
@@ -42,21 +42,21 @@
    "speaker": "Sakuya",
    "voice": 4395,
    "jp": "自分！？\nどないしたんや、その手は？",
-   "en": ""
+   "en": "Whoa, you?! What happened to your hand?"
   },
   {
    "id": "0249.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、咲夜さん\nどうしてここに！？",
-   "en": ""
+   "en": "S-Sakuya-san, what are you doing here?!"
   },
   {
    "id": "0249.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（まずい、咲夜さんにケガを\n見られてしまった……）",
-   "en": ""
+   "en": "(Uh-oh, Sakuya-san saw my injury...)"
   }
  ]
 }

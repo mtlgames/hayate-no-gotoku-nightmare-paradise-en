@@ -7,14 +7,14 @@
    "speaker": "Nagi",
    "voice": 3449,
    "jp": "ふふふ。\nさぁ、始めるとするか！",
-   "en": ""
+   "en": "Hehehe. Now, let's get started!"
   },
   {
    "id": "0176.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……張り切ってるなぁ……）",
-   "en": ""
+   "en": "(...She's sure fired up...)"
   },
   {
    "id": "0176.002",
@@ -22,7 +22,7 @@
    "speaker": "Maria",
    "voice": 3448,
    "jp": "私たち、\n部屋の外で待ってますから、\nハヤテ君、ナギをお願いしますね。",
-   "en": ""
+   "en": "We'll wait outside the room, so\nplease look after Nagi, Hayate-kun."
   },
   {
    "id": "0176.003",
@@ -37,7 +37,7 @@
    "speaker": "Wataru?",
    "voice": 3463,
    "jp": "……で、戻って来たと思ったら、\n余計なヤツまで連れてきやがって！",
-   "en": ""
+   "en": "...And just when I thought you'd come back,\nyou drag along somebody nobody asked for!"
   },
   {
    "id": "0176.005",
@@ -52,14 +52,14 @@
    "speaker": "Nagi",
    "voice": 6143,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0176.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、何か見つかりましたか？",
-   "en": ""
+   "en": "Milady, did you find anything?"
   },
   {
    "id": "0176.008",
@@ -67,7 +67,7 @@
    "speaker": "Nagi",
    "voice": 3459,
    "jp": "……ホコリが積もっている……！\n……キサマ、こんなもので、\n掃除したと言えるのか？",
-   "en": ""
+   "en": "...Dust has piled up...! ...You\nthere, you call this cleaning?"
   },
   {
    "id": "0176.009",
@@ -75,14 +75,14 @@
    "speaker": "Wataru?",
    "voice": 3464,
    "jp": "うるせー！\n姑か、お前は！",
-   "en": ""
+   "en": "Shut up! What are you, my mother-in-law?!"
   },
   {
    "id": "0176.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……何も、\n見つからなかったようですね。",
-   "en": ""
+   "en": "...Looks like she didn't find anything."
   },
   {
    "id": "0176.011",
@@ -90,14 +90,14 @@
    "speaker": "Nagi",
    "voice": 3450,
    "jp": "……こ、これは！",
-   "en": ""
+   "en": "...Th-This is...!"
   },
   {
    "id": "0176.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ど、どうしたんですか？！",
-   "en": ""
+   "en": "Wh-What's wrong?!"
   },
   {
    "id": "0176.013",
@@ -105,7 +105,7 @@
    "speaker": "Nagi",
    "voice": 3451,
    "jp": "……小奇麗な部屋だな。",
-   "en": ""
+   "en": "...A rather tidy room."
   },
   {
    "id": "0176.014",
@@ -113,14 +113,14 @@
    "speaker": "Saki?",
    "voice": 3462,
    "jp": "あ、ありがとうございます……。",
-   "en": ""
+   "en": "Th-Thank you very much..."
   },
   {
    "id": "0176.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……お約束ですか……。",
-   "en": ""
+   "en": "...The classic setup, huh..."
   },
   {
    "id": "0176.016",
@@ -128,14 +128,14 @@
    "speaker": "Nagi",
    "voice": 3460,
    "jp": "……どうやら、\n南棟には、何もないようだ。",
-   "en": ""
+   "en": "...It seems there's nothing\nin the South Wing."
   },
   {
    "id": "0176.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ご納得いただけましたか……。",
-   "en": ""
+   "en": "Are you satisfied now..."
   },
   {
    "id": "0176.018",
@@ -143,14 +143,14 @@
    "speaker": "Nagi",
    "voice": 3461,
    "jp": "うむ！\n改めて、北棟へ行くぞ！",
-   "en": ""
+   "en": "Mm! Now, on to the North Wing!"
   },
   {
    "id": "0176.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……かしこまりました。",
-   "en": ""
+   "en": "...As you wish."
   }
  ]
 }

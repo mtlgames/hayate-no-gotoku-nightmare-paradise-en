@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ココが指定された場所……",
-   "en": ""
+   "en": "So this is the place they named..."
   },
   {
    "id": "0273.001",
@@ -14,7 +14,7 @@
    "speaker": "Sakuya",
    "voice": 4865,
    "jp": "遅いで！　自分！",
-   "en": ""
+   "en": "You're late, pal!"
   },
   {
    "id": "0273.002",
@@ -22,21 +22,21 @@
    "speaker": "Maria",
    "voice": 4860,
    "jp": "待ちくたびれましたわ……",
-   "en": ""
+   "en": "I'm tired of waiting..."
   },
   {
    "id": "0273.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ええと……\n予告状の場所の指定が暗号なんて\n解読するのに時間が……",
-   "en": ""
+   "en": "U-Um... The location on the calling card was\nin code, so it took me a while to crack..."
   },
   {
    "id": "0273.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、二人とも！！\n大丈夫なんですか？",
-   "en": ""
+   "en": "Wait, you two!! Are you all right?"
   },
   {
    "id": "0273.005",
@@ -44,14 +44,14 @@
    "speaker": "Sakuya",
    "voice": 4817,
    "jp": "大丈夫も大丈夫や！\nこの通りピンピンしとるで。",
-   "en": ""
+   "en": "All right? Better than all\nright! See? Fit as a fiddle."
   },
   {
    "id": "0273.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……じゃあ、この予告状は……",
-   "en": ""
+   "en": "Huh... Then this calling card was..."
   },
   {
    "id": "0273.007",
@@ -59,14 +59,14 @@
    "speaker": "Sakuya",
    "voice": 4818,
    "jp": "ふふふ……自分、素直やな……",
-   "en": ""
+   "en": "Hehehe... You're a trusting one, ain't ya..."
   },
   {
    "id": "0273.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "0273.009",
@@ -74,14 +74,14 @@
    "speaker": "Sakuya",
    "voice": 4819,
    "jp": "はじめから、助けなんて\n必要なかったんや……",
-   "en": ""
+   "en": "I never needed rescuing in the first place..."
   },
   {
    "id": "0273.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な……僕をだましたんですね！？",
-   "en": ""
+   "en": "Wha... You tricked me?!"
   },
   {
    "id": "0273.011",
@@ -89,14 +89,14 @@
    "speaker": "Sakuya",
    "voice": 4820,
    "jp": "まぁ、平たくいうとそうやけど……\nただ、自分に伝えたいことがあってな……\n一人で来てもらいたかったんや……",
-   "en": ""
+   "en": "Well, to put it plain, yeah... But\nthere's something I wanted to tell\nya... so I needed ya to come alone..."
   },
   {
    "id": "0273.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕に伝えたいことって……",
-   "en": ""
+   "en": "Something you wanted to tell me...?"
   },
   {
    "id": "0273.013",
@@ -104,7 +104,7 @@
    "speaker": "Sakuya",
    "voice": 4821,
    "jp": "それはな……",
-   "en": ""
+   "en": "It's this..."
   },
   {
    "id": "0273.014",
@@ -112,14 +112,14 @@
    "speaker": "Maria",
    "voice": 4861,
    "jp": "はい、ハヤテ君。\nこれは今日の予告状の続き。",
-   "en": ""
+   "en": "Here, Hayate-kun. This is the\nrest of today's calling card."
   },
   {
    "id": "0273.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "つ、続きがあるんですか？",
-   "en": ""
+   "en": "Th-There's more?"
   },
   {
    "id": "0273.016",
@@ -127,14 +127,14 @@
    "speaker": "Maria",
    "voice": 4862,
    "jp": "もちろんですよ！\nさっきのは、まだ序の口です♪",
-   "en": ""
+   "en": "Of course! That was only the beginning~"
   },
   {
    "id": "0273.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ええと……\nいったい、何の目的が……",
-   "en": ""
+   "en": "U-Um... What could the\npoint of all this be..."
   },
   {
    "id": "0273.018",
@@ -142,14 +142,14 @@
    "speaker": "Maria",
    "voice": 4863,
    "jp": "だって、ハヤテ君には\nしっかりしてもらわないと、ね♪",
-   "en": ""
+   "en": "Well, Hayate-kun, we need\nyou to shape up, you know~"
   },
   {
    "id": "0273.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……マリアさん\n予告状の内容を、もうちょっと\n簡単にしてくれませんか？",
-   "en": ""
+   "en": "...Maria-san, could you make\nthe calling cards a little easier?"
   },
   {
    "id": "0273.020",
@@ -157,14 +157,14 @@
    "speaker": "Maria",
    "voice": 4864,
    "jp": "ダメです♪\nだって、ハヤテ君のために\nなりませんから♪",
-   "en": ""
+   "en": "Nope~ That wouldn't be\ngood for you, Hayate-kun~"
   },
   {
    "id": "0273.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ！！",
-   "en": ""
+   "en": "Whaaat?!"
   },
   {
    "id": "0273.022",
@@ -172,14 +172,14 @@
    "speaker": "Sakuya",
    "voice": 4866,
    "jp": "ココから先の暗号の内容は\nたぶん、ウチにもわからへんな……",
-   "en": ""
+   "en": "The codes from here on... I\nprob'ly can't crack 'em myself..."
   },
   {
    "id": "0273.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんなぁ〜〜",
-   "en": ""
+   "en": "No waaay~"
   },
   {
    "id": "0273.024",
@@ -187,7 +187,7 @@
    "speaker": "(narrator/system)",
    "voice": 4867,
    "jp": "ハヤテの予告状解読は\nこれからも毎晩のように続くのだった。\nおっしま〜い。",
-   "en": ""
+   "en": "And so Hayate's calling-card decoding\nwent on night after night. The En~d."
   }
  ]
 }

@@ -7,14 +7,14 @@
    "speaker": "Sakuya",
    "voice": 4793,
    "jp": "マリアさん！　おるか？\n助けにきたで！",
-   "en": ""
+   "en": "Maria-san! Ya in there?\nWe came to rescue ya!"
   },
   {
    "id": "0267.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん、どこですか？",
-   "en": ""
+   "en": "Maria-san, where are you?"
   },
   {
    "id": "0267.002",
@@ -22,7 +22,7 @@
    "speaker": "Maria",
    "voice": 4788,
    "jp": "ここです。助けてください……",
-   "en": ""
+   "en": "I'm over here. Please help me..."
   },
   {
    "id": "0267.003",
@@ -30,14 +30,14 @@
    "speaker": "Sakuya",
    "voice": 4761,
    "jp": "こ、この状況は……あかんで。",
-   "en": ""
+   "en": "Th-This situation is... bad news."
   },
   {
    "id": "0267.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさんが警備ロボットに\n囲まれている……",
-   "en": ""
+   "en": "Maria-san is surrounded\nby security robots..."
   },
   {
    "id": "0267.005",
@@ -45,7 +45,7 @@
    "speaker": "Sakuya",
    "voice": 4762,
    "jp": "一斉にこっちに来るで！",
-   "en": ""
+   "en": "They're all comin' at us at once!"
   },
   {
    "id": "0267.006",
@@ -53,21 +53,21 @@
    "speaker": "Sakuya",
    "voice": 4794,
    "jp": "ハヤテ、そのモップを\nマリアさんに向って投げるんや！\nマリアさんならそれを使って脱出できる！",
-   "en": ""
+   "en": "Hayate, throw that mop to Maria-san!\nMaria-san can use it to escape!"
   },
   {
    "id": "0267.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "本当に、このモップでマリアさんが\nこの状況を打破できるのかな……",
-   "en": ""
+   "en": "Can Maria-san really get\nout of this with a mop...?"
   },
   {
    "id": "0267.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とにかく……\nマリアさん、いきますよ！",
-   "en": ""
+   "en": "Anyway... Maria-san, here it comes!"
   },
   {
    "id": "0267.009",
@@ -75,14 +75,14 @@
    "speaker": "Maria",
    "voice": 4789,
    "jp": "え、ええと……\nこの状況でモップをもらっても\n困るんですけど……",
-   "en": ""
+   "en": "U-Um... Getting a mop in this situation\ndoesn't really help me much..."
   },
   {
    "id": "0267.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "で、ですよね……\nどうしましょう……",
-   "en": ""
+   "en": "Y-Yeah, I figured... What do we do..."
   },
   {
    "id": "0267.011",
@@ -90,7 +90,7 @@
    "speaker": "Maria",
    "voice": 4790,
    "jp": "た、助けて下さい、ハヤテ君……\nやっぱりピンチかもしれません……",
-   "en": ""
+   "en": "P-Please help me, Hayate-kun...\nI really might be in trouble..."
   },
   {
    "id": "0267.012",
@@ -98,14 +98,14 @@
    "speaker": "Sakuya",
    "voice": 4795,
    "jp": "ハヤテ、今までありがとうな……",
-   "en": ""
+   "en": "Hayate, thanks for everything..."
   },
   {
    "id": "0267.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええと、咲夜さん……\nどうして、僕の服をつかんで\nいるんですか？",
-   "en": ""
+   "en": "Um, Sakuya-san... Why are\nyou grabbing my clothes?"
   },
   {
    "id": "0267.014",
@@ -113,14 +113,14 @@
    "speaker": "Sakuya",
    "voice": 4796,
    "jp": "お前の、その心意気……\nムダにはせえへんからな……",
-   "en": ""
+   "en": "That fighting spirit of yours...\nI won't let it go to waste..."
   },
   {
    "id": "0267.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、なんかイヤな予感がしますが\nそれって、どういう意味ですか？",
-   "en": ""
+   "en": "Huh? I've got a bad feeling about\nthis, but what do you mean by that?"
   },
   {
    "id": "0267.016",
@@ -128,21 +128,21 @@
    "speaker": "Sakuya",
    "voice": 4797,
    "jp": "こういう意味や！\n歯ぁ食いしばって、覚悟をきめてな！",
-   "en": ""
+   "en": "I mean THIS! Grit your\nteeth and brace yourself!"
   },
   {
    "id": "0267.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いきなり投げ飛ばすなんて〜！",
-   "en": ""
+   "en": "Y-You can't just throw me out of nowhere~!"
   },
   {
    "id": "0267.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "う、うわぁっ！",
-   "en": ""
+   "en": "Wh-Whoaaa!"
   },
   {
    "id": "0267.019",
@@ -150,7 +150,7 @@
    "speaker": "Sakuya",
    "voice": 4798,
    "jp": "さあ、マリアさん、\n今のうちにこっちに！",
-   "en": ""
+   "en": "C'mon, Maria-san, over here\nwhile we got the chance!"
   },
   {
    "id": "0267.020",
@@ -158,7 +158,7 @@
    "speaker": "Maria",
    "voice": 4791,
    "jp": "助けてもらったのは嬉しいのですけど\nなにかこう……後ろめたいような……",
-   "en": ""
+   "en": "I'm glad you saved me, but\nsomehow... I feel a little guilty..."
   },
   {
    "id": "0267.021",
@@ -166,14 +166,14 @@
    "speaker": "Sakuya",
    "voice": 4799,
    "jp": "戦いに犠牲はつきものや……\nハヤテの想いをムダにせんように\nココは涙をこらえて、逃げるで！",
-   "en": ""
+   "en": "Every battle has its sacrifices... So\nHayate's feelings don't go to waste,\nwe hold back the tears and run!"
   },
   {
    "id": "0267.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ええと……\nな、なんとか犠牲にはなってませんが……",
-   "en": ""
+   "en": "U-Um... I somehow managed\nnot to get sacrificed..."
   },
   {
    "id": "0267.023",
@@ -181,7 +181,7 @@
    "speaker": "Sakuya",
    "voice": 4800,
    "jp": "おっ！　生きとったんか！",
-   "en": ""
+   "en": "Oh! You're alive!"
   },
   {
    "id": "0267.024",
@@ -189,7 +189,7 @@
    "speaker": "Maria",
    "voice": 4792,
    "jp": "ハヤテ君、\nあ、ありがとうございました……\n私のために身を投げ出してくれて……",
-   "en": ""
+   "en": "Hayate-kun... Th-Thank you so much... For\nthrowing yourself into danger for me..."
   },
   {
    "id": "0267.025",
@@ -197,7 +197,7 @@
    "speaker": "(narrator/system)",
    "voice": 4803,
    "jp": "正確には、『投げ出した』のではなく\n『投げ出された』だがな……",
-   "en": ""
+   "en": "To be precise, he didn't \"throw\nhimself.\" He \"got thrown.\""
   },
   {
    "id": "0267.026",
@@ -205,14 +205,14 @@
    "speaker": "Sakuya",
    "voice": 4801,
    "jp": "さすがハヤテ！\nウチは信じてたで！",
-   "en": ""
+   "en": "That's Hayate for ya! I\nbelieved in ya the whole time!"
   },
   {
    "id": "0267.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……\nもう、咲夜さんにはかないません……",
-   "en": ""
+   "en": "Uh, right... I just can't win\nagainst you, Sakuya-san..."
   },
   {
    "id": "0267.028",
@@ -220,7 +220,7 @@
    "speaker": "Sakuya",
    "voice": 4802,
    "jp": "とにかく、この調子で\nじゃんじゃん助けるで！",
-   "en": ""
+   "en": "Anyway, let's keep it up and\nrescue 'em one after another!"
   },
   {
    "id": "0267.029",

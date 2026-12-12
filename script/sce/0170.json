@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、起きて下さい",
-   "en": ""
+   "en": "Milady, please wake up."
   },
   {
    "id": "0170.001",
@@ -14,7 +14,7 @@
    "speaker": "Nagi",
    "voice": 3379,
    "jp": "……んっ……どうしたのだ？\nみんなで私の顔をのぞき込んで、\n何をしている？",
-   "en": ""
+   "en": "...Mm... What's going on? What are you\nall doing, peering down at my face?"
   },
   {
    "id": "0170.002",
@@ -22,7 +22,7 @@
    "speaker": "Maria",
    "voice": 3349,
    "jp": "ナギ……！",
-   "en": ""
+   "en": "Nagi...!"
   },
   {
    "id": "0170.003",
@@ -30,7 +30,7 @@
    "speaker": "Nagi",
    "voice": 3380,
    "jp": "ま、マリア！？\nだ、抱きつくな！\nく、苦しいっ！",
-   "en": ""
+   "en": "M-Maria?! D-Don't hug\nme! I-I can't breathe!"
   },
   {
    "id": "0170.004",
@@ -38,7 +38,7 @@
    "speaker": "Maria",
    "voice": 3370,
    "jp": "まったく！\n心配ばかりかけて……。",
-   "en": ""
+   "en": "Honestly! You do nothing\nbut make me worry..."
   },
   {
    "id": "0170.005",
@@ -46,7 +46,7 @@
    "speaker": "Nagi",
    "voice": 3381,
    "jp": "どど、どうして泣いているのだ！？",
-   "en": ""
+   "en": "Wh-Wh-Why are you crying?!"
   },
   {
    "id": "0170.006",
@@ -54,7 +54,7 @@
    "speaker": "Maria",
    "voice": 3371,
    "jp": "……もう二度と突然姿を\n消したりしないでくださいね。",
-   "en": ""
+   "en": "...Please don't ever suddenly\ndisappear like that again."
   },
   {
    "id": "0170.007",
@@ -62,7 +62,7 @@
    "speaker": "Nagi",
    "voice": 3382,
    "jp": "わ、わかった。\nわかったから、もう放せ。",
-   "en": ""
+   "en": "O-Okay. I get it, so let go already."
   },
   {
    "id": "0170.008",
@@ -70,7 +70,7 @@
    "speaker": "Maria",
    "voice": 3372,
    "jp": "もう少しこのままで……。",
-   "en": ""
+   "en": "Just a little longer like this..."
   },
   {
    "id": "0170.009",
@@ -78,14 +78,14 @@
    "speaker": "Nagi",
    "voice": 3383,
    "jp": "し、しょうがないな……。",
-   "en": ""
+   "en": "I-I suppose it can't be helped..."
   },
   {
    "id": "0170.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、どうして\nソファの後ろで寝ていたんですか？",
-   "en": ""
+   "en": "Milady, why were you\nsleeping behind the sofa?"
   },
   {
    "id": "0170.011",
@@ -93,7 +93,7 @@
    "speaker": "Nagi",
    "voice": 3350,
    "jp": "そ、それはだな……。",
-   "en": ""
+   "en": "W-Well, you see..."
   },
   {
    "id": "0170.012",
@@ -101,7 +101,7 @@
    "speaker": "(narrator/system)",
    "voice": 3392,
    "jp": "実は、大広間のソファの後ろに\n落ちたマリアへのプレゼントを\n取ろうとした時に……。",
-   "en": ""
+   "en": "The truth is, when she tried to grab\nMaria's present, which had fallen\nbehind the sofa in the great hall..."
   },
   {
    "id": "0170.013",
@@ -109,7 +109,7 @@
    "speaker": "(narrator/system)",
    "voice": 3393,
    "jp": "勢いあまって壁に激突！\nハヤテ達に発見されるまで\n気を失っていたナギであった。",
-   "en": ""
+   "en": "...she overdid it and slammed into\nthe wall! Nagi was out cold until\nHayate and the others found her."
   },
   {
    "id": "0170.014",
@@ -117,7 +117,7 @@
    "speaker": "(narrator/system)",
    "voice": 3362,
    "jp": "ふぅ〜やれやれなヤツらだぜ〜。",
-   "en": ""
+   "en": "Phew~ What a bunch, I tell ya~"
   },
   {
    "id": "0170.015",
@@ -125,14 +125,14 @@
    "speaker": "Nagi",
    "voice": 3352,
    "jp": "余興はここまでだ！\n実はマリアをびっくりさせることが\nあるのだ！",
-   "en": ""
+   "en": "Enough of the sideshow! The truth is, I\nhave something to surprise Maria with!"
   },
   {
    "id": "0170.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "サプライズパーティーの\nことでしたら……",
-   "en": ""
+   "en": "If it's about the surprise party..."
   },
   {
    "id": "0170.017",
@@ -140,7 +140,7 @@
    "speaker": "Sakuya",
    "voice": 3389,
    "jp": "もうとっくにバレとるで。",
-   "en": ""
+   "en": "It's been blown wide open for ages."
   },
   {
    "id": "0170.018",
@@ -148,7 +148,7 @@
    "speaker": "Nagi",
    "voice": 3384,
    "jp": "な、何だと！？",
-   "en": ""
+   "en": "Wh-What did you say?!"
   },
   {
    "id": "0170.019",
@@ -156,7 +156,7 @@
    "speaker": "Hinagiku",
    "voice": 3366,
    "jp": "そもそもこの計画には\n無理があるわよ。",
-   "en": ""
+   "en": "The whole plan was a stretch to begin with."
   },
   {
    "id": "0170.020",
@@ -164,7 +164,7 @@
    "speaker": "Nagi",
    "voice": 3385,
    "jp": "うるさいぞ、ハムスター！",
-   "en": ""
+   "en": "Shut up, Hamster!"
   },
   {
    "id": "0170.021",
@@ -172,21 +172,21 @@
    "speaker": "Ayumu",
    "voice": 3364,
    "jp": "私は何も言ってないのに〜。",
-   "en": ""
+   "en": "But I didn't say anything~"
   },
   {
    "id": "0170.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まぁまぁ。パーティーの準備も\nしてあるようですし、\nせっかくですから、乾杯を……。",
-   "en": ""
+   "en": "Now, now. It looks like the\nparty's all set up, so while\nwe're at it, let's make a toast..."
   },
   {
    "id": "0170.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわっ！　停電！？",
-   "en": ""
+   "en": "Whoa! A blackout?!"
   },
   {
    "id": "0170.024",
@@ -194,7 +194,7 @@
    "speaker": "Maria",
    "voice": 3373,
    "jp": "きゃー！",
-   "en": ""
+   "en": "Kyaah!"
   },
   {
    "id": "0170.025",
@@ -202,7 +202,7 @@
    "speaker": "Isumi",
    "voice": 3368,
    "jp": "ハヤテさま。\n早く電気を……。",
-   "en": ""
+   "en": "Hayate-sama. Please, the lights, quickly..."
   },
   {
    "id": "0170.026",
@@ -216,14 +216,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（確かこの辺りに\n電気のスイッチが……\nん？　何だ、この感触は……？）",
-   "en": ""
+   "en": "(I'm sure the light switch was around\nhere... Hm? What's this feeling...?)"
   },
   {
    "id": "0170.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（誰かの手が……\n僕の手を……握ってる……？",
-   "en": ""
+   "en": "(Someone's hand is...\nholding... my hand...?)"
   },
   {
    "id": "0170.029",
@@ -231,14 +231,14 @@
    "speaker": "Maria",
    "voice": 3279,
    "jp": "ハヤテ君……。",
-   "en": ""
+   "en": "Hayate-kun..."
   },
   {
    "id": "0170.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（この声は……マリアさん？）",
-   "en": ""
+   "en": "(That voice... Maria-san?)"
   },
   {
    "id": "0170.031",
@@ -246,7 +246,7 @@
    "speaker": "Maria",
    "voice": 3374,
    "jp": "ハヤテ君……ありがとう。\nあなたがそばにいてくれたから、\n私……怖くありませんでした。",
-   "en": ""
+   "en": "Hayate-kun... thank you. Because you\nwere by my side, I... wasn't afraid."
   },
   {
    "id": "0170.032",
@@ -254,7 +254,7 @@
    "speaker": "Maria",
    "voice": 3375,
    "jp": "独りぼっちなんかじゃないと\nあなたが言ってくれたから……。",
-   "en": ""
+   "en": "Because you told me I wasn't all alone..."
   },
   {
    "id": "0170.033",
@@ -269,14 +269,14 @@
    "speaker": "Maria",
    "voice": 3279,
    "jp": "ハヤテ君……。",
-   "en": ""
+   "en": "Hayate-kun..."
   },
   {
    "id": "0170.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（えっ……？\n今……僕の頬に\nマリアさんの唇が……！）",
-   "en": ""
+   "en": "(Huh...? Just now... Maria-san's\nlips... on my cheek...!)"
   },
   {
    "id": "0170.036",
@@ -284,14 +284,14 @@
    "speaker": "Maria",
    "voice": 3376,
    "jp": "お礼です。",
-   "en": ""
+   "en": "That was my thanks."
   },
   {
    "id": "0170.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "っ……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "0170.038",
@@ -299,14 +299,14 @@
    "speaker": "Nagi",
    "voice": 3386,
    "jp": "どうした、ハヤテ？\n顔が真っ赤だぞ。",
-   "en": ""
+   "en": "What's wrong, Hayate?\nYour face is bright red."
   },
   {
    "id": "0170.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、何でもないですっ！",
-   "en": ""
+   "en": "N-Nothing at all!"
   },
   {
    "id": "0170.040",
@@ -322,28 +322,28 @@
    "speaker": "Maria",
    "voice": 3377,
    "jp": "ふふふっ。",
-   "en": ""
+   "en": "Hehehe."
   },
   {
    "id": "0170.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ささ……、さぁさぁ、\n乾杯と参りましょう！\nみなさん、グラスをお持ち下さい。",
-   "en": ""
+   "en": "W-W-Well then, let's make a toast!\nEveryone, please raise your glasses."
   },
   {
    "id": "0170.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "事件の無事解決と、\n日頃からのマリアさんへの\n感謝の気持ち、そして……",
-   "en": ""
+   "en": "To the case being safely solved, to our\neveryday gratitude to Maria-san, and..."
   },
   {
    "id": "0170.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここにいるすべての\nみなさんの笑顔に……乾杯！",
-   "en": ""
+   "en": "...to the smiles of everyone here... Cheers!"
   },
   {
    "id": "0170.045",
@@ -351,7 +351,7 @@
    "speaker": "Nagi",
    "voice": 3391,
    "jp": "乾ぱーい！",
-   "en": ""
+   "en": "Cheeers!"
   }
  ]
 }

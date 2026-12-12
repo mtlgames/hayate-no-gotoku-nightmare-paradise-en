@@ -6,21 +6,21 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（さて、今日も\nヒナギクさんとの練習\nがんばろう。）",
-   "en": ""
+   "en": "(Okay, time to give practice with\nHinagiku-san my all again today.)"
   },
   {
    "id": "0222.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ん、あれ、あそこに居るのはタマ……\n木の上で何をしてるんだ？）",
-   "en": ""
+   "en": "(Hm? Huh, is that Tama over there...?\nWhat's he doing up in that tree?)"
   },
   {
    "id": "0222.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "タマ、何してるんだ？",
-   "en": ""
+   "en": "Tama, what are you doing?"
   },
   {
    "id": "0222.003",
@@ -28,21 +28,21 @@
    "speaker": "Tama?",
    "voice": 4163,
    "jp": "！？　うおっ！",
-   "en": ""
+   "en": "?! Whoa!"
   },
   {
    "id": "0222.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ちょ！　なにいきなり木から落ちてんのっ！？",
-   "en": ""
+   "en": "Hey! Why'd you suddenly\nfall out of the tree?!"
   },
   {
    "id": "0222.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "イテてて……\nだ、大丈夫か、タマ？",
-   "en": ""
+   "en": "Ow, ow, ow... A-Are you okay, Tama?"
   },
   {
    "id": "0222.006",
@@ -50,7 +50,7 @@
    "speaker": "Tama?",
    "voice": 4164,
    "jp": "何いきなり声かけてんだ！\nてめぇのせいで木から\n落ちちゃったじゃねーかよ！",
-   "en": ""
+   "en": "What's the big idea, callin' out to me outta\nnowhere?! You made me fall outta the tree!"
   },
   {
    "id": "0222.007",
@@ -58,21 +58,21 @@
    "speaker": "Tama?",
    "voice": 4165,
    "jp": "助けられても感謝なんかしねーからな！",
-   "en": ""
+   "en": "Don't think I'm gonna\nthank ya for savin' me!"
   },
   {
    "id": "0222.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いやいや、その前に\n虎が木に登るなって……",
-   "en": ""
+   "en": "No, no, before that, tigers shouldn't\nbe climbing trees in the first place..."
   },
   {
    "id": "0222.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ていうか、なんで\n勝手にお屋敷の外を\n出歩いてるんだよ。",
-   "en": ""
+   "en": "And anyway, why are you wandering\naround outside the mansion on your own?"
   },
   {
    "id": "0222.010",
@@ -80,14 +80,14 @@
    "speaker": "Tama?",
    "voice": 4166,
    "jp": "ふんっ、最近お嬢がオレのことを\nかまってくれねえから、それで…\nお嬢のことが気になってよ……。",
-   "en": ""
+   "en": "Hmph. Missy hasn't been payin' me\nany attention lately, so... I got\nworried about her, that's all..."
   },
   {
    "id": "0222.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それで、木の上でこそこそと\nのぞいていたのか。",
-   "en": ""
+   "en": "So that's why you were sneaking\na peek from up in the tree."
   },
   {
    "id": "0222.012",
@@ -95,42 +95,42 @@
    "speaker": "Tama?",
    "voice": 4167,
    "jp": "ふんっ、なんとでもいえ\nオレっちはもう帰るぜ。",
-   "en": ""
+   "en": "Hmph, say whatever ya\nwant. I'm outta here."
   },
   {
    "id": "0222.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まぁ、タマもお嬢様を\n心配しているのか……\nくっ……",
-   "en": ""
+   "en": "Well, so Tama's worried\nabout Milady too... Ngh..."
   },
   {
    "id": "0222.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（タマを助けたときに\n手首をひねってしまったみたいだ……）",
-   "en": ""
+   "en": "(Looks like I twisted my\nwrist when I saved Tama...)"
   },
   {
    "id": "0222.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも、これは夢だし\nきっと大会には、痛みもなく\nスッキリしているはず……だよね？）",
-   "en": ""
+   "en": "(But this is a dream, so by the\ntournament it'll surely be all\nbetter and painless... right?)"
   },
   {
    "id": "0222.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず\nヒナギクさんを探そう。",
-   "en": ""
+   "en": "For now, let me go find Hinagiku-san."
   },
   {
    "id": "0222.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ、ヒナギクさん！",
-   "en": ""
+   "en": "Ah, Hinagiku-san!"
   },
   {
    "id": "0222.018",
@@ -138,14 +138,14 @@
    "speaker": "Hinagiku",
    "voice": 4147,
    "jp": "遅いわよ、ハヤテ君。",
-   "en": ""
+   "en": "You're late, Hayate-kun."
   },
   {
    "id": "0222.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "す、すみません。\nそれでヒナギクさん……\n今日の練習メニューは？",
-   "en": ""
+   "en": "S-Sorry. So, Hinagiku-san...\nwhat's on today's practice menu?"
   },
   {
    "id": "0222.020",
@@ -153,14 +153,14 @@
    "speaker": "Hinagiku",
    "voice": 4148,
    "jp": "もちろん、バッチリよ！\nさ、大会まであと１週間しかないわ。\n今日も練習頑張りましょう。",
-   "en": ""
+   "en": "All planned out, of course! Come on,\nthere's only one week left until the\ntournament. Let's work hard again today."
   },
   {
    "id": "0222.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は……はい！",
-   "en": ""
+   "en": "Y-Yes!"
   },
   {
    "id": "0222.022",
@@ -168,7 +168,7 @@
    "speaker": "Hinagiku",
    "voice": 4149,
    "jp": "とりあえず、今日は\nコンビネーション周りを\n重点的に練習するわよ。",
-   "en": ""
+   "en": "Today, we'll focus on our combination play."
   },
   {
    "id": "0222.023",
@@ -183,7 +183,7 @@
    "speaker": "Hinagiku",
    "voice": 4150,
    "jp": "それじゃ、着替えてくるわね。",
-   "en": ""
+   "en": "Well then, I'm going to go change."
   },
   {
    "id": "0222.025",
@@ -191,7 +191,7 @@
    "speaker": "Hinagiku",
    "voice": 4151,
    "jp": "ハヤテ君、行くわよ！",
-   "en": ""
+   "en": "Here we go, Hayate-kun!"
   },
   {
    "id": "0222.026",
@@ -206,14 +206,14 @@
    "speaker": "Hinagiku",
    "voice": 4152,
    "jp": "そうそう、良い感じよ\nそこは、前に出てボレーよ！",
-   "en": ""
+   "en": "Yes, yes, that's good!\nNow move up and volley!"
   },
   {
    "id": "0222.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい！\nこうですか？",
-   "en": ""
+   "en": "Y-Yes! Like this?"
   },
   {
    "id": "0222.029",
@@ -221,28 +221,28 @@
    "speaker": "Hinagiku",
    "voice": 4153,
    "jp": "うん、それじゃ、次は……\nそれっ！",
-   "en": ""
+   "en": "Good. Okay, next... Take this!"
   },
   {
    "id": "0222.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "くっ！",
-   "en": ""
+   "en": "Ngh!"
   },
   {
    "id": "0222.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（手首、結構痛むな…）",
-   "en": ""
+   "en": "(My wrist really hurts...)"
   },
   {
    "id": "0222.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……ふぅ……はぁ……。",
-   "en": ""
+   "en": "...Phew... Hah..."
   },
   {
    "id": "0222.033",
@@ -250,14 +250,14 @@
    "speaker": "Hinagiku",
    "voice": 4154,
    "jp": "もう一本行くわよ、それっ！",
-   "en": ""
+   "en": "One more, here it comes!"
   },
   {
    "id": "0222.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "たぁっ！",
-   "en": ""
+   "en": "Hyah!"
   },
   {
    "id": "0222.035",
@@ -265,7 +265,7 @@
    "speaker": "Hinagiku",
    "voice": 4155,
    "jp": "ハヤテ君、なんだか動きが\n鈍くなってきたわね。",
-   "en": ""
+   "en": "Hayate-kun, you're starting\nto move kind of sluggishly."
   },
   {
    "id": "0222.036",
@@ -273,7 +273,7 @@
    "speaker": "Hinagiku",
    "voice": 4156,
    "jp": "少し休憩しましょうか。",
-   "en": ""
+   "en": "Let's take a short break."
   },
   {
    "id": "0222.037",
@@ -288,14 +288,14 @@
    "speaker": "Hinagiku",
    "voice": 4157,
    "jp": "はい、ハヤテ君。ジュース。",
-   "en": ""
+   "en": "Here, Hayate-kun. Some juice."
   },
   {
    "id": "0222.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ、すみません、\nありがとうございます。",
-   "en": ""
+   "en": "Ah, sorry. Thank you."
   },
   {
    "id": "0222.040",
@@ -303,14 +303,14 @@
    "speaker": "Hinagiku",
    "voice": 4158,
    "jp": "でも、どうしたの？\nそのテーピング……",
-   "en": ""
+   "en": "But what's with that taping?"
   },
   {
    "id": "0222.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、いや、ほら\n昨日、ヒナギクさんが言っていた\nケガの予防のためですよ、ははは。",
-   "en": ""
+   "en": "Ah, well, you know, it's to prevent\ninjuries, like you said yesterday,\nHinagiku-san. Hahaha."
   },
   {
    "id": "0222.042",
@@ -318,14 +318,14 @@
    "speaker": "Hinagiku",
    "voice": 4159,
    "jp": "ふーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "0222.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（本当は、少しでも\n痛みを軽減するためですけど……）",
-   "en": ""
+   "en": "(Really, it's to ease the\npain even a little...)"
   },
   {
    "id": "0222.044",
@@ -333,7 +333,7 @@
    "speaker": "Hinagiku",
    "voice": 4160,
    "jp": "それじゃ\n練習を再開しましょうか？",
-   "en": ""
+   "en": "Shall we get back to practice?"
   },
   {
    "id": "0222.045",
@@ -348,14 +348,14 @@
    "speaker": "Hinagiku",
    "voice": 4161,
    "jp": "何とか私たちのダブルスも\n形になってきたかな？",
-   "en": ""
+   "en": "I think our doubles is finally\nstarting to take shape, don't you?"
   },
   {
    "id": "0222.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、そうですね。",
-   "en": ""
+   "en": "Yes, I'd say so."
   },
   {
    "id": "0222.048",
@@ -363,14 +363,14 @@
    "speaker": "Hinagiku",
    "voice": 4162,
    "jp": "……私たち、\n結構いいペアだと、思わない？",
-   "en": ""
+   "en": "...Don't you think we\nmake a pretty good pair?"
   },
   {
    "id": "0222.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0222.050",
@@ -378,7 +378,7 @@
    "speaker": "(narrator/system)",
    "voice": 4168,
    "jp": "こうして、練習に明け暮れる\n毎日が過ぎ去り……\n大会当日の朝がやってきた。",
-   "en": ""
+   "en": "And so, the days of nonstop\npractice passed by... until the\nmorning of the tournament arrived."
   }
  ]
 }

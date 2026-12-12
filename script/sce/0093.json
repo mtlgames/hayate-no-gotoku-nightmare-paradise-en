@@ -460,14 +460,14 @@
    "speaker": "Maria",
    "voice": 7357,
    "jp": "ん……あら、ハヤテ君？",
-   "en": ""
+   "en": "Mm... Oh, Hayate-kun?"
   },
   {
    "id": "0093.062",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん\n疲れは取れましたか？",
-   "en": ""
+   "en": "Maria-san, are you feeling less tired?"
   },
   {
    "id": "0093.063",
@@ -475,7 +475,7 @@
    "speaker": "Maria",
    "voice": 7358,
    "jp": "まだ、ちょっと\n体がだるい感じがします……。",
-   "en": ""
+   "en": "My body still feels a little sluggish..."
   },
   {
    "id": "0093.064",
@@ -490,7 +490,7 @@
    "speaker": "Maria",
    "voice": 7359,
    "jp": "すみません、ハヤテ君\nもう少し休ませて下さい……。",
-   "en": ""
+   "en": "I'm sorry, Hayate-kun. Please\nlet me rest a little longer..."
   },
   {
    "id": "0093.066",
@@ -505,7 +505,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『オニキスの指輪』\nですね……。",
-   "en": ""
+   "en": "This is the \"Onyx Ring\" that\nappeared in the dream..."
   },
   {
    "id": "0093.068",
@@ -513,7 +513,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『女主人と妹の絵』\nですね……。",
-   "en": ""
+   "en": "This is the \"Portrait of the Mistress and\nHer Sister\" that appeared in the dream..."
   },
   {
    "id": "0093.069",
@@ -521,7 +521,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『南棟の鍵ミニチュアの塔』\nですね……。",
-   "en": ""
+   "en": "This is the \"South Tower Key miniature\ntower\" that appeared in the dream..."
   },
   {
    "id": "0093.070",
@@ -529,7 +529,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『西塔の鍵ミニチュアの塔』\nですね……。",
-   "en": ""
+   "en": "This is the \"West Tower Key miniature\ntower\" that appeared in the dream..."
   },
   {
    "id": "0093.071",
@@ -537,7 +537,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『城主の日記』\nですね……。",
-   "en": ""
+   "en": "This is the \"Castle Lord's Diary\"\nthat appeared in the dream..."
   },
   {
    "id": "0093.072",
@@ -545,7 +545,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『東塔の鍵ミニチュアの塔』\nですね……。",
-   "en": ""
+   "en": "This is the \"East Tower Key miniature\ntower\" that appeared in the dream..."
   },
   {
    "id": "0093.073",
@@ -577,7 +577,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "このヨロイは……。",
-   "en": ""
+   "en": "This armor is..."
   },
   {
    "id": "0093.077",
@@ -633,7 +633,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "このドレスは……。",
-   "en": ""
+   "en": "This dress is..."
   },
   {
    "id": "0093.084",

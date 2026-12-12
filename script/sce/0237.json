@@ -5,76 +5,76 @@
    "id": "0237.n00",
    "form": "place",
    "jp": "テニスコート内\n",
-   "en": ""
+   "en": "On the Tennis Court"
   },
   {
    "id": "0237.n01",
    "form": "place",
    "jp": "選手控え室\n",
-   "en": ""
+   "en": "Players' Locker Room"
   },
   {
    "id": "0237.n02",
    "form": "place",
    "jp": "テニスコート脇\n",
-   "en": ""
+   "en": "Courtside"
   },
   {
    "id": "0237.n03",
    "form": "place",
    "jp": "三千院邸内\n",
-   "en": ""
+   "en": "Sanzenin Mansion"
   },
   {
    "id": "0237.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず、テニスコートに\n来てはみたものの……",
-   "en": ""
+   "en": "Well, I came to the tennis\ncourt for now, but..."
   },
   {
    "id": "0237.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様の事が気になるし……\nまだ、ヒナギクさんに\n声をかけない方がいいかな。）",
-   "en": ""
+   "en": "(I'm worried about Milady... Maybe I\nshouldn't talk to Hinagiku-san just yet.)"
   },
   {
    "id": "0237.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様の事が気になるし……\nまだ、ヒナギクさんに\n声をかけない方がいいかな。）",
-   "en": ""
+   "en": "(I'm worried about Milady... Maybe I\nshouldn't talk to Hinagiku-san just yet.)"
   },
   {
    "id": "0237.003",
    "form": "msg",
    "jp": "ハードコートって\n転ぶと痛いんですよね",
-   "en": ""
+   "en": "Hard courts really hurt\nwhen you fall on them."
   },
   {
    "id": "0237.004",
    "form": "msg",
    "jp": "少し、ネットの張りが弱いかも\nしれないな……",
-   "en": ""
+   "en": "The net might be a little slack..."
   },
   {
    "id": "0237.005",
    "form": "msg",
    "jp": "（練習で沢山使うでしょうから\n持っていこうかな……。）",
-   "en": ""
+   "en": "(We'll probably use a lot of these in\npractice, so maybe I'll take some...)"
   },
   {
    "id": "0237.006",
    "form": "msg",
    "jp": "ハードコートって\n転ぶと痛いんですよね",
-   "en": ""
+   "en": "Hard courts really hurt\nwhen you fall on them."
   },
   {
    "id": "0237.007",
    "form": "msg",
    "jp": "緑に囲まれたテニスコートって\nなんだか素敵ですね。",
-   "en": ""
+   "en": "A tennis court surrounded\nby greenery is kind of lovely."
   }
  ]
 }

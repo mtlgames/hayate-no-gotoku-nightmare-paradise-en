@@ -5,25 +5,25 @@
    "id": "0353.n00",
    "form": "place",
    "jp": "万博会場・ロボット前\n",
-   "en": ""
+   "en": "Fairgrounds: By the Robot"
   },
   {
    "id": "0353.n01",
    "form": "place",
    "jp": "万博会場・エントランス\n",
-   "en": ""
+   "en": "Fairgrounds: Entrance"
   },
   {
    "id": "0353.n02",
    "form": "place",
    "jp": "歴史パビリオン\n",
-   "en": ""
+   "en": "History Pavilion"
   },
   {
    "id": "0353.n03",
    "form": "place",
    "jp": "万博会場広場\n",
-   "en": ""
+   "en": "Fairgrounds Plaza"
   },
   {
    "id": "0353.000",
@@ -44,13 +44,13 @@
    "id": "0353.002",
    "form": "msg",
    "jp": "（へぇ、万博会場には\n観覧車があるのか……）",
-   "en": ""
+   "en": "(Huh, the fairgrounds\nhave a Ferris wheel...)"
   },
   {
    "id": "0353.003",
    "form": "msg",
    "jp": "（いかにも、欧風の建物が並んでいますね。）",
-   "en": ""
+   "en": "(A row of very European-looking buildings.)"
   }
  ]
 }

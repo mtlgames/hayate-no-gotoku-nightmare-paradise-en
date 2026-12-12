@@ -242,28 +242,28 @@
    "speaker": "Nagi",
    "voice": 4122,
    "jp": "まさか、私が出場するなんて\n思っていないだろ？　ハヤテ。",
-   "en": ""
+   "en": "You surely didn't think I'd\nactually enter, did you, Hayate?"
   },
   {
    "id": "0219.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まあ…それはそうですけど……",
-   "en": ""
+   "en": "Well... I suppose not, but..."
   },
   {
    "id": "0219.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも、この場にみんなが\n集まっているってことは……）",
-   "en": ""
+   "en": "(But if everyone's gathered here...)"
   },
   {
    "id": "0219.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ヒナギクさんの夢として\nみんなと一緒に大会に出たいという\n願望もあるのかもしれない……）",
-   "en": ""
+   "en": "(Maybe Hinagiku-san's dream includes\na wish to enter the tournament\ntogether with everyone...)"
   },
   {
    "id": "0219.035",
@@ -271,14 +271,14 @@
    "speaker": "Nagi",
    "voice": 4123,
    "jp": "じゃ、帰る。",
-   "en": ""
+   "en": "Well then, I'm going home."
   },
   {
    "id": "0219.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ああ！　お嬢様っ！",
-   "en": ""
+   "en": "Ah! Milady!"
   },
   {
    "id": "0219.037",
@@ -286,14 +286,14 @@
    "speaker": "Hinagiku",
    "voice": 4108,
    "jp": "もう、ナギったら……",
-   "en": ""
+   "en": "Honestly, Nagi..."
   },
   {
    "id": "0219.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（うーん、後でお嬢様に\n大会への参加を促す必要が\nあるかもしれませんね。）",
-   "en": ""
+   "en": "(Hmm, I may need to nudge Milady\ninto entering the tournament later.)"
   },
   {
    "id": "0219.039",
@@ -301,7 +301,7 @@
    "speaker": "Maria",
    "voice": 4119,
    "jp": "それじゃ、私も失礼しますね。",
-   "en": ""
+   "en": "Well then, I'll excuse myself as well."
   },
   {
    "id": "0219.040",
@@ -309,7 +309,7 @@
    "speaker": "Sakuya",
    "voice": 4126,
    "jp": "ウチも少し考えてみるわ。",
-   "en": ""
+   "en": "I'm gonna think it over a bit too."
   },
   {
    "id": "0219.041",
@@ -317,14 +317,14 @@
    "speaker": "Isumi",
    "voice": 4117,
    "jp": "コクコク。",
-   "en": ""
+   "en": "*Nod, nod.*"
   },
   {
    "id": "0219.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんか、すぐにエントリーする人は\nいなさそうですね……",
-   "en": ""
+   "en": "Looks like nobody's going\nto sign up right away..."
   },
   {
    "id": "0219.043",
@@ -332,7 +332,7 @@
    "speaker": "Hinagiku",
    "voice": 4109,
    "jp": "まぁ、気長に待ちましょ。",
-   "en": ""
+   "en": "Well, let's just be patient."
   },
   {
    "id": "0219.044",
@@ -340,21 +340,21 @@
    "speaker": "Hinagiku",
    "voice": 4110,
    "jp": "それはそうとして、ハヤテくんは\nもちろん、大会に出るわよね？",
-   "en": ""
+   "en": "That aside, you're entering the\ntournament, of course. Right, Hayate-kun?"
   },
   {
    "id": "0219.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（こ、これは……\nヒナギクさんの夢ですから\nそばにいないとマズイですよね……）",
-   "en": ""
+   "en": "(Th-This is Hinagiku-san's dream,\nso I'd better stay close to her...)"
   },
   {
    "id": "0219.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "も、もちろんですよ！\nなんならヒナギクさん、\n一緒にペアを組みましょうか？",
-   "en": ""
+   "en": "O-Of course I am! In fact, Hinagiku-san,\nwhy don't we team up as a pair?"
   },
   {
    "id": "0219.047",
@@ -362,7 +362,7 @@
    "speaker": "Hinagiku",
    "voice": 4111,
    "jp": "………え？",
-   "en": ""
+   "en": "......Huh?"
   },
   {
    "id": "0219.048",
@@ -370,7 +370,7 @@
    "speaker": "Ayumu",
    "voice": 4096,
    "jp": "そ、そっか……！\nハヤテくんは、ヒナさんと\n一緒に出るんだ……ははは…。",
-   "en": ""
+   "en": "O-Oh, I see...! So you're entering with\nHina-san, Hayate-kun... Hahaha..."
   },
   {
    "id": "0219.049",
@@ -378,7 +378,7 @@
    "speaker": "Ayumu",
    "voice": 4097,
    "jp": "まあ、どうせ私テニスできないし…\n二人の試合、応援に来ちゃおっかな……\nなんて……",
-   "en": ""
+   "en": "Well, I can't play tennis anyway...\nSo maybe I'll just come cheer at your\nmatches, I guess... or something..."
   },
   {
    "id": "0219.050",
@@ -386,7 +386,7 @@
    "speaker": "Ayumu",
    "voice": 4098,
    "jp": "じゃあ、私はこれで…！",
-   "en": ""
+   "en": "Well, I'll be going, then...!"
   },
   {
    "id": "0219.051",
@@ -394,14 +394,14 @@
    "speaker": "Hinagiku",
    "voice": 4112,
    "jp": "ちょ、あ、歩……。",
-   "en": ""
+   "en": "Wai-- Ah, Ayumu..."
   },
   {
    "id": "0219.052",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃ、僕とヒナギクさんで\nエントリーですね。",
-   "en": ""
+   "en": "So that makes it Hinagiku-san\nand me entering together."
   },
   {
    "id": "0219.053",
@@ -409,7 +409,7 @@
    "speaker": "Hinagiku",
    "voice": 4113,
    "jp": "も、もう、仕方ないわね……",
-   "en": ""
+   "en": "G-Geez, I guess it can't be helped..."
   },
   {
    "id": "0219.054",
@@ -417,7 +417,7 @@
    "speaker": "Hinagiku",
    "voice": 4114,
    "jp": "でも、私とペアになるからには、",
-   "en": ""
+   "en": "But if you're going to be my partner,"
   },
   {
    "id": "0219.055",
@@ -425,14 +425,14 @@
    "speaker": "Hinagiku",
    "voice": 4115,
    "jp": "絶対に優勝するから！\n頑張るわよ、ハヤテ君。",
-   "en": ""
+   "en": "we are absolutely winning this!\nLet's give it our all, Hayate-kun."
   },
   {
    "id": "0219.056",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は…はい！",
-   "en": ""
+   "en": "Y-Yes!"
   }
  ]
 }

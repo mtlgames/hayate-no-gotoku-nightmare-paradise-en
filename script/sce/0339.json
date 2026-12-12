@@ -5,25 +5,25 @@
    "id": "0339.n00",
    "form": "place",
    "jp": "万博会場広場\n",
-   "en": ""
+   "en": "Fairgrounds Plaza"
   },
   {
    "id": "0339.n01",
    "form": "place",
    "jp": "演芸パビリオン\n",
-   "en": ""
+   "en": "Entertainment Pavilion"
   },
   {
    "id": "0339.n02",
    "form": "place",
    "jp": "万博会場・ロボット前\n",
-   "en": ""
+   "en": "Fairgrounds: By the Robot"
   },
   {
    "id": "0339.n03",
    "form": "place",
    "jp": "教育パビリオン\n",
-   "en": ""
+   "en": "Education Pavilion"
   },
   {
    "id": "0339.000",
@@ -45,7 +45,7 @@
    "speaker": "Isumi",
    "voice": 5796,
    "jp": "ハヤテさま……\nあ、あの……演芸パビリオンを\n見てみたいのですが……",
-   "en": ""
+   "en": "Hayate-sama... U-Um... I would like\nto see the Entertainment Pavilion..."
   },
   {
    "id": "0339.003",
@@ -81,7 +81,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん！",
-   "en": ""
+   "en": "Hinagiku-san!"
   },
   {
    "id": "0339.008",
@@ -240,14 +240,14 @@
    "speaker": "Ayumu",
    "voice": 5376,
    "jp": "私、これでも新聞記者なんだから。",
-   "en": ""
+   "en": "I may not look it, but I'm\na newspaper reporter!"
   },
   {
    "id": "0339.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さんが新聞記者！？）",
-   "en": ""
+   "en": "(Nishizawa-san is a newspaper reporter?!)"
   },
   {
    "id": "0339.030",
@@ -263,7 +263,7 @@
    "speaker": "Hinagiku",
    "voice": 5399,
    "jp": "べ、別に何でもないわよ。\nそれより、歩、他の人に見つかる前に\n出て行ったほうがいいわよ？",
-   "en": ""
+   "en": "I-It's nothing. More importantly,\nAyumu, you'd better leave before\nanyone else finds you, okay?"
   },
   {
    "id": "0339.032",
@@ -271,7 +271,7 @@
    "speaker": "Ayumu",
    "voice": 5378,
    "jp": "えーっ、そんなぁ……",
-   "en": ""
+   "en": "Whaaat? Aw, come on..."
   },
   {
    "id": "0339.033",
@@ -279,7 +279,7 @@
    "speaker": "Ayumu",
    "voice": 5379,
    "jp": "せっかく、苦労して\n会場に潜り込んだのに……",
-   "en": ""
+   "en": "And after all the trouble I went\nto sneaking into the grounds..."
   },
   {
    "id": "0339.034",
@@ -294,7 +294,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ぼ、僕はただの探偵助手で……",
-   "en": ""
+   "en": "Huh? W-Well, I'm just a\ndetective's assistant..."
   },
   {
    "id": "0339.036",
@@ -302,14 +302,14 @@
    "speaker": "Ayumu",
    "voice": 5381,
    "jp": "……だめ？",
-   "en": ""
+   "en": "...No good?"
   },
   {
    "id": "0339.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えーっと……。\nそんなに見つめられても……",
-   "en": ""
+   "en": "Um... Even if you stare at me like that..."
   },
   {
    "id": "0339.038",
@@ -317,7 +317,7 @@
    "speaker": "Hinagiku",
    "voice": 5400,
    "jp": "だ、だめよ、いくら歩でも\n規則は規則なんだから……。\nもしも、他の人に見つかったら……",
-   "en": ""
+   "en": "N-No, Ayumu, not even for you. Rules are\nrules... If anyone else were to find you..."
   },
   {
    "id": "0339.039",

@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様。　昨日の夜は\nなにをなされていたのですか？",
-   "en": ""
+   "en": "Milady, what were you doing last night?"
   },
   {
    "id": "0259.001",
@@ -14,7 +14,7 @@
    "speaker": "Nagi",
    "voice": 4694,
    "jp": "だからゲームをしていたと\n言っておる！",
-   "en": ""
+   "en": "I told you, I was playing games!"
   },
   {
    "id": "0259.002",
@@ -22,14 +22,14 @@
    "speaker": "Nagi",
    "voice": 4695,
    "jp": "まったく……人を疑うのも\nいい加減にしてほしいものだ。",
-   "en": ""
+   "en": "Honestly... I wish you'd stop\ndoubting people already."
   },
   {
    "id": "0259.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい……すみません……",
-   "en": ""
+   "en": "Yes... I'm sorry..."
   },
   {
    "id": "0259.004",
@@ -37,14 +37,14 @@
    "speaker": "Nagi",
    "voice": 4696,
    "jp": "昨日は、一人で部屋にこもって\nゲームをしていた。\n他に聞きたいことはあるのか？",
-   "en": ""
+   "en": "Last night I shut myself in my room\nalone and played games. Is there\nanything else you want to ask?"
   },
   {
    "id": "0259.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、もうありません……",
-   "en": ""
+   "en": "No, nothing else..."
   },
   {
    "id": "0259.006",
@@ -52,7 +52,7 @@
    "speaker": "Maria",
    "voice": 4689,
    "jp": "おはようございます、ナギ。",
-   "en": ""
+   "en": "Good morning, Nagi."
   },
   {
    "id": "0259.007",
@@ -60,7 +60,7 @@
    "speaker": "Nagi",
    "voice": 4697,
    "jp": "お、マリアか！",
-   "en": ""
+   "en": "Oh, Maria!"
   },
   {
    "id": "0259.008",
@@ -68,7 +68,7 @@
    "speaker": "Hinagiku",
    "voice": 4685,
    "jp": "おはよう、ナギ！",
-   "en": ""
+   "en": "Morning, Nagi!"
   },
   {
    "id": "0259.009",
@@ -76,7 +76,7 @@
    "speaker": "Nagi",
    "voice": 4698,
    "jp": "ヒナギクも一緒か。",
-   "en": ""
+   "en": "Hinagiku's with you too, I see."
   },
   {
    "id": "0259.010",
@@ -84,14 +84,14 @@
    "speaker": "Maria",
    "voice": 4690,
    "jp": "ハヤテ君、おはようござい……\nあれ、どうかなさいました？",
-   "en": ""
+   "en": "Good morning, Hayate-kun... Oh\nmy, is something the matter?"
   },
   {
    "id": "0259.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、なんでもないんです。",
-   "en": ""
+   "en": "No, it's nothing."
   },
   {
    "id": "0259.012",
@@ -99,7 +99,7 @@
    "speaker": "Maria",
    "voice": 4691,
    "jp": "ハヤテ君、寝不足なんですか？\nなんだか、顔色が冴えませんが……",
-   "en": ""
+   "en": "Hayate-kun, are you short on\nsleep? You look a little pale..."
   },
   {
    "id": "0259.013",
@@ -107,14 +107,14 @@
    "speaker": "Hinagiku",
    "voice": 4686,
    "jp": "あら、ハヤテ君も寝不足なの？",
-   "en": ""
+   "en": "Oh, you didn't get enough\nsleep either, Hayate-kun?"
   },
   {
    "id": "0259.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ハヤテ君も……って\nヒナギクさんたちも寝不足なんですか？",
-   "en": ""
+   "en": "\"Hayate-kun either\"...? So you\nand the others didn't get enough\nsleep either, Hinagiku-san?"
   },
   {
    "id": "0259.015",
@@ -122,7 +122,7 @@
    "speaker": "Nagi",
    "voice": 4699,
    "jp": "ヒ、ヒナギク、何を言っておるのだ！",
-   "en": ""
+   "en": "H-Hinagiku, what are you saying?!"
   },
   {
    "id": "0259.016",
@@ -130,7 +130,7 @@
    "speaker": "Maria",
    "voice": 4692,
    "jp": "あら！　ヒナギクさん！\n大会に向けて、テニスの練習を\nしすぎて寝不足なんですよね、ね？",
-   "en": ""
+   "en": "Oh my! Hinagiku-san! You're short on\nsleep because you practiced tennis too\nhard for the tournament, right? Right?"
   },
   {
    "id": "0259.017",
@@ -138,7 +138,7 @@
    "speaker": "Hinagiku",
    "voice": 4687,
    "jp": "そ、そう、そうなのよ！",
-   "en": ""
+   "en": "Y-Yes, that's it, exactly!"
   },
   {
    "id": "0259.018",
@@ -146,14 +146,14 @@
    "speaker": "Nagi",
    "voice": 4700,
    "jp": "そういうわけなのだ、ハヤテ！",
-   "en": ""
+   "en": "So that's how it is, Hayate!"
   },
   {
    "id": "0259.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういうわけだと言われましても\nあの……お嬢様……",
-   "en": ""
+   "en": "Even if you say \"that's\nhow it is\"... Um... Milady..."
   },
   {
    "id": "0259.020",
@@ -161,14 +161,14 @@
    "speaker": "Nagi",
    "voice": 4701,
    "jp": "な、なんだ？",
-   "en": ""
+   "en": "Wh-What?"
   },
   {
    "id": "0259.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "昨日の夜、本当にあったことを\n教えてくれませんか？",
-   "en": ""
+   "en": "Won't you tell me what\nreally happened last night?"
   },
   {
    "id": "0259.022",
@@ -176,7 +176,7 @@
    "speaker": "Nagi",
    "voice": 4702,
    "jp": "ひ、ヒナギクのせいだぞ！\nというわけで、私はもう知らん！",
-   "en": ""
+   "en": "Th-This is all Hinagiku's fault!\nAnd so, I wash my hands of it!"
   },
   {
    "id": "0259.023",
@@ -184,7 +184,7 @@
    "speaker": "Nagi",
    "voice": 4703,
    "jp": "お前たちに\nあとはまかせるぞ！",
-   "en": ""
+   "en": "I leave the rest to you two!"
   },
   {
    "id": "0259.024",
@@ -192,7 +192,7 @@
    "speaker": "Maria",
    "voice": 4693,
    "jp": "あ、ナギ！",
-   "en": ""
+   "en": "Ah, Nagi!"
   },
   {
    "id": "0259.025",
@@ -200,21 +200,21 @@
    "speaker": "Hinagiku",
    "voice": 4688,
    "jp": "ちょっとナギ！\n待ちなさい！",
-   "en": ""
+   "en": "Hey, Nagi! Wait right there!"
   },
   {
    "id": "0259.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……マリアさんもヒナギクさんも、\nいなくなっちゃったけど……）",
-   "en": ""
+   "en": "(...Now Maria-san and\nHinagiku-san are gone too...)"
   },
   {
    "id": "0259.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とりあえず、二人を探して、\n昨日の夜のこと聞いてみるか……）",
-   "en": ""
+   "en": "(For now, I guess I'll find those two\nand ask them about last night...)"
   }
  ]
 }

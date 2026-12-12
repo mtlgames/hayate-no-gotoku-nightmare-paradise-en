@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ココが指定された場所……",
-   "en": ""
+   "en": "So this is the place they named..."
   },
   {
    "id": "0274.001",
@@ -14,7 +14,7 @@
    "speaker": "Hinagiku",
    "voice": 4868,
    "jp": "おそ〜い！",
-   "en": ""
+   "en": "You're la~te!"
   },
   {
    "id": "0274.002",
@@ -22,21 +22,21 @@
    "speaker": "Sakuya",
    "voice": 4875,
    "jp": "遅いで、自分！",
-   "en": ""
+   "en": "You're late, pal!"
   },
   {
    "id": "0274.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "泥棒に遅いと言われるなんて……",
-   "en": ""
+   "en": "Being told I'm late by thieves..."
   },
   {
    "id": "0274.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、二人とも！！\n大丈夫なんですか？",
-   "en": ""
+   "en": "Wait, you two!! Are you all right?"
   },
   {
    "id": "0274.005",
@@ -44,14 +44,14 @@
    "speaker": "Sakuya",
    "voice": 4817,
    "jp": "大丈夫も大丈夫や！\nこの通りピンピンしとるで。",
-   "en": ""
+   "en": "All right? Better than all\nright! See? Fit as a fiddle."
   },
   {
    "id": "0274.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……じゃあ、この予告状は……",
-   "en": ""
+   "en": "Huh... Then this calling card was..."
   },
   {
    "id": "0274.007",
@@ -59,14 +59,14 @@
    "speaker": "Sakuya",
    "voice": 4818,
    "jp": "ふふふ……自分、素直やな……",
-   "en": ""
+   "en": "Hehehe... You're a trusting one, ain't ya..."
   },
   {
    "id": "0274.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "0274.009",
@@ -74,14 +74,14 @@
    "speaker": "Sakuya",
    "voice": 4819,
    "jp": "はじめから、助けなんて\n必要なかったんや……",
-   "en": ""
+   "en": "I never needed rescuing in the first place..."
   },
   {
    "id": "0274.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な……僕をだましたんですね！？",
-   "en": ""
+   "en": "Wha... You tricked me?!"
   },
   {
    "id": "0274.011",
@@ -89,14 +89,14 @@
    "speaker": "Sakuya",
    "voice": 4820,
    "jp": "まぁ、平たくいうとそうやけど……\nただ、自分に伝えたいことがあってな……\n一人で来てもらいたかったんや……",
-   "en": ""
+   "en": "Well, to put it plain, yeah... But\nthere's something I wanted to tell\nya... so I needed ya to come alone..."
   },
   {
    "id": "0274.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕に伝えたいことって……",
-   "en": ""
+   "en": "Something you wanted to tell me...?"
   },
   {
    "id": "0274.013",
@@ -104,7 +104,7 @@
    "speaker": "Sakuya",
    "voice": 4821,
    "jp": "それはな……",
-   "en": ""
+   "en": "It's this..."
   },
   {
    "id": "0274.014",
@@ -112,14 +112,14 @@
    "speaker": "Hinagiku",
    "voice": 4869,
    "jp": "ハヤテ君、そこの竹刀を持って。",
-   "en": ""
+   "en": "Hayate-kun, pick up that\nbamboo sword over there."
   },
   {
    "id": "0274.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、なぜでしょう？",
-   "en": ""
+   "en": "Wh-Why, may I ask?"
   },
   {
    "id": "0274.016",
@@ -127,14 +127,14 @@
    "speaker": "Hinagiku",
    "voice": 4870,
    "jp": "ハヤテ君は\n私たちのライバルなんだから\nライバルらしくなってもらわないと。",
-   "en": ""
+   "en": "You're our rival, Hayate-kun, so\nyou need to start acting like one."
   },
   {
    "id": "0274.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それと竹刀とどういう関係が？",
-   "en": ""
+   "en": "And what does that have to\ndo with a bamboo sword?"
   },
   {
    "id": "0274.018",
@@ -142,14 +142,14 @@
    "speaker": "Hinagiku",
    "voice": 4871,
    "jp": "今日は私が鍛えてあげるから。\nさあ、かかってきなさい、ハヤテ君！",
-   "en": ""
+   "en": "Today I'm going to train you myself.\nCome on, bring it, Hayate-kun!"
   },
   {
    "id": "0274.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、遠慮しておきます……",
-   "en": ""
+   "en": "I-I'll pass, thanks..."
   },
   {
    "id": "0274.020",
@@ -157,14 +157,14 @@
    "speaker": "Hinagiku",
    "voice": 4872,
    "jp": "なに言ってるの？\n早く竹刀を持ちなさい！\nほら！",
-   "en": ""
+   "en": "What are you talking about? Pick\nup the sword already! Come on!"
   },
   {
    "id": "0274.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん\n勘弁してくださいよ〜！",
-   "en": ""
+   "en": "Hinagiku-san, please give me a break~!"
   },
   {
    "id": "0274.022",
@@ -172,14 +172,14 @@
    "speaker": "Hinagiku",
    "voice": 4873,
    "jp": "コラ、逃げないでよ！\nハヤテ君、待ちなさ〜い！",
-   "en": ""
+   "en": "Hey, don't run away!\nHayate-kun, get back he~re!"
   },
   {
    "id": "0274.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "待てといわれても\n待てませ〜ん！",
-   "en": ""
+   "en": "You can tell me to wait, but I ca~n't!"
   },
   {
    "id": "0274.024",
@@ -187,7 +187,7 @@
    "speaker": "Sakuya",
    "voice": 4876,
    "jp": "警察が泥棒に追いかけられとる。\nおかしな関係やな……",
-   "en": ""
+   "en": "The cop's bein' chased by the\nthief. Funny kinda relationship..."
   },
   {
    "id": "0274.025",
@@ -195,7 +195,7 @@
    "speaker": "Hinagiku",
    "voice": 4874,
    "jp": "待ちなさ〜い！",
-   "en": ""
+   "en": "Get back he~re!"
   },
   {
    "id": "0274.026",
@@ -203,7 +203,7 @@
    "speaker": "(narrator/system)",
    "voice": 4877,
    "jp": "ハヤテとヒナギクの追いかけっこは\nこれからも毎晩のように続くのだった。\nおっしま〜い。",
-   "en": ""
+   "en": "And so Hayate and Hinagiku's game of\ntag went on night after night. The En~d."
   }
  ]
 }

@@ -5,13 +5,13 @@
    "id": "0284.n00",
    "form": "place",
    "jp": "校門前\n",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "0284.n01",
    "form": "place",
    "jp": "市街地\n",
-   "en": ""
+   "en": "City Streets"
   },
   {
    "id": "0284.n02",
@@ -183,19 +183,19 @@
    "id": "0284.021",
    "form": "msg",
    "jp": "（防犯情報が掲示されているようですね。）",
-   "en": ""
+   "en": "(Looks like crime prevention\nnotices are posted here.)"
   },
   {
    "id": "0284.022",
    "form": "msg",
    "jp": "（車は進入禁止みたいですね。）",
-   "en": ""
+   "en": "(Looks like cars aren't allowed in.)"
   },
   {
    "id": "0284.023",
    "form": "msg",
    "jp": "（ここが、この夢で\n僕たちが通っている学校みたいですね。）",
-   "en": ""
+   "en": "(This seems to be the school\nwe go to in this dream.)"
   }
  ]
 }

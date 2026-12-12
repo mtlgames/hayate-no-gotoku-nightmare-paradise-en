@@ -5,25 +5,25 @@
    "id": "0183.n00",
    "form": "place",
    "jp": "広間兼リビング\n",
-   "en": ""
+   "en": "Hall and Living Room"
   },
   {
    "id": "0183.n01",
    "form": "place",
    "jp": "北廊下\n",
-   "en": ""
+   "en": "North Corridor"
   },
   {
    "id": "0183.n02",
    "form": "place",
    "jp": "北棟・大部屋\n",
-   "en": ""
+   "en": "North Wing: Large Room"
   },
   {
    "id": "0183.n03",
    "form": "place",
    "jp": "北棟・小部屋\n",
-   "en": ""
+   "en": "North Wing: Small Room"
   },
   {
    "id": "0183.000",
@@ -70,7 +70,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0183.006",
@@ -151,19 +151,19 @@
    "id": "0183.016",
    "form": "msg",
    "jp": "（だ、大理石でできている！\nす、すごいテーブルだな……。）",
-   "en": ""
+   "en": "(I-It's made of marble!\nWh-What an amazing table...)"
   },
   {
    "id": "0183.017",
    "form": "msg",
    "jp": "（この絵は……。）",
-   "en": ""
+   "en": "(This painting is...)"
   },
   {
    "id": "0183.018",
    "form": "msg",
    "jp": "（周辺の農村の風景でしょうか？）",
-   "en": ""
+   "en": "(Is it a landscape of the\nsurrounding farm villages?)"
   }
  ]
 }

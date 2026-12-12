@@ -6,35 +6,35 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "控え室に戻ってきたけど……\nまだヒナギクさんは\n来ていないみたいだ……。",
-   "en": ""
+   "en": "I'm back at the locker room... Looks\nlike Hinagiku-san isn't here yet..."
   },
   {
    "id": "0247.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうだ、ヒナギクさんが来る前に\nテーピングを巻いておこう……",
-   "en": ""
+   "en": "That's right, I'll tape up my wrist\nbefore Hinagiku-san gets here..."
   },
   {
    "id": "0247.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "0247.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（しまった、手が滑って\nテーピングを落としてしまった。）",
-   "en": ""
+   "en": "(Oops, my hand slipped\nand I dropped the tape.)"
   },
   {
    "id": "0247.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "0247.005",
@@ -42,21 +42,21 @@
    "speaker": "Ayumu",
    "voice": 4390,
    "jp": "は、ハヤテくん！？\nど、どうしたのその手？",
-   "en": ""
+   "en": "H-Hayate-kun?! Wh-What\nhappened to your hand?"
   },
   {
    "id": "0247.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん…\nどうしてここに！？",
-   "en": ""
+   "en": "Nishizawa-san... What are you doing here?!"
   },
   {
    "id": "0247.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（まずい、西沢さんにケガを\n見られてしまった……）",
-   "en": ""
+   "en": "(Uh-oh, Nishizawa-san saw my injury...)"
   }
  ]
 }

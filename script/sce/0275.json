@@ -5,54 +5,54 @@
    "id": "0275.n00",
    "form": "place",
    "jp": "市街地\n",
-   "en": ""
+   "en": "City Streets"
   },
   {
    "id": "0275.n01",
    "form": "place",
    "jp": "校門前\n",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "0275.n02",
    "form": "place",
    "jp": "テニスコート\n",
-   "en": ""
+   "en": "Tennis Court"
   },
   {
    "id": "0275.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……眠い。\n結局、夜通しグチを聞くことに\nなってしまった……",
-   "en": ""
+   "en": "Sigh... I'm so sleepy. In the end, I spent the\nwhole night listening to her complain..."
   },
   {
    "id": "0275.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さてと、とりあえず\n始業時間まで聞き込みをしてみるか……",
-   "en": ""
+   "en": "Well then, I guess I'll ask\naround until classes start..."
   },
   {
    "id": "0275.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは、クラウスさん……",
-   "en": ""
+   "en": "That's Klaus-san..."
   },
   {
    "id": "0275.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とりあえず、聞き込みをしてみるか……）",
-   "en": ""
+   "en": "(For now, I'll try asking him...)"
   },
   {
    "id": "0275.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おはようございます、クラウスさん。",
-   "en": ""
+   "en": "Good morning, Klaus-san."
   },
   {
    "id": "0275.005",
@@ -60,14 +60,14 @@
    "speaker": "Klaus?",
    "voice": 4882,
    "jp": "ん、ハヤテではないか\nこんなところで何をしている？",
-   "en": ""
+   "en": "Hm? Is that you, Hayate? What\nare you doing in a place like this?"
   },
   {
    "id": "0275.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いやぁ、ちょっと登校前に\n散歩をしようかと思いまして……",
-   "en": ""
+   "en": "Oh, I just thought I'd take a\nlittle walk before school..."
   },
   {
    "id": "0275.007",
@@ -75,7 +75,7 @@
    "speaker": "Klaus?",
    "voice": 4883,
    "jp": "それはよい心がけだ……と\nいいたいところだが……",
-   "en": ""
+   "en": "A fine attitude... is what\nI would like to say, but..."
   },
   {
    "id": "0275.008",
@@ -83,7 +83,7 @@
    "speaker": "Klaus?",
    "voice": 4884,
    "jp": "散歩をする暇があるのなら、\n遅刻をしないようにしなさい！\nそれに……",
-   "en": ""
+   "en": "If you have time for walks, then make\nsure you are not late! And furthermore..."
   },
   {
    "id": "0275.009",
@@ -91,14 +91,14 @@
    "speaker": "Klaus?",
    "voice": 4885,
    "jp": "一応、私は先生なのだから\nクラウス先生と呼びなさい！",
-   "en": ""
+   "en": "I am, after all, a teacher, so you\nwill address me as Klaus-sensei!"
   },
   {
    "id": "0275.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（えええ！！　く、クラウスさんが\n先生ですか！！　ってことは……\nヤブ蛇だったか……）",
-   "en": ""
+   "en": "(Whaaat?! K-Klaus-san is a\nteacher?! Which means... I should\nhave let sleeping dogs lie...)"
   },
   {
    "id": "0275.011",
@@ -106,14 +106,14 @@
    "speaker": "(narrator/system)",
    "voice": 4928,
    "jp": "出会いとは、突然、訪れるモノだ",
-   "en": ""
+   "en": "Encounters always come out of the blue."
   },
   {
    "id": "0275.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "す、すみません。\n今日は絶対遅刻しませんから。",
-   "en": ""
+   "en": "I-I'm sorry. I definitely won't be late today."
   },
   {
    "id": "0275.013",
@@ -121,14 +121,14 @@
    "speaker": "Klaus?",
    "voice": 4886,
    "jp": "うむ、よろしい。",
-   "en": ""
+   "en": "Mm. Very good."
   },
   {
    "id": "0275.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ところで、クラウス先生\n昨日の夜、事件があったそうなんですが\n何かご存じですか？",
-   "en": ""
+   "en": "By the way, Klaus-sensei, I hear\nthere was an incident last night.\nDo you know anything about it?"
   },
   {
    "id": "0275.015",
@@ -136,14 +136,14 @@
    "speaker": "Klaus?",
    "voice": 4887,
    "jp": "事件……だと",
-   "en": ""
+   "en": "An incident... you say."
   },
   {
    "id": "0275.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（え、クラウスさん……\n表情がマジなんですけど……）",
-   "en": ""
+   "en": "(Uh, Klaus-san... His face\nhas gone dead serious...)"
   },
   {
    "id": "0275.017",
@@ -151,7 +151,7 @@
    "speaker": "Klaus?",
    "voice": 4888,
    "jp": "ハヤテ、一つだけ忠告しておこう……",
-   "en": ""
+   "en": "Hayate, allow me to give\nyou one piece of advice..."
   },
   {
    "id": "0275.018",
@@ -166,7 +166,7 @@
    "speaker": "Klaus?",
    "voice": 4889,
    "jp": "見ざる、言わざる、聞かざる……\n余計なことは詮索しないほうが\n長生きはできるものだ……",
-   "en": ""
+   "en": "See no evil, speak no evil, hear no\nevil... He who does not pry into\nneedless matters lives longer..."
   },
   {
    "id": "0275.020",
@@ -181,7 +181,7 @@
    "speaker": "Klaus?",
    "voice": 4890,
    "jp": "さてと、それはそうとハヤテ\nいつも仲良くしている\n咲夜さんとナギお嬢様にも……",
-   "en": ""
+   "en": "Now then, that aside, Hayate...\nSakuya-san and Lady Nagi, with\nwhom you are always so friendly..."
   },
   {
    "id": "0275.022",
@@ -189,14 +189,14 @@
    "speaker": "Klaus?",
    "voice": 4891,
    "jp": "遅刻はしないようにと\n伝えてもらえるかね？",
-   "en": ""
+   "en": "Would you tell them not to be late either?"
   },
   {
    "id": "0275.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……でも、クラウス先生が\n直接おっしゃられたほうが……",
-   "en": ""
+   "en": "Uh, well... But wouldn't it be better if\nyou told them yourself, Klaus-sensei..."
   },
   {
    "id": "0275.024",
@@ -204,14 +204,14 @@
    "speaker": "Klaus?",
    "voice": 4892,
    "jp": "綾崎、私がナギお嬢様に\n注意できるとでも思っているのかね？",
-   "en": ""
+   "en": "Ayasaki, do you truly believe\nI could scold Lady Nagi?"
   },
   {
    "id": "0275.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（えええ、夢の中で立場が逆転しても\n力関係はかわってないんですかーーー！！）",
-   "en": ""
+   "en": "(Whaaat?! Even with our roles\nswapped in a dream, the pecking\norder hasn't changed at alllll?!)"
   },
   {
    "id": "0275.026",
@@ -219,21 +219,21 @@
    "speaker": "Klaus?",
    "voice": 4893,
    "jp": "というわけで、よろしく頼む。",
-   "en": ""
+   "en": "And so, I am counting on you."
   },
   {
    "id": "0275.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ、得るものはなく\nやることが増えてしまったな……",
-   "en": ""
+   "en": "Sigh, I gained nothing and\njust got more work to do..."
   },
   {
    "id": "0275.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、咲夜さん！\nおはようございます！",
-   "en": ""
+   "en": "Ah, Sakuya-san! Good morning!"
   },
   {
    "id": "0275.029",
@@ -241,7 +241,7 @@
    "speaker": "Sakuya",
    "voice": 4912,
    "jp": "よっ！　おはようさん！\nなんやなんや、さえない顔しとんな、自分！",
-   "en": ""
+   "en": "Yo! Mornin'! What's up with ya?\nYou're looking pretty gloomy!"
   },
   {
    "id": "0275.030",
@@ -249,21 +249,21 @@
    "speaker": "Sakuya",
    "voice": 4913,
    "jp": "ちゃんと、宿題やってきたか？",
-   "en": ""
+   "en": "Ya did your homework, right?"
   },
   {
    "id": "0275.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（宿題？　宿題ってことは学生だよな。\nそうか昼間は学生で夜は刑事なんだな。\nそういう設定か。）",
-   "en": ""
+   "en": "(Homework? Homework means I'm a\nstudent. I see, student by day and\ndetective by night. So that's the setup.)"
   },
   {
    "id": "0275.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん、僕たち同じ学校ですよね？",
-   "en": ""
+   "en": "Sakuya-san, we go to\nthe same school, right?"
   },
   {
    "id": "0275.033",
@@ -271,21 +271,21 @@
    "speaker": "Sakuya",
    "voice": 4914,
    "jp": "いまさらなにゆうとんのや！\nクラスメイトやろ！",
-   "en": ""
+   "en": "What're ya saying now, of\nall times? We're classmates!"
   },
   {
    "id": "0275.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうでしたね。\nそうでした、ははは……。",
-   "en": ""
+   "en": "R-Right. Of course we are, hahaha..."
   },
   {
    "id": "0275.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ところで咲夜さんはここで何を？",
-   "en": ""
+   "en": "By the way, what are you\ndoing here, Sakuya-san?"
   },
   {
    "id": "0275.036",
@@ -293,26 +293,26 @@
    "speaker": "Sakuya",
    "voice": 4915,
    "jp": "ん、まぁ、ヤボ用ってやっちゃな。\nほな、ウチは学校へ行くで",
-   "en": ""
+   "en": "Hm? Well, just some boring errand,\nya know. Okay, I'm off to school."
   },
   {
    "id": "0275.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ずいぶん慌ててたな……\nとりあえず、他もあたってみるか。",
-   "en": ""
+   "en": "She sure was in a hurry...\nWell, I'll try asking elsewhere."
   },
   {
    "id": "0275.038",
    "form": "msg",
    "jp": "ビルの名前が彫られている\n彫ってある字は……\nんー、わからないな……。",
-   "en": ""
+   "en": "The building's name is carved\nhere. The carved letters say...\nHmm, I can't make it out..."
   },
   {
    "id": "0275.039",
    "form": "msg",
    "jp": "この辺りは高級な建物が多くて\n警備も厳重そうだ……。",
-   "en": ""
+   "en": "There are a lot of upscale buildings\naround here, and security looks tight..."
   }
  ]
 }

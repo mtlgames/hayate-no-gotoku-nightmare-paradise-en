@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 4490,
    "jp": "や、やだなぁ……\nそんな深刻な顔しないでくださいよ。",
-   "en": ""
+   "en": "C-Come on... Please don't\nmake such a serious face."
   },
   {
    "id": "0252.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 4491,
    "jp": "もう、ほとんど治ってますから\n見た目よりは、痛くないんです。",
-   "en": ""
+   "en": "It's almost healed already,\nso it hurts less than it looks."
   },
   {
    "id": "0252.002",
@@ -23,7 +23,7 @@
    "speaker": "Ayumu",
    "voice": 4471,
    "jp": "ほ、ホントに？",
-   "en": ""
+   "en": "R-Really?"
   },
   {
    "id": "0252.003",
@@ -37,25 +37,25 @@
    "id": "0252.004",
    "form": "msg",
    "jp": "（でも、どうしたらいいんだ……）",
-   "en": ""
+   "en": "(But what should I do...?)"
   },
   {
    "id": "0252.005",
    "form": "msg",
    "jp": "（たとえ、ほとんど治っているとはいえ\nヒナギクさんに知られたら\n試合を棄権するって言うかもしれないし……。）",
-   "en": ""
+   "en": "(Even if it's almost healed, if\nHinagiku-san finds out, she\nmight say we should forfeit...)"
   },
   {
    "id": "0252.006",
    "form": "msg",
    "jp": "（そうしたら、ヒナギクさんの\n夢を叶えてあげられないかもしれない。）",
-   "en": ""
+   "en": "(And then I might not be able to make\nHinagiku-san's dream come true.)"
   },
   {
    "id": "0252.007",
    "form": "msg",
    "jp": "（どうしよう……）",
-   "en": ""
+   "en": "(What do I do...?)"
   },
   {
    "id": "0252.008",
@@ -63,7 +63,7 @@
    "speaker": "Hayate",
    "voice": 4492,
    "jp": "お願いです、西沢さん\nこのことは誰にも言わないで下さい。",
-   "en": ""
+   "en": "Please, Nishizawa-san,\ndon't tell anyone about this."
   },
   {
    "id": "0252.009",
@@ -71,7 +71,7 @@
    "speaker": "Hayate",
    "voice": 4493,
    "jp": "とくに、ヒナギクさんには……",
-   "en": ""
+   "en": "Especially not Hinagiku-san..."
   },
   {
    "id": "0252.010",
@@ -79,7 +79,7 @@
    "speaker": "Ayumu",
    "voice": 4472,
    "jp": "で、でも……。",
-   "en": ""
+   "en": "B-But..."
   },
   {
    "id": "0252.011",
@@ -87,7 +87,7 @@
    "speaker": "Hayate",
    "voice": 4494,
    "jp": "僕なら大丈夫です！\nでも、ヒナギクさんが\nケガのことを知ったら……",
-   "en": ""
+   "en": "I'll be fine! But if Hinagiku-san\nfinds out about my injury..."
   },
   {
    "id": "0252.012",
@@ -95,7 +95,7 @@
    "speaker": "Hayate",
    "voice": 4495,
    "jp": "僕のことを気にして\n試合を棄権してしまいます。",
-   "en": ""
+   "en": "she'll worry about me\nand forfeit the match."
   },
   {
    "id": "0252.013",
@@ -103,7 +103,7 @@
    "speaker": "Ayumu",
    "voice": 4473,
    "jp": "それは……",
-   "en": ""
+   "en": "That's..."
   },
   {
    "id": "0252.014",
@@ -111,7 +111,7 @@
    "speaker": "Hayate",
    "voice": 4496,
    "jp": "ヒナギクさんは\n練習でも、ものすごく一生懸命でした。",
-   "en": ""
+   "en": "Hinagiku-san put her whole\nheart into every practice."
   },
   {
    "id": "0252.015",
@@ -119,7 +119,7 @@
    "speaker": "Hayate",
    "voice": 4497,
    "jp": "それだけ、この大会に\nかけているんです……",
-   "en": ""
+   "en": "That's how much this\ntournament means to her..."
   },
   {
    "id": "0252.016",
@@ -127,7 +127,7 @@
    "speaker": "Ayumu",
    "voice": 4474,
    "jp": "ハヤテ君……",
-   "en": ""
+   "en": "Hayate-kun..."
   },
   {
    "id": "0252.017",
@@ -135,7 +135,7 @@
    "speaker": "Hayate",
    "voice": 4498,
    "jp": "だから、このことは誰にも……",
-   "en": ""
+   "en": "So please, don't tell anyone..."
   },
   {
    "id": "0252.018",
@@ -143,7 +143,7 @@
    "speaker": "Ayumu",
    "voice": 4475,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0252.019",
@@ -151,7 +151,7 @@
    "speaker": "Ayumu",
    "voice": 4476,
    "jp": "わかった……\nハヤテ君がそうまでいうなら\n私からはヒナさんに言わないけど……。",
-   "en": ""
+   "en": "Okay... If you feel that strongly,\nHayate-kun, I won't tell Hina-san, but..."
   },
   {
    "id": "0252.020",
@@ -159,7 +159,7 @@
    "speaker": "Hayate",
    "voice": 4499,
    "jp": "西沢さん……\nありがとうございます。",
-   "en": ""
+   "en": "Nishizawa-san... Thank you."
   },
   {
    "id": "0252.021",
@@ -167,7 +167,7 @@
    "speaker": "Ayumu",
    "voice": 4477,
    "jp": "でも、無理はしない方が良いと思う。\nもう一度、考えてみてほしいかな。",
-   "en": ""
+   "en": "But I don't think you should\npush yourself. I'd kinda like you\nto think it over again, maybe?"
   },
   {
    "id": "0252.022",
@@ -183,7 +183,7 @@
    "speaker": "Ayumu",
    "voice": 4478,
    "jp": "あ、そうそうハヤテ君！\n実は、ここに来たのは\nこれを渡そうと思ってたんだ。",
-   "en": ""
+   "en": "Oh, right, Hayate-kun! Actually, the\nreason I came here was to give you this."
   },
   {
    "id": "0252.024",
@@ -191,7 +191,7 @@
    "speaker": "Hayate",
    "voice": 4501,
    "jp": "お守り……ですか？",
-   "en": ""
+   "en": "A good-luck charm...?"
   },
   {
    "id": "0252.025",
@@ -199,7 +199,7 @@
    "speaker": "Ayumu",
    "voice": 4479,
    "jp": "うん。今日のテニス大会、\n優勝できますようにっていうお守り。",
-   "en": ""
+   "en": "Yep. A charm so you'll win\ntoday's tennis tournament."
   },
   {
    "id": "0252.026",
@@ -207,7 +207,7 @@
    "speaker": "Ayumu",
    "voice": 4480,
    "jp": "なんかこのタイミングで渡すのも\n微妙な気がするけど……ひょっとしたら\nケガにも効くかもしれないし！",
-   "en": ""
+   "en": "Giving it to you right now feels kinda\nawkward, I guess... but who knows,\nmaybe it'll work on injuries too!"
   },
   {
    "id": "0252.027",
@@ -215,7 +215,7 @@
    "speaker": "Hayate",
    "voice": 4502,
    "jp": "あ、ありがとうございます！",
-   "en": ""
+   "en": "Th-Thank you very much!"
   },
   {
    "id": "0252.028",
@@ -223,7 +223,7 @@
    "speaker": "Ayumu",
    "voice": 4481,
    "jp": "それじゃ\n私は観客席にいこうかな。\nがんばってね、ハヤテ君。",
-   "en": ""
+   "en": "Well, I guess I'll head to the\nstands. Good luck, Hayate-kun."
   },
   {
    "id": "0252.029",
@@ -231,7 +231,7 @@
    "speaker": "Hayate",
    "voice": 4503,
    "jp": "はい。\n頑張ります！",
-   "en": ""
+   "en": "Yes. I'll do my best!"
   },
   {
    "id": "0252.030",
@@ -239,7 +239,7 @@
    "speaker": "Hayate",
    "voice": 4504,
    "jp": "お願いです、西沢さん\nこのことは誰にも言わないで下さい！",
-   "en": ""
+   "en": "Please, Nishizawa-san,\ndon't tell anyone about this!"
   },
   {
    "id": "0252.031",
@@ -247,7 +247,7 @@
    "speaker": "Hayate",
    "voice": 4505,
    "jp": "とくに、マリアさんには……",
-   "en": ""
+   "en": "Especially not Maria-san..."
   },
   {
    "id": "0252.032",
@@ -255,7 +255,7 @@
    "speaker": "Ayumu",
    "voice": 4482,
    "jp": "で、でも、その腫れ方\n普通じゃないよ！",
-   "en": ""
+   "en": "B-But that swelling isn't normal!"
   },
   {
    "id": "0252.033",
@@ -263,7 +263,7 @@
    "speaker": "Hayate",
    "voice": 4506,
    "jp": "僕なら大丈夫です！\nでも、マリアさんが\nケガのことを知ったら……",
-   "en": ""
+   "en": "I'll be fine! But if Maria-san\nfinds out about my injury..."
   },
   {
    "id": "0252.034",
@@ -271,7 +271,7 @@
    "speaker": "Hayate",
    "voice": 4507,
    "jp": "僕のことを気にして\n全力で試合をしてもらえません！",
-   "en": ""
+   "en": "she'll worry about me and\nwon't play the match all-out!"
   },
   {
    "id": "0252.035",
@@ -279,7 +279,7 @@
    "speaker": "Ayumu",
    "voice": 4483,
    "jp": "でも、それは仕方ないよ……",
-   "en": ""
+   "en": "But that can't be helped..."
   },
   {
    "id": "0252.036",
@@ -287,7 +287,7 @@
    "speaker": "Hayate",
    "voice": 4508,
    "jp": "……ヒナギクさんは\nこの大会に、全力で\n打ち込んでいるんです……",
-   "en": ""
+   "en": "...Hinagiku-san is putting everything\nshe has into this tournament..."
   },
   {
    "id": "0252.037",
@@ -295,7 +295,7 @@
    "speaker": "Hayate",
    "voice": 4509,
    "jp": "だから、僕のケガで試合に\n水を差すような事にでもなったら…",
-   "en": ""
+   "en": "So if my injury ended up\nspoiling the match..."
   },
   {
    "id": "0252.038",
@@ -303,7 +303,7 @@
    "speaker": "Ayumu",
    "voice": 4474,
    "jp": "ハヤテ君……",
-   "en": ""
+   "en": "Hayate-kun..."
   },
   {
    "id": "0252.039",
@@ -311,7 +311,7 @@
    "speaker": "Hayate",
    "voice": 4498,
    "jp": "だから、このことは誰にも……",
-   "en": ""
+   "en": "So please, don't tell anyone..."
   },
   {
    "id": "0252.040",
@@ -319,7 +319,7 @@
    "speaker": "Ayumu",
    "voice": 4484,
    "jp": "でも、ホントにいいの？　ハヤテ君",
-   "en": ""
+   "en": "But are you really sure\nabout this, Hayate-kun?"
   },
   {
    "id": "0252.041",
@@ -335,7 +335,7 @@
    "speaker": "Ayumu",
    "voice": 4475,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0252.043",
@@ -343,7 +343,7 @@
    "speaker": "Ayumu",
    "voice": 4485,
    "jp": "わかった……\nハヤテ君がそうまでいうなら\n黙ってるよ。",
-   "en": ""
+   "en": "Okay... If you feel that strongly,\nHayate-kun, I'll keep quiet."
   },
   {
    "id": "0252.044",
@@ -351,7 +351,7 @@
    "speaker": "Hayate",
    "voice": 4499,
    "jp": "西沢さん……\nありがとうございます。",
-   "en": ""
+   "en": "Nishizawa-san... Thank you."
   },
   {
    "id": "0252.045",
@@ -359,7 +359,7 @@
    "speaker": "Ayumu",
    "voice": 4477,
    "jp": "でも、無理はしない方が良いと思う。\nもう一度、考えてみてほしいかな。",
-   "en": ""
+   "en": "But I don't think you should\npush yourself. I'd kinda like you\nto think it over again, maybe?"
   },
   {
    "id": "0252.046",
@@ -375,7 +375,7 @@
    "speaker": "Ayumu",
    "voice": 4478,
    "jp": "あ、そうそうハヤテ君！\n実は、ここに来たのは\nこれを渡そうと思ってたんだ。",
-   "en": ""
+   "en": "Oh, right, Hayate-kun! Actually, the\nreason I came here was to give you this."
   },
   {
    "id": "0252.048",
@@ -383,7 +383,7 @@
    "speaker": "Hayate",
    "voice": 4501,
    "jp": "お守り……ですか？",
-   "en": ""
+   "en": "A good-luck charm...?"
   },
   {
    "id": "0252.049",
@@ -391,7 +391,7 @@
    "speaker": "Ayumu",
    "voice": 4479,
    "jp": "うん。今日のテニス大会、\n優勝できますようにっていうお守り。",
-   "en": ""
+   "en": "Yep. A charm so you'll win\ntoday's tennis tournament."
   },
   {
    "id": "0252.050",
@@ -399,7 +399,7 @@
    "speaker": "Ayumu",
    "voice": 4480,
    "jp": "なんかこのタイミングで渡すのも\n微妙な気がするけど……ひょっとしたら\nケガにも効くかもしれないし！",
-   "en": ""
+   "en": "Giving it to you right now feels kinda\nawkward, I guess... but who knows,\nmaybe it'll work on injuries too!"
   },
   {
    "id": "0252.051",
@@ -407,7 +407,7 @@
    "speaker": "Hayate",
    "voice": 4502,
    "jp": "あ、ありがとうございます！",
-   "en": ""
+   "en": "Th-Thank you very much!"
   },
   {
    "id": "0252.052",
@@ -415,7 +415,7 @@
    "speaker": "Ayumu",
    "voice": 4481,
    "jp": "それじゃ\n私は観客席にいこうかな。\nがんばってね、ハヤテ君。",
-   "en": ""
+   "en": "Well, I guess I'll head to the\nstands. Good luck, Hayate-kun."
   },
   {
    "id": "0252.053",
@@ -423,7 +423,7 @@
    "speaker": "Hayate",
    "voice": 4503,
    "jp": "はい。\n頑張ります！",
-   "en": ""
+   "en": "Yes. I'll do my best!"
   },
   {
    "id": "0252.054",
@@ -431,7 +431,7 @@
    "speaker": "Ayumu",
    "voice": 4486,
    "jp": "えーっと、何がいいたいのかな？",
-   "en": ""
+   "en": "Um, what are you trying to say, I wonder?"
   },
   {
    "id": "0252.055",
@@ -439,7 +439,7 @@
    "speaker": "Hayate",
    "voice": 4510,
    "jp": "い、いえ……\nなんでも……",
-   "en": ""
+   "en": "N-No... Nothing..."
   },
   {
    "id": "0252.056",
@@ -447,7 +447,7 @@
    "speaker": "Ayumu",
    "voice": 4487,
    "jp": "それは、何？",
-   "en": ""
+   "en": "What's that?"
   },
   {
    "id": "0252.057",
@@ -455,7 +455,7 @@
    "speaker": "Hayate",
    "voice": 4511,
    "jp": "え、えーと……\nきゅ、救急箱です……。",
-   "en": ""
+   "en": "U-Um... I-It's a first-aid kit..."
   },
   {
    "id": "0252.058",
@@ -463,7 +463,7 @@
    "speaker": "Ayumu",
    "voice": 4488,
    "jp": "やっぱり、ケガだよね……。",
-   "en": ""
+   "en": "So you are hurt, aren't you..."
   },
   {
    "id": "0252.059",
@@ -479,7 +479,7 @@
    "speaker": "Ayumu",
    "voice": 4489,
    "jp": "それが、どうかしたのかな？",
-   "en": ""
+   "en": "What about it, I wonder?"
   },
   {
    "id": "0252.061",
@@ -487,7 +487,7 @@
    "speaker": "Hayate",
    "voice": 4513,
    "jp": "い、いやぁ……あはは……",
-   "en": ""
+   "en": "Oh, w-well... ahaha..."
   }
  ]
 }

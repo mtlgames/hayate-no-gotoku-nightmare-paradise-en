@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さて、これからどうしましょう……",
-   "en": ""
+   "en": "So, what should we do now..."
   },
   {
    "id": "0320.001",
@@ -14,14 +14,14 @@
    "speaker": "Sakuya",
    "voice": 5417,
    "jp": "んー、そうやなぁ……この辺で\nウチのオススメは……",
-   "en": ""
+   "en": "Hmm, lemme see... Around\nhere, my pick would be..."
   },
   {
    "id": "0320.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いや……\n別にオススメじゃなくても……",
-   "en": ""
+   "en": "N-No... It doesn't have to be your pick..."
   },
   {
    "id": "0320.003",
@@ -29,7 +29,7 @@
    "speaker": "Sakuya",
    "voice": 5418,
    "jp": "自分、ホンマにそれで\n良く伊澄さんの助手ができとるな。",
-   "en": ""
+   "en": "Seriously, how do ya manage being\nIsumi-san's assistant like that?"
   },
   {
    "id": "0320.004",
@@ -44,14 +44,14 @@
    "speaker": "Sakuya",
    "voice": 5419,
    "jp": "さすがの伊澄さんも\n好奇心を刺激されると弱いんやで。",
-   "en": ""
+   "en": "Even Isumi-san can't resist when\nher curiosity's tickled, ya know."
   },
   {
    "id": "0320.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "確かに、パビリオンを\n捜査するときには楽しそうにしてますね。",
-   "en": ""
+   "en": "True, she does look like she's having\nfun when we investigate the pavilions."
   },
   {
    "id": "0320.007",
@@ -59,14 +59,14 @@
    "speaker": "Sakuya",
    "voice": 5420,
    "jp": "せやから、伊澄さんの\n好奇心を刺激すれば\nおのずと捜査が進んでいくんやで。",
-   "en": ""
+   "en": "So if ya tickle Isumi-san's\ncuriosity, the investigation\njust moves along all by itself."
   },
   {
    "id": "0320.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なるほど……。",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "0320.009",
@@ -74,14 +74,14 @@
    "speaker": "Sakuya",
    "voice": 5421,
    "jp": "ウチは、そこまで考えて\nオススメを選んでいるんやで！",
-   "en": ""
+   "en": "I'm thinkin' that far ahead\nwhen I make my picks, ya know!"
   },
   {
    "id": "0320.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（咲夜さんは、伊澄さんの事を\n考えているんだな……）",
-   "en": ""
+   "en": "(Sakuya-san really does\nthink about Isumi-san...)"
   },
   {
    "id": "0320.011",
@@ -89,14 +89,14 @@
    "speaker": "Isumi",
    "voice": 5414,
    "jp": "……じーっ……",
-   "en": ""
+   "en": "...*stare*..."
   },
   {
    "id": "0320.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、伊澄さん？\nそんなに見つめてどうしました？",
-   "en": ""
+   "en": "I-Isumi-san? What's the\nmatter, staring like that?"
   },
   {
    "id": "0320.013",
@@ -104,7 +104,7 @@
    "speaker": "Sakuya",
    "voice": 5422,
    "jp": "伊澄さん？",
-   "en": ""
+   "en": "Isumi-san?"
   },
   {
    "id": "0320.014",
@@ -112,7 +112,7 @@
    "speaker": "Isumi",
    "voice": 5415,
    "jp": "次は、あのパビリオンに\n行ってみたいです。",
-   "en": ""
+   "en": "Next, I would like to visit that pavilion."
   },
   {
    "id": "0320.015",
@@ -120,14 +120,14 @@
    "speaker": "Sakuya",
    "voice": 5423,
    "jp": "よっしゃ、伊澄さんもやる気やな！\nほな、ウチも付き合うさかい\n楽しく行ってみよか！",
-   "en": ""
+   "en": "All right, Isumi-san's fired up! I'll tag\nalong too, so let's go have us some fun!"
   },
   {
    "id": "0320.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい。",
-   "en": ""
+   "en": "Y-Yes."
   },
   {
    "id": "0320.017",
@@ -135,21 +135,21 @@
    "speaker": "Isumi",
    "voice": 5416,
    "jp": "さあ、行きましょう。",
-   "en": ""
+   "en": "Come, let us go."
   },
   {
    "id": "0320.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（本当に捜査が進展してくれれば\nいいんですけど……）",
-   "en": ""
+   "en": "(I just hope the investigation\nactually gets somewhere...)"
   },
   {
    "id": "0320.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……はぁ……。",
-   "en": ""
+   "en": "...Sigh..."
   }
  ]
 }

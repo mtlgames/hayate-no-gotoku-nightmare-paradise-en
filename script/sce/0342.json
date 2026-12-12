@@ -5,32 +5,32 @@
    "id": "0342.n00",
    "form": "place",
    "jp": "万博会場広場\n",
-   "en": ""
+   "en": "Fairgrounds Plaza"
   },
   {
    "id": "0342.n01",
    "form": "place",
    "jp": "教育パビリオン\n",
-   "en": ""
+   "en": "Education Pavilion"
   },
   {
    "id": "0342.n02",
    "form": "place",
    "jp": "万博会場・ロボット前\n",
-   "en": ""
+   "en": "Fairgrounds: By the Robot"
   },
   {
    "id": "0342.n03",
    "form": "place",
    "jp": "演芸パビリオン\n",
-   "en": ""
+   "en": "Entertainment Pavilion"
   },
   {
    "id": "0342.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここが、演芸パビリオンですか……",
-   "en": ""
+   "en": "So this is the Entertainment Pavilion..."
   },
   {
    "id": "0342.001",
@@ -38,28 +38,28 @@
    "speaker": "Isumi",
    "voice": 5798,
    "jp": "なんだか、とても楽しそうですね……",
-   "en": ""
+   "en": "It looks like a great deal of fun..."
   },
   {
    "id": "0342.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、伊澄さん！？\n……行ってしまった。",
-   "en": ""
+   "en": "Ah, Isumi-san?! ...She's gone."
   },
   {
    "id": "0342.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "仕方がない、僕が調べてみるか……",
-   "en": ""
+   "en": "Oh well, I guess I'll investigate it myself..."
   },
   {
    "id": "0342.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん。",
-   "en": ""
+   "en": "Sakuya-san."
   },
   {
    "id": "0342.005",
@@ -165,7 +165,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それも、そうですね。",
-   "en": ""
+   "en": "That's true, too."
   },
   {
    "id": "0342.019",
@@ -202,7 +202,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ほ、本当ですか！？",
-   "en": ""
+   "en": "R-Really?!"
   },
   {
    "id": "0342.024",

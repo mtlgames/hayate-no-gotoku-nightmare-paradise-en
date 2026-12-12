@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "黒マントの男……真犯人は\nいったいどこへ？",
-   "en": ""
+   "en": "The man in the black cape...\nWhere did the real culprit go?"
   },
   {
    "id": "0174.001",
@@ -14,14 +14,14 @@
    "speaker": "Maria",
    "voice": 3343,
    "jp": "残念ながら、闇夜の中へ\n姿を消しました。",
-   "en": ""
+   "en": "Unfortunately, he vanished\ninto the dark of night."
   },
   {
    "id": "0174.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃ、事件の真相は\n分からずじまいですか……。",
-   "en": ""
+   "en": "Then we'll never find out\nthe truth behind this case..."
   },
   {
    "id": "0174.003",
@@ -29,14 +29,14 @@
    "speaker": "Maria",
    "voice": 3344,
    "jp": "でも、ナギも無事に\n見つかったことですし。",
-   "en": ""
+   "en": "But at least Nagi has been found safe."
   },
   {
    "id": "0174.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ！　いったい今まで\nお嬢様はどこにいたんですか？",
-   "en": ""
+   "en": "Ah! Milady, where on earth\nwere you this whole time?"
   },
   {
    "id": "0174.005",
@@ -44,7 +44,7 @@
    "speaker": "Nagi",
    "voice": 3350,
    "jp": "そ、それはだな……。",
-   "en": ""
+   "en": "W-Well, you see..."
   },
   {
    "id": "0174.006",
@@ -52,14 +52,14 @@
    "speaker": "Maria",
    "voice": 3345,
    "jp": "どうやら、ずっと大広間に\nいたみたいなんです。",
-   "en": ""
+   "en": "It seems she was in the\ngreat hall the entire time."
   },
   {
    "id": "0174.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ？　でも、大広間は\n何度も探しましたけど、\nお嬢様の姿はありませんでしたよ。",
-   "en": ""
+   "en": "Huh? But we searched the great hall\nover and over, and Milady wasn't there."
   },
   {
    "id": "0174.008",
@@ -67,7 +67,7 @@
    "speaker": "Nagi",
    "voice": 3351,
    "jp": "こ、細かいことは気にするな！",
-   "en": ""
+   "en": "D-Don't worry about the details!"
   },
   {
    "id": "0174.009",
@@ -75,7 +75,7 @@
    "speaker": "(narrator/system)",
    "voice": 3360,
    "jp": "実は、大広間のソファの後ろに\n落ちたマリアへのプレゼントを\n取ろうとした時に……",
-   "en": ""
+   "en": "The truth is, when she tried to grab\nMaria's present, which had fallen\nbehind the sofa in the great hall..."
   },
   {
    "id": "0174.010",
@@ -83,7 +83,7 @@
    "speaker": "(narrator/system)",
    "voice": 3361,
    "jp": "勢いあまって壁に激突！\nマリア達に発見されるまで\n気を失っていたナギであった。",
-   "en": ""
+   "en": "...she overdid it and slammed into\nthe wall! Nagi was out cold until\nMaria and the others found her."
   },
   {
    "id": "0174.011",
@@ -91,7 +91,7 @@
    "speaker": "(narrator/system)",
    "voice": 3362,
    "jp": "ふぅ〜やれやれなヤツらだぜ〜。",
-   "en": ""
+   "en": "Phew~ What a bunch, I tell ya~"
   },
   {
    "id": "0174.012",
@@ -99,7 +99,7 @@
    "speaker": "Ayumu",
    "voice": 3394,
    "jp": "ねぇねぇ、それより早く\nマリアさんのサプライズパーティー\nをしよ……あっ……あぁっ！",
-   "en": ""
+   "en": "Hey, hey, more importantly, let's\nhurry up and have Maria-san's\nsurprise party... Ah... Aaah!"
   },
   {
    "id": "0174.013",
@@ -107,7 +107,7 @@
    "speaker": "Nagi",
    "voice": 3409,
    "jp": "ハムスター！\n何ということをしてくれたのだっ！\nお前のせいで台無しではないかっ！",
-   "en": ""
+   "en": "Hamster! What have you done?!\nYou've ruined everything!"
   },
   {
    "id": "0174.014",
@@ -115,14 +115,14 @@
    "speaker": "Ayumu",
    "voice": 3395,
    "jp": "ご、ごめんなさ〜いっ！\n嬉しくなって、ついっ。",
-   "en": ""
+   "en": "I-I'm sorryyy! I got so\nhappy, it just slipped out."
   },
   {
    "id": "0174.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さんは悪くないですよ。",
-   "en": ""
+   "en": "It's not your fault, Nishizawa-san."
   },
   {
    "id": "0174.016",
@@ -130,14 +130,14 @@
    "speaker": "Ayumu",
    "voice": 3441,
    "jp": "ハヤテ君……\n私のことをかばってくれるのかな？",
-   "en": ""
+   "en": "Hayate-kun... You're\nsticking up for me, maybe?"
   },
   {
    "id": "0174.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ。サプライズだということは\nとっくにヒナギクさんが\nネタバレしてますから。",
-   "en": ""
+   "en": "No. Hinagiku-san already spoiled\nthe surprise a long time ago."
   },
   {
    "id": "0174.018",
@@ -145,7 +145,7 @@
    "speaker": "Ayumu",
    "voice": 3397,
    "jp": "ヒナさんがそんなミスを！？\nなぜだかニヤニヤが\n止まらないよー。",
-   "en": ""
+   "en": "Hina-san made a mistake like that?! For\nsome reason I can't stop grinning, I guess!"
   },
   {
    "id": "0174.019",
@@ -153,7 +153,7 @@
    "speaker": "Hinagiku",
    "voice": 3398,
    "jp": "あ、あれは仕方なかったのよ！\n不可抗力というものなの！",
-   "en": ""
+   "en": "Th-That couldn't be helped!\nIt was beyond my control!"
   },
   {
    "id": "0174.020",
@@ -161,7 +161,7 @@
    "speaker": "Nagi",
    "voice": 3410,
    "jp": "ハムスターとヒナギクのせいで、\nせっかくの計画がおじゃんだが、\n仕方ない。",
-   "en": ""
+   "en": "Thanks to the Hamster and\nHinagiku, my brilliant plan is\nruined, but it can't be helped."
   },
   {
    "id": "0174.021",
@@ -169,7 +169,7 @@
    "speaker": "Nagi",
    "voice": 3411,
    "jp": "気を取り直して……\nマリアに捧げる\nサプライズパーティーを開催する！",
-   "en": ""
+   "en": "Let's start over... I hereby open the\nsurprise party in Maria's honor!"
   },
   {
    "id": "0174.022",
@@ -177,7 +177,7 @@
    "speaker": "Nagi",
    "voice": 3355,
    "jp": "マリア、いつもありがとう。\nこれは私からの感謝の気持ちだ。\nありがたく受け取るがいい！",
-   "en": ""
+   "en": "Maria, thank you for everything. This\nis my gratitude. Accept it with thanks!"
   },
   {
    "id": "0174.023",
@@ -185,7 +185,7 @@
    "speaker": "Maria",
    "voice": 3348,
    "jp": "ナギ……嬉しい。\n本当にありがとう！",
-   "en": ""
+   "en": "Nagi... I'm so happy. Thank you so much!"
   },
   {
    "id": "0174.024",
@@ -193,7 +193,7 @@
    "speaker": "Isumi",
    "voice": 3447,
    "jp": "ふふっ。色々ありましたが、\nこれで一件落着ですね。",
-   "en": ""
+   "en": "Hehe. A lot happened, but\nnow the case is closed."
   },
   {
    "id": "0174.025",
@@ -201,14 +201,14 @@
    "speaker": "Ayumu",
    "voice": 3442,
    "jp": "私もいつかハヤテ君のために\nとびっきりのサプライズを\n用意しちゃおう……かな？",
-   "en": ""
+   "en": "Maybe someday I'll prepare a\nsuper-special surprise just for\nyou, Hayate-kun... I guess?"
   },
   {
    "id": "0174.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……っ！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "0174.027",
@@ -216,28 +216,28 @@
    "speaker": "Ayumu",
    "voice": 3443,
    "jp": "えぇ！？　このタイミングで\nどうして眉間に深いシワを\n寄せてるのかな？",
-   "en": ""
+   "en": "Huh?! Why are you furrowing your brow\nso hard at a moment like this, huh?"
   },
   {
    "id": "0174.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "違うんですっ……頭が痛いっ。\nフラフラする……だんだん視界が\nぼやけて……えっ？　えぇっ！？",
-   "en": ""
+   "en": "It's not that... My head hurts.\nI'm all woozy... My vision's\ngetting blurry... Huh? Whaaat?!"
   },
   {
    "id": "0174.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、ここは……どこだ？",
-   "en": ""
+   "en": "Wh-Where... am I?"
   },
   {
    "id": "0174.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ていうか、なんで\n僕は自転車を漕いでるんだ！？",
-   "en": ""
+   "en": "Wait, why am I pedaling a bicycle?!"
   },
   {
    "id": "0174.031",
@@ -245,14 +245,14 @@
    "speaker": "Ayumu",
    "voice": 3444,
    "jp": "ハヤテくーん！",
-   "en": ""
+   "en": "Hayate-kuuun!"
   },
   {
    "id": "0174.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは……西沢さん？\n何か叫んでるみたいだけど……",
-   "en": ""
+   "en": "Is that... Nishizawa-san? Looks\nlike she's shouting something..."
   },
   {
    "id": "0174.033",
@@ -260,21 +260,21 @@
    "speaker": "Ayumu",
    "voice": 3445,
    "jp": "ハヤテ君ー！\nこっちに来ちゃダメー！",
-   "en": ""
+   "en": "Hayate-kun! Don't come this way!"
   },
   {
    "id": "0174.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "来ちゃダメって……\nうわぁっ！\n目の前に急な坂が！",
-   "en": ""
+   "en": "Don't come this way...? Waaah!\nThere's a steep slope right ahead!"
   },
   {
    "id": "0174.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、まずいっ！\nブレーキがきかないっ！",
-   "en": ""
+   "en": "Th-This is bad! The brakes don't work!"
   },
   {
    "id": "0174.036",
@@ -282,28 +282,28 @@
    "speaker": "Ayumu",
    "voice": 3446,
    "jp": "ハヤテくーん！\nダメーー！\n逃げてーー！",
-   "en": ""
+   "en": "Hayate-kuuun! Nooo! Get awaaay!"
   },
   {
    "id": "0174.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "逃げろって言われても、\nブレーキが壊れててっ！",
-   "en": ""
+   "en": "Even if you tell me to get\naway, the brakes are broken!"
   },
   {
    "id": "0174.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわーーーっ！",
-   "en": ""
+   "en": "Waaaaah!"
   },
   {
    "id": "0174.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "悪い夢ならさめてくれーー！！",
-   "en": ""
+   "en": "If this is a bad dream,\nplease let me wake uuup!!"
   },
   {
    "id": "0174.040",
@@ -311,7 +311,7 @@
    "speaker": "(narrator/system)",
    "voice": 3363,
    "jp": "かくして、迷探偵ハヤテの\n悪夢は果てしなく\n続いていくのだった……。",
-   "en": ""
+   "en": "And so, the nightmare of Hayate, the\ngreat defective, went on without end..."
   }
  ]
 }

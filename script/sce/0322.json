@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さて、これからどうしましょう。",
-   "en": ""
+   "en": "So, what should we do now?"
   },
   {
    "id": "0322.001",
@@ -14,14 +14,14 @@
    "speaker": "Isumi",
    "voice": 5436,
    "jp": "んー、そうですねぇ……\nまだ見てないパビリオンは……",
-   "en": ""
+   "en": "Hmm, let me see... The pavilions\nwe have not seen yet are..."
   },
   {
    "id": "0322.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（え、えーと、主題は\nパビリオン見物ではない気が……ん？）",
-   "en": ""
+   "en": "(U-Um, I don't think the point is to\ngo sightseeing at pavilions... Hm?)"
   },
   {
    "id": "0322.003",
@@ -29,7 +29,7 @@
    "speaker": "Nagi",
    "voice": 5448,
    "jp": "んー、そうだな、私だったら\nあのパビリオンがオススメだぞ。",
-   "en": ""
+   "en": "Hmm, let's see. If you ask me,\nI recommend that pavilion."
   },
   {
    "id": "0322.004",
@@ -44,7 +44,7 @@
    "speaker": "Nagi",
    "voice": 5449,
    "jp": "行くぞハヤテ、伊澄\nまずはあのパビリオンだ！",
-   "en": ""
+   "en": "Come, Hayate, Isumi. That pavilion first!"
   },
   {
    "id": "0322.006",
@@ -52,14 +52,14 @@
    "speaker": "Maria",
    "voice": 5443,
    "jp": "こんにちは。",
-   "en": ""
+   "en": "Hello there."
   },
   {
    "id": "0322.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "と、ところで、お嬢様とマリアさん\nどうしてここに？",
-   "en": ""
+   "en": "B-By the way, Milady, Maria-san,\nwhat are you doing here?"
   },
   {
    "id": "0322.008",
@@ -67,7 +67,7 @@
    "speaker": "Nagi",
    "voice": 5450,
    "jp": "え、いや、私は別にだな……\nその……な……",
-   "en": ""
+   "en": "Huh? W-Well, I'm not here for any\nparticular... I mean... you see..."
   },
   {
    "id": "0322.009",
@@ -75,7 +75,7 @@
    "speaker": "Nagi",
    "voice": 5451,
    "jp": "つ、つまりだ、えーと……",
-   "en": ""
+   "en": "I-In other words, um..."
   },
   {
    "id": "0322.010",
@@ -83,7 +83,7 @@
    "speaker": "Maria",
    "voice": 5444,
    "jp": "私たちも、事件の調査を\nお手伝いしようと思ったんですよね？\nナギ。",
-   "en": ""
+   "en": "We thought we'd help with the\ninvestigation too, isn't that right, Nagi?"
   },
   {
    "id": "0322.011",
@@ -91,7 +91,7 @@
    "speaker": "Nagi",
    "voice": 5452,
    "jp": "う、うむ……その通りだ。",
-   "en": ""
+   "en": "Y-Yes... Precisely."
   },
   {
    "id": "0322.012",
@@ -99,7 +99,7 @@
    "speaker": "Nagi",
    "voice": 5453,
    "jp": "ハヤテを助けたい……とか\nそういうのではなくてだな……\nじ、自分の万博だからだな……その",
-   "en": ""
+   "en": "It's not that I want to help Hayate\nor... anything like that... I-It's\nbecause it's my World's Fair... so..."
   },
   {
    "id": "0322.013",
@@ -107,14 +107,14 @@
    "speaker": "Maria",
    "voice": 5445,
    "jp": "……という事にしてあげてくださいね",
-   "en": ""
+   "en": "...Let's just say that's\nthe reason, all right?"
   },
   {
    "id": "0322.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……。",
-   "en": ""
+   "en": "U-Um..."
   },
   {
    "id": "0322.015",
@@ -122,21 +122,21 @@
    "speaker": "Nagi",
    "voice": 5454,
    "jp": "ともかく、捜査の状況はどうだ？",
-   "en": ""
+   "en": "Anyway, how is the investigation going?"
   },
   {
    "id": "0322.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え！？　ええ……まあ……\n順調ですよ……ははは",
-   "en": ""
+   "en": "Huh?! W-Well... You know...\nIt's going smoothly... Hahaha."
   },
   {
    "id": "0322.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（空振りして、振り出しに戻った\n気がするけど……）",
-   "en": ""
+   "en": "(Though I feel like we struck out\nand ended up back at square one...)"
   },
   {
    "id": "0322.018",
@@ -144,7 +144,7 @@
    "speaker": "Isumi",
    "voice": 5437,
    "jp": "大丈夫よナギ\n捜査は順調に進んでいますから。",
-   "en": ""
+   "en": "It is all right, Nagi. The investigation\nis proceeding smoothly."
   },
   {
    "id": "0322.019",
@@ -159,7 +159,7 @@
    "speaker": "Nagi",
    "voice": 5455,
    "jp": "そ、そうか……なら、安心だな！",
-   "en": ""
+   "en": "I-I see... Then I can rest easy!"
   },
   {
    "id": "0322.021",
@@ -167,7 +167,7 @@
    "speaker": "Isumi",
    "voice": 5438,
    "jp": "はい、ええと……\nこういう時はなんといったら……",
-   "en": ""
+   "en": "Yes. Um... What is it one\nsays at a time like this..."
   },
   {
    "id": "0322.022",
@@ -175,14 +175,14 @@
    "speaker": "Isumi",
    "voice": 5439,
    "jp": "あ……のし紙付きです\n安心して……",
-   "en": ""
+   "en": "Ah... It is in the gift bag. Rest assured..."
   },
   {
    "id": "0322.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それを言うなら\n折り紙付きです、伊澄さん。",
-   "en": ""
+   "en": "Y-You mean \"in the bag,\" Isumi-san."
   },
   {
    "id": "0322.024",
@@ -190,7 +190,7 @@
    "speaker": "Isumi",
    "voice": 353,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0322.025",
@@ -198,7 +198,7 @@
    "speaker": "Nagi",
    "voice": 6143,
    "jp": "………",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0322.026",
@@ -206,7 +206,7 @@
    "speaker": "Maria",
    "voice": 5446,
    "jp": "………",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0322.027",
@@ -214,7 +214,7 @@
    "speaker": "Nagi",
    "voice": 5456,
    "jp": "そ、それはともかくだ……伊澄！\nあと……ハヤテ！",
-   "en": ""
+   "en": "A-Anyway... Isumi! And... Hayate!"
   },
   {
    "id": "0322.028",
@@ -222,21 +222,21 @@
    "speaker": "Nagi",
    "voice": 5457,
    "jp": "私も一緒に捜査しようと思うのだが\nその……",
-   "en": ""
+   "en": "I was thinking I'd join the\ninvestigation too, so, um..."
   },
   {
    "id": "0322.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だ、だめですよ、お嬢様！\n依頼人がいっしょに行動するなんて！",
-   "en": ""
+   "en": "N-No, you can't, Milady! The client\ncan't come along on the case!"
   },
   {
    "id": "0322.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それに、もしかしたら危ない目に\n遭うかもしれないんですし！",
-   "en": ""
+   "en": "Besides, we might end up in danger!"
   },
   {
    "id": "0322.031",
@@ -244,14 +244,14 @@
    "speaker": "Isumi",
    "voice": 5440,
    "jp": "えっ？　危ない目に遭いそう\nなんですか？　ハヤテさま？",
-   "en": ""
+   "en": "Oh? Are we likely to be in\ndanger, Hayate-sama?"
   },
   {
    "id": "0322.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、いや、まあ……\n少しくらいはそうじゃないかと……",
-   "en": ""
+   "en": "Huh? W-Well... I mean... maybe\njust a little, I'd think..."
   },
   {
    "id": "0322.033",
@@ -259,14 +259,14 @@
    "speaker": "Isumi",
    "voice": 5441,
    "jp": "でも、ハヤテさまが\n一緒でしたら大丈夫ですよね？",
-   "en": ""
+   "en": "But if you are with us, Hayate-sama,\nwe will be all right, will we not?"
   },
   {
    "id": "0322.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん……",
-   "en": ""
+   "en": "Isumi-san..."
   },
   {
    "id": "0322.035",
@@ -274,14 +274,14 @@
    "speaker": "Maria",
    "voice": 5447,
    "jp": "ハヤテくん？　ナギも一緒に\n連れて行ってもらえますよね？",
-   "en": ""
+   "en": "Hayate-kun? You'll take Nagi\nalong with you, won't you?"
   },
   {
    "id": "0322.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい、もちろん……",
-   "en": ""
+   "en": "Y-Yes, of course..."
   },
   {
    "id": "0322.037",
@@ -289,7 +289,7 @@
    "speaker": "Nagi",
    "voice": 5458,
    "jp": "よーし、それじゃ\n伊澄・ナギ探偵団の結成だな！\nさっそく捜査を開始するぞ！",
-   "en": ""
+   "en": "All right! Then the Isumi & Nagi\nDetective Squad is formed! We\nbegin the investigation at once!"
   },
   {
    "id": "0322.038",
@@ -297,7 +297,7 @@
    "speaker": "Nagi",
    "voice": 5459,
    "jp": "まずは、この先にある\n私のオススメパビリオン、その二だ！",
-   "en": ""
+   "en": "First up, just ahead: my\nrecommended pavilion, number two!"
   },
   {
    "id": "0322.039",
@@ -305,14 +305,14 @@
    "speaker": "Isumi",
    "voice": 5442,
    "jp": "参りましょう。",
-   "en": ""
+   "en": "Let us be off."
   },
   {
    "id": "0322.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、お嬢様、伊澄さん！",
-   "en": ""
+   "en": "Ah, Milady, Isumi-san!"
   },
   {
    "id": "0322.041",
@@ -320,14 +320,14 @@
    "speaker": "Nagi",
    "voice": 5460,
    "jp": "ハヤテ、置いてくぞー！",
-   "en": ""
+   "en": "Hayate, we're leaving you behind!"
   },
   {
    "id": "0322.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "待ってくださーい！",
-   "en": ""
+   "en": "Wait for meee!"
   }
  ]
 }

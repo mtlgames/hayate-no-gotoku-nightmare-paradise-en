@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、西沢さん！",
-   "en": ""
+   "en": "Ah, Nishizawa-san!"
   },
   {
    "id": "0230.001",
@@ -14,14 +14,14 @@
    "speaker": "Ayumu",
    "voice": 4300,
    "jp": "ハヤテ君！\n優勝おめでとう！",
-   "en": ""
+   "en": "Hayate-kun! Congrats on winning!"
   },
   {
    "id": "0230.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何だか最後は\n肩透かしな感じでしたけどね、\nあはは……。",
-   "en": ""
+   "en": "Though the ending was kind\nof an anticlimax, ahaha..."
   },
   {
    "id": "0230.003",
@@ -29,21 +29,21 @@
    "speaker": "Ayumu",
    "voice": 4301,
    "jp": "でも、優勝には違いないもん。\nすごいよ！",
-   "en": ""
+   "en": "But a win's still a win,\nright? That's amazing!"
   },
   {
    "id": "0230.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さんがあのとき、\n控え室で、\n励ましてくれたおかげです。",
-   "en": ""
+   "en": "It's all thanks to you cheering me up in the\nlocker room back then, Nishizawa-san."
   },
   {
    "id": "0230.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの時、諦めていたら、\nこの優勝はありませんでしたから。",
-   "en": ""
+   "en": "If I'd given up then, we'd never have won."
   },
   {
    "id": "0230.006",
@@ -58,14 +58,14 @@
    "speaker": "Ayumu",
    "voice": 4302,
    "jp": "い、いいよ、そんな……。",
-   "en": ""
+   "en": "O-Oh, it's fine, really..."
   },
   {
    "id": "0230.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ケガがあれ以上\nひどくならなかったのは、\n西沢さんのお守りのおかげかもしれませんね。",
-   "en": ""
+   "en": "Maybe the injury didn't get any\nworse thanks to your good-luck\ncharm, Nishizawa-san."
   },
   {
    "id": "0230.009",
@@ -73,21 +73,21 @@
    "speaker": "Ayumu",
    "voice": 4303,
    "jp": "そんなに強い力はないと思うけど…\nははは……。",
-   "en": ""
+   "en": "I don't think it's got that much\npower, I guess... Hahaha..."
   },
   {
    "id": "0230.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんなことありませんよ。\nこれを持ってるだけですごく\n元気がもらえるんです。",
-   "en": ""
+   "en": "That's not true. Just carrying\nit gives me so much energy."
   },
   {
    "id": "0230.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、これ、\n毎日、持ち歩くようにしますね。",
-   "en": ""
+   "en": "Nishizawa-san, I'll make sure\nto carry this with me every day."
   },
   {
    "id": "0230.012",
@@ -95,14 +95,14 @@
    "speaker": "Ayumu",
    "voice": 4304,
    "jp": "……うん！",
-   "en": ""
+   "en": "...Okay!"
   },
   {
    "id": "0230.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、そろそろ表彰式が始まります。\n西沢さんも、ほら！",
-   "en": ""
+   "en": "Ah, the awards ceremony is about to\nstart. Come on, Nishizawa-san, you too!"
   },
   {
    "id": "0230.014",
@@ -110,21 +110,21 @@
    "speaker": "Ayumu",
    "voice": 4305,
    "jp": "え、わ、私はいいよ！\nここで見てるから！",
-   "en": ""
+   "en": "Huh? Oh, n-no, I'm fine!\nI'll watch from here!"
   },
   {
    "id": "0230.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あはは……\nそれじゃ失礼しますね！",
-   "en": ""
+   "en": "Ahaha... Well then, excuse me!"
   },
   {
    "id": "0230.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さん、本当にありがとう……。）",
-   "en": ""
+   "en": "(Thank you so much, Nishizawa-san...)"
   }
  ]
 }

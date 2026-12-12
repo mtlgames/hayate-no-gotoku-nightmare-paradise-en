@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ココが指定された場所……",
-   "en": ""
+   "en": "So this is the place they named..."
   },
   {
    "id": "0272.001",
@@ -14,14 +14,14 @@
    "speaker": "Sakuya",
    "voice": 4816,
    "jp": "ハヤテ、来てくれたんやな……",
-   "en": ""
+   "en": "Hayate, so ya came after all..."
   },
   {
    "id": "0272.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、咲夜さん！！\n大丈夫ですか？",
-   "en": ""
+   "en": "S-Sakuya-san!! Are you all right?"
   },
   {
    "id": "0272.003",
@@ -29,14 +29,14 @@
    "speaker": "Sakuya",
    "voice": 4817,
    "jp": "大丈夫も大丈夫や！\nこの通りピンピンしとるで。",
-   "en": ""
+   "en": "All right? Better than all\nright! See? Fit as a fiddle."
   },
   {
    "id": "0272.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……じゃあ、この予告状は……",
-   "en": ""
+   "en": "Huh... Then this calling card was..."
   },
   {
    "id": "0272.005",
@@ -44,14 +44,14 @@
    "speaker": "Sakuya",
    "voice": 4818,
    "jp": "ふふふ……自分、素直やな……",
-   "en": ""
+   "en": "Hehehe... You're a trusting one, ain't ya..."
   },
   {
    "id": "0272.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "0272.007",
@@ -59,14 +59,14 @@
    "speaker": "Sakuya",
    "voice": 4819,
    "jp": "はじめから、助けなんて\n必要なかったんや……",
-   "en": ""
+   "en": "I never needed rescuing in the first place..."
   },
   {
    "id": "0272.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な……僕をだましたんですね！？",
-   "en": ""
+   "en": "Wha... You tricked me?!"
   },
   {
    "id": "0272.009",
@@ -74,14 +74,14 @@
    "speaker": "Sakuya",
    "voice": 4820,
    "jp": "まぁ、平たくいうとそうやけど……\nただ、自分に伝えたいことがあってな……\n一人で来てもらいたかったんや……",
-   "en": ""
+   "en": "Well, to put it plain, yeah... But\nthere's something I wanted to tell\nya... so I needed ya to come alone..."
   },
   {
    "id": "0272.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕に伝えたいことって……",
-   "en": ""
+   "en": "Something you wanted to tell me...?"
   },
   {
    "id": "0272.011",
@@ -89,7 +89,7 @@
    "speaker": "Sakuya",
    "voice": 4821,
    "jp": "それはな……",
-   "en": ""
+   "en": "It's this..."
   },
   {
    "id": "0272.012",
@@ -97,14 +97,14 @@
    "speaker": "Sakuya",
    "voice": 4854,
    "jp": "ウチらは、これからも\n怪盗、続けていくってことや！",
-   "en": ""
+   "en": "We're gonna keep on with the\nphantom thief gig from here on out!"
   },
   {
    "id": "0272.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ええっ！",
-   "en": ""
+   "en": "Wh-Whaaat?!"
   },
   {
    "id": "0272.014",
@@ -112,7 +112,7 @@
    "speaker": "Isumi",
    "voice": 4847,
    "jp": "ハヤテ様\nお待ちしておりました。",
-   "en": ""
+   "en": "Hayate-sama. I have been expecting you."
   },
   {
    "id": "0272.015",
@@ -120,7 +120,7 @@
    "speaker": "Sakuya",
    "voice": 4855,
    "jp": "なにやっとんねん！　伊澄さん！\nはよ、逃げるで！",
-   "en": ""
+   "en": "What're ya doing, Isumi-san?!\nHurry up, we gotta run!"
   },
   {
    "id": "0272.016",
@@ -128,7 +128,7 @@
    "speaker": "Isumi",
    "voice": 4848,
    "jp": "なぜ、逃げるんでしょう……？",
-   "en": ""
+   "en": "Why would we run...?"
   },
   {
    "id": "0272.017",
@@ -136,7 +136,7 @@
    "speaker": "Sakuya",
    "voice": 4856,
    "jp": "伊澄さん！　頼むで！\nウチらは泥棒で\nハヤテは警察なんや！",
-   "en": ""
+   "en": "Isumi-san! C'mon, please! We're\nthieves, and Hayate's a cop!"
   },
   {
    "id": "0272.018",
@@ -144,7 +144,7 @@
    "speaker": "Isumi",
    "voice": 4849,
    "jp": "あ、うっかりしていました……",
-   "en": ""
+   "en": "Ah, how careless of me..."
   },
   {
    "id": "0272.019",
@@ -152,7 +152,7 @@
    "speaker": "Isumi",
    "voice": 4850,
    "jp": "ハヤテ様に、お茶をお出しするのを\n忘れておりました……。",
-   "en": ""
+   "en": "I forgot to serve Hayate-sama some tea..."
   },
   {
    "id": "0272.020",
@@ -160,7 +160,7 @@
    "speaker": "Sakuya",
    "voice": 4857,
    "jp": "って、そっちかーい！",
-   "en": ""
+   "en": "THAT'S what ya forgot?!"
   },
   {
    "id": "0272.021",
@@ -182,7 +182,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの、伊澄さん、\n僕が警察だということは\n知ってますよね？",
-   "en": ""
+   "en": "Um, Isumi-san, you do know\nthat I'm with the police, right?"
   },
   {
    "id": "0272.024",
@@ -190,14 +190,14 @@
    "speaker": "Isumi",
    "voice": 4851,
    "jp": "はい。もちろんです。\n噂は私の耳にも届いております。",
-   "en": ""
+   "en": "Yes. Of course. The rumors\nhave reached even my ears."
   },
   {
    "id": "0272.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕はあなたたちを捕まえなければ……",
-   "en": ""
+   "en": "I have to catch you all..."
   },
   {
    "id": "0272.026",
@@ -205,7 +205,7 @@
    "speaker": "Isumi",
    "voice": 4852,
    "jp": "ささ、この和菓子は\nものすごくおいしいんですよ……",
-   "en": ""
+   "en": "Please, please, these Japanese\nsweets are ever so delicious..."
   },
   {
    "id": "0272.027",
@@ -213,14 +213,14 @@
    "speaker": "Sakuya",
    "voice": 4858,
    "jp": "あ、アカン……\n完全におもてなしモードや……",
-   "en": ""
+   "en": "A-Aw, man... She's gone\nfull hostess mode..."
   },
   {
    "id": "0272.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………あの、僕は\n伊澄さんを捕まえなければ\nならないんですよ？",
-   "en": ""
+   "en": "...Um, I have to catch you,\nIsumi-san, you know?"
   },
   {
    "id": "0272.029",
@@ -228,14 +228,14 @@
    "speaker": "Isumi",
    "voice": 4853,
    "jp": "あら、ハヤテ様……\nご冗談がお上手なんですね？",
-   "en": ""
+   "en": "Oh my, Hayate-sama... You are\nquite the joker, are you not?"
   },
   {
    "id": "0272.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ええと……\nはぁ……",
-   "en": ""
+   "en": "U-Um... Sigh..."
   },
   {
    "id": "0272.031",
@@ -243,7 +243,7 @@
    "speaker": "(narrator/system)",
    "voice": 4859,
    "jp": "伊澄の手厚いおもてなしは\nこれからも毎晩のように続くのだった。\nおっしま〜い。",
-   "en": ""
+   "en": "And so Isumi's warm hospitality\nwent on night after night. The En~d."
   }
  ]
 }

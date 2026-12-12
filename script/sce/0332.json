@@ -14,7 +14,7 @@
    "speaker": "Isumi",
    "voice": 5522,
    "jp": "……助かりましたね。",
-   "en": ""
+   "en": "...We were saved."
   },
   {
    "id": "0332.002",
@@ -22,14 +22,14 @@
    "speaker": "Maria",
    "voice": 5619,
    "jp": "ありがとうございます、ハヤテ君！",
-   "en": ""
+   "en": "Thank you very much, Hayate-kun!"
   },
   {
    "id": "0332.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……ですけど……\nロボット、壊れちゃいましたね……",
-   "en": ""
+   "en": "Y-Yes... but... the robot got wrecked..."
   },
   {
    "id": "0332.004",
@@ -37,14 +37,14 @@
    "speaker": "Nagi",
    "voice": 5621,
    "jp": "何、言っているのだ！\nロボットをキック一発で倒すとは\nさすが、ハヤテではないか！",
-   "en": ""
+   "en": "What are you saying?! Taking down a robot\nwith a single kick! That's my Hayate!"
   },
   {
    "id": "0332.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん？\n倒れたロボの中から……？",
-   "en": ""
+   "en": "Hm? From inside the fallen robot...?"
   },
   {
    "id": "0332.006",
@@ -52,7 +52,7 @@
    "speaker": "Izumi?",
    "voice": 5535,
    "jp": "いたたたた……",
-   "en": ""
+   "en": "Ow ow ow ow..."
   },
   {
    "id": "0332.007",
@@ -60,7 +60,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5551,
    "jp": "ひどい目にあったな……",
-   "en": ""
+   "en": "That was rough..."
   },
   {
    "id": "0332.008",
@@ -68,7 +68,7 @@
    "speaker": "Miki or Risa?",
    "voice": 5565,
    "jp": "……まったくだ。",
-   "en": ""
+   "en": "...Tell me about it."
   },
   {
    "id": "0332.009",
@@ -76,7 +76,7 @@
    "speaker": "Izumi?",
    "voice": 5629,
    "jp": "な、なんか\nマズいところに出てきちゃったね〜",
-   "en": ""
+   "en": "L-Looks like we popped\nout at a bad moment~"
   },
   {
    "id": "0332.010",
@@ -84,7 +84,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5646,
    "jp": "どうやら、そうみたいだな……",
-   "en": ""
+   "en": "Seems that way..."
   },
   {
    "id": "0332.011",
@@ -92,7 +92,7 @@
    "speaker": "Miki or Risa?",
    "voice": 5649,
    "jp": "同感だ……",
-   "en": ""
+   "en": "Agreed..."
   },
   {
    "id": "0332.012",
@@ -100,7 +100,7 @@
    "speaker": "(misc)",
    "voice": 5632,
    "jp": "にっげろ〜〜っ！",
-   "en": ""
+   "en": "Run for iiit~!"
   },
   {
    "id": "0332.013",
@@ -108,7 +108,7 @@
    "speaker": "Maria",
    "voice": 5634,
    "jp": "あ、ちょ、ちょっと\n待ちなさ〜い！！",
-   "en": ""
+   "en": "Ah, h-hey, wait right there~!!"
   },
   {
    "id": "0332.014",
@@ -116,7 +116,7 @@
    "speaker": "(misc)",
    "voice": 5633,
    "jp": "ま、待てませ〜ん！",
-   "en": ""
+   "en": "W-We can't waaait~!"
   },
   {
    "id": "0332.015",
@@ -124,14 +124,14 @@
    "speaker": "(narrator/system)",
    "voice": 5652,
    "jp": "そして、事件は解決し\n時は流れ……。",
-   "en": ""
+   "en": "And so the case was\nsolved, and time passed..."
   },
   {
    "id": "0332.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "やれやれ、\nこれで一件落着……ですね。",
-   "en": ""
+   "en": "Well, well, that wraps\neverything up... I think."
   },
   {
    "id": "0332.017",
@@ -139,7 +139,7 @@
    "speaker": "Isumi",
    "voice": 5626,
    "jp": "めでたし、めでたしです。",
-   "en": ""
+   "en": "And they all lived happily ever after."
   },
   {
    "id": "0332.018",
@@ -147,14 +147,14 @@
    "speaker": "Maria",
    "voice": 5635,
    "jp": "めでたし、めでたし……\nじゃ、ありません！",
-   "en": ""
+   "en": "\"Happily ever after\"...\nis not how this ends!"
   },
   {
    "id": "0332.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、マリアさん！\nどうしてここに？",
-   "en": ""
+   "en": "M-Maria-san! What are you doing here?"
   },
   {
    "id": "0332.020",
@@ -162,7 +162,7 @@
    "speaker": "Maria",
    "voice": 5636,
    "jp": "お二人だけだと頼りないので、\nこれから私も探偵事務所の一員として、\nサポートさせていただきます！",
-   "en": ""
+   "en": "You two on your own are unreliable,\nso from now on I'll be supporting you\nas a member of the detective agency!"
   },
   {
    "id": "0332.021",
@@ -170,14 +170,14 @@
    "speaker": "Isumi",
    "voice": 5627,
    "jp": "あ、あの\nいきなりそう言われましても……。",
-   "en": ""
+   "en": "U-Um... Even if you suddenly say so..."
   },
   {
    "id": "0332.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうですよ。\n一応事件は解決できたんですし……。",
-   "en": ""
+   "en": "Th-That's right. We did manage\nto solve the case, sort of..."
   },
   {
    "id": "0332.023",
@@ -185,14 +185,14 @@
    "speaker": "Maria",
    "voice": 5637,
    "jp": "ウフフ……",
-   "en": ""
+   "en": "Ufufu..."
   },
   {
    "id": "0332.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "？？？",
-   "en": ""
+   "en": "???"
   },
   {
    "id": "0332.025",
@@ -200,14 +200,14 @@
    "speaker": "Maria",
    "voice": 5638,
    "jp": "と、いうのは建前で、\nちょっと憧れてたんです、\n押しかけ、探偵見習い少女って。",
-   "en": ""
+   "en": "That's just the official reason. Truth\nis, I've always admired the\nself-invited girl detective apprentice."
   },
   {
    "id": "0332.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "押しかけ、探偵見習い……。",
-   "en": ""
+   "en": "Self-invited girl detective apprentice..."
   },
   {
    "id": "0332.027",
@@ -215,7 +215,7 @@
    "speaker": "(narrator/system)",
    "voice": 5653,
    "jp": "少女……？",
-   "en": ""
+   "en": "Girl...?"
   },
   {
    "id": "0332.028",
@@ -223,14 +223,14 @@
    "speaker": "Maria",
    "voice": 5639,
    "jp": "なんですか？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "0332.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえいえいえ\n全然、まったく、本当に問題ないです。",
-   "en": ""
+   "en": "N-No, no, no! There's no\nproblem at all, really, truly!"
   },
   {
    "id": "0332.030",
@@ -238,7 +238,7 @@
    "speaker": "Maria",
    "voice": 5640,
    "jp": "そういうわけで、\nこれからよろしくお願いしますね。",
-   "en": ""
+   "en": "So with that, I look forward\nto working with you."
   },
   {
    "id": "0332.031",
@@ -253,14 +253,14 @@
    "speaker": "Maria",
    "voice": 5641,
    "jp": "では、まず\n探偵７つ道具のお手入れから……",
-   "en": ""
+   "en": "Now then, first we'll maintain\nthe detective's seven tools..."
   },
   {
    "id": "0332.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "探偵７つ道具！？",
-   "en": ""
+   "en": "The detective's seven tools?!"
   },
   {
    "id": "0332.034",
@@ -268,14 +268,14 @@
    "speaker": "Maria",
    "voice": 5642,
    "jp": "万年筆型懐中電灯、万年筆型望遠鏡、\n時計、磁石、手帳、縄梯子、\n小型ピストル。",
-   "en": ""
+   "en": "Fountain-pen flashlight, fountain-pen\ntelescope, watch, compass, notebook,\nrope ladder, and a small pistol."
   },
   {
    "id": "0332.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何から突っ込んでいいものやら……\nジェネレーションギャップの香りが……。",
-   "en": ""
+   "en": "I don't even know where to start...\nThere's a whiff of a generation gap..."
   },
   {
    "id": "0332.036",
@@ -283,14 +283,14 @@
    "speaker": "Maria",
    "voice": 5643,
    "jp": "ハヤテくーん？",
-   "en": ""
+   "en": "Hayate-kuuun?"
   },
   {
    "id": "0332.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい、なんでもありません！",
-   "en": ""
+   "en": "Y-Yes! It's nothing!"
   },
   {
    "id": "0332.038",
@@ -298,7 +298,7 @@
    "speaker": "Maria",
    "voice": 5644,
    "jp": "もう！　そんな調子じゃ\nパリに巣食う魔人や怪人たちと\n互角に渡り合えませんよ。",
-   "en": ""
+   "en": "Honestly! At this rate you'll\nnever stand up to the fiends\nand phantoms lurking in Paris."
   },
   {
    "id": "0332.039",
@@ -306,7 +306,7 @@
    "speaker": "Isumi",
    "voice": 5628,
    "jp": "あ、あの……",
-   "en": ""
+   "en": "U-Um..."
   },
   {
    "id": "0332.040",
@@ -314,14 +314,14 @@
    "speaker": "Maria",
    "voice": 5645,
    "jp": "さあ、魔都パリを舞台にした\n冒険活劇の始まりです！",
-   "en": ""
+   "en": "Now, our action-adventure in\nthe demon city of Paris begins!"
   },
   {
    "id": "0332.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（だ、だめだ……\n全部マリアさんのターンだ……）",
-   "en": ""
+   "en": "(I-It's hopeless... It's Maria-san's\nturn the whole time...)"
   },
   {
    "id": "0332.042",
@@ -329,7 +329,7 @@
    "speaker": "(narrator/system)",
    "voice": 5654,
    "jp": "こうして、パリの平和は\n一人の探偵と、二人の探偵助手に\n守られてゆくのであった。",
-   "en": ""
+   "en": "And so the peace of Paris was\nguarded by one detective and\ntwo detective's assistants."
   }
  ]
 }

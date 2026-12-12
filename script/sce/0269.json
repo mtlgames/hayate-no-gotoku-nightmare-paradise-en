@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ココが指定された場所……",
-   "en": ""
+   "en": "So this is the place they named..."
   },
   {
    "id": "0269.001",
@@ -14,14 +14,14 @@
    "speaker": "Sakuya",
    "voice": 4816,
    "jp": "ハヤテ、来てくれたんやな……",
-   "en": ""
+   "en": "Hayate, so ya came after all..."
   },
   {
    "id": "0269.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、咲夜さん！！\n大丈夫ですか？",
-   "en": ""
+   "en": "S-Sakuya-san!! Are you all right?"
   },
   {
    "id": "0269.003",
@@ -29,14 +29,14 @@
    "speaker": "Sakuya",
    "voice": 4817,
    "jp": "大丈夫も大丈夫や！\nこの通りピンピンしとるで。",
-   "en": ""
+   "en": "All right? Better than all\nright! See? Fit as a fiddle."
   },
   {
    "id": "0269.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……じゃあ、この予告状は……",
-   "en": ""
+   "en": "Huh... Then this calling card was..."
   },
   {
    "id": "0269.005",
@@ -44,14 +44,14 @@
    "speaker": "Sakuya",
    "voice": 4818,
    "jp": "ふふふ……自分、素直やな……",
-   "en": ""
+   "en": "Hehehe... You're a trusting one, ain't ya..."
   },
   {
    "id": "0269.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "0269.007",
@@ -59,14 +59,14 @@
    "speaker": "Sakuya",
    "voice": 4819,
    "jp": "はじめから、助けなんて\n必要なかったんや……",
-   "en": ""
+   "en": "I never needed rescuing in the first place..."
   },
   {
    "id": "0269.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な……僕をだましたんですね！？",
-   "en": ""
+   "en": "Wha... You tricked me?!"
   },
   {
    "id": "0269.009",
@@ -74,14 +74,14 @@
    "speaker": "Sakuya",
    "voice": 4820,
    "jp": "まぁ、平たくいうとそうやけど……\nただ、自分に伝えたいことがあってな……\n一人で来てもらいたかったんや……",
-   "en": ""
+   "en": "Well, to put it plain, yeah... But\nthere's something I wanted to tell\nya... so I needed ya to come alone..."
   },
   {
    "id": "0269.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕に伝えたいことって……",
-   "en": ""
+   "en": "Something you wanted to tell me...?"
   },
   {
    "id": "0269.011",
@@ -89,7 +89,7 @@
    "speaker": "Sakuya",
    "voice": 4821,
    "jp": "それはな……",
-   "en": ""
+   "en": "It's this..."
   },
   {
    "id": "0269.012",
@@ -97,14 +97,14 @@
    "speaker": "Sakuya",
    "voice": 4822,
    "jp": "ウチ、これからも\n怪盗、続けていくってことや！",
-   "en": ""
+   "en": "I'm gonna keep on being a\nphantom thief from here on out!"
   },
   {
    "id": "0269.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ！\nちょ、ちょっと待ってくださいよ！\n咲夜さん！",
-   "en": ""
+   "en": "Whaaat?! W-Wait a second! Sakuya-san!"
   },
   {
    "id": "0269.014",
@@ -112,14 +112,14 @@
    "speaker": "Sakuya",
    "voice": 4823,
    "jp": "警察に待てといわれて\n待つ怪盗がどこにおるんや！",
-   "en": ""
+   "en": "Where's the phantom thief who\nwaits just 'cause a cop says \"wait\"?!"
   },
   {
    "id": "0269.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それもそうですけど……\nって、もうやめましょうよ！",
-   "en": ""
+   "en": "W-Well, that's true, but... I mean,\nlet's just stop this already!"
   },
   {
    "id": "0269.016",
@@ -127,7 +127,7 @@
    "speaker": "Sakuya",
    "voice": 4824,
    "jp": "やめさせたかったら\nもう一度、捕まえてみぃ！",
-   "en": ""
+   "en": "If ya wanna make me stop,\ntry catching me again!"
   },
   {
    "id": "0269.017",
@@ -135,7 +135,7 @@
    "speaker": "Sakuya",
    "voice": 4825,
    "jp": "（ウチには、自分みたいに\nウチを楽しくしてくれるヤツが\n必要なんやで……）",
-   "en": ""
+   "en": "(What I need is someone like you...\nsomeone who makes things fun for me...)"
   },
   {
    "id": "0269.018",
@@ -143,7 +143,7 @@
    "speaker": "Sakuya",
    "voice": 4826,
    "jp": "（今までも、そして……\nこれからもや……）",
-   "en": ""
+   "en": "(Like you always have, and...\nlike you always will...)"
   },
   {
    "id": "0269.019",
@@ -151,21 +151,21 @@
    "speaker": "Sakuya",
    "voice": 4827,
    "jp": "ほら！　自分、なにしてるんや？",
-   "en": ""
+   "en": "C'mon! What're ya doing?"
   },
   {
    "id": "0269.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん！　話し合いましょうよ！\n咲夜さ〜〜ん。",
-   "en": ""
+   "en": "Sakuya-san! Let's talk\nthis over! Sakuya-saaan!"
   },
   {
    "id": "0269.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……\nやっぱり、捕まえておけばよかった……",
-   "en": ""
+   "en": "Sigh... I should have just\ncaught her after all..."
   },
   {
    "id": "0269.022",
@@ -173,7 +173,7 @@
    "speaker": "(narrator/system)",
    "voice": 4828,
    "jp": "ビル街の煌きとは対照的に\n少年の声はむなしく響くのであった。\nお・し・ま・い。",
-   "en": ""
+   "en": "In stark contrast to the glittering\ncity lights, the young man's voice\nechoed in vain. The. End."
   }
  ]
 }

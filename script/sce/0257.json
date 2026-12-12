@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん？　ここはどこだ……おわぁ！\nビ、ビルの屋上！？",
-   "en": ""
+   "en": "Hm? Where am I...? Whoa!\nTh-The roof of a building?!"
   },
   {
    "id": "0257.001",
@@ -14,14 +14,14 @@
    "speaker": "Sakuya",
    "voice": 4616,
    "jp": "い、いきなり出てくるんやない！",
-   "en": ""
+   "en": "D-Don't just pop outta nowhere!"
   },
   {
    "id": "0257.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ！！！",
-   "en": ""
+   "en": "Whaaat?!!"
   },
   {
    "id": "0257.003",
@@ -29,7 +29,7 @@
    "speaker": "Sakuya",
    "voice": 4617,
    "jp": "痛たたぁ〜〜！！",
-   "en": ""
+   "en": "Owowowww!!"
   },
   {
    "id": "0257.004",
@@ -37,7 +37,7 @@
    "speaker": "Nagi",
    "voice": 4613,
    "jp": "咲夜、大丈夫か？",
-   "en": ""
+   "en": "Sakuya, are you all right?"
   },
   {
    "id": "0257.005",
@@ -45,7 +45,7 @@
    "speaker": "Sakuya",
    "voice": 4618,
    "jp": "なんとか大丈夫や！\nウチの体は超合金バリに丈夫やさかい！",
-   "en": ""
+   "en": "I'm okay, more or less! My\nbody's tough as super-alloy!"
   },
   {
    "id": "0257.006",
@@ -53,7 +53,7 @@
    "speaker": "Nagi",
    "voice": 4614,
    "jp": "そうか……無事ならばそれでよいが…\nでも、その例えは古くないか？",
-   "en": ""
+   "en": "I see... Well, as long as you're\nunhurt, that's fine... But isn't\nthat comparison a little dated?"
   },
   {
    "id": "0257.007",
@@ -61,7 +61,7 @@
    "speaker": "Sakuya",
    "voice": 4619,
    "jp": "しもうた、なんとかフィールドぐらいに\nしとけば良かったかいな……\n反省せなあかんな……",
-   "en": ""
+   "en": "Shoot, shoulda said \"some kinda\nField\" or something... Gotta do\nsome soul-searching on that one..."
   },
   {
    "id": "0257.008",
@@ -69,7 +69,7 @@
    "speaker": "Maria",
    "voice": 4611,
    "jp": "咲夜さん、ナギ、反省は後でいいですから\n早く逃げましょう！\n追っ手がすぐそこまできてますよ。",
-   "en": ""
+   "en": "Sakuya-san, Nagi, you can do your\nsoul-searching later. Let's hurry and\nescape! Our pursuers are right behind us."
   },
   {
    "id": "0257.009",
@@ -77,7 +77,7 @@
    "speaker": "Sakuya",
    "voice": 4620,
    "jp": "せや！\n先に出口に向ってるメンバーと\n早よ合流せんと！",
-   "en": ""
+   "en": "Right! We gotta hurry and meet up with\nthe others who went ahead to the exit!"
   },
   {
    "id": "0257.010",
@@ -85,7 +85,7 @@
    "speaker": "Hinagiku",
    "voice": 4607,
    "jp": "何をモタモタしてるの！\n出口はこっちよ！",
-   "en": ""
+   "en": "What are you dawdling\nfor?! The exit's this way!"
   },
   {
    "id": "0257.011",
@@ -93,7 +93,7 @@
    "speaker": "Ayumu",
    "voice": 4605,
    "jp": "は、早く逃げないと！",
-   "en": ""
+   "en": "W-We have to get out of here, quick!"
   },
   {
    "id": "0257.012",
@@ -101,14 +101,14 @@
    "speaker": "Isumi",
    "voice": 4609,
    "jp": "咲夜、急いで。",
-   "en": ""
+   "en": "Sakuya, please hurry."
   },
   {
    "id": "0257.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うう……痛たたたたた……",
-   "en": ""
+   "en": "Ugh... Ow, ow, ow, ow..."
   },
   {
    "id": "0257.014",
@@ -116,7 +116,7 @@
    "speaker": "Sakuya",
    "voice": 4621,
    "jp": "お、目え覚ましおった。\nもう少しだけ寝とったらええのに……",
-   "en": ""
+   "en": "Oh, he's awake. Coulda stayed\nasleep a little longer..."
   },
   {
    "id": "0257.015",
@@ -124,14 +124,14 @@
    "speaker": "Sakuya",
    "voice": 4622,
    "jp": "まあ、ぶつかってすまんかった。\n堪忍な、ハヤテ。",
-   "en": ""
+   "en": "Well, sorry for crashing\ninto ya. My bad, Hayate."
   },
   {
    "id": "0257.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（え？　そ、その声は……）",
-   "en": ""
+   "en": "(Huh? Th-That voice...)"
   },
   {
    "id": "0257.017",
@@ -139,7 +139,7 @@
    "speaker": "Sakuya",
    "voice": 4623,
    "jp": "ほな、ここから逃げるで！",
-   "en": ""
+   "en": "Okay, let's get outta here!"
   },
   {
    "id": "0257.018",
@@ -147,7 +147,7 @@
    "speaker": "Isumi",
    "voice": 4610,
    "jp": "それでは、参りましょう……",
-   "en": ""
+   "en": "Well then, shall we go..."
   },
   {
    "id": "0257.019",
@@ -155,7 +155,7 @@
    "speaker": "Nagi",
    "voice": 4615,
    "jp": "まぁ、私にかかれば\nこの程度の事は造作もない！",
-   "en": ""
+   "en": "Well, for someone like me, this\nsort of thing is child's play!"
   },
   {
    "id": "0257.020",
@@ -163,7 +163,7 @@
    "speaker": "Maria",
    "voice": 4612,
    "jp": "私の作戦も忘れないでくださいね！",
-   "en": ""
+   "en": "Don't forget my brilliant plan, now!"
   },
   {
    "id": "0257.021",
@@ -171,7 +171,7 @@
    "speaker": "Hinagiku",
    "voice": 4608,
    "jp": "あ、歩！　お願いだから\n絶対、手を放さないでね！",
-   "en": ""
+   "en": "A-Ayumu! Please, whatever you\ndo, don't let go of my hand!"
   },
   {
    "id": "0257.022",
@@ -179,7 +179,7 @@
    "speaker": "Ayumu",
    "voice": 4606,
    "jp": "わかってるって、ヒナさん！",
-   "en": ""
+   "en": "I know, I know, Hina-san!"
   },
   {
    "id": "0257.023",
@@ -187,14 +187,14 @@
    "speaker": "Sakuya",
    "voice": 4624,
    "jp": "とりあえず、今夜も大成功やな！",
-   "en": ""
+   "en": "Anyway, another smashing success tonight!"
   },
   {
    "id": "0257.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（今の声……\nもしかして、咲夜さん？）",
-   "en": ""
+   "en": "(That voice just now...\nCould it be Sakuya-san?)"
   },
   {
    "id": "0257.025",
@@ -202,14 +202,14 @@
    "speaker": "Yukiji?",
    "voice": 4628,
    "jp": "コラー！　なにやってるの綾崎君！\n逃げられちゃったじゃない！",
-   "en": ""
+   "en": "Hey! What are you doing,\nAyasaki-kun?! You let them get away!"
   },
   {
    "id": "0257.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　逃げられたって？\nどういうことですか？",
-   "en": ""
+   "en": "Huh? Let them get away?\nWhat do you mean?"
   },
   {
    "id": "0257.027",
@@ -217,14 +217,14 @@
    "speaker": "Yukiji?",
    "voice": 4629,
    "jp": "頭でも打ったの綾崎君。\nそんな調子じゃ、警察官は\nつとまらないわよ？",
-   "en": ""
+   "en": "Did you hit your head or something,\nAyasaki-kun? You'll never make it as\na police officer like that, you know?"
   },
   {
    "id": "0257.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（僕たちが、警察官……）",
-   "en": ""
+   "en": "(We're... police officers...)"
   },
   {
    "id": "0257.029",
@@ -232,7 +232,7 @@
    "speaker": "Yukiji?",
    "voice": 4630,
    "jp": "また、怪盗義賊団に逃げられたのよ！\nこのままだと、私はまた減俸……",
-   "en": ""
+   "en": "The Phantom Thieves got away\nfrom us again! At this rate,\nI'll get my pay cut again..."
   },
   {
    "id": "0257.030",
@@ -240,21 +240,21 @@
    "speaker": "Yukiji?",
    "voice": 4631,
    "jp": "もとい、世のため、人のために\n良くないのよ！",
-   "en": ""
+   "en": "I mean, it's bad for society and\nfor the good of the people!"
   },
   {
    "id": "0257.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ、あいかわらずだなぁ……）",
-   "en": ""
+   "en": "(S-Same as ever...)"
   },
   {
    "id": "0257.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "と、ところで怪盗義賊団って？",
-   "en": ""
+   "en": "S-So, who are these Phantom Thieves?"
   },
   {
    "id": "0257.033",
@@ -262,7 +262,7 @@
    "speaker": "(narrator/system)",
    "voice": 4625,
    "jp": "怪盗義賊団というのは\n最近、世間を騒がしている\n女の子だけの泥棒さんたちである。",
-   "en": ""
+   "en": "The Phantom Thieves are an all-girl\nband of lovable burglars who have\nlately been causing quite a stir."
   },
   {
    "id": "0257.034",
@@ -270,14 +270,14 @@
    "speaker": "Yukiji?",
    "voice": 4632,
    "jp": "まあ、端的に言うと、\nキャッツ……",
-   "en": ""
+   "en": "Well, to put it simply... Cat's..."
   },
   {
    "id": "0257.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わわわ！　ストップ！　ストップ！\n『猫科動物の目』ですよね？",
-   "en": ""
+   "en": "Whoa whoa whoa! Stop! Stop! You\nmean \"Eyes of a Feline,\" right?"
   },
   {
    "id": "0257.036",
@@ -285,28 +285,28 @@
    "speaker": "Yukiji?",
    "voice": 4633,
    "jp": "日本語に訳すとそういうことかな。\nちゃんと犯行予告もきてるぞ！\nほら、これだ！",
-   "en": ""
+   "en": "Yeah, I guess that's what it'd be,\ntranslated. And they even sent a\ncalling card! Look, here it is!"
   },
   {
    "id": "0257.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なになに……\n『黄金のハリセンにチェックメイトや！』",
-   "en": ""
+   "en": "Let's see... \"Checkmate on\nthe Golden Harisen, ya hear!\""
   },
   {
    "id": "0257.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "読んでしまって言うのもアレですが……\n随分、ベタというかスレスレというか……",
-   "en": ""
+   "en": "I know I've already read it out,\nbut... it's awfully corny... or\ncutting it awfully close..."
   },
   {
    "id": "0257.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "で、なんなんですか？\nこの『黄金のハリセン』って……",
-   "en": ""
+   "en": "So what exactly is this \"Golden Harisen\"?"
   },
   {
    "id": "0257.040",
@@ -314,7 +314,7 @@
    "speaker": "Yukiji?",
    "voice": 4634,
    "jp": "それはね……何でも\nとある将軍家が、代々、家宝として\n受け継いでいるらしいのだけれど……",
-   "en": ""
+   "en": "Well... apparently it's a family\nheirloom, handed down for generations\nin a certain shogun's household..."
   },
   {
    "id": "0257.041",
@@ -322,14 +322,14 @@
    "speaker": "Yukiji?",
    "voice": 4635,
    "jp": "なにせ、ハリセンが\n全て黄金で出来ているんだから\nその時価総額たるや……",
-   "en": ""
+   "en": "See, the harisen is made entirely\nof gold, so its market value is..."
   },
   {
    "id": "0257.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "時価総額たるや？",
-   "en": ""
+   "en": "Its market value is...?"
   },
   {
    "id": "0257.043",
@@ -337,7 +337,7 @@
    "speaker": "(misc)",
    "voice": 4636,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0257.044",
@@ -345,7 +345,7 @@
    "speaker": "Yukiji?",
    "voice": 4637,
    "jp": "えーと、ゼロが、いち、に、さん……\nあー、面倒くさい！！",
-   "en": ""
+   "en": "Umm, the zeros go one, two,\nthree... Ugh, what a pain!!"
   },
   {
    "id": "0257.045",
@@ -353,14 +353,14 @@
    "speaker": "Yukiji?",
    "voice": 4638,
    "jp": "ゼロが沢山あるってことは\n私が毎晩飲んでも使い切れないぐらいの\nとにかくものすごい金額なのよ！！",
-   "en": ""
+   "en": "Lots of zeros means more than I could\nspend even drinking every night, so\nit's an insane amount, okay?!"
   },
   {
    "id": "0257.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それは……\nすごいですね、ははは……。",
-   "en": ""
+   "en": "Th-That's... amazing, hahaha..."
   },
   {
    "id": "0257.047",
@@ -368,7 +368,7 @@
    "speaker": "Yukiji?",
    "voice": 4639,
    "jp": "とにかく、そんなモノを盗まれたとなると\n私の刑事生活も日常生活もピンチになるの！",
-   "en": ""
+   "en": "Anyway, if something like that\ngets stolen, my detective career\nAND my daily life are in big trouble!"
   },
   {
    "id": "0257.048",
@@ -376,21 +376,21 @@
    "speaker": "Yukiji?",
    "voice": 4640,
    "jp": "さすがに、今月はピンチだから\nこれ以上、指をくわえて見ているわけにも\nいかないわけよ！",
-   "en": ""
+   "en": "I'm really strapped this month,\nso I can't just sit back and\ntwiddle my thumbs anymore!"
   },
   {
    "id": "0257.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……\n状況はよく分かりました。",
-   "en": ""
+   "en": "Uh, right... I understand the situation."
   },
   {
    "id": "0257.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（どこからどう見ても、\n桂先生の私的な事情な\n気もするんだけど……）",
-   "en": ""
+   "en": "(No matter how you look at it, this seems\nlike Ms. Katsura's personal problem...)"
   },
   {
    "id": "0257.051",
@@ -398,14 +398,14 @@
    "speaker": "Yukiji?",
    "voice": 4641,
    "jp": "そうと決まれば、綾崎君！\n対策会議よ！",
-   "en": ""
+   "en": "Then it's settled, Ayasaki-kun!\nStrategy meeting!"
   },
   {
    "id": "0257.052",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい！\nで、どこで会議するんですか？",
-   "en": ""
+   "en": "Y-Yes, ma'am! So, where are we meeting?"
   },
   {
    "id": "0257.053",
@@ -413,21 +413,21 @@
    "speaker": "Yukiji?",
    "voice": 4642,
    "jp": "決まってるじゃない！\n対策会議といえば『お酒』！\n『お酒』といえば居酒屋じゃない！！",
-   "en": ""
+   "en": "Isn't it obvious?! A strategy\nmeeting means \"booze\"! And\n\"booze\" means a bar, of course!!"
   },
   {
    "id": "0257.054",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、えーと……\n健全な青少年が読むお話で\nそういうところはマズいような……",
-   "en": ""
+   "en": "U-Umm... In a story for\nwholesome young readers, a place\nlike that might be a problem..."
   },
   {
    "id": "0257.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、それ以前に\n僕、まだ未成年ですよ！",
-   "en": ""
+   "en": "And before that, I'm still underage!"
   },
   {
    "id": "0257.056",
@@ -435,7 +435,7 @@
    "speaker": "Yukiji?",
    "voice": 4643,
    "jp": "う、うむむ……\nそれもそうね……危うく人の道を\n踏み外すところだったわ……",
-   "en": ""
+   "en": "Hmmm... Fair point... I nearly\nstrayed from the path of decency..."
   },
   {
    "id": "0257.057",
@@ -443,7 +443,7 @@
    "speaker": "(narrator/system)",
    "voice": 4626,
    "jp": "すでに、人の道を踏み外しているの\n間違いではないのか？",
-   "en": ""
+   "en": "Haven't you strayed from it already?"
   },
   {
    "id": "0257.058",
@@ -451,14 +451,14 @@
    "speaker": "Yukiji?",
    "voice": 4644,
    "jp": "じゃあ、牛丼屋に変更！！\n２４時間営業だし、アルコールもＯＫだし\n未成年が立ち入っても問題ないわよね！",
-   "en": ""
+   "en": "Then we'll switch to a beef bowl joint!!\nThey're open 24 hours, they serve\nalcohol, and minors can go in, no problem!"
   },
   {
    "id": "0257.059",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、まぁ……\nそれなら問題は無いと思いますが……",
-   "en": ""
+   "en": "W-Well... I suppose that\nwouldn't be a problem..."
   },
   {
    "id": "0257.060",
@@ -466,14 +466,14 @@
    "speaker": "Yukiji?",
    "voice": 4645,
    "jp": "ちなみにお代は綾崎君ね！\nさっきも言ったけど\n私、今月ピンチなんだよね。",
-   "en": ""
+   "en": "And by the way, you're\npaying, Ayasaki-kun! Like I\nsaid, I'm broke this month."
   },
   {
    "id": "0257.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、僕、お金持ってませんよ！",
-   "en": ""
+   "en": "Huh? But I don't have any money!"
   },
   {
    "id": "0257.062",
@@ -481,14 +481,14 @@
    "speaker": "Yukiji?",
    "voice": 4646,
    "jp": "上司の命令には絶対よ、綾崎君！！",
-   "en": ""
+   "en": "A superior's orders are\nabsolute, Ayasaki-kun!!"
   },
   {
    "id": "0257.063",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そんな\nむちゃくちゃですよ〜〜！！",
-   "en": ""
+   "en": "Th-That's totally outrageous~!!"
   },
   {
    "id": "0257.064",
@@ -496,7 +496,7 @@
    "speaker": "(narrator/system)",
    "voice": 4627,
    "jp": "まぁ、少年よ\n大人の世界ではよくあることだ",
-   "en": ""
+   "en": "Well, young man, that's just\nhow the adult world works."
   }
  ]
 }

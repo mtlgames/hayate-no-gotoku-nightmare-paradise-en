@@ -5,13 +5,13 @@
    "id": "0285.n00",
    "form": "place",
    "jp": "市街地\n",
-   "en": ""
+   "en": "City Streets"
   },
   {
    "id": "0285.n01",
    "form": "place",
    "jp": "校門前\n",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "0285.n02",
@@ -225,13 +225,13 @@
    "id": "0285.026",
    "form": "msg",
    "jp": "ビルの名前が彫られている\n彫ってある字は……\nんー、わからないな……。",
-   "en": ""
+   "en": "The building's name is carved\nhere. The carved letters say...\nHmm, I can't make it out..."
   },
   {
    "id": "0285.027",
    "form": "msg",
    "jp": "この辺りは高級な建物が多くて\n警備も厳重そうだ……。",
-   "en": ""
+   "en": "There are a lot of upscale buildings\naround here, and security looks tight..."
   }
  ]
 }

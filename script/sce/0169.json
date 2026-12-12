@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "黒マントの男……真犯人は\nいったいどこへ？",
-   "en": ""
+   "en": "The man in the black cape...\nWhere did the real culprit go?"
   },
   {
    "id": "0169.001",
@@ -14,14 +14,14 @@
    "speaker": "Maria",
    "voice": 3343,
    "jp": "残念ながら、闇夜の中へ\n姿を消しました。",
-   "en": ""
+   "en": "Unfortunately, he vanished\ninto the dark of night."
   },
   {
    "id": "0169.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃ、事件の真相は\n分からずじまいですか……。",
-   "en": ""
+   "en": "Then we'll never find out\nthe truth behind this case..."
   },
   {
    "id": "0169.003",
@@ -29,14 +29,14 @@
    "speaker": "Maria",
    "voice": 3344,
    "jp": "でも、ナギも無事に\n見つかったことですし。",
-   "en": ""
+   "en": "But at least Nagi has been found safe."
   },
   {
    "id": "0169.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ！　いったい今まで\nお嬢様はどこにいたんですか？",
-   "en": ""
+   "en": "Ah! Milady, where on earth\nwere you this whole time?"
   },
   {
    "id": "0169.005",
@@ -44,7 +44,7 @@
    "speaker": "Nagi",
    "voice": 3350,
    "jp": "そ、それはだな……。",
-   "en": ""
+   "en": "W-Well, you see..."
   },
   {
    "id": "0169.006",
@@ -52,14 +52,14 @@
    "speaker": "Maria",
    "voice": 3345,
    "jp": "どうやら、ずっと大広間に\nいたみたいなんです。",
-   "en": ""
+   "en": "It seems she was in the\ngreat hall the entire time."
   },
   {
    "id": "0169.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ？　でも、大広間は\n何度も探しましたけど、\nお嬢様の姿はありませんでしたよ。",
-   "en": ""
+   "en": "Huh? But we searched the great hall\nover and over, and Milady wasn't there."
   },
   {
    "id": "0169.008",
@@ -67,7 +67,7 @@
    "speaker": "Nagi",
    "voice": 3351,
    "jp": "こ、細かいことは気にするな！",
-   "en": ""
+   "en": "D-Don't worry about the details!"
   },
   {
    "id": "0169.009",
@@ -75,7 +75,7 @@
    "speaker": "(narrator/system)",
    "voice": 3360,
    "jp": "実は、大広間のソファの後ろに\n落ちたマリアへのプレゼントを\n取ろうとした時に……",
-   "en": ""
+   "en": "The truth is, when she tried to grab\nMaria's present, which had fallen\nbehind the sofa in the great hall..."
   },
   {
    "id": "0169.010",
@@ -83,7 +83,7 @@
    "speaker": "(narrator/system)",
    "voice": 3361,
    "jp": "勢いあまって壁に激突！\nマリア達に発見されるまで\n気を失っていたナギであった。",
-   "en": ""
+   "en": "...she overdid it and slammed into\nthe wall! Nagi was out cold until\nMaria and the others found her."
   },
   {
    "id": "0169.011",
@@ -91,7 +91,7 @@
    "speaker": "(narrator/system)",
    "voice": 3362,
    "jp": "ふぅ〜やれやれなヤツらだぜ〜。",
-   "en": ""
+   "en": "Phew~ What a bunch, I tell ya~"
   },
   {
    "id": "0169.012",
@@ -99,14 +99,14 @@
    "speaker": "Nagi",
    "voice": 3352,
    "jp": "余興はここまでだ！\n実はマリアをびっくりさせることが\nあるのだ！",
-   "en": ""
+   "en": "Enough of the sideshow! The truth is, I\nhave something to surprise Maria with!"
   },
   {
    "id": "0169.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "サプライズパーティーの\nことでしたら……",
-   "en": ""
+   "en": "If it's about the surprise party..."
   },
   {
    "id": "0169.014",
@@ -114,7 +114,7 @@
    "speaker": "Maria",
    "voice": 3346,
    "jp": "シー！　ハヤテ君！\nここは驚いた顔をして\nあげましょう。",
-   "en": ""
+   "en": "Shh! Hayate-kun! Let's put\non a surprised face for her."
   },
   {
    "id": "0169.015",
@@ -122,14 +122,14 @@
    "speaker": "Nagi",
    "voice": 3353,
    "jp": "そこ！\n何をこそこそしゃべってるのだ？",
-   "en": ""
+   "en": "You there! What are you\ntwo whispering about?"
   },
   {
    "id": "0169.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、何でもないです！\nそれより、びっくりさせることって\nいったい何ですか〜？",
-   "en": ""
+   "en": "N-Nothing at all! More importantly,\nwhat's this surprise, I wonder~?"
   },
   {
    "id": "0169.017",
@@ -137,7 +137,7 @@
    "speaker": "Maria",
    "voice": 3347,
    "jp": "ハヤテ君、ちょっと\nしらじらしすぎますよ……。",
-   "en": ""
+   "en": "Hayate-kun, that's a little too obvious..."
   },
   {
    "id": "0169.018",
@@ -145,7 +145,7 @@
    "speaker": "Nagi",
    "voice": 3354,
    "jp": "聞いて驚け！　実は\nマリアに内緒でサプライズ\nパーティーを準備してたのだ！",
-   "en": ""
+   "en": "Prepare to be amazed! I secretly\nprepared a surprise party for Maria!"
   },
   {
    "id": "0169.019",
@@ -153,7 +153,7 @@
    "speaker": "Nagi",
    "voice": 3355,
    "jp": "マリア、いつもありがとう。\nこれは私からの感謝の気持ちだ。\nありがたく受け取るがいい！",
-   "en": ""
+   "en": "Maria, thank you for everything. This\nis my gratitude. Accept it with thanks!"
   },
   {
    "id": "0169.020",
@@ -161,7 +161,7 @@
    "speaker": "Maria",
    "voice": 3348,
    "jp": "ナギ……嬉しい。\n本当にありがとう！",
-   "en": ""
+   "en": "Nagi... I'm so happy. Thank you so much!"
   },
   {
    "id": "0169.021",
@@ -169,7 +169,7 @@
    "speaker": "Nagi",
    "voice": 3356,
    "jp": "な、泣くなっ。",
-   "en": ""
+   "en": "D-Don't cry."
   },
   {
    "id": "0169.022",
@@ -177,7 +177,7 @@
    "speaker": "Maria",
    "voice": 3349,
    "jp": "ナギ……！",
-   "en": ""
+   "en": "Nagi...!"
   },
   {
    "id": "0169.023",
@@ -185,7 +185,7 @@
    "speaker": "Nagi",
    "voice": 3357,
    "jp": "わっ！　だ、抱きつくな！",
-   "en": ""
+   "en": "Wah! D-Don't hug me!"
   },
   {
    "id": "0169.024",
@@ -193,7 +193,7 @@
    "speaker": "Hinagiku",
    "voice": 3340,
    "jp": "一時はどうなるかと\n思ったけど……うっ……。",
-   "en": ""
+   "en": "For a while there, I didn't know\nwhat would happen... *sniff*..."
   },
   {
    "id": "0169.025",
@@ -201,7 +201,7 @@
    "speaker": "Ayumu",
    "voice": 3338,
    "jp": "あれ〜？\nヒナさん、もらい泣きかな？",
-   "en": ""
+   "en": "Huh~? Hina-san, are you\ncrying along with her, maybe?"
   },
   {
    "id": "0169.026",
@@ -209,7 +209,7 @@
    "speaker": "Hinagiku",
    "voice": 3341,
    "jp": "な、泣いてなんかないわよ！",
-   "en": ""
+   "en": "I-I'm not crying!"
   },
   {
    "id": "0169.027",
@@ -217,7 +217,7 @@
    "speaker": "Sakuya",
    "voice": 3358,
    "jp": "カッコつけてもバレバレやで。",
-   "en": ""
+   "en": "Actin' all cool ain't foolin' anybody."
   },
   {
    "id": "0169.028",
@@ -225,7 +225,7 @@
    "speaker": "Ayumu",
    "voice": 3339,
    "jp": "あれ〜？　そういう愛沢さんも\n目元がキラキラしてるよ？",
-   "en": ""
+   "en": "Huh~? But Aizawa-san, your eyes\nare all sparkly too, aren't they?"
   },
   {
    "id": "0169.029",
@@ -233,7 +233,7 @@
    "speaker": "Sakuya",
    "voice": 3359,
    "jp": "じゃ、じゃかましいわ！",
-   "en": ""
+   "en": "Sh-Shut your trap!"
   },
   {
    "id": "0169.030",
@@ -241,35 +241,35 @@
    "speaker": "Isumi",
    "voice": 3342,
    "jp": "ふふっ。色々ありましたが、\nこれで一件落着ですね？",
-   "en": ""
+   "en": "Hehe. A lot happened, but now\nthe case is closed, is it not?"
   },
   {
    "id": "0169.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ですね。なんだか僕まで\n目に汗が……だんだん視界が\nぼやけて……えっ？　えぇっ！？",
-   "en": ""
+   "en": "Indeed. Somehow even my eyes\nare sweating... My vision's\ngetting blurry... Huh? Whaaat?!"
   },
   {
    "id": "0169.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "体が宙に浮いてるっ！\nまさか……屋上から落ちてる状態！？",
-   "en": ""
+   "en": "I'm floating in midair! Don't tell\nme... I'm falling off the roof?!"
   },
   {
    "id": "0169.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さっき見たのは、噂で聞いてた\n死の今際に見るという……走馬灯？\n一瞬の幻覚？　僕の願望？",
-   "en": ""
+   "en": "Was that what they say you see at\ndeath's door... my life flashing before my\neyes? An illusion? My wishful thinking?"
   },
   {
    "id": "0169.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それにしても、ぜんぜん\n地上が見えてこないぞ。\nどこまで落ちてくんだ……。",
-   "en": ""
+   "en": "Even so, the ground's nowhere in\nsight. How far am I going to fall..."
   },
   {
    "id": "0169.035",
@@ -277,7 +277,7 @@
    "speaker": "(narrator/system)",
    "voice": 3363,
    "jp": "かくして、迷探偵ハヤテの\n悪夢は果てしなく\n続いていくのだった……。",
-   "en": ""
+   "en": "And so, the nightmare of Hayate, the\ngreat defective, went on without end..."
   }
  ]
 }

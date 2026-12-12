@@ -14,7 +14,7 @@
    "speaker": "Isumi",
    "voice": 5522,
    "jp": "……助かりましたね。",
-   "en": ""
+   "en": "...We were saved."
   },
   {
    "id": "0328.002",
@@ -22,14 +22,14 @@
    "speaker": "Sakuya",
    "voice": 5572,
    "jp": "ホンマありがとなハヤテ！",
-   "en": ""
+   "en": "Thanks a ton, Hayate, seriously!"
   },
   {
    "id": "0328.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……ですけど……\nロボット、壊れちゃいましたね……",
-   "en": ""
+   "en": "Y-Yes... but... the robot got wrecked..."
   },
   {
    "id": "0328.004",
@@ -37,7 +37,7 @@
    "speaker": "Sakuya",
    "voice": 5573,
    "jp": "なに言うとんねん！\nロボットをキック一発で倒すとは\nさすが、ハヤテやないか！",
-   "en": ""
+   "en": "What're ya talkin' about? Takin' down a\nrobot with one kick! That's our Hayate!"
   },
   {
    "id": "0328.005",
@@ -45,14 +45,14 @@
    "speaker": "Nagi",
    "voice": 5558,
    "jp": "そうだぞ、ハヤテ！\n見事な一撃だった！",
-   "en": ""
+   "en": "That's right, Hayate!\nThat was a splendid blow!"
   },
   {
    "id": "0328.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様！　すいません……",
-   "en": ""
+   "en": "M-Milady! I'm sorry..."
   },
   {
    "id": "0328.007",
@@ -60,7 +60,7 @@
    "speaker": "Nagi",
    "voice": 5559,
    "jp": "あやまることはない！\n私は今、感動しているのだから！",
-   "en": ""
+   "en": "There's no need to apologize!\nI'm deeply moved right now!"
   },
   {
    "id": "0328.008",
@@ -75,7 +75,7 @@
    "speaker": "Nagi",
    "voice": 5560,
    "jp": "巨大ロボットに立ち向かう\n正義の味方……必殺技でロボットと戦い\nヒロインを救い出す……",
-   "en": ""
+   "en": "A hero of justice who stands up to a\ngiant robot... fights it with a special\nmove and rescues the heroine..."
   },
   {
    "id": "0328.010",
@@ -83,7 +83,7 @@
    "speaker": "Nagi",
    "voice": 5561,
    "jp": "ものすごく\nシビれる物語ではないか！",
-   "en": ""
+   "en": "Isn't that a thrilling story?!"
   },
   {
    "id": "0328.011",
@@ -91,7 +91,7 @@
    "speaker": "Maria",
    "voice": 5549,
    "jp": "ナギも、満足しているようですし。",
-   "en": ""
+   "en": "And Nagi seems satisfied, too."
   },
   {
    "id": "0328.012",
@@ -99,7 +99,7 @@
    "speaker": "Nagi",
    "voice": 5562,
    "jp": "うむ、ロボットはまた作ればいいが\n戦いまでは作ることはできないからな！",
-   "en": ""
+   "en": "Mm! A robot can always be built again,\nbut a battle like that can't be built!"
   },
   {
    "id": "0328.013",
@@ -107,21 +107,21 @@
    "speaker": "Isumi",
    "voice": 5523,
    "jp": "よかったですね……ハヤテさま",
-   "en": ""
+   "en": "Isn't that wonderful... Hayate-sama."
   },
   {
    "id": "0328.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい。",
-   "en": ""
+   "en": "Y-Yes."
   },
   {
    "id": "0328.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ほ、本当にこれでよかったのかな？）",
-   "en": ""
+   "en": "(I-Is this really okay?)"
   },
   {
    "id": "0328.016",
@@ -129,7 +129,7 @@
    "speaker": "Nagi",
    "voice": 5563,
    "jp": "よし、それじゃ私は行くぞ！\nまたロボットの作り直しだな！",
-   "en": ""
+   "en": "Right, I'm off, then! Time\nto rebuild the robot!"
   },
   {
    "id": "0328.017",
@@ -137,7 +137,7 @@
    "speaker": "Maria",
    "voice": 5550,
    "jp": "そうですね。",
-   "en": ""
+   "en": "Indeed."
   },
   {
    "id": "0328.018",
@@ -145,14 +145,14 @@
    "speaker": "Nagi",
    "voice": 5564,
    "jp": "では、さらばだ！",
-   "en": ""
+   "en": "Farewell, then!"
   },
   {
    "id": "0328.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とにかく、お嬢様たちには\nご満足いただけたようですね。",
-   "en": ""
+   "en": "Anyway, it looks like Milady\nand the others are satisfied."
   },
   {
    "id": "0328.020",
@@ -160,7 +160,7 @@
    "speaker": "Isumi",
    "voice": 5524,
    "jp": "はい。\nハヤテさま……素敵でしたよ。",
-   "en": ""
+   "en": "Yes. Hayate-sama... you were wonderful."
   },
   {
    "id": "0328.021",
@@ -168,14 +168,14 @@
    "speaker": "Sakuya",
    "voice": 5583,
    "jp": "ウチから助けてくれるやなんて\n自分、そんなにウチのことを……\nその……ありがとな。",
-   "en": ""
+   "en": "Ya saved me first... So ya really feel\nthat way about me... Um... thanks."
   },
   {
    "id": "0328.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "べ、別にそんなつもりは……\nねえ、伊澄さん。",
-   "en": ""
+   "en": "I-It's not like I meant anything\nby it... Right, Isumi-san?"
   },
   {
    "id": "0328.023",
@@ -183,14 +183,14 @@
    "speaker": "Isumi",
    "voice": 5580,
    "jp": "ハヤテさまのお気持ちは\n私には分かりかねます。",
-   "en": ""
+   "en": "I am afraid I cannot know\nhow you feel, Hayate-sama."
   },
   {
    "id": "0328.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……伊澄さん？",
-   "en": ""
+   "en": "Huh... Isumi-san?"
   },
   {
    "id": "0328.025",
@@ -198,14 +198,14 @@
    "speaker": "Sakuya",
    "voice": 5584,
    "jp": "それにしても、やっぱり\nウチらが集まると、どんな事件も\n一発で解決やな！",
-   "en": ""
+   "en": "Still, when we team up, there ain't\na case we can't crack in one go!"
   },
   {
    "id": "0328.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "へ！？　いえ、\n解決は、僕たち二人が……。",
-   "en": ""
+   "en": "Huh?! No, the two of us\nwere the ones who solved..."
   },
   {
    "id": "0328.027",
@@ -213,14 +213,14 @@
    "speaker": "Sakuya",
    "voice": 5585,
    "jp": "もー、何、照れとるんやハヤテ\nさあ、次の事件が待っとるで！",
-   "en": ""
+   "en": "Aw, quit bein' shy, Hayate!\nC'mon, the next case is waitin'!"
   },
   {
    "id": "0328.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ちょ、ちょっと待ってください！",
-   "en": ""
+   "en": "Huh? W-Wait a second!"
   },
   {
    "id": "0328.029",
@@ -228,14 +228,14 @@
    "speaker": "Isumi",
    "voice": 5581,
    "jp": "行ってらっしゃいませ、ハヤテさま。",
-   "en": ""
+   "en": "Have a safe trip, Hayate-sama."
   },
   {
    "id": "0328.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、伊澄さんまで！？",
-   "en": ""
+   "en": "E-Even you, Isumi-san?!"
   },
   {
    "id": "0328.031",
@@ -243,7 +243,7 @@
    "speaker": "Sakuya",
    "voice": 5586,
    "jp": "せや、次の事件の前に\nもう一度、救出の演出考えなアカンな！",
-   "en": ""
+   "en": "Right, before the next case, we gotta\nwork out the rescue scene again!"
   },
   {
    "id": "0328.032",
@@ -258,7 +258,7 @@
    "speaker": "Isumi",
    "voice": 5582,
    "jp": "それは名案ですね。",
-   "en": ""
+   "en": "What a splendid idea."
   },
   {
    "id": "0328.034",
@@ -266,7 +266,7 @@
    "speaker": "Sakuya",
    "voice": 5587,
    "jp": "せやな、もっと派手な演出にして……",
-   "en": ""
+   "en": "Yeah, we'll make it way flashier..."
   },
   {
    "id": "0328.035",
@@ -274,7 +274,7 @@
    "speaker": "Sakuya",
    "voice": 5588,
    "jp": "あのコースターの上から飛び降りて\n三回転ひねりにしてな、着地した時に\n十メートルは炎が上がる爆発をやな……",
-   "en": ""
+   "en": "Ya jump off the top of that coaster,\ndo a triple twist, and when ya land,\na ten-meter fireball goes up..."
   },
   {
    "id": "0328.036",
@@ -288,7 +288,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（僕、いったいどうなるんでしょう……）",
-   "en": ""
+   "en": "(What on earth is going to become of me...)"
   },
   {
    "id": "0328.038",
@@ -296,7 +296,7 @@
    "speaker": "(narrator/system)",
    "voice": 5589,
    "jp": "結局、ハヤテと咲夜の\n救出演出の練習は続くのだった……",
-   "en": ""
+   "en": "And so Hayate and Sakuya's rescue-scene\nrehearsals went on and on..."
   }
  ]
 }

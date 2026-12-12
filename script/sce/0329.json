@@ -14,7 +14,7 @@
    "speaker": "Isumi",
    "voice": 5522,
    "jp": "……助かりましたね。",
-   "en": ""
+   "en": "...We were saved."
   },
   {
    "id": "0329.002",
@@ -22,14 +22,14 @@
    "speaker": "Hinagiku",
    "voice": 5590,
    "jp": "本当に、ありがとうハヤテ君！",
-   "en": ""
+   "en": "Thank you so much, Hayate-kun!"
   },
   {
    "id": "0329.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……ですけど……\nロボット、壊れちゃいましたね……",
-   "en": ""
+   "en": "Y-Yes... but... the robot got wrecked..."
   },
   {
    "id": "0329.004",
@@ -37,7 +37,7 @@
    "speaker": "Hinagiku",
    "voice": 5591,
    "jp": "何、言ってるのよ。\nロボットをキックで倒すなんて\nさすが、ハヤテ君じゃない！",
-   "en": ""
+   "en": "What are you talking about?\nTaking down a robot with a kick!\nThat's Hayate-kun for you!"
   },
   {
    "id": "0329.005",
@@ -45,14 +45,14 @@
    "speaker": "Nagi",
    "voice": 5558,
    "jp": "そうだぞ、ハヤテ！\n見事な一撃だった！",
-   "en": ""
+   "en": "That's right, Hayate!\nThat was a splendid blow!"
   },
   {
    "id": "0329.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様！　すいません……",
-   "en": ""
+   "en": "M-Milady! I'm sorry..."
   },
   {
    "id": "0329.007",
@@ -60,7 +60,7 @@
    "speaker": "Nagi",
    "voice": 5559,
    "jp": "あやまることはない！\n私は今、感動しているのだから！",
-   "en": ""
+   "en": "There's no need to apologize!\nI'm deeply moved right now!"
   },
   {
    "id": "0329.008",
@@ -75,7 +75,7 @@
    "speaker": "Nagi",
    "voice": 5560,
    "jp": "巨大ロボットに立ち向かう\n正義の味方……必殺技でロボットと戦い\nヒロインを救い出す……",
-   "en": ""
+   "en": "A hero of justice who stands up to a\ngiant robot... fights it with a special\nmove and rescues the heroine..."
   },
   {
    "id": "0329.010",
@@ -83,7 +83,7 @@
    "speaker": "Nagi",
    "voice": 5561,
    "jp": "ものすごく\nシビれる物語ではないか！",
-   "en": ""
+   "en": "Isn't that a thrilling story?!"
   },
   {
    "id": "0329.011",
@@ -91,7 +91,7 @@
    "speaker": "Maria",
    "voice": 5549,
    "jp": "ナギも、満足しているようですし。",
-   "en": ""
+   "en": "And Nagi seems satisfied, too."
   },
   {
    "id": "0329.012",
@@ -99,7 +99,7 @@
    "speaker": "Nagi",
    "voice": 5562,
    "jp": "うむ、ロボットはまた作ればいいが\n戦いまでは作ることはできないからな！",
-   "en": ""
+   "en": "Mm! A robot can always be built again,\nbut a battle like that can't be built!"
   },
   {
    "id": "0329.013",
@@ -107,21 +107,21 @@
    "speaker": "Isumi",
    "voice": 5523,
    "jp": "よかったですね……ハヤテさま",
-   "en": ""
+   "en": "Isn't that wonderful... Hayate-sama."
   },
   {
    "id": "0329.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい。",
-   "en": ""
+   "en": "Y-Yes."
   },
   {
    "id": "0329.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ほ、本当にこれでよかったのかな？）",
-   "en": ""
+   "en": "(I-Is this really okay?)"
   },
   {
    "id": "0329.016",
@@ -129,7 +129,7 @@
    "speaker": "Nagi",
    "voice": 5563,
    "jp": "よし、それじゃ私は行くぞ！\nまたロボットの作り直しだな！",
-   "en": ""
+   "en": "Right, I'm off, then! Time\nto rebuild the robot!"
   },
   {
    "id": "0329.017",
@@ -137,7 +137,7 @@
    "speaker": "Maria",
    "voice": 5550,
    "jp": "そうですね。",
-   "en": ""
+   "en": "Indeed."
   },
   {
    "id": "0329.018",
@@ -145,14 +145,14 @@
    "speaker": "Nagi",
    "voice": 5564,
    "jp": "では、さらばだ！",
-   "en": ""
+   "en": "Farewell, then!"
   },
   {
    "id": "0329.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とにかく、お嬢様たちには\nご満足いただけたようですね。",
-   "en": ""
+   "en": "Anyway, it looks like Milady\nand the others are satisfied."
   },
   {
    "id": "0329.020",
@@ -160,7 +160,7 @@
    "speaker": "Isumi",
    "voice": 5524,
    "jp": "はい。\nハヤテさま……素敵でしたよ。",
-   "en": ""
+   "en": "Yes. Hayate-sama... you were wonderful."
   },
   {
    "id": "0329.021",
@@ -168,7 +168,7 @@
    "speaker": "(narrator/system)",
    "voice": 5600,
    "jp": "そして、時は流れ……",
-   "en": ""
+   "en": "And time passed..."
   },
   {
    "id": "0329.022",
@@ -176,7 +176,7 @@
    "speaker": "Hinagiku",
    "voice": 5592,
    "jp": "さぁ、私の教育パビリオンが\n完成したわよ！",
-   "en": ""
+   "en": "There! My Education Pavilion is finished!"
   },
   {
    "id": "0329.023",
@@ -184,14 +184,14 @@
    "speaker": "Hinagiku",
    "voice": 5593,
    "jp": "ハヤテ君！　どうしたの？\nもうギブアップ？",
-   "en": ""
+   "en": "Hayate-kun! What's\nwrong? Giving up already?"
   },
   {
    "id": "0329.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ、はぁ……\nもう勘弁してくれませんか？",
-   "en": ""
+   "en": "*pant, pant*... Could you\nplease give me a break already?"
   },
   {
    "id": "0329.025",
@@ -199,14 +199,14 @@
    "speaker": "Hinagiku",
    "voice": 5594,
    "jp": "ダメよ。やっと、こんな素敵な\n教育パビリオンが完成して\n今日から、テニスし放題なんだから。",
-   "en": ""
+   "en": "No way. This wonderful Education\nPavilion is finally finished, and\nfrom today on, it's unlimited tennis!"
   },
   {
    "id": "0329.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ま、まさか、ヒナギクさんの\nパビリオンの目的って……）",
-   "en": ""
+   "en": "(D-Don't tell me the real purpose\nof Hinagiku-san's pavilion is...)"
   },
   {
    "id": "0329.027",
@@ -214,14 +214,14 @@
    "speaker": "Isumi",
    "voice": 5598,
    "jp": "ハヤテさま、がんばって下さい。",
-   "en": ""
+   "en": "Hayate-sama, please do your best."
   },
   {
    "id": "0329.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "もう、がんばってるんですけど……\nそろそろ、終わりにしませんか？\nヒナギクさん……",
-   "en": ""
+   "en": "I am doing my best... Shall we\nwrap it up soon, Hinagiku-san...?"
   },
   {
    "id": "0329.029",
@@ -229,14 +229,14 @@
    "speaker": "Hinagiku",
    "voice": 5595,
    "jp": "ふぅ……わかったわ。",
-   "en": ""
+   "en": "Phew... All right."
   },
   {
    "id": "0329.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ほんとですか！\nやっと、終わった……",
-   "en": ""
+   "en": "Really?! It's finally over..."
   },
   {
    "id": "0329.031",
@@ -244,14 +244,14 @@
    "speaker": "Hinagiku",
    "voice": 5596,
    "jp": "あ、勘違いしないで。\n１５分休憩したら、再開よ！",
-   "en": ""
+   "en": "Oh, don't get the wrong idea. After\na 15-minute break, we start again!"
   },
   {
    "id": "0329.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "0329.033",
@@ -259,14 +259,14 @@
    "speaker": "Hinagiku",
    "voice": 5597,
    "jp": "もう、逃がさないんだから。\n覚悟するように、ね、ハヤテ君♪",
-   "en": ""
+   "en": "I'm not letting you get away now.\nBrace yourself, okay, Hayate-kun~?"
   },
   {
    "id": "0329.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そんな……",
-   "en": ""
+   "en": "Y-You can't mean it..."
   },
   {
    "id": "0329.035",
@@ -274,14 +274,14 @@
    "speaker": "Isumi",
    "voice": 5599,
    "jp": "ハヤテさま、ファイトです。",
-   "en": ""
+   "en": "Hayate-sama, fight on."
   },
   {
    "id": "0329.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "もう、ファイトは\n一発も残っていませんよ……",
-   "en": ""
+   "en": "I don't have a single ounce\nof fight left in me..."
   },
   {
    "id": "0329.037",
@@ -289,7 +289,7 @@
    "speaker": "(narrator/system)",
    "voice": 5601,
    "jp": "こうして二人のテニス勝負と\n一人の少女の健気な応援は\n続くのであった。",
-   "en": ""
+   "en": "And so the tennis duel between\nthe two, and one girl's devoted\ncheering, went on and on."
   }
  ]
 }

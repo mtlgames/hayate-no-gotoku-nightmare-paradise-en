@@ -5,40 +5,40 @@
    "id": "0277.n00",
    "form": "place",
    "jp": "テニスコート\n",
-   "en": ""
+   "en": "Tennis Court"
   },
   {
    "id": "0277.n01",
    "form": "place",
    "jp": "市街地\n",
-   "en": ""
+   "en": "City Streets"
   },
   {
    "id": "0277.n02",
    "form": "place",
    "jp": "校門前\n",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "0277.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "へぇ、立派なテニスコートが……\nって、どこかで見たような風景だけど……\nま、いいか。",
-   "en": ""
+   "en": "Wow, a fancy tennis court... Wait, this\nscenery looks kind of familiar... Oh well."
   },
   {
    "id": "0277.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず、この辺りも調べてみよう。",
-   "en": ""
+   "en": "For now, I'll check this area too."
   },
   {
    "id": "0277.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、皆さん。\nおはようございます！",
-   "en": ""
+   "en": "Ah, everyone. Good morning!"
   },
   {
    "id": "0277.003",
@@ -46,14 +46,14 @@
    "speaker": "Izumi?",
    "voice": 4878,
    "jp": "お、ハヤ太くんだ！\nおっはよー！",
-   "en": ""
+   "en": "Oh, it's Hayata-kun! Mornin'!"
   },
   {
    "id": "0277.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ところで、皆さんはここでなにを？",
-   "en": ""
+   "en": "By the way, what are you all doing here?"
   },
   {
    "id": "0277.005",
@@ -61,14 +61,14 @@
    "speaker": "Miki or Risa?",
    "voice": 4909,
    "jp": "みてわからないのか？\n朝練がはじまるのをまっているんだ。",
-   "en": ""
+   "en": "Can't you tell? We're waiting\nfor morning practice to start."
   },
   {
    "id": "0277.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "皆さんで朝練ですか……。",
-   "en": ""
+   "en": "Morning practice, all of you...?"
   },
   {
    "id": "0277.007",
@@ -76,7 +76,7 @@
    "speaker": "Izumi?",
    "voice": 4879,
    "jp": "違うよ、ハヤ太くん！\nヒナちゃんが練習はじめるのを\n待ってるんだよ〜！",
-   "en": ""
+   "en": "No, no, Hayata-kun! We're waiting\nfor Hina-chan to start practicing~!"
   },
   {
    "id": "0277.008",
@@ -84,7 +84,7 @@
    "speaker": "Miki or Risa?",
    "voice": 4910,
    "jp": "少なくとも\nテニスの練習はしないな。",
-   "en": ""
+   "en": "We won't be practicing\ntennis ourselves, at least."
   },
   {
    "id": "0277.009",
@@ -99,14 +99,14 @@
    "speaker": "Risa or Miki?",
    "voice": 4894,
    "jp": "ハヤ太君も、一緒に待つ？",
-   "en": ""
+   "en": "Want to wait with us, Hayata-kun?"
   },
   {
    "id": "0277.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ、僕はちょっと……\nそれにしても、皆さん\n仲がいいんですね？",
-   "en": ""
+   "en": "N-No, I'll pass... You all sure\nget along well, don't you?"
   },
   {
    "id": "0277.012",
@@ -114,7 +114,7 @@
    "speaker": "Miki or Risa?",
    "voice": 4911,
    "jp": "まぁ、くされ縁ってやつかな。",
-   "en": ""
+   "en": "Well, we're kinda stuck\nwith each other, I guess."
   },
   {
    "id": "0277.013",
@@ -122,7 +122,7 @@
    "speaker": "Izumi?",
    "voice": 4880,
    "jp": "でも、愛沢さんたちも\nすごく仲がいいよ〜！",
-   "en": ""
+   "en": "But Aizawa-san and her friends\nget along super well too~!"
   },
   {
    "id": "0277.014",
@@ -130,21 +130,21 @@
    "speaker": "Risa or Miki?",
    "voice": 4895,
    "jp": "そうだな、あの６人は\n部活も一緒だしな。",
-   "en": ""
+   "en": "That's right. Those six\nare in the same club, too."
   },
   {
    "id": "0277.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうなんですか……",
-   "en": ""
+   "en": "Is that so..."
   },
   {
    "id": "0277.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（仲のいい６人……か）",
-   "en": ""
+   "en": "(A close group of six... huh.)"
   },
   {
    "id": "0277.017",
@@ -152,32 +152,32 @@
    "speaker": "Izumi?",
    "voice": 4881,
    "jp": "お、ハヤ太くん！\n一緒に朝練する気になった？",
-   "en": ""
+   "en": "Oh, Hayata-kun! Changed your mind\nabout morning practice with us?"
   },
   {
    "id": "0277.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ……",
-   "en": ""
+   "en": "N-No..."
   },
   {
    "id": "0277.019",
    "form": "msg",
    "jp": "ハードコートって\n転ぶと痛いんですよね",
-   "en": ""
+   "en": "Hard courts really hurt\nwhen you fall on them."
   },
   {
    "id": "0277.020",
    "form": "msg",
    "jp": "少し、ネットの張りが弱いかも\nしれないな……",
-   "en": ""
+   "en": "The net might be a little slack..."
   },
   {
    "id": "0277.021",
    "form": "msg",
    "jp": "緑に囲まれたテニスコートって\nなんだか素敵ですね。",
-   "en": ""
+   "en": "A tennis court surrounded\nby greenery is kind of lovely."
   }
  ]
 }

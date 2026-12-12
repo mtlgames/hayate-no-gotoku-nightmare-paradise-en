@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……ここは、一体……？\n……空に……海？！\nおまけに、あのお城は……！",
-   "en": ""
+   "en": "...Where on earth am I...?\n...The sky... the sea?!\nAnd on top of that, that castle...!"
   },
   {
    "id": "0161.001",
@@ -14,7 +14,7 @@
    "speaker": "Maria",
    "voice": 3046,
    "jp": "……ハヤテ君？",
-   "en": ""
+   "en": "...Hayate-kun?"
   },
   {
    "id": "0161.002",
@@ -22,14 +22,14 @@
    "speaker": "Nagi",
    "voice": 3084,
    "jp": "さっきから、いったい何を\nブツブツ言っておるのだ。",
-   "en": ""
+   "en": "What have you been muttering\nabout all this time?"
   },
   {
    "id": "0161.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え！？　あ、お嬢様！\nそれにマリアさんも！",
-   "en": ""
+   "en": "Huh?! Ah, Milady! And Maria-san too!"
   },
   {
    "id": "0161.004",
@@ -37,14 +37,14 @@
    "speaker": "Maria",
    "voice": 3047,
    "jp": "……ハヤテ君、\nいきなりどうかしたんですか？",
-   "en": ""
+   "en": "...Hayate-kun, is something\nthe matter all of a sudden?"
   },
   {
    "id": "0161.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あの〜、\nつかぬことをお伺いしますが、\nここはどこなんでしょう？",
-   "en": ""
+   "en": "U-Um, this may be an odd\nquestion, but... where are we?"
   },
   {
    "id": "0161.006",
@@ -52,7 +52,7 @@
    "speaker": "Nagi",
    "voice": 3085,
    "jp": "何を寝ぼけたこと言ってるのだ？\nこないだ買った城に、\n旅行に来たのではないか。",
-   "en": ""
+   "en": "What are you half asleep for?\nWe came on a trip to the castle I\nbought the other day, didn't we?"
   },
   {
    "id": "0161.007",
@@ -60,28 +60,28 @@
    "speaker": "Maria",
    "voice": 3048,
    "jp": "……もしかして、\n慣れない飛行機で酔っちゃいました？",
-   "en": ""
+   "en": "...Could it be you got airsick?\nYou're not used to planes, after all."
   },
   {
    "id": "0161.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　あ、いえ！\n何でもありません！",
-   "en": ""
+   "en": "Huh? Ah, no! It's nothing!"
   },
   {
    "id": "0161.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（これって、旅行の夢……かな？）",
-   "en": ""
+   "en": "(So this is... a travel dream, I guess?)"
   },
   {
    "id": "0161.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわぁ〜。\nお屋敷も負けてませんが、\nこのお城もすごく立派ですね〜！",
-   "en": ""
+   "en": "Wooow~ The mansion is no slouch either,\nbut this castle is really magnificent~!"
   },
   {
    "id": "0161.011",
@@ -89,14 +89,14 @@
    "speaker": "Sakuya",
    "voice": 3109,
    "jp": "そらそーや。\n昔々、どっかの貴族の\n居城だったっちゅう建物やからな。",
-   "en": ""
+   "en": "Well, duh. Way back when, this place was\nthe home of some noble or other, ya know."
   },
   {
    "id": "0161.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、咲夜さん！？",
-   "en": ""
+   "en": "Wait, Sakuya-san?!"
   },
   {
    "id": "0161.013",
@@ -104,7 +104,7 @@
    "speaker": "Hinagiku",
    "voice": 3034,
    "jp": "ようこそ、三千院家ご一行様。",
-   "en": ""
+   "en": "Welcome, honored guests\nof the Sanzenin family."
   },
   {
    "id": "0161.014",
@@ -112,7 +112,7 @@
    "speaker": "Isumi",
    "voice": 3039,
    "jp": "私たちは、この城の管理人……。",
-   "en": ""
+   "en": "We are the caretakers of this castle..."
   },
   {
    "id": "0161.015",
@@ -120,7 +120,7 @@
    "speaker": "Ayumu",
    "voice": 3026,
    "jp": "謎の美人四姉妹っ！！",
-   "en": ""
+   "en": "The four mysterious beautiful sisters!!"
   },
   {
    "id": "0161.016",
@@ -128,7 +128,7 @@
    "speaker": "Nagi",
    "voice": 3086,
    "jp": "……三姉妹プラス０．５だな。",
-   "en": ""
+   "en": "...Three sisters plus a half, rather."
   },
   {
    "id": "0161.017",
@@ -136,7 +136,7 @@
    "speaker": "Ayumu",
    "voice": 3027,
    "jp": "なっ！　誰かなっ！\n誰が．５なのかなっ！",
-   "en": ""
+   "en": "Hey! Who?! Who's the half, huh?!"
   },
   {
    "id": "0161.018",
@@ -144,7 +144,7 @@
    "speaker": "Nagi",
    "voice": 3087,
    "jp": "別に誰とも言っていないが？\n自意識が過剰なんじゃないか、\nハムスター？",
-   "en": ""
+   "en": "I didn't name anyone, did I? Aren't you\nbeing a little self-conscious, Hamster?"
   },
   {
    "id": "0161.019",
@@ -152,7 +152,7 @@
    "speaker": "Ayumu",
    "voice": 3028,
    "jp": "むむむむむむむ！",
-   "en": ""
+   "en": "Mmmmmmmgh!"
   },
   {
    "id": "0161.020",
@@ -160,14 +160,14 @@
    "speaker": "Maria",
    "voice": 3049,
    "jp": "ナギったら、もう。\nごめんなさいね、西沢さん。",
-   "en": ""
+   "en": "Honestly, Nagi. I'm so\nsorry, Nishizawa-san."
   },
   {
    "id": "0161.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（なるほど。\n皆さんは管理人姉妹という設定か……。）",
-   "en": ""
+   "en": "(I see. So everyone's playing\ncaretaker sisters in this one...)"
   },
   {
    "id": "0161.022",
@@ -175,14 +175,14 @@
    "speaker": "(narrator/system)",
    "voice": 3116,
    "jp": "題して、『絶海の孤島、\nそびえる古城に潜む悪意！！』",
-   "en": ""
+   "en": "Tonight's episode: \"Malice Lurking in\nan Ancient Castle on a Remote Island!!\""
   },
   {
    "id": "0161.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……サ、サスペンスじゃ\nあるまいし……！",
-   "en": ""
+   "en": "...Th-This isn't some suspense drama...!"
   },
   {
    "id": "0161.024",
@@ -190,14 +190,14 @@
    "speaker": "Maria",
    "voice": 3050,
    "jp": "……ハヤテ君？\nさっきから様子が変ですけど、\n大丈夫ですか？",
-   "en": ""
+   "en": "...Hayate-kun? You've been acting\nstrange for a while now. Are you all right?"
   },
   {
    "id": "0161.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　\nいや、その……このお城に\n圧倒されちゃって……。",
-   "en": ""
+   "en": "Huh? Oh, well, I'm just... a little\noverwhelmed by this castle..."
   },
   {
    "id": "0161.026",
@@ -205,14 +205,14 @@
    "speaker": "Maria",
    "voice": 3051,
    "jp": "ならいいのですが……。\n無理はしないでくださいね。",
-   "en": ""
+   "en": "If that's all, then... Please\ndon't push yourself, okay?"
   },
   {
    "id": "0161.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ご心配おかけして、すみません。\nでも、本当に大丈夫です！\n僕の体は頑丈ですし！",
-   "en": ""
+   "en": "Sorry to worry you. But I'm really\nfine! My body's tough, after all!"
   },
   {
    "id": "0161.028",
@@ -220,14 +220,14 @@
    "speaker": "Maria",
    "voice": 3052,
    "jp": "ふふ。そうでしたわね。\n……それでは、支度を始めましょうか。",
-   "en": ""
+   "en": "Hehe. So it is. ...Well then,\nshall we start getting ready?"
   },
   {
    "id": "0161.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　支度って何です？",
-   "en": ""
+   "en": "Huh? Getting ready for what?"
   },
   {
    "id": "0161.030",
@@ -235,7 +235,7 @@
    "speaker": "Maria",
    "voice": 3053,
    "jp": "あら、やっぱり聞いて\nなかったですね。",
-   "en": ""
+   "en": "My, you really weren't listening."
   },
   {
    "id": "0161.031",
@@ -250,14 +250,14 @@
    "speaker": "Maria",
    "voice": 3054,
    "jp": "せっかく素敵なお城にいるのですし、\nティータイムにしない手は\nないと思いませんか？",
-   "en": ""
+   "en": "We're in such a lovely castle,\nafter all. Wouldn't it be a\nshame not to have a tea time?"
   },
   {
    "id": "0161.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、なるほど！",
-   "en": ""
+   "en": "Ah, I see!"
   },
   {
    "id": "0161.034",
@@ -265,7 +265,7 @@
    "speaker": "Nagi",
    "voice": 3088,
    "jp": "うむ！\nたまにはこういうのも悪くないな！",
-   "en": ""
+   "en": "Mm! Something like this\nisn't bad once in a while!"
   },
   {
    "id": "0161.035",
@@ -273,7 +273,7 @@
    "speaker": "Hinagiku",
    "voice": 3035,
    "jp": "……うん、いい香り……。\nすみません、マリアさん。\n私たちまで……。",
-   "en": ""
+   "en": "...Mm, it smells wonderful... I'm\nsorry, Maria-san. Including us too..."
   },
   {
    "id": "0161.036",
@@ -281,7 +281,7 @@
    "speaker": "Maria",
    "voice": 3055,
    "jp": "ふふ。お気になさらないでください。",
-   "en": ""
+   "en": "Hehe. Please don't worry about it."
   },
   {
    "id": "0161.037",
@@ -289,7 +289,7 @@
    "speaker": "Sakuya",
    "voice": 3110,
    "jp": "古城の庭園でティータイム……。\nまさにアクセサリーつうやっちゃな！",
-   "en": ""
+   "en": "Tea time in an old castle garden...\nNow that's what ya call accessory!"
   },
   {
    "id": "0161.038",
@@ -297,7 +297,7 @@
    "speaker": "Isumi",
    "voice": 3040,
    "jp": "咲夜、それは\nラグジュアリーです。",
-   "en": ""
+   "en": "Sakuya, the word is luxury."
   },
   {
    "id": "0161.039",
@@ -305,7 +305,7 @@
    "speaker": "Sakuya",
    "voice": 3111,
    "jp": "お！　\n伊澄さんがツッコむなんて、\n珍しいやないかー！",
-   "en": ""
+   "en": "Oh! Isumi-san doin' the\nstraight-man bit? That's a rare one!"
   },
   {
    "id": "0161.040",
@@ -313,7 +313,7 @@
    "speaker": "Nagi",
    "voice": 3089,
    "jp": "マリアよ。\nハムスターは、スコーンより\nヒマワリの種を所望だそうだ。",
-   "en": ""
+   "en": "Maria. The Hamster says she would\nprefer sunflower seeds to scones."
   },
   {
    "id": "0161.041",
@@ -321,7 +321,7 @@
    "speaker": "Ayumu",
    "voice": 3029,
    "jp": "なっ！　ナギちゃんってば！",
-   "en": ""
+   "en": "Wha-! Nagi-chan, come on!"
   },
   {
    "id": "0161.042",
@@ -329,7 +329,7 @@
    "speaker": "Nagi",
    "voice": 3090,
    "jp": "む！　不満なのか？\n……じゃあ、ピスタチオで。",
-   "en": ""
+   "en": "Hm! Not satisfied?\n...Fine, pistachios, then."
   },
   {
    "id": "0161.043",
@@ -337,14 +337,14 @@
    "speaker": "Ayumu",
    "voice": 3030,
    "jp": "そうじゃなーい！",
-   "en": ""
+   "en": "That's not the point!"
   },
   {
    "id": "0161.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あはははは……。\nお嬢様、ずいぶんとご機嫌ですね。",
-   "en": ""
+   "en": "A-Ahahaha... Milady\ncertainly is in a good mood."
   },
   {
    "id": "0161.045",
@@ -352,7 +352,7 @@
    "speaker": "Maria",
    "voice": 3056,
    "jp": "えぇ、詳しくは知りませんが、\n何かいいことがあったそうですわ。",
-   "en": ""
+   "en": "Yes. I don't know the details, but\napparently something good happened."
   },
   {
    "id": "0161.046",
@@ -360,14 +360,14 @@
    "speaker": "Maria",
    "voice": 3057,
    "jp": "そのお祝いのために、\nこのお城を購入したんだとか……。",
-   "en": ""
+   "en": "She bought this castle to\ncelebrate it, or so I hear..."
   },
   {
    "id": "0161.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、さすがにスケールが\n大きいですね……！",
-   "en": ""
+   "en": "Th-That's quite a grand\nscale, as expected...!"
   },
   {
    "id": "0161.048",
@@ -375,7 +375,7 @@
    "speaker": "Maria",
    "voice": 3058,
    "jp": "でも、あの子が積極的に\n外出する機会なんてありませんし、\nいいことだと思いますわ……。",
-   "en": ""
+   "en": "But that girl never jumps at a chance\nto go out, so I think it's a good thing..."
   },
   {
    "id": "0161.049",
@@ -390,14 +390,14 @@
    "speaker": "Klaus?",
    "voice": 3045,
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0161.051",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "0161.052",
@@ -405,14 +405,14 @@
    "speaker": "Maria",
    "voice": 3059,
    "jp": "……どうかしたんですか？\nやっぱり、どこか悪いのでは……。",
-   "en": ""
+   "en": "...What's wrong? Are you sure\nyou're not feeling unwell...?"
   },
   {
    "id": "0161.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　あ、いえ、大丈夫です！\n何でもありませんよ！",
-   "en": ""
+   "en": "Huh? Ah, no, I'm fine! It's nothing at all!"
   },
   {
    "id": "0161.054",
@@ -420,21 +420,21 @@
    "speaker": "Maria",
    "voice": 3060,
    "jp": "……でしたら、\nいいのですけど……。",
-   "en": ""
+   "en": "...If you say so, then..."
   },
   {
    "id": "0161.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（何だろう……？\n城内から、視線を\n感じたような……。）",
-   "en": ""
+   "en": "(What was that...? It felt like someone\nwas watching me from inside the castle...)"
   },
   {
    "id": "0161.056",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……気のせいか。",
-   "en": ""
+   "en": "...Must be my imagination."
   },
   {
    "id": "0161.057",
@@ -442,7 +442,7 @@
    "speaker": "Isumi",
    "voice": 3041,
    "jp": "……今のは……。",
-   "en": ""
+   "en": "...That just now was..."
   },
   {
    "id": "0161.058",
@@ -450,14 +450,14 @@
    "speaker": "Maria",
    "voice": 3061,
    "jp": "……さてと、私はお夕食の支度を\n始めますから、ハヤテ君は\n休んでいてください。",
-   "en": ""
+   "en": "...Well then, I'll start preparing\ndinner, so please rest, Hayate-kun."
   },
   {
    "id": "0161.059",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？\nマリアさんが夕食を作るんですか？\nせっかくの旅行なのに……。",
-   "en": ""
+   "en": "Huh? You're making dinner,\nMaria-san? On a trip like this..."
   },
   {
    "id": "0161.060",
@@ -465,14 +465,14 @@
    "speaker": "Maria",
    "voice": 3062,
    "jp": "もちろんです。\nナギのために働くメイド、\nそれが私の仕事ですから。",
-   "en": ""
+   "en": "Of course. Working for Nagi as\nher maid is my job, after all."
   },
   {
    "id": "0161.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……それなら、僕も手伝いますよ。\n僕の仕事でもありますから！",
-   "en": ""
+   "en": "...In that case, I'll help\ntoo. It's my job as well!"
   },
   {
    "id": "0161.062",
@@ -480,7 +480,7 @@
    "speaker": "Maria",
    "voice": 3063,
    "jp": "……ふふ。\nそうでしたわね。",
-   "en": ""
+   "en": "...Hehe. So it is."
   },
   {
    "id": "0161.063",
@@ -488,14 +488,14 @@
    "speaker": "(narrator/system)",
    "voice": 3117,
    "jp": "……で、ハヤテとマリアさんが\n二人でなんやかんやしてる間に、\n時間が経過する……。",
-   "en": ""
+   "en": "...And so, while Hayate and\nMaria-san got up to this and\nthat together, time passed..."
   },
   {
    "id": "0161.064",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "誤解を招くようなこと、\n言わないでくださいよ！",
-   "en": ""
+   "en": "Please don't say things\npeople could misunderstand!"
   },
   {
    "id": "0161.065",
@@ -503,7 +503,7 @@
    "speaker": "Nagi",
    "voice": 3091,
    "jp": "ハヤテ、夕食の準備はできたか？",
-   "en": ""
+   "en": "Hayate, is dinner ready?"
   },
   {
    "id": "0161.066",
@@ -518,7 +518,7 @@
    "speaker": "Nagi",
    "voice": 3092,
    "jp": "よし、じゃあ各自席についてくれ。",
-   "en": ""
+   "en": "Good. Now, everyone take your seats."
   },
   {
    "id": "0161.068",
@@ -526,7 +526,7 @@
    "speaker": "Nagi",
    "voice": 3093,
    "jp": "……全員席についたな。\nではマリア、ちょっと立ってくれ。",
-   "en": ""
+   "en": "...Everyone's seated. Now then,\nMaria, stand up for a moment."
   },
   {
    "id": "0161.069",
@@ -534,7 +534,7 @@
    "speaker": "Maria",
    "voice": 3064,
    "jp": "え？　何ですか、一体。",
-   "en": ""
+   "en": "Huh? What is this all about?"
   },
   {
    "id": "0161.070",
@@ -542,14 +542,14 @@
    "speaker": "Nagi",
    "voice": 3094,
    "jp": "実はだな……。\nマリアが『全世界メイド選手権』で\n見事優勝したのだ！！",
-   "en": ""
+   "en": "The truth is... Maria won the\n\"World Maid Championship\"!!"
   },
   {
    "id": "0161.071",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "よ、世の中には\n『お嬢様コンテスト』の他に\nそんなものもあるんですね……。",
-   "en": ""
+   "en": "Wh-Who knew there was such a thing\nbesides the \"Young Lady Contest\"..."
   },
   {
    "id": "0161.072",
@@ -557,7 +557,7 @@
    "speaker": "Nagi",
    "voice": 3095,
    "jp": "うむ！\n内緒にしてたが、\nこの旅行はそのお祝いなのだ！！",
-   "en": ""
+   "en": "Mm! I kept it a secret, but\nthis trip is to celebrate it!!"
   },
   {
    "id": "0161.073",
@@ -565,7 +565,7 @@
    "speaker": "Maria",
    "voice": 3065,
    "jp": "そうだったんですか……！\nで、でも、私は身に覚えが\nないのですけど……。",
-   "en": ""
+   "en": "So that's what this was...! B-But I\ndon't remember entering anything..."
   },
   {
    "id": "0161.074",
@@ -573,7 +573,7 @@
    "speaker": "Nagi",
    "voice": 3096,
    "jp": "ふっふっふ。当然だ！\n私がマリアの働きぶりを動画に収め、\n勝手に応募したのだからな！",
-   "en": ""
+   "en": "Hmhmhm. Naturally! I filmed Maria at\nwork and sent in an entry without asking!"
   },
   {
    "id": "0161.075",
@@ -581,14 +581,14 @@
    "speaker": "Maria",
    "voice": 3066,
    "jp": "……は？",
-   "en": ""
+   "en": "...Excuse me?"
   },
   {
    "id": "0161.076",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それって盗撮っていうのでは……。",
-   "en": ""
+   "en": "Th-Then isn't that what they\ncall hidden-camera filming...?"
   },
   {
    "id": "0161.077",
@@ -596,7 +596,7 @@
    "speaker": "Nagi",
    "voice": 3097,
    "jp": "安心しろ、マリア。\n見られてまずいものは送っていない！",
-   "en": ""
+   "en": "Relax, Maria. I didn't send\nanything that would be bad to see!"
   },
   {
    "id": "0161.078",
@@ -604,7 +604,7 @@
    "speaker": "Maria",
    "voice": 3067,
    "jp": "そういう問題じゃありません！\nどうして黙って応募なんか…",
-   "en": ""
+   "en": "That's not the issue! Why would you\nenter me without saying a word..."
   },
   {
    "id": "0161.079",
@@ -612,7 +612,7 @@
    "speaker": "Nagi",
    "voice": 3098,
    "jp": "だ、だって、\nマリアはいつも忙しいだろ？",
-   "en": ""
+   "en": "B-But, Maria, you're always busy, right?"
   },
   {
    "id": "0161.080",
@@ -620,7 +620,7 @@
    "speaker": "Nagi",
    "voice": 3099,
    "jp": "なのに、\n私のわがままで出場させるのは\nどうかと思って……。",
-   "en": ""
+   "en": "So I thought it wasn't right to make you\nenter just because of my selfishness..."
   },
   {
    "id": "0161.081",
@@ -628,7 +628,7 @@
    "speaker": "Nagi",
    "voice": 3100,
    "jp": "でも、私はマリアが\n世界一のメイドだと確信していた！\nだから……。",
-   "en": ""
+   "en": "But I was sure that Maria is the\nbest maid in the world! So..."
   },
   {
    "id": "0161.082",
@@ -636,7 +636,7 @@
    "speaker": "Maria",
    "voice": 3068,
    "jp": "……なんだかわかりませんが\nどうしても応募したかったんですね…",
-   "en": ""
+   "en": "...I don't quite understand, but you\nreally wanted to enter me, didn't you..."
   },
   {
    "id": "0161.083",
@@ -644,7 +644,7 @@
    "speaker": "Nagi",
    "voice": 3101,
    "jp": "わかってくれたか、マリア！",
-   "en": ""
+   "en": "You understand, Maria!"
   },
   {
    "id": "0161.084",
@@ -652,7 +652,7 @@
    "speaker": "Maria",
    "voice": 3069,
    "jp": "……で、ナギ？\nそれはそれとして、他に何か\n言うことがあるんじゃありませんか？",
-   "en": ""
+   "en": "...So, Nagi? That aside, isn't there\nsomething else you should be saying?"
   },
   {
    "id": "0161.085",
@@ -660,14 +660,14 @@
    "speaker": "Nagi",
    "voice": 3102,
    "jp": "ご、ごめんなさい……。",
-   "en": ""
+   "en": "I-I'm sorry..."
   },
   {
    "id": "0161.086",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、おちついてください、マリアさん！\nお嬢様も、悪気があったわけじゃ\nないですし、許してあげても……。",
-   "en": ""
+   "en": "P-Please calm down, Maria-san!\nMilady didn't mean any harm, so\nmaybe you could forgive her..."
   },
   {
    "id": "0161.087",
@@ -675,7 +675,7 @@
    "speaker": "Maria",
    "voice": 3070,
    "jp": "……まったくもう。\n少々驚きましたが、\n今回だけは大目にみますわ。",
-   "en": ""
+   "en": "...Honestly. I was a little surprised,\nbut I'll let it slide, just this once."
   },
   {
    "id": "0161.088",
@@ -683,7 +683,7 @@
    "speaker": "Nagi",
    "voice": 3103,
    "jp": "そ、そうかっ！",
-   "en": ""
+   "en": "R-Really?!"
   },
   {
    "id": "0161.089",
@@ -691,7 +691,7 @@
    "speaker": "Nagi",
    "voice": 3104,
    "jp": "で、では、改めて！\nおめでとう、マリア！",
-   "en": ""
+   "en": "Th-Then, once more!\nCongratulations, Maria!"
   },
   {
    "id": "0161.090",
@@ -699,7 +699,7 @@
    "speaker": "Hinagiku",
    "voice": 3036,
    "jp": "おめでとうございます！\nマリアさん！",
-   "en": ""
+   "en": "Congratulations, Maria-san!"
   },
   {
    "id": "0161.091",
@@ -707,7 +707,7 @@
    "speaker": "Sakuya",
    "voice": 3112,
    "jp": "メイドの鑑っつうやっちゃな！",
-   "en": ""
+   "en": "Now that's what ya call a model maid!"
   },
   {
    "id": "0161.092",
@@ -715,7 +715,7 @@
    "speaker": "Isumi",
    "voice": 3042,
    "jp": "さすがです。",
-   "en": ""
+   "en": "As expected of you."
   },
   {
    "id": "0161.093",
@@ -723,7 +723,7 @@
    "speaker": "Ayumu",
    "voice": 3031,
    "jp": "おめでとうございますっ！",
-   "en": ""
+   "en": "Congratulations!"
   },
   {
    "id": "0161.094",
@@ -731,7 +731,7 @@
    "speaker": "Maria",
    "voice": 3071,
    "jp": "みなさん、\nありがとうございます。",
-   "en": ""
+   "en": "Thank you, everyone."
   },
   {
    "id": "0161.095",
@@ -739,7 +739,7 @@
    "speaker": "Nagi",
    "voice": 3105,
    "jp": "では、マリアの優勝を祝って\n……乾ぱーい！！",
-   "en": ""
+   "en": "Then, to celebrate Maria's\nvictory... Cheeers!!"
   },
   {
    "id": "0161.096",
@@ -747,7 +747,7 @@
    "speaker": "Maria",
    "voice": 3115,
    "jp": "乾ぱーい！",
-   "en": ""
+   "en": "Cheeers!"
   },
   {
    "id": "0161.097",
@@ -755,7 +755,7 @@
    "speaker": "Maria",
    "voice": 3073,
    "jp": "……でもナギ、\n次に盗撮などしたら、\n……わかってますね？",
-   "en": ""
+   "en": "...But Nagi, if you ever secretly\nfilm me again... you know what\nwill happen, don't you?"
   },
   {
    "id": "0161.098",
@@ -763,14 +763,14 @@
    "speaker": "Nagi",
    "voice": 3106,
    "jp": "う……！\nま、マリア、\n視線が怖いぞ……。",
-   "en": ""
+   "en": "Ugh...! M-Maria, your eyes are scary..."
   },
   {
    "id": "0161.099",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大皿はこれでよし、と。\nあとは小皿を……。",
-   "en": ""
+   "en": "That takes care of the big platters.\nNow for the small plates..."
   },
   {
    "id": "0161.100",
@@ -778,14 +778,14 @@
    "speaker": "Maria",
    "voice": 3074,
    "jp": "ハヤテ君、手伝いますよ。",
-   "en": ""
+   "en": "Hayate-kun, I'll help."
   },
   {
    "id": "0161.101",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、休んでてください。\n今日の主役は、マリアさんですし。\n後片付けは僕がやりますよ。",
-   "en": ""
+   "en": "No, please rest. You're the star of the day,\nMaria-san. I'll take care of the cleanup."
   },
   {
    "id": "0161.102",
@@ -793,14 +793,14 @@
    "speaker": "Maria",
    "voice": 3075,
    "jp": "ふふ。ありがとうハヤテ君。\nでも、世界一の称号を頂いた以上、\nやっぱり働かないと、ね。",
-   "en": ""
+   "en": "Hehe. Thank you, Hayate-kun. But\nnow that I've been named the world's\nbest, I really should work, you know?"
   },
   {
    "id": "0161.103",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……嬉しそうですね、\nマリアさん！",
-   "en": ""
+   "en": "...You look happy, Maria-san!"
   },
   {
    "id": "0161.104",
@@ -808,7 +808,7 @@
    "speaker": "Maria",
    "voice": 3076,
    "jp": "最初はとても驚きましたけど……。\nでも、悪気があったわけでは\nないですし……。",
-   "en": ""
+   "en": "I was very surprised at first...\nBut she didn't mean any harm..."
   },
   {
    "id": "0161.105",
@@ -816,14 +816,14 @@
    "speaker": "Maria",
    "voice": 3077,
    "jp": "結局、私のために\nお祝いまでしてもらった\nわけですから……。",
-   "en": ""
+   "en": "And in the end, she even threw\na celebration just for me..."
   },
   {
    "id": "0161.106",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（やり方はちょっと問題だったけど、\n結果オーライ……なのかな？）",
-   "en": ""
+   "en": "(Her methods were a bit questionable,\nbut all's well that ends well... I guess?)"
   },
   {
    "id": "0161.107",
@@ -831,7 +831,7 @@
    "speaker": "Maria",
    "voice": 3078,
    "jp": "あ、そのお皿はこちらに……。",
-   "en": ""
+   "en": "Ah, that plate goes over here..."
   },
   {
    "id": "0161.108",
@@ -839,7 +839,7 @@
    "speaker": "Hinagiku",
    "voice": 3038,
    "jp": "きゃああああああああああ！",
-   "en": ""
+   "en": "Kyaaaaaaaaaaah!"
   },
   {
    "id": "0161.109",
@@ -847,21 +847,21 @@
    "speaker": "Maria",
    "voice": 3079,
    "jp": "……！\n今の悲嗚は……！",
-   "en": ""
+   "en": "...! That scream just now...!"
   },
   {
    "id": "0161.110",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん！？",
-   "en": ""
+   "en": "Hinagiku-san?!"
   },
   {
    "id": "0161.111",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん！",
-   "en": ""
+   "en": "Hinagiku-san!"
   },
   {
    "id": "0161.112",
@@ -869,14 +869,14 @@
    "speaker": "Maria",
    "voice": 3080,
    "jp": "大丈夫ですか……！",
-   "en": ""
+   "en": "Are you all right...!"
   },
   {
    "id": "0161.113",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、これは……！",
-   "en": ""
+   "en": "Wh-What is this...!"
   },
   {
    "id": "0161.114",
@@ -884,7 +884,7 @@
    "speaker": "Nagi",
    "voice": 3107,
    "jp": "どうした！\n何が起きたのだ！？",
-   "en": ""
+   "en": "What's wrong?! What happened?!"
   },
   {
    "id": "0161.115",
@@ -892,21 +892,21 @@
    "speaker": "Sakuya",
    "voice": 3114,
    "jp": "さっきの声は、\n一体なんやねん！",
-   "en": ""
+   "en": "What the heck was that scream just now?!"
   },
   {
    "id": "0161.116",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わかりません！\nヒナギクさんの悲嗚だと\n思うのですが……。",
-   "en": ""
+   "en": "I don't know! I think it was\nHinagiku-san's scream, but..."
   },
   {
    "id": "0161.117",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは、ヒナギクさんの部屋で\n間違いないんですよね？",
-   "en": ""
+   "en": "This is definitely\nHinagiku-san's room, isn't it?"
   },
   {
    "id": "0161.118",
@@ -914,7 +914,7 @@
    "speaker": "Isumi",
    "voice": 3044,
    "jp": "……えぇ、間違いありません。",
-   "en": ""
+   "en": "...Yes, there is no mistake."
   },
   {
    "id": "0161.119",
@@ -922,7 +922,7 @@
    "speaker": "Maria",
    "voice": 3081,
    "jp": "……でも、誰もいませんね。",
-   "en": ""
+   "en": "...But there's no one here."
   },
   {
    "id": "0161.120",
@@ -930,14 +930,14 @@
    "speaker": "Ayumu",
    "voice": 3033,
    "jp": "あ、窓！\n窓が開いてるよ！",
-   "en": ""
+   "en": "Ah, the window! The window's open!"
   },
   {
    "id": "0161.121",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まさか、転落事故とか？！",
-   "en": ""
+   "en": "Don't tell me she fell?!"
   },
   {
    "id": "0161.122",
@@ -945,14 +945,14 @@
    "speaker": "Maria",
    "voice": 3082,
    "jp": "……どうですか……？",
-   "en": ""
+   "en": "...Well...?"
   },
   {
    "id": "0161.123",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……いえ、誰もいません。\n……よく考えたら、ヒナギクさんは\n高所恐怖症でしたね。",
-   "en": ""
+   "en": "...No, there's no one. ...Come to think of\nit, Hinagiku-san is afraid of heights."
   },
   {
    "id": "0161.124",
@@ -960,14 +960,14 @@
    "speaker": "Nagi",
    "voice": 3108,
    "jp": "自分から窓に近づくわけがない…な。",
-   "en": ""
+   "en": "There's no way she'd go near\na window on her own... right."
   },
   {
    "id": "0161.125",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "じゃあ、ヒナギクさんは\n一体どこに……。",
-   "en": ""
+   "en": "Then where on earth is Hinagiku-san..."
   },
   {
    "id": "0161.126",
@@ -975,7 +975,7 @@
    "speaker": "Maria",
    "voice": 3083,
    "jp": "……何でしょうか……。\n胸騒ぎがしますわ……。",
-   "en": ""
+   "en": "...What is this...? I have a\nbad feeling about this..."
   }
  ]
 }

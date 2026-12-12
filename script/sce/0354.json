@@ -5,25 +5,25 @@
    "id": "0354.n00",
    "form": "place",
    "jp": "万博会場広場\n",
-   "en": ""
+   "en": "Fairgrounds Plaza"
   },
   {
    "id": "0354.n01",
    "form": "place",
    "jp": "万博会場・エントランス\n",
-   "en": ""
+   "en": "Fairgrounds: Entrance"
   },
   {
    "id": "0354.n02",
    "form": "place",
    "jp": "歴史パビリオン\n",
-   "en": ""
+   "en": "History Pavilion"
   },
   {
    "id": "0354.n03",
    "form": "place",
    "jp": "万博会場・ロボット前\n",
-   "en": ""
+   "en": "Fairgrounds: By the Robot"
   },
   {
    "id": "0354.000",
@@ -45,7 +45,7 @@
    "speaker": "Isumi",
    "voice": 5466,
    "jp": "ハヤテさま？",
-   "en": ""
+   "en": "Hayate-sama?"
   },
   {
    "id": "0354.003",
@@ -161,13 +161,13 @@
    "id": "0354.018",
    "form": "msg",
    "jp": "（ど、どこからどうみても\nエイトですよね……）",
-   "en": ""
+   "en": "(Th-That's Eight, no matter\nhow you look at it...)"
   },
   {
    "id": "0354.019",
    "form": "msg",
    "jp": "（なんか、嫌な予感が……）",
-   "en": ""
+   "en": "(I have a bad feeling about this...)"
   }
  ]
 }

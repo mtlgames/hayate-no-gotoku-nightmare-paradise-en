@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それでは、咲夜さん……\n咲夜さんの夢の中へ……",
-   "en": ""
+   "en": "All right, Sakuya-san... Into your dream..."
   },
   {
    "id": "0095.001",
@@ -41,7 +41,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "満足してくれたかな、咲夜さん。\n要求レベルが高そうだからなあ。",
-   "en": ""
+   "en": "I wonder if that satisfied you, Sakuya-san.\nYour standards seem pretty high."
   },
   {
    "id": "0095.006",
@@ -49,7 +49,7 @@
    "speaker": "Sakuya",
    "voice": 588,
    "jp": "……んむぅ……ええかハヤテ、\n怪盗というもんはやなぁ……。",
-   "en": ""
+   "en": "...Mmnh... Listen up, Hayate,\na phantom thief is the kinda..."
   },
   {
    "id": "0095.007",
@@ -57,7 +57,7 @@
    "speaker": "Sakuya",
    "voice": 589,
    "jp": "……ん？",
-   "en": ""
+   "en": "...Hm?"
   },
   {
    "id": "0095.008",
@@ -65,7 +65,7 @@
    "speaker": "Sakuya",
    "voice": 590,
    "jp": "ん〜？　自分、おったんか。",
-   "en": ""
+   "en": "Hmm~? Oh, you were here?"
   },
   {
    "id": "0095.009",
@@ -80,14 +80,14 @@
    "speaker": "Sakuya",
    "voice": 591,
    "jp": "なんや、ええ夢\n見とった気がするわ。",
-   "en": ""
+   "en": "Feels like I was havin' a real good dream."
   },
   {
    "id": "0095.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃ、もう一度\n続きをどうぞ。",
-   "en": ""
+   "en": "Then please, go back\nand enjoy the rest of it."
   },
   {
    "id": "0095.012",
@@ -95,7 +95,7 @@
    "speaker": "Sakuya",
    "voice": 592,
    "jp": "せやな、なんか\n体も重いしそうするわ。",
-   "en": ""
+   "en": "Yeah, my body feels kinda\nheavy too, so I think I will."
   },
   {
    "id": "0095.013",
@@ -103,14 +103,14 @@
    "speaker": "Sakuya",
    "voice": 593,
    "jp": "ぐぅ……。",
-   "en": ""
+   "en": "Zzz..."
   },
   {
    "id": "0095.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とりあえず、これで大丈夫かな。）",
-   "en": ""
+   "en": "(I think that'll do for now.)"
   },
   {
    "id": "0095.015",
@@ -118,14 +118,14 @@
    "speaker": "Mikage?",
    "voice": 583,
    "jp": "ふむ、順調のようじゃな？",
-   "en": ""
+   "en": "Hmm, all seems to go smoothly, does it not?"
   },
   {
    "id": "0095.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええ、順調に進んでますよ。",
-   "en": ""
+   "en": "Yes, things are going smoothly."
   },
   {
    "id": "0095.017",
@@ -133,7 +133,7 @@
    "speaker": "Mikage?",
    "voice": 584,
    "jp": "残念じゃのう、おぬしの\n慌てふためく姿はみれぬか……",
-   "en": ""
+   "en": "A pity. So I shan't get to see\nyou flailing in a panic, boy..."
   },
   {
    "id": "0095.018",
@@ -148,14 +148,14 @@
    "speaker": "Mikage?",
    "voice": 585,
    "jp": "それより、先ほどのも\nなかなかじゃったのう！\n特に振り回されとるおぬしの姿がよい！",
-   "en": ""
+   "en": "More to the point, that last one was\nquite something! The sight of you being\ndragged about was especially fine!"
   },
   {
    "id": "0095.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "振り回されるこっちの身にも、\nなってください……。",
-   "en": ""
+   "en": "Please try putting yourself in the\nshoes of the one being dragged about..."
   },
   {
    "id": "0095.021",
@@ -163,7 +163,7 @@
    "speaker": "Mikage?",
    "voice": 586,
    "jp": "ふふふ……、\n今のわちきは読み手じゃからの\nそれは叶わぬ願いじゃて。",
-   "en": ""
+   "en": "Ufufu... I am but a reader now, so\nthat is a wish that cannot be granted."
   },
   {
    "id": "0095.022",
@@ -171,21 +171,21 @@
    "speaker": "Mikage?",
    "voice": 587,
    "jp": "では、おぬしの\n次の物語での活躍を\n楽しみにしておるぞ！",
-   "en": ""
+   "en": "Then I shall look forward to your\nexploits in the next tale, boy!"
   },
   {
    "id": "0095.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ、やっぱり良いように\n使われている気がする……。",
-   "en": ""
+   "en": "Sigh, I really do feel like I'm being used..."
   },
   {
    "id": "0095.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さーん。\n入りますよー",
-   "en": ""
+   "en": "Sakuya-saaan. I'm coming in."
   },
   {
    "id": "0095.025",
@@ -193,14 +193,14 @@
    "speaker": "Sakuya",
    "voice": 1812,
    "jp": "おお、ハヤテか。\nちょうどええとこに。\n入りや！",
-   "en": ""
+   "en": "Oh, Hayate. Perfect timin'. Come on in!"
   },
   {
    "id": "0095.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうしたんですか、その格好？",
-   "en": ""
+   "en": "What's with that outfit?"
   },
   {
    "id": "0095.027",
@@ -208,14 +208,14 @@
    "speaker": "Sakuya",
    "voice": 1813,
    "jp": "十二単や！　けっこう似合うやろ？",
-   "en": ""
+   "en": "It's a junihitoe! Looks\npretty good on me, right?"
   },
   {
    "id": "0095.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん、とっても素敵ですよ。",
-   "en": ""
+   "en": "It looks wonderful on you, Sakuya-san."
   },
   {
    "id": "0095.029",
@@ -223,7 +223,7 @@
    "speaker": "Sakuya",
    "voice": 1814,
    "jp": "ホンマか？\n最初に披露したのが\nハヤテでよかったわ。",
-   "en": ""
+   "en": "Seriously? Glad you're the first\none I got to show it off to, Hayate."
   },
   {
    "id": "0095.030",
@@ -231,14 +231,14 @@
    "speaker": "Sakuya",
    "voice": 1815,
    "jp": "ただなぁ……\nウチ、どうやって着たんか\nまったく覚えてへんのや……",
-   "en": ""
+   "en": "Thing is... I got no idea\nhow I even put it on..."
   },
   {
    "id": "0095.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ど、どういうことですか……\nそれは？",
-   "en": ""
+   "en": "Wh-What do you mean by that...?"
   },
   {
    "id": "0095.032",
@@ -246,7 +246,7 @@
    "speaker": "Sakuya",
    "voice": 1816,
    "jp": "さっき目を覚ましたらな、\nなぜかこの格好で寝てたんや。\n不思議やろ？",
-   "en": ""
+   "en": "When I woke up a bit ago, I was sleepin' in\nthis getup for some reason. Weird, right?"
   },
   {
    "id": "0095.033",
@@ -254,7 +254,7 @@
    "speaker": "Sakuya",
    "voice": 1817,
    "jp": "でもな、さっきからな\n肩のあたりがズーンと\n重いような気がするんや。",
-   "en": ""
+   "en": "But ya know, for a while now my\nshoulders have felt real heavy,\nlike somethin's weighin' 'em down."
   },
   {
    "id": "0095.034",
@@ -262,35 +262,35 @@
    "speaker": "Sakuya",
    "voice": 1818,
    "jp": "もしかしてウチ、\nこの十二単に取り憑かれとんのと違う？",
-   "en": ""
+   "en": "Ya don't think I'm bein' haunted\nby this junihitoe, do ya?"
   },
   {
    "id": "0095.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、まさか……",
-   "en": ""
+   "en": "S-Surely not..."
   },
   {
    "id": "0095.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "その十二単がお呼びでない方々を\nたくさん呼んじゃってるって\nことかもしれません……。",
-   "en": ""
+   "en": "Maybe that junihitoe is calling\na lot of... uninvited guests."
   },
   {
    "id": "0095.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "もしくは……\n十二単は重いので、肩が凝ったとか……。\n",
-   "en": ""
+   "en": "Or else... a junihitoe is heavy,\nso your shoulders got stiff..."
   },
   {
    "id": "0095.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どちらにしても、\nはやく脱いだほうが\nいいと思います……。",
-   "en": ""
+   "en": "Either way, I think you'd\nbetter take it off soon..."
   },
   {
    "id": "0095.039",
@@ -298,14 +298,14 @@
    "speaker": "Sakuya",
    "voice": 1819,
    "jp": "……せやな。\nほな名残惜しいけど\n着替えるとするか。",
-   "en": ""
+   "en": "...Yeah. Shame to part with\nit, but I guess I'll change."
   },
   {
    "id": "0095.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0095.041",
@@ -313,7 +313,7 @@
    "speaker": "Sakuya",
    "voice": 1820,
    "jp": "………",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0095.042",
@@ -328,14 +328,14 @@
    "speaker": "Sakuya",
    "voice": 1821,
    "jp": "ハヤテがいなくならんと\n着替えられんわ！",
-   "en": ""
+   "en": "I can't change till you're gone, Hayate!"
   },
   {
    "id": "0095.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうでした！",
-   "en": ""
+   "en": "Th-That's right!"
   },
   {
    "id": "0095.045",
@@ -343,14 +343,14 @@
    "speaker": "Sakuya",
    "voice": 1822,
    "jp": "は、はよ、出ていかんかい！",
-   "en": ""
+   "en": "G-Get outta here already!"
   },
   {
    "id": "0095.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "すみませ〜〜ん。",
-   "en": ""
+   "en": "I'm sorryyy!"
   },
   {
    "id": "0095.047",
@@ -372,14 +372,14 @@
    "speaker": "Sakuya",
    "voice": 7422,
    "jp": "ん、ハヤテ……。",
-   "en": ""
+   "en": "Mm, Hayate..."
   },
   {
    "id": "0095.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん？",
-   "en": ""
+   "en": "Sakuya-san?"
   },
   {
    "id": "0095.051",
@@ -387,7 +387,7 @@
    "speaker": "Sakuya",
    "voice": 7423,
    "jp": "うーん……すぅ……。",
-   "en": ""
+   "en": "Mmm... Zzz..."
   },
   {
    "id": "0095.052",
@@ -401,7 +401,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（咲夜さん、必ず\n夢から救い出してみせます……）",
-   "en": ""
+   "en": "(Sakuya-san, I promise I'll\nrescue you from that dream...)"
   },
   {
    "id": "0095.054",
@@ -416,7 +416,7 @@
    "speaker": "Sakuya",
    "voice": 7424,
    "jp": "な、何や、自分！",
-   "en": ""
+   "en": "Wh-What's with you?!"
   },
   {
    "id": "0095.056",
@@ -431,14 +431,14 @@
    "speaker": "Sakuya",
    "voice": 7425,
    "jp": "……アカン、ツッコみはこうや！\n……すぅ……。",
-   "en": ""
+   "en": "...Nope, THIS is how ya\ndo a comeback! ...Zzz..."
   },
   {
    "id": "0095.058",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ね、寝言か……ビックリした\n僕は、咲夜さんの夢の中で\n何をしているんだ？",
-   "en": ""
+   "en": "Sh-She's talking in her sleep...\nThat startled me. What am I\ndoing in Sakuya-san's dream?"
   },
   {
    "id": "0095.059",
@@ -453,7 +453,7 @@
    "speaker": "Sakuya",
    "voice": 7426,
    "jp": "……うっ……！",
-   "en": ""
+   "en": "...Ngh...!"
   },
   {
    "id": "0095.061",
@@ -468,14 +468,14 @@
    "speaker": "Sakuya",
    "voice": 7427,
    "jp": "……そのボケには耐えられへん！\n……すぅ……。",
-   "en": ""
+   "en": "...That gag's too much,\nI can't take it! ...Zzz..."
   },
   {
    "id": "0095.063",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……咲夜さんは夢の中で\nどうなっているんだ？",
-   "en": ""
+   "en": "...What's happening to\nSakuya-san in her dream?"
   },
   {
    "id": "0095.064",
@@ -489,7 +489,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん。",
-   "en": ""
+   "en": "Sakuya-san."
   },
   {
    "id": "0095.066",
@@ -497,14 +497,14 @@
    "speaker": "Sakuya",
    "voice": 7428,
    "jp": "ん……どないしたんや、自分？",
-   "en": ""
+   "en": "Mm... What's up with you?"
   },
   {
    "id": "0095.067",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん\n疲れは取れましたか？",
-   "en": ""
+   "en": "Sakuya-san, are you feeling less tired now?"
   },
   {
    "id": "0095.068",
@@ -512,7 +512,7 @@
    "speaker": "Sakuya",
    "voice": 7429,
    "jp": "うーん、なんだか体がだるいで……。",
-   "en": ""
+   "en": "Hmm, my body feels kinda sluggish..."
   },
   {
    "id": "0095.069",
@@ -527,7 +527,7 @@
    "speaker": "Sakuya",
    "voice": 7430,
    "jp": "すまんな、自分\nウチ、もう少し休むわ……。",
-   "en": ""
+   "en": "Sorry, pal. I'm gonna rest a little more..."
   },
   {
    "id": "0095.071",
@@ -542,7 +542,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『携帯用ゲーム機』\nですね……。",
-   "en": ""
+   "en": "This is the \"Handheld\nConsole\" from the dream..."
   },
   {
    "id": "0095.073",
@@ -550,7 +550,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『モップ』\nですね……。",
-   "en": ""
+   "en": "This is the \"Mop\" from the dream..."
   },
   {
    "id": "0095.074",
@@ -558,7 +558,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『インカム』\nですね……。",
-   "en": ""
+   "en": "This is the \"Headset Mic\" from the dream..."
   },
   {
    "id": "0095.075",
@@ -566,7 +566,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『ハリセン』\nですね……。",
-   "en": ""
+   "en": "This is the \"Harisen\" from the dream..."
   },
   {
    "id": "0095.076",
@@ -574,7 +574,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『お札』\nですね……。",
-   "en": ""
+   "en": "This is the \"Talisman\" from the dream..."
   },
   {
    "id": "0095.077",
@@ -582,7 +582,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『折りたたみ自転車』\nですね……。",
-   "en": ""
+   "en": "This is the \"Pocket Folding\nBike\" from the dream..."
   },
   {
    "id": "0095.078",

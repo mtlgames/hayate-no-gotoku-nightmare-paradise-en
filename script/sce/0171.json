@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、起きて下さい",
-   "en": ""
+   "en": "Milady, please wake up."
   },
   {
    "id": "0171.001",
@@ -14,7 +14,7 @@
    "speaker": "Nagi",
    "voice": 3379,
    "jp": "……んっ……どうしたのだ？\nみんなで私の顔をのぞき込んで、\n何をしている？",
-   "en": ""
+   "en": "...Mm... What's going on? What are you\nall doing, peering down at my face?"
   },
   {
    "id": "0171.002",
@@ -22,7 +22,7 @@
    "speaker": "Maria",
    "voice": 3349,
    "jp": "ナギ……！",
-   "en": ""
+   "en": "Nagi...!"
   },
   {
    "id": "0171.003",
@@ -30,7 +30,7 @@
    "speaker": "Nagi",
    "voice": 3380,
    "jp": "ま、マリア！？\nだ、抱きつくな！\nく、苦しいっ！",
-   "en": ""
+   "en": "M-Maria?! D-Don't hug\nme! I-I can't breathe!"
   },
   {
    "id": "0171.004",
@@ -38,7 +38,7 @@
    "speaker": "Maria",
    "voice": 3370,
    "jp": "まったく！\n心配ばかりかけて……。",
-   "en": ""
+   "en": "Honestly! You do nothing\nbut make me worry..."
   },
   {
    "id": "0171.005",
@@ -46,7 +46,7 @@
    "speaker": "Nagi",
    "voice": 3381,
    "jp": "どど、どうして泣いているのだ！？",
-   "en": ""
+   "en": "Wh-Wh-Why are you crying?!"
   },
   {
    "id": "0171.006",
@@ -54,7 +54,7 @@
    "speaker": "Maria",
    "voice": 3371,
    "jp": "……もう二度と突然姿を\n消したりしないでくださいね。",
-   "en": ""
+   "en": "...Please don't ever suddenly\ndisappear like that again."
   },
   {
    "id": "0171.007",
@@ -62,7 +62,7 @@
    "speaker": "Nagi",
    "voice": 3382,
    "jp": "わ、わかった。\nわかったから、もう放せ。",
-   "en": ""
+   "en": "O-Okay. I get it, so let go already."
   },
   {
    "id": "0171.008",
@@ -70,7 +70,7 @@
    "speaker": "Maria",
    "voice": 3372,
    "jp": "もう少しこのままで……。",
-   "en": ""
+   "en": "Just a little longer like this..."
   },
   {
    "id": "0171.009",
@@ -78,14 +78,14 @@
    "speaker": "Nagi",
    "voice": 3383,
    "jp": "し、しょうがないな……。",
-   "en": ""
+   "en": "I-I suppose it can't be helped..."
   },
   {
    "id": "0171.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、どうして\nソファの後ろで寝ていたんですか？",
-   "en": ""
+   "en": "Milady, why were you\nsleeping behind the sofa?"
   },
   {
    "id": "0171.011",
@@ -93,7 +93,7 @@
    "speaker": "Nagi",
    "voice": 3350,
    "jp": "そ、それはだな……。",
-   "en": ""
+   "en": "W-Well, you see..."
   },
   {
    "id": "0171.012",
@@ -101,7 +101,7 @@
    "speaker": "(narrator/system)",
    "voice": 3360,
    "jp": "実は、大広間のソファの後ろに\n落ちたマリアへのプレゼントを\n取ろうとした時に……",
-   "en": ""
+   "en": "The truth is, when she tried to grab\nMaria's present, which had fallen\nbehind the sofa in the great hall..."
   },
   {
    "id": "0171.013",
@@ -109,7 +109,7 @@
    "speaker": "(narrator/system)",
    "voice": 3393,
    "jp": "勢いあまって壁に激突！\nハヤテ達に発見されるまで\n気を失っていたナギであった。",
-   "en": ""
+   "en": "...she overdid it and slammed into\nthe wall! Nagi was out cold until\nHayate and the others found her."
   },
   {
    "id": "0171.014",
@@ -117,7 +117,7 @@
    "speaker": "(narrator/system)",
    "voice": 3362,
    "jp": "ふぅ〜やれやれなヤツらだぜ〜。",
-   "en": ""
+   "en": "Phew~ What a bunch, I tell ya~"
   },
   {
    "id": "0171.015",
@@ -125,7 +125,7 @@
    "speaker": "Ayumu",
    "voice": 3394,
    "jp": "ねぇねぇ、それより早く\nマリアさんのサプライズ\nパーティーをしよ……あっ……あぁっ！",
-   "en": ""
+   "en": "Hey, hey, more importantly, let's\nhurry up and have Maria-san's\nsurprise party... Ah... Aaah!"
   },
   {
    "id": "0171.016",
@@ -133,7 +133,7 @@
    "speaker": "Nagi",
    "voice": 3409,
    "jp": "ハムスター！\n何ということをしてくれたのだっ！\nお前のせいで台無しではないかっ！",
-   "en": ""
+   "en": "Hamster! What have you done?!\nYou've ruined everything!"
   },
   {
    "id": "0171.017",
@@ -141,14 +141,14 @@
    "speaker": "Ayumu",
    "voice": 3395,
    "jp": "ご、ごめんなさ〜いっ！\n嬉しくなって、ついっ。",
-   "en": ""
+   "en": "I-I'm sorryyy! I got so\nhappy, it just slipped out."
   },
   {
    "id": "0171.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さんは悪くないですよ。",
-   "en": ""
+   "en": "It's not your fault, Nishizawa-san."
   },
   {
    "id": "0171.019",
@@ -156,14 +156,14 @@
    "speaker": "Ayumu",
    "voice": 3396,
    "jp": "ハヤテ君……\n私のことをかばってくれるのね？",
-   "en": ""
+   "en": "Hayate-kun... You're sticking up for me?"
   },
   {
    "id": "0171.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ。サプライズだということは\nとっくにヒナギクさんが\nネタバレしてますから。",
-   "en": ""
+   "en": "No. Hinagiku-san already spoiled\nthe surprise a long time ago."
   },
   {
    "id": "0171.021",
@@ -171,7 +171,7 @@
    "speaker": "Ayumu",
    "voice": 3397,
    "jp": "ヒナさんがそんなミスを！？\nなぜだかニヤニヤが\n止まらないよー。",
-   "en": ""
+   "en": "Hina-san made a mistake like that?! For\nsome reason I can't stop grinning, I guess!"
   },
   {
    "id": "0171.022",
@@ -179,7 +179,7 @@
    "speaker": "Hinagiku",
    "voice": 3398,
    "jp": "あ、あれは仕方なかったのよ！\n不可抗力というものなの！",
-   "en": ""
+   "en": "Th-That couldn't be helped!\nIt was beyond my control!"
   },
   {
    "id": "0171.023",
@@ -187,7 +187,7 @@
    "speaker": "Nagi",
    "voice": 3410,
    "jp": "ハムスターとヒナギクのせいで、\nせっかくの計画がおじゃんだが、\n仕方ない。",
-   "en": ""
+   "en": "Thanks to the Hamster and\nHinagiku, my brilliant plan is\nruined, but it can't be helped."
   },
   {
    "id": "0171.024",
@@ -195,7 +195,7 @@
    "speaker": "Nagi",
    "voice": 3411,
    "jp": "気を取り直して……\nマリアに捧げる\nサプライズパーティーを開催する！",
-   "en": ""
+   "en": "Let's start over... I hereby open the\nsurprise party in Maria's honor!"
   },
   {
    "id": "0171.025",
@@ -203,7 +203,7 @@
    "speaker": "Nagi",
    "voice": 3355,
    "jp": "マリア、いつもありがとう。\nこれは私からの感謝の気持ちだ。\nありがたく受け取るがいい！",
-   "en": ""
+   "en": "Maria, thank you for everything. This\nis my gratitude. Accept it with thanks!"
   },
   {
    "id": "0171.026",
@@ -211,7 +211,7 @@
    "speaker": "Maria",
    "voice": 3348,
    "jp": "ナギ……嬉しい。\n本当にありがとう！",
-   "en": ""
+   "en": "Nagi... I'm so happy. Thank you so much!"
   },
   {
    "id": "0171.027",
@@ -219,21 +219,21 @@
    "speaker": "Hinagiku",
    "voice": 3399,
    "jp": "ふふっ。色々あったけど、\nこれでやっと一件落着ね？",
-   "en": ""
+   "en": "Hehe. A lot happened, but now\neverything's finally settled, right?"
   },
   {
    "id": "0171.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね。\nヒナギクさんの活躍も\n堪能できましたし……。",
-   "en": ""
+   "en": "Yes. And I got to enjoy seeing\nyou in action, Hinagiku-san..."
   },
   {
    "id": "0171.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわっ！　停電！？",
-   "en": ""
+   "en": "Whoa! A blackout?!"
   },
   {
    "id": "0171.030",
@@ -241,14 +241,14 @@
    "speaker": "Hinagiku",
    "voice": 3400,
    "jp": "きゃっ！",
-   "en": ""
+   "en": "Kyaa!"
   },
   {
    "id": "0171.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だ、大丈夫ですか？",
-   "en": ""
+   "en": "A-Are you all right?"
   },
   {
    "id": "0171.032",
@@ -256,14 +256,14 @@
    "speaker": "Hinagiku",
    "voice": 3401,
    "jp": "ハヤテ君っ！",
-   "en": ""
+   "en": "Hayate-kun!"
   },
   {
    "id": "0171.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（やっぱりヒナギクさんも\n暗闇が怖いのかな？）",
-   "en": ""
+   "en": "(I guess even Hinagiku-san\nis scared of the dark?)"
   },
   {
    "id": "0171.034",
@@ -271,28 +271,28 @@
    "speaker": "Hinagiku",
    "voice": 3313,
    "jp": "……。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0171.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（えっ……？\nヒナギクさんが僕の手を……\n握ってる……？）",
-   "en": ""
+   "en": "(Huh...? Hinagiku-san\nis... holding my hand...?)"
   },
   {
    "id": "0171.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（こういう時は男として、\n手を握り返した方が\nいいのかな？）",
-   "en": ""
+   "en": "(At a time like this, as a man,\nshould I squeeze her hand back?)"
   },
   {
    "id": "0171.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あの……ヒナギクさん……。",
-   "en": ""
+   "en": "U-Um... Hinagiku-san..."
   },
   {
    "id": "0171.038",
@@ -300,14 +300,14 @@
    "speaker": "Hinagiku",
    "voice": 3402,
    "jp": "きゃぁっ！",
-   "en": ""
+   "en": "Kyaah!"
   },
   {
    "id": "0171.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（えぇっ！？\n突き飛ばされたぞっ。）",
-   "en": ""
+   "en": "(Whaaat?! She shoved me away!)"
   },
   {
    "id": "0171.040",
@@ -315,14 +315,14 @@
    "speaker": "Nagi",
    "voice": 3412,
    "jp": "は、ハヤテ！\n何をしてるのだっ！",
-   "en": ""
+   "en": "H-Hayate! What are you doing?!"
   },
   {
    "id": "0171.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ご、誤解ですっ！\nヒナギクさんを安心させようと、\n手を握り返そうとしただけ……。",
-   "en": ""
+   "en": "Y-You've got it wrong! I was only\ntrying to squeeze Hinagiku-san's\nhand back to reassure her..."
   },
   {
    "id": "0171.042",
@@ -330,14 +330,14 @@
    "speaker": "Hinagiku",
    "voice": 3403,
    "jp": "わ、私から手を握ったりするわけ\nないじゃないっ！？",
-   "en": ""
+   "en": "Wh-Why would I ever be the\none to hold your hand?!"
   },
   {
    "id": "0171.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そんな〜\nたしかに僕の手をギュって…",
-   "en": ""
+   "en": "B-But... you definitely\nsqueezed my hand tight..."
   },
   {
    "id": "0171.044",
@@ -345,14 +345,14 @@
    "speaker": "Hinagiku",
    "voice": 3404,
    "jp": "……っ！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "0171.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "木刀を振りかぶって、\n何をする気ですか？\nしかも……二刀流だしっ！",
-   "en": ""
+   "en": "What are you planning, raising your wooden\nsword like that? And... it's two swords?!"
   },
   {
    "id": "0171.046",
@@ -360,14 +360,14 @@
    "speaker": "Nagi",
    "voice": 3413,
    "jp": "もう一つの刀は、\nこの城に伝わる名刀、\n木刀宗近だ。",
-   "en": ""
+   "en": "The other sword is a famous\nblade handed down in this castle:\nthe wooden sword Munechika."
   },
   {
    "id": "0171.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "む、むねちか！？",
-   "en": ""
+   "en": "M-Munechika?!"
   },
   {
    "id": "0171.048",
@@ -375,7 +375,7 @@
    "speaker": "Hinagiku",
    "voice": 3405,
    "jp": "パーティーの準備を協力した\nお礼として、ナギにもらったの。",
-   "en": ""
+   "en": "Nagi gave it to me as thanks\nfor helping prepare the party."
   },
   {
    "id": "0171.049",
@@ -383,14 +383,14 @@
    "speaker": "Hinagiku",
    "voice": 3406,
    "jp": "ちょうど試し打ちをしたいと\n思っていたところよ。",
-   "en": ""
+   "en": "I was just thinking I'd like to try it out."
   },
   {
    "id": "0171.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ちょっ！\nヒナギクさん！！",
-   "en": ""
+   "en": "Wait! Hinagiku-san!!"
   },
   {
    "id": "0171.051",
@@ -398,7 +398,7 @@
    "speaker": "Maria",
    "voice": 3408,
    "jp": "まあまあヒナギクさん、\n今日はせっかくのパーティーなんですし……。",
-   "en": ""
+   "en": "Now, now, Hinagiku-san. It's\na party today, after all..."
   },
   {
    "id": "0171.052",
@@ -406,28 +406,28 @@
    "speaker": "Hinagiku",
    "voice": 3407,
    "jp": "し…しょうがないわね。\n今日はマリアさんの顔に免じて、\n勘弁してあげるわ。",
-   "en": ""
+   "en": "F-Fine, then. For Maria-san's\nsake, I'll let you off today."
   },
   {
    "id": "0171.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "じゃ……じゃあ\n乾杯しましょう！\nみなさん、グラスを！",
-   "en": ""
+   "en": "Th-Then let's make a toast!\nEveryone, your glasses!"
   },
   {
    "id": "0171.054",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "事件の無事解決と、\n日頃からのマリアさんへの\n感謝の気持ち、そして……",
-   "en": ""
+   "en": "To the case being safely solved, to our\neveryday gratitude to Maria-san, and..."
   },
   {
    "id": "0171.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここにいるすべての\nみなさんの笑顔に……乾杯！",
-   "en": ""
+   "en": "...to the smiles of everyone here... Cheers!"
   },
   {
    "id": "0171.056",
@@ -435,7 +435,7 @@
    "speaker": "Nagi",
    "voice": 3391,
    "jp": "乾ぱーい！",
-   "en": ""
+   "en": "Cheeers!"
   }
  ]
 }

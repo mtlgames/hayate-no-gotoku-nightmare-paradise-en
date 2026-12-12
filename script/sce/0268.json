@@ -7,14 +7,14 @@
    "speaker": "Sakuya",
    "voice": 4810,
    "jp": "ヒナギクさん！　おるか？\n助けにきたで！",
-   "en": ""
+   "en": "Hinagiku-san! Ya in there?\nWe came to rescue ya!"
   },
   {
    "id": "0268.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん、どこですか？",
-   "en": ""
+   "en": "Hinagiku-san, where are you?"
   },
   {
    "id": "0268.002",
@@ -22,7 +22,7 @@
    "speaker": "Hinagiku",
    "voice": 4804,
    "jp": "ここよ、ハヤテ君！　助けて！",
-   "en": ""
+   "en": "Over here, Hayate-kun! Help me!"
   },
   {
    "id": "0268.003",
@@ -30,14 +30,14 @@
    "speaker": "Sakuya",
    "voice": 4761,
    "jp": "こ、この状況は……あかんで。",
-   "en": ""
+   "en": "Th-This situation is... bad news."
   },
   {
    "id": "0268.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさんが警備ロボットに\n囲まれている……",
-   "en": ""
+   "en": "Hinagiku-san is surrounded\nby security robots..."
   },
   {
    "id": "0268.005",
@@ -45,7 +45,7 @@
    "speaker": "Sakuya",
    "voice": 4762,
    "jp": "一斉にこっちに来るで！",
-   "en": ""
+   "en": "They're all comin' at us at once!"
   },
   {
    "id": "0268.006",
@@ -53,14 +53,14 @@
    "speaker": "Sakuya",
    "voice": 4811,
    "jp": "ハヤテ、そのインカム型マイクを\nヒナギクさんに向って投げるんや！\nヒナギクさんならそれを使って脱出できる！",
-   "en": ""
+   "en": "Hayate, throw that headset mic\nto Hinagiku-san! Hinagiku-san\ncan use it to escape!"
   },
   {
    "id": "0268.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん！\nいきますよ！！",
-   "en": ""
+   "en": "Hinagiku-san! Here it comes!!"
   },
   {
    "id": "0268.008",
@@ -68,7 +68,7 @@
    "speaker": "Hinagiku",
    "voice": 4805,
    "jp": "ちょ、ちょっと……\nこのマイクどこから持ってきたのよ。\n今日はしないんだからね！",
-   "en": ""
+   "en": "H-Hey, wait... Where did you get this\nmic? I'm not doing it today, you hear me?!"
   },
   {
    "id": "0268.009",
@@ -76,14 +76,14 @@
    "speaker": "Sakuya",
    "voice": 4812,
    "jp": "何、ゆうてんねん！\nいつものやらんかい！",
-   "en": ""
+   "en": "What're ya saying?! Just\ndo your usual thing!"
   },
   {
    "id": "0268.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いつものっていったい……",
-   "en": ""
+   "en": "What on earth is her usual thing..."
   },
   {
    "id": "0268.011",
@@ -91,7 +91,7 @@
    "speaker": "Sakuya",
    "voice": 4813,
    "jp": "まぁ、見とき……",
-   "en": ""
+   "en": "Well, just watch..."
   },
   {
    "id": "0268.012",
@@ -99,14 +99,14 @@
    "speaker": "Hinagiku",
    "voice": 4806,
    "jp": "もう、仕方が無いわね……\nみんな、私の歌を聞いて！！",
-   "en": ""
+   "en": "Oh, fine, I guess I have no choice...\nEveryone, listen to my song!!"
   },
   {
    "id": "0268.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ！！\nな、なんか歌は世界を救うみたいな\n展開になってますけど……",
-   "en": ""
+   "en": "What?! Th-This is turning into one of\nthose \"songs save the world\" stories..."
   },
   {
    "id": "0268.014",
@@ -114,7 +114,7 @@
    "speaker": "Sakuya",
    "voice": 4814,
    "jp": "ほら、ピンチやで！\nはよう歌わんと！",
-   "en": ""
+   "en": "C'mon, we're in a pinch! Hurry up and sing!"
   },
   {
    "id": "0268.015",
@@ -122,7 +122,7 @@
    "speaker": "Hinagiku",
    "voice": 4807,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0268.016",
@@ -130,14 +130,14 @@
    "speaker": "(narrator/system)",
    "voice": 4815,
    "jp": "ヒナギクの歌声は\n皆さんの想像におまかせします……。",
-   "en": ""
+   "en": "As for Hinagiku's singing voice,\nwe leave it to your imagination..."
   },
   {
    "id": "0268.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "すごい……\nロボットが戦意を喪失している……",
-   "en": ""
+   "en": "Amazing... The robots have\nlost the will to fight..."
   },
   {
    "id": "0268.018",
@@ -145,14 +145,14 @@
    "speaker": "Hinagiku",
    "voice": 4808,
    "jp": "また、歌ってしまったわ……\n私にもイメージってものがあるのに……",
-   "en": ""
+   "en": "I ended up singing again... And I\nhave an image to keep up, too..."
   },
   {
    "id": "0268.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、すごくいい歌声でしたよ。",
-   "en": ""
+   "en": "But you have a really lovely singing voice."
   },
   {
    "id": "0268.020",
@@ -160,7 +160,7 @@
    "speaker": "Hinagiku",
    "voice": 4809,
    "jp": "！？　……あ、ありがとう。",
-   "en": ""
+   "en": "?! ...Th-Thanks."
   },
   {
    "id": "0268.021",
@@ -168,7 +168,7 @@
    "speaker": "Sakuya",
    "voice": 4802,
    "jp": "とにかく、この調子で\nじゃんじゃん助けるで！",
-   "en": ""
+   "en": "Anyway, let's keep it up and\nrescue 'em one after another!"
   },
   {
    "id": "0268.022",

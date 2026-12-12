@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いよいよ大会が始まるぞ……。\nちょっとドキドキしてきたな。）",
-   "en": ""
+   "en": "(The tournament is finally starting...\nMy heart's starting to pound.)"
   },
   {
    "id": "0224.001",
@@ -14,14 +14,14 @@
    "speaker": "Hinagiku",
    "voice": 4181,
    "jp": "どうしたの？　ハヤテ君。\n緊張してるの？",
-   "en": ""
+   "en": "What's wrong, Hayate-kun?\nAre you nervous?"
   },
   {
    "id": "0224.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね……\nすこし緊張してきました。",
-   "en": ""
+   "en": "Yes... I'm getting a little nervous."
   },
   {
    "id": "0224.003",
@@ -29,7 +29,7 @@
    "speaker": "Hinagiku",
    "voice": 4182,
    "jp": "あんなに練習したんだから\n自信を持ちなさい！",
-   "en": ""
+   "en": "We practiced so hard, so\nhave some confidence!"
   },
   {
    "id": "0224.004",
@@ -37,14 +37,14 @@
    "speaker": "Hinagiku",
    "voice": 4183,
    "jp": "それに、せっかくなんだから\nもっとリラックスして楽しまなきゃ。",
-   "en": ""
+   "en": "Besides, this is a rare chance, so\nyou should relax and enjoy it more."
   },
   {
    "id": "0224.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それも、そうですね。",
-   "en": ""
+   "en": "That's true, too."
   },
   {
    "id": "0224.006",
@@ -52,35 +52,35 @@
    "speaker": "Izumi?",
    "voice": 4213,
    "jp": "それでは、これより\n１回戦第１試合を始めるよ〜",
-   "en": ""
+   "en": "Aaand now we'll begin the\nfirst match of round one~"
   },
   {
    "id": "0224.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "よし、頑張るぞ！",
-   "en": ""
+   "en": "All right, let's do this!"
   },
   {
    "id": "0224.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（僕とヒナギクさんは\n順調に準決勝まで勝ち上がった。）",
-   "en": ""
+   "en": "(Hinagiku-san and I advanced\nsmoothly to the semifinals.)"
   },
   {
    "id": "0224.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（この間のケガも\nすっかり痛くなくなりましたし\nこの調子なら……）",
-   "en": ""
+   "en": "(The injury from the other day doesn't\nhurt at all anymore. At this rate...)"
   },
   {
    "id": "0224.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（優勝してヒナギクさんの夢を\nかなえるのも、なんとかなりそうだな。）",
-   "en": ""
+   "en": "(Winning and making Hinagiku-san's\ndream come true looks doable.)"
   },
   {
    "id": "0224.011",
@@ -88,14 +88,14 @@
    "speaker": "Hinagiku",
    "voice": 4184,
    "jp": "ハヤテ君、どうしたの？\nぼーっとして。",
-   "en": ""
+   "en": "Hayate-kun, what's\nwrong? You're spacing out."
   },
   {
    "id": "0224.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はっ！　……い、いえ\nなんでも無いです。",
-   "en": ""
+   "en": "Huh! ...N-No, it's nothing."
   },
   {
    "id": "0224.013",
@@ -103,7 +103,7 @@
    "speaker": "Hinagiku",
    "voice": 4185,
    "jp": "まだ試合はあるんだから\nしっかりしてよね。\n……で、準決勝の相手は……",
-   "en": ""
+   "en": "We still have matches left,\nso get it together. ...So, our\nsemifinal opponents are..."
   },
   {
    "id": "0224.014",
@@ -111,7 +111,7 @@
    "speaker": "Yukiji?",
    "voice": 4229,
    "jp": "おりゃあーーっ！",
-   "en": ""
+   "en": "Hyaaaaah!"
   },
   {
    "id": "0224.015",
@@ -119,7 +119,7 @@
    "speaker": "Izumi?",
    "voice": 4214,
    "jp": "ゲームセット！\n勝者、桂　雪路・エイトペア！",
-   "en": ""
+   "en": "Game, set! The winners:\nYukiji Katsura and Eight!"
   },
   {
    "id": "0224.016",
@@ -127,7 +127,7 @@
    "speaker": "Yukiji?",
    "voice": 4230,
    "jp": "ふふん、楽勝楽勝〜♪\nこの調子なら、\n豪華賞品は私のものねっ！",
-   "en": ""
+   "en": "Hmhm, easy peasy~ At this\nrate, the luxury prize is mine!"
   },
   {
    "id": "0224.017",
@@ -135,7 +135,7 @@
    "speaker": "(enemy)",
    "voice": 4178,
    "jp": "……桂先生、\nワタシの分はナイのでしょうか？",
-   "en": ""
+   "en": "...Ms. Katsura, Is There No Share For Me?"
   },
   {
    "id": "0224.018",
@@ -143,14 +143,14 @@
    "speaker": "Hinagiku",
    "voice": 4186,
    "jp": "つぎの相手はこの二人……。",
-   "en": ""
+   "en": "Our next opponents are these two..."
   },
   {
    "id": "0224.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "というか…\n一人と一台ですね。",
-   "en": ""
+   "en": "Or rather... one person and one machine."
   },
   {
    "id": "0224.020",
@@ -158,7 +158,7 @@
    "speaker": "Izumi?",
    "voice": 4215,
    "jp": "それでは只今より\n準決勝第１試合を行いま〜す♪",
-   "en": ""
+   "en": "And now we'll begin semifinal match one~"
   },
   {
    "id": "0224.021",
@@ -166,7 +166,7 @@
    "speaker": "Yukiji?",
    "voice": 4231,
    "jp": "ふっふっふ！\n決勝に行くのは……この私よっ！",
-   "en": ""
+   "en": "Heh heh heh! The one\ngoing to the final... is ME!"
   },
   {
    "id": "0224.022",
@@ -174,7 +174,7 @@
    "speaker": "(enemy)",
    "voice": 4179,
    "jp": "ふげっ！",
-   "en": ""
+   "en": "Fugeh!"
   },
   {
    "id": "0224.023",
@@ -182,14 +182,14 @@
    "speaker": "Yukiji?",
    "voice": 4232,
    "jp": "いっけね……\nポンコツロボにサーブ\n当てちゃったよ……",
-   "en": ""
+   "en": "Oops... I nailed the junk\nrobot with my serve..."
   },
   {
    "id": "0224.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー……\nなんか、部品が落ちましたけど……",
-   "en": ""
+   "en": "Um... I think some parts just fell off..."
   },
   {
    "id": "0224.025",
@@ -197,7 +197,7 @@
    "speaker": "(enemy)",
    "voice": 4180,
    "jp": "……ぎぎぎぎぎ",
-   "en": ""
+   "en": "...Gigigigigi."
   },
   {
    "id": "0224.026",
@@ -205,14 +205,14 @@
    "speaker": "Yukiji?",
    "voice": 4233,
    "jp": "ちょ！　豪華賞品が目の前にあるっていうのに\nそんなネジの一本や二本\n気合いでなんとかしなさいよ！",
-   "en": ""
+   "en": "Hey! The luxury prize is right in\nfront of us! A screw or two loose\nis nothing, just tough it out!"
   },
   {
    "id": "0224.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（桂先生の方も…ネジが\n一，二本飛んでそうですけど……）",
-   "en": ""
+   "en": "(Seems like Ms. Katsura has a\nscrew or two loose herself...)"
   },
   {
    "id": "0224.028",
@@ -220,7 +220,7 @@
    "speaker": "Yukiji?",
    "voice": 4234,
    "jp": "えーい！　めんどくせえ！　チェストーぉ！！",
-   "en": ""
+   "en": "Aaargh! What a pain! CHESTOOO!!"
   },
   {
    "id": "0224.029",
@@ -228,14 +228,14 @@
    "speaker": "Yukiji?",
    "voice": 4235,
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "0224.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、今、明らかに\nトドメをさしましたよね……？",
-   "en": ""
+   "en": "Y-You clearly just finished\nit off, didn't you...?"
   },
   {
    "id": "0224.031",
@@ -243,7 +243,7 @@
    "speaker": "Hinagiku",
    "voice": 4187,
    "jp": "……お姉ちゃん",
-   "en": ""
+   "en": "...Sis."
   },
   {
    "id": "0224.032",
@@ -251,7 +251,7 @@
    "speaker": "Izumi?",
    "voice": 4216,
    "jp": "あちゃ〜、これじゃ\n試合できないね〜",
-   "en": ""
+   "en": "Whoopsie~ Guess they can't play like that~"
   },
   {
    "id": "0224.033",
@@ -259,7 +259,7 @@
    "speaker": "Izumi?",
    "voice": 4217,
    "jp": "というわけで〜、ハヤ太くん\nヒナちゃんペア決勝進出〜！",
-   "en": ""
+   "en": "So that means~ the Hayata-kun and\nHina-chan pair goes to the final~!"
   },
   {
    "id": "0224.034",
@@ -267,14 +267,14 @@
    "speaker": "Yukiji?",
    "voice": 4236,
    "jp": "な、なんですってーー！！",
-   "en": ""
+   "en": "Wh-WHAAAT?!"
   },
   {
    "id": "0224.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、なんか\n勝っちゃいましたね……。",
-   "en": ""
+   "en": "S-Somehow... we won."
   },
   {
    "id": "0224.036",
@@ -282,14 +282,14 @@
    "speaker": "Hinagiku",
    "voice": 4188,
    "jp": "お姉ちゃんったら……もう……。",
-   "en": ""
+   "en": "Honestly, Sis... Geez..."
   },
   {
    "id": "0224.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん\nいよいよ決勝ですね。",
-   "en": ""
+   "en": "Hinagiku-san, it's finally the final."
   },
   {
    "id": "0224.038",
@@ -297,14 +297,14 @@
    "speaker": "Hinagiku",
    "voice": 4189,
    "jp": "ええ……\nそろそろ、相手が決まる頃ね。",
-   "en": ""
+   "en": "Yes... Our opponents should\nbe decided any minute now."
   },
   {
    "id": "0224.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、マリアさん。",
-   "en": ""
+   "en": "M-Maria-san."
   },
   {
    "id": "0224.040",
@@ -312,14 +312,14 @@
    "speaker": "Maria",
    "voice": 4221,
    "jp": "ふふふ、決勝は\n私たちとの対戦になりましたよ\nハヤテ君。",
-   "en": ""
+   "en": "Hehe, looks like you'll be facing\nus in the final, Hayate-kun."
   },
   {
    "id": "0224.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "じゃ、僕はお嬢様とも戦うことに\nなるんですね……。",
-   "en": ""
+   "en": "Then I'll be playing against Milady too..."
   },
   {
    "id": "0224.042",
@@ -327,14 +327,14 @@
    "speaker": "Hinagiku",
    "voice": 4190,
    "jp": "ハヤテ君、\nマリアさんは、鷲ノ宮さんと\nペアを組んでいるのよ。",
-   "en": ""
+   "en": "Hayate-kun, Maria-san is\npaired with Saginomiya-san."
   },
   {
    "id": "0224.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、お嬢様とじゃないんですか！？",
-   "en": ""
+   "en": "Huh, not with Milady?!"
   },
   {
    "id": "0224.044",
@@ -342,7 +342,7 @@
    "speaker": "Maria",
    "voice": 4222,
    "jp": "ええ。ナギも\nスポ根アニメをみて\n一度はやる気はでたんですけど……",
-   "en": ""
+   "en": "No. Nagi did get fired up once,\nafter watching a sports anime..."
   },
   {
    "id": "0224.045",
@@ -350,14 +350,14 @@
    "speaker": "Maria",
    "voice": 4223,
    "jp": "まぁ、やっぱり長続きは\nしなかったと言いますか……",
-   "en": ""
+   "en": "But, well, you could say\nit didn't last very long..."
   },
   {
    "id": "0224.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ははは……。",
-   "en": ""
+   "en": "Hahaha..."
   },
   {
    "id": "0224.047",
@@ -365,7 +365,7 @@
    "speaker": "Maria",
    "voice": 4224,
    "jp": "でも、伊澄さんが\nとてもテニスがお上手で\n決勝まで来ることができました。",
-   "en": ""
+   "en": "But Isumi-san is very good at tennis,\nso we were able to make it to the final."
   },
   {
    "id": "0224.048",
@@ -373,14 +373,14 @@
    "speaker": "Isumi",
    "voice": 4205,
    "jp": "ハヤテさま\n決勝、がんばりましょう。",
-   "en": ""
+   "en": "Hayate-sama, let us do\nour best in the final."
   },
   {
    "id": "0224.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0224.050",
@@ -388,7 +388,7 @@
    "speaker": "Hinagiku",
    "voice": 4191,
    "jp": "それじゃ\nコートに行きましょうか。",
-   "en": ""
+   "en": "Well then, shall we head to the court?"
   },
   {
    "id": "0224.051",
@@ -396,14 +396,14 @@
    "speaker": "Isumi",
    "voice": 4206,
    "jp": "ハヤテさま、お待ち下さい。",
-   "en": ""
+   "en": "Hayate-sama, please wait."
   },
   {
    "id": "0224.052",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ、どうかしましたか？",
-   "en": ""
+   "en": "Huh? Is something wrong?"
   },
   {
    "id": "0224.053",
@@ -411,14 +411,14 @@
    "speaker": "Isumi",
    "voice": 4207,
    "jp": "…………",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0224.054",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、伊澄さん？",
-   "en": ""
+   "en": "I-Isumi-san?"
   },
   {
    "id": "0224.055",
@@ -426,21 +426,21 @@
    "speaker": "Isumi",
    "voice": 4208,
    "jp": "少しおまじないをしただけです。\nそれじゃ、頑張りましょう。",
-   "en": ""
+   "en": "I only cast a small charm.\nNow then, let us do our best."
   },
   {
    "id": "0224.056",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（どうしたんだ……まさか\n僕の手首のケガのことを？\nでも、もう治っているし……）",
-   "en": ""
+   "en": "(What was that...? Could she know about\nmy wrist injury? But it's already healed...)"
   },
   {
    "id": "0224.057",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "か、考えすぎですよね……",
-   "en": ""
+   "en": "I-I'm overthinking it, right...?"
   },
   {
    "id": "0224.058",
@@ -448,7 +448,7 @@
    "speaker": "Izumi?",
    "voice": 4218,
    "jp": "それじゃ、これより\n決勝戦を始めまーす！",
-   "en": ""
+   "en": "And now, the final match begins!"
   },
   {
    "id": "0224.059",
@@ -456,21 +456,21 @@
    "speaker": "Izumi?",
    "voice": 4219,
    "jp": "トスの結果、ハヤ太くん\nヒナちゃんペアの\nサーブから始まります！",
-   "en": ""
+   "en": "By the toss, the Hayata-kun and\nHina-chan pair will serve first!"
   },
   {
    "id": "0224.060",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃ、行きますよ！",
-   "en": ""
+   "en": "All right, here I go!"
   },
   {
    "id": "0224.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それっ！",
-   "en": ""
+   "en": "Hah!"
   },
   {
    "id": "0224.062",
@@ -478,7 +478,7 @@
    "speaker": "Maria",
    "voice": 4225,
    "jp": "はいっ",
-   "en": ""
+   "en": "Hai!"
   },
   {
    "id": "0224.063",
@@ -486,7 +486,7 @@
    "speaker": "Hinagiku",
    "voice": 4192,
    "jp": "さすが、マリアさん\n強敵だわ。",
-   "en": ""
+   "en": "That's Maria-san for you.\nShe's a tough opponent."
   },
   {
    "id": "0224.064",
@@ -494,14 +494,14 @@
    "speaker": "Hinagiku",
    "voice": 4193,
    "jp": "（ここは、ボレーで……。）",
-   "en": ""
+   "en": "(Time for a volley...)"
   },
   {
    "id": "0224.065",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん！",
-   "en": ""
+   "en": "Hinagiku-san!"
   },
   {
    "id": "0224.066",
@@ -509,7 +509,7 @@
    "speaker": "Hinagiku",
    "voice": 4194,
    "jp": "えっ！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "0224.067",
@@ -517,7 +517,7 @@
    "speaker": "Isumi",
    "voice": 4209,
    "jp": "……えい！",
-   "en": ""
+   "en": "...Hyah!"
   },
   {
    "id": "0224.068",
@@ -525,7 +525,7 @@
    "speaker": "Izumi?",
    "voice": 4220,
    "jp": "ラブ・フィフティ〜ン！",
-   "en": ""
+   "en": "Love-fifteeen!"
   },
   {
    "id": "0224.069",
@@ -533,21 +533,21 @@
    "speaker": "Hinagiku",
    "voice": 4195,
    "jp": "え？　いつの間に……。",
-   "en": ""
+   "en": "Huh? When did she...?"
   },
   {
    "id": "0224.070",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（なんか今……\n瞬間移動したように\n見えたんですけど……）",
-   "en": ""
+   "en": "(Did she just... teleport...?)"
   },
   {
    "id": "0224.071",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（迷子的スキルと何か\n関係があるんでしょうか…？）",
-   "en": ""
+   "en": "(Could it have something to do\nwith her getting-lost skills...?)"
   },
   {
    "id": "0224.072",
@@ -555,28 +555,28 @@
    "speaker": "Isumi",
    "voice": 4210,
    "jp": "どうしました？\nハヤテさま。",
-   "en": ""
+   "en": "Is something the matter, Hayate-sama?"
   },
   {
    "id": "0224.073",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ、なんでも……",
-   "en": ""
+   "en": "N-No, nothing..."
   },
   {
    "id": "0224.074",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（結局、マリアさんと\n伊澄さんの動きに翻弄されて……）",
-   "en": ""
+   "en": "(In the end, Maria-san and\nIsumi-san ran us ragged...)"
   },
   {
    "id": "0224.075",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（僕たちはそのまま１セット目を\n落としてしまった……）",
-   "en": ""
+   "en": "(and we lost the first set just like that...)"
   },
   {
    "id": "0224.076",
@@ -584,14 +584,14 @@
    "speaker": "Hinagiku",
    "voice": 4196,
    "jp": "強敵ね。",
-   "en": ""
+   "en": "They're tough."
   },
   {
    "id": "0224.077",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "強敵ですね…",
-   "en": ""
+   "en": "They sure are..."
   },
   {
    "id": "0224.078",
@@ -599,14 +599,14 @@
    "speaker": "Hinagiku",
    "voice": 4197,
    "jp": "さっきのゲームも\nいろいろと試してはみたけど\n結局、崩せなかったし。",
-   "en": ""
+   "en": "I tried all sorts of things that last\ngame, but I still couldn't break them."
   },
   {
    "id": "0224.079",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうしましょう……。",
-   "en": ""
+   "en": "What do we do...?"
   },
   {
    "id": "0224.080",
@@ -614,7 +614,7 @@
    "speaker": "Hinagiku",
    "voice": 4198,
    "jp": "ハヤテ君！\n弱気になっちゃダメよ。",
-   "en": ""
+   "en": "Hayate-kun! Don't lose your nerve."
   },
   {
    "id": "0224.081",
@@ -622,14 +622,14 @@
    "speaker": "Hinagiku",
    "voice": 4199,
    "jp": "あれだけ練習したんだから\n信じなくっちゃ。\n私たちなら、きっと勝てるって",
-   "en": ""
+   "en": "We practiced so much, so we have to\nbelieve. Believe that we can win, for sure."
   },
   {
    "id": "0224.082",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん……",
-   "en": ""
+   "en": "Hinagiku-san..."
   },
   {
    "id": "0224.083",
@@ -637,14 +637,14 @@
    "speaker": "Hinagiku",
    "voice": 4200,
    "jp": "それに……\n強い相手と試合できることを\n楽しまなくっちゃ、ね？",
-   "en": ""
+   "en": "Besides... we should enjoy getting to\nplay against strong opponents, right?"
   },
   {
    "id": "0224.084",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさんらしいですね。",
-   "en": ""
+   "en": "That's so like you, Hinagiku-san."
   },
   {
    "id": "0224.085",
@@ -652,7 +652,7 @@
    "speaker": "Hinagiku",
    "voice": 4201,
    "jp": "ふふふ、それでねハヤテ君。\n私に考えがあるんだけど……",
-   "en": ""
+   "en": "Hehe. So, Hayate-kun, I have an idea..."
   },
   {
    "id": "0224.086",
@@ -660,7 +660,7 @@
    "speaker": "Maria",
    "voice": 4226,
    "jp": "このセットに入ってから\nハヤテ君とヒナギクさんの\n動きが変わりましたね。",
-   "en": ""
+   "en": "Hayate-kun and Hinagiku-san have changed\nhow they move since this set started."
   },
   {
    "id": "0224.087",
@@ -676,7 +676,7 @@
    "speaker": "Maria",
    "voice": 4227,
    "jp": "どうやら、私たちのパターンに\n気がついたみたいですね。",
-   "en": ""
+   "en": "It seems they've caught on to our pattern."
   },
   {
    "id": "0224.089",
@@ -684,7 +684,7 @@
    "speaker": "Isumi",
    "voice": 4212,
    "jp": "ええ……\n万事休すです。",
-   "en": ""
+   "en": "Yes... All is lost."
   },
   {
    "id": "0224.090",
@@ -692,28 +692,28 @@
    "speaker": "Maria",
    "voice": 4228,
    "jp": "ええっと……あきらめるのが\n早すぎませんか？\n伊澄さん……",
-   "en": ""
+   "en": "Um... Isn't it a bit early\nto give up, Isumi-san...?"
   },
   {
    "id": "0224.091",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（こうして、マリアさんたちの\n必勝パターンをふさぎつつ\n僕たちはセットカウントを立て直し……）",
-   "en": ""
+   "en": "(And so, shutting down Maria-san and\nthe others' winning pattern, we fought\nour way back in the set count...)"
   },
   {
    "id": "0224.092",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とうとう、マッチゲームを迎えた……）",
-   "en": ""
+   "en": "(until at last, we reached match point...)"
   },
   {
    "id": "0224.093",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん、このゲームをとれば\n僕たちの優勝です！",
-   "en": ""
+   "en": "Hinagiku-san, if we take this\ngame, we win the tournament!"
   },
   {
    "id": "0224.094",
@@ -721,7 +721,7 @@
    "speaker": "Hinagiku",
    "voice": 4202,
    "jp": "ええ、頑張りましょう！",
-   "en": ""
+   "en": "Yes, let's do it!"
   },
   {
    "id": "0224.095",
@@ -729,7 +729,7 @@
    "speaker": "Hinagiku",
    "voice": 4203,
    "jp": "ハヤテ君！\nお願い！",
-   "en": ""
+   "en": "Hayate-kun! It's yours!"
   },
   {
    "id": "0224.096",
@@ -743,14 +743,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ぐぁ……っ！",
-   "en": ""
+   "en": "Gwah...!"
   },
   {
    "id": "0224.098",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（な、なんだ？\n急に手首の古傷が……！\nよりにもよってこんな時に……）",
-   "en": ""
+   "en": "(Wh-What? My old wrist injury, all\nof a sudden...! Of all the times...)"
   },
   {
    "id": "0224.099",
@@ -758,7 +758,7 @@
    "speaker": "Hinagiku",
    "voice": 4204,
    "jp": "ハヤテ君！？",
-   "en": ""
+   "en": "Hayate-kun?!"
   }
  ]
 }

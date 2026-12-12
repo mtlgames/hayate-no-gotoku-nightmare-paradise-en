@@ -5,39 +5,39 @@
    "id": "0246.n00",
    "form": "place",
    "jp": "テニスコート\n",
-   "en": ""
+   "en": "Tennis Court"
   },
   {
    "id": "0246.n01",
    "form": "place",
    "jp": "選手控え室\n",
-   "en": ""
+   "en": "Players' Locker Room"
   },
   {
    "id": "0246.n02",
    "form": "place",
    "jp": "選手控え室前\n",
-   "en": ""
+   "en": "Outside the Locker Room"
   },
   {
    "id": "0246.n03",
    "form": "place",
    "jp": "テニスコート脇\n",
-   "en": ""
+   "en": "Courtside"
   },
   {
    "id": "0246.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは、今日から始まる大会の\n舞台となるコート……\nあ、瀬川さんたちがいる……",
-   "en": ""
+   "en": "This is the court where the tournament\nstarting today will be held... Oh,\nSegawa-san and the others are here..."
   },
   {
    "id": "0246.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お忙しそうですね、皆さん。",
-   "en": ""
+   "en": "You all look busy."
   },
   {
    "id": "0246.002",
@@ -45,14 +45,14 @@
    "speaker": "Izumi?",
    "voice": 4402,
    "jp": "ハヤ太くん。やっほ〜♪",
-   "en": ""
+   "en": "Hayata-kun. Hiii~"
   },
   {
    "id": "0246.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ところで、大会の準備は\nどんな感じですか？",
-   "en": ""
+   "en": "By the way, how are the\ntournament preparations going?"
   },
   {
    "id": "0246.004",
@@ -60,7 +60,7 @@
    "speaker": "Risa or Miki?",
    "voice": 4412,
    "jp": "そうだな……。\nいま、組み合わせ抽選の\n準備をしているところだ。",
-   "en": ""
+   "en": "Let's see... We're getting\nready for the draw right now."
   },
   {
    "id": "0246.005",
@@ -68,7 +68,7 @@
    "speaker": "Miki or Risa?",
    "voice": 4417,
    "jp": "大会直前になって\nパートナーを変更した\nペアがあったり……",
-   "en": ""
+   "en": "There are pairs who switched partners\nright before the tournament..."
   },
   {
    "id": "0246.006",
@@ -76,14 +76,14 @@
    "speaker": "Risa or Miki?",
    "voice": 4413,
    "jp": "雪路が直前に参加するって\n言い出したりな。",
-   "en": ""
+   "en": "And Yukiji suddenly saying she\nwants to enter at the last minute."
   },
   {
    "id": "0246.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、桂先生も\n大会に参加するんですか！？",
-   "en": ""
+   "en": "Huh, Ms. Katsura is entering\nthe tournament too?!"
   },
   {
    "id": "0246.008",
@@ -91,14 +91,14 @@
    "speaker": "Izumi?",
    "voice": 4403,
    "jp": "うん、そう言ってたよ〜♪",
-   "en": ""
+   "en": "Yep, that's what she said~"
   },
   {
    "id": "0246.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（桂先生も大会にでるのか\nとりあえず、話を聞いてみるか……）",
-   "en": ""
+   "en": "(So Ms. Katsura is entering too... I'd\nbetter go hear what she has to say...)"
   },
   {
    "id": "0246.010",
@@ -106,7 +106,7 @@
    "speaker": "Izumi?",
    "voice": 4404,
    "jp": "あ、ハヤ太くん、また来たね〜！",
-   "en": ""
+   "en": "Oh, Hayata-kun, you're back again~!"
   },
   {
    "id": "0246.011",
@@ -114,7 +114,7 @@
    "speaker": "Miki or Risa?",
    "voice": 4418,
    "jp": "そんなに作業を手伝いたいのかな？",
-   "en": ""
+   "en": "Are you that eager to\nhelp us with the work?"
   },
   {
    "id": "0246.012",
@@ -122,39 +122,39 @@
    "speaker": "Risa or Miki?",
    "voice": 4414,
    "jp": "それは、いい心がけだ……。\nそれなら……",
-   "en": ""
+   "en": "What a fine attitude... In that case..."
   },
   {
    "id": "0246.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ、失礼しますっ！",
-   "en": ""
+   "en": "N-No, excuse me!"
   },
   {
    "id": "0246.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは、今日から始まる大会の\n舞台となるコート……あれ\n瀬川さんたちはどこいったんだろう……",
-   "en": ""
+   "en": "This is the court where the tournament\nstarting today will be held... Huh? Where\ndid Segawa-san and the others go...?"
   },
   {
    "id": "0246.015",
    "form": "msg",
    "jp": "ハードコートって\n転ぶと痛いんですよね",
-   "en": ""
+   "en": "Hard courts really hurt\nwhen you fall on them."
   },
   {
    "id": "0246.016",
    "form": "msg",
    "jp": "少し、ネットの張りが弱いかも\nしれないな……",
-   "en": ""
+   "en": "The net might be a little slack..."
   },
   {
    "id": "0246.017",
    "form": "msg",
    "jp": "緑に囲まれたテニスコートって\nなんだか素敵ですね。",
-   "en": ""
+   "en": "A tennis court surrounded\nby greenery is kind of lovely."
   }
  ]
 }

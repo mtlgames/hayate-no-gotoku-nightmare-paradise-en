@@ -7,21 +7,21 @@
    "speaker": "Izumi?",
    "voice": 4271,
    "jp": "それでは、ハヤ太君の\n治療が終わったから\n試合再開だよ〜！",
-   "en": ""
+   "en": "Okay, Hayata-kun's treatment\nis done, so the match resumes~!"
   },
   {
    "id": "0228.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃ、行きますよ\nマリアさん！",
-   "en": ""
+   "en": "Here I go, Maria-san!"
   },
   {
    "id": "0228.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ぐっ……手首が\n悲嗚を上げている……）",
-   "en": ""
+   "en": "(Ngh... My wrist is screaming...)"
   },
   {
    "id": "0228.003",
@@ -29,7 +29,7 @@
    "speaker": "Maria",
    "voice": 4277,
    "jp": "手首、痛そうですね、ハヤテ君。\nでも……",
-   "en": ""
+   "en": "Your wrist looks like it\nhurts, Hayate-kun. But..."
   },
   {
    "id": "0228.004",
@@ -37,7 +37,7 @@
    "speaker": "Maria",
    "voice": 4278,
    "jp": "神聖な勝負で、手を抜くわけには\nいきません！",
-   "en": ""
+   "en": "In a sacred contest, I can't hold back!"
   },
   {
    "id": "0228.005",
@@ -45,7 +45,7 @@
    "speaker": "Hinagiku",
    "voice": 4262,
    "jp": "（ハヤテ君のためにも……\nここで、決めるっ！）",
-   "en": ""
+   "en": "(For Hayate-kun's sake\ntoo... I'll finish it here!)"
   },
   {
    "id": "0228.006",
@@ -53,7 +53,7 @@
    "speaker": "Izumi?",
    "voice": 4272,
    "jp": "おおーっと♪\nヒナちゃんの強烈な\nスマッシュ〜〜〜！",
-   "en": ""
+   "en": "Ooh, what's this~ A blistering\nsmash from Hina-chan~!"
   },
   {
    "id": "0228.007",
@@ -61,35 +61,35 @@
    "speaker": "Hinagiku",
    "voice": 4263,
    "jp": "やったわ、ハヤテ君\nこれで、マッチポイントよ！",
-   "en": ""
+   "en": "We did it, Hayate-kun! That's match point!"
   },
   {
    "id": "0228.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0228.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "しかし、そろそろ僕の手首も\n限界のようです……",
-   "en": ""
+   "en": "But my wrist seems to be\nreaching its limit too..."
   },
   {
    "id": "0228.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おそらく……次の一球しか\n持ちそうにありません。",
-   "en": ""
+   "en": "It'll probably only hold\nout for one more shot."
   },
   {
    "id": "0228.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だから、次のサーブに\n僕は……！\n僕のすべてを賭けます！",
-   "en": ""
+   "en": "So on this next serve... I'm...!\nI'm betting everything I've got!"
   },
   {
    "id": "0228.012",
@@ -97,7 +97,7 @@
    "speaker": "Hinagiku",
    "voice": 4253,
    "jp": "ハヤテ君……",
-   "en": ""
+   "en": "Hayate-kun..."
   },
   {
    "id": "0228.013",
@@ -105,28 +105,28 @@
    "speaker": "Hinagiku",
    "voice": 4264,
    "jp": "私、ハヤテ君を信じる……\nだから、次の一球で試合を決めて！",
-   "en": ""
+   "en": "I believe in you, Hayate-kun... So\nend the match with this next shot!"
   },
   {
    "id": "0228.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、まかせてください！",
-   "en": ""
+   "en": "Yes, leave it to me!"
   },
   {
    "id": "0228.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "この一球に、すべてを込めて……\nはぁあああっ！！",
-   "en": ""
+   "en": "Putting everything into\nthis one ball... Haaaaah!!"
   },
   {
    "id": "0228.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "唸れ、決死の執事サァーーーーブ！",
-   "en": ""
+   "en": "Roar! Desperate Butler Serrrrve!"
   },
   {
    "id": "0228.017",
@@ -134,7 +134,7 @@
    "speaker": "Izumi?",
    "voice": 4273,
    "jp": "フォルトー♪",
-   "en": ""
+   "en": "Fault~"
   },
   {
    "id": "0228.018",
@@ -149,14 +149,14 @@
    "speaker": "Hinagiku",
    "voice": 4265,
    "jp": "あ………。",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "0228.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……………は、ははは",
-   "en": ""
+   "en": "......Ha, hahaha."
   },
   {
    "id": "0228.021",
@@ -164,7 +164,7 @@
    "speaker": "(narrator/system)",
    "voice": 4280,
    "jp": "フォルトとは要するに\nサーブを失敗したから、もう一度\n打たなきゃいけないってことなのだ",
-   "en": ""
+   "en": "A fault, in short, means the serve\nfailed, so he has to hit it again."
   },
   {
    "id": "0228.022",
@@ -172,14 +172,14 @@
    "speaker": "Izumi?",
    "voice": 4274,
    "jp": "どーしたのハヤ太くん？\nセカンドサーブをどーぞ♪",
-   "en": ""
+   "en": "What's wrong, Hayata-kun?\nSecond serve, go ahead~"
   },
   {
    "id": "0228.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……は、はい。",
-   "en": ""
+   "en": "...Y-Yes."
   },
   {
    "id": "0228.024",
@@ -187,7 +187,7 @@
    "speaker": "Hinagiku",
    "voice": 4266,
    "jp": "落ち着いてハヤテ君！\n軽いボールでも良いから…\nとにかく打って！",
-   "en": ""
+   "en": "Calm down, Hayate-kun! Even a\nsoft ball is fine... Just hit it!"
   },
   {
    "id": "0228.025",
@@ -195,21 +195,21 @@
    "speaker": "Hinagiku",
    "voice": 4267,
    "jp": "相手のコートに入れてくれたら\n後は…私に任せて！",
-   "en": ""
+   "en": "Get it into their court, and\nthen... leave the rest to me!"
   },
   {
    "id": "0228.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わ、分かりました！\nヒナギクさんを信じます！",
-   "en": ""
+   "en": "G-Got it! I believe in you, Hinagiku-san!"
   },
   {
    "id": "0228.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "行きます！",
-   "en": ""
+   "en": "Here goes!"
   },
   {
    "id": "0228.028",
@@ -217,14 +217,14 @@
    "speaker": "Yukiji?",
    "voice": 4281,
    "jp": "てりゃああああああ！",
-   "en": ""
+   "en": "Hyaaaaaaah!"
   },
   {
    "id": "0228.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0228.030",
@@ -232,14 +232,14 @@
    "speaker": "Yukiji?",
    "voice": 4282,
    "jp": "こんなヘナチョコサーブ、\n私が打ち返してあげるわよーっ！",
-   "en": ""
+   "en": "A wimpy serve like that?\nI'll return it myself!"
   },
   {
    "id": "0228.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "か、桂先生っ！？",
-   "en": ""
+   "en": "M-Ms. Katsura?!"
   },
   {
    "id": "0228.032",
@@ -247,7 +247,7 @@
    "speaker": "Hinagiku",
    "voice": 4268,
    "jp": "お、お姉ちゃんっ！？",
-   "en": ""
+   "en": "S-Sis?!"
   },
   {
    "id": "0228.033",
@@ -255,7 +255,7 @@
    "speaker": "Yukiji?",
    "voice": 4283,
    "jp": "優勝するのはぁぁ！！\nこの私だぁああああああ！！",
-   "en": ""
+   "en": "The one who wins this\ntournamenttt!! Is MEEEEEEE!!"
   },
   {
    "id": "0228.034",
@@ -263,7 +263,7 @@
    "speaker": "Yukiji?",
    "voice": 4284,
    "jp": "きまったぁああああああ！！",
-   "en": ""
+   "en": "Nailed iiiiiiit!!"
   },
   {
    "id": "0228.035",
@@ -286,7 +286,7 @@
    "speaker": "Maria",
    "voice": 4279,
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0228.038",
@@ -294,7 +294,7 @@
    "speaker": "Isumi",
    "voice": 4270,
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0228.039",
@@ -302,7 +302,7 @@
    "speaker": "Yukiji?",
    "voice": 4285,
    "jp": "あれ？　どうしたの？",
-   "en": ""
+   "en": "Huh? What's wrong?"
   },
   {
    "id": "0228.040",
@@ -310,7 +310,7 @@
    "speaker": "Izumi?",
    "voice": 4275,
    "jp": "え、えーっと……。\n第三者がボールに触れちゃったから……",
-   "en": ""
+   "en": "U-Um... Since a third\nparty touched the ball..."
   },
   {
    "id": "0228.041",
@@ -318,7 +318,7 @@
    "speaker": "Izumi?",
    "voice": 4276,
    "jp": "ハヤ太くん、ヒナちゃんペアの\nポイント！　ゲームセットで\n二人が優勝ーーーーー♪",
-   "en": ""
+   "en": "The point goes to the Hayata-kun\nand Hina-chan pair! Game, set,\nand they win the tournameeent~!"
   },
   {
    "id": "0228.042",
@@ -326,7 +326,7 @@
    "speaker": "Yukiji?",
    "voice": 4286,
    "jp": "えええええーっ！？",
-   "en": ""
+   "en": "Whaaaaaat?!"
   }
  ]
 }

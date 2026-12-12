@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さて、次のパビリオンに\n来てみましたが……",
-   "en": ""
+   "en": "Well, I've come to the next pavilion, but..."
   },
   {
    "id": "0318.001",
@@ -14,7 +14,7 @@
    "speaker": "Sakuya",
    "voice": 5356,
    "jp": "こらー！",
-   "en": ""
+   "en": "Hey, you!"
   },
   {
    "id": "0318.002",
@@ -22,7 +22,7 @@
    "speaker": "Sakuya",
    "voice": 5357,
    "jp": "自分、なんで立ち入り禁止の\n万博敷地内にいるんや！？",
-   "en": ""
+   "en": "What're ya doing on the World's\nFair grounds? They're off-limits!"
   },
   {
    "id": "0318.003",
@@ -30,7 +30,7 @@
    "speaker": "Sakuya",
    "voice": 5358,
    "jp": "まだ、開幕前やで！\nいっぺん事情をやな……ん？",
-   "en": ""
+   "en": "It ain't even open yet! C'mon,\nlet's hear your side of... Huh?"
   },
   {
    "id": "0318.004",
@@ -38,7 +38,7 @@
    "speaker": "Isumi",
    "voice": 5352,
    "jp": "あら……咲夜",
-   "en": ""
+   "en": "Oh my... Sakuya."
   },
   {
    "id": "0318.005",
@@ -46,7 +46,7 @@
    "speaker": "Sakuya",
    "voice": 5359,
    "jp": "何や、ハヤテに伊澄やないか？",
-   "en": ""
+   "en": "Well, if it ain't Hayate and Isumi!"
   },
   {
    "id": "0318.006",
@@ -54,7 +54,7 @@
    "speaker": "Isumi",
    "voice": 5353,
    "jp": "こんにちは、咲夜。\nそうそう、ハヤテさま……",
-   "en": ""
+   "en": "Good afternoon, Sakuya.\nOh yes, Hayate-sama..."
   },
   {
    "id": "0318.007",
@@ -62,7 +62,7 @@
    "speaker": "Isumi",
    "voice": 5354,
    "jp": "咲夜は私と幼なじみで\nいちおう、警察署長さんなんですよ。",
-   "en": ""
+   "en": "Sakuya is my childhood friend, and she\nis, more or less, the chief of police."
   },
   {
    "id": "0318.008",
@@ -70,14 +70,14 @@
    "speaker": "Sakuya",
    "voice": 5360,
    "jp": "せや、伊澄とはコンビを組んで\n数々の難事件を解決してきたわけや。",
-   "en": ""
+   "en": "Yup. Me and Isumi teamed up and\ncracked loads of tough cases together."
   },
   {
    "id": "0318.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（この夢では、咲夜さんは\n警察の人間なのか……）",
-   "en": ""
+   "en": "(So in this dream, Sakuya-san\nis with the police...)"
   },
   {
    "id": "0318.010",
@@ -85,14 +85,14 @@
    "speaker": "Sakuya",
    "voice": 5361,
    "jp": "自分ら、ここんとこ万博を騒がせてる\n部品泥棒の捜査やろ？",
-   "en": ""
+   "en": "You two are on the case of that\nparts thief who's been stirring\nup the World's Fair, right?"
   },
   {
    "id": "0318.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さんもですか？",
-   "en": ""
+   "en": "You too, Sakuya-san?"
   },
   {
    "id": "0318.012",
@@ -100,7 +100,7 @@
    "speaker": "Sakuya",
    "voice": 5362,
    "jp": "当然や！\nまぁ、ウチは警備の方やけどな。",
-   "en": ""
+   "en": "Course! Though I'm on the\nsecurity side of things."
   },
   {
    "id": "0318.013",
@@ -108,14 +108,14 @@
    "speaker": "Sakuya",
    "voice": 5363,
    "jp": "ここからは見えへんけど\n常に何百人もの警官が\nここらを見張ってるんや。",
-   "en": ""
+   "en": "Ya can't see 'em from here, but\nthere's hundreds of cops\nkeepin' watch around here 24/7."
   },
   {
    "id": "0318.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "本当に見えませんけど……。",
-   "en": ""
+   "en": "I really can't see them..."
   },
   {
    "id": "0318.015",
@@ -123,7 +123,7 @@
    "speaker": "Sakuya",
    "voice": 5364,
    "jp": "と……ともかくや！",
-   "en": ""
+   "en": "A-Anyway!"
   },
   {
    "id": "0318.016",
@@ -131,7 +131,7 @@
    "speaker": "Sakuya",
    "voice": 5365,
    "jp": "せっかくナギが楽しみにしてる\n万博を妨害する奴は……\nウチも許せへん！",
-   "en": ""
+   "en": "Anybody messin' with the World's\nFair Nagi's been lookin' forward\nto... I ain't letting 'em off either!"
   },
   {
    "id": "0318.017",
@@ -139,7 +139,7 @@
    "speaker": "Sakuya",
    "voice": 5366,
    "jp": "絶対、この手で捕まえたる！",
-   "en": ""
+   "en": "I'm gonna catch 'em with my own two hands!"
   },
   {
    "id": "0318.018",
@@ -147,7 +147,7 @@
    "speaker": "Isumi",
    "voice": 5355,
    "jp": "咲夜……",
-   "en": ""
+   "en": "Sakuya..."
   },
   {
    "id": "0318.019",
@@ -155,14 +155,14 @@
    "speaker": "Sakuya",
    "voice": 5367,
    "jp": "とまあ、それは理由その二や",
-   "en": ""
+   "en": "Course, that's only reason number two."
   },
   {
    "id": "0318.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、その二ですかっ！？",
-   "en": ""
+   "en": "N-Number two?!"
   },
   {
    "id": "0318.021",
@@ -170,7 +170,7 @@
    "speaker": "Sakuya",
    "voice": 5368,
    "jp": "当然やろ、ウチにとっては\nもっと許せんもんがあるんや。",
-   "en": ""
+   "en": "Obviously! There's somethin'\nI can forgive even less."
   },
   {
    "id": "0318.022",
@@ -178,7 +178,7 @@
    "speaker": "Sakuya",
    "voice": 5369,
    "jp": "あいつら……\nとんでもないものを盗みよった……",
-   "en": ""
+   "en": "Those creeps... They went and\nstole somethin' unthinkable..."
   },
   {
    "id": "0318.023",
@@ -186,7 +186,7 @@
    "speaker": "Sakuya",
    "voice": 5370,
    "jp": "全ての関西人の心の品\n『ゆきだおれ一郎』や！",
-   "en": ""
+   "en": "The treasure in the heart of every\nKansai native: \"Yukidaore Ichiro\"!"
   },
   {
    "id": "0318.024",
@@ -201,14 +201,14 @@
    "speaker": "Sakuya",
    "voice": 5371,
    "jp": "ウチら関西人にとって……\nボケの象徴として、ツッコミ心を\nくすぐられるものなんやー！",
-   "en": ""
+   "en": "For us Kansai folk... he's the symbol\nof the funny man, the guy who makes\nya itch to deliver the punchline!"
   },
   {
    "id": "0318.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "微妙に、いろいろな\n問題もはらんでいそうですけど……",
-   "en": ""
+   "en": "That seems like it might raise all\nsorts of subtle issues, though..."
   },
   {
    "id": "0318.027",
@@ -216,7 +216,7 @@
    "speaker": "Sakuya",
    "voice": 5372,
    "jp": "とにかくや、ウチは捜査に戻るで\nほな、また後でな！",
-   "en": ""
+   "en": "Anyway, I'm gettin' back to the\ninvestigation. Catch ya later!"
   }
  ]
 }

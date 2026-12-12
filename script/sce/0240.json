@@ -5,76 +5,76 @@
    "id": "0240.n00",
    "form": "place",
    "jp": "第２テニスコート\n",
-   "en": ""
+   "en": "Tennis Court 2"
   },
   {
    "id": "0240.n01",
    "form": "place",
    "jp": "第１テニスコート\n",
-   "en": ""
+   "en": "Tennis Court 1"
   },
   {
    "id": "0240.n02",
    "form": "place",
    "jp": "テニスコート脇\n",
-   "en": ""
+   "en": "Courtside"
   },
   {
    "id": "0240.n03",
    "form": "place",
    "jp": "テニスクラブ建物ロビー\n",
-   "en": ""
+   "en": "Tennis Club Lobby"
   },
   {
    "id": "0240.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あれは、お嬢様……\nマリアさんと練習している……）",
-   "en": ""
+   "en": "(That's Milady... She's\npracticing with Maria-san...)"
   },
   {
    "id": "0240.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様……\nやる気になってくれたんですね……。）",
-   "en": ""
+   "en": "(Milady... So you've gotten\nfired up after all...)"
   },
   {
    "id": "0240.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（うーん、一生懸命みたいだし……\n今は声をかけるのはやめておこう……）",
-   "en": ""
+   "en": "(Hmm, she seems to be trying her\nhardest... I won't bother her for now...)"
   },
   {
    "id": "0240.003",
    "form": "msg",
    "jp": "（テニスコートがみえる。）",
-   "en": ""
+   "en": "(I can see the tennis courts.)"
   },
   {
    "id": "0240.004",
    "form": "msg",
    "jp": "（緑に囲まれたテニスコートって\nなんだか素敵ですね。）",
-   "en": ""
+   "en": "(A tennis court surrounded\nby greenery is kind of lovely.)"
   },
   {
    "id": "0240.005",
    "form": "msg",
    "jp": "（車両止めがありますけど……\nテニスコートに車が突入なんて話\n夢でもありえないですよね。）",
-   "en": ""
+   "en": "(There are bollards here... but a car\ncrashing into a tennis court? That\ncouldn't happen even in a dream.)"
   },
   {
    "id": "0240.006",
    "form": "msg",
    "jp": "（………。）",
-   "en": ""
+   "en": "(......)"
   },
   {
    "id": "0240.007",
    "form": "msg",
    "jp": "（ゆ、夢ですけど、車が突入なんて\nありえないですよね。　ははは……。）",
-   "en": ""
+   "en": "(I-It is a dream, but a car crashing in\ncouldn't happen, right? Hahaha...)"
   }
  ]
 }

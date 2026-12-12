@@ -5,46 +5,46 @@
    "id": "0244.n00",
    "form": "place",
    "jp": "選手控え室前\n",
-   "en": ""
+   "en": "Outside the Locker Room"
   },
   {
    "id": "0244.n01",
    "form": "place",
    "jp": "選手控え室\n",
-   "en": ""
+   "en": "Players' Locker Room"
   },
   {
    "id": "0244.n02",
    "form": "place",
    "jp": "テニスコート脇\n",
-   "en": ""
+   "en": "Courtside"
   },
   {
    "id": "0244.n03",
    "form": "place",
    "jp": "テニスコート\n",
-   "en": ""
+   "en": "Tennis Court"
   },
   {
    "id": "0244.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは控え室前だけど……\n話をできそうな人はいないな……",
-   "en": ""
+   "en": "I'm outside the locker room... but\nthere's no one around to talk to..."
   },
   {
    "id": "0244.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは控え室前だけど……\nあれ、瀬川さんたちがいる……",
-   "en": ""
+   "en": "I'm outside the locker room... Oh,\nSegawa-san and the others are here..."
   },
   {
    "id": "0244.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "瀬川さん、今日のトーナメントって\nもう抽選は終わったんですか？",
-   "en": ""
+   "en": "Segawa-san, has the draw for today's\ntournament already been done?"
   },
   {
    "id": "0244.003",
@@ -52,7 +52,7 @@
    "speaker": "Izumi?",
    "voice": 4398,
    "jp": "うん\nだから、トーナメント表を掲示して\n回ってるんだよ〜",
-   "en": ""
+   "en": "Yep. So we're going around\nposting the brackets~"
   },
   {
    "id": "0244.004",
@@ -60,7 +60,7 @@
    "speaker": "Risa or Miki?",
    "voice": 4408,
    "jp": "あれ？　ハヤ太くんは\n組み合わせ表をまだ見てないのか？",
-   "en": ""
+   "en": "Huh? Hayata-kun, you haven't\nseen the matchups yet?"
   },
   {
    "id": "0244.005",
@@ -75,35 +75,35 @@
    "speaker": "Izumi?",
    "voice": 4399,
    "jp": "じゃ、これあげる！",
-   "en": ""
+   "en": "Then here, have this!"
   },
   {
    "id": "0244.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ありがとうございます\nどれどれ……",
-   "en": ""
+   "en": "Thank you. Let's see..."
   },
   {
    "id": "0244.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えーっと、\n準々決勝までは、知り合いには\n当たらなそうだな……ん",
-   "en": ""
+   "en": "Let's see... Looks like I won't face anyone\nI know until the quarterfinals... Hm?"
   },
   {
    "id": "0244.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "準決勝で、桂先生のところに\n当たりそうかな？",
-   "en": ""
+   "en": "In the semifinals, we might\nrun into Ms. Katsura's pair?"
   },
   {
    "id": "0244.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "桂先生は、お金や賞品がかかると\n神がかったパワーを発揮するからな。\nなんとか、勝つ方法を考えないと……",
-   "en": ""
+   "en": "When money or prizes are on the line,\nMs. Katsura shows godlike power. I\nneed to think of some way to win..."
   },
   {
    "id": "0244.011",
@@ -111,7 +111,7 @@
    "speaker": "Izumi?",
    "voice": 4400,
    "jp": "にはは。安心してハヤ太君！",
-   "en": ""
+   "en": "Nihaha. Don't worry, Hayata-kun!"
   },
   {
    "id": "0244.012",
@@ -119,7 +119,7 @@
    "speaker": "Risa or Miki?",
    "voice": 4409,
    "jp": "ヒナとハヤ太君の勇姿は\n私たちが……",
-   "en": ""
+   "en": "Hina and Hayata-kun's\nheroic figures will be..."
   },
   {
    "id": "0244.013",
@@ -127,7 +127,7 @@
    "speaker": "Miki or Risa?",
    "voice": 4415,
    "jp": "しっかり、このカメラに\nおさめておくからな。",
-   "en": ""
+   "en": "captured on this camera, nice and proper."
   },
   {
    "id": "0244.014",
@@ -142,14 +142,14 @@
    "speaker": "Miki or Risa?",
    "voice": 4416,
    "jp": "どうした？　ハヤ太くん？",
-   "en": ""
+   "en": "What's wrong, Hayata-kun?"
   },
   {
    "id": "0244.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ……\nところで、ヒナギクさんを\n見かけませんでしたか？",
-   "en": ""
+   "en": "N-Nothing... By the way,\nhave you seen Hinagiku-san?"
   },
   {
    "id": "0244.017",
@@ -157,21 +157,21 @@
    "speaker": "Risa or Miki?",
    "voice": 4410,
    "jp": "ヒナ？　ヒナならさっき\nテニスウェアに着替えてたから\nそろそろ来るんじゃない？",
-   "en": ""
+   "en": "Hina? Hina was changing into\nher tennis wear a bit ago, so\nshe should be here soon, right?"
   },
   {
    "id": "0244.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "本当ですか。",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "0244.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（よし、控え室に行ってみよう……。）",
-   "en": ""
+   "en": "(Okay, let me try the locker room...)"
   },
   {
    "id": "0244.020",
@@ -179,7 +179,7 @@
    "speaker": "Izumi?",
    "voice": 4401,
    "jp": "あ、ハヤ太くんだ。",
-   "en": ""
+   "en": "Oh, it's Hayata-kun."
   },
   {
    "id": "0244.021",
@@ -187,44 +187,44 @@
    "speaker": "Risa or Miki?",
    "voice": 4411,
    "jp": "どうしたのハヤ太くん？\nヒナには会えたのか？",
-   "en": ""
+   "en": "What's up, Hayata-kun? Did you find Hina?"
   },
   {
    "id": "0244.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ……まだです。",
-   "en": ""
+   "en": "N-No... Not yet."
   },
   {
    "id": "0244.023",
    "form": "msg",
    "jp": "ほとんどがスポーツドリンク\nみたいだ……。",
-   "en": ""
+   "en": "Looks like it's mostly sports drinks..."
   },
   {
    "id": "0244.024",
    "form": "msg",
    "jp": "この部屋は会議室みたいだから\n入るのは辞めておこう。",
-   "en": ""
+   "en": "This room seems to be a meeting\nroom, so I'd better not go in."
   },
   {
    "id": "0244.025",
    "form": "msg",
    "jp": "ここは選手の控え室みたいですね……。",
-   "en": ""
+   "en": "This seems to be the players' locker room..."
   },
   {
    "id": "0244.026",
    "form": "msg",
    "jp": "（こんな所に、空のダンボールが\n放置されてますね……）",
-   "en": ""
+   "en": "(Someone left an empty\ncardboard box lying here...)"
   },
   {
    "id": "0244.027",
    "form": "msg",
    "jp": "（放置するのも、良くないですし\n片付けておきますか。）",
-   "en": ""
+   "en": "(It's not good to leave it\nlying around. I'll clean it up.)"
   }
  ]
 }

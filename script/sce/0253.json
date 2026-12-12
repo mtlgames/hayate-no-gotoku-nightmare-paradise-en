@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 4490,
    "jp": "や、やだなぁ……\nそんな深刻な顔しないでくださいよ。",
-   "en": ""
+   "en": "C-Come on... Please don't\nmake such a serious face."
   },
   {
    "id": "0253.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 4491,
    "jp": "もう、ほとんど治ってますから\n見た目よりは、痛くないんです。",
-   "en": ""
+   "en": "It's almost healed already,\nso it hurts less than it looks."
   },
   {
    "id": "0253.002",
@@ -23,7 +23,7 @@
    "speaker": "Sakuya",
    "voice": 4523,
    "jp": "ふーん、ホンマか？",
-   "en": ""
+   "en": "Hmm. That so?"
   },
   {
    "id": "0253.003",
@@ -37,25 +37,25 @@
    "id": "0253.004",
    "form": "msg",
    "jp": "（でも、どうしたらいいんだ……）",
-   "en": ""
+   "en": "(But what should I do...?)"
   },
   {
    "id": "0253.005",
    "form": "msg",
    "jp": "（たとえ、ほとんど治っているとはいえ\nヒナギクさんに知られたら\n試合を棄権するって言うかもしれないし……。）",
-   "en": ""
+   "en": "(Even if it's almost healed, if\nHinagiku-san finds out, she\nmight say we should forfeit...)"
   },
   {
    "id": "0253.006",
    "form": "msg",
    "jp": "（そうしたら、ヒナギクさんの\n夢を叶えてあげられないかもしれない。）",
-   "en": ""
+   "en": "(And then I might not be able to make\nHinagiku-san's dream come true.)"
   },
   {
    "id": "0253.007",
    "form": "msg",
    "jp": "（どうしよう……）",
-   "en": ""
+   "en": "(What do I do...?)"
   },
   {
    "id": "0253.008",
@@ -63,7 +63,7 @@
    "speaker": "Hayate",
    "voice": 4514,
    "jp": "お願いです、咲夜さん\nこのことは誰にも言わないで下さい。",
-   "en": ""
+   "en": "Please, Sakuya-san, don't\ntell anyone about this."
   },
   {
    "id": "0253.009",
@@ -71,7 +71,7 @@
    "speaker": "Hayate",
    "voice": 4493,
    "jp": "とくに、ヒナギクさんには……",
-   "en": ""
+   "en": "Especially not Hinagiku-san..."
   },
   {
    "id": "0253.010",
@@ -79,7 +79,7 @@
    "speaker": "Sakuya",
    "voice": 4524,
    "jp": "ええけど、その腫れ方\n普通やないで？",
-   "en": ""
+   "en": "Sure, but that swellin'\nain't normal, ya know?"
   },
   {
    "id": "0253.011",
@@ -87,7 +87,7 @@
    "speaker": "Hayate",
    "voice": 4494,
    "jp": "僕なら大丈夫です！\nでも、ヒナギクさんが\nケガのことを知ったら……",
-   "en": ""
+   "en": "I'll be fine! But if Hinagiku-san\nfinds out about my injury..."
   },
   {
    "id": "0253.012",
@@ -95,7 +95,7 @@
    "speaker": "Hayate",
    "voice": 4495,
    "jp": "僕のことを気にして\n試合を棄権してしまいます。",
-   "en": ""
+   "en": "she'll worry about me\nand forfeit the match."
   },
   {
    "id": "0253.013",
@@ -103,7 +103,7 @@
    "speaker": "Sakuya",
    "voice": 4525,
    "jp": "でも、それは当然やろ？",
-   "en": ""
+   "en": "But that's only natural, ain't it?"
   },
   {
    "id": "0253.014",
@@ -111,7 +111,7 @@
    "speaker": "Hayate",
    "voice": 4496,
    "jp": "ヒナギクさんは\n練習でも、ものすごく一生懸命でした。",
-   "en": ""
+   "en": "Hinagiku-san put her whole\nheart into every practice."
   },
   {
    "id": "0253.015",
@@ -119,7 +119,7 @@
    "speaker": "Hayate",
    "voice": 4497,
    "jp": "それだけ、この大会に\nかけているんです……",
-   "en": ""
+   "en": "That's how much this\ntournament means to her..."
   },
   {
    "id": "0253.016",
@@ -127,7 +127,7 @@
    "speaker": "Sakuya",
    "voice": 4526,
    "jp": "自分……",
-   "en": ""
+   "en": "You..."
   },
   {
    "id": "0253.017",
@@ -135,7 +135,7 @@
    "speaker": "Hayate",
    "voice": 4498,
    "jp": "だから、このことは誰にも……",
-   "en": ""
+   "en": "So please, don't tell anyone..."
   },
   {
    "id": "0253.018",
@@ -143,7 +143,7 @@
    "speaker": "Sakuya",
    "voice": 1820,
    "jp": "………",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0253.019",
@@ -151,7 +151,7 @@
    "speaker": "Sakuya",
    "voice": 4527,
    "jp": "わかった……\n自分がそうまでいうなら\nウチもヤボなことはせえへんよ。",
-   "en": ""
+   "en": "Fine... If you feel that strongly, I ain't\ngonna butt in where I'm not wanted."
   },
   {
    "id": "0253.020",
@@ -159,7 +159,7 @@
    "speaker": "Hayate",
    "voice": 4515,
    "jp": "咲夜さん……\nありがとうございます。",
-   "en": ""
+   "en": "Sakuya-san... Thank you."
   },
   {
    "id": "0253.021",
@@ -167,7 +167,7 @@
    "speaker": "Sakuya",
    "voice": 4528,
    "jp": "あ、そうそう\n実は、ここに来たんは\nこれを渡そうと思っとったんや。",
-   "en": ""
+   "en": "Oh, right. Actually, the reason\nI came here was to give ya this."
   },
   {
    "id": "0253.022",
@@ -175,7 +175,7 @@
    "speaker": "Hayate",
    "voice": 4516,
    "jp": "ラケット……ですか？",
-   "en": ""
+   "en": "A racket...?"
   },
   {
    "id": "0253.023",
@@ -183,7 +183,7 @@
    "speaker": "Sakuya",
    "voice": 4529,
    "jp": "せや、木の部分は高級杉を\n塗料は漆塗りを施してあってやな……",
-   "en": ""
+   "en": "Yup. The frame's made of top-grade cedar,\nand it's finished with real lacquer, see..."
   },
   {
    "id": "0253.024",
@@ -191,7 +191,7 @@
    "speaker": "Hayate",
    "voice": 4517,
    "jp": "で、でも……\nこんな、高級そうなもの\nいただくわけには……ははは",
-   "en": ""
+   "en": "B-But... I couldn't possibly\naccept something this\nexpensive-looking... hahaha."
   },
   {
    "id": "0253.025",
@@ -199,7 +199,7 @@
    "speaker": "Sakuya",
    "voice": 4530,
    "jp": "ほ〜う？　自分\nウチからの心のこもった贈り物を\n受け取られへんっていうんか？",
-   "en": ""
+   "en": "Ohhh? You sayin' you can't\naccept a heartfelt gift from me?"
   },
   {
    "id": "0253.026",
@@ -207,7 +207,7 @@
    "speaker": "Hayate",
    "voice": 4518,
    "jp": "わ、わかりました。\n有り難くいただきます。",
-   "en": ""
+   "en": "U-Understood. I'll gratefully accept it."
   },
   {
    "id": "0253.027",
@@ -215,7 +215,7 @@
    "speaker": "Sakuya",
    "voice": 4531,
    "jp": "お、受け取ったな？\nふふふふ……",
-   "en": ""
+   "en": "Ooh, ya took it, didn't\nya? Heh heh heh heh..."
   },
   {
    "id": "0253.028",
@@ -223,7 +223,7 @@
    "speaker": "Sakuya",
    "voice": 4532,
    "jp": "ほんなら、ウチは観客席で\n応援しとるけど、\nま、あんま無理すんなや！",
-   "en": ""
+   "en": "Well then, I'll be cheerin' from the stands.\nJust don't push yourself too hard, okay?!"
   },
   {
    "id": "0253.029",
@@ -231,7 +231,7 @@
    "speaker": "Hayate",
    "voice": 4519,
    "jp": "は、はい\nありがとうございます",
-   "en": ""
+   "en": "Y-Yes. Thank you very much."
   },
   {
    "id": "0253.030",
@@ -239,7 +239,7 @@
    "speaker": "Hayate",
    "voice": 4514,
    "jp": "お願いです、咲夜さん\nこのことは誰にも言わないで下さい。",
-   "en": ""
+   "en": "Please, Sakuya-san, don't\ntell anyone about this."
   },
   {
    "id": "0253.031",
@@ -247,7 +247,7 @@
    "speaker": "Hayate",
    "voice": 4505,
    "jp": "とくに、マリアさんには……",
-   "en": ""
+   "en": "Especially not Maria-san..."
   },
   {
    "id": "0253.032",
@@ -255,7 +255,7 @@
    "speaker": "Sakuya",
    "voice": 4524,
    "jp": "ええけど、その腫れ方\n普通やないで？",
-   "en": ""
+   "en": "Sure, but that swellin'\nain't normal, ya know?"
   },
   {
    "id": "0253.033",
@@ -263,7 +263,7 @@
    "speaker": "Hayate",
    "voice": 4506,
    "jp": "僕なら大丈夫です！\nでも、マリアさんが\nケガのことを知ったら……",
-   "en": ""
+   "en": "I'll be fine! But if Maria-san\nfinds out about my injury..."
   },
   {
    "id": "0253.034",
@@ -271,7 +271,7 @@
    "speaker": "Hayate",
    "voice": 4507,
    "jp": "僕のことを気にして\n全力で試合をしてもらえません！",
-   "en": ""
+   "en": "she'll worry about me and\nwon't play the match all-out!"
   },
   {
    "id": "0253.035",
@@ -279,7 +279,7 @@
    "speaker": "Sakuya",
    "voice": 4525,
    "jp": "でも、それは当然やろ？",
-   "en": ""
+   "en": "But that's only natural, ain't it?"
   },
   {
    "id": "0253.036",
@@ -287,7 +287,7 @@
    "speaker": "Hayate",
    "voice": 4508,
    "jp": "……ヒナギクさんは\nこの大会に、全力で\n打ち込んでいるんです……",
-   "en": ""
+   "en": "...Hinagiku-san is putting everything\nshe has into this tournament..."
   },
   {
    "id": "0253.037",
@@ -295,7 +295,7 @@
    "speaker": "Hayate",
    "voice": 4509,
    "jp": "だから、僕のケガで試合に\n水を差すような事にでもなったら…",
-   "en": ""
+   "en": "So if my injury ended up\nspoiling the match..."
   },
   {
    "id": "0253.038",
@@ -303,7 +303,7 @@
    "speaker": "Sakuya",
    "voice": 4526,
    "jp": "自分……",
-   "en": ""
+   "en": "You..."
   },
   {
    "id": "0253.039",
@@ -311,7 +311,7 @@
    "speaker": "Hayate",
    "voice": 4498,
    "jp": "だから、このことは誰にも……",
-   "en": ""
+   "en": "So please, don't tell anyone..."
   },
   {
    "id": "0253.040",
@@ -319,7 +319,7 @@
    "speaker": "Sakuya",
    "voice": 1820,
    "jp": "………",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0253.041",
@@ -327,7 +327,7 @@
    "speaker": "Sakuya",
    "voice": 4527,
    "jp": "わかった……\n自分がそうまでいうなら\nウチもヤボなことはせえへんよ。",
-   "en": ""
+   "en": "Fine... If you feel that strongly, I ain't\ngonna butt in where I'm not wanted."
   },
   {
    "id": "0253.042",
@@ -335,7 +335,7 @@
    "speaker": "Hayate",
    "voice": 4515,
    "jp": "咲夜さん……\nありがとうございます。",
-   "en": ""
+   "en": "Sakuya-san... Thank you."
   },
   {
    "id": "0253.043",
@@ -343,7 +343,7 @@
    "speaker": "Sakuya",
    "voice": 4528,
    "jp": "あ、そうそう\n実は、ここに来たんは\nこれを渡そうと思っとったんや。",
-   "en": ""
+   "en": "Oh, right. Actually, the reason\nI came here was to give ya this."
   },
   {
    "id": "0253.044",
@@ -351,7 +351,7 @@
    "speaker": "Hayate",
    "voice": 4516,
    "jp": "ラケット……ですか？",
-   "en": ""
+   "en": "A racket...?"
   },
   {
    "id": "0253.045",
@@ -359,7 +359,7 @@
    "speaker": "Sakuya",
    "voice": 4529,
    "jp": "せや、木の部分は高級杉を\n塗料は漆塗りを施してあってやな……",
-   "en": ""
+   "en": "Yup. The frame's made of top-grade cedar,\nand it's finished with real lacquer, see..."
   },
   {
    "id": "0253.046",
@@ -367,7 +367,7 @@
    "speaker": "Hayate",
    "voice": 4520,
    "jp": "で、でも……\nこんな、高級そうなもの\nいただくわけには……",
-   "en": ""
+   "en": "B-But... I couldn't possibly accept\nsomething this expensive-looking..."
   },
   {
    "id": "0253.047",
@@ -375,7 +375,7 @@
    "speaker": "Sakuya",
    "voice": 4530,
    "jp": "ほ〜う？　自分\nウチからの心のこもった贈り物を\n受け取られへんっていうんか？",
-   "en": ""
+   "en": "Ohhh? You sayin' you can't\naccept a heartfelt gift from me?"
   },
   {
    "id": "0253.048",
@@ -383,7 +383,7 @@
    "speaker": "Hayate",
    "voice": 4521,
    "jp": "わ、わかりました。\n有り難くいただきます……。",
-   "en": ""
+   "en": "U-Understood. I'll gratefully accept it..."
   },
   {
    "id": "0253.049",
@@ -391,7 +391,7 @@
    "speaker": "Sakuya",
    "voice": 4531,
    "jp": "お、受け取ったな？\nふふふふ……",
-   "en": ""
+   "en": "Ooh, ya took it, didn't\nya? Heh heh heh heh..."
   },
   {
    "id": "0253.050",
@@ -399,7 +399,7 @@
    "speaker": "Sakuya",
    "voice": 4532,
    "jp": "ほんなら、ウチは観客席で\n応援しとるけど、\nま、あんま無理すんなや！",
-   "en": ""
+   "en": "Well then, I'll be cheerin' from the stands.\nJust don't push yourself too hard, okay?!"
   },
   {
    "id": "0253.051",
@@ -407,7 +407,7 @@
    "speaker": "Hayate",
    "voice": 4522,
    "jp": "は、はい\nがんばります……。",
-   "en": ""
+   "en": "Y-Yes. I'll do my best..."
   },
   {
    "id": "0253.052",
@@ -415,7 +415,7 @@
    "speaker": "Sakuya",
    "voice": 4533,
    "jp": "それで、何がいいたいんや？",
-   "en": ""
+   "en": "So, what're ya tryin' to say?"
   },
   {
    "id": "0253.053",
@@ -423,7 +423,7 @@
    "speaker": "Hayate",
    "voice": 4510,
    "jp": "い、いえ……\nなんでも……",
-   "en": ""
+   "en": "N-No... Nothing..."
   },
   {
    "id": "0253.054",
@@ -431,7 +431,7 @@
    "speaker": "Sakuya",
    "voice": 4534,
    "jp": "それは、何や？",
-   "en": ""
+   "en": "What's that?"
   },
   {
    "id": "0253.055",
@@ -439,7 +439,7 @@
    "speaker": "Hayate",
    "voice": 4511,
    "jp": "え、えーと……\nきゅ、救急箱です……。",
-   "en": ""
+   "en": "U-Um... I-It's a first-aid kit..."
   },
   {
    "id": "0253.056",
@@ -447,7 +447,7 @@
    "speaker": "Sakuya",
    "voice": 4535,
    "jp": "やっぱり、ケガやな……。",
-   "en": ""
+   "en": "So you ARE hurt..."
   },
   {
    "id": "0253.057",
@@ -463,7 +463,7 @@
    "speaker": "Sakuya",
    "voice": 4536,
    "jp": "それが、どうしたんや？",
-   "en": ""
+   "en": "So what about it?"
   },
   {
    "id": "0253.059",
@@ -471,7 +471,7 @@
    "speaker": "Hayate",
    "voice": 4513,
    "jp": "い、いやぁ……あはは……",
-   "en": ""
+   "en": "Oh, w-well... ahaha..."
   }
  ]
 }

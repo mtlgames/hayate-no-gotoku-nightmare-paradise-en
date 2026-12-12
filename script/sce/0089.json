@@ -23,7 +23,7 @@
    "speaker": "Mikage?",
    "voice": 399,
    "jp": "見える……姿が……。",
-   "en": "I can see... your shapes..."
+   "en": "I can see... your figures..."
   },
   {
    "id": "0089.003",
@@ -818,7 +818,7 @@
    "speaker": "Ayumu",
    "voice": 318,
    "jp": "やだ、やだよぉ\nこんなの……ひくっ。",
-   "en": "No, no, this is too much... *hic*"
+   "en": "No... noooo, this is so sad... *hic*"
   },
   {
    "id": "0089.105",
@@ -1076,7 +1076,7 @@
    "speaker": "Mikage?",
    "voice": 415,
    "jp": "やっと、会える……！",
-   "en": "At last, we can meet...!"
+   "en": "At last, I get to meet you...!"
   },
   {
    "id": "0089.140",
@@ -1369,7 +1369,7 @@
    "speaker": "Sakuya",
    "voice": 487,
    "jp": "面白そうやないか、それに\nコレ、ツッコミにぴったりやな。\n重さも硬さもちょうどええし。",
-   "en": "Sounds like fun! Plus this thing's\nperfect for smackin' people. Just\nthe right weight and hardness."
+   "en": "Sounds like fun! Plus this thing's\nperfect for smacking people. Just\nthe right weight and hardness."
   },
   {
    "id": "0089.178",
@@ -1461,7 +1461,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だから言ったでしょう、\n重いから僕が持って行くって……。",
-   "en": "I told you, it's heavy, so I'd carry it..."
+   "en": "Didn't I tell you? It's heavy, so I'd carry it..."
   },
   {
    "id": "0089.190",
@@ -1477,7 +1477,7 @@
    "speaker": "Nagi",
    "voice": 6143,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0089.192",
@@ -1596,7 +1596,7 @@
    "speaker": "Ayumu",
    "voice": 324,
    "jp": "わ、私じゃないよぉ！",
-   "en": "I-It wasn't me!"
+   "en": "I-It wasn't meee!"
   },
   {
    "id": "0089.207",
@@ -1698,7 +1698,7 @@
    "speaker": "Nagi",
    "voice": 467,
    "jp": "くーっ……んー……くぅ。",
-   "en": "Mmm... nnn... zzz."
+   "en": "Mmm... nnn... Zzz..."
   },
   {
    "id": "0089.220",
@@ -1856,7 +1856,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……あれ？",
-   "en": "Y-Yes, ma'am... Huh?"
+   "en": "Y-Yes... Huh?"
   },
   {
    "id": "0089.241",

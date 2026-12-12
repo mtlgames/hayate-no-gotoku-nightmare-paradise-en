@@ -14,7 +14,7 @@
    "speaker": "Isumi",
    "voice": 5522,
    "jp": "……助かりましたね。",
-   "en": ""
+   "en": "...We were saved."
   },
   {
    "id": "0327.002",
@@ -22,14 +22,14 @@
    "speaker": "Sakuya",
    "voice": 5572,
    "jp": "ホンマありがとなハヤテ！",
-   "en": ""
+   "en": "Thanks a ton, Hayate, seriously!"
   },
   {
    "id": "0327.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……ですけど……\nロボット、壊れちゃいましたね……",
-   "en": ""
+   "en": "Y-Yes... but... the robot got wrecked..."
   },
   {
    "id": "0327.004",
@@ -37,7 +37,7 @@
    "speaker": "Sakuya",
    "voice": 5573,
    "jp": "なに言うとんねん！\nロボットをキック一発で倒すとは\nさすが、ハヤテやないか！",
-   "en": ""
+   "en": "What're ya talkin' about? Takin' down a\nrobot with one kick! That's our Hayate!"
   },
   {
    "id": "0327.005",
@@ -45,14 +45,14 @@
    "speaker": "Nagi",
    "voice": 5558,
    "jp": "そうだぞ、ハヤテ！\n見事な一撃だった！",
-   "en": ""
+   "en": "That's right, Hayate!\nThat was a splendid blow!"
   },
   {
    "id": "0327.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様！　すいません……",
-   "en": ""
+   "en": "M-Milady! I'm sorry..."
   },
   {
    "id": "0327.007",
@@ -60,7 +60,7 @@
    "speaker": "Nagi",
    "voice": 5559,
    "jp": "あやまることはない！\n私は今、感動しているのだから！",
-   "en": ""
+   "en": "There's no need to apologize!\nI'm deeply moved right now!"
   },
   {
    "id": "0327.008",
@@ -75,7 +75,7 @@
    "speaker": "Nagi",
    "voice": 5560,
    "jp": "巨大ロボットに立ち向かう\n正義の味方……必殺技でロボットと戦い\nヒロインを救い出す……",
-   "en": ""
+   "en": "A hero of justice who stands up to a\ngiant robot... fights it with a special\nmove and rescues the heroine..."
   },
   {
    "id": "0327.010",
@@ -83,7 +83,7 @@
    "speaker": "Nagi",
    "voice": 5561,
    "jp": "ものすごく\nシビれる物語ではないか！",
-   "en": ""
+   "en": "Isn't that a thrilling story?!"
   },
   {
    "id": "0327.011",
@@ -91,7 +91,7 @@
    "speaker": "Maria",
    "voice": 5549,
    "jp": "ナギも、満足しているようですし。",
-   "en": ""
+   "en": "And Nagi seems satisfied, too."
   },
   {
    "id": "0327.012",
@@ -99,7 +99,7 @@
    "speaker": "Nagi",
    "voice": 5562,
    "jp": "うむ、ロボットはまた作ればいいが\n戦いまでは作ることはできないからな！",
-   "en": ""
+   "en": "Mm! A robot can always be built again,\nbut a battle like that can't be built!"
   },
   {
    "id": "0327.013",
@@ -107,21 +107,21 @@
    "speaker": "Isumi",
    "voice": 5523,
    "jp": "よかったですね……ハヤテさま",
-   "en": ""
+   "en": "Isn't that wonderful... Hayate-sama."
   },
   {
    "id": "0327.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい。",
-   "en": ""
+   "en": "Y-Yes."
   },
   {
    "id": "0327.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ほ、本当にこれでよかったのかな？）",
-   "en": ""
+   "en": "(I-Is this really okay?)"
   },
   {
    "id": "0327.016",
@@ -129,7 +129,7 @@
    "speaker": "Nagi",
    "voice": 5563,
    "jp": "よし、それじゃ私は行くぞ！\nまたロボットの作り直しだな！",
-   "en": ""
+   "en": "Right, I'm off, then! Time\nto rebuild the robot!"
   },
   {
    "id": "0327.017",
@@ -137,7 +137,7 @@
    "speaker": "Maria",
    "voice": 5550,
    "jp": "そうですね。",
-   "en": ""
+   "en": "Indeed."
   },
   {
    "id": "0327.018",
@@ -145,14 +145,14 @@
    "speaker": "Nagi",
    "voice": 5564,
    "jp": "では、さらばだ！",
-   "en": ""
+   "en": "Farewell, then!"
   },
   {
    "id": "0327.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とにかく、お嬢様たちには\nご満足いただけたようですね。",
-   "en": ""
+   "en": "Anyway, it looks like Milady\nand the others are satisfied."
   },
   {
    "id": "0327.020",
@@ -160,21 +160,21 @@
    "speaker": "Isumi",
    "voice": 5524,
    "jp": "はい。\nハヤテさま……素敵でしたよ。",
-   "en": ""
+   "en": "Yes. Hayate-sama... you were wonderful."
   },
   {
    "id": "0327.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、ありがとうございます。",
-   "en": ""
+   "en": "Th-Thank you very much."
   },
   {
    "id": "0327.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん？\n倒れたロボの中から……？",
-   "en": ""
+   "en": "Hm? From inside the fallen robot...?"
   },
   {
    "id": "0327.023",
@@ -182,7 +182,7 @@
    "speaker": "Izumi?",
    "voice": 5535,
    "jp": "いたたたた……",
-   "en": ""
+   "en": "Ow ow ow ow..."
   },
   {
    "id": "0327.024",
@@ -190,7 +190,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5551,
    "jp": "ひどい目にあったな……",
-   "en": ""
+   "en": "That was rough..."
   },
   {
    "id": "0327.025",
@@ -198,7 +198,7 @@
    "speaker": "Miki or Risa?",
    "voice": 5565,
    "jp": "……まったくだ。",
-   "en": ""
+   "en": "...Tell me about it."
   },
   {
    "id": "0327.026",
@@ -206,14 +206,14 @@
    "speaker": "Izumi?",
    "voice": 5536,
    "jp": "すこしぐらい\n手加減してくれてもいいのに〜",
-   "en": ""
+   "en": "You could've gone a little easier on us~"
   },
   {
    "id": "0327.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……皆さん？",
-   "en": ""
+   "en": "...Everyone?"
   },
   {
    "id": "0327.028",
@@ -221,14 +221,14 @@
    "speaker": "Miki or Risa?",
    "voice": 5566,
    "jp": "どうしたハヤ太君\nそんなに怖い顔をして。",
-   "en": ""
+   "en": "What's the matter, Hayata-kun?\nWhy the scary face?"
   },
   {
    "id": "0327.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは、どーいう事なんでしょうか？",
-   "en": ""
+   "en": "What exactly is the meaning of this?"
   },
   {
    "id": "0327.030",
@@ -236,7 +236,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5552,
    "jp": "ふむ、いい質問だな。",
-   "en": ""
+   "en": "Hmm, good question."
   },
   {
    "id": "0327.031",
@@ -244,7 +244,7 @@
    "speaker": "Izumi?",
    "voice": 5537,
    "jp": "じ、実はねー……",
-   "en": ""
+   "en": "W-Well, the thing is..."
   },
   {
    "id": "0327.032",
@@ -252,7 +252,7 @@
    "speaker": "Isumi",
    "voice": 5525,
    "jp": "みなさんはロボットの部品を\n取り戻そうとしていたのですね……",
-   "en": ""
+   "en": "You were all trying to get the\nrobot's parts back, were you not..."
   },
   {
    "id": "0327.033",
@@ -260,14 +260,14 @@
    "speaker": "Izumi?",
    "voice": 5538,
    "jp": "あ……ごめいとーう！\n盗んだ部材って、もともと\nロボット用の部品だったんだよ！",
-   "en": ""
+   "en": "Ah... Bingooo! The materials we stole\nwere robot parts to begin with!"
   },
   {
    "id": "0327.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ロボット用！？\nどういう事ですか！？",
-   "en": ""
+   "en": "Robot parts?! What do you mean?!"
   },
   {
    "id": "0327.035",
@@ -275,7 +275,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5553,
    "jp": "基本、パビリオンの部材は\nナギスポ全体で共同購入しているのだが。",
-   "en": ""
+   "en": "Basically, the pavilion materials are\nbought jointly by the whole Nagi Fair."
   },
   {
    "id": "0327.036",
@@ -283,7 +283,7 @@
    "speaker": "Miki or Risa?",
    "voice": 5567,
    "jp": "足りないものは\nパビリオンごとの個別予算で\n追加発注する予定だったんだ。",
-   "en": ""
+   "en": "Anything short was going to be ordered\nextra out of each pavilion's own budget."
   },
   {
    "id": "0327.037",
@@ -291,7 +291,7 @@
    "speaker": "Izumi?",
    "voice": 5539,
    "jp": "でも、失敗続きで\n部材が足りなくなってぇ……",
-   "en": ""
+   "en": "But we kept messing up, and\nwe ran out of materials..."
   },
   {
    "id": "0327.038",
@@ -299,14 +299,14 @@
    "speaker": "Risa or Miki?",
    "voice": 5554,
    "jp": "開発が遅れた分、余剰分の部材も\n他のパビリオンに使われてしまった\nというわけだ。",
-   "en": ""
+   "en": "And since development fell\nbehind, the surplus materials\ngot used up by other pavilions."
   },
   {
    "id": "0327.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……でも\n個別予算があったんでしょ？",
-   "en": ""
+   "en": "Uh-huh... But you had your\nown budget, didn't you?"
   },
   {
    "id": "0327.040",
@@ -314,7 +314,7 @@
    "speaker": "Izumi?",
    "voice": 5540,
    "jp": "桂ちゃんが\n予算を手にしたらどうなるか\nハヤ太くんにもわかるよね？",
-   "en": ""
+   "en": "You can guess what happens when\nKatsura-chan gets her hands on a\nbudget, right, Hayata-kun?"
   },
   {
    "id": "0327.041",
@@ -322,14 +322,14 @@
    "speaker": "Yukiji?",
    "voice": 5576,
    "jp": "はーはっは、金だ金だ〜！！\nこれで、今夜も酒がのめるぞ〜！",
-   "en": ""
+   "en": "Ha ha ha! Money, money~!!\nNow I can drink tonight, too~!"
   },
   {
    "id": "0327.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "桂先生、そのお金は大切な……",
-   "en": ""
+   "en": "Ms. Katsura, that money is important for..."
   },
   {
    "id": "0327.043",
@@ -337,7 +337,7 @@
    "speaker": "Yukiji?",
    "voice": 5577,
    "jp": "綾崎君！　なに、お堅いこと\n言ってるの！　金は天下の回りもの！",
-   "en": ""
+   "en": "Ayasaki-kun! Don't be such a\nstick-in-the-mud! Money comes and goes!"
   },
   {
    "id": "0327.044",
@@ -345,14 +345,14 @@
    "speaker": "Yukiji?",
    "voice": 5578,
    "jp": "私のところに\n回ってきただけじゃない！",
-   "en": ""
+   "en": "It just happened to come my way, that's all!"
   },
   {
    "id": "0327.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "というか、予算であって\n桂先生のお金じゃ……",
-   "en": ""
+   "en": "I mean, that's the budget, not\nyour money, Ms. Katsura..."
   },
   {
    "id": "0327.046",
@@ -360,14 +360,14 @@
    "speaker": "Yukiji?",
    "voice": 5579,
    "jp": "なにいってるの、コレは経費よ！\nお酒を飲むのも経費で落としてるだけなの！",
-   "en": ""
+   "en": "What are you talking about? It's a\nbusiness expense! I'm just writing\nmy drinks off as expenses!"
   },
   {
    "id": "0327.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そんなぁ……",
-   "en": ""
+   "en": "Y-You can't be serious..."
   },
   {
    "id": "0327.048",
@@ -382,7 +382,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5555,
    "jp": "まぁ、そんなこんなで\nデモンストレーションの日が\n近づいてしまったのだよ。",
-   "en": ""
+   "en": "Anyway, what with one thing and another,\nthe demonstration day crept up on us."
   },
   {
    "id": "0327.050",
@@ -390,7 +390,7 @@
    "speaker": "Miki or Risa?",
    "voice": 5568,
    "jp": "まぁ、現場主任は\n役に立たなくてな……。",
-   "en": ""
+   "en": "Well, the site supervisor was useless..."
   },
   {
    "id": "0327.051",
@@ -398,7 +398,7 @@
    "speaker": "Izumi?",
    "voice": 5541,
    "jp": "そこで、他のみんなにも頼んで\n部材を集めてもらってたんだよ！\nねー！",
-   "en": ""
+   "en": "So we asked everyone else to help\nus gather materials too! Riiight?"
   },
   {
    "id": "0327.052",
@@ -406,7 +406,7 @@
    "speaker": "Klaus?",
    "voice": 5545,
    "jp": "ふむ、そういう事だな。",
-   "en": ""
+   "en": "Hmm, that is the long and short of it."
   },
   {
    "id": "0327.053",
@@ -421,7 +421,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、あなたたちまで何で！？",
-   "en": ""
+   "en": "Wait, why are you all in on this too?!"
   },
   {
    "id": "0327.055",
@@ -429,14 +429,14 @@
    "speaker": "Klaus?",
    "voice": 5546,
    "jp": "綾崎……\nロボットが出来なかったとしたら\nお嬢様の機嫌はどうなる？",
-   "en": ""
+   "en": "Ayasaki... If the robot were\nnever completed, what would\nbecome of milady's mood?"
   },
   {
    "id": "0327.056",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……\nそれは、相当、悪くなるでしょうね……",
-   "en": ""
+   "en": "W-Well... I imagine it would\nget considerably worse..."
   },
   {
    "id": "0327.057",
@@ -444,14 +444,14 @@
    "speaker": "Klaus?",
    "voice": 5547,
    "jp": "相当、悪くなったらどうなるのかな？",
-   "en": ""
+   "en": "And what happens when it\ngets considerably worse?"
   },
   {
    "id": "0327.058",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あまり\n想像したくはありませんが……",
-   "en": ""
+   "en": "I-I'd rather not imagine that..."
   },
   {
    "id": "0327.059",
@@ -459,14 +459,14 @@
    "speaker": "Klaus?",
    "voice": 5548,
    "jp": "そういうことだ。　これは\n我々の命に関わる問題なのだよ……",
-   "en": ""
+   "en": "Precisely. This is a matter\nof life and death for us all..."
   },
   {
    "id": "0327.060",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（な、なんか……\nすごい言われようですね……）",
-   "en": ""
+   "en": "(Th-That's... quite a\nthing to say about her...)"
   },
   {
    "id": "0327.061",
@@ -474,7 +474,7 @@
    "speaker": "Sakuya",
    "voice": 5574,
    "jp": "ところで、最後の観覧車からは\n何を盗もうとしたんや？",
-   "en": ""
+   "en": "By the way, what were ya tryin' to steal\nfrom the Ferris wheel at the end there?"
   },
   {
    "id": "0327.062",
@@ -482,14 +482,14 @@
    "speaker": "Miki or Risa?",
    "voice": 5569,
    "jp": "胴体用の支柱だよ。",
-   "en": ""
+   "en": "A support beam for the body."
   },
   {
    "id": "0327.063",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "支柱？",
-   "en": ""
+   "en": "A support beam?"
   },
   {
    "id": "0327.064",
@@ -497,7 +497,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5556,
    "jp": "そう、長い鋼材が必要だったのだが\n観覧車の支柱に使われてしまっていたのだ。",
-   "en": ""
+   "en": "Yes. We needed a long steel\nbeam, but they'd all been used\nfor the Ferris wheel's supports."
   },
   {
    "id": "0327.065",
@@ -505,7 +505,7 @@
    "speaker": "Izumi?",
    "voice": 5542,
    "jp": "さすがに、人間の手じゃ\n取れないからねぇ……",
-   "en": ""
+   "en": "Human hands just can't\npull those out, y'know..."
   },
   {
    "id": "0327.066",
@@ -513,14 +513,14 @@
    "speaker": "Miki or Risa?",
    "voice": 5570,
    "jp": "だからロボで取ろうとした\nというわけだ！",
-   "en": ""
+   "en": "So we tried to take it with the robot!"
   },
   {
    "id": "0327.067",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんなに、堂々としなくても……",
-   "en": ""
+   "en": "You don't have to sound so proud of it..."
   },
   {
    "id": "0327.068",
@@ -528,21 +528,21 @@
    "speaker": "Izumi?",
    "voice": 5543,
    "jp": "でも、やっぱり\n胴体に支柱がないと無理だったねー\nキック一発で崩れちゃったし！",
-   "en": ""
+   "en": "But yeah, it was hopeless without a beam\nin the body~ It fell apart with one kick!"
   },
   {
    "id": "0327.069",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え！？　な、なんだ！？",
-   "en": ""
+   "en": "Huh?! Wh-What's going on?!"
   },
   {
    "id": "0327.070",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー……\n周りのバビリオンも\n崩れてしまったんですが……",
-   "en": ""
+   "en": "Um... The pavilions all around\nus have collapsed too..."
   },
   {
    "id": "0327.071",
@@ -550,7 +550,7 @@
    "speaker": "Miki or Risa?",
    "voice": 5571,
    "jp": "ロボが倒れたショックだろうな。",
-   "en": ""
+   "en": "Must be the shock from\nthe robot falling over."
   },
   {
    "id": "0327.072",
@@ -558,7 +558,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5557,
    "jp": "パビリオンも弱っていたんだなぁ。",
-   "en": ""
+   "en": "The pavilions were weakened too, huh."
   },
   {
    "id": "0327.073",
@@ -566,14 +566,14 @@
    "speaker": "Izumi?",
    "voice": 5544,
    "jp": "部品、いろいろ取ったもんねぇ。",
-   "en": ""
+   "en": "We did take a lot of parts, after all~"
   },
   {
    "id": "0327.074",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ど、どうするんですか、これーっ！",
-   "en": ""
+   "en": "Wh-What are we supposed\nto do about thiiis?!"
   },
   {
    "id": "0327.075",
@@ -581,14 +581,14 @@
    "speaker": "Isumi",
    "voice": 5526,
    "jp": "ハヤテさま……\nこれでいいのです……。",
-   "en": ""
+   "en": "Hayate-sama... This is fine..."
   },
   {
    "id": "0327.076",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　どうしてですか？",
-   "en": ""
+   "en": "Huh? Why is that?"
   },
   {
    "id": "0327.077",
@@ -596,14 +596,14 @@
    "speaker": "Isumi",
    "voice": 5527,
    "jp": "だって、これは私の夢ですから……",
-   "en": ""
+   "en": "Because this is my dream..."
   },
   {
    "id": "0327.078",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、伊澄さん！？\nどうしてその事を……",
-   "en": ""
+   "en": "I-Isumi-san?! How do you know that...?"
   },
   {
    "id": "0327.079",
@@ -611,7 +611,7 @@
    "speaker": "Isumi",
    "voice": 5528,
    "jp": "どうしてって、私は名探偵ですから。",
-   "en": ""
+   "en": "How? Because I am a great detective."
   },
   {
    "id": "0327.080",
@@ -626,7 +626,7 @@
    "speaker": "Isumi",
    "voice": 5529,
    "jp": "皆さんに喜んで頂いて\n私も楽しかったです。",
-   "en": ""
+   "en": "Everyone was pleased, and I had fun too."
   },
   {
    "id": "0327.082",
@@ -634,14 +634,14 @@
    "speaker": "Isumi",
    "voice": 5530,
    "jp": "それで、良いのでは\nないでしょうか？",
-   "en": ""
+   "en": "Is that not good enough?"
   },
   {
    "id": "0327.083",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まぁ、それもそうですね。",
-   "en": ""
+   "en": "Well, you have a point."
   },
   {
    "id": "0327.084",
@@ -649,7 +649,7 @@
    "speaker": "Isumi",
    "voice": 5531,
    "jp": "それじゃ、戻りましょうか……\n私たちの世界へ……",
-   "en": ""
+   "en": "Well then, shall we go\nback... to our world..."
   },
   {
    "id": "0327.085",
@@ -664,7 +664,7 @@
    "speaker": "Isumi",
    "voice": 5532,
    "jp": "（本当は、もう少しハヤテさまと\n二人でいたいのですが……\nナギが哀しみますからね……）",
-   "en": ""
+   "en": "(Truthfully, I would like to stay\nalone with Hayate-sama a little\nlonger... but Nagi would be sad...)"
   },
   {
    "id": "0327.087",
@@ -672,7 +672,7 @@
    "speaker": "Isumi",
    "voice": 5533,
    "jp": "ありがとう……ハヤテさま。",
-   "en": ""
+   "en": "Thank you... Hayate-sama."
   },
   {
    "id": "0327.088",
@@ -687,7 +687,7 @@
    "speaker": "Isumi",
    "voice": 5534,
    "jp": "いえ、なんでもありません……",
-   "en": ""
+   "en": "No, it is nothing..."
   }
  ]
 }

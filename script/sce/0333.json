@@ -5,53 +5,53 @@
    "id": "0333.n00",
    "form": "place",
    "jp": "万博会場・エントランス\n",
-   "en": ""
+   "en": "Fairgrounds: Entrance"
   },
   {
    "id": "0333.n01",
    "form": "place",
    "jp": "万博会場・ロボット前\n",
-   "en": ""
+   "en": "Fairgrounds: By the Robot"
   },
   {
    "id": "0333.n02",
    "form": "place",
    "jp": "歴史パビリオン\n",
-   "en": ""
+   "en": "History Pavilion"
   },
   {
    "id": "0333.n03",
    "form": "place",
    "jp": "鷲ノ宮探偵事務所\n",
-   "en": ""
+   "en": "Saginomiya Detectives"
   },
   {
    "id": "0333.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さて、これで準備は整ったな……\n伊澄さーん、準備できましたよー！",
-   "en": ""
+   "en": "Okay, that's everything\nready... Isumi-saaan, I'm ready!"
   },
   {
    "id": "0333.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………あれ？\n伊澄さ〜ん！",
-   "en": ""
+   "en": "......Huh? Isumi-saaan!"
   },
   {
    "id": "0333.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………ん、なにやら\n机の上にメモが……",
-   "en": ""
+   "en": "......Hm, there's a note on the desk..."
   },
   {
    "id": "0333.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なになに……\n先に万博会場にいきます……伊澄",
-   "en": ""
+   "en": "Let's see... \"Gone ahead to\nthe fairgrounds... Isumi\""
   },
   {
    "id": "0333.004",
@@ -65,7 +65,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えええーーー！\nマズいぞ、これはどこからどう見ても\n迷子になるパターン……",
-   "en": ""
+   "en": "Whaaaaat?! This is bad, this has \"she's\ngoing to get lost\" written all over it..."
   },
   {
    "id": "0333.006",
@@ -73,38 +73,38 @@
    "speaker": "(narrator/system)",
    "voice": 5772,
    "jp": "まるで、デジャヴだな。",
-   "en": ""
+   "en": "Talk about deja vu."
   },
   {
    "id": "0333.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こうしちゃいられない！\n急いで伊澄さんを探さなければ！",
-   "en": ""
+   "en": "I can't just stand here! I have\nto hurry and find Isumi-san!"
   },
   {
    "id": "0333.008",
    "form": "msg",
    "jp": "（お札がたくさん貼ってありますね\n何か封じているんでしょうか？）",
-   "en": ""
+   "en": "(There are a lot of talismans stuck\non it. Is it sealing something away?)"
   },
   {
    "id": "0333.009",
    "form": "msg",
    "jp": "（な、なぜ探偵事務所にこんな物が……）",
-   "en": ""
+   "en": "(Wh-Why would a detective agency\nhave something like this...)"
   },
   {
    "id": "0333.010",
    "form": "msg",
    "jp": "（目に眩しいですね、金屏風って……）",
-   "en": ""
+   "en": "(A gold folding screen is\ndazzling to look at...)"
   },
   {
    "id": "0333.011",
    "form": "msg",
    "jp": "（和風、洋風なんでもありな\n感じの部屋ですね。）",
-   "en": ""
+   "en": "(This room feels like anything\ngoes, Japanese or Western.)"
   }
  ]
 }

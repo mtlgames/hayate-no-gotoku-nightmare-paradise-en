@@ -5,53 +5,53 @@
    "id": "0182.n00",
    "form": "place",
    "jp": "北棟・小部屋\n",
-   "en": ""
+   "en": "North Wing: Small Room"
   },
   {
    "id": "0182.n01",
    "form": "place",
    "jp": "北廊下\n",
-   "en": ""
+   "en": "North Corridor"
   },
   {
    "id": "0182.n02",
    "form": "place",
    "jp": "北棟・大部屋\n",
-   "en": ""
+   "en": "North Wing: Large Room"
   },
   {
    "id": "0182.n03",
    "form": "place",
    "jp": "広間兼リビング\n",
-   "en": ""
+   "en": "Hall and Living Room"
   },
   {
    "id": "0182.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お邪魔しまーす。",
-   "en": ""
+   "en": "Pardon the intrusion."
   },
   {
    "id": "0182.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あれ？　誰も居ない？\n誰かの気配を感じたのに……。",
-   "en": ""
+   "en": "...Huh? Nobody's here? I\nsensed someone, though..."
   },
   {
    "id": "0182.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（まさか、\n亡霊とかじゃないよな……。）",
-   "en": ""
+   "en": "(It can't be a ghost or something... right?)"
   },
   {
    "id": "0182.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0182.004",
@@ -59,14 +59,14 @@
    "speaker": "Tama?",
    "voice": 3564,
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0182.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……一応聞くけど、\nタマ、お前ここで何してるんだ？",
-   "en": ""
+   "en": "...Just to ask, Tama,\nwhat are you doing here?"
   },
   {
    "id": "0182.006",
@@ -74,14 +74,14 @@
    "speaker": "Tama?",
    "voice": 3565,
    "jp": "……返事がない。\nただの敷物のようだ。",
-   "en": ""
+   "en": "...No response. It appears\nto be an ordinary rug."
   },
   {
    "id": "0182.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "返事してんじゃん！\n……じゃなくて、\n何やってるんだ、タマ！",
-   "en": ""
+   "en": "You just responded! ...I mean,\nwhat are you doing, Tama?!"
   },
   {
    "id": "0182.008",
@@ -89,14 +89,14 @@
    "speaker": "Tama?",
    "voice": 3566,
    "jp": "何って、見てわかんねーか？",
-   "en": ""
+   "en": "Doing? Can't ya tell by lookin'?"
   },
   {
    "id": "0182.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えーと、寝っ転がって\n敷物のフリ……とか？",
-   "en": ""
+   "en": "Um, lying around and\npretending to be a rug...?"
   },
   {
    "id": "0182.010",
@@ -104,14 +104,14 @@
    "speaker": "Tama?",
    "voice": 3567,
    "jp": "んなわきゃねーだろ。\n獲物を待ってんだよ、獲物を。",
-   "en": ""
+   "en": "Like hell I am. I'm waitin' for prey. Prey."
   },
   {
    "id": "0182.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "獲物……？",
-   "en": ""
+   "en": "Prey...?"
   },
   {
    "id": "0182.012",
@@ -119,14 +119,14 @@
    "speaker": "Tama?",
    "voice": 3568,
    "jp": "この辺りに、げっ歯類の巣があるんだよ。\n「浦安のヤツ」より大物の巣が……。",
-   "en": ""
+   "en": "There's a rodent den around here. A bigger\none than \"the one with the theme park\"..."
   },
   {
    "id": "0182.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それってまさか、ミ……",
-   "en": ""
+   "en": "You don't mean... Mi..."
   },
   {
    "id": "0182.014",
@@ -134,7 +134,7 @@
    "speaker": "Tama?",
    "voice": 3569,
    "jp": "おっと、それ以上は\n言わないほうが身のためだ。",
-   "en": ""
+   "en": "Whoa there. For your own\ngood, don't say another word."
   },
   {
    "id": "0182.015",
@@ -142,14 +142,14 @@
    "speaker": "Tama?",
    "voice": 3570,
    "jp": "とにかく、用がないなら出ていけ。\n正直、邪魔だっつの。",
-   "en": ""
+   "en": "Anyway, if ya got no business here,\nget out. Honestly, you're in the way."
   },
   {
    "id": "0182.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わ、わかったよ……。\nあ、最後に一つ質問なんだけど、\n今日、ずっとここに居たのか？",
-   "en": ""
+   "en": "O-Okay... Ah, one last question.\nHave you been here all day?"
   },
   {
    "id": "0182.017",
@@ -157,14 +157,14 @@
    "speaker": "Tama?",
    "voice": 3571,
    "jp": "あ？\nそうに決まってるだろ。\n何が言いたいんだよ？",
-   "en": ""
+   "en": "Huh? Obviously. What're ya gettin' at?"
   },
   {
    "id": "0182.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いや、何か怪しいものを\n見かけなかったかと思って。",
-   "en": ""
+   "en": "Well, I was wondering if you'd\nseen anything suspicious."
   },
   {
    "id": "0182.019",
@@ -172,14 +172,14 @@
    "speaker": "Tama?",
    "voice": 3572,
    "jp": "……いや、特に何も。\n強いて言うなら目の前に居るが？",
-   "en": ""
+   "en": "...Nah, nothin' in particular. If I had to\nsay, there's one right in front of me."
   },
   {
    "id": "0182.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0182.021",
@@ -187,21 +187,21 @@
    "speaker": "Tama?",
    "voice": 3573,
    "jp": "獲物が逃げるから、\n早く出てけっつの。",
-   "en": ""
+   "en": "My prey's gonna get\naway, so get out already."
   },
   {
    "id": "0182.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わ、わかったよ！",
-   "en": ""
+   "en": "O-Okay, okay!"
   },
   {
    "id": "0182.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "タ、タマ？",
-   "en": ""
+   "en": "T-Tama?"
   },
   {
    "id": "0182.024",
@@ -209,14 +209,14 @@
    "speaker": "Tama?",
    "voice": 3574,
    "jp": "返事がない。\nただの敷物のようだ。",
-   "en": ""
+   "en": "No response. It appears\nto be an ordinary rug."
   },
   {
    "id": "0182.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（邪魔するなってことか……。）",
-   "en": ""
+   "en": "(So he's telling me not to bother him...)"
   },
   {
    "id": "0182.026",

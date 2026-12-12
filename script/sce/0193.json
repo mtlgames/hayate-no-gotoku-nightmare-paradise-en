@@ -5,25 +5,25 @@
    "id": "0193.n00",
    "form": "place",
    "jp": "北棟・大部屋\n",
-   "en": ""
+   "en": "North Wing: Large Room"
   },
   {
    "id": "0193.n01",
    "form": "place",
    "jp": "北廊下\n",
-   "en": ""
+   "en": "North Corridor"
   },
   {
    "id": "0193.n02",
    "form": "place",
    "jp": "北棟・小部屋\n",
-   "en": ""
+   "en": "North Wing: Small Room"
   },
   {
    "id": "0193.n03",
    "form": "place",
    "jp": "広間兼リビング\n",
-   "en": ""
+   "en": "Hall and Living Room"
   },
   {
    "id": "0193.000",
@@ -202,7 +202,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0193.024",
@@ -292,7 +292,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0193.036",
@@ -320,7 +320,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0193.040",
@@ -422,43 +422,43 @@
    "id": "0193.053",
    "form": "msg",
    "jp": "（いわゆる、カウチソファですね。）",
-   "en": ""
+   "en": "(It's what you'd call a couch sofa.)"
   },
   {
    "id": "0193.054",
    "form": "msg",
    "jp": "（お嬢様なら横になって\nゲームでもやりそうですね。）",
-   "en": ""
+   "en": "(Milady would probably\nlie on it and play games.)"
   },
   {
    "id": "0193.055",
    "form": "msg",
    "jp": "（とくに汚れてはいないですね……。）",
-   "en": ""
+   "en": "(It's not particularly dirty...)"
   },
   {
    "id": "0193.056",
    "form": "msg",
    "jp": "（この絵は……。）",
-   "en": ""
+   "en": "(This painting is...)"
   },
   {
    "id": "0193.057",
    "form": "msg",
    "jp": "（この屋敷の主人の\nご先祖様の絵でしょうか？）",
-   "en": ""
+   "en": "(Is this a painting of the master\nof this house's ancestor?)"
   },
   {
    "id": "0193.058",
    "form": "msg",
    "jp": "（それにしても、綺麗に掃除されていますね……。）",
-   "en": ""
+   "en": "(Even so, it's been cleaned beautifully...)"
   },
   {
    "id": "0193.059",
    "form": "msg",
    "jp": "（三千院家の執事として\n見習わなければいけませんね！）",
-   "en": ""
+   "en": "(As a butler of the Sanzenin\nfamily, I need to learn from this!)"
   }
  ]
 }

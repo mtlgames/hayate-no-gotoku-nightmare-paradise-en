@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "やっぱり、睨んだ通り、\n狂言だったわけですか……",
-   "en": ""
+   "en": "So it was a staged prank after\nall, just as I suspected..."
   },
   {
    "id": "0166.001",
@@ -14,7 +14,7 @@
    "speaker": "Maria",
    "voice": 3259,
    "jp": "まったく、もう……。\n人騒がせにも程があります。",
-   "en": ""
+   "en": "Honestly... There's a limit to\nhow much trouble you can cause."
   },
   {
    "id": "0166.002",
@@ -22,14 +22,14 @@
    "speaker": "Sakuya",
    "voice": 3284,
    "jp": "ウケると思ったんやけどな。\nちらっとはウケたやろ？\nどや？　どや？",
-   "en": ""
+   "en": "I figured it'd get a laugh. It got\na little one, right? Well? Well?"
   },
   {
    "id": "0166.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ウケてませんっ！\n本当に亡霊にさらわれたかと思って、\n本気で心配したんですよ。",
-   "en": ""
+   "en": "It did not! I thought you'd\nreally been snatched by a\nghost. I was seriously worried!"
   },
   {
    "id": "0166.004",
@@ -37,7 +37,7 @@
    "speaker": "Maria",
    "voice": 3260,
    "jp": "血文字の怪文書は、\nナギの仕業なんですか？",
-   "en": ""
+   "en": "The creepy letters in blood,\nthose were Nagi's doing?"
   },
   {
    "id": "0166.005",
@@ -45,7 +45,7 @@
    "speaker": "Sakuya",
    "voice": 3285,
    "jp": "せやで。\nなかなかリアルやったやろ？",
-   "en": ""
+   "en": "Yup. Pretty realistic, huh?"
   },
   {
    "id": "0166.006",
@@ -53,7 +53,7 @@
    "speaker": "Sakuya",
    "voice": 3286,
    "jp": "この城にまつわる伝説に\n乗っかって、失踪事件起こしたら、\n盛り上がる思ってな。",
-   "en": ""
+   "en": "I figured if we stage a\ndisappearance ridin' on this castle's\nlegend, it'd really liven things up."
   },
   {
    "id": "0166.007",
@@ -61,7 +61,7 @@
    "speaker": "Maria",
    "voice": 3261,
    "jp": "筆跡がナギの字に似ていたので、\nもしかしたらと思ってました。",
-   "en": ""
+   "en": "The handwriting looked like\nNagi's, so I suspected as much."
   },
   {
    "id": "0166.008",
@@ -69,14 +69,14 @@
    "speaker": "Sakuya",
    "voice": 3287,
    "jp": "ウチとしては、もう少し\n血のりの量を派手に\nいきたいとこやったけどな。",
-   "en": ""
+   "en": "Personally, I wanted to go way\nflashier with the fake blood, though."
   },
   {
    "id": "0166.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "悪ノリしすぎですって！",
-   "en": ""
+   "en": "You're taking the joke way too far!"
   },
   {
    "id": "0166.010",
@@ -84,14 +84,14 @@
    "speaker": "Sakuya",
    "voice": 3288,
    "jp": "あんまりナギを責めるなや。\nマリアさんを喜ばそう思うて、\n張り切ったんやから。",
-   "en": ""
+   "en": "Don't be too hard on Nagi. She\nwent all out 'cause she wanted\nto make Maria-san happy."
   },
   {
    "id": "0166.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね。\nお嬢様なりの愛情表現だったんじゃ\nないかと……。",
-   "en": ""
+   "en": "That's right. I think it was Milady's\nown way of showing affection..."
   },
   {
    "id": "0166.012",
@@ -99,14 +99,14 @@
    "speaker": "Maria",
    "voice": 3262,
    "jp": "でも、みなさんを巻き込んで\nこんな騒動を巻き起こすなんて。",
-   "en": ""
+   "en": "But dragging everyone into\na commotion like this..."
   },
   {
    "id": "0166.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "悪気はなかったんですし、\n少しは驚いた顔を見せて\nあげてもいいと思いますよ。",
-   "en": ""
+   "en": "She meant no harm, so I think you could\nat least show her a surprised face."
   },
   {
    "id": "0166.014",
@@ -114,14 +114,14 @@
    "speaker": "Maria",
    "voice": 3263,
    "jp": "……しょうがないですね。\n一生懸命に頑張ってくれた\nナギの気持ちは伝わりましたし。",
-   "en": ""
+   "en": "...It can't be helped. I can see how\nhard Nagi tried, and how she felt."
   },
   {
    "id": "0166.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ところで、他のみなさんは？\nもう種明かしは済んだのですし、\nそろそろ姿を見せても……。",
-   "en": ""
+   "en": "By the way, where's everyone\nelse? The trick's been revealed, so\nit's about time they came out..."
   },
   {
    "id": "0166.016",
@@ -129,14 +129,14 @@
    "speaker": "Sakuya",
    "voice": 3289,
    "jp": "ヘンやな……。",
-   "en": ""
+   "en": "That's weird..."
   },
   {
    "id": "0166.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何がですか？",
-   "en": ""
+   "en": "What is?"
   },
   {
    "id": "0166.018",
@@ -144,7 +144,7 @@
    "speaker": "Sakuya",
    "voice": 3290,
    "jp": "それがな、ずっとあいつらの姿を\n見てへんねん。",
-   "en": ""
+   "en": "See, I haven't seen hide nor hair\nof those guys this whole time."
   },
   {
    "id": "0166.019",
@@ -152,14 +152,14 @@
    "speaker": "Sakuya",
    "voice": 3291,
    "jp": "失踪してから、ここで全員\n合流する段取りに\nなってたんやけど……。",
-   "en": ""
+   "en": "The plan was that after we\ndisappeared, we'd all meet up here..."
   },
   {
    "id": "0166.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ほ、本当ですか？\nまた、僕達を驚かせようと……。",
-   "en": ""
+   "en": "R-Really? You're not just\ntrying to surprise us again..."
   },
   {
    "id": "0166.021",
@@ -167,14 +167,14 @@
    "speaker": "Sakuya",
    "voice": 3292,
    "jp": "ちゃうわ！\nほんまにおかしいわ。\nどうして姿を見せへんねん……。",
-   "en": ""
+   "en": "I ain't! Somethin's seriously wrong.\nWhy aren't they showin' up..."
   },
   {
    "id": "0166.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃあ、他のみなさんは\n本当に亡霊に拉致……！？",
-   "en": ""
+   "en": "Then everyone else really\nwas abducted by a ghost...?!"
   },
   {
    "id": "0166.023",
@@ -182,7 +182,7 @@
    "speaker": "Maria",
    "voice": 3264,
    "jp": "亡霊なんていませんわ。\nどこかにきっといるはずです。\n探しに行きましょう。",
-   "en": ""
+   "en": "There's no such thing as ghosts. They must\nbe somewhere. Let's go look for them."
   },
   {
    "id": "0166.024",
@@ -196,7 +196,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわぁっ！\nい、今……白い影がっ！",
-   "en": ""
+   "en": "Waah! J-Just now... a white shadow!"
   },
   {
    "id": "0166.026",
@@ -204,7 +204,7 @@
    "speaker": "Maria",
    "voice": 3265,
    "jp": "本当ですか？\n目の錯覚ということでは……？",
-   "en": ""
+   "en": "Really? Couldn't it have\nbeen an optical illusion...?"
   },
   {
    "id": "0166.027",
@@ -212,7 +212,7 @@
    "speaker": "Sakuya",
    "voice": 3293,
    "jp": "ほんまもんの亡霊ちゃうんか！？",
-   "en": ""
+   "en": "Ya don't think it's a real ghost?!"
   },
   {
    "id": "0166.028",
@@ -220,7 +220,7 @@
    "speaker": "Maria",
    "voice": 3266,
    "jp": "落ち着いて下さい！\nまさか……そんな……。",
-   "en": ""
+   "en": "Please calm down! It can't be... that..."
   },
   {
    "id": "0166.029",
@@ -228,14 +228,14 @@
    "speaker": "Nagi",
    "voice": 3283,
    "jp": "きゃーーーー！！",
-   "en": ""
+   "en": "Kyaaaaah!!"
   },
   {
    "id": "0166.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様の声です！\nお嬢様の身に何かが……！",
-   "en": ""
+   "en": "Th-That was Milady's voice!\nSomething's happened to Milady...!"
   },
   {
    "id": "0166.031",
@@ -243,21 +243,21 @@
    "speaker": "Maria",
    "voice": 3267,
    "jp": "確か、ナギは隣の部屋に\nいたはずですよね？\n急ぎましょう！",
-   "en": ""
+   "en": "Nagi should have been in the room\nnext door, right? Let's hurry!"
   },
   {
    "id": "0166.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0166.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様！",
-   "en": ""
+   "en": "Milady!"
   },
   {
    "id": "0166.034",
@@ -265,21 +265,21 @@
    "speaker": "Sakuya",
    "voice": 3294,
    "jp": "誰もおらんで……。",
-   "en": ""
+   "en": "Nobody's here..."
   },
   {
    "id": "0166.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まさか、お嬢様まで失踪！？\nはははは！　冗談ですよね？\n僕達を驚かせようと……。",
-   "en": ""
+   "en": "Don't tell me Milady has disappeared\ntoo?! Hahaha! You're kidding,\nright? You're trying to surprise us..."
   },
   {
    "id": "0166.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "呼ばれて飛び出て、\nジャジャジャジャーンって、\n出てくるんですよね？",
-   "en": ""
+   "en": "She's going to pop out going \"You\nrang? Ta-da-da-daaah!\", right?"
   },
   {
    "id": "0166.037",
@@ -287,7 +287,7 @@
    "speaker": "Sakuya",
    "voice": 3295,
    "jp": "……。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0166.038",
@@ -295,14 +295,14 @@
    "speaker": "Maria",
    "voice": 3268,
    "jp": "……。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0166.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0166.040",
@@ -310,7 +310,7 @@
    "speaker": "(narrator/system)",
    "voice": 3181,
    "jp": "シーン……。",
-   "en": ""
+   "en": "*silence*..."
   },
   {
    "id": "0166.041",
@@ -318,7 +318,7 @@
    "speaker": "Sakuya",
    "voice": 3295,
    "jp": "……。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0166.042",
@@ -326,14 +326,14 @@
    "speaker": "Maria",
    "voice": 3268,
    "jp": "……。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0166.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0166.044",
@@ -341,7 +341,7 @@
    "speaker": "(narrator/system)",
    "voice": 3301,
    "jp": "とりあえず３分待ってみたが、\n何も起こらなかった。",
-   "en": ""
+   "en": "They waited three minutes for\nnow, but nothing happened."
   },
   {
    "id": "0166.045",
@@ -349,7 +349,7 @@
    "speaker": "Sakuya",
    "voice": 3296,
    "jp": "ナギがおらんようになるなんて、\n段取りにはなかったで。",
-   "en": ""
+   "en": "Nagi disappearin' wasn't part of the plan."
   },
   {
    "id": "0166.046",
@@ -357,14 +357,14 @@
    "speaker": "Maria",
    "voice": 3269,
    "jp": "見て下さい！\n床に血文字が……！",
-   "en": ""
+   "en": "Look! There's blood writing on the floor...!"
   },
   {
    "id": "0166.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "即刻城から立ち去るべし。\n城の謎を暴こうとする者は\n一人残らず消える……？",
-   "en": ""
+   "en": "\"Leave the castle at once. All who\nseek to expose the castle's secret\nshall vanish, every last one\"...?"
   },
   {
    "id": "0166.048",
@@ -372,7 +372,7 @@
    "speaker": "Maria",
    "voice": 3270,
    "jp": "この血文字は、ナギの\n筆跡ではありません。",
-   "en": ""
+   "en": "This blood writing isn't\nin Nagi's handwriting."
   },
   {
    "id": "0166.049",
@@ -380,14 +380,14 @@
    "speaker": "Sakuya",
    "voice": 3297,
    "jp": "ぼ、亡霊が書いたんか！？",
-   "en": ""
+   "en": "D-Did a ghost write it?!"
   },
   {
    "id": "0166.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "へ、変なこと言わないで下さい！",
-   "en": ""
+   "en": "P-Please don't say weird things!"
   },
   {
    "id": "0166.051",
@@ -395,7 +395,7 @@
    "speaker": "Sakuya",
    "voice": 3298,
    "jp": "亡霊の仕業以外、説明が\nつかへんやろが！",
-   "en": ""
+   "en": "What else could explain it but a ghost?!"
   },
   {
    "id": "0166.052",
@@ -403,14 +403,14 @@
    "speaker": "Sakuya",
    "voice": 3299,
    "jp": "さっきの叫び声かて、\n尋常やなかったやないか！",
-   "en": ""
+   "en": "That scream just now wasn't normal either!"
   },
   {
    "id": "0166.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……それじゃあ、お嬢様は\n他のみなさんと一緒に\n亡霊にさらわれた……？",
-   "en": ""
+   "en": "...Then Milady was carried off by a\nghost, along with everyone else...?"
   },
   {
    "id": "0166.054",
@@ -425,7 +425,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、マリアさんっ！\n大丈夫ですか？",
-   "en": ""
+   "en": "M-Maria-san! Are you all right?"
   },
   {
    "id": "0166.056",
@@ -433,14 +433,14 @@
    "speaker": "Maria",
    "voice": 3272,
    "jp": "すみません。\n少し目眩がして……。",
-   "en": ""
+   "en": "I'm sorry. I just feel a little dizzy..."
   },
   {
    "id": "0166.057",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕の手に掴まってください。",
-   "en": ""
+   "en": "Please hold on to my hand."
   },
   {
    "id": "0166.058",
@@ -448,14 +448,14 @@
    "speaker": "Maria",
    "voice": 3273,
    "jp": "ありがとう、ハヤテ君。\nもう少しだけ、私の手を\n握っててくれますか？",
-   "en": ""
+   "en": "Thank you, Hayate-kun. Would you\nhold my hand just a little longer?"
   },
   {
    "id": "0166.059",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "も、もちろんです。",
-   "en": ""
+   "en": "O-Of course."
   },
   {
    "id": "0166.060",
@@ -463,14 +463,14 @@
    "speaker": "Maria",
    "voice": 3274,
    "jp": "情けないです……。\n命より大切なナギと、みなさんを\n守ることができなかった……。",
-   "en": ""
+   "en": "How pathetic of me... I couldn't\nprotect Nagi, who means more to me\nthan my own life, or any of you..."
   },
   {
    "id": "0166.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさんのせいじゃありません！\n自分を責めないで下さい！",
-   "en": ""
+   "en": "It's not your fault, Maria-san!\nPlease don't blame yourself!"
   },
   {
    "id": "0166.062",
@@ -478,7 +478,7 @@
    "speaker": "Sakuya",
    "voice": 3300,
    "jp": "せや！　元はといえば、\nこんなうさん臭い古城に来たことが\nそもそも元凶やねんから。",
-   "en": ""
+   "en": "Yeah! When ya get down to it, comin'\nto this shady old castle in the first\nplace is what started it all."
   },
   {
    "id": "0166.063",
@@ -486,7 +486,7 @@
    "speaker": "Maria",
    "voice": 3275,
    "jp": "……もしもナギに\n何かあったらと考えると、\n怖くてたまらないんです……。",
-   "en": ""
+   "en": "...When I think something might happen\nto Nagi, I'm so scared I can't bear it..."
   },
   {
    "id": "0166.064",
@@ -501,7 +501,7 @@
    "speaker": "Maria",
    "voice": 3276,
    "jp": "私にとって、ナギは\n本当の家族以上の存在です。",
-   "en": ""
+   "en": "To me, Nagi is more than real family."
   },
   {
    "id": "0166.066",
@@ -509,14 +509,14 @@
    "speaker": "Maria",
    "voice": 3277,
    "jp": "もしもナギが\nいなくなってしまったら、\n私は……独りぼっちに……。",
-   "en": ""
+   "en": "If Nagi were gone, I'd be... all alone..."
   },
   {
    "id": "0166.067",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……僕がいます。",
-   "en": ""
+   "en": "...You have me."
   },
   {
    "id": "0166.068",
@@ -524,21 +524,21 @@
    "speaker": "Maria",
    "voice": 3278,
    "jp": "えっ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "0166.069",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさんは独りぼっち\nなんかじゃないですよ。",
-   "en": ""
+   "en": "You're not all alone, Maria-san."
   },
   {
    "id": "0166.070",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕がそばにいます。\nそれに、お嬢様のことは\n僕が必ず見つけだします！",
-   "en": ""
+   "en": "I'll be by your side. And I will\nfind Milady, no matter what!"
   },
   {
    "id": "0166.071",
@@ -546,14 +546,14 @@
    "speaker": "Maria",
    "voice": 3279,
    "jp": "ハヤテ君……。",
-   "en": ""
+   "en": "Hayate-kun..."
   },
   {
    "id": "0166.072",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "一緒にお嬢様を\n迎えに行きましょう。",
-   "en": ""
+   "en": "Let's go bring Milady back together."
   },
   {
    "id": "0166.073",
@@ -561,14 +561,14 @@
    "speaker": "Maria",
    "voice": 3280,
    "jp": "そうですわね。\n弱音なんてはいてる\n場合じゃないですわね。",
-   "en": ""
+   "en": "You're right. This is no\ntime for me to be whining."
   },
   {
    "id": "0166.074",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "一刻も早くみんなを見つけて、\nこの騒動に終止符を\n打ちましょう！",
-   "en": ""
+   "en": "Let's find everyone as soon as possible\nand put an end to this whole mess!"
   },
   {
    "id": "0166.075",
@@ -576,7 +576,7 @@
    "speaker": "Maria",
    "voice": 3281,
    "jp": "それでは、まず大広間から\n捜索を始めましょう。",
-   "en": ""
+   "en": "Then let's start our\nsearch with the great hall."
   },
   {
    "id": "0166.076",
@@ -584,7 +584,7 @@
    "speaker": "Maria",
    "voice": 3282,
    "jp": "何か見落としている\n手がかりがあるかもしれません。",
-   "en": ""
+   "en": "There may be a clue we overlooked."
   }
  ]
 }

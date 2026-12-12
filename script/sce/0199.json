@@ -11,7 +11,7 @@
    "id": "0199.n01",
    "form": "place",
    "jp": "広間兼リビング\n",
-   "en": ""
+   "en": "Hall and Living Room"
   },
   {
    "id": "0199.n02",
@@ -110,7 +110,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だ、大丈夫ですか？",
-   "en": ""
+   "en": "A-Are you all right?"
   },
   {
    "id": "0199.010",
@@ -186,7 +186,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0199.020",

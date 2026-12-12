@@ -5,7 +5,7 @@
    "id": "0191.n00",
    "form": "place",
    "jp": "広間兼リビング\n",
-   "en": ""
+   "en": "Hall and Living Room"
   },
   {
    "id": "0191.n01",
@@ -39,7 +39,7 @@
    "speaker": "Nagi",
    "voice": 3223,
    "jp": "うむ。",
-   "en": ""
+   "en": "Mm."
   },
   {
    "id": "0191.002",
@@ -156,19 +156,19 @@
    "id": "0191.017",
    "form": "msg",
    "jp": "（だ、大理石でできている！\nす、すごいテーブルだな……。）",
-   "en": ""
+   "en": "(I-It's made of marble!\nWh-What an amazing table...)"
   },
   {
    "id": "0191.018",
    "form": "msg",
    "jp": "（この絵は……。）",
-   "en": ""
+   "en": "(This painting is...)"
   },
   {
    "id": "0191.019",
    "form": "msg",
    "jp": "（周辺の農村の風景でしょうか？）",
-   "en": ""
+   "en": "(Is it a landscape of the\nsurrounding farm villages?)"
   }
  ]
 }

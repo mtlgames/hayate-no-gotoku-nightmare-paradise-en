@@ -7,14 +7,14 @@
    "speaker": "Nagi",
    "voice": 3139,
    "jp": "さぁ、ハヤテ、マリア！\n後に続くのだ！",
-   "en": ""
+   "en": "Come, Hayate, Maria! Follow me!"
   },
   {
    "id": "0162.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、待ってくださいよ、\nお嬢様〜！",
-   "en": ""
+   "en": "P-Please wait, Milady~!"
   },
   {
    "id": "0162.002",
@@ -22,7 +22,7 @@
    "speaker": "Maria",
    "voice": 3123,
    "jp": "ナギ、危ないですよ！\nこんな薄暗いところで走ると……。",
-   "en": ""
+   "en": "Nagi, it's dangerous! Running\nin a dim place like this..."
   },
   {
    "id": "0162.003",
@@ -30,14 +30,14 @@
    "speaker": "Nagi",
    "voice": 3140,
    "jp": "大丈夫だ！\n薄暗いといっても、\n見えないほどじゃない。",
-   "en": ""
+   "en": "I'm fine! It may be dim,\nbut not so dim I can't see."
   },
   {
    "id": "0162.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、待ってください……！\n……追いかけましょう、マリアさん！",
-   "en": ""
+   "en": "Ah, please wait...! ...Let's\ngo after her, Maria-san!"
   },
   {
    "id": "0162.005",
@@ -45,14 +45,14 @@
    "speaker": "Maria",
    "voice": 3124,
    "jp": "……？",
-   "en": ""
+   "en": "...?"
   },
   {
    "id": "0162.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……マリアさん？\nどうかしたんですか？",
-   "en": ""
+   "en": "...Maria-san? Is something wrong?"
   },
   {
    "id": "0162.007",
@@ -60,7 +60,7 @@
    "speaker": "Maria",
    "voice": 3125,
    "jp": "……え？\nあ、いえ、何でもありません。\nただ……、",
-   "en": ""
+   "en": "...Huh? Ah, no, it's nothing. It's just..."
   },
   {
    "id": "0162.008",
@@ -68,7 +68,7 @@
    "speaker": "Nagi",
    "voice": 3141,
    "jp": "うわぁっ！\nハ、ハヤテ〜〜〜〜！！",
-   "en": ""
+   "en": "Waaah! H-Hayateee!!"
   },
   {
    "id": "0162.009",
@@ -76,14 +76,14 @@
    "speaker": "Maria",
    "voice": 3126,
    "jp": "ッ！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "0162.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……お嬢様の悲嗚！",
-   "en": ""
+   "en": "...That was Milady's scream!"
   },
   {
    "id": "0162.011",
@@ -91,7 +91,7 @@
    "speaker": "Maria",
    "voice": 3127,
    "jp": "行きましょう、ハヤテ君！",
-   "en": ""
+   "en": "Let's go, Hayate-kun!"
   },
   {
    "id": "0162.012",
@@ -105,7 +105,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫ですか、お嬢様！！",
-   "en": ""
+   "en": "Are you all right, Milady?!"
   },
   {
    "id": "0162.014",
@@ -113,14 +113,14 @@
    "speaker": "Nagi",
    "voice": 3142,
    "jp": "あ、あぁ。私は大丈夫だ……。\nそれより、これ……。",
-   "en": ""
+   "en": "Y-Yeah. I'm fine... More\nimportantly, look at this..."
   },
   {
    "id": "0162.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "触れるべからず。\nさもなくば贄は増えるのみ……。\nこれって……！",
-   "en": ""
+   "en": "\"Touch not. Else the sacrifices\nshall only grow...\" This is...!"
   },
   {
    "id": "0162.016",
@@ -128,14 +128,14 @@
    "speaker": "Maria",
    "voice": 3128,
    "jp": "血文字……のようですわね。\n『触れるべからず』ですか……。\n一体何に触れるなというのでしょう？",
-   "en": ""
+   "en": "It looks like... it's written in\nblood. \"Touch not\"... What on earth\nare we not supposed to touch?"
   },
   {
    "id": "0162.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まさかこれって、\n亡霊の仕業……？！",
-   "en": ""
+   "en": "Don't tell me this is...\nthe work of a ghost?!"
   },
   {
    "id": "0162.018",
@@ -143,7 +143,7 @@
    "speaker": "Maria",
    "voice": 3129,
    "jp": "わかりません……。\nただ、いずれにせよこの城には、\n悪意を持つ何者かがいるようですわ。",
-   "en": ""
+   "en": "I don't know... But either way, it seems\nsomeone with ill intent is in this castle."
   },
   {
    "id": "0162.019",
@@ -151,14 +151,14 @@
    "speaker": "Maria",
    "voice": 3130,
    "jp": "……こうなったら仕方ありません。\n携帯電話で助けを呼びましょう。",
-   "en": ""
+   "en": "...If it's come to this, there's nothing for\nit. Let's call for help on our cell phones."
   },
   {
    "id": "0162.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうですね。",
-   "en": ""
+   "en": "Y-You're right."
   },
   {
    "id": "0162.021",
@@ -166,7 +166,7 @@
    "speaker": "Nagi",
    "voice": 3143,
    "jp": "見た目はチルドレンでも、\n頭脳がアダルトなあの人とかを\n呼ぶのだな！",
-   "en": ""
+   "en": "You mean we call that guy who looks like\na child but has the brain of an adult!"
   },
   {
    "id": "0162.022",
@@ -174,14 +174,14 @@
    "speaker": "Maria",
    "voice": 3131,
    "jp": "そういう意味では\nなかったのですけど……。",
-   "en": ""
+   "en": "That isn't what I meant, though..."
   },
   {
    "id": "0162.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いや、権利的にアレですし、\n普通にお屋敷にかけましょうよ……。",
-   "en": ""
+   "en": "No, that's a bit iffy, copyright-wise, so\nlet's just call the mansion like normal..."
   },
   {
    "id": "0162.024",
@@ -189,21 +189,21 @@
    "speaker": "Nagi",
    "voice": 3144,
    "jp": "ダメなのか？\nちぇ、つまんない……。",
-   "en": ""
+   "en": "We can't? Tch, how boring..."
   },
   {
    "id": "0162.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それはまた、\n次の機会ということで……。",
-   "en": ""
+   "en": "Let's save that for another time, then..."
   },
   {
    "id": "0162.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0162.027",
@@ -225,7 +225,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "圏外になってます。",
-   "en": ""
+   "en": "There's no signal."
   },
   {
    "id": "0162.030",
@@ -233,7 +233,7 @@
    "speaker": "Maria",
    "voice": 3132,
    "jp": "本当ですか？\n……あら、私の携帯も圏外ですわ。",
-   "en": ""
+   "en": "Really? ...Oh my, my phone\nhas no signal either."
   },
   {
    "id": "0162.031",
@@ -241,21 +241,21 @@
    "speaker": "Nagi",
    "voice": 3145,
    "jp": "マリアのもか？\n……む！　私の携帯もだ。",
-   "en": ""
+   "en": "Yours too, Maria? ...Hm! Mine as well."
   },
   {
    "id": "0162.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お二人の携帯もですか？\nおかしいな……。\n今朝は使えてたハズ……？",
-   "en": ""
+   "en": "Both of yours too? That's strange...\nThey should have worked this morning...?"
   },
   {
    "id": "0162.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こうなったら、\n乗ってきた飛行機で\n助けを呼びに……。",
-   "en": ""
+   "en": "If it's come to this, we can fly out on\nthe plane we came in and call for help..."
   },
   {
    "id": "0162.034",
@@ -263,14 +263,14 @@
    "speaker": "Nagi",
    "voice": 3146,
    "jp": "何を言っているのだ？\nそれはムリだ。",
-   "en": ""
+   "en": "What are you talking\nabout? That's impossible."
   },
   {
    "id": "0162.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "0162.036",
@@ -278,7 +278,7 @@
    "speaker": "Nagi",
    "voice": 3147,
    "jp": "せっかくの旅行を\nジャマされては困るからな。\n降りてすぐに帰らせたではないか。",
-   "en": ""
+   "en": "I couldn't have them ruining our\nprecious trip. I sent it home\nright after we landed, didn't I?"
   },
   {
    "id": "0162.037",
@@ -286,14 +286,14 @@
    "speaker": "Nagi",
    "voice": 3148,
    "jp": "それに、連絡するまで絶対に\n来るなと言ってある。",
-   "en": ""
+   "en": "And I told them never to\ncome until I contact them."
   },
   {
    "id": "0162.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ち、ちなみにですが、\n他に連絡手段は……。",
-   "en": ""
+   "en": "J-Just out of curiosity... is there\nany other way to contact anyone...?"
   },
   {
    "id": "0162.039",
@@ -301,14 +301,14 @@
    "speaker": "Nagi",
    "voice": 3149,
    "jp": "携帯電話のみだ。\nこの城には、固定電話も無線もない。",
-   "en": ""
+   "en": "Only cell phones. This castle\nhas no landline and no radio."
   },
   {
    "id": "0162.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ということは、助けを呼ぶことも、\n島を脱出することも\nできないんですね……。",
-   "en": ""
+   "en": "So that means we can't call for help,\nand we can't escape the island either..."
   },
   {
    "id": "0162.041",
@@ -316,14 +316,14 @@
    "speaker": "Nagi",
    "voice": 3150,
    "jp": "まぁ、そのうちに携帯も\n通じるだろう。",
-   "en": ""
+   "en": "Well, the phones will probably\nget a signal eventually."
   },
   {
    "id": "0162.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……何にせよ、僕たちだけで\nどうにかするしかないんですね……。",
-   "en": ""
+   "en": "...Either way, we'll just have to\nhandle this ourselves, won't we..."
   },
   {
    "id": "0162.043",
@@ -331,14 +331,14 @@
    "speaker": "Nagi",
    "voice": 3151,
    "jp": "そういうことだ。\nさぁ、こうしていても仕方がない。\n行くぞ二人とも。",
-   "en": ""
+   "en": "That's the size of it. Now, standing\naround won't help. Let's go, you two."
   },
   {
    "id": "0162.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、危ないですから、\n先に行かないでください！",
-   "en": ""
+   "en": "Wait, it's dangerous, so\nplease don't go on ahead!"
   },
   {
    "id": "0162.045",
@@ -346,7 +346,7 @@
    "speaker": "Maria",
    "voice": 3133,
    "jp": "（何でしょうか……。\n何か違和感が……。）",
-   "en": ""
+   "en": "(What is it...? Something feels off...)"
   },
   {
    "id": "0162.046",
@@ -354,7 +354,7 @@
    "speaker": "Sakuya",
    "voice": 3157,
    "jp": "うあぁぁぁ！！",
-   "en": ""
+   "en": "Waaaaah!!"
   },
   {
    "id": "0162.047",
@@ -362,14 +362,14 @@
    "speaker": "Maria",
    "voice": 3134,
    "jp": "！！",
-   "en": ""
+   "en": "!!"
   },
   {
    "id": "0162.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "今のは！",
-   "en": ""
+   "en": "That was...!"
   },
   {
    "id": "0162.049",
@@ -377,7 +377,7 @@
    "speaker": "Nagi",
    "voice": 3152,
    "jp": "絹を裂くような悲嗚……？！\nこの声は……サクか！",
-   "en": ""
+   "en": "A scream like tearing silk...?!\nThat voice... it's Saku!"
   },
   {
    "id": "0162.050",
@@ -385,7 +385,7 @@
    "speaker": "Nagi",
    "voice": 3153,
    "jp": "あの声はただ事ではない！\nとりあえず戻るぞ！",
-   "en": ""
+   "en": "That was no ordinary scream!\nLet's head back for now!"
   },
   {
    "id": "0162.051",
@@ -399,7 +399,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……！\n向こうから誰か来ます！",
-   "en": ""
+   "en": "...! Someone's coming this way!"
   },
   {
    "id": "0162.053",
@@ -407,14 +407,14 @@
    "speaker": "Ayumu",
    "voice": 3118,
    "jp": "あ！　ハヤテ君！",
-   "en": ""
+   "en": "Ah! Hayate-kun!"
   },
   {
    "id": "0162.054",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さんに伊澄さん！",
-   "en": ""
+   "en": "Nishizawa-san and Isumi-san!"
   },
   {
    "id": "0162.055",
@@ -422,14 +422,14 @@
    "speaker": "Isumi",
    "voice": 3121,
    "jp": "ハヤテ様、さっきの声は\n一体なんでしょう……？",
-   "en": ""
+   "en": "Hayate-sama, what was\nthat voice just now...?"
   },
   {
    "id": "0162.056",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……え？\nお二人だけなんですか？",
-   "en": ""
+   "en": "...Huh? It's just the two of you?"
   },
   {
    "id": "0162.057",
@@ -437,7 +437,7 @@
    "speaker": "Maria",
    "voice": 3135,
    "jp": "咲夜さんは、\nご一緒じゃないんですか？",
-   "en": ""
+   "en": "Isn't Sakuya-san with you?"
   },
   {
    "id": "0162.058",
@@ -445,7 +445,7 @@
    "speaker": "Isumi",
    "voice": 3122,
    "jp": "いえ。\n皆さんのすぐ後に、\n北棟のほうへ……。",
-   "en": ""
+   "en": "No. Right after all of you left, she\nwent toward the North Wing..."
   },
   {
    "id": "0162.059",
@@ -453,7 +453,7 @@
    "speaker": "Ayumu",
    "voice": 3119,
    "jp": "面白そうだから、\nハヤテ君たちを追いかけるって……。",
-   "en": ""
+   "en": "She said it looked fun, so she was\ngoing to go after you, Hayate-kun..."
   },
   {
    "id": "0162.060",
@@ -461,7 +461,7 @@
    "speaker": "Maria",
    "voice": 3136,
    "jp": "本当ですか？\nでも、そんな気配は全然……。",
-   "en": ""
+   "en": "Really? But there was\nno sign of her at all..."
   },
   {
    "id": "0162.061",
@@ -469,14 +469,14 @@
    "speaker": "Nagi",
    "voice": 3154,
    "jp": "……もしかして、サクまで\n居なくなった……とか言わないよな？",
-   "en": ""
+   "en": "...Don't tell me Saku has\ngone missing too... right?"
   },
   {
    "id": "0162.062",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、まさか〜。\nだとしたら、それこそ\n火サスじゃないですか。",
-   "en": ""
+   "en": "N-No way~ If she had, this would\nbe a full-on TV crime drama."
   },
   {
    "id": "0162.063",
@@ -484,7 +484,7 @@
    "speaker": "Nagi",
    "voice": 3155,
    "jp": "……だな。\n驚かせようと思って、\nその辺に隠れてるんじゃないか？",
-   "en": ""
+   "en": "...True. She's probably hiding somewhere\naround here, trying to scare us."
   },
   {
    "id": "0162.064",
@@ -492,14 +492,14 @@
    "speaker": "Ayumu",
    "voice": 3120,
    "jp": "隠れられるところなんて……。\nそれに、私たちのいた所からは、\nずっと一本道のはずじゃ……。",
-   "en": ""
+   "en": "But there's nowhere to hide... And from\nwhere we were, it should've been one\nstraight path the whole way, right...?"
   },
   {
    "id": "0162.065",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そう言えば確かに！",
-   "en": ""
+   "en": "N-Now that you mention it, that's true!"
   },
   {
    "id": "0162.066",
@@ -507,14 +507,14 @@
    "speaker": "Maria",
    "voice": 3137,
    "jp": "と、言うことは、\n咲夜さんまで行方知れずに？！",
-   "en": ""
+   "en": "Which means... Sakuya-san\nhas gone missing too?!"
   },
   {
    "id": "0162.067",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "しかも、事実上の密室から……！",
-   "en": ""
+   "en": "And from what's practically\na locked room...!"
   },
   {
    "id": "0162.068",
@@ -522,14 +522,14 @@
    "speaker": "Nagi",
    "voice": 3156,
    "jp": "むぅ。\n火サスというより\nホラーじみて来たな。",
-   "en": ""
+   "en": "Hmm. This is getting less TV crime\ndrama and more horror movie."
   },
   {
    "id": "0162.069",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……もしかして、さっきの血文字の\n『贄は増えるのみ』って\nこういうことなんじゃ……。",
-   "en": ""
+   "en": "...Could the \"sacrifices shall only grow\" in\nthat blood message earlier mean this...?"
   },
   {
    "id": "0162.070",
@@ -537,7 +537,7 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   }
  ]
 }

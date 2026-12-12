@@ -7,14 +7,14 @@
    "speaker": "Sakuya",
    "voice": 4784,
    "jp": "伊澄さん！　おるか？\n助けにきたで！",
-   "en": ""
+   "en": "Isumi-san! Ya in there?\nWe came to rescue ya!"
   },
   {
    "id": "0266.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん、どこですか？",
-   "en": ""
+   "en": "Isumi-san, where are you?"
   },
   {
    "id": "0266.002",
@@ -22,7 +22,7 @@
    "speaker": "Isumi",
    "voice": 4779,
    "jp": "あの……ここにいます……",
-   "en": ""
+   "en": "Um... I am here..."
   },
   {
    "id": "0266.003",
@@ -30,14 +30,14 @@
    "speaker": "Sakuya",
    "voice": 4761,
    "jp": "こ、この状況は……あかんで。",
-   "en": ""
+   "en": "Th-This situation is... bad news."
   },
   {
    "id": "0266.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さんが警備ロボットに\n囲まれている……",
-   "en": ""
+   "en": "Isumi-san is surrounded\nby security robots..."
   },
   {
    "id": "0266.005",
@@ -45,7 +45,7 @@
    "speaker": "Sakuya",
    "voice": 4762,
    "jp": "一斉にこっちに来るで！",
-   "en": ""
+   "en": "They're all comin' at us at once!"
   },
   {
    "id": "0266.006",
@@ -53,14 +53,14 @@
    "speaker": "Sakuya",
    "voice": 4785,
    "jp": "ハヤテ、そのお札を\n伊澄さんに投げるんや！\nお札を使ってこの状況を打破できるはずや！",
-   "en": ""
+   "en": "Hayate, throw that talisman to\nIsumi-san! She oughta be able\nto break outta this with it!"
   },
   {
    "id": "0266.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ほんとかな……\nすごく不安だけど……\n伊澄さん、お札です！",
-   "en": ""
+   "en": "I wonder if that's true... I'm really worried,\nbut... Isumi-san, here's your talisman!"
   },
   {
    "id": "0266.008",
@@ -68,14 +68,14 @@
    "speaker": "Isumi",
    "voice": 4780,
    "jp": "ありがとうございます、ハヤテさま。\nさぁ、警備ロボットさん、お静かに……",
-   "en": ""
+   "en": "Thank you very much,\nHayate-sama. Now then, Mister\nSecurity Robots, please be quiet..."
   },
   {
    "id": "0266.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ふ、普通にロボットのカメラに\nお札を貼っていってますね……",
-   "en": ""
+   "en": "Sh-She's just sticking talismans on the\nrobots' cameras, plain and simple..."
   },
   {
    "id": "0266.010",
@@ -83,14 +83,14 @@
    "speaker": "Sakuya",
    "voice": 4786,
    "jp": "しゃーないやろ、メカに対しては\nソレぐらいしか使い道あらへんし……",
-   "en": ""
+   "en": "Whaddya expect? Against mecha,\nthat's about all they're good for..."
   },
   {
    "id": "0266.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、効果はあるみたいですね……",
-   "en": ""
+   "en": "But it seems to be working..."
   },
   {
    "id": "0266.012",
@@ -98,7 +98,7 @@
    "speaker": "Sakuya",
    "voice": 4787,
    "jp": "せやな、多分、旧型で\nカメラ以外のセンサーは\nついとらんのやろな……",
-   "en": ""
+   "en": "Yeah. They're probably old models,\nwith no sensors besides the cameras..."
   },
   {
    "id": "0266.013",
@@ -106,14 +106,14 @@
    "speaker": "Isumi",
    "voice": 4781,
    "jp": "なんとか、助かってみました……",
-   "en": ""
+   "en": "I have somehow attempted to be rescued..."
   },
   {
    "id": "0266.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わわっ！\n僕には、お札貼らないでくださいよ。",
-   "en": ""
+   "en": "Whoa! Please don't stick a talisman on me!"
   },
   {
    "id": "0266.015",
@@ -121,14 +121,14 @@
    "speaker": "Isumi",
    "voice": 4782,
    "jp": "あら、私としたことが……",
-   "en": ""
+   "en": "Oh my, how careless of me..."
   },
   {
    "id": "0266.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんだかんだ言っても\n助かりましたね。\n伊澄さん、お怪我はないですか？",
-   "en": ""
+   "en": "Whatever else, we made it\nout. Isumi-san, are you hurt?"
   },
   {
    "id": "0266.017",
@@ -136,7 +136,7 @@
    "speaker": "Isumi",
    "voice": 4783,
    "jp": "はい。私は大丈夫です……",
-   "en": ""
+   "en": "No. I am quite all right..."
   },
   {
    "id": "0266.018",
@@ -144,7 +144,7 @@
    "speaker": "Sakuya",
    "voice": 4769,
    "jp": "よっしゃ、この調子で\nじゃんじゃん助けるで！",
-   "en": ""
+   "en": "All right! Let's keep it up and\nrescue 'em one after another!"
   },
   {
    "id": "0266.019",

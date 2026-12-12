@@ -11,13 +11,13 @@
    "id": "0287.n01",
    "form": "place",
    "jp": "校門前\n",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "0287.n02",
    "form": "place",
    "jp": "市街地\n",
-   "en": ""
+   "en": "City Streets"
   },
   {
    "id": "0287.n03",
@@ -196,7 +196,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0287.022",
@@ -317,7 +317,7 @@
    "speaker": "Sakuya",
    "voice": 4976,
    "jp": "自分……",
-   "en": ""
+   "en": "You..."
   },
   {
    "id": "0287.038",

@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いやー、ビックリしましたね。\nまさかあんな結末になるとは……。",
-   "en": ""
+   "en": "Wow, that was a surprise. Who'd have\nthought it would end like that..."
   },
   {
    "id": "0229.001",
@@ -14,14 +14,14 @@
    "speaker": "Hinagiku",
    "voice": 4287,
    "jp": "まったく、お姉ちゃんたら……",
-   "en": ""
+   "en": "Honestly, Sis..."
   },
   {
    "id": "0229.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あ、そうだ！\n気になってたことがひとつ\nあるんですけど……。",
-   "en": ""
+   "en": "...Oh, right! There's one thing\nI've been wondering about..."
   },
   {
    "id": "0229.003",
@@ -29,14 +29,14 @@
    "speaker": "Hinagiku",
    "voice": 4288,
    "jp": "なに？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "0229.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "豪華優勝賞品って\n何だったんですか？",
-   "en": ""
+   "en": "What was the luxury grand prize, anyway?"
   },
   {
    "id": "0229.005",
@@ -44,7 +44,7 @@
    "speaker": "Hinagiku",
    "voice": 4289,
    "jp": "豪華賞品なんて無いわよ。",
-   "en": ""
+   "en": "There's no luxury prize."
   },
   {
    "id": "0229.006",
@@ -59,7 +59,7 @@
    "speaker": "Hinagiku",
    "voice": 4290,
    "jp": "あれは、お姉ちゃんの勘違い。",
-   "en": ""
+   "en": "That was just my sister's\nmisunderstanding."
   },
   {
    "id": "0229.008",
@@ -67,14 +67,14 @@
    "speaker": "Hinagiku",
    "voice": 4291,
    "jp": "だいたい、賞品のために\nスポーツをするなんて不純じゃない。",
-   "en": ""
+   "en": "Besides, playing sports for a\nprize is impure, don't you think?"
   },
   {
    "id": "0229.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃ、僕らの優勝賞品は……",
-   "en": ""
+   "en": "Then our prize for winning is..."
   },
   {
    "id": "0229.010",
@@ -82,21 +82,21 @@
    "speaker": "Hinagiku",
    "voice": 4292,
    "jp": "強いて言うなら…\n美しい思い出、かしら？",
-   "en": ""
+   "en": "If I had to name one... a\nbeautiful memory, maybe?"
   },
   {
    "id": "0229.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ははは……。",
-   "en": ""
+   "en": "Hahaha..."
   },
   {
    "id": "0229.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……だそうです、お嬢様",
-   "en": ""
+   "en": "...So she says, Milady."
   },
   {
    "id": "0229.013",
@@ -104,14 +104,14 @@
    "speaker": "Nagi",
    "voice": 4293,
    "jp": "まったく……せっかく\nハヤテが頑張ったのに\nそんなオチか、ヒナギクめ……。",
-   "en": ""
+   "en": "Honestly... After Hayate worked so hard,\nthat's the punchline? Hinagiku, you..."
   },
   {
    "id": "0229.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、お嬢様は大会に\n出ていなかったわけですし……",
-   "en": ""
+   "en": "But Milady, you didn't even\nenter the tournament..."
   },
   {
    "id": "0229.015",
@@ -119,7 +119,7 @@
    "speaker": "Nagi",
    "voice": 4294,
    "jp": "私は賞品には興味ないが……",
-   "en": ""
+   "en": "I have no interest in the prize, but..."
   },
   {
    "id": "0229.016",
@@ -127,14 +127,14 @@
    "speaker": "Nagi",
    "voice": 4295,
    "jp": "だがな、ハヤテが頑張ったという\n証になるものぐらいはないと……\nお前の苦労が報われないだろう？",
-   "en": ""
+   "en": "But still, without at least something to\nprove how hard you worked, Hayate...\nyour efforts go unrewarded, don't they?"
   },
   {
    "id": "0229.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いいえ、お嬢様のお気持ちだけで\n僕は十分満足です。",
-   "en": ""
+   "en": "No, Milady. Your kind thought\nalone is more than enough for me."
   },
   {
    "id": "0229.018",
@@ -142,7 +142,7 @@
    "speaker": "Nagi",
    "voice": 4296,
    "jp": "ば、バカ\nななな、何をいっているのだ！\nて、照れるではないか……",
-   "en": ""
+   "en": "Y-You fool, wh-wh-what are you\nsaying?! Y-You're embarrassing me..."
   },
   {
    "id": "0229.019",
@@ -157,14 +157,14 @@
    "speaker": "Nagi",
    "voice": 4297,
    "jp": "ところでハヤテ、\n次の大会には、\n私も出場しようと思うのだが……",
-   "en": ""
+   "en": "By the way, Hayate, I'm thinking I'll\nenter the next tournament myself..."
   },
   {
    "id": "0229.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "0229.022",
@@ -172,21 +172,21 @@
    "speaker": "Nagi",
    "voice": 4298,
    "jp": "そ、その時には私と一緒に\n出場するのだぞ！　いいな？",
-   "en": ""
+   "en": "A-And when I do, you will\nenter with me! Understood?"
   },
   {
    "id": "0229.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……はい！",
-   "en": ""
+   "en": "...Yes!"
   },
   {
    "id": "0229.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "その時は\n一緒に頑張りましょう、お嬢様。",
-   "en": ""
+   "en": "When that time comes, let's\ndo our best together, Milady."
   },
   {
    "id": "0229.025",
@@ -194,7 +194,7 @@
    "speaker": "Nagi",
    "voice": 4299,
    "jp": "うむ、どうせ出るなら優勝だ！\nわかったな！",
-   "en": ""
+   "en": "Mm. If we're entering,\nwe're winning! Got it?!"
   },
   {
    "id": "0229.026",

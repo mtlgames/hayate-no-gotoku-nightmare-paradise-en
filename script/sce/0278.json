@@ -5,26 +5,26 @@
    "id": "0278.n00",
    "form": "place",
    "jp": "校門前\n",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "0278.n01",
    "form": "place",
    "jp": "テニスコート\n",
-   "en": ""
+   "en": "Tennis Court"
   },
   {
    "id": "0278.n02",
    "form": "place",
    "jp": "部室\n",
-   "en": ""
+   "en": "Club Room"
   },
   {
    "id": "0278.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれは西沢さん……",
-   "en": ""
+   "en": "Ah, that's Nishizawa-san..."
   },
   {
    "id": "0278.001",
@@ -32,7 +32,7 @@
    "speaker": "Ayumu",
    "voice": 4931,
    "jp": "！？",
-   "en": ""
+   "en": "?!"
   },
   {
    "id": "0278.002",
@@ -40,39 +40,39 @@
    "speaker": "(narrator/system)",
    "voice": 4946,
    "jp": "歩は逃げ出した",
-   "en": ""
+   "en": "Ayumu ran away!"
   },
   {
    "id": "0278.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ……逃げちゃった……",
-   "en": ""
+   "en": "Huh... She ran off..."
   },
   {
    "id": "0278.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも、走って逃げるなんて\n何か理由があるのかな……）",
-   "en": ""
+   "en": "(But if she ran off like that,\nthere must be some reason...)"
   },
   {
    "id": "0278.005",
    "form": "msg",
    "jp": "（防犯情報が掲示されているようですね。）",
-   "en": ""
+   "en": "(Looks like crime prevention\nnotices are posted here.)"
   },
   {
    "id": "0278.006",
    "form": "msg",
    "jp": "（車は進入禁止みたいですね。）",
-   "en": ""
+   "en": "(Looks like cars aren't allowed in.)"
   },
   {
    "id": "0278.007",
    "form": "msg",
    "jp": "（ここが、この夢で\n僕たちが通っている学校みたいですね。）",
-   "en": ""
+   "en": "(This seems to be the school\nwe go to in this dream.)"
   }
  ]
 }

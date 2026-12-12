@@ -5,39 +5,39 @@
    "id": "0238.n00",
    "form": "place",
    "jp": "三千院邸内\n",
-   "en": ""
+   "en": "Sanzenin Mansion"
   },
   {
    "id": "0238.n01",
    "form": "place",
    "jp": "選手控え室\n",
-   "en": ""
+   "en": "Players' Locker Room"
   },
   {
    "id": "0238.n02",
    "form": "place",
    "jp": "テニスコート脇\n",
-   "en": ""
+   "en": "Courtside"
   },
   {
    "id": "0238.n03",
    "form": "place",
    "jp": "テニスコート内\n",
-   "en": ""
+   "en": "On the Tennis Court"
   },
   {
    "id": "0238.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず、お屋敷に来てみたけど\nテニスの道具はどうしようかな……",
-   "en": ""
+   "en": "I came back to the mansion for now, but\nwhat should I do about tennis gear...?"
   },
   {
    "id": "0238.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれはマリアさん\nそうだ、マリアさんに聞いてみよう。",
-   "en": ""
+   "en": "Ah, there's Maria-san.\nThat's it, I'll ask her."
   },
   {
    "id": "0238.002",
@@ -45,14 +45,14 @@
    "speaker": "Maria",
    "voice": 4338,
    "jp": "あら、ハヤテ君\nどうしました？",
-   "en": ""
+   "en": "Oh, Hayate-kun. What is it?"
   },
   {
    "id": "0238.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん\nお嬢様の様子はどうですか？",
-   "en": ""
+   "en": "Maria-san, how is Milady doing?"
   },
   {
    "id": "0238.004",
@@ -60,7 +60,7 @@
    "speaker": "Maria",
    "voice": 4339,
    "jp": "なんでも、ワタル君が\nビデオを取りに来るとかで……",
-   "en": ""
+   "en": "Apparently Wataru-kun is coming\nto pick up his videos, so..."
   },
   {
    "id": "0238.005",
@@ -68,14 +68,14 @@
    "speaker": "Maria",
    "voice": 4340,
    "jp": "帰るなり部屋にこもって\nビデオに見入ってますけど。",
-   "en": ""
+   "en": "She shut herself in her room the moment\nshe got home and is glued to them."
   },
   {
    "id": "0238.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様のやらなきゃいけないことって\nワタル君のビデオを見ることだったのか……）",
-   "en": ""
+   "en": "(So the thing Milady \"had to do\" was\nwatching Wataru-kun's videos...)"
   },
   {
    "id": "0238.007",
@@ -83,7 +83,7 @@
    "speaker": "Maria",
    "voice": 4341,
    "jp": "大会の事は\nナギがビデオを見終わったら\nもう一度、話してみます。",
-   "en": ""
+   "en": "As for the tournament, I'll talk\nto Nagi about it again once\nshe's done watching the videos."
   },
   {
    "id": "0238.008",
@@ -91,14 +91,14 @@
    "speaker": "Maria",
    "voice": 4342,
    "jp": "それはいいとして\nはい、ハヤテ君、これ",
-   "en": ""
+   "en": "That aside, here,\nHayate-kun. This is for you."
   },
   {
    "id": "0238.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　何ですか、これは？",
-   "en": ""
+   "en": "Huh? What's this?"
   },
   {
    "id": "0238.010",
@@ -106,21 +106,21 @@
    "speaker": "Maria",
    "voice": 4343,
    "jp": "ちなみに、テニスラケットは\n私からのプレゼントですよ。",
-   "en": ""
+   "en": "By the way, the tennis\nracket is a present from me."
   },
   {
    "id": "0238.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、ありがとうございます……",
-   "en": ""
+   "en": "Th-Thank you very much..."
   },
   {
    "id": "0238.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とりあえず、ラケットがあれば\n練習できるかな……）",
-   "en": ""
+   "en": "(Well, with a racket I\ncan at least practice...)"
   },
   {
    "id": "0238.013",
@@ -128,35 +128,35 @@
    "speaker": "Maria",
    "voice": 4343,
    "jp": "ちなみに、テニスラケットは\n私からのプレゼントですよ。",
-   "en": ""
+   "en": "By the way, the tennis\nracket is a present from me."
   },
   {
    "id": "0238.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、ありがとうございます……",
-   "en": ""
+   "en": "Th-Thank you very much..."
   },
   {
    "id": "0238.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とりあえず、ラケットがあれば\n練習できるかな……）",
-   "en": ""
+   "en": "(Well, with a racket I\ncan at least practice...)"
   },
   {
    "id": "0238.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お屋敷に戻ってきたけど……\nあ、ワタルくんがいますね。",
-   "en": ""
+   "en": "I'm back at the mansion...\nOh, Wataru-kun is here."
   },
   {
    "id": "0238.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ワタル君、いいところに……。",
-   "en": ""
+   "en": "Wataru-kun, perfect timing..."
   },
   {
    "id": "0238.018",
@@ -164,28 +164,28 @@
    "speaker": "Wataru?",
    "voice": 4356,
    "jp": "おう、借金執事じゃねーか\n何か用か？",
-   "en": ""
+   "en": "Oh, if it ain't the Debt\nButler. Whaddaya want?"
   },
   {
    "id": "0238.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "実は、お嬢様にテニス大会に\n出てもらいたくて……",
-   "en": ""
+   "en": "Actually, I want Milady to\nenter the tennis tournament..."
   },
   {
    "id": "0238.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さんに相談したら\nお嬢様が喜びそうなスポ根ものの\nアニメを見れば……",
-   "en": ""
+   "en": "I asked Sakuya-san for advice,\nand she said if Milady watched\na sports anime she'd enjoy..."
   },
   {
    "id": "0238.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大会に出る気に\nなるのではないかと……",
-   "en": ""
+   "en": "she might feel like\nentering the tournament..."
   },
   {
    "id": "0238.022",
@@ -193,14 +193,14 @@
    "speaker": "Wataru?",
    "voice": 4357,
    "jp": "ふーん、それで\nオレにナギがハマってしまうような\nスポ根アニメを用意しろってゆーのか？",
-   "en": ""
+   "en": "Huh. So you want me to dig up a\nsports anime Nagi'll get hooked on?"
   },
   {
    "id": "0238.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええ……うまくいけばお嬢様も\n皆さんと一緒に\n出場してくれるかもと……",
-   "en": ""
+   "en": "Yes... If it works, Milady might\nenter along with everyone else..."
   },
   {
    "id": "0238.024",
@@ -208,7 +208,7 @@
    "speaker": "Wataru?",
    "voice": 4358,
    "jp": "………皆さん？",
-   "en": ""
+   "en": "......Everyone else?"
   },
   {
    "id": "0238.025",
@@ -216,21 +216,21 @@
    "speaker": "Wataru?",
    "voice": 4359,
    "jp": "もしかして、伊澄も\n大会に出たりするのか？",
-   "en": ""
+   "en": "Wait, is Isumi entering\nthe tournament too?"
   },
   {
    "id": "0238.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええ、そういえば\nテニスに興味があると\n言っていましたね。",
-   "en": ""
+   "en": "Yes, now that you mention it, she\ndid say she was interested in tennis."
   },
   {
    "id": "0238.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、伊澄さんがペアを組むとすれば\nお嬢様か咲夜さんでしょうから\nお嬢様がでないとなると……",
-   "en": ""
+   "en": "But Isumi-san would probably pair\nup with Milady or Sakuya-san, so\nif Milady doesn't enter..."
   },
   {
    "id": "0238.028",
@@ -238,14 +238,14 @@
    "speaker": "Wataru?",
    "voice": 4360,
    "jp": "わ、わかった\n一肌脱ごうじゃねぇか！",
-   "en": ""
+   "en": "F-Fine, I'll do it! Leave it to me!"
   },
   {
    "id": "0238.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ！　本当ですか！？",
-   "en": ""
+   "en": "Whaaat! Really?!"
   },
   {
    "id": "0238.030",
@@ -253,7 +253,7 @@
    "speaker": "Wataru?",
    "voice": 4361,
    "jp": "ああ、伊澄のテニスウェア……\nい、いや、ナギのためだからな！\n待ってろよ！",
-   "en": ""
+   "en": "Yeah, Isumi in tennis wear... I-I\nmean, it's for Nagi's sake! Just wait!"
   },
   {
    "id": "0238.031",
@@ -261,7 +261,7 @@
    "speaker": "Wataru?",
    "voice": 4362,
    "jp": "あ、そうそう\nナギに貸しているビデオは……",
-   "en": ""
+   "en": "Oh, right. The videos I lent Nagi..."
   },
   {
    "id": "0238.032",
@@ -269,7 +269,7 @@
    "speaker": "Wataru?",
    "voice": 4363,
    "jp": "これから準備するビデオと\n一緒に返してくれればいいからさ。\nじゃあな。",
-   "en": ""
+   "en": "She can just return 'em along with the\nones I'm about to get ready. Later."
   },
   {
    "id": "0238.033",
@@ -277,19 +277,19 @@
    "speaker": "Maria",
    "voice": 4344,
    "jp": "あら、ハヤテ君？\nどうしたんですか？",
-   "en": ""
+   "en": "Oh, Hayate-kun? What's the matter?"
   },
   {
    "id": "0238.034",
    "form": "msg",
    "jp": "（見慣れた景色が見えます。）",
-   "en": ""
+   "en": "(A familiar view.)"
   },
   {
    "id": "0238.035",
    "form": "msg",
    "jp": "（普段、余り気にしませんでしたが\nそもそも、シャンデリア自体、\n高級品ですよね。）",
-   "en": ""
+   "en": "(I never really noticed it\nbefore, but a chandelier is a\nluxury item in itself, isn't it?)"
   }
  ]
 }

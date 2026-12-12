@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、起きて下さい",
-   "en": ""
+   "en": "Milady, please wake up."
   },
   {
    "id": "0173.001",
@@ -14,7 +14,7 @@
    "speaker": "Nagi",
    "voice": 3379,
    "jp": "……んっ……どうしたのだ？\nみんなで私の顔をのぞき込んで、\n何をしている？",
-   "en": ""
+   "en": "...Mm... What's going on? What are you\nall doing, peering down at my face?"
   },
   {
    "id": "0173.002",
@@ -22,7 +22,7 @@
    "speaker": "Maria",
    "voice": 3349,
    "jp": "ナギ……！",
-   "en": ""
+   "en": "Nagi...!"
   },
   {
    "id": "0173.003",
@@ -30,7 +30,7 @@
    "speaker": "Nagi",
    "voice": 3380,
    "jp": "ま、マリア！？\nだ、抱きつくな！\nく、苦しいっ！",
-   "en": ""
+   "en": "M-Maria?! D-Don't hug\nme! I-I can't breathe!"
   },
   {
    "id": "0173.004",
@@ -38,7 +38,7 @@
    "speaker": "Maria",
    "voice": 3370,
    "jp": "まったく！\n心配ばかりかけて……。",
-   "en": ""
+   "en": "Honestly! You do nothing\nbut make me worry..."
   },
   {
    "id": "0173.005",
@@ -46,7 +46,7 @@
    "speaker": "Nagi",
    "voice": 3381,
    "jp": "どど、どうして泣いているのだ！？",
-   "en": ""
+   "en": "Wh-Wh-Why are you crying?!"
   },
   {
    "id": "0173.006",
@@ -54,7 +54,7 @@
    "speaker": "Maria",
    "voice": 3371,
    "jp": "……もう二度と突然姿を\n消したりしないでくださいね。",
-   "en": ""
+   "en": "...Please don't ever suddenly\ndisappear like that again."
   },
   {
    "id": "0173.007",
@@ -62,7 +62,7 @@
    "speaker": "Nagi",
    "voice": 3382,
    "jp": "わ、わかった。\nわかったから、もう放せ。",
-   "en": ""
+   "en": "O-Okay. I get it, so let go already."
   },
   {
    "id": "0173.008",
@@ -70,7 +70,7 @@
    "speaker": "Maria",
    "voice": 3372,
    "jp": "もう少しこのままで……。",
-   "en": ""
+   "en": "Just a little longer like this..."
   },
   {
    "id": "0173.009",
@@ -78,14 +78,14 @@
    "speaker": "Nagi",
    "voice": 3383,
    "jp": "し、しょうがないな……。",
-   "en": ""
+   "en": "I-I suppose it can't be helped..."
   },
   {
    "id": "0173.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、どうして\nソファの後ろで寝ていたんですか？",
-   "en": ""
+   "en": "Milady, why were you\nsleeping behind the sofa?"
   },
   {
    "id": "0173.011",
@@ -93,7 +93,7 @@
    "speaker": "Nagi",
    "voice": 3350,
    "jp": "そ、それはだな……。",
-   "en": ""
+   "en": "W-Well, you see..."
   },
   {
    "id": "0173.012",
@@ -101,7 +101,7 @@
    "speaker": "(narrator/system)",
    "voice": 3360,
    "jp": "実は、大広間のソファの後ろに\n落ちたマリアへのプレゼントを\n取ろうとした時に……",
-   "en": ""
+   "en": "The truth is, when she tried to grab\nMaria's present, which had fallen\nbehind the sofa in the great hall..."
   },
   {
    "id": "0173.013",
@@ -109,7 +109,7 @@
    "speaker": "(narrator/system)",
    "voice": 3393,
    "jp": "勢いあまって壁に激突！\nハヤテ達に発見されるまで\n気を失っていたナギであった。",
-   "en": ""
+   "en": "...she overdid it and slammed into\nthe wall! Nagi was out cold until\nHayate and the others found her."
   },
   {
    "id": "0173.014",
@@ -117,7 +117,7 @@
    "speaker": "(narrator/system)",
    "voice": 3362,
    "jp": "ふぅ〜やれやれなヤツらだぜ〜。",
-   "en": ""
+   "en": "Phew~ What a bunch, I tell ya~"
   },
   {
    "id": "0173.015",
@@ -125,7 +125,7 @@
    "speaker": "Sakuya",
    "voice": 3421,
    "jp": "……ちゅうことで、\n前ふりはここまでや。さっさと\nサプライズパーティーしよか〜。",
-   "en": ""
+   "en": "...So anyway, that's enough warm-up.\nLet's hurry up and do the surprise party~"
   },
   {
    "id": "0173.016",
@@ -133,14 +133,14 @@
    "speaker": "Nagi",
    "voice": 3417,
    "jp": "さ、咲夜っ！",
-   "en": ""
+   "en": "S-Sakuya!"
   },
   {
    "id": "0173.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん、ぶっちゃけましたね……。",
-   "en": ""
+   "en": "Sakuya-san, you just blurted it out..."
   },
   {
    "id": "0173.018",
@@ -148,7 +148,7 @@
    "speaker": "Sakuya",
    "voice": 3422,
    "jp": "可哀想やけど、計画のネタばらしは\nもう済んどるんや、ナギ。",
-   "en": ""
+   "en": "Sorry to say it, but the plan's\nalready been spilled, Nagi."
   },
   {
    "id": "0173.019",
@@ -156,7 +156,7 @@
    "speaker": "Nagi",
    "voice": 3418,
    "jp": "咲夜ー！\n何ということをしてくれたのだっ！\nお前のせいで台無しではないかっ！",
-   "en": ""
+   "en": "Sakuyaaa! What have you done?!\nYou've ruined everything!"
   },
   {
    "id": "0173.020",
@@ -164,7 +164,7 @@
    "speaker": "Isumi",
    "voice": 3414,
    "jp": "計画のことを話したのは私です。\n咲夜は悪くありません。",
-   "en": ""
+   "en": "I am the one who told them about\nthe plan. It is not Sakuya's fault."
   },
   {
    "id": "0173.021",
@@ -172,7 +172,7 @@
    "speaker": "Nagi",
    "voice": 3419,
    "jp": "むむむ……！！",
-   "en": ""
+   "en": "Mmmgh...!!"
   },
   {
    "id": "0173.022",
@@ -180,7 +180,7 @@
    "speaker": "Sakuya",
    "voice": 3423,
    "jp": "せっかくのパーティーなんやし、\nカリカリするなや、ナギ。",
-   "en": ""
+   "en": "It's a party, so don't\nget all worked up, Nagi."
   },
   {
    "id": "0173.023",
@@ -188,7 +188,7 @@
    "speaker": "Sakuya",
    "voice": 3424,
    "jp": "サプライズにはならへん\nかったけど、マリアさんのために頑張った\nことに変わりはないやろ。",
-   "en": ""
+   "en": "It wasn't much of a surprise,\nbut ya still worked hard for\nMaria-san. That ain't changed."
   },
   {
    "id": "0173.024",
@@ -196,7 +196,7 @@
    "speaker": "Nagi",
    "voice": 3420,
    "jp": "……分かった。\n今夜の主役はマリアだ。\n文句は言わないでおこう。",
-   "en": ""
+   "en": "...Fine. Tonight's star is Maria.\nI'll keep my complaints to myself."
   },
   {
    "id": "0173.025",
@@ -204,7 +204,7 @@
    "speaker": "Sakuya",
    "voice": 3425,
    "jp": "えらいで、ナギ！\nマリアさんも、ええ主を持ったな！",
-   "en": ""
+   "en": "Good on ya, Nagi! Maria-san,\nya got yourself a fine master!"
   },
   {
    "id": "0173.026",
@@ -212,7 +212,7 @@
    "speaker": "Maria",
    "voice": 3416,
    "jp": "えぇ。ナギは世界一の\nご主人様です！",
-   "en": ""
+   "en": "Yes. Nagi is the best master in the world!"
   },
   {
    "id": "0173.027",
@@ -220,7 +220,7 @@
    "speaker": "Nagi",
    "voice": 3411,
    "jp": "気を取り直して……\nマリアに捧げる\nサプライズパーティーを開催する！",
-   "en": ""
+   "en": "Let's start over... I hereby open the\nsurprise party in Maria's honor!"
   },
   {
    "id": "0173.028",
@@ -228,7 +228,7 @@
    "speaker": "Nagi",
    "voice": 3355,
    "jp": "マリア、いつもありがとう。\nこれは私からの感謝の気持ちだ。\nありがたく受け取るがいい！",
-   "en": ""
+   "en": "Maria, thank you for everything. This\nis my gratitude. Accept it with thanks!"
   },
   {
    "id": "0173.029",
@@ -236,7 +236,7 @@
    "speaker": "Maria",
    "voice": 3348,
    "jp": "ナギ……嬉しい。\n本当にありがとう！",
-   "en": ""
+   "en": "Nagi... I'm so happy. Thank you so much!"
   },
   {
    "id": "0173.030",
@@ -244,21 +244,21 @@
    "speaker": "Isumi",
    "voice": 3415,
    "jp": "ふふっ。色々ありましたが、\nこれで一件落着ですね。",
-   "en": ""
+   "en": "Hehe. A lot happened, but\nnow the case is closed."
   },
   {
    "id": "0173.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね。\n伊澄さんの活躍も\n堪能できましたし……。",
-   "en": ""
+   "en": "Yes. And I got to enjoy seeing\nyou in action, Isumi-san..."
   },
   {
    "id": "0173.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわっ！　停電！？",
-   "en": ""
+   "en": "Whoa! A blackout?!"
   },
   {
    "id": "0173.033",
@@ -266,21 +266,21 @@
    "speaker": "Isumi",
    "voice": 3431,
    "jp": "きゃっ！　ハヤテさまっ！",
-   "en": ""
+   "en": "Kyaa! Hayate-sama!"
   },
   {
    "id": "0173.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫ですよ、伊澄さん！\n僕が手を握っていますから！",
-   "en": ""
+   "en": "It's all right, Isumi-san!\nI'm holding your hand!"
   },
   {
    "id": "0173.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "今、またあの白い影が……！",
-   "en": ""
+   "en": "Just now, that white shadow again...!"
   },
   {
    "id": "0173.036",
@@ -288,14 +288,14 @@
    "speaker": "Isumi",
    "voice": 3432,
    "jp": "……あの影はこのお城に\n棲みついた亡霊です。",
-   "en": ""
+   "en": "...That shadow is a ghost who\nhas made this castle its home."
   },
   {
    "id": "0173.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ほ、本当ですか！？",
-   "en": ""
+   "en": "R-Really?!"
   },
   {
    "id": "0173.038",
@@ -303,14 +303,14 @@
    "speaker": "Isumi",
    "voice": 3433,
    "jp": "どうやら、私とハヤテさま\nにしか見えないようですけれども。",
-   "en": ""
+   "en": "It seems only you and I\ncan see it, Hayate-sama."
   },
   {
    "id": "0173.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さんはともかく、\nどうして僕に見えるのでしょう？",
-   "en": ""
+   "en": "You I understand, Isumi-san,\nbut why can I see it?"
   },
   {
    "id": "0173.040",
@@ -318,14 +318,14 @@
    "speaker": "Isumi",
    "voice": 3434,
    "jp": "……あの亡霊は、\n私には除霊できません。",
-   "en": ""
+   "en": "...I cannot exorcise that ghost."
   },
   {
    "id": "0173.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうしてですか？",
-   "en": ""
+   "en": "Why not?"
   },
   {
    "id": "0173.042",
@@ -333,14 +333,14 @@
    "speaker": "Isumi",
    "voice": 3435,
    "jp": "少しハヤテさまに\n雰囲気が似てますから。\nひたむきさや健気さが……。",
-   "en": ""
+   "en": "Because it is a little like you, Hayate-sama.\nIts devotion, its earnestness..."
   },
   {
    "id": "0173.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "0173.044",
@@ -348,14 +348,14 @@
    "speaker": "Isumi",
    "voice": 3436,
    "jp": "あの霊はどうやら\n押し付けられた借金を返済するため\nこのお城の執事となったようです。",
-   "en": ""
+   "en": "It seems that spirit became\nthis castle's butler to repay a\ndebt that was forced upon him."
   },
   {
    "id": "0173.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ひ、他人事だとは思えませんね……。",
-   "en": ""
+   "en": "Th-That hits a little close to home..."
   },
   {
    "id": "0173.046",
@@ -363,14 +363,14 @@
    "speaker": "Isumi",
    "voice": 3437,
    "jp": "ですが、主人に恵まれ、\n楽しい人生を送ったようですね。",
-   "en": ""
+   "en": "But it seems he was blessed with a\ngood master and lived a happy life."
   },
   {
    "id": "0173.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "幸せな一生を送ったのなら、\n成仏しても良さそうですけど……。",
-   "en": ""
+   "en": "If he lived a happy life, you'd\nthink he could rest in peace..."
   },
   {
    "id": "0173.048",
@@ -378,14 +378,14 @@
    "speaker": "Isumi",
    "voice": 3438,
    "jp": "主人の魂がいつでも\n帰って来られるように、\nこのお城を守っているのです。",
-   "en": ""
+   "en": "He guards this castle so that his\nmaster's soul may return at any time."
   },
   {
    "id": "0173.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なるほど……。",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "0173.050",
@@ -393,14 +393,14 @@
    "speaker": "Isumi",
    "voice": 3439,
    "jp": "だから、このまま\nそっとしておいてあげたいのです。",
-   "en": ""
+   "en": "So I would like to leave\nhim in peace, just as he is."
   },
   {
    "id": "0173.051",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういうことでしたら、\n僕も大賛成です！",
-   "en": ""
+   "en": "If that's the case, I'm all for it!"
   },
   {
    "id": "0173.052",
@@ -408,14 +408,14 @@
    "speaker": "Nagi",
    "voice": 3412,
    "jp": "は、ハヤテ！\n何をしてるのだっ！",
-   "en": ""
+   "en": "H-Hayate! What are you doing?!"
   },
   {
    "id": "0173.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ？　えっと、それは……",
-   "en": ""
+   "en": "Huh? Um, well, that's..."
   },
   {
    "id": "0173.054",
@@ -423,14 +423,14 @@
    "speaker": "Isumi",
    "voice": 3440,
    "jp": "私が迷子にならないように\nですよね？　ハヤテさま。",
-   "en": ""
+   "en": "It is so that I do not get\nlost, is it not? Hayate-sama."
   },
   {
    "id": "0173.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ？　あっ……はい！",
-   "en": ""
+   "en": "Huh? Ah... Yes!"
   },
   {
    "id": "0173.056",
@@ -438,28 +438,28 @@
    "speaker": "Nagi",
    "voice": 3419,
    "jp": "むむむ〜！",
-   "en": ""
+   "en": "Mmmgh~!"
   },
   {
    "id": "0173.057",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ささ……、さぁさぁ、\n乾杯と参りましょう！\nみなさん、グラスをお持ち下さい。",
-   "en": ""
+   "en": "W-W-Well then, let's make a toast!\nEveryone, please raise your glasses."
   },
   {
    "id": "0173.058",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "事件の無事解決と、\n日頃からのマリアさんへの\n感謝の気持ち、そして……",
-   "en": ""
+   "en": "To the case being safely solved, to our\neveryday gratitude to Maria-san, and..."
   },
   {
    "id": "0173.059",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここにいるすべての\nみなさんの笑顔に……乾杯！",
-   "en": ""
+   "en": "...to the smiles of everyone here... Cheers!"
   },
   {
    "id": "0173.060",
@@ -467,7 +467,7 @@
    "speaker": "Nagi",
    "voice": 3391,
    "jp": "乾ぱーい！",
-   "en": ""
+   "en": "Cheeers!"
   }
  ]
 }

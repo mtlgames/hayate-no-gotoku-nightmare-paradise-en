@@ -5,32 +5,32 @@
    "id": "0180.n00",
    "form": "place",
    "jp": "北廊下\n",
-   "en": ""
+   "en": "North Corridor"
   },
   {
    "id": "0180.n01",
    "form": "place",
    "jp": "北棟・大部屋\n",
-   "en": ""
+   "en": "North Wing: Large Room"
   },
   {
    "id": "0180.n02",
    "form": "place",
    "jp": "北棟・小部屋\n",
-   "en": ""
+   "en": "North Wing: Small Room"
   },
   {
    "id": "0180.n03",
    "form": "place",
    "jp": "広間兼リビング\n",
-   "en": ""
+   "en": "Hall and Living Room"
   },
   {
    "id": "0180.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさんに続いて、\n咲夜さんまで……。",
-   "en": ""
+   "en": "First Hinagiku-san, and\nnow Sakuya-san too..."
   },
   {
    "id": "0180.001",
@@ -38,7 +38,7 @@
    "speaker": "Maria",
    "voice": 3542,
    "jp": "こうしていても、仕方がありません。\nハヤテ君、とりあえず手分けをして\n北棟を探しましょう。",
-   "en": ""
+   "en": "Standing around won't help.\nHayate-kun, for now let's split\nup and search the North Wing."
   },
   {
    "id": "0180.002",
@@ -53,7 +53,7 @@
    "speaker": "Maria",
    "voice": 3543,
    "jp": "と、その前にナギは\nリビングに戻っていてください。",
-   "en": ""
+   "en": "Oh, but before that, Nagi, please\ngo back to the living room."
   },
   {
    "id": "0180.004",
@@ -61,7 +61,7 @@
    "speaker": "Nagi",
    "voice": 3555,
    "jp": "なぜだ？",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "0180.005",
@@ -69,7 +69,7 @@
    "speaker": "Maria",
    "voice": 3544,
    "jp": "北棟に、危険人物が\n潜んでいる可能性もありますから。\nまず、私たちで調べます。",
-   "en": ""
+   "en": "Someone dangerous might be lurking in\nthe North Wing. We'll check it out first."
   },
   {
    "id": "0180.006",
@@ -77,7 +77,7 @@
    "speaker": "Maria",
    "voice": 3545,
    "jp": "安全が確認されたら、\n改めて呼びますわ。",
-   "en": ""
+   "en": "Once we're sure it's safe, I'll call you."
   },
   {
    "id": "0180.007",
@@ -85,7 +85,7 @@
    "speaker": "Nagi",
    "voice": 3556,
    "jp": "……し、仕方ないな……。",
-   "en": ""
+   "en": "...I-I suppose it can't be helped..."
   },
   {
    "id": "0180.008",
@@ -93,14 +93,14 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0180.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……マリアさん？\nどうしたんですか、こんなところで。\n何か見つかったんですか？",
-   "en": ""
+   "en": "...Maria-san? What are you doing\nhere? Did you find something?"
   },
   {
    "id": "0180.010",
@@ -108,14 +108,14 @@
    "speaker": "Maria",
    "voice": 3548,
    "jp": "あ、いえ。\nこの肖像画……。",
-   "en": ""
+   "en": "Oh, no. It's this portrait..."
   },
   {
    "id": "0180.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは……。\nそう言えば、あちこちに\n同じものが飾ってありましたね。",
-   "en": ""
+   "en": "This is... Come to think of it, the\nsame one is hung all over the place."
   },
   {
    "id": "0180.012",
@@ -123,14 +123,14 @@
    "speaker": "Maria",
    "voice": 3549,
    "jp": "えぇ。\nかつての持ち主一家の\n肖像画みたいですね。",
-   "en": ""
+   "en": "Yes. It seems to be a portrait of the\nfamily that once owned this place."
   },
   {
    "id": "0180.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "この絵がどうかしたんですか？",
-   "en": ""
+   "en": "Is something wrong with this painting?"
   },
   {
    "id": "0180.014",
@@ -138,21 +138,21 @@
    "speaker": "Maria",
    "voice": 3550,
    "jp": "……特に何かが\nあるわけではないんです。\nただ、楽しそうだなと思って……。",
-   "en": ""
+   "en": "...There's nothing in particular about\nit. I just thought they looked happy..."
   },
   {
    "id": "0180.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（もしかしてマリアさん、\n肖像画を見て落ちこんでる……？）",
-   "en": ""
+   "en": "(Could it be that Maria-san is feeling\ndown after seeing the portrait...?)"
   },
   {
    "id": "0180.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……だ、大丈夫ですよ！\n二人とも、すぐに見つかりますよ！",
-   "en": ""
+   "en": "...I-It'll be fine! We'll find\nthem both in no time!"
   },
   {
    "id": "0180.017",
@@ -160,14 +160,14 @@
    "speaker": "Maria",
    "voice": 3551,
    "jp": "……そうですね。",
-   "en": ""
+   "en": "...You're right."
   },
   {
    "id": "0180.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、頑張りましょう！",
-   "en": ""
+   "en": "Come on, let's do our best!"
   },
   {
    "id": "0180.019",
@@ -175,14 +175,14 @@
    "speaker": "Maria",
    "voice": 3552,
    "jp": "えぇ。",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "0180.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何か見つかりましたか？",
-   "en": ""
+   "en": "Did you find anything?"
   },
   {
    "id": "0180.021",
@@ -190,14 +190,14 @@
    "speaker": "Maria",
    "voice": 3553,
    "jp": "廊下には、これと言ったものは\nないようですわね。",
-   "en": ""
+   "en": "There doesn't seem to be anything\nworth mentioning in the corridor."
   },
   {
    "id": "0180.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですか……。",
-   "en": ""
+   "en": "I see..."
   }
  ]
 }

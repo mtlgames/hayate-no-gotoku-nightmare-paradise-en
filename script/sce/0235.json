@@ -5,25 +5,25 @@
    "id": "0235.n00",
    "form": "place",
    "jp": "選手控え室\n",
-   "en": ""
+   "en": "Players' Locker Room"
   },
   {
    "id": "0235.n01",
    "form": "place",
    "jp": "テニスコート脇\n",
-   "en": ""
+   "en": "Courtside"
   },
   {
    "id": "0235.n02",
    "form": "place",
    "jp": "テニスコート内\n",
-   "en": ""
+   "en": "On the Tennis Court"
   },
   {
    "id": "0235.n03",
    "form": "place",
    "jp": "三千院邸内\n",
-   "en": ""
+   "en": "Sanzenin Mansion"
   },
   {
    "id": "0235.000",
@@ -31,14 +31,14 @@
    "speaker": "Hinagiku",
    "voice": 4335,
    "jp": "それじゃ\n早速、練習しましょう。",
-   "en": ""
+   "en": "Okay then, let's start\npracticing right away."
   },
   {
    "id": "0235.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、今からですか？",
-   "en": ""
+   "en": "Huh, starting now?"
   },
   {
    "id": "0235.002",
@@ -46,21 +46,21 @@
    "speaker": "Hinagiku",
    "voice": 4336,
    "jp": "それくらいしなくちゃ\n優勝なんてできないわよ？",
-   "en": ""
+   "en": "You can't win a tournament without\nat least that much, you know?"
   },
   {
    "id": "0235.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（さすがヒナギクさん……。\nでも、準備もしてないし\nお嬢様も気がかりだし……）",
-   "en": ""
+   "en": "(That's Hinagiku-san for you...\nBut I'm not prepared, and I'm\nworried about Milady too...)"
   },
   {
    "id": "0235.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わ、わかりました\nでも、準備が必要なんで\n一度お屋敷に戻ってもいいですか？",
-   "en": ""
+   "en": "G-Got it. But I need to get ready, so\nmay I head back to the mansion first?"
   },
   {
    "id": "0235.005",
@@ -68,26 +68,26 @@
    "speaker": "Hinagiku",
    "voice": 4337,
    "jp": "じゃあ、\n私は先にコートで待っているから\n準備ができたらコートに来てね。",
-   "en": ""
+   "en": "Then I'll wait for you at the court.\nCome over once you're ready."
   },
   {
    "id": "0235.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（さて、準備してくるか……）",
-   "en": ""
+   "en": "(Well, time to go get ready...)"
   },
   {
    "id": "0235.007",
    "form": "msg",
    "jp": "試合前で道具が散乱している……。",
-   "en": ""
+   "en": "Gear is scattered everywhere\nbefore the matches..."
   },
   {
    "id": "0235.008",
    "form": "msg",
    "jp": "どのロッカーも使われている\nみたいで空いてないみたいだ……。",
-   "en": ""
+   "en": "Every locker seems to be in\nuse. None of them are free..."
   }
  ]
 }

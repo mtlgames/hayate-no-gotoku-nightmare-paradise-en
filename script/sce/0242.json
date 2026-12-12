@@ -5,32 +5,32 @@
    "id": "0242.n00",
    "form": "place",
    "jp": "テニスクラブ建物ロビー\n",
-   "en": ""
+   "en": "Tennis Club Lobby"
   },
   {
    "id": "0242.n01",
    "form": "place",
    "jp": "第１テニスコート\n",
-   "en": ""
+   "en": "Tennis Court 1"
   },
   {
    "id": "0242.n02",
    "form": "place",
    "jp": "第２テニスコート\n",
-   "en": ""
+   "en": "Tennis Court 2"
   },
   {
    "id": "0242.n03",
    "form": "place",
    "jp": "テニスコート脇\n",
-   "en": ""
+   "en": "Courtside"
   },
   {
    "id": "0242.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ、ヒナギクさん。\n救急箱を取り出して\nどうしたんですか？",
-   "en": ""
+   "en": "Ah, Hinagiku-san. What's\nwith the first-aid kit?"
   },
   {
    "id": "0242.001",
@@ -38,14 +38,14 @@
    "speaker": "Hinagiku",
    "voice": 4373,
    "jp": "ああ、これ？\nテーピングよ。",
-   "en": ""
+   "en": "Oh, this? It's tape."
   },
   {
    "id": "0242.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "テーピング？\nど、どこかケガでもしたんですか？",
-   "en": ""
+   "en": "Tape? D-Did you hurt yourself somewhere?"
   },
   {
    "id": "0242.003",
@@ -53,14 +53,14 @@
    "speaker": "Hinagiku",
    "voice": 4374,
    "jp": "ちがうわよ。\n手にマメができないように\nテーピングをしてるのよ。",
-   "en": ""
+   "en": "No, silly. I'm taping my\nhands so I don't get blisters."
   },
   {
    "id": "0242.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、そうなんですか……\nさすが、ヒナギクさんは\nマメなんですね。　ははは……。",
-   "en": ""
+   "en": "Oh, I see... You sure have it all\nwrapped up, Hinagiku-san. Hahaha..."
   },
   {
    "id": "0242.005",
@@ -68,14 +68,14 @@
    "speaker": "Hinagiku",
    "voice": 4375,
    "jp": "………あのー……",
-   "en": ""
+   "en": "......Um..."
   },
   {
    "id": "0242.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ははは……な、なんちゃって。",
-   "en": ""
+   "en": "Hahaha... J-Just kidding."
   },
   {
    "id": "0242.007",
@@ -83,14 +83,14 @@
    "speaker": "Hinagiku",
    "voice": 4376,
    "jp": "……まぁ\nやっぱり、スポーツでは\nケガが一番怖いじゃない？",
-   "en": ""
+   "en": "...Well, in sports, getting hurt\nis the scariest thing, isn't it?"
   },
   {
    "id": "0242.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね……ケガをしたら\nどんなに練習をしても\n無駄になってしまいますしね。",
-   "en": ""
+   "en": "That's true... If you get injured,\nall your practice goes to waste."
   },
   {
    "id": "0242.009",
@@ -98,7 +98,7 @@
    "speaker": "Hinagiku",
    "voice": 4377,
    "jp": "それもあるけど、ダブルスだと\nパートナーにも\n迷惑をかけてしまうでしょ？",
-   "en": ""
+   "en": "That too, but in doubles you'd cause\ntrouble for your partner too, right?"
   },
   {
    "id": "0242.010",
@@ -106,7 +106,7 @@
    "speaker": "Hinagiku",
    "voice": 4378,
    "jp": "だから、予防できるものは\n予防しとかないとね♪",
-   "en": ""
+   "en": "So whatever you can prevent,\nyou should prevent~"
   },
   {
    "id": "0242.011",
@@ -114,7 +114,7 @@
    "speaker": "Hinagiku",
    "voice": 4379,
    "jp": "だから、ハヤテ君も\n気をつけるのよ。\nはい、これ",
-   "en": ""
+   "en": "So you be careful too,\nHayate-kun. Here, take this."
   },
   {
    "id": "0242.012",
@@ -129,14 +129,14 @@
    "speaker": "Hinagiku",
    "voice": 4380,
    "jp": "テーピングできた？",
-   "en": ""
+   "en": "Did you get it taped?"
   },
   {
    "id": "0242.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、後でやってみます。",
-   "en": ""
+   "en": "Oh, I'll try it later."
   },
   {
    "id": "0242.015",
@@ -144,63 +144,63 @@
    "speaker": "Hinagiku",
    "voice": 4381,
    "jp": "くれぐれも、ケガには\n気をつけてね。",
-   "en": ""
+   "en": "Whatever you do, be\ncareful not to get hurt."
   },
   {
    "id": "0242.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "分かりました。",
-   "en": ""
+   "en": "Understood."
   },
   {
    "id": "0242.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あれ、ヒナギクさんがいない……。\nどこに行っちゃったんだろう……）",
-   "en": ""
+   "en": "(Huh, Hinagiku-san's\ngone... Where did she go...?)"
   },
   {
    "id": "0242.018",
    "form": "msg",
    "jp": "（ここからテニスコートが見えます。）",
-   "en": ""
+   "en": "(I can see the tennis courts from here.)"
   },
   {
    "id": "0242.019",
    "form": "msg",
    "jp": "（ここのコートの注意やテニスクラブの\n募集用紙が貼ってあるみたいだ。）",
-   "en": ""
+   "en": "(Looks like court rules and tennis\nclub sign-up sheets are posted here.)"
   },
   {
    "id": "0242.020",
    "form": "msg",
    "jp": "（ここはクラブハウスですから\n休憩もできるようになっていますね。）",
-   "en": ""
+   "en": "(This is the clubhouse, so it's\nset up for taking breaks too.)"
   },
   {
    "id": "0242.021",
    "form": "msg",
    "jp": "（お、今回の大会のポスターが貼ってある……\nどれどれ……）",
-   "en": ""
+   "en": "(Oh, there's a poster for the\ntournament... Let's see...)"
   },
   {
    "id": "0242.022",
    "form": "msg",
    "jp": "（ええっ、近づいただけで\n剥がれてしまった……）",
-   "en": ""
+   "en": "(Whoa, it came off just\nfrom me getting close...)"
   },
   {
    "id": "0242.023",
    "form": "msg",
    "jp": "（な、直さなくちゃ……\n壁にポスターを押さえつければ\n残っているテープでくっつくかな……）",
-   "en": ""
+   "en": "(I-I have to fix it... If I press\nthe poster to the wall, maybe\nthe leftover tape will hold it...)"
   },
   {
    "id": "0242.024",
    "form": "msg",
    "jp": "これでよし。",
-   "en": ""
+   "en": "There we go."
   },
   {
    "id": "0242.025",
@@ -212,25 +212,25 @@
    "id": "0242.026",
    "form": "msg",
    "jp": "（む、ムリみたいですね……）",
-   "en": ""
+   "en": "(L-Looks like that won't work...)"
   },
   {
    "id": "0242.027",
    "form": "msg",
    "jp": "（機会を見つけて、後で\nきちんと貼りなおしておこう。）",
-   "en": ""
+   "en": "(I'll find a chance later and\nput it back up properly.)"
   },
   {
    "id": "0242.028",
    "form": "msg",
    "jp": "（ポスターの剥がれた\n跡がある……）",
-   "en": ""
+   "en": "(There's a mark where\nthe poster came off...)"
   },
   {
    "id": "0242.029",
    "form": "msg",
    "jp": "（観葉植物の鉢がある……）",
-   "en": ""
+   "en": "(There's a potted plant...)"
   }
  ]
 }

@@ -5,25 +5,25 @@
    "id": "0343.n00",
    "form": "place",
    "jp": "万博会場広場\n",
-   "en": ""
+   "en": "Fairgrounds Plaza"
   },
   {
    "id": "0343.n01",
    "form": "place",
    "jp": "演芸パビリオン\n",
-   "en": ""
+   "en": "Entertainment Pavilion"
   },
   {
    "id": "0343.n02",
    "form": "place",
    "jp": "万博会場・ロボット前\n",
-   "en": ""
+   "en": "Fairgrounds: By the Robot"
   },
   {
    "id": "0343.n03",
    "form": "place",
    "jp": "教育パビリオン\n",
-   "en": ""
+   "en": "Education Pavilion"
   },
   {
    "id": "0343.000",
@@ -38,28 +38,28 @@
    "speaker": "Isumi",
    "voice": 5798,
    "jp": "なんだか、とても楽しそうですね……",
-   "en": ""
+   "en": "It looks like a great deal of fun..."
   },
   {
    "id": "0343.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、伊澄さん！？\n……行ってしまった。",
-   "en": ""
+   "en": "Ah, Isumi-san?! ...She's gone."
   },
   {
    "id": "0343.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "仕方がない、僕が調べてみるか……",
-   "en": ""
+   "en": "Oh well, I guess I'll investigate it myself..."
   },
   {
    "id": "0343.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん！",
-   "en": ""
+   "en": "Hinagiku-san!"
   },
   {
    "id": "0343.005",
@@ -233,7 +233,7 @@
    "speaker": "Hinagiku",
    "voice": 5399,
    "jp": "べ、別に何でもないわよ。\nそれより、歩、他の人に見つかる前に\n出て行ったほうがいいわよ？",
-   "en": ""
+   "en": "I-It's nothing. More importantly,\nAyumu, you'd better leave before\nanyone else finds you, okay?"
   },
   {
    "id": "0343.028",
@@ -241,7 +241,7 @@
    "speaker": "Ayumu",
    "voice": 5378,
    "jp": "えーっ、そんなぁ……",
-   "en": ""
+   "en": "Whaaat? Aw, come on..."
   },
   {
    "id": "0343.029",
@@ -249,7 +249,7 @@
    "speaker": "Ayumu",
    "voice": 5379,
    "jp": "せっかく、苦労して\n会場に潜り込んだのに……",
-   "en": ""
+   "en": "And after all the trouble I went\nto sneaking into the grounds..."
   },
   {
    "id": "0343.030",
@@ -264,7 +264,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ぼ、僕はただの探偵助手で……",
-   "en": ""
+   "en": "Huh? W-Well, I'm just a\ndetective's assistant..."
   },
   {
    "id": "0343.032",
@@ -272,14 +272,14 @@
    "speaker": "Ayumu",
    "voice": 5381,
    "jp": "……だめ？",
-   "en": ""
+   "en": "...No good?"
   },
   {
    "id": "0343.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えーっと……。\nそんなに見つめられても……",
-   "en": ""
+   "en": "Um... Even if you stare at me like that..."
   },
   {
    "id": "0343.034",
@@ -287,7 +287,7 @@
    "speaker": "Hinagiku",
    "voice": 5400,
    "jp": "だ、だめよ、いくら歩でも\n規則は規則なんだから……。\nもしも、他の人に見つかったら……",
-   "en": ""
+   "en": "N-No, Ayumu, not even for you. Rules are\nrules... If anyone else were to find you..."
   },
   {
    "id": "0343.035",

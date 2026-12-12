@@ -5,19 +5,19 @@
    "id": "0282.n00",
    "form": "place",
    "jp": "テニスコート\n",
-   "en": ""
+   "en": "Tennis Court"
   },
   {
    "id": "0282.n01",
    "form": "place",
    "jp": "校門前\n",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "0282.n02",
    "form": "place",
    "jp": "部室\n",
-   "en": ""
+   "en": "Club Room"
   },
   {
    "id": "0282.000",
@@ -39,7 +39,7 @@
    "speaker": "Izumi?",
    "voice": 4932,
    "jp": "うーん、私はみてないけど\n誰かみてるかな？",
-   "en": ""
+   "en": "Hmm, I didn't see them,\nbut did anybody else?"
   },
   {
    "id": "0282.003",
@@ -54,7 +54,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "本当ですか！\nありがとうございます！",
-   "en": ""
+   "en": "Really?! Thank you very much!"
   },
   {
    "id": "0282.005",
@@ -62,7 +62,7 @@
    "speaker": "Risa or Miki?",
    "voice": 4937,
    "jp": "それに、こんな物も\n落としていったぞ。",
-   "en": ""
+   "en": "And she dropped this, too."
   },
   {
    "id": "0282.006",
@@ -84,7 +84,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "多分、そうですね……",
-   "en": ""
+   "en": "Probably, yes..."
   },
   {
    "id": "0282.009",
@@ -99,14 +99,14 @@
    "speaker": "Izumi?",
    "voice": 4933,
    "jp": "おっ、ハヤ太くん！\nやっぱり一緒に練習したいのかな？",
-   "en": ""
+   "en": "Oh, Hayata-kun! So you DO want\nto practice with us after all?"
   },
   {
    "id": "0282.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ……\nそういうわけでは……",
-   "en": ""
+   "en": "N-No... That's not it..."
   },
   {
    "id": "0282.012",
@@ -121,7 +121,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ、本当ですか？",
-   "en": ""
+   "en": "Huh? Really?"
   },
   {
    "id": "0282.014",
@@ -129,7 +129,7 @@
    "speaker": "Miki or Risa?",
    "voice": 4942,
    "jp": "ああ、部室の方に\n逃げるように走っていったぞ。",
-   "en": ""
+   "en": "Yeah, toward the club room, like she\nwas running away from something."
   },
   {
    "id": "0282.015",
@@ -137,14 +137,14 @@
    "speaker": "Risa or Miki?",
    "voice": 4939,
    "jp": "それに、デジャヴのようだけど\nこんな物を落としていったのだ……",
-   "en": ""
+   "en": "And, though it feels like\ndeja vu, she dropped this..."
   },
   {
    "id": "0282.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、これは一体なんでしょう……",
-   "en": ""
+   "en": "Wh-What on earth is this..."
   },
   {
    "id": "0282.017",
@@ -248,19 +248,19 @@
    "id": "0282.030",
    "form": "msg",
    "jp": "ハードコートって\n転ぶと痛いんですよね",
-   "en": ""
+   "en": "Hard courts really hurt\nwhen you fall on them."
   },
   {
    "id": "0282.031",
    "form": "msg",
    "jp": "少し、ネットの張りが弱いかも\nしれないな……",
-   "en": ""
+   "en": "The net might be a little slack..."
   },
   {
    "id": "0282.032",
    "form": "msg",
    "jp": "緑に囲まれたテニスコートって\nなんだか素敵ですね。",
-   "en": ""
+   "en": "A tennis court surrounded\nby greenery is kind of lovely."
   }
  ]
 }

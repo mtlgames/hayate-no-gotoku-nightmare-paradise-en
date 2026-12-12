@@ -208,7 +208,7 @@
    "speaker": "Maria",
    "voice": 5043,
    "jp": "急ぎましょう！",
-   "en": ""
+   "en": "Let's hurry!"
   },
   {
    "id": "0300.027",
@@ -216,7 +216,7 @@
    "speaker": "Ayumu",
    "voice": 5028,
    "jp": "うんっ！",
-   "en": ""
+   "en": "Yeah!"
   },
   {
    "id": "0300.028",
@@ -525,7 +525,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わ、わかりました……",
-   "en": ""
+   "en": "U-Understood..."
   },
   {
    "id": "0300.069",

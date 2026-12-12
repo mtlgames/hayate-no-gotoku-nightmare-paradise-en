@@ -5,46 +5,46 @@
    "id": "0181.n00",
    "form": "place",
    "jp": "北棟・大部屋\n",
-   "en": ""
+   "en": "North Wing: Large Room"
   },
   {
    "id": "0181.n01",
    "form": "place",
    "jp": "北廊下\n",
-   "en": ""
+   "en": "North Corridor"
   },
   {
    "id": "0181.n02",
    "form": "place",
    "jp": "北棟・小部屋\n",
-   "en": ""
+   "en": "North Wing: Small Room"
   },
   {
    "id": "0181.n03",
    "form": "place",
    "jp": "広間兼リビング\n",
-   "en": ""
+   "en": "Hall and Living Room"
   },
   {
    "id": "0181.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……誰か居る……。\nって、あれはクラウスさん！？",
-   "en": ""
+   "en": "...Someone's here... Wait,\nisn't that Klaus-san?!"
   },
   {
    "id": "0181.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（居たんだ……クラウスさん。）",
-   "en": ""
+   "en": "(So he was here... Klaus-san.)"
   },
   {
    "id": "0181.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "クラウスさん……一体いつから\nここに居たんですか？",
-   "en": ""
+   "en": "Klaus-san... Since when have you been here?"
   },
   {
    "id": "0181.003",
@@ -52,7 +52,7 @@
    "speaker": "Klaus?",
    "voice": 3524,
    "jp": "フフフ。\nいつからも何も、この城で\n使用人として働くことウン十年。",
-   "en": ""
+   "en": "Hmhmhm. \"Since when,\" you ask?\nI have worked as a servant in\nthis castle for umpteen decades."
   },
   {
    "id": "0181.004",
@@ -60,7 +60,7 @@
    "speaker": "Klaus?",
    "voice": 3525,
    "jp": "もはやこの城の一部と言っても、\n過言ではない！",
-   "en": ""
+   "en": "It would be no exaggeration to\nsay I am now a part of this castle!"
   },
   {
    "id": "0181.005",
@@ -74,7 +74,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、こんな大騒ぎになっているのに、\n今までどこに居たんですか？",
-   "en": ""
+   "en": "But with all this commotion going\non, where have you been until now?"
   },
   {
    "id": "0181.007",
@@ -82,14 +82,14 @@
    "speaker": "Klaus?",
    "voice": 3526,
    "jp": "大騒ぎだと……？\n……まさかとは思うが、人が忽然と\n姿を消した……とか言うまいな？",
-   "en": ""
+   "en": "Commotion...? ...Surely you don't mean to\ntell me someone has vanished into thin air?"
   },
   {
    "id": "0181.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……！？\nそのとおりですが……。\n何かご存じなんですか！？",
-   "en": ""
+   "en": "Huh...?! That's exactly it...\nDo you know something?!"
   },
   {
    "id": "0181.009",
@@ -97,7 +97,7 @@
    "speaker": "Klaus?",
    "voice": 3527,
    "jp": "やはりか……。",
-   "en": ""
+   "en": "I thought as much..."
   },
   {
    "id": "0181.010",
@@ -105,14 +105,14 @@
    "speaker": "Klaus?",
    "voice": 3528,
    "jp": "この城では、よくあることなのだ。\n……怪物狩人で冷却飲物を\n忘れることくらい……。",
-   "en": ""
+   "en": "It happens all the time in this castle.\n...About as often as forgetting your\nCool Drinks on a monster hunt..."
   },
   {
    "id": "0181.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そんなに……。",
-   "en": ""
+   "en": "Th-That often..."
   },
   {
    "id": "0181.012",
@@ -120,7 +120,7 @@
    "speaker": "Klaus?",
    "voice": 3529,
    "jp": "古い言い伝えによると、この城に\n秘められた謎を解こうとした者は、\n皆、亡霊に消されてしまったという。",
-   "en": ""
+   "en": "According to an old legend, all who tried\nto unravel the secret hidden in this\ncastle were made to vanish by a ghost."
   },
   {
    "id": "0181.013",
@@ -128,14 +128,14 @@
    "speaker": "Klaus?",
    "voice": 3530,
    "jp": "この城は、呪われているのだ。\n某大作ＲＰＧ８の姫君ばりに……。",
-   "en": ""
+   "en": "This castle is cursed. Rather like the\nprincess of a certain epic RPG VIII..."
   },
   {
    "id": "0181.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "国王もセットで呪われてましたね。\n……じゃなくて、本当ですか！\nクラウスさん！",
-   "en": ""
+   "en": "The king got cursed right along\nwith her, didn't he. ...I mean, is\nthat true, Klaus-san?!"
   },
   {
    "id": "0181.015",
@@ -143,14 +143,14 @@
    "speaker": "Klaus?",
    "voice": 3531,
    "jp": "一応、忠告しておくぞ。\n一刻も早く、この城から離れるのだ。",
-   "en": ""
+   "en": "Consider yourself warned. Leave\nthis castle as soon as possible."
   },
   {
    "id": "0181.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……そんな……。",
-   "en": ""
+   "en": "...No way..."
   },
   {
    "id": "0181.017",
@@ -158,7 +158,7 @@
    "speaker": "Klaus?",
    "voice": 3532,
    "jp": "まだ何か聞きたいのか？",
-   "en": ""
+   "en": "Is there something else you wish to ask?"
   },
   {
    "id": "0181.018",
@@ -173,7 +173,7 @@
    "speaker": "Klaus?",
    "voice": 3533,
    "jp": "いいか、忠告したぞ。\n早く離れるのだ。",
-   "en": ""
+   "en": "Mark my words, you have\nbeen warned. Leave quickly."
   },
   {
    "id": "0181.020",
@@ -181,14 +181,14 @@
    "speaker": "Klaus?",
    "voice": 3534,
    "jp": "……ふむ。\nこれはつまり……。",
-   "en": ""
+   "en": "...Hmm. So this means..."
   },
   {
    "id": "0181.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー……クラウスさん？",
-   "en": ""
+   "en": "Um... Klaus-san?"
   },
   {
    "id": "0181.022",
@@ -196,14 +196,14 @@
    "speaker": "Klaus?",
    "voice": 3535,
    "jp": "のわッ！",
-   "en": ""
+   "en": "Gwah!"
   },
   {
    "id": "0181.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だ、大丈夫ですか？",
-   "en": ""
+   "en": "A-Are you all right?"
   },
   {
    "id": "0181.024",
@@ -211,14 +211,14 @@
    "speaker": "Klaus?",
    "voice": 3536,
    "jp": "……何だ綾崎ハヤテか。\n驚いて、本を落としてしまった\nではないか。",
-   "en": ""
+   "en": "...Oh, it is only Hayate Ayasaki. You\nstartled me into dropping my book."
   },
   {
    "id": "0181.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "す、すみません、ノックした\nつもりだったんですが……。\n……ところで、その本は何ですか？",
-   "en": ""
+   "en": "S-Sorry, I thought I'd knocked...\nBy the way, what's that book?"
   },
   {
    "id": "0181.026",
@@ -226,14 +226,14 @@
    "speaker": "Klaus?",
    "voice": 3537,
    "jp": "ん？　これは……大昔の伝奇だ。",
-   "en": ""
+   "en": "Hm? This is... an ancient tale of\nthe strange and supernatural."
   },
   {
    "id": "0181.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なるほど。\n確かにかなり年季が入ってますね！",
-   "en": ""
+   "en": "I see. It certainly looks very old!"
   },
   {
    "id": "0181.028",
@@ -241,14 +241,14 @@
    "speaker": "Klaus?",
    "voice": 3538,
    "jp": "そんなことより、\nさっきの忠告を忘れずに、\n早く、立ち去ったほうがいい。",
-   "en": ""
+   "en": "More importantly, do not forget my\nwarning. You had best leave quickly."
   },
   {
    "id": "0181.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そう言われても、\nヒナギクさんたちを\n見つけないことには……。",
-   "en": ""
+   "en": "Even if you say that, until we find\nHinagiku-san and the others..."
   },
   {
    "id": "0181.030",
@@ -256,14 +256,14 @@
    "speaker": "Klaus?",
    "voice": 3539,
    "jp": "……仕方あるまい。\n私もこの城の使用人でもあるし、\n手伝うとしよう。",
-   "en": ""
+   "en": "...Very well. I am a servant of this\ncastle too, after all. I shall lend a hand."
   },
   {
    "id": "0181.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、本当ですか？",
-   "en": ""
+   "en": "Huh, really?"
   },
   {
    "id": "0181.032",
@@ -271,21 +271,21 @@
    "speaker": "Klaus?",
    "voice": 3540,
    "jp": "うむ。しかし、皆で\n固まって調べても効率が悪い。\n私は別行動を取らせていただく。",
-   "en": ""
+   "en": "Indeed. However, searching all\nbunched together is inefficient.\nI shall act separately."
   },
   {
    "id": "0181.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　でも一人では……。",
-   "en": ""
+   "en": "Huh? But on your own..."
   },
   {
    "id": "0181.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（って、クラウスさんなら\n大丈夫か……。）",
-   "en": ""
+   "en": "(Then again, Klaus-san\nwill probably be fine...)"
   },
   {
    "id": "0181.035",
@@ -293,35 +293,35 @@
    "speaker": "Klaus?",
    "voice": 3541,
    "jp": "では、\nさっそくかかるとしましょう。",
-   "en": ""
+   "en": "Well then, let us get to work at once."
   },
   {
    "id": "0181.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……さてと、\nじゃあ僕も……。",
-   "en": ""
+   "en": "...Okay, then I'd better..."
   },
   {
    "id": "0181.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん？　何か踏んじゃった。\n……鍵？",
-   "en": ""
+   "en": "Hm? I stepped on something. ...A key?"
   },
   {
    "id": "0181.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何だろう、この鍵？\n伊澄さんか西沢さんなら、\nもしかして知ってるかな……？",
-   "en": ""
+   "en": "What is this key? Maybe Isumi-san\nor Nishizawa-san would know...?"
   },
   {
    "id": "0181.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……というわけで、\nこの鍵なんですが……。",
-   "en": ""
+   "en": "...So, about this key..."
   },
   {
    "id": "0181.040",
@@ -329,7 +329,7 @@
    "speaker": "Ayumu",
    "voice": 3522,
    "jp": "えっと……西塔の鍵だね！\nやったね、ハヤテ君！\n一歩前進じゃないかなっ！",
-   "en": ""
+   "en": "Um... It's the West Tower Key!\nNice going, Hayate-kun! That's\na step forward, isn't it?"
   },
   {
    "id": "0181.041",
@@ -337,56 +337,56 @@
    "speaker": "Maria",
    "voice": 3554,
    "jp": "ハヤテ君、お手柄ですわね。",
-   "en": ""
+   "en": "Well done, Hayate-kun."
   },
   {
    "id": "0181.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……これで、西塔に入れるな。）",
-   "en": ""
+   "en": "(...Now we can get into the West Tower.)"
   },
   {
    "id": "0181.043",
    "form": "msg",
    "jp": "（いわゆる、カウチソファですね。）",
-   "en": ""
+   "en": "(It's what you'd call a couch sofa.)"
   },
   {
    "id": "0181.044",
    "form": "msg",
    "jp": "（お嬢様なら横になって\nゲームでもやりそうですね。）",
-   "en": ""
+   "en": "(Milady would probably\nlie on it and play games.)"
   },
   {
    "id": "0181.045",
    "form": "msg",
    "jp": "（とくに汚れてはいないですね……。）",
-   "en": ""
+   "en": "(It's not particularly dirty...)"
   },
   {
    "id": "0181.046",
    "form": "msg",
    "jp": "（この絵は……。）",
-   "en": ""
+   "en": "(This painting is...)"
   },
   {
    "id": "0181.047",
    "form": "msg",
    "jp": "（この屋敷の主人の\nご先祖様の絵でしょうか？）",
-   "en": ""
+   "en": "(Is this a painting of the master\nof this house's ancestor?)"
   },
   {
    "id": "0181.048",
    "form": "msg",
    "jp": "（それにしても、綺麗に掃除されていますね……。）",
-   "en": ""
+   "en": "(Even so, it's been cleaned beautifully...)"
   },
   {
    "id": "0181.049",
    "form": "msg",
    "jp": "（三千院家の執事として\n見習わなければいけませんね！）",
-   "en": ""
+   "en": "(As a butler of the Sanzenin\nfamily, I need to learn from this!)"
   }
  ]
 }

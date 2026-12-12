@@ -5,60 +5,60 @@
    "id": "0336.n00",
    "form": "place",
    "jp": "鷲ノ宮探偵事務所\n",
-   "en": ""
+   "en": "Saginomiya Detectives"
   },
   {
    "id": "0336.n01",
    "form": "place",
    "jp": "万博会場・エントランス\n",
-   "en": ""
+   "en": "Fairgrounds: Entrance"
   },
   {
    "id": "0336.n02",
    "form": "place",
    "jp": "万博会場・ロボット前\n",
-   "en": ""
+   "en": "Fairgrounds: By the Robot"
   },
   {
    "id": "0336.n03",
    "form": "place",
    "jp": "歴史パビリオン\n",
-   "en": ""
+   "en": "History Pavilion"
   },
   {
    "id": "0336.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわぁ、ここがパビリオンかぁ……",
-   "en": ""
+   "en": "Wow, so this is the pavilion..."
   },
   {
    "id": "0336.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "恐竜から、産業革命まで\n歴史についての展示みたいだな。",
-   "en": ""
+   "en": "Looks like exhibits on history, from\ndinosaurs to the Industrial Revolution."
   },
   {
    "id": "0336.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、伊澄さんはいないみたいだ……\n他をあたってみるか……",
-   "en": ""
+   "en": "But Isumi-san doesn't seem to be\nhere... I'll try somewhere else..."
   },
   {
    "id": "0336.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ、あれは伊澄さん……",
-   "en": ""
+   "en": "Ah, that's Isumi-san..."
   },
   {
    "id": "0336.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん！\nここにいたんですね！？",
-   "en": ""
+   "en": "Isumi-san! So this is where you were?!"
   },
   {
    "id": "0336.005",
@@ -66,14 +66,14 @@
    "speaker": "Isumi",
    "voice": 5686,
    "jp": "あら、ハヤテさま……",
-   "en": ""
+   "en": "Oh my, Hayate-sama..."
   },
   {
    "id": "0336.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "入り口で、お嬢様やマリアさんが\nお待ちですよ？",
-   "en": ""
+   "en": "Milady and Maria-san are waiting\nfor you at the entrance, you know?"
   },
   {
    "id": "0336.007",
@@ -81,21 +81,21 @@
    "speaker": "Isumi",
    "voice": 5687,
    "jp": "そうでした、私としたことが\nついつい惹かれてしまって……",
-   "en": ""
+   "en": "That is right. How careless of\nme. I was simply drawn in..."
   },
   {
    "id": "0336.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ここは、歴史パビリオン……\n伊澄さんは、歴史に興味があるのか……）",
-   "en": ""
+   "en": "(This is the History Pavilion... So\nIsumi-san is interested in history...)"
   },
   {
    "id": "0336.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、よく見ると、人類の未来の\n展示が魔法少女やスーパーヒーローの\n展示になってますけど！？",
-   "en": ""
+   "en": "Wait, looking closely, the \"Future\nof Humanity\" exhibit is all\nmagical girls and superheroes?!"
   },
   {
    "id": "0336.010",
@@ -103,7 +103,7 @@
    "speaker": "(narrator/system)",
    "voice": 5773,
    "jp": "確かに、いわゆる一つの進化の形だな。",
-   "en": ""
+   "en": "Well, it IS one form of\nevolution, so to speak."
   },
   {
    "id": "0336.011",
@@ -111,28 +111,28 @@
    "speaker": "Isumi",
    "voice": 5688,
    "jp": "これが、進化なのですね……。",
-   "en": ""
+   "en": "So this is evolution..."
   },
   {
    "id": "0336.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……絶対違いますから！",
-   "en": ""
+   "en": "...It absolutely is not!"
   },
   {
    "id": "0336.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あれ？　ところどころ\n展示物が無くなってますね。",
-   "en": ""
+   "en": "...Huh? Some of the exhibits\nare missing here and there."
   },
   {
    "id": "0336.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "魔法少女の変身アイテムとか、\nスーパーヒーローの武器とか……。\nいわゆる、メカに関するものですね……。",
-   "en": ""
+   "en": "Magical girls' transformation\nitems, superheroes' weapons...\nAll mechanical things, basically..."
   },
   {
    "id": "0336.015",
@@ -140,14 +140,14 @@
    "speaker": "Isumi",
    "voice": 5689,
    "jp": "ハヤテさま\n私ではありませんよ……。",
-   "en": ""
+   "en": "Hayate-sama, it was not me..."
   },
   {
    "id": "0336.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "分かってます。　伊澄さんは\nそんなことはしませんから。",
-   "en": ""
+   "en": "I know. You'd never do\nsomething like that, Isumi-san."
   },
   {
    "id": "0336.017",
@@ -155,14 +155,14 @@
    "speaker": "Isumi",
    "voice": 5690,
    "jp": "でも、やっぱりこれって、\n盗まれたって事なんでしょうか……",
-   "en": ""
+   "en": "But this does mean they\nwere stolen, does it not..."
   },
   {
    "id": "0336.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね……\nでも、メカの展示物を盗んで\nどうするんでしょう……？",
-   "en": ""
+   "en": "Yes... But what would anyone do\nwith stolen mechanical exhibits...?"
   },
   {
    "id": "0336.019",
@@ -170,26 +170,26 @@
    "speaker": "Isumi",
    "voice": 5691,
    "jp": "さぁ、私にもわかりません……",
-   "en": ""
+   "en": "Hmm, I do not know either..."
   },
   {
    "id": "0336.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですか……。とりあえず\nお嬢様たちと合流しましょう！",
-   "en": ""
+   "en": "I see... Anyway, let's go meet\nup with Milady and the others!"
   },
   {
    "id": "0336.021",
    "form": "msg",
    "jp": "（いろいろと、展示物に関する説明が\n書かれているみたいですね）",
-   "en": ""
+   "en": "(Looks like there are all kinds of\nexplanations of the exhibits written here.)"
   },
   {
    "id": "0336.022",
    "form": "msg",
    "jp": "（『展示物にはさわらないでください』\n……どうやら注意書きみたいですね。）",
-   "en": ""
+   "en": "(\"Please do not touch the exhibits\"...\nLooks like a warning sign.)"
   }
  ]
 }

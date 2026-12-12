@@ -106,9 +106,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - glossary.md (rulings, voice table, names), docs/synopsis.md (17 chapters, `chapters` covers every entry),
     translator/reviewer/story briefs filled, docs/style-reference.md from the pilot; D8 Milady, D9 Mikage/Sakuya voice.
   - b001-b002: prologue 0089 pilot (controller), merged, checked in game (work/qa/pilot/sheet_2.png).
-  - b003-b009: wave 0 (tab/*, eboot, sfo) with one translator agent.
-  - Then: merge, NEW TERMs into glossary, `batches.py terms`, split dialogue in story order, translator agents
-    (3-5 batches each, ~4 at a time), per-batch review via review_agent.py (claude), fixes, story pass per chapter.
+  - b003-b009: wave 0 (tab/*, eboot, sfo), merged (voice lists "<Name> Line N", "Dream Book: <Name>", "<Name>'s
+    Tale", bars Pick/OK/Back/Play/Stop); item names in glossary; fit.py note tags fixed (`wordwrap:`), BAR_SLACK 12.
+  - b010-b077: all dialogue, split in story order (hub 0087-0088 b010-b011, Nagi b011-b021, Maria b021-b033,
+    Hinagiku b033-b039, Sakuya b039-b047, Isumi b047-b056, Ayumu b056-b068, finale b069-b077).
+    Translator agents: b010-015, b022-027, b034-039, b040-043, b048-052 started; then b016-021, b028-033, b044-047,
+    b053-056, b057-062, b063-068, b069-073, b074-077.
+  - Per-batch review: `tools/review.py NAME bNNN..` (pairs + review_agent.py claude) -> work/review/NAME.md; fixes via
+    `batches.py fix`, Minors to docs/polish.md; then story pass per chapter (qa_gate.py).
 - **Next (phase 6):**
   - Button bars: the build must pad each English label to its JP label width (VWF moves labels off their icons):
     implement in phase 7 insertion (fit.bar_labels gives the slots); `opt_value` budgets differ per row (45 px is the

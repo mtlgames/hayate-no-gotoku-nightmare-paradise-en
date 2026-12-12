@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そういえば、ヒナギクさん\n最近世間を騒がしている\n怪盗ってご存知ですか？",
-   "en": ""
+   "en": "S-Say, Hinagiku-san, have you\nheard of the phantom thief who's\nbeen causing such a stir lately?"
   },
   {
    "id": "0263.001",
@@ -14,14 +14,14 @@
    "speaker": "Hinagiku",
    "voice": 4743,
    "jp": "知ってるけど\nそれがどうかしたの？",
-   "en": ""
+   "en": "I have, but what about it?"
   },
   {
    "id": "0263.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "昨日、ニュースで見たんですけど\n実はメンバーは女性らしいんですよ。",
-   "en": ""
+   "en": "I saw it on the news\nyesterday, and apparently the\nmembers are actually women."
   },
   {
    "id": "0263.003",
@@ -29,14 +29,14 @@
    "speaker": "Hinagiku",
    "voice": 4744,
    "jp": "へぇ……そうなんだ",
-   "en": ""
+   "en": "Huh... Is that so."
   },
   {
    "id": "0263.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "驚かないんですね……",
-   "en": ""
+   "en": "You're not surprised..."
   },
   {
    "id": "0263.005",
@@ -44,14 +44,14 @@
    "speaker": "Hinagiku",
    "voice": 4745,
    "jp": "え、そんなに驚くことかしら？\nよほど興味が無い限りは\n気にしないんじゃない？",
-   "en": ""
+   "en": "Huh? Is it that surprising?\nUnless you're really interested,\nyou wouldn't care, would you?"
   },
   {
    "id": "0263.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それもそうですね……\nあはは……",
-   "en": ""
+   "en": "Th-That's true, I suppose... Ahaha..."
   },
   {
    "id": "0263.007",
@@ -59,28 +59,28 @@
    "speaker": "Hinagiku",
    "voice": 4746,
    "jp": "それとも、何？　ハヤテ君は\nその泥棒の女の子たちに\n興味があるのかしら？",
-   "en": ""
+   "en": "Or what? Are you interested in\nthose thieving girls, Hayate-kun?"
   },
   {
    "id": "0263.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いやだなぁ\n興味なんてないですよ……\nははは……",
-   "en": ""
+   "en": "O-Oh, come on, I'm not\ninterested at all... Hahaha..."
   },
   {
    "id": "0263.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いつの間にか\n僕が聞かれる立場になってる……\nん、女の子たちって……）",
-   "en": ""
+   "en": "(Somehow I'm the one being\nquestioned now... Hm? Girls...?)"
   },
   {
    "id": "0263.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん、\n今、女の子たちって\n言いましたよね？",
-   "en": ""
+   "en": "Hinagiku-san, you just\nsaid \"girls,\" didn't you?"
   },
   {
    "id": "0263.011",
@@ -88,14 +88,14 @@
    "speaker": "Hinagiku",
    "voice": 4747,
    "jp": "言ったけど\nそれがどうかしたの？",
-   "en": ""
+   "en": "I did, but what about it?"
   },
   {
    "id": "0263.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕は、『女性』としか\n言っていないのに\n何で『女の子たち』なんですか？",
-   "en": ""
+   "en": "I only said \"women,\" so why \"girls\"?"
   },
   {
    "id": "0263.013",
@@ -103,21 +103,21 @@
    "speaker": "Hinagiku",
    "voice": 4748,
    "jp": "ど、どうしたの？　ハヤテ君？\nほ、ほら、最近騒がれている怪盗って\n怪盗義賊団のことでしょ？",
-   "en": ""
+   "en": "Wh-What's wrong, Hayate-kun?\nL-Look, the phantom thief in the news\nmeans the Phantom Thieves, right?"
   },
   {
    "id": "0263.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕は、『怪盗』としか\n言っていませんよ。",
-   "en": ""
+   "en": "I only said \"phantom thief.\""
   },
   {
    "id": "0263.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "確認もせずに、真っ先に\n怪盗義賊団が浮かんで……かつ\n『女の子たち』に繋がったんですね。",
-   "en": ""
+   "en": "Without checking, you went\nstraight to the Phantom Thieves...\nand on top of that, to \"girls.\""
   },
   {
    "id": "0263.016",
@@ -125,7 +125,7 @@
    "speaker": "Hinagiku",
    "voice": 4749,
    "jp": "そ、それは……。",
-   "en": ""
+   "en": "Th-That's..."
   },
   {
    "id": "0263.017",
@@ -133,35 +133,35 @@
    "speaker": "Hinagiku",
    "voice": 4750,
    "jp": "さ、さあ、授業が始まるわよ！\n急ぎましょう！　ハヤテ君！",
-   "en": ""
+   "en": "W-Well, class is about to start!\nLet's hurry, Hayate-kun!"
   },
   {
    "id": "0263.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（うーん、ヒナギクさんに\n上手く逃げられてしまった……\n仕方がない、仕切り直すか……）",
-   "en": ""
+   "en": "(Hmm, Hinagiku-san gave me the\nslip... Oh well, time to start over...)"
   },
   {
    "id": "0263.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って……クラウスさんに約束したのに\n結局、遅刻するんですね、僕……",
-   "en": ""
+   "en": "Wait... I promised Klaus-san, and I'm\nstill going to be late after all, aren't I..."
   },
   {
    "id": "0263.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さてと、放課後になったし\n捜査を再開するかな……",
-   "en": ""
+   "en": "Well then, school's out, so I guess\nI'll resume my investigation..."
   },
   {
    "id": "0263.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まずは、ヒナギクさんを探しに\n部室にいってみるか……。",
-   "en": ""
+   "en": "First, I'll go look for\nHinagiku-san in the club room..."
   },
   {
    "id": "0263.022",
@@ -169,7 +169,7 @@
    "speaker": "Sakuya",
    "voice": 4718,
    "jp": "みんな、今日も『怪盗倶楽部』に\n集まってくれてありがとな！",
-   "en": ""
+   "en": "Everybody, thanks for showing up at\nthe \"Phantom Thief Club\" again today!"
   },
   {
    "id": "0263.023",
@@ -177,7 +177,7 @@
    "speaker": "Sakuya",
    "voice": 4719,
    "jp": "今日、集まってもらったのは他でもない\n今夜の仕事についての打ち合わせや！",
-   "en": ""
+   "en": "The reason I called ya here today is none\nother than to go over tonight's job!"
   },
   {
    "id": "0263.024",
@@ -185,7 +185,7 @@
    "speaker": "Nagi",
    "voice": 4716,
    "jp": "うむ！　さっさと片付けてしまおう！",
-   "en": ""
+   "en": "Mm! Let's get it over with quickly!"
   },
   {
    "id": "0263.025",
@@ -193,7 +193,7 @@
    "speaker": "Maria",
    "voice": 4713,
    "jp": "あの……前から思ってたんですけど\n人のものを盗むのって\nあんまりよくないと思いますけど……",
-   "en": ""
+   "en": "Um... I've been thinking this for a\nwhile, but I don't think stealing\nother people's things is very nice..."
   },
   {
    "id": "0263.026",
@@ -201,7 +201,7 @@
    "speaker": "Sakuya",
    "voice": 4720,
    "jp": "なにゆうとんねん！　マリアさん！\nウチらが盗んどるお宝は\n不当な手段で奪われたものばかりや",
-   "en": ""
+   "en": "What're ya saying, Maria-san?!\nEvery treasure we steal was taken\nby crooked means in the first place!"
   },
   {
    "id": "0263.027",
@@ -209,7 +209,7 @@
    "speaker": "Nagi",
    "voice": 4717,
    "jp": "うむ。　正義を貫くためには\n時として強引な手段をとらざるを\n得ないこともある……",
-   "en": ""
+   "en": "Mm. To uphold justice, one must\nsometimes resort to forceful methods..."
   },
   {
    "id": "0263.028",
@@ -217,7 +217,7 @@
    "speaker": "Sakuya",
    "voice": 4721,
    "jp": "さすがナギ！\n話しがわかるやないか！",
-   "en": ""
+   "en": "That's Nagi for ya! You get it!"
   },
   {
    "id": "0263.029",
@@ -225,7 +225,7 @@
    "speaker": "Maria",
    "voice": 4714,
    "jp": "とりあえず、今日の作戦について\nご説明いたしますね！",
-   "en": ""
+   "en": "Well then, let me explain today's plan!"
   },
   {
    "id": "0263.030",
@@ -233,7 +233,7 @@
    "speaker": "Sakuya",
    "voice": 4722,
    "jp": "マリアさんも人がわるいわぁ、\nきちんと準備してるやないか……",
-   "en": ""
+   "en": "Aw, Maria-san, you're a sly one. Ya\nwent and got everything ready..."
   },
   {
    "id": "0263.031",
@@ -241,21 +241,21 @@
    "speaker": "Maria",
    "voice": 4715,
    "jp": "私にできることは、\nキッチリと準備をして、皆さんの危険を\n少しでも回避することですから……",
-   "en": ""
+   "en": "What I can do is prepare thoroughly, so you\ncan all avoid even a little bit of danger..."
   },
   {
    "id": "0263.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ヒナギクさんを探しに部室に来てみたら\nとんでもないところに出くわしたぞ……）",
-   "en": ""
+   "en": "(I came to the club room looking\nfor Hinagiku-san, and I've\nstumbled onto something huge...)"
   },
   {
    "id": "0263.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（怪しいと思って覗いてみたら……\nやっぱり咲夜さんたちが……）",
-   "en": ""
+   "en": "(I thought it looked suspicious,\nso I peeked in... and sure enough,\nit's Sakuya-san and the others...)"
   },
   {
    "id": "0263.034",
@@ -263,7 +263,7 @@
    "speaker": "Isumi",
    "voice": 4712,
    "jp": "咲夜、なにやら\n人の気配を感じます……",
-   "en": ""
+   "en": "Sakuya, I sense someone's presence..."
   },
   {
    "id": "0263.035",
@@ -271,14 +271,14 @@
    "speaker": "Sakuya",
    "voice": 4724,
    "jp": "な、なんやて！\n今の話、聞かれたらまずいで！",
-   "en": ""
+   "en": "Wh-What'd ya say?! It's bad news\nif anyone heard what we just said!"
   },
   {
    "id": "0263.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ま、まずい！　見つかった！\n　いったん逃げよう！）",
-   "en": ""
+   "en": "(Uh-oh! They found me! I'd\nbetter get out of here for now!)"
   }
  ]
 }

@@ -206,14 +206,14 @@
    "speaker": "Isumi",
    "voice": 5305,
    "jp": "実験って、なんの実験でしょう……",
-   "en": ""
+   "en": "An experiment... What sort of\nexperiment would that be...?"
   },
   {
    "id": "0317.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、先生がその調子だと\n僕も困ってしまいます\nほら、あのスゴい薬を……",
-   "en": ""
+   "en": "Huh? Professor, if you're like\nthis, then I'm in trouble too! You\nknow, that amazing potion..."
   },
   {
    "id": "0317.029",
@@ -221,14 +221,14 @@
    "speaker": "Isumi",
    "voice": 5306,
    "jp": "あら、綺麗な色の水ですね……",
-   "en": ""
+   "en": "Oh my, what pretty colored water..."
   },
   {
    "id": "0317.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ああっ、先生！！　いけませんっ！\n混ぜるな危険って書いてありますよ、ソレ！",
-   "en": ""
+   "en": "Aaah, Professor!! Don't! It says\n\"Danger: Do Not Mix\" right on it!"
   },
   {
    "id": "0317.031",
@@ -236,7 +236,7 @@
    "speaker": "Isumi",
    "voice": 5307,
    "jp": "もう、混ぜてしまいました……",
-   "en": ""
+   "en": "I have already mixed them..."
   },
   {
    "id": "0317.032",
@@ -250,14 +250,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "う、うわぁぁ！　変なガスが！！",
-   "en": ""
+   "en": "W-Waaah! Some weird gas!!"
   },
   {
    "id": "0317.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ダメだ……\n意識が遠の…い……て………",
-   "en": ""
+   "en": "It's no use... I'm... losing...\nconscious...ness..."
   },
   {
    "id": "0317.035",
@@ -271,14 +271,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だ、ダメだ……\n仮に伊澄さんが研究者だったとして\n夢を叶えられる気がしないぞ……",
-   "en": ""
+   "en": "N-No good... Even supposing Isumi-san\nwere a researcher, I don't feel like I\ncould make her dream come true..."
   },
   {
    "id": "0317.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "じゃ、探偵だったとして……",
-   "en": ""
+   "en": "Then, supposing she were a detective..."
   },
   {
    "id": "0317.038",
@@ -286,7 +286,7 @@
    "speaker": "(narrator/system)",
    "voice": 5351,
    "jp": "考えないほうが\n精神衛生上よいのではないか？",
-   "en": ""
+   "en": "Wouldn't it be better for your\nmental health not to think about it?"
   },
   {
    "id": "0317.039",
@@ -300,7 +300,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それもそうですね。\nその時が来たら考えましょう、ははは……",
-   "en": ""
+   "en": "Y-You have a point. I'll think about\nit when the time comes. Hahaha..."
   },
   {
    "id": "0317.041",
@@ -308,14 +308,14 @@
    "speaker": "Isumi",
    "voice": 5308,
    "jp": "あ、ハヤテさま……\n奇遇ですね……",
-   "en": ""
+   "en": "Ah, Hayate-sama... What a coincidence..."
   },
   {
    "id": "0317.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、伊澄さんっ！\n皆さん探してましたよ？\nとりあえず、事務所に来て欲しいと……",
-   "en": ""
+   "en": "I-Isumi-san! Everyone has been\nlooking for you! They'd like you\nto come to the office for now..."
   },
   {
    "id": "0317.043",
@@ -323,7 +323,7 @@
    "speaker": "Isumi",
    "voice": 5309,
    "jp": "まぁ、ハヤテさま\nでは、急いで戻りましょう。",
-   "en": ""
+   "en": "My, Hayate-sama. Then let us hurry back."
   },
   {
    "id": "0317.044",
@@ -338,7 +338,7 @@
    "speaker": "Isumi",
    "voice": 5310,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0317.046",
@@ -353,21 +353,21 @@
    "speaker": "Isumi",
    "voice": 5311,
    "jp": "……ところで、事務所は\nどちらでしょう？",
-   "en": ""
+   "en": "...By the way, where is the office?"
   },
   {
    "id": "0317.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（じ、自分の事務所の場所が\nわからないんですか！？）",
-   "en": ""
+   "en": "(Y-You don't know where\nyour own office is?!)"
   },
   {
    "id": "0317.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "す、すみません……\n僕も事務所の場所は……",
-   "en": ""
+   "en": "I-I'm sorry... I don't know\nwhere the office is either..."
   },
   {
    "id": "0317.050",
@@ -375,14 +375,14 @@
    "speaker": "Isumi",
    "voice": 5312,
    "jp": "あら、ハヤテさまもですか\n仕方ありませんね……",
-   "en": ""
+   "en": "Oh my, you as well, Hayate-sama?\nThat cannot be helped..."
   },
   {
    "id": "0317.051",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、伊澄さん！？\nいったいどこへ？",
-   "en": ""
+   "en": "Huh, Isumi-san?! Where are you going?"
   },
   {
    "id": "0317.052",
@@ -390,14 +390,14 @@
    "speaker": "Isumi",
    "voice": 5313,
    "jp": "もちろん、事務所に参ります。",
-   "en": ""
+   "en": "To the office, of course."
   },
   {
    "id": "0317.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それじゃ\n事務所の場所を\n思い出したんですね？",
-   "en": ""
+   "en": "S-So then, you've remembered\nwhere the office is?"
   },
   {
    "id": "0317.054",
@@ -405,7 +405,7 @@
    "speaker": "Isumi",
    "voice": 5314,
    "jp": "いいえ、思い出してはおりません。\nでも、大丈夫ですよ。",
-   "en": ""
+   "en": "No, I have not remembered.\nBut it will be all right."
   },
   {
    "id": "0317.055",
@@ -420,14 +420,14 @@
    "speaker": "Isumi",
    "voice": 5315,
    "jp": "だって、ハヤテさまが\nそばにいますから……。",
-   "en": ""
+   "en": "Because you are by my side, Hayate-sama..."
   },
   {
    "id": "0317.057",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（理由になっているような\n　いないような……）",
-   "en": ""
+   "en": "(Is that a reason or isn't it...?)"
   },
   {
    "id": "0317.058",
@@ -435,7 +435,7 @@
    "speaker": "Isumi",
    "voice": 5316,
    "jp": "ささ、ハヤテさま\n参りましょう。",
-   "en": ""
+   "en": "Come now, Hayate-sama, let us be off."
   },
   {
    "id": "0317.059",
@@ -449,7 +449,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ふう、なんとか\n事務所にたどり着きましたね。",
-   "en": ""
+   "en": "Phew, we somehow made it to the office."
   },
   {
    "id": "0317.061",
@@ -457,21 +457,21 @@
    "speaker": "Isumi",
    "voice": 5317,
    "jp": "ええ、楽しいお散歩でしたね\nハヤテさま。",
-   "en": ""
+   "en": "Yes, that was a lovely stroll, Hayate-sama."
   },
   {
    "id": "0317.062",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうですね……",
-   "en": ""
+   "en": "Y-Yes, it was..."
   },
   {
    "id": "0317.063",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（結局、さっきの場所\n　窓から見えるほど近いけど……）",
-   "en": ""
+   "en": "(In the end, that spot was close enough\nto see from the window, though...)"
   },
   {
    "id": "0317.064",
@@ -479,14 +479,14 @@
    "speaker": "Nagi",
    "voice": 5339,
    "jp": "遅かったな、伊澄\nずいぶん待ったぞ。",
-   "en": ""
+   "en": "You're late, Isumi. I've\nbeen waiting forever."
   },
   {
    "id": "0317.065",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ！？　お、お嬢様！？",
-   "en": ""
+   "en": "Huh?! M-Milady?!"
   },
   {
    "id": "0317.066",
@@ -494,7 +494,7 @@
    "speaker": "Isumi",
    "voice": 5318,
    "jp": "あら……ナギ……\nどうしたの……？",
-   "en": ""
+   "en": "Oh... Nagi... What is the matter...?"
   },
   {
    "id": "0317.067",
@@ -502,14 +502,14 @@
    "speaker": "Nagi",
    "voice": 5340,
    "jp": "うむ、実は名探偵の伊澄に\n頼みたい事があってな……",
-   "en": ""
+   "en": "Mm. The truth is, I have a favor to\nask of Isumi the great detective..."
   },
   {
    "id": "0317.068",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（この夢では伊澄さんは\n探偵という設定なのか……）",
-   "en": ""
+   "en": "(So in this dream,\nIsumi-san is a detective...)"
   },
   {
    "id": "0317.069",
@@ -517,7 +517,7 @@
    "speaker": "Isumi",
    "voice": 5319,
    "jp": "頼みたいことですか？",
-   "en": ""
+   "en": "A favor?"
   },
   {
    "id": "0317.070",
@@ -525,14 +525,14 @@
    "speaker": "Nagi",
    "voice": 5341,
    "jp": "うむ、もうすぐ万国博覧会が\n開催されるのは知っているな。",
-   "en": ""
+   "en": "Mm. You know the World's\nFair is about to open, yes?"
   },
   {
    "id": "0317.071",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、万博ですか！？",
-   "en": ""
+   "en": "Huh? The World's Fair?!"
   },
   {
    "id": "0317.072",
@@ -540,14 +540,14 @@
    "speaker": "Maria",
    "voice": 5331,
    "jp": "なんだか、ハヤテ君\n驚いてばっかりですね。",
-   "en": ""
+   "en": "Goodness, Hayate-kun, you're\nsurprised by everything today."
   },
   {
    "id": "0317.073",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そりゃあ、万博ですからね。\n驚くに決まってるじゃないですか！？\nははは……",
-   "en": ""
+   "en": "W-Well, sure, it's the World's Fair!\nOf course I'm surprised! Hahaha..."
   },
   {
    "id": "0317.074",
@@ -555,7 +555,7 @@
    "speaker": "Nagi",
    "voice": 5342,
    "jp": "うむ、まあよい……\n実は、ここ最近、万博の各パビリオンで\n盗難事件が発生しているのだ。",
-   "en": ""
+   "en": "Mm, very well... The truth is, lately\nthere's been a string of thefts at\nthe World's Fair's pavilions."
   },
   {
    "id": "0317.075",
@@ -563,7 +563,7 @@
    "speaker": "Isumi",
    "voice": 5320,
    "jp": "盗難事件……？",
-   "en": ""
+   "en": "Thefts...?"
   },
   {
    "id": "0317.076",
@@ -571,14 +571,14 @@
    "speaker": "Nagi",
    "voice": 5343,
    "jp": "そうだ。　各パビリオンから\n建築資材が次々と盗まれている……",
-   "en": ""
+   "en": "Exactly. Building materials are being\nstolen from one pavilion after another..."
   },
   {
    "id": "0317.077",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "建築資材を盗むとは……\n変わった泥棒ですね……",
-   "en": ""
+   "en": "Stealing building materials...\nWhat an odd thief..."
   },
   {
    "id": "0317.078",
@@ -586,7 +586,7 @@
    "speaker": "Maria",
    "voice": 5332,
    "jp": "確かに変わっています。\nですから、私たちも単純な盗難では\n無いかもしれないと心配でして……。",
-   "en": ""
+   "en": "It is odd. That's why we're worried\nthis may not be a simple theft..."
   },
   {
    "id": "0317.079",
@@ -594,14 +594,14 @@
    "speaker": "Nagi",
    "voice": 5344,
    "jp": "現に、私が力を入れているパビリオンも\n資材の調達ができずに工程に遅れが出ている。",
-   "en": ""
+   "en": "In fact, the pavilion I've put my heart\ninto can't get its materials either,\nand construction is falling behind."
   },
   {
    "id": "0317.080",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何者かが意図的に\n万博の失敗を狙っている\n可能性もあるということですね？",
-   "en": ""
+   "en": "So someone may be deliberately\ntrying to make the World's Fair fail?"
   },
   {
    "id": "0317.081",
@@ -609,7 +609,7 @@
    "speaker": "Nagi",
    "voice": 5345,
    "jp": "うむ、そのとおりだ。",
-   "en": ""
+   "en": "Mm, precisely."
   },
   {
    "id": "0317.082",
@@ -617,7 +617,7 @@
    "speaker": "Isumi",
    "voice": 5321,
    "jp": "まぁ、それはなんとかしなければ\nなりませんね……",
-   "en": ""
+   "en": "My, then something\nmust be done about it..."
   },
   {
    "id": "0317.083",
@@ -625,7 +625,7 @@
    "speaker": "Nagi",
    "voice": 5346,
    "jp": "そうなのだ。そこで\n名探偵として名高い、伊澄に\n捜査を依頼したいのだ。",
-   "en": ""
+   "en": "Exactly. That's why I want to\nhire Isumi, the renowned great\ndetective, to investigate."
   },
   {
    "id": "0317.084",
@@ -633,14 +633,14 @@
    "speaker": "Nagi",
    "voice": 5347,
    "jp": "このままでは、万博の開催も\n危ぶまれるからな……",
-   "en": ""
+   "en": "At this rate, the World's\nFair may not even open..."
   },
   {
    "id": "0317.085",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうしましょう？\n伊澄さん？",
-   "en": ""
+   "en": "What should we do, Isumi-san?"
   },
   {
    "id": "0317.086",
@@ -648,7 +648,7 @@
    "speaker": "Isumi",
    "voice": 353,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0317.087",
@@ -656,7 +656,7 @@
    "speaker": "Isumi",
    "voice": 5322,
    "jp": "わかりました……\nこの依頼お受けします。",
-   "en": ""
+   "en": "Very well... I accept this request."
   },
   {
    "id": "0317.088",
@@ -664,7 +664,7 @@
    "speaker": "Nagi",
    "voice": 5348,
    "jp": "おお、頼むぞ！　伊澄！",
-   "en": ""
+   "en": "Oh, I'm counting on you, Isumi!"
   },
   {
    "id": "0317.089",
@@ -687,14 +687,14 @@
    "speaker": "Isumi",
    "voice": 5324,
    "jp": "手伝ってくださいますね？",
-   "en": ""
+   "en": "You will help me, will you not?"
   },
   {
    "id": "0317.092",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "もちろんですよ！",
-   "en": ""
+   "en": "Of course I will!"
   },
   {
    "id": "0317.093",
@@ -702,14 +702,14 @@
    "speaker": "Isumi",
    "voice": 5325,
    "jp": "ありがとうございます\nハヤテさま。",
-   "en": ""
+   "en": "Thank you very much, Hayate-sama."
   },
   {
    "id": "0317.094",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃ、僕は早速\n万博会場に向かう用意をしますね！",
-   "en": ""
+   "en": "Then I'll get ready to head to\nthe fairgrounds right away!"
   },
   {
    "id": "0317.095",
@@ -717,14 +717,14 @@
    "speaker": "Nagi",
    "voice": 5349,
    "jp": "うむ……では、私は一足先に\n会場で待っているから。\n用意が出来たら来るのだぞ！",
-   "en": ""
+   "en": "Mm... I'll go on ahead and wait at the\nfairgrounds, then. Come once you're ready!"
   },
   {
    "id": "0317.096",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "分かりました！",
-   "en": ""
+   "en": "Understood!"
   },
   {
    "id": "0317.097",
@@ -732,7 +732,7 @@
    "speaker": "Nagi",
    "voice": 5350,
    "jp": "では、頼んだぞ！　伊澄。",
-   "en": ""
+   "en": "Well then, I'm counting on you, Isumi!"
   },
   {
    "id": "0317.098",
@@ -740,7 +740,7 @@
    "speaker": "Isumi",
    "voice": 5326,
    "jp": "がんばります。",
-   "en": ""
+   "en": "I shall do my best."
   }
  ]
 }

@@ -7,7 +7,7 @@
    "speaker": "Hinagiku",
    "voice": 4238,
    "jp": "こ、こんなに赤く腫れて……！",
-   "en": ""
+   "en": "I-It's so red and swollen...!"
   },
   {
    "id": "0226.001",
@@ -22,14 +22,14 @@
    "speaker": "Hinagiku",
    "voice": 4239,
    "jp": "いつケガをしたの……？\nこの腫れ方……昨日、今日の\nケガじゃないわよね？",
-   "en": ""
+   "en": "When did you get hurt...?\nSwelling like this... this isn't\nfrom yesterday or today, is it?"
   },
   {
    "id": "0226.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさんと\n練習を始めた日に……。",
-   "en": ""
+   "en": "The day I started practicing\nwith you, Hinagiku-san..."
   },
   {
    "id": "0226.004",
@@ -37,14 +37,14 @@
    "speaker": "Hinagiku",
    "voice": 4240,
    "jp": "そんなに前から……。\nどうして言ってくれなかったの？",
-   "en": ""
+   "en": "That long ago... Why didn't you tell me?"
   },
   {
    "id": "0226.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いや、ケガをした翌日には\n痛みもなくなって大丈夫だと……\nでも、決勝戦でまた痛くなり始めて………。",
-   "en": ""
+   "en": "Well, the day after I got hurt, the pain\nwent away, so I thought I was fine... But\nin the final it started hurting again..."
   },
   {
    "id": "0226.006",
@@ -52,21 +52,21 @@
    "speaker": "Hinagiku",
    "voice": 4241,
    "jp": "どうして、言ってくれなかったの？",
-   "en": ""
+   "en": "Why didn't you tell me?"
   },
   {
    "id": "0226.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさんは、\nこの大会に一生懸命でしたから……。",
-   "en": ""
+   "en": "Because you were putting everything\ninto this tournament, Hinagiku-san..."
   },
   {
    "id": "0226.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕のせいで、決勝戦を\n棄権したくなかったんです。",
-   "en": ""
+   "en": "I didn't want us to forfeit\nthe final because of me."
   },
   {
    "id": "0226.009",
@@ -74,14 +74,14 @@
    "speaker": "Hinagiku",
    "voice": 4242,
    "jp": "ハヤテ君……。",
-   "en": ""
+   "en": "Hayate-kun..."
   },
   {
    "id": "0226.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも\nこんなことになってしまって……。\nごめんなさい……。",
-   "en": ""
+   "en": "But now it's come to this... I'm sorry..."
   },
   {
    "id": "0226.011",
@@ -89,21 +89,21 @@
    "speaker": "Hinagiku",
    "voice": 4251,
    "jp": "このケガじゃ無理よ……。\n棄権しましょう。",
-   "en": ""
+   "en": "You can't play with this\ninjury... Let's forfeit."
   },
   {
    "id": "0226.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ダメです、ヒナギクさん！\n僕は……",
-   "en": ""
+   "en": "No, Hinagiku-san! I..."
   },
   {
    "id": "0226.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさんと一緒に\nこの大会で優勝したいんです！",
-   "en": ""
+   "en": "I want to win this tournament\ntogether with you, Hinagiku-san!"
   },
   {
    "id": "0226.014",
@@ -111,14 +111,14 @@
    "speaker": "Hinagiku",
    "voice": 4242,
    "jp": "ハヤテ君……。",
-   "en": ""
+   "en": "Hayate-kun..."
   },
   {
    "id": "0226.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん、伊澄さんお願いです。\nこのまま僕たちと試合を続けて下さい！",
-   "en": ""
+   "en": "Maria-san, Isumi-san, please.\nKeep playing this match with us!"
   },
   {
    "id": "0226.016",
@@ -126,7 +126,7 @@
    "speaker": "Maria",
    "voice": 4255,
    "jp": "ハヤテ君……",
-   "en": ""
+   "en": "Hayate-kun..."
   },
   {
    "id": "0226.017",
@@ -142,28 +142,28 @@
    "speaker": "Hinagiku",
    "voice": 4252,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0226.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕、ヒナギクさんと一緒に\n練習できて楽しかったんです……",
-   "en": ""
+   "en": "I had fun practicing with\nyou, Hinagiku-san..."
   },
   {
    "id": "0226.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "一緒に試合ができて\n楽しいんです……だから……",
-   "en": ""
+   "en": "And playing matches with you is fun... So..."
   },
   {
    "id": "0226.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だから、もう少しだけ\n一緒に試合を続けましょう！\nそして、二人で優勝しましょう！",
-   "en": ""
+   "en": "So let's keep playing together just a\nlittle longer! And let's win this together!"
   },
   {
    "id": "0226.022",
@@ -171,7 +171,7 @@
    "speaker": "Hinagiku",
    "voice": 4253,
    "jp": "ハヤテ君……",
-   "en": ""
+   "en": "Hayate-kun..."
   },
   {
    "id": "0226.023",
@@ -179,7 +179,7 @@
    "speaker": "Hinagiku",
    "voice": 4246,
    "jp": "わかったわ……\nでも、このゲームだけよ。",
-   "en": ""
+   "en": "All right... But only this game."
   },
   {
    "id": "0226.024",
@@ -187,14 +187,14 @@
    "speaker": "Hinagiku",
    "voice": 4247,
    "jp": "このゲームを落としたら\n棄権する。　それでいいわね？",
-   "en": ""
+   "en": "If we lose this game, we\nforfeit. Is that clear?"
   },
   {
    "id": "0226.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、ありがとうございます\nヒナギクさん！",
-   "en": ""
+   "en": "Th-Thank you, Hinagiku-san!"
   }
  ]
 }
