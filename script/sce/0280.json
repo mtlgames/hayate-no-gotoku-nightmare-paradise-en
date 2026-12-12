@@ -24,67 +24,67 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここが、部室かぁ……\nでも、誰もいないみたいだな……",
-   "en": ""
+   "en": "So this is the club room... But\nit looks like nobody's here..."
   },
   {
    "id": "0280.001",
    "form": "msg",
    "jp": "（教材の世界地図みたいですね。）",
-   "en": ""
+   "en": "(Looks like a world map for teaching.)"
   },
   {
    "id": "0280.002",
    "form": "msg",
    "jp": "（部室にダーツがあるなんて……\n部活動中に遊んでいるのだろうか……）",
-   "en": ""
+   "en": "(Darts in a club room... Do they\ngoof off during club activities...?)"
   },
   {
    "id": "0280.003",
    "form": "msg",
    "jp": "（ん……これはこの間、怪盗義賊団が\n出現したビルの見取り図！！）",
-   "en": ""
+   "en": "(Hm... This is a floor plan of the\nbuilding where the Phantom\nThieves showed up the other day!!)"
   },
   {
    "id": "0280.004",
    "form": "msg",
    "jp": "（しかも、この印はビルの屋上までの\n逃走経路？）",
-   "en": ""
+   "en": "(And these marks... an escape\nroute up to the building's roof?)"
   },
   {
    "id": "0280.005",
    "form": "msg",
    "jp": "（もしかしたら、犯人の手がかりに\nなるかもしれない……。）",
-   "en": ""
+   "en": "(This might turn out to be\na clue to the culprits...)"
   },
   {
    "id": "0280.006",
    "form": "msg",
    "jp": "（念のために、この見取り図を持っていこう。）",
-   "en": ""
+   "en": "(I'll take this floor plan\nwith me, just in case.)"
   },
   {
    "id": "0280.007",
    "form": "msg",
    "jp": "（なんで、こんなにたくさんの\n美術品があるんだろう……）",
-   "en": ""
+   "en": "(Why is there so much artwork in here...)"
   },
   {
    "id": "0280.008",
    "form": "msg",
    "jp": "（うーん、こんなに仮面が……）",
-   "en": ""
+   "en": "(Hmm, so many masks...)"
   },
   {
    "id": "0280.009",
    "form": "msg",
    "jp": "（怪盗義賊団の手がかりになるかもしれない\n念のために持っていきますか。）",
-   "en": ""
+   "en": "(This might be a clue to the Phantom\nThieves. Maybe I'll take one, just in case.)"
   },
   {
    "id": "0280.010",
    "form": "msg",
    "jp": "（これは、仮面が入っていた箱ですね。）",
-   "en": ""
+   "en": "(This is the box the masks were in.)"
   }
  ]
 }

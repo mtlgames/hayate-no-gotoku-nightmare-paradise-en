@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 289,
    "jp": "（！？\n　どこかで物音がしたような気が……）",
-   "en": ""
+   "en": "(?! I thought I heard a noise somewhere...)"
   },
   {
    "id": "0087.001",
@@ -15,42 +15,42 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（書庫に変わったことが\n　起きていないか調べてみようかな）",
-   "en": ""
+   "en": "(Maybe I should check whether anything\nstrange is happening in the library.)"
   },
   {
    "id": "0087.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ふぅ……",
-   "en": ""
+   "en": "Phew..."
   },
   {
    "id": "0087.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんとか、皆さんを\n寝室まで運びましたが……",
-   "en": ""
+   "en": "I somehow managed to carry\neveryone to their bedrooms, but..."
   },
   {
    "id": "0087.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "急に眠ってしまった\n原因はいったい……",
-   "en": ""
+   "en": "What on earth made them all\nfall asleep so suddenly...?"
   },
   {
    "id": "0087.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "やはり、この書庫にあった\n本のせいなのでしょうか……",
-   "en": ""
+   "en": "Was it the book from\nthis library after all...?"
   },
   {
    "id": "0087.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうしよう……、\n寝てるだけならいいんですけど……。",
-   "en": ""
+   "en": "What do I do...? It's fine if\nthey're only sleeping, but..."
   },
   {
    "id": "0087.007",
@@ -58,7 +58,7 @@
    "speaker": "Mikage?",
    "voice": 496,
    "jp": "あの者たちは\nずっと夢を見続けるのじゃ。",
-   "en": ""
+   "en": "Those girls shall go on dreaming forever."
   },
   {
    "id": "0087.008",
@@ -72,7 +72,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だ、誰ですかっ！\n姿を見せてください！",
-   "en": ""
+   "en": "W-Who's there?! Show yourself, please!"
   },
   {
    "id": "0087.010",
@@ -80,28 +80,28 @@
    "speaker": "Mikage?",
    "voice": 497,
    "jp": "これで、ええのかえ？",
-   "en": ""
+   "en": "Will this do, then?"
   },
   {
    "id": "0087.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "へ！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "0087.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー、どなたでしょうか？\nここには三千院家の人以外、\nいないはずですが……。",
-   "en": ""
+   "en": "Um, who might you be? There shouldn't be\nanyone here but the Sanzenin household..."
   },
   {
    "id": "0087.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（この女の子……あれ\nどこかで見たことがあるような……）",
-   "en": ""
+   "en": "(This girl... Huh? I feel like I've\nseen her somewhere before...)"
   },
   {
    "id": "0087.014",
@@ -109,21 +109,21 @@
    "speaker": "Mikage?",
    "voice": 498,
    "jp": "つれないの、おぬし。\nさきほど会うたばかりじゃというに。",
-   "en": ""
+   "en": "How cold of ye, boy. Why,\nwe met only a moment ago."
   },
   {
    "id": "0087.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あ！",
-   "en": ""
+   "en": "...Ah!"
   },
   {
    "id": "0087.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さっき書庫で見た、女の子！",
-   "en": ""
+   "en": "You're the girl I saw in the library earlier!"
   },
   {
    "id": "0087.017",
@@ -131,21 +131,21 @@
    "speaker": "Mikage?",
    "voice": 499,
    "jp": "ご名答。\nちと、気づくのが遅いのじゃ\nおぬしは……。",
-   "en": ""
+   "en": "Correct. Though ye were\nrather slow to notice, boy..."
   },
   {
    "id": "0087.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そもそも、キミは誰なんですか？",
-   "en": ""
+   "en": "Who are you in the first place?"
   },
   {
    "id": "0087.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "人間……じゃなさそうですね……？",
-   "en": ""
+   "en": "You're not... human, are you...?"
   },
   {
    "id": "0087.020",
@@ -153,7 +153,7 @@
    "speaker": "Mikage?",
    "voice": 500,
    "jp": "わちきは渡良瀬　ミカゲ。\n夢を司るものとでも\n申しておこうかの。",
-   "en": ""
+   "en": "I am Mikage Watarase. Let us\nsay... one who governs dreams."
   },
   {
    "id": "0087.021",
@@ -161,14 +161,14 @@
    "speaker": "Mikage?",
    "voice": 501,
    "jp": "あの娘たちには、\n夢を見てもらっておる。",
-   "en": ""
+   "en": "I have those girls dreaming for me."
   },
   {
    "id": "0087.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "夢を見てもらうって……\nどういうことですか？",
-   "en": ""
+   "en": "Dreaming for you... What do you mean?"
   },
   {
    "id": "0087.023",
@@ -176,7 +176,7 @@
    "speaker": "Mikage?",
    "voice": 502,
    "jp": "ここにある書物は\n人々の夢の断片を繋ぎ合わせて\nできたものじゃ……。",
-   "en": ""
+   "en": "The books here are made of fragments\nof people's dreams, stitched together..."
   },
   {
    "id": "0087.024",
@@ -184,14 +184,14 @@
    "speaker": "Mikage?",
    "voice": 503,
    "jp": "夢の断片を紡ぐことで\nそれは一つの書物となる。",
-   "en": ""
+   "en": "By spinning those fragments of\ndream, they become a single book."
   },
   {
    "id": "0087.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃ、お嬢様たちが\n眠ってしまったのは\nあなたの仕業なんですね！",
-   "en": ""
+   "en": "Then you're the one who put\nMilady and the others to sleep!"
   },
   {
    "id": "0087.026",
@@ -199,7 +199,7 @@
    "speaker": "Mikage?",
    "voice": 504,
    "jp": "なかなか、察しがいいのぅ……\nわちきは夢を司り、夢を紡ぐもの……。",
-   "en": ""
+   "en": "Quite perceptive, aren't ye... I am she\nwho governs dreams and spins them..."
   },
   {
    "id": "0087.027",
@@ -207,14 +207,14 @@
    "speaker": "Mikage?",
    "voice": 505,
    "jp": "じゃが、一人だと退屈でのぅ。\nそこで、娘らが見た夢を\nその場で紡いでみたいと思ってな。",
-   "en": ""
+   "en": "But alone, 'tis such a bore. So\nmethought I would spin the girls'\ndreams right as they dream them."
   },
   {
    "id": "0087.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "じ、冗談じゃないです！\nどうしてそんな事するんですか！？",
-   "en": ""
+   "en": "Y-You've got to be kidding! Why\nwould you do something like that?!"
   },
   {
    "id": "0087.029",
@@ -222,14 +222,14 @@
    "speaker": "Mikage?",
    "voice": 506,
    "jp": "先ほど、申したであろう？\nわちき、一人だと退屈なのじゃ。\nおぬしらは、わちきの遊び相手じゃな。",
-   "en": ""
+   "en": "Did I not just say so? Alone, I am bored.\nYe are all my playmates, I daresay."
   },
   {
    "id": "0087.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、遊び相手って……。",
-   "en": ""
+   "en": "P-Playmates...?"
   },
   {
    "id": "0087.031",
@@ -237,14 +237,14 @@
    "speaker": "Mikage?",
    "voice": 507,
    "jp": "六人の娘を目覚めさせたくば……、\n娘たちの夢をおぬしの手で\n完結させるのじゃ！",
-   "en": ""
+   "en": "If ye wish to wake the six girls...\nthen ye must bring their dreams\nto an end with your own hands!"
   },
   {
    "id": "0087.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "夢を……完結？",
-   "en": ""
+   "en": "Bring the dreams... to an end?"
   },
   {
    "id": "0087.033",
@@ -252,7 +252,7 @@
    "speaker": "Mikage?",
    "voice": 508,
    "jp": "そのとおりじゃ……\n夢が終われば、目覚めるのは道理じゃて。",
-   "en": ""
+   "en": "Precisely... When the dream is over,\n'tis only natural that they wake."
   },
   {
    "id": "0087.034",
@@ -260,21 +260,21 @@
    "speaker": "Mikage?",
    "voice": 509,
    "jp": "おぬしも娘らと同じ夢を見られれば……\n娘らの夢の登場人物になれるのじゃ。",
-   "en": ""
+   "en": "If ye can dream the same dreams as the\ngirls... ye can become a character in them."
   },
   {
    "id": "0087.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕が、夢の中の登場人物に……？",
-   "en": ""
+   "en": "Me, a character in their dreams...?"
   },
   {
    "id": "0087.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、なぜ僕が……？",
-   "en": ""
+   "en": "But why me...?"
   },
   {
    "id": "0087.037",
@@ -282,7 +282,7 @@
    "speaker": "Mikage?",
    "voice": 510,
    "jp": "娘の知り合いでなければ\n夢の中の登場人物になれぬであろう？",
-   "en": ""
+   "en": "Who but someone the girls know could\nbecome a character in their dreams?"
   },
   {
    "id": "0087.038",
@@ -290,7 +290,7 @@
    "speaker": "Mikage?",
    "voice": 511,
    "jp": "あの娘らは今、\n夢の中で主人公となっておる。\n六人……つまり、六つの夢のな。",
-   "en": ""
+   "en": "Those girls are now the heroines\nof their own dreams. Six of\nthem... six dreams, that is."
   },
   {
    "id": "0087.039",
@@ -298,7 +298,7 @@
    "speaker": "Mikage?",
    "voice": 512,
    "jp": "じゃが、夢は万華鏡の如く\nめくるめく変わりゆくものじゃ……。",
-   "en": ""
+   "en": "But dreams are like a kaleidoscope,\never whirling and changing..."
   },
   {
    "id": "0087.040",
@@ -306,14 +306,14 @@
    "speaker": "Mikage?",
    "voice": 513,
    "jp": "ともすれば、物語そのものが、\n終わらなくなる事さえ\nあるやもしれんのぅ……。",
-   "en": ""
+   "en": "Why, the story itself might\nnever come to an end at all..."
   },
   {
    "id": "0087.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それってまさか！？",
-   "en": ""
+   "en": "Y-You don't mean...?!"
   },
   {
    "id": "0087.042",
@@ -321,7 +321,7 @@
    "speaker": "Mikage?",
    "voice": 514,
    "jp": "永遠に目覚めぬ、ということじゃ。",
-   "en": ""
+   "en": "I mean they would never wake again."
   },
   {
    "id": "0087.043",
@@ -329,14 +329,14 @@
    "speaker": "Mikage?",
    "voice": 515,
    "jp": "わちきはそれでもよいがな。",
-   "en": ""
+   "en": "Not that I would mind."
   },
   {
    "id": "0087.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕は困りますっ！",
-   "en": ""
+   "en": "I would mind!"
   },
   {
    "id": "0087.045",
@@ -344,7 +344,7 @@
    "speaker": "Mikage?",
    "voice": 516,
    "jp": "では、やることはひとつ。\nおぬしが夢を終わらせるのじゃ！",
-   "en": ""
+   "en": "Then there is but one thing to do.\nYe must end the dreams yourself!"
   },
   {
    "id": "0087.046",
@@ -352,14 +352,14 @@
    "speaker": "Mikage?",
    "voice": 517,
    "jp": "さすれば、あの子らも、\n気分良く目覚めるであろう。",
-   "en": ""
+   "en": "Then those girls shall\nwake up in fine spirits."
   },
   {
    "id": "0087.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー、終わりって、\nどんな終わり方でもいいんですか？",
-   "en": ""
+   "en": "Um, by \"end,\" do you mean\nany kind of ending is fine?"
   },
   {
    "id": "0087.048",
@@ -367,14 +367,14 @@
    "speaker": "Mikage?",
    "voice": 518,
    "jp": "ぬしは男であろう？\nおなごを不幸にする結末がお望みかえ？",
-   "en": ""
+   "en": "Ye are a man, are ye not? Would ye want\nan ending that leaves a girl unhappy?"
   },
   {
    "id": "0087.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そんなことはありません！\n絶対にハッピーエンドで、\n終わらせてきます！",
-   "en": ""
+   "en": "O-Of course not! I'll make sure\nevery one of them ends happily!"
   },
   {
    "id": "0087.050",
@@ -382,14 +382,14 @@
    "speaker": "Mikage?",
    "voice": 519,
    "jp": "その意気じゃ！\nそれでは、始まり始まり！",
-   "en": ""
+   "en": "That's the spirit! And\nnow, let the tale begin!"
   },
   {
    "id": "0087.051",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "本が六つに……！？",
-   "en": ""
+   "en": "The book split into six...?!"
   },
   {
    "id": "0087.052",
@@ -397,7 +397,7 @@
    "speaker": "Mikage?",
    "voice": 520,
    "jp": "この一冊一冊が\nわちきの作った物語……",
-   "en": ""
+   "en": "Each and every one of these\nis a story of my making..."
   },
   {
    "id": "0087.053",
@@ -405,14 +405,14 @@
    "speaker": "Mikage?",
    "voice": 521,
    "jp": "そして、娘らの夢じゃ！",
-   "en": ""
+   "en": "And the girls' dreams!"
   },
   {
    "id": "0087.054",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、どこ行っちゃったんですか！",
-   "en": ""
+   "en": "Hey, where did they all go?!"
   },
   {
    "id": "0087.055",
@@ -420,14 +420,14 @@
    "speaker": "Mikage?",
    "voice": 522,
    "jp": "安心せよ\nこの書庫の中のいずこかじゃ。",
-   "en": ""
+   "en": "Fear not. They are\nsomewhere in this library."
   },
   {
    "id": "0087.056",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ぼ、僕が探すんですかぁ！？",
-   "en": ""
+   "en": "D-Do I have to find them?!"
   },
   {
    "id": "0087.057",
@@ -435,7 +435,7 @@
    "speaker": "Mikage?",
    "voice": 523,
    "jp": "無諭。その方がわちきが\n楽しめるであろう？",
-   "en": ""
+   "en": "Naturally. 'Tis more fun\nfor me that way, is it not?"
   },
   {
    "id": "0087.058",
@@ -450,7 +450,7 @@
    "speaker": "Mikage?",
    "voice": 524,
    "jp": "見つけた本を読み\n娘の所に持っていくのじゃ。",
-   "en": ""
+   "en": "Read the books ye find\nand take each to its girl."
   },
   {
    "id": "0087.060",
@@ -458,7 +458,7 @@
    "speaker": "Mikage?",
    "voice": 525,
    "jp": "本が娘の夢の物語なら、\nおぬしも同じ夢を見られるであろう。",
-   "en": ""
+   "en": "If a book holds a girl's dream,\nye shall dream that same dream."
   },
   {
    "id": "0087.061",
@@ -466,56 +466,56 @@
    "speaker": "Mikage?",
    "voice": 526,
    "jp": "おぬしの働き、楽しみにしてるぞえ。",
-   "en": ""
+   "en": "I look forward to your efforts, boy."
   },
   {
    "id": "0087.062",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ちょ、ちょっと……。",
-   "en": ""
+   "en": "W-Wait a minute..."
   },
   {
    "id": "0087.063",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……\nなんか変な事になっちゃったけど……",
-   "en": ""
+   "en": "Sigh... Things have\ngotten really weird, but..."
   },
   {
    "id": "0087.064",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "と、とにかくっ！",
-   "en": ""
+   "en": "A-Anyway!"
   },
   {
    "id": "0087.065",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "執事として！　みなさんを絶対に\n目覚めさせてあげますからっ！",
-   "en": ""
+   "en": "As a butler! I will absolutely\nwake everyone up!"
   },
   {
    "id": "0087.066",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは、あの本だ……",
-   "en": ""
+   "en": "This is that book..."
   },
   {
    "id": "0087.067",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "冒頭にお嬢様が出ているけど……\nそれ以外は白紙……",
-   "en": ""
+   "en": "Milady appears at the beginning,\nbut... the rest is blank..."
   },
   {
    "id": "0087.068",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "つまり、コレを……\nお嬢様のところに\n持って行って……",
-   "en": ""
+   "en": "So I'm supposed to...\ntake this... to Milady..."
   },
   {
    "id": "0087.069",
@@ -523,7 +523,7 @@
    "speaker": "Mikage?",
    "voice": 527,
    "jp": "フフフ……、\nご名答じゃ。",
-   "en": ""
+   "en": "Ufufu... Correct."
   },
   {
    "id": "0087.070",
@@ -531,7 +531,7 @@
    "speaker": "Mikage?",
    "voice": 528,
    "jp": "その本は……\nナギという娘の夢じゃ。",
-   "en": ""
+   "en": "That book... is the dream\nof the girl called Nagi."
   },
   {
    "id": "0087.071",
@@ -539,7 +539,7 @@
    "speaker": "Mikage?",
    "voice": 529,
    "jp": "フム……。\nこれはまた随分派手で愉快な夢じゃ、\n最初の物語には適役かのう。",
-   "en": ""
+   "en": "Hmm. Quite a flashy, amusing dream, this.\nWell suited for the first story, methinks."
   },
   {
    "id": "0087.072",
@@ -554,14 +554,14 @@
    "speaker": "Mikage?",
    "voice": 530,
    "jp": "どうしたのじゃ、おぬし？",
-   "en": ""
+   "en": "What's the matter, boy?"
   },
   {
    "id": "0087.074",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ、そのー。\nたとえお嬢様とは言え……、\n人の夢に入るのって、抵抗ありますね。",
-   "en": ""
+   "en": "N-No, it's just... Even if it's Milady... I\nfeel uneasy going into someone's dream."
   },
   {
    "id": "0087.075",
@@ -569,14 +569,14 @@
    "speaker": "Mikage?",
    "voice": 531,
    "jp": "でも、興味あるのであろう？",
-   "en": ""
+   "en": "But ye are curious, are ye not?"
   },
   {
    "id": "0087.076",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……………",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0087.077",
@@ -584,7 +584,7 @@
    "speaker": "Mikage?",
    "voice": 532,
    "jp": "ふふふっ、楽しみじゃのう！\nどんな話になるのやら？",
-   "en": ""
+   "en": "Ufufu, how delightful! What\nsort of tale will it be, I wonder?"
   },
   {
    "id": "0087.078",
@@ -592,14 +592,14 @@
    "speaker": "Mikage?",
    "voice": 533,
    "jp": "では、ナギという娘のもとへ\n行くがよい！",
-   "en": ""
+   "en": "Now, off ye go to the girl called Nagi!"
   },
   {
    "id": "0087.079",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……",
-   "en": ""
+   "en": "Y-Yes..."
   },
   {
    "id": "0087.080",
@@ -607,28 +607,28 @@
    "speaker": "Mikage?",
    "voice": 534,
    "jp": "楽しみにまっておるぞ！",
-   "en": ""
+   "en": "I shall be looking forward to it!"
   },
   {
    "id": "0087.081",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは、あの本だ……",
-   "en": ""
+   "en": "This is that book..."
   },
   {
    "id": "0087.082",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "冒頭にマリアさんが出ているけど……\nそれ以外は白紙……",
-   "en": ""
+   "en": "Maria-san appears at the\nbeginning, but... the rest is blank..."
   },
   {
    "id": "0087.083",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "つまり、コレを……\nマリアさんのところに\n持って行って……",
-   "en": ""
+   "en": "So I'm supposed to... take\nthis... to Maria-san..."
   },
   {
    "id": "0087.084",
@@ -636,14 +636,14 @@
    "speaker": "Mikage?",
    "voice": 558,
    "jp": "正解じゃ！",
-   "en": ""
+   "en": "Correct!"
   },
   {
    "id": "0087.085",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わぁぁっ！　いきなり正面に\n出てこないでくださーい！",
-   "en": ""
+   "en": "Waaah! Please don't pop up\nright in front of me like that!"
   },
   {
    "id": "0087.086",
@@ -651,14 +651,14 @@
    "speaker": "Mikage?",
    "voice": 559,
    "jp": "その本はマリアという娘の物語じゃ。\n思いきり楽しませてもらうぞ。",
-   "en": ""
+   "en": "That book is the tale of the girl called\nMaria. I shall enjoy it to the fullest."
   },
   {
    "id": "0087.087",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……ヒトゴトですね\n……思いきり。",
-   "en": ""
+   "en": "...You sure are treating this...\nas someone else's problem."
   },
   {
    "id": "0087.088",
@@ -666,14 +666,14 @@
    "speaker": "Mikage?",
    "voice": 560,
    "jp": "当然じゃ、\nおぬしたちは登場人物。\nわちきは読み手じゃからの。",
-   "en": ""
+   "en": "Naturally. Ye are the\ncharacters, and I am the reader."
   },
   {
    "id": "0087.089",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "無茶苦茶ですよぉ……。",
-   "en": ""
+   "en": "That's absurd..."
   },
   {
    "id": "0087.090",
@@ -681,35 +681,35 @@
    "speaker": "Mikage?",
    "voice": 561,
    "jp": "ふふふ……\n楽しみに待っておるぞ……！",
-   "en": ""
+   "en": "Ufufu... I shall be eagerly waiting...!"
   },
   {
    "id": "0087.091",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ……！",
-   "en": ""
+   "en": "Ah...!"
   },
   {
    "id": "0087.092",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは、あの本だ……",
-   "en": ""
+   "en": "This is that book..."
   },
   {
    "id": "0087.093",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "冒頭にヒナギクさんが出ているけど……\nそれ以外は白紙……",
-   "en": ""
+   "en": "Hinagiku-san appears at the\nbeginning, but... the rest is blank..."
   },
   {
    "id": "0087.094",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "つまり、コレを……\nヒナギクさんのところに\n持って行って……",
-   "en": ""
+   "en": "So I'm supposed to... take\nthis... to Hinagiku-san..."
   },
   {
    "id": "0087.095",
@@ -717,14 +717,14 @@
    "speaker": "Mikage?",
    "voice": 570,
    "jp": "当たぁりぃ〜。",
-   "en": ""
+   "en": "Riiight you are~"
   },
   {
    "id": "0087.096",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おわぁ！\n心臓に悪いですよ。",
-   "en": ""
+   "en": "Whoa! That's bad for my heart."
   },
   {
    "id": "0087.097",
@@ -732,14 +732,14 @@
    "speaker": "Mikage?",
    "voice": 571,
    "jp": "その本はヒナギクという娘の物語\n今回もわちきを楽しませておくれ。",
-   "en": ""
+   "en": "That book is the tale of the girl called\nHinagiku. Do amuse me again this time."
   },
   {
    "id": "0087.098",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、なぜ、こんなことを？",
-   "en": ""
+   "en": "But why are you doing this?"
   },
   {
    "id": "0087.099",
@@ -747,14 +747,14 @@
    "speaker": "Mikage?",
    "voice": 572,
    "jp": "前にも申したであろう？\nわちきが一人で夢を紡ぐのは\n退屈なのじゃ……",
-   "en": ""
+   "en": "Did I not tell ye before? Spinning\ndreams all by myself is a bore..."
   },
   {
    "id": "0087.100",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それは、前にも聞きましたが\nそれならば、僕たちを待つ必要は……",
-   "en": ""
+   "en": "You told me that before, but in that\ncase, why do you need to wait for us..."
   },
   {
    "id": "0087.101",
@@ -762,14 +762,14 @@
    "speaker": "Mikage?",
    "voice": 573,
    "jp": "おぬし、男のくせに細かいことを\n気にするでない……\nおなごは織細なのじゃ！",
-   "en": ""
+   "en": "Ye fret over such trifles for a\nman... A maiden's heart is delicate!"
   },
   {
    "id": "0087.102",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……",
-   "en": ""
+   "en": "R-Right..."
   },
   {
    "id": "0087.103",
@@ -777,35 +777,35 @@
    "speaker": "Mikage?",
    "voice": 574,
    "jp": "……では、わちきはいくぞえ。",
-   "en": ""
+   "en": "...Well then, I shall be off."
   },
   {
    "id": "0087.104",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ……！",
-   "en": ""
+   "en": "Ah...!"
   },
   {
    "id": "0087.105",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは、あの本だ……",
-   "en": ""
+   "en": "This is that book..."
   },
   {
    "id": "0087.106",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "冒頭に咲夜さんが出ているけど……\nそれ以外は白紙……",
-   "en": ""
+   "en": "Sakuya-san appears at the\nbeginning, but... the rest is blank..."
   },
   {
    "id": "0087.107",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "つまり、コレを……\n咲夜さんのところに\n持って行って……",
-   "en": ""
+   "en": "So I'm supposed to... take\nthis... to Sakuya-san..."
   },
   {
    "id": "0087.108",
@@ -813,14 +813,14 @@
    "speaker": "Mikage?",
    "voice": 579,
    "jp": "毎度の事じゃが\nその通りじゃ。",
-   "en": ""
+   "en": "Right as ever, I see."
   },
   {
    "id": "0087.109",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……お願いですから\n急に出てこないで下さい……",
-   "en": ""
+   "en": "...Please, I'm begging you, stop\npopping up out of nowhere..."
   },
   {
    "id": "0087.110",
@@ -828,14 +828,14 @@
    "speaker": "Mikage?",
    "voice": 580,
    "jp": "……ほほう、驚かんのだな\nさすがに慣れたのかえ？",
-   "en": ""
+   "en": "...Oho, no fright this time? Have\nye finally grown used to it?"
   },
   {
    "id": "0087.111",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええ……。",
-   "en": ""
+   "en": "Yes..."
   },
   {
    "id": "0087.112",
@@ -843,14 +843,14 @@
    "speaker": "Mikage?",
    "voice": 581,
    "jp": "ふふふ……残念じゃ\nおぬしが驚く姿もまた\n楽しみであったのに……。",
-   "en": ""
+   "en": "Ufufu... What a pity. I was looking\nforward to the look on your face..."
   },
   {
    "id": "0087.113",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0087.114",
@@ -858,35 +858,35 @@
    "speaker": "Mikage?",
    "voice": 582,
    "jp": "まぁ、その分、夢を楽しませて\nもらうことにするかのぅ……",
-   "en": ""
+   "en": "Well, I shall make up for it by\nenjoying the dream instead..."
   },
   {
    "id": "0087.115",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんか、いいように\n使われている気がする……",
-   "en": ""
+   "en": "I feel like I'm being used..."
   },
   {
    "id": "0087.116",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは、あの本だ……",
-   "en": ""
+   "en": "This is that book..."
   },
   {
    "id": "0087.117",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "冒頭に伊澄さんが出ているけど……\nそれ以外は白紙……",
-   "en": ""
+   "en": "Isumi-san appears at the\nbeginning, but... the rest is blank..."
   },
   {
    "id": "0087.118",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "つまり、コレを……\n伊澄さんのところに\n持って行って……",
-   "en": ""
+   "en": "So I'm supposed to... take\nthis... to Isumi-san..."
   },
   {
    "id": "0087.119",
@@ -894,14 +894,14 @@
    "speaker": "Mikage?",
    "voice": 558,
    "jp": "正解じゃ！",
-   "en": ""
+   "en": "Correct!"
   },
   {
    "id": "0087.120",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "相変わらずですね……",
-   "en": ""
+   "en": "Same as always, huh..."
   },
   {
    "id": "0087.121",
@@ -909,14 +909,14 @@
    "speaker": "Mikage?",
    "voice": 596,
    "jp": "それだけ、わちきも楽しめて\nおるということじゃ。",
-   "en": ""
+   "en": "It only means I am enjoying\nmyself that much."
   },
   {
    "id": "0087.122",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……ホントに\n皆さんの夢を完結させたら\n助けてくれるんですよね？",
-   "en": ""
+   "en": "Sigh... You really will help them if\nI finish everyone's dreams, right?"
   },
   {
    "id": "0087.123",
@@ -924,14 +924,14 @@
    "speaker": "Mikage?",
    "voice": 597,
    "jp": "む！？",
-   "en": ""
+   "en": "Hm?!"
   },
   {
    "id": "0087.124",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ど、どうしました？",
-   "en": ""
+   "en": "W-What's wrong?"
   },
   {
    "id": "0087.125",
@@ -939,14 +939,14 @@
    "speaker": "Mikage?",
    "voice": 598,
    "jp": "この物語は一筋縄ではいかんようじゃ。\n注意めされよ。",
-   "en": ""
+   "en": "This story will not be so\nsimple, it seems. Take care."
   },
   {
    "id": "0087.126",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ！",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "0087.127",
@@ -954,42 +954,42 @@
    "speaker": "Mikage?",
    "voice": 599,
    "jp": "では、頑張るのだぞ！",
-   "en": ""
+   "en": "Now then, do your best!"
   },
   {
    "id": "0087.128",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いいように質問を\nはぐらかされた……",
-   "en": ""
+   "en": "She dodged my question so neatly..."
   },
   {
    "id": "0087.129",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "っていうか、白紙だよなこれ……\nミカゲさんは夢の終わりが\n見えているのか？",
-   "en": ""
+   "en": "Come to think of it, this is blank... Can\nMikage-san see how the dreams end?"
   },
   {
    "id": "0087.130",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは、あの本だ……",
-   "en": ""
+   "en": "This is that book..."
   },
   {
    "id": "0087.131",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "冒頭に西沢さんが出ているけど……\nそれ以外は白紙……",
-   "en": ""
+   "en": "Nishizawa-san appears at the\nbeginning, but... the rest is blank..."
   },
   {
    "id": "0087.132",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "つまり、コレを……\n西沢さんのところに\n持って行って……",
-   "en": ""
+   "en": "So I'm supposed to... take\nthis... to Nishizawa-san..."
   },
   {
    "id": "0087.133",
@@ -997,7 +997,7 @@
    "speaker": "Mikage?",
    "voice": 606,
    "jp": "どれ、見せてくりゃれ？",
-   "en": ""
+   "en": "Come, let me have a look."
   },
   {
    "id": "0087.134",
@@ -1005,14 +1005,14 @@
    "speaker": "Mikage?",
    "voice": 607,
    "jp": "ふむ、西沢という\n娘の物語で正解じゃな。",
-   "en": ""
+   "en": "Hmm, 'tis indeed the tale of\nthe girl called Nishizawa."
   },
   {
    "id": "0087.135",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……登場パターンを\n変えてきましたね……",
-   "en": ""
+   "en": "...You've changed up your entrance..."
   },
   {
    "id": "0087.136",
@@ -1020,14 +1020,14 @@
    "speaker": "Mikage?",
    "voice": 608,
    "jp": "些細なことは気にするでない……\nしかし、意外じゃのう。\nこの娘、こういう話が好みか……。",
-   "en": ""
+   "en": "Mind not such trifles... But\nhow unexpected. So this girl\nfancies this sort of tale..."
   },
   {
    "id": "0087.137",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええ！\n一体、どんな話なんですか？",
-   "en": ""
+   "en": "Huh?! What kind of story is it?"
   },
   {
    "id": "0087.138",
@@ -1035,14 +1035,14 @@
    "speaker": "Mikage?",
    "voice": 609,
    "jp": "それは行ってのお楽しみじゃて\n頑張るのじゃぞ。",
-   "en": ""
+   "en": "That ye shall see when ye\nget there. Do your best."
   },
   {
    "id": "0087.139",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Sigh..."
   },
   {
    "id": "0087.140",
@@ -1050,7 +1050,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "（あれ、なんでこんな所に\n　色違いの本が……）",
-   "en": ""
+   "en": "(Huh, why is there a book of\na different color here...?)"
   },
   {
    "id": "0087.141",
@@ -1058,7 +1058,7 @@
    "speaker": "Hayate",
    "voice": 269,
    "jp": "（どこかに、この本と同じ本が\n　並んでいるかもしれないし\n　見つけたら戻しておこう）",
-   "en": ""
+   "en": "(There might be a matching book shelved\nsomewhere. I'll put it back if I find it.)"
   },
   {
    "id": "0087.142",
@@ -1066,7 +1066,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（ここだけ、何か雰囲気が\n　違う気がする……）",
-   "en": ""
+   "en": "(Something about the atmosphere\nfeels different here...)"
   },
   {
    "id": "0087.143",
@@ -1074,7 +1074,7 @@
    "speaker": "Hayate",
    "voice": 271,
    "jp": "（あ、この本の色は……\n　さっきの本はココの本だったのか）",
-   "en": ""
+   "en": "(Ah, this book's color... So that\nbook from earlier belonged here.)"
   },
   {
    "id": "0087.144",
@@ -1082,7 +1082,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "（あれ、なんでこんな所に\n　色違いの本が……）",
-   "en": ""
+   "en": "(Huh, why is there a book of\na different color here...?)"
   },
   {
    "id": "0087.145",
@@ -1090,7 +1090,7 @@
    "speaker": "Hayate",
    "voice": 269,
    "jp": "（どこかに、この本と同じ本が\n　並んでいるかもしれないし\n　見つけたら戻しておこう）",
-   "en": ""
+   "en": "(There might be a matching book shelved\nsomewhere. I'll put it back if I find it.)"
   },
   {
    "id": "0087.146",
@@ -1098,7 +1098,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（ここだけ、何か雰囲気が\n　違う気がする……）",
-   "en": ""
+   "en": "(Something about the atmosphere\nfeels different here...)"
   },
   {
    "id": "0087.147",
@@ -1106,7 +1106,7 @@
    "speaker": "Hayate",
    "voice": 271,
    "jp": "（あ、この本の色は……\n　さっきの本はココの本だったのか）",
-   "en": ""
+   "en": "(Ah, this book's color... So that\nbook from earlier belonged here.)"
   },
   {
    "id": "0087.148",
@@ -1114,7 +1114,7 @@
    "speaker": "Hayate",
    "voice": 277,
    "jp": "（あれ、この彫像\n　動くぞ……）",
-   "en": ""
+   "en": "(Huh, this statue moves...)"
   },
   {
    "id": "0087.149",
@@ -1122,7 +1122,7 @@
    "speaker": "Hayate",
    "voice": 277,
    "jp": "（あれ、この彫像\n　動くぞ……）",
-   "en": ""
+   "en": "(Huh, this statue moves...)"
   },
   {
    "id": "0087.150",
@@ -1130,7 +1130,7 @@
    "speaker": "Hayate",
    "voice": 289,
    "jp": "（！？\n　どこかで物音がしたような気が……）",
-   "en": ""
+   "en": "(?! I thought I heard a noise somewhere...)"
   },
   {
    "id": "0087.151",
@@ -1138,7 +1138,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（書庫に変わったことが\n　起きていないか調べてみようかな）",
-   "en": ""
+   "en": "(Maybe I should check whether anything\nstrange is happening in the library.)"
   },
   {
    "id": "0087.152",
@@ -1146,7 +1146,7 @@
    "speaker": "Hayate",
    "voice": 277,
    "jp": "（あれ、この彫像\n　動くぞ……）",
-   "en": ""
+   "en": "(Huh, this statue moves...)"
   },
   {
    "id": "0087.153",
@@ -1154,7 +1154,7 @@
    "speaker": "Hayate",
    "voice": 277,
    "jp": "（あれ、この彫像\n　動くぞ……）",
-   "en": ""
+   "en": "(Huh, this statue moves...)"
   },
   {
    "id": "0087.154",
@@ -1162,7 +1162,7 @@
    "speaker": "Hayate",
    "voice": 289,
    "jp": "（！？\n　どこかで物音がしたような気が……）",
-   "en": ""
+   "en": "(?! I thought I heard a noise somewhere...)"
   },
   {
    "id": "0087.155",
@@ -1170,7 +1170,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（書庫に変わったことが\n　起きていないか調べてみようかな）",
-   "en": ""
+   "en": "(Maybe I should check whether anything\nstrange is happening in the library.)"
   },
   {
    "id": "0087.156",
@@ -1178,7 +1178,7 @@
    "speaker": "Hayate",
    "voice": 289,
    "jp": "（！？\n　どこかで物音がしたような気が……）",
-   "en": ""
+   "en": "(?! I thought I heard a noise somewhere...)"
   },
   {
    "id": "0087.157",
@@ -1186,7 +1186,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（書庫に変わったことが\n　起きていないか調べてみようかな）",
-   "en": ""
+   "en": "(Maybe I should check whether anything\nstrange is happening in the library.)"
   },
   {
    "id": "0087.158",
@@ -1194,7 +1194,7 @@
    "speaker": "Hayate",
    "voice": 247,
    "jp": "（とりあえず、彫像を\n　動かしてみましたが……）",
-   "en": ""
+   "en": "(Well, I tried moving the statue, but...)"
   },
   {
    "id": "0087.159",
@@ -1202,7 +1202,7 @@
    "speaker": "Hayate",
    "voice": 274,
    "jp": "（何も起きませんね……）",
-   "en": ""
+   "en": "(Nothing happened...)"
   },
   {
    "id": "0087.160",
@@ -1210,7 +1210,7 @@
    "speaker": "Hayate",
    "voice": 289,
    "jp": "（あ、あれっ！？\n　動かなくなったぞ……）",
-   "en": ""
+   "en": "(H-Huh?! It won't move anymore...)"
   },
   {
    "id": "0087.161",
@@ -1218,7 +1218,7 @@
    "speaker": "Hayate",
    "voice": 303,
    "jp": "（仕方ありませんね\n　他の場所を調べましょう）",
-   "en": ""
+   "en": "(Oh well. Let's check somewhere else.)"
   },
   {
    "id": "0087.162",
@@ -1226,7 +1226,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "（あ、あからさまに怪しいですね……\n　やっぱりこれも動かしたりすると\n　何かあるんでしょうか……）",
-   "en": ""
+   "en": "(Th-That's blatantly suspicious... I bet\nsomething happens if I move this too...)"
   },
   {
    "id": "0087.163",
@@ -1234,7 +1234,7 @@
    "speaker": "Hayate",
    "voice": 264,
    "jp": "（とりあえず、持って行こうかな）",
-   "en": ""
+   "en": "(I'll take it with me for now.)"
   },
   {
    "id": "0087.164",
@@ -1242,7 +1242,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "（あ、あからさまに怪しいですね……\n　やっぱりこれも動かしたりすると\n　何かあるんでしょうか……）",
-   "en": ""
+   "en": "(Th-That's blatantly suspicious... I bet\nsomething happens if I move this too...)"
   },
   {
    "id": "0087.165",
@@ -1250,7 +1250,7 @@
    "speaker": "Hayate",
    "voice": 264,
    "jp": "（とりあえず、持って行こうかな）",
-   "en": ""
+   "en": "(I'll take it with me for now.)"
   },
   {
    "id": "0087.166",
@@ -1258,7 +1258,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "他の場所を調べましょう",
-   "en": ""
+   "en": "Let's check somewhere else."
   },
   {
    "id": "0087.167",
@@ -1266,7 +1266,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "（あ、あからさまに怪しいですね……\n　やっぱりこれも動かしたりすると\n　何かあるんでしょうか……）",
-   "en": ""
+   "en": "(Th-That's blatantly suspicious... I bet\nsomething happens if I move this too...)"
   },
   {
    "id": "0087.168",
@@ -1274,7 +1274,7 @@
    "speaker": "Hayate",
    "voice": 264,
    "jp": "（とりあえず、持って行こうかな）",
-   "en": ""
+   "en": "(I'll take it with me for now.)"
   },
   {
    "id": "0087.169",
@@ -1282,7 +1282,7 @@
    "speaker": "Hayate",
    "voice": 262,
    "jp": "（あ、もしかしたら\n　持っている宝玉を\n　置けるかもしれない……）",
-   "en": ""
+   "en": "(Ah, maybe I can place the\nOrb I'm carrying here...)"
   },
   {
    "id": "0087.170",
@@ -1290,7 +1290,7 @@
    "speaker": "Hayate",
    "voice": 269,
    "jp": "（置いてみようかな……）",
-   "en": ""
+   "en": "(Maybe I'll try putting it here...)"
   },
   {
    "id": "0087.171",
@@ -1298,7 +1298,7 @@
    "speaker": "Hayate",
    "voice": 289,
    "jp": "（！？\n　どこかで物音がしたような気が……）",
-   "en": ""
+   "en": "(?! I thought I heard a noise somewhere...)"
   },
   {
    "id": "0087.172",
@@ -1306,7 +1306,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（書庫に変わったことが\n　起きていないか調べてみようかな）",
-   "en": ""
+   "en": "(Maybe I should check whether anything\nstrange is happening in the library.)"
   },
   {
    "id": "0087.173",
@@ -1314,7 +1314,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "（あ、あからさまに怪しいですね……\n　やっぱりこれも動かしたりすると\n　何かあるんでしょうか……）",
-   "en": ""
+   "en": "(Th-That's blatantly suspicious... I bet\nsomething happens if I move this too...)"
   },
   {
    "id": "0087.174",
@@ -1322,7 +1322,7 @@
    "speaker": "Hayate",
    "voice": 264,
    "jp": "（とりあえず、持って行こうかな）",
-   "en": ""
+   "en": "(I'll take it with me for now.)"
   },
   {
    "id": "0087.175",
@@ -1330,7 +1330,7 @@
    "speaker": "Hayate",
    "voice": 262,
    "jp": "（あ、もしかしたら\n　持っている宝玉を\n　置けるかもしれない……）",
-   "en": ""
+   "en": "(Ah, maybe I can place the\nOrb I'm carrying here...)"
   },
   {
    "id": "0087.176",
@@ -1338,7 +1338,7 @@
    "speaker": "Hayate",
    "voice": 269,
    "jp": "（置いてみようかな……）",
-   "en": ""
+   "en": "(Maybe I'll try putting it here...)"
   },
   {
    "id": "0087.177",
@@ -1346,7 +1346,7 @@
    "speaker": "Hayate",
    "voice": 289,
    "jp": "（！？\n　どこかで物音がしたような気が……）",
-   "en": ""
+   "en": "(?! I thought I heard a noise somewhere...)"
   },
   {
    "id": "0087.178",
@@ -1354,7 +1354,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（書庫に変わったことが\n　起きていないか調べてみようかな）",
-   "en": ""
+   "en": "(Maybe I should check whether anything\nstrange is happening in the library.)"
   },
   {
    "id": "0087.179",
@@ -1362,7 +1362,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（なにか、丸い物が置ける\n　台座みたいですね……）",
-   "en": ""
+   "en": "(It looks like a pedestal for\nsetting something round on...)"
   },
   {
    "id": "0087.180",
@@ -1370,7 +1370,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（うーん、他にも置ける台座が\n　あるかもしれない……）",
-   "en": ""
+   "en": "(Hmm, there might be other\npedestals to put things on...)"
   },
   {
    "id": "0087.181",
@@ -1378,7 +1378,7 @@
    "speaker": "Hayate",
    "voice": 262,
    "jp": "（あ、もしかしたら\n　持っている宝玉を\n　置けるかもしれない……）",
-   "en": ""
+   "en": "(Ah, maybe I can place the\nOrb I'm carrying here...)"
   },
   {
    "id": "0087.182",
@@ -1386,7 +1386,7 @@
    "speaker": "Hayate",
    "voice": 269,
    "jp": "（置いてみようかな……）",
-   "en": ""
+   "en": "(Maybe I'll try putting it here...)"
   },
   {
    "id": "0087.183",
@@ -1394,7 +1394,7 @@
    "speaker": "Hayate",
    "voice": 262,
    "jp": "（あ、もしかしたら\n　持っている宝玉を\n　置けるかもしれない……）",
-   "en": ""
+   "en": "(Ah, maybe I can place the\nOrb I'm carrying here...)"
   },
   {
    "id": "0087.184",
@@ -1402,7 +1402,7 @@
    "speaker": "Hayate",
    "voice": 269,
    "jp": "（置いてみようかな……）",
-   "en": ""
+   "en": "(Maybe I'll try putting it here...)"
   },
   {
    "id": "0087.185",
@@ -1410,7 +1410,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（うーん、他にも置ける台座が\n　あるかもしれない……）",
-   "en": ""
+   "en": "(Hmm, there might be other\npedestals to put things on...)"
   },
   {
    "id": "0087.186",
@@ -1418,7 +1418,7 @@
    "speaker": "Hayate",
    "voice": 289,
    "jp": "（！？\n　どこかで物音がしたような気が……）",
-   "en": ""
+   "en": "(?! I thought I heard a noise somewhere...)"
   },
   {
    "id": "0087.187",
@@ -1426,7 +1426,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（書庫に変わったことが\n　起きていないか調べてみようかな）",
-   "en": ""
+   "en": "(Maybe I should check whether anything\nstrange is happening in the library.)"
   },
   {
    "id": "0087.188",
@@ -1434,7 +1434,7 @@
    "speaker": "Hayate",
    "voice": 289,
    "jp": "（！？\n　どこかで物音がしたような気が……）",
-   "en": ""
+   "en": "(?! I thought I heard a noise somewhere...)"
   },
   {
    "id": "0087.189",
@@ -1442,7 +1442,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（書庫に変わったことが\n　起きていないか調べてみようかな）",
-   "en": ""
+   "en": "(Maybe I should check whether anything\nstrange is happening in the library.)"
   }
  ]
 }

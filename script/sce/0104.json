@@ -7,7 +7,7 @@
    "speaker": "Isumi",
    "voice": 2111,
    "jp": "あの……、\n勇者様ご一行ですね？",
-   "en": ""
+   "en": "Excuse me... You are the honorable\nhero and company, are you not?"
   },
   {
    "id": "0104.001",
@@ -15,14 +15,14 @@
    "speaker": "Nagi",
    "voice": 2131,
    "jp": "いかにも！\n勇者ナギと我が騎士ハヤテだ！",
-   "en": ""
+   "en": "Indeed! Nagi the hero\nand my knight, Hayate!"
   },
   {
    "id": "0104.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうも。\nところで、あなたは……？",
-   "en": ""
+   "en": "Hello. And you are...?"
   },
   {
    "id": "0104.003",
@@ -30,7 +30,7 @@
    "speaker": "Isumi",
    "voice": 2112,
    "jp": "私は……。",
-   "en": ""
+   "en": "I am..."
   },
   {
    "id": "0104.004",
@@ -38,7 +38,7 @@
    "speaker": "Isumi",
    "voice": 2113,
    "jp": "はて、何だったでしょう……。",
-   "en": ""
+   "en": "Hmm, what was it again..."
   },
   {
    "id": "0104.005",
@@ -53,7 +53,7 @@
    "speaker": "Nagi",
    "voice": 2132,
    "jp": "どこからどう見ても、\n魔法使いの格好にしか見えぬが……",
-   "en": ""
+   "en": "From every angle, you look\nlike nothing but a wizard..."
   },
   {
    "id": "0104.007",
@@ -61,7 +61,7 @@
    "speaker": "Isumi",
    "voice": 2114,
    "jp": "あ、そうでした……。",
-   "en": ""
+   "en": "Oh, that is right..."
   },
   {
    "id": "0104.008",
@@ -69,14 +69,14 @@
    "speaker": "Isumi",
    "voice": 2115,
    "jp": "ごきげんよう。\n私は、魔女ッ子伊澄と申します。",
-   "en": ""
+   "en": "Good day to you. I am\nIsumi the Little Witch."
   },
   {
    "id": "0104.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ま、魔女ッ子！？\nっていうか、ごきげんようって……）",
-   "en": ""
+   "en": "(L-Little Witch?! And what's\nwith \"good day to you\"...)"
   },
   {
    "id": "0104.010",
@@ -84,7 +84,7 @@
    "speaker": "Isumi",
    "voice": 2116,
    "jp": "あなた方を手助けするために、\nここで待っておりました。",
-   "en": ""
+   "en": "I have been waiting here to assist you."
   },
   {
    "id": "0104.011",
@@ -92,7 +92,7 @@
    "speaker": "Nagi",
    "voice": 2133,
    "jp": "手助けだと？",
-   "en": ""
+   "en": "Assist us?"
   },
   {
    "id": "0104.012",
@@ -100,21 +100,21 @@
    "speaker": "Isumi",
    "voice": 2117,
    "jp": "はい……私の瞬間移動魔法\n『マッハエンドロール』で、\n魔王の下に、送り届けて差し上げます",
-   "en": ""
+   "en": "Yes... With my teleportation\nspell, \"Mach End Roll,\" I shall\ndeliver you to the Demon Lord."
   },
   {
    "id": "0104.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さんが……、\nテレポート魔法……？）",
-   "en": ""
+   "en": "(Isumi-san... using a teleport spell...?)"
   },
   {
    "id": "0104.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（しかも、魔法の名前からして\n何かイヤな予感が……）",
-   "en": ""
+   "en": "(And just from the spell's name, I\nhave a bad feeling about this...)"
   },
   {
    "id": "0104.015",
@@ -122,14 +122,14 @@
    "speaker": "Isumi",
    "voice": 2118,
    "jp": "どうかなさいましたか？\nハヤテ様？",
-   "en": ""
+   "en": "Is something the matter, Hayate-sama?"
   },
   {
    "id": "0104.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ！\nなんでもありません！\n是非、お願いします。",
-   "en": ""
+   "en": "No! Nothing at all! Yes, please."
   },
   {
    "id": "0104.017",
@@ -137,7 +137,7 @@
    "speaker": "Isumi",
    "voice": 2119,
    "jp": "では、『マッハエンドロール』の\n使用法を、説明します。",
-   "en": ""
+   "en": "Then I shall explain how\nto use \"Mach End Roll.\""
   },
   {
    "id": "0104.018",
@@ -152,7 +152,7 @@
    "speaker": "Isumi",
    "voice": 2120,
    "jp": "この魔法は、\n誰かが思い描いた人物や\n場所に瞬間移動できます。",
-   "en": ""
+   "en": "This spell teleports you to any person or\nplace that someone pictures in their mind."
   },
   {
    "id": "0104.020",
@@ -160,7 +160,7 @@
    "speaker": "Nagi",
    "voice": 2134,
    "jp": "ほほう。",
-   "en": ""
+   "en": "Oho."
   },
   {
    "id": "0104.021",
@@ -168,14 +168,14 @@
    "speaker": "Isumi",
    "voice": 2121,
    "jp": "ですから、お２人のどちらかが、\n魔王のことをイメージしてくだされば\nその場所に瞬間移動できます。",
-   "en": ""
+   "en": "So if either of you pictures the Demon\nLord, I can teleport you to where he is."
   },
   {
    "id": "0104.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……\n僕、魔王のこと、\n何も知らないんですけど……。",
-   "en": ""
+   "en": "Um... I don't know anything\nabout the Demon Lord, though..."
   },
   {
    "id": "0104.023",
@@ -183,7 +183,7 @@
    "speaker": "Nagi",
    "voice": 2135,
    "jp": "ウム！\n私も知らん！",
-   "en": ""
+   "en": "Mm! Neither do I!"
   },
   {
    "id": "0104.024",
@@ -198,7 +198,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの？\n伊澄さん？",
-   "en": ""
+   "en": "Um? Isumi-san?"
   },
   {
    "id": "0104.026",
@@ -206,7 +206,7 @@
    "speaker": "Nagi",
    "voice": 2136,
    "jp": "おーい！\nどうした？\n魔女ッ子？",
-   "en": ""
+   "en": "Heeey! What's wrong, Little Witch?"
   },
   {
    "id": "0104.027",
@@ -214,7 +214,7 @@
    "speaker": "Isumi",
    "voice": 2123,
    "jp": "オロオロオロオロ。\nどうしましょう。",
-   "en": ""
+   "en": "*fluster, fluster*... What shall I do?"
   },
   {
    "id": "0104.028",
@@ -222,7 +222,7 @@
    "speaker": "Nagi",
    "voice": 2137,
    "jp": "大丈夫か？\nなんだか頼りないなあ……。",
-   "en": ""
+   "en": "Are you all right? You're\nnot very reliable, are you..."
   },
   {
    "id": "0104.029",
@@ -230,14 +230,14 @@
    "speaker": "Isumi",
    "voice": 2124,
    "jp": "む！\nこうなったら、奥の手です。",
-   "en": ""
+   "en": "Hm! In that case, I will use my trump card."
   },
   {
    "id": "0104.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何かあるんですか？",
-   "en": ""
+   "en": "You have something?"
   },
   {
    "id": "0104.031",
@@ -245,14 +245,14 @@
    "speaker": "Isumi",
    "voice": 2125,
    "jp": "『ロシアンテレポート』です。\n６回に１回は、\nズドンと正しい場所にたどり着けます。",
-   "en": ""
+   "en": "\"Russian Teleport.\" One time in six, you\narrive at the right place with a bang."
   },
   {
    "id": "0104.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ズ、ズドンですか……。",
-   "en": ""
+   "en": "W-With a bang...?"
   },
   {
    "id": "0104.033",
@@ -260,21 +260,21 @@
    "speaker": "Isumi",
    "voice": 2126,
    "jp": "私の知る限りだと、\n一発目で当たる方が多いようで……。\n極楽とかに。",
-   "en": ""
+   "en": "As far as I know, most people hit on\nthe first shot... Paradise, and such."
   },
   {
    "id": "0104.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いやいやいや。\nどう考えても、\n死亡フラグの予感が……。）",
-   "en": ""
+   "en": "(No no no. Any way you look\nat it, that's a death flag...)"
   },
   {
    "id": "0104.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "や、やめておきましょう。",
-   "en": ""
+   "en": "L-Let's not."
   },
   {
    "id": "0104.036",
@@ -282,7 +282,7 @@
    "speaker": "Isumi",
    "voice": 2127,
    "jp": "……そうですか。",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "0104.037",
@@ -290,7 +290,7 @@
    "speaker": "Nagi",
    "voice": 2138,
    "jp": "ウム！\n気を落とすな、伊澄。\nここは勇者ナギにお任せなのだ！",
-   "en": ""
+   "en": "Mm! Don't lose heart, Isumi.\nLeave it to Nagi the hero!"
   },
   {
    "id": "0104.038",
@@ -298,7 +298,7 @@
    "speaker": "Nagi",
    "voice": 2139,
    "jp": "武装ーーーーーーー！",
-   "en": ""
+   "en": "Busouuuuuuu!"
   },
   {
    "id": "0104.039",
@@ -306,7 +306,7 @@
    "speaker": "Nagi",
    "voice": 2140,
    "jp": "神姫ーーーーーー！！",
-   "en": ""
+   "en": "Shinkiiiiii!!"
   },
   {
    "id": "0104.040",
@@ -314,7 +314,7 @@
    "speaker": "Isumi",
    "voice": 2128,
    "jp": "まぁ……。",
-   "en": ""
+   "en": "My..."
   },
   {
    "id": "0104.041",
@@ -322,14 +322,14 @@
    "speaker": "Nagi",
    "voice": 2141,
    "jp": "通称・武装神姫ナギ。ゲームの天才だ。\n私のような天才ゲーマーでなければ、\n百戦錬磨の兵どものリーダーは務まらん！",
-   "en": ""
+   "en": "Known as Busou Shinki Nagi. A gaming\ngenius. Only a genius gamer like me can\nlead a band of battle-hardened warriors!"
   },
   {
    "id": "0104.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……、\nそれで……、\nどうするんですか、お嬢様？",
-   "en": ""
+   "en": "Um... so... what are you\ngoing to do, Milady?"
   },
   {
    "id": "0104.043",
@@ -337,14 +337,14 @@
    "speaker": "Nagi",
    "voice": 2142,
    "jp": "ウム！\nとりあえず変身してみただけだ！\n特に意味はない！",
-   "en": ""
+   "en": "Mm! I just transformed for the heck\nof it! It doesn't mean anything!"
   },
   {
    "id": "0104.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん、\n他に方法はないんですか？",
-   "en": ""
+   "en": "Isumi-san, isn't there any other way?"
   },
   {
    "id": "0104.045",
@@ -352,7 +352,7 @@
    "speaker": "Isumi",
    "voice": 2129,
    "jp": "そうですね……、\nでは魔王がどういう人物か、\n予想してみるのは、どうでしょう？",
-   "en": ""
+   "en": "Let me see... Then how about guessing\nwhat sort of person the Demon Lord is?"
   },
   {
    "id": "0104.046",
@@ -360,14 +360,14 @@
    "speaker": "Nagi",
    "voice": 2143,
    "jp": "魔王を予想？",
-   "en": ""
+   "en": "Guess the Demon Lord?"
   },
   {
    "id": "0104.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そうか……。\nここはお嬢様の夢の中……。\n魔王もお嬢様が思い描いた人物だ。）",
-   "en": ""
+   "en": "(I see... This is Milady's dream... The Demon\nLord is someone Milady imagined, too.)"
   },
   {
    "id": "0104.048",
@@ -375,21 +375,21 @@
    "speaker": "Nagi",
    "voice": 2144,
    "jp": "ん？\nどうした？\nハヤテ？",
-   "en": ""
+   "en": "Hm? What is it, Hayate?"
   },
   {
    "id": "0104.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様が、\n具体的に魔王のことをイメージすれば、\nそれがこの世界の魔王になるのかも）",
-   "en": ""
+   "en": "(If Milady pictures the Demon Lord\nclearly, maybe that will become\nthe Demon Lord of this world.)"
   },
   {
    "id": "0104.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん。\nその手でいきましょう。",
-   "en": ""
+   "en": "Isumi-san. Let's go with that."
   },
   {
    "id": "0104.051",
@@ -397,7 +397,7 @@
    "speaker": "Isumi",
    "voice": 2130,
    "jp": "わかりました。\nでは、\nお互い手をつないで円になってください。",
-   "en": ""
+   "en": "Very well. Then, everyone, please\njoin hands and form a circle."
   }
  ]
 }

@@ -5,25 +5,25 @@
    "id": "0296.n00",
    "form": "place",
    "jp": "廊下\n",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "0296.n01",
    "form": "place",
    "jp": "大会議室\n",
-   "en": ""
+   "en": "Main Conference Room"
   },
   {
    "id": "0296.n02",
    "form": "place",
    "jp": "空き部屋\n",
-   "en": ""
+   "en": "Empty Room"
   },
   {
    "id": "0296.n03",
    "form": "place",
    "jp": "屋上・出入り口\n",
-   "en": ""
+   "en": "Rooftop Exit"
   },
   {
    "id": "0296.000",
@@ -31,7 +31,7 @@
    "speaker": "Sakuya",
    "voice": 5099,
    "jp": "西沢さんも助けたことやし\n他の皆も助けようやないか！",
-   "en": ""
+   "en": "Now that we've rescued Nishizawa-san,\nlet's go save the rest of 'em too!"
   },
   {
    "id": "0296.001",
@@ -46,14 +46,14 @@
    "speaker": "Ayumu",
    "voice": 5091,
    "jp": "よーし、頑張って捜索するぞ！",
-   "en": ""
+   "en": "All right, I'm gonna search my hardest!"
   },
   {
    "id": "0296.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、西沢さん\nそっちは戻っちゃいますよ……",
-   "en": ""
+   "en": "Ah, Nishizawa-san, that\nway takes us back..."
   },
   {
    "id": "0296.004",
@@ -61,14 +61,14 @@
    "speaker": "Ayumu",
    "voice": 5092,
    "jp": "あわわ……危ない危ない……",
-   "en": ""
+   "en": "Whoa whoa... That was\nclose, that was close..."
   },
   {
    "id": "0296.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さん、大丈夫かなぁ……）",
-   "en": ""
+   "en": "(Is Nishizawa-san going to be okay...?)"
   }
  ]
 }

@@ -89,7 +89,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | キーワード | keyword | | the second kind of collectible (pause menu) | |
 | 執事 | butler | | | |
 | 生徒会長 | student council president / President | | Hinagiku | |
-| 生徒会長さん | Madam President / Miss President | | as a form of address (not "president-san") | || 魔王 | Demon Lord | | Nagi's dream (fantasy RPG) | Maou |
+| 生徒会長さん | Madam President / Miss President | | as a form of address (not "president-san") | |
+| 魔王 | Demon Lord | | Nagi's dream (fantasy RPG) | Maou |
+| 魔王さん | Demon Lord | | a title: no "-san" ("Mr. Demon Lord" if the politeness matters) | Demon Lord-san |
+| クラウス司祭 | Father Klaus | | Nagi's dream | |
+| メイド僧侶 | Maid Priest | | Maria's class in Nagi's dream | |
+| 魔王四天王 | Four Heavenly Kings | | "the Demon Lord's Four Heavenly Kings" | |
+| 勇者様 | hero | | a title: no "-sama" ("O Hero", "Lord Hero", "the honorable hero") | Hero-sama |
 | 勇者 | hero | | | |
 | お嬢様勇者 | Lady Hero | | Nagi's title in her RPG dream | |
 | 武装神姫 | Busou Shinki / Shinki | | real figure line (Konami) Nagi parodies when she transforms; "Shinki" alone only in the 135 px anime list | |
@@ -98,7 +104,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 執事騎士 | Butler Knight | | | |
 | エイト | Eight | | the robot from the series | |
 | 怪盗義賊団 | Phantom Thieves | | Sakuya's dream: her gang of Robin Hood-style thieves ("noble" where the line stresses it) | |
-| 怪盗 | phantom thief | | | |
+| 怪盗 | phantom thief / phantom thieves | | | |
+| 宝物庫 | Treasure Vault / vault | | 宝物安置所/安置室 too; "the vault" in dialogue | |
 | 怪盗倶楽部 | Phantom Thief Club | | the girls' club by day (Sakuya's dream) | |
 | 予告状 | calling card | | | |
 | ハヤ太 | Hayata | | the student council trio's nickname for Hayate: ハヤ太くん = Hayata-kun | |

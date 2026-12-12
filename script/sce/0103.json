@@ -7,14 +7,14 @@
    "speaker": "Sakuya",
    "voice": 2091,
    "jp": "なあ、\nあんたらやろ？\n噂の勇者様ご一行は。",
-   "en": ""
+   "en": "Hey, it's you guys, ain't it?\nThe famous hero and company."
   },
   {
    "id": "0103.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい。\nそうですけど……。",
-   "en": ""
+   "en": "Yes, that's us, but..."
   },
   {
    "id": "0103.002",
@@ -22,7 +22,7 @@
    "speaker": "Sakuya",
    "voice": 2092,
    "jp": "うちは咲夜。\nこう見えても、\nスゴ腕のシーフなんやで！",
-   "en": ""
+   "en": "I'm Sakuya. Might not look\nit, but I'm a crack thief!"
   },
   {
    "id": "0103.003",
@@ -30,7 +30,7 @@
    "speaker": "Nagi",
    "voice": 2076,
    "jp": "そのスゴ腕のシーフが何の用だ？",
-   "en": ""
+   "en": "And what does this crack thief want?"
   },
   {
    "id": "0103.004",
@@ -38,14 +38,14 @@
    "speaker": "Sakuya",
    "voice": 2093,
    "jp": "へっへー。うちなー、\n魔王の所へ行く抜け道知っとるんやけど、\n興味あらへん？",
-   "en": ""
+   "en": "Heh heh. See, I know a shortcut to the\nDemon Lord's place. Ya interested?"
   },
   {
    "id": "0103.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（咲夜さんの抜け道か……。\n何か不安が？）",
-   "en": ""
+   "en": "(A shortcut from Sakuya-san,\nhuh... Why do I feel uneasy?)"
   },
   {
    "id": "0103.006",
@@ -53,14 +53,14 @@
    "speaker": "Sakuya",
    "voice": 2094,
    "jp": "ん？\n今、何か考えへんかった？",
-   "en": ""
+   "en": "Hm? Were ya just thinkin' somethin'?"
   },
   {
    "id": "0103.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、何にも！\nお嬢様、せっかくだし\n案内してもらいましょうか？",
-   "en": ""
+   "en": "No, nothing at all! Milady,\nsince she's offering, shall we\nhave her show us the way?"
   },
   {
    "id": "0103.008",
@@ -68,7 +68,7 @@
    "speaker": "Nagi",
    "voice": 2077,
    "jp": "ウム！\nそうだな。",
-   "en": ""
+   "en": "Mm! Let's."
   },
   {
    "id": "0103.009",
@@ -76,14 +76,14 @@
    "speaker": "Sakuya",
    "voice": 2095,
    "jp": "ほな、決まりやな。\nついてき、\nこっちや。",
-   "en": ""
+   "en": "All right, it's settled. Follow me, this way."
   },
   {
    "id": "0103.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それにしても、咲夜さん。",
-   "en": ""
+   "en": "Still, Sakuya-san."
   },
   {
    "id": "0103.011",
@@ -91,14 +91,14 @@
    "speaker": "Sakuya",
    "voice": 2096,
    "jp": "ん？\nなんや？",
-   "en": ""
+   "en": "Hm? What?"
   },
   {
    "id": "0103.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうして、\n僕たちに協力してくれるんですか？",
-   "en": ""
+   "en": "Why are you helping us?"
   },
   {
    "id": "0103.013",
@@ -106,7 +106,7 @@
    "speaker": "Sakuya",
    "voice": 2097,
    "jp": "んー、そやな。\n面白そうやったからかな？",
-   "en": ""
+   "en": "Hmm, lemme think. 'Cause\nit looked like fun, I guess?"
   },
   {
    "id": "0103.014",
@@ -114,7 +114,7 @@
    "speaker": "Nagi",
    "voice": 2078,
    "jp": "面白そう？",
-   "en": ""
+   "en": "Fun?"
   },
   {
    "id": "0103.015",
@@ -122,21 +122,21 @@
    "speaker": "Sakuya",
    "voice": 2098,
    "jp": "そや。\nもちろん礼ももらうで。\n魔王倒してからで、ええけど。",
-   "en": ""
+   "en": "Yup. 'Course, I'm gonna want\na reward. After ya beat the\nDemon Lord's fine, though."
   },
   {
    "id": "0103.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ハハハ……\nしっかりしてますね。",
-   "en": ""
+   "en": "Hahaha... You don't miss a trick, do you?"
   },
   {
    "id": "0103.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "クククク……\nハハハハ……\nフハハハハハ！",
-   "en": ""
+   "en": "Hehehehe... Hahahaha... Bwahahahaha!"
   },
   {
    "id": "0103.018",
@@ -144,7 +144,7 @@
    "speaker": "Nagi",
    "voice": 2079,
    "jp": "な？\nどうしたのだ、ハヤテ！",
-   "en": ""
+   "en": "Wha? What's wrong, Hayate?!"
   },
   {
    "id": "0103.019",
@@ -152,14 +152,14 @@
    "speaker": "Sakuya",
    "voice": 2099,
    "jp": "ああ、悪役笑いガスやな",
-   "en": ""
+   "en": "Ah, that's villain-laugh gas."
   },
   {
    "id": "0103.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "悪役笑いガス？\nあ……おさまってる。",
-   "en": ""
+   "en": "Villain-laugh gas? Oh... it's stopped."
   },
   {
    "id": "0103.021",
@@ -167,7 +167,7 @@
    "speaker": "Sakuya",
    "voice": 2100,
    "jp": "他にもお嬢様笑いガスとかあるで。",
-   "en": ""
+   "en": "There's also rich-girl-laugh gas and stuff."
   },
   {
    "id": "0103.022",
@@ -175,7 +175,7 @@
    "speaker": "Nagi",
    "voice": 2080,
    "jp": "いったい、どういう……。",
-   "en": ""
+   "en": "What on earth..."
   },
   {
    "id": "0103.023",
@@ -183,7 +183,7 @@
    "speaker": "Nagi",
    "voice": 2081,
    "jp": "オーッホッホッホホホ……！",
-   "en": ""
+   "en": "Ohhh-hohohohoho...!"
   },
   {
    "id": "0103.024",
@@ -191,14 +191,14 @@
    "speaker": "Sakuya",
    "voice": 2101,
    "jp": "ああ、\nそれがお嬢様笑いガスや。",
-   "en": ""
+   "en": "Yeah, that's the rich-girl-laugh gas."
   },
   {
    "id": "0103.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何なんですか、\nここは？",
-   "en": ""
+   "en": "What IS this place?"
   },
   {
    "id": "0103.026",
@@ -206,14 +206,14 @@
    "speaker": "Sakuya",
    "voice": 2102,
    "jp": "ああ、言い忘れとったけど、\nこの辺トラップだらけやから、\n気ぃつけや。",
-   "en": ""
+   "en": "Oh yeah, forgot to mention, this\narea's crawlin' with traps, so watch it."
   },
   {
    "id": "0103.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……。",
-   "en": ""
+   "en": "Huh..."
   },
   {
    "id": "0103.028",
@@ -221,7 +221,7 @@
    "speaker": "Sakuya",
    "voice": 2103,
    "jp": "な？\n面白そうやろ？",
-   "en": ""
+   "en": "See? Looks like fun, right?"
   },
   {
    "id": "0103.029",
@@ -229,7 +229,7 @@
    "speaker": "Nagi",
    "voice": 2082,
    "jp": "面白い訳あるかー！\nあ……戻った。\nなんてトコに案内したんだ！？",
-   "en": ""
+   "en": "How is that fun?! Ah... I'm back to normal.\nWhat kind of place have you led us to?!"
   },
   {
    "id": "0103.030",
@@ -237,7 +237,7 @@
    "speaker": "Sakuya",
    "voice": 2104,
    "jp": "一応、魔王のトコへの抜け道ってのは、\nウソやないで。\n一番の近道やし……。",
-   "en": ""
+   "en": "Hey, I wasn't lyin' about it bein'\na shortcut to the Demon Lord.\nIt's the quickest way there..."
   },
   {
    "id": "0103.031",
@@ -245,7 +245,7 @@
    "speaker": "Nagi",
    "voice": 2083,
    "jp": "そんな問題ではない！\nこんな道でどうしろというのだ！",
-   "en": ""
+   "en": "That's not the point! What are we\nsupposed to do on a path like this?!"
   },
   {
    "id": "0103.032",
@@ -253,14 +253,14 @@
    "speaker": "Sakuya",
    "voice": 2105,
    "jp": "勇者様なんやろ？\n体を張って、\nトラップの道を進むんや。",
-   "en": ""
+   "en": "You're the hero, ain't ya? Put your body\non the line and march down the trap path."
   },
   {
    "id": "0103.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "面白がってますね。",
-   "en": ""
+   "en": "You're enjoying this, aren't you?"
   },
   {
    "id": "0103.034",
@@ -268,7 +268,7 @@
    "speaker": "Sakuya",
    "voice": 2106,
    "jp": "うん。\nせやから、\nこの道教えたったんや。",
-   "en": ""
+   "en": "Yup. That's why I told ya about this path."
   },
   {
    "id": "0103.035",
@@ -276,7 +276,7 @@
    "speaker": "Nagi",
    "voice": 2084,
    "jp": "こうなれば！",
-   "en": ""
+   "en": "In that case!"
   },
   {
    "id": "0103.036",
@@ -284,7 +284,7 @@
    "speaker": "Nagi",
    "voice": 2085,
    "jp": "武装ーーーーーーー！",
-   "en": ""
+   "en": "Busouuuuuuu!"
   },
   {
    "id": "0103.037",
@@ -292,7 +292,7 @@
    "speaker": "Nagi",
    "voice": 2086,
    "jp": "神姫ーーーーーー！！",
-   "en": ""
+   "en": "Shinkiiiiii!!"
   },
   {
    "id": "0103.038",
@@ -300,7 +300,7 @@
    "speaker": "Sakuya",
    "voice": 2107,
    "jp": "ほお！",
-   "en": ""
+   "en": "Whoa!"
   },
   {
    "id": "0103.039",
@@ -308,14 +308,14 @@
    "speaker": "Nagi",
    "voice": 2087,
    "jp": "金金金の世の中にのさばる悪を許しちゃ置けぬ。\n尽きぬ恨みの一切もまとめて始末致しやしょう。\n私は武装の神姫ナギ、お命頂裁致します！",
-   "en": ""
+   "en": "In a world of money, money, money, evil\nruns rampant! I'll settle every grudge! I'm\nNagi the armored Shinki: your life is mine!"
   },
   {
    "id": "0103.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "毎度のことなんですが。\nそれでどうするおつもりなんですか？",
-   "en": ""
+   "en": "This happens every time, but... what\nexactly are you planning to do now?"
   },
   {
    "id": "0103.041",
@@ -323,7 +323,7 @@
    "speaker": "Nagi",
    "voice": 2088,
    "jp": "ウム！\n考えてなかったな。",
-   "en": ""
+   "en": "Mm! I hadn't thought that far."
   },
   {
    "id": "0103.042",
@@ -331,14 +331,14 @@
    "speaker": "(narrator/system)",
    "voice": 2110,
    "jp": "まあ、毎度毎度のお約束。",
-   "en": ""
+   "en": "Well, same old, same old."
   },
   {
    "id": "0103.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ところで、\n咲夜さんはシーフなんですから、\nトラップの解除とかできないんですか？",
-   "en": ""
+   "en": "By the way, Sakuya-san, you're a thief, so\ncan't you disarm the traps or something?"
   },
   {
    "id": "0103.044",
@@ -346,7 +346,7 @@
    "speaker": "Sakuya",
    "voice": 2108,
    "jp": "うち？\nもちろん、できるで。",
-   "en": ""
+   "en": "Me? 'Course I can."
   },
   {
    "id": "0103.045",
@@ -354,7 +354,7 @@
    "speaker": "Nagi",
    "voice": 2089,
    "jp": "だったら、\n早く解除すればよかろう！",
-   "en": ""
+   "en": "Then hurry up and disarm them!"
   },
   {
    "id": "0103.046",
@@ -362,7 +362,7 @@
    "speaker": "Sakuya",
    "voice": 2109,
    "jp": "んー。\nどないしよっかなー。",
-   "en": ""
+   "en": "Hmm. Should I, or shouldn't I~?"
   },
   {
    "id": "0103.047",
@@ -370,21 +370,21 @@
    "speaker": "Nagi",
    "voice": 2090,
    "jp": "ええい、\nこうなれば力ずくで……。",
-   "en": ""
+   "en": "Grr! Then I'll just have to use force..."
   },
   {
    "id": "0103.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まあまあ、お嬢様。",
-   "en": ""
+   "en": "Now, now, Milady."
   },
   {
    "id": "0103.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とはいえ、ここを無事に抜けるには、\n咲夜さんの力が必要だな。\nなんとか説得するしかないか）",
-   "en": ""
+   "en": "(Still, we'll need Sakuya-san's help\nto get through here safely. I'll just\nhave to talk her into it somehow.)"
   }
  ]
 }

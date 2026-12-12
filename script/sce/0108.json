@@ -7,7 +7,7 @@
    "speaker": "(narrator/system)",
    "voice": 2204,
    "jp": "かくして、\n世界に平和が戻った。",
-   "en": ""
+   "en": "And so, peace returned to the world."
   },
   {
    "id": "0108.001",
@@ -15,7 +15,7 @@
    "speaker": "Nagi",
    "voice": 2194,
    "jp": "おーい、\nマリアー！",
-   "en": ""
+   "en": "Heeey, Mariaaa!"
   },
   {
    "id": "0108.002",
@@ -23,14 +23,14 @@
    "speaker": "Maria",
    "voice": 2187,
    "jp": "あら？\nナギとハヤテくん。\nどうしたんですか？",
-   "en": ""
+   "en": "Oh? Nagi and Hayate-kun.\nWhat's the matter?"
   },
   {
    "id": "0108.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いやあ、\nお世話になったんで、\n一言お礼をと……。",
-   "en": ""
+   "en": "Well, you helped us out, so\nwe came to say thanks..."
   },
   {
    "id": "0108.004",
@@ -38,14 +38,14 @@
    "speaker": "Maria",
    "voice": 2188,
    "jp": "フフフ……\nお礼を言われるようなことは、\nしてませんよ。",
-   "en": ""
+   "en": "Hehe... I didn't do anything\nworth thanking me for."
   },
   {
    "id": "0108.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、\nなんと言いますか、\n攻略上、役に立ったというか……。",
-   "en": ""
+   "en": "No, how should I put it... You were\nuseful for the walkthrough, sort of..."
   },
   {
    "id": "0108.006",
@@ -53,7 +53,7 @@
    "speaker": "Maria",
    "voice": 2189,
    "jp": "？",
-   "en": ""
+   "en": "?"
   },
   {
    "id": "0108.007",
@@ -61,7 +61,7 @@
    "speaker": "Nagi",
    "voice": 2195,
    "jp": "ところで、\nマリアはこれからどうするのだ？",
-   "en": ""
+   "en": "By the way, Maria, what\nare you going to do now?"
   },
   {
    "id": "0108.008",
@@ -69,14 +69,14 @@
    "speaker": "Maria",
    "voice": 2190,
    "jp": "私ですか？　フフフ……\nこんな悪趣味なアイテムを探索させた、\nクラウス司祭におしおきをしに……。",
-   "en": ""
+   "en": "Me? Hehe... I'm off to punish\nFather Klaus for sending me\nafter such a tasteless item..."
   },
   {
    "id": "0108.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん……\n怖いです。",
-   "en": ""
+   "en": "Maria-san... you're scary."
   },
   {
    "id": "0108.010",
@@ -84,14 +84,14 @@
    "speaker": "Nagi",
    "voice": 2196,
    "jp": "フム……\nよし、ハヤテ！\n我々もマリアと一緒に行くぞ！",
-   "en": ""
+   "en": "Hmm... All right, Hayate!\nWe're going with Maria!"
   },
   {
    "id": "0108.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様！？",
-   "en": ""
+   "en": "Milady?!"
   },
   {
    "id": "0108.012",
@@ -99,7 +99,7 @@
    "speaker": "Maria",
    "voice": 2191,
    "jp": "ナギ！？",
-   "en": ""
+   "en": "Nagi?!"
   },
   {
    "id": "0108.013",
@@ -107,7 +107,7 @@
    "speaker": "Nagi",
    "voice": 2197,
    "jp": "次の冒険は、\n邪悪な趣味の神官の討伐なのだ！",
-   "en": ""
+   "en": "Our next adventure: vanquishing\na priest with wicked tastes!"
   },
   {
    "id": "0108.014",
@@ -115,7 +115,7 @@
    "speaker": "Maria",
    "voice": 2192,
    "jp": "いえ、\n何も討伐までしなくても……。",
-   "en": ""
+   "en": "No, there's no need to go as\nfar as vanquishing him..."
   },
   {
    "id": "0108.015",
@@ -123,14 +123,14 @@
    "speaker": "Nagi",
    "voice": 2198,
    "jp": "いや、\nああいうヤツの背後には、\nさらに邪悪なボスが待ち構えているはずだ。",
-   "en": ""
+   "en": "No, behind someone like that, an even\nmore wicked boss is surely lying in wait."
   },
   {
    "id": "0108.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんなバカな……。",
-   "en": ""
+   "en": "That's ridiculous..."
   },
   {
    "id": "0108.017",
@@ -138,14 +138,14 @@
    "speaker": "Nagi",
    "voice": 2199,
    "jp": "いーや、そうに決まっているね。\nクラウスを倒したと思って帰ろうとしたら、\nその数歩後に襲いかかってくるね！",
-   "en": ""
+   "en": "Nope, I'm sure of it. Just when you think\nyou've beaten Klaus and turn to go\nhome, it'll jump you a few steps later!"
   },
   {
    "id": "0108.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "たかが、\nビキニアーマー手に入れようとした、\nだけなのに……。",
-   "en": ""
+   "en": "And all he wanted was to get his\nhands on some Bikini Armor..."
   },
   {
    "id": "0108.019",
@@ -153,7 +153,7 @@
    "speaker": "Nagi",
    "voice": 2200,
    "jp": "あまい、\nあまい！\nあまーい！",
-   "en": ""
+   "en": "Naive, naive! Naaaive!"
   },
   {
    "id": "0108.020",
@@ -161,7 +161,7 @@
    "speaker": "Nagi",
    "voice": 2201,
    "jp": "すでに、\nそこからヤツの侵略は、\n始まっているのだ！",
-   "en": ""
+   "en": "His invasion has already begun right there!"
   },
   {
    "id": "0108.021",
@@ -169,7 +169,7 @@
    "speaker": "(narrator/system)",
    "voice": 2205,
    "jp": "ビキニアーマーから！",
-   "en": ""
+   "en": "With Bikini Armor!"
   },
   {
    "id": "0108.022",
@@ -177,14 +177,14 @@
    "speaker": "Nagi",
    "voice": 2202,
    "jp": "ビキニアーマーは序章に過ぎん！\nヤツはこれからもっと恐ろしいアイテムに、\n手を染めて行くのだ！",
-   "en": ""
+   "en": "Bikini Armor is only the prologue!\nFrom here on, he'll get his hands\non far more terrifying items!"
   },
   {
    "id": "0108.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いないのをいいことに、\n言われ放題ですね、\nクラウスさん。",
-   "en": ""
+   "en": "He's not here, so everyone's\nfree to say whatever they like\nabout him, huh, Klaus-san."
   },
   {
    "id": "0108.024",
@@ -192,7 +192,7 @@
    "speaker": "Maria",
    "voice": 2193,
    "jp": "いても同じことだと思いますが……。",
-   "en": ""
+   "en": "I think it would be the\nsame even if he were here..."
   },
   {
    "id": "0108.025",
@@ -200,7 +200,7 @@
    "speaker": "Nagi",
    "voice": 2203,
    "jp": "さあ、新たな冒険のスタートだ！\n今度は３人パーティだぞ！",
-   "en": ""
+   "en": "Now, our new adventure begins!\nThis time it's a three-person party!"
   }
  ]
 }

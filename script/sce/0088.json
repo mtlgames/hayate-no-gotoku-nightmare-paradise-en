@@ -6,21 +6,21 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これで六つの物語、\n全部、読み終えましたよ。",
-   "en": ""
+   "en": "There, I've finished reading all six stories."
   },
   {
    "id": "0088.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これで解放してくれるんですよね？",
-   "en": ""
+   "en": "Now you'll release them, right?"
   },
   {
    "id": "0088.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "約束どおり、\nお嬢様たちを解放してください。",
-   "en": ""
+   "en": "As promised, please release\nMilady and the others."
   },
   {
    "id": "0088.003",
@@ -28,14 +28,14 @@
    "speaker": "Mikage?",
    "voice": 622,
    "jp": "フム、そうじゃな。\n約束は守ろう。\nその代わり……。",
-   "en": ""
+   "en": "Hmm, very well. I shall keep\nmy promise. But in exchange..."
   },
   {
    "id": "0088.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "その代わり？",
-   "en": ""
+   "en": "In exchange?"
   },
   {
    "id": "0088.005",
@@ -43,14 +43,14 @@
    "speaker": "Mikage?",
    "voice": 623,
    "jp": "もうひとつ、\n夢物語につきおうてもらうぞ！",
-   "en": ""
+   "en": "Ye shall keep me company\nfor one more Tale!"
   },
   {
    "id": "0088.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "その本は？",
-   "en": ""
+   "en": "What's that book?"
   },
   {
    "id": "0088.007",
@@ -58,7 +58,7 @@
    "speaker": "Mikage?",
    "voice": 624,
    "jp": "わちきの夢物語。\n一人の少女と、愛しい男が、\n夢の中で添い遂げる話じゃ、永遠にな。",
-   "en": ""
+   "en": "My own Tale. The story of a girl\nand the man she loves, together in\na dream to the very end. Forever."
   },
   {
    "id": "0088.008",
@@ -73,14 +73,14 @@
    "speaker": "Mikage?",
    "voice": 625,
    "jp": "めくるめく夢物語へ、いざ！",
-   "en": ""
+   "en": "Now, into a dazzling Tale of dreams!"
   },
   {
    "id": "0088.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わぁぁぁーーーーー！",
-   "en": ""
+   "en": "Waaaaaaah!"
   },
   {
    "id": "0088.011",
@@ -88,7 +88,7 @@
    "speaker": "Nagi",
    "voice": 626,
    "jp": "ハヤテはいたか？",
-   "en": ""
+   "en": "Have you found Hayate?"
   },
   {
    "id": "0088.012",
@@ -96,7 +96,7 @@
    "speaker": "Maria",
    "voice": 619,
    "jp": "それがどこにも……。",
-   "en": ""
+   "en": "He's nowhere to be found..."
   },
   {
    "id": "0088.013",
@@ -104,7 +104,7 @@
    "speaker": "Ayumu",
    "voice": 614,
    "jp": "おーい！　ナギちゃーん！\nハヤテ君、見つけたよー！",
-   "en": ""
+   "en": "Heeey! Nagi-chaaan! I found Hayate-kun!"
   },
   {
    "id": "0088.014",
@@ -112,7 +112,7 @@
    "speaker": "Nagi",
    "voice": 627,
    "jp": "なに！？\nどこだ！？",
-   "en": ""
+   "en": "What?! Where?!"
   },
   {
    "id": "0088.015",
@@ -120,7 +120,7 @@
    "speaker": "Ayumu",
    "voice": 615,
    "jp": "書庫の方だよ。\n倒れてたの！",
-   "en": ""
+   "en": "Over by the library. He'd collapsed!"
   },
   {
    "id": "0088.016",
@@ -128,7 +128,7 @@
    "speaker": "Nagi",
    "voice": 628,
    "jp": "は、ハヤテが！？",
-   "en": ""
+   "en": "H-Hayate did?!"
   },
   {
    "id": "0088.017",
@@ -136,7 +136,7 @@
    "speaker": "Nagi",
    "voice": 629,
    "jp": "ハヤテ！\nハヤテは無事か！？",
-   "en": ""
+   "en": "Hayate! Is Hayate all right?!"
   },
   {
    "id": "0088.018",
@@ -144,7 +144,7 @@
    "speaker": "Sakuya",
    "voice": 630,
    "jp": "ナギ……。",
-   "en": ""
+   "en": "Nagi..."
   },
   {
    "id": "0088.019",
@@ -152,7 +152,7 @@
    "speaker": "Hinagiku",
    "voice": 617,
    "jp": "一応、眠っているだけみたい。\nでも……。",
-   "en": ""
+   "en": "He seems to just be asleep, at least. But..."
   },
   {
    "id": "0088.020",
@@ -160,7 +160,7 @@
    "speaker": "Sakuya",
    "voice": 631,
    "jp": "何をやっても目を覚まさんのや！",
-   "en": ""
+   "en": "He won't wake up, no matter what we do!"
   },
   {
    "id": "0088.021",
@@ -168,7 +168,7 @@
    "speaker": "Nagi",
    "voice": 2523,
    "jp": "なんだと！",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "0088.022",
@@ -176,7 +176,7 @@
    "speaker": "Ayumu",
    "voice": 616,
    "jp": "き、きっと、\n疲れてグッスリ眠っているだけだよ。\nね、ね？",
-   "en": ""
+   "en": "H-He's probably just tired and\nsleeping really soundly. Right? Right?"
   },
   {
    "id": "0088.023",
@@ -184,7 +184,7 @@
    "speaker": "Isumi",
    "voice": 618,
    "jp": "いいえ、\nこのままでは、\n二度と目を覚ますことはありません。",
-   "en": ""
+   "en": "No. If this continues, he\nwill never wake up again."
   },
   {
    "id": "0088.024",
@@ -192,7 +192,7 @@
    "speaker": "Sakuya",
    "voice": 632,
    "jp": "ホンマか？　伊澄さん。",
-   "en": ""
+   "en": "Seriously, Isumi-san?"
   },
   {
    "id": "0088.025",
@@ -200,7 +200,7 @@
    "speaker": "Maria",
    "voice": 620,
    "jp": "とにかく、居間の方に運びましょう。",
-   "en": ""
+   "en": "In any case, let's carry\nhim to the living room."
   }
  ]
 }

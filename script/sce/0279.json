@@ -152,14 +152,14 @@
    "speaker": "Izumi?",
    "voice": 4935,
    "jp": "それは、最新型の折りたたみ自転車だね！",
-   "en": ""
+   "en": "That's the latest-model folding bike!"
   },
   {
    "id": "0279.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これが、折りたたみ自転車？\nでも、普段から持ち運ぶって……",
-   "en": ""
+   "en": "This is a folding bike? But\ncarrying it around everywhere..."
   },
   {
    "id": "0279.019",
@@ -167,14 +167,14 @@
    "speaker": "Miki or Risa?",
    "voice": 4943,
    "jp": "それは、本人に聞いてみるのが\n早いんじゃないのか？",
-   "en": ""
+   "en": "Wouldn't it be quicker to\njust ask her yourself?"
   },
   {
    "id": "0279.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それもそうですね……\nあの、ところで……\n何の練習をしてるんですか？",
-   "en": ""
+   "en": "Good point... Um, by the way...\nwhat are you all practicing?"
   },
   {
    "id": "0279.021",
@@ -182,14 +182,14 @@
    "speaker": "Izumi?",
    "voice": 4936,
    "jp": "んふふ……なんだかんだいって\nやっぱり気になるのかな？",
-   "en": ""
+   "en": "Nfufu... For all your protesting,\nyou're curious after all, huh?"
   },
   {
    "id": "0279.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……一応……",
-   "en": ""
+   "en": "Uh, well... sort of..."
   },
   {
    "id": "0279.023",
@@ -197,14 +197,14 @@
    "speaker": "Miki or Risa?",
    "voice": 4944,
    "jp": "ジャングルで生き抜く術を\n練習しているとでもいっておこうか。",
-   "en": ""
+   "en": "Let's just say we're practicing\nthe art of surviving in the jungle."
   },
   {
    "id": "0279.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ジ、ジャングルですか！？",
-   "en": ""
+   "en": "Th-The jungle?!"
   },
   {
    "id": "0279.025",
@@ -212,14 +212,14 @@
    "speaker": "Risa or Miki?",
    "voice": 4940,
    "jp": "まぁ、正確には\n山中での撮影にそなえての\n訓練なんだけどね。",
-   "en": ""
+   "en": "Well, to be exact, it's training to get\nready for a film shoot in the mountains."
   },
   {
    "id": "0279.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんだ、びっくりしましたよ。\nでも、朝練の成果が出るといいですね！",
-   "en": ""
+   "en": "Oh, you scared me there. Well, I hope\nyour morning practice pays off!"
   },
   {
    "id": "0279.027",
@@ -227,14 +227,14 @@
    "speaker": "Miki or Risa?",
    "voice": 4945,
    "jp": "そうだな、なぜかは分からないが\nこの練習には運命のようなモノを\n感じるんだ……。",
-   "en": ""
+   "en": "Yeah. I don't know why, but I feel\nsomething like destiny in this training..."
   },
   {
    "id": "0279.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ははは……\nそれじゃ、僕は失礼しますね。",
-   "en": ""
+   "en": "Hahaha... Well, I'll be going, then."
   },
   {
    "id": "0279.029",
@@ -246,7 +246,7 @@
    "id": "0279.030",
    "form": "msg",
    "jp": "少し、ネットの張り\nが弱いかもしれないな……",
-   "en": ""
+   "en": "Maybe the net's a little slack..."
   },
   {
    "id": "0279.031",

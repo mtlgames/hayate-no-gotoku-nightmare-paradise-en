@@ -7,7 +7,7 @@
    "speaker": "Sakuya",
    "voice": 5143,
    "jp": "自分、まだこんなところに\nおったんかい",
-   "en": ""
+   "en": "You're still hangin' around here?"
   },
   {
    "id": "0309.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 5120,
    "jp": "咲夜さん……それに\nお嬢様も……",
-   "en": ""
+   "en": "Sakuya-san... And Milady too..."
   },
   {
    "id": "0309.002",
@@ -23,7 +23,7 @@
    "speaker": "Nagi",
    "voice": 5136,
    "jp": "どうした、ハヤテ？\n渡したゲームでもやっていたのか？",
-   "en": ""
+   "en": "What's the matter, Hayate? Were\nyou playing the game I gave you?"
   },
   {
    "id": "0309.003",
@@ -31,13 +31,13 @@
    "speaker": "Hayate",
    "voice": 5121,
    "jp": "いえ、そういうわけでは……",
-   "en": ""
+   "en": "No, that's not it..."
   },
   {
    "id": "0309.004",
    "form": "msg",
    "jp": "（うーん、咲夜さんとお嬢様から\n怪盗義賊団について聞き出したいけど……）",
-   "en": ""
+   "en": "(Hmm, I'd like to get Sakuya-san and Milady\nto talk about the Phantom Thieves...)"
   },
   {
    "id": "0309.005",
@@ -45,37 +45,37 @@
    "speaker": "Sakuya",
    "voice": 5144,
    "jp": "なんや？　どうしたん\n急に黙りこくって……",
-   "en": ""
+   "en": "What? What's up, goin' all\nquiet on me all of a sudden..."
   },
   {
    "id": "0309.006",
    "form": "msg",
    "jp": "（昨日の夜盗まれたモノは\n『黄金のハリセン』だ……）",
-   "en": ""
+   "en": "(What was stolen last night\nwas the \"Golden Harisen\"...)"
   },
   {
    "id": "0309.007",
    "form": "msg",
    "jp": "（でも、咲夜さんが\n昨日の夜に何をしていたかを\n聞き出すには弱い気もする……）",
-   "en": ""
+   "en": "(But that feels too weak to get Sakuya-san\nto tell me what she was doing last night...)"
   },
   {
    "id": "0309.008",
    "form": "msg",
    "jp": "（となると、お嬢様が\nゲームをしていたという\n点を突いてみるか……）",
-   "en": ""
+   "en": "(In that case, maybe I should\npoke at Milady's claim that\nshe was playing games...)"
   },
   {
    "id": "0309.009",
    "form": "msg",
    "jp": "（咲夜さんか？\nお嬢様か？）",
-   "en": ""
+   "en": "(Sakuya-san? Or Milady?)"
   },
   {
    "id": "0309.010",
    "form": "msg",
    "jp": "（よし決めた！）",
-   "en": ""
+   "en": "(All right, I've decided!)"
   },
   {
    "id": "0309.011",
@@ -83,7 +83,7 @@
    "speaker": "Hayate",
    "voice": 5128,
    "jp": "咲夜さん。\n昨日の夜のことを\nもう少し聞きたいんですけど？",
-   "en": ""
+   "en": "Sakuya-san. I'd like to hear a\nlittle more about last night."
   },
   {
    "id": "0309.012",
@@ -91,13 +91,13 @@
    "speaker": "Sakuya",
    "voice": 5145,
    "jp": "な、なんのことや……\nウチはなんもしらんで……",
-   "en": ""
+   "en": "Wh-What're ya talkin' about...\nI don't know nothin'..."
   },
   {
    "id": "0309.013",
    "form": "msg",
    "jp": "（声がうわずっているけど……）",
-   "en": ""
+   "en": "(Her voice is cracking, though...)"
   },
   {
    "id": "0309.014",
@@ -105,7 +105,7 @@
    "speaker": "Nagi",
    "voice": 5137,
    "jp": "こ、ここは咲夜に任せた！\n私は急がねばならぬのだ！\n二人とも遅刻するでないぞ！",
-   "en": ""
+   "en": "I-I leave this to you, Sakuya! I must\nhurry along! Don't either of you be late!"
   },
   {
    "id": "0309.015",
@@ -113,7 +113,7 @@
    "speaker": "Sakuya",
    "voice": 5146,
    "jp": "ズ、ズルいで！　ナギ！",
-   "en": ""
+   "en": "Th-That's dirty, Nagi!"
   },
   {
    "id": "0309.016",
@@ -121,13 +121,13 @@
    "speaker": "Sakuya",
    "voice": 5147,
    "jp": "まあ、ええわ！\nで、聞きたいことってなんや？\nまるで刑事の取調べみたいやないか。",
-   "en": ""
+   "en": "Ah, fine! So, what is it ya wanna ask? Feels\nlike a cop's interrogation or somethin'."
   },
   {
    "id": "0309.017",
    "form": "msg",
    "jp": "（さ、さすがに勘がするどいな。）",
-   "en": ""
+   "en": "(Sh-She's sharp, all right.)"
   },
   {
    "id": "0309.018",
@@ -135,7 +135,7 @@
    "speaker": "Hayate",
    "voice": 5131,
    "jp": "お嬢様、\nちょっと聞きたいことが\nあるんですけど……",
-   "en": ""
+   "en": "Milady, there's something\nI'd like to ask you..."
   },
   {
    "id": "0309.019",
@@ -143,7 +143,7 @@
    "speaker": "Nagi",
    "voice": 5138,
    "jp": "な、なんだ急に！\n昨日の夜のことならなにも喋らないぞ！\nなあ、咲夜？",
-   "en": ""
+   "en": "Wh-What is it, all of a sudden?!\nIf it's about last night, I'm not\nsaying a word! Right, Sakuya?"
   },
   {
    "id": "0309.020",
@@ -151,7 +151,7 @@
    "speaker": "Sakuya",
    "voice": 5148,
    "jp": "ウ、ウチは何もしらん！\nナギ、先に行ってるで！\n遅刻せえへんようにな！",
-   "en": ""
+   "en": "I-I don't know nothin'! Nagi, I'm\ngoin' on ahead! Don't be late, now!"
   },
   {
    "id": "0309.021",
@@ -159,7 +159,7 @@
    "speaker": "Nagi",
    "voice": 5139,
    "jp": "ま、待つのだ！\nうむむ……逃げられたか……。",
-   "en": ""
+   "en": "W-Wait! Grr... She got away..."
   },
   {
    "id": "0309.022",
@@ -167,7 +167,7 @@
    "speaker": "Nagi",
    "voice": 5140,
    "jp": "仕方がない……で、ハヤテ\n聞きたいことというのはなんだ？",
-   "en": ""
+   "en": "It can't be helped... So, Hayate,\nwhat is it you want to ask?"
   },
   {
    "id": "0309.023",
@@ -175,13 +175,13 @@
    "speaker": "Nagi",
    "voice": 5141,
    "jp": "そ、それがどうかしたのか？　ハヤテ。",
-   "en": ""
+   "en": "Wh-What about it, Hayate?"
   },
   {
    "id": "0309.024",
    "form": "msg",
    "jp": "（お、なんだか動揺しているみたいだ。）",
-   "en": ""
+   "en": "(Oh, she seems kind of rattled.)"
   },
   {
    "id": "0309.025",
@@ -189,7 +189,7 @@
    "speaker": "Sakuya",
    "voice": 5149,
    "jp": "なんや？　自分、そんなに\nウチにツッコミされたいんか？",
-   "en": ""
+   "en": "What? You're itchin' for me to\nsmack ya with a tsukkomi that bad?"
   },
   {
    "id": "0309.026",
@@ -197,13 +197,13 @@
    "speaker": "Hayate",
    "voice": 5133,
    "jp": "い、いえ、結構です。",
-   "en": ""
+   "en": "N-No, I'm good, thanks."
   },
   {
    "id": "0309.027",
    "form": "msg",
    "jp": "（うーん、関係ないのかなぁ……）",
-   "en": ""
+   "en": "(Hmm, maybe it's got\nnothing to do with it...)"
   },
   {
    "id": "0309.028",
@@ -211,7 +211,7 @@
    "speaker": "Nagi",
    "voice": 5142,
    "jp": "そ、それがどうしたというのだ？",
-   "en": ""
+   "en": "Wh-What of it?"
   }
  ]
 }

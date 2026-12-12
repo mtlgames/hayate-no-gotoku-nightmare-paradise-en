@@ -6,42 +6,42 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ふぅ……\nここが伊澄さんの夢の中……",
-   "en": ""
+   "en": "Phew... So this is inside\nIsumi-san's dream..."
   },
   {
    "id": "0317.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さんの叶えたい夢……か\n　この世界で、伊澄さんは\n　何をしているんだろう……）",
-   "en": ""
+   "en": "(The dream Isumi-san wants to come true,\nhuh... What is she doing in this world...)"
   },
   {
    "id": "0317.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それにしても、ここは\nなにかのアトラクション施設かな？",
-   "en": ""
+   "en": "Still, is this some kind\nof amusement facility?"
   },
   {
    "id": "0317.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まだ、工事中みたいだけど\n観覧車とか巨大な建物とか……ん",
-   "en": ""
+   "en": "It looks like it's still under\nconstruction, but there's a Ferris\nwheel, and huge buildings... Hm?"
   },
   {
    "id": "0317.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "遠くに見えるのは……\nえ、エッフェル塔！？\nし、しかも、建造途中！？",
-   "en": ""
+   "en": "What's that in the distance... Th-The\nEiffel Tower?! A-And it's only half built?!"
   },
   {
    "id": "0317.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ということは……\nもしかしてここは……",
-   "en": ""
+   "en": "Which means... could this place be..."
   },
   {
    "id": "0317.006",
@@ -49,7 +49,7 @@
    "speaker": "Klaus?",
    "voice": 5327,
    "jp": "ん？　君は……",
-   "en": ""
+   "en": "Hm? You are..."
   },
   {
    "id": "0317.007",
@@ -64,7 +64,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様！\nそれにクラウスさんも……\nどうしたんですか？",
-   "en": ""
+   "en": "M-Milady! And Klaus-san\ntoo... What's going on?"
   },
   {
    "id": "0317.009",
@@ -72,14 +72,14 @@
    "speaker": "Nagi",
    "voice": 5334,
    "jp": "うむ、ハヤテにお嬢様と\n呼ばれるのも悪くはない……\nが、お前は伊澄の助手ではないのか？",
-   "en": ""
+   "en": "Mm, being called \"Milady\" by\nyou isn't so bad, Hayate... but\naren't you Isumi's assistant?"
   },
   {
    "id": "0317.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（僕が、伊澄さんの……助手？）",
-   "en": ""
+   "en": "(Me... Isumi-san's... assistant?)"
   },
   {
    "id": "0317.011",
@@ -87,7 +87,7 @@
    "speaker": "Maria",
    "voice": 5329,
    "jp": "ハヤテ君なら\n伊澄さんの居場所に心当たりが\nあるのではないでしょうか？",
-   "en": ""
+   "en": "Hayate-kun, perhaps you have some\nidea where Isumi-san might be?"
   },
   {
    "id": "0317.012",
@@ -95,21 +95,21 @@
    "speaker": "Nagi",
    "voice": 5335,
    "jp": "おお！　それもそうだな！\nハヤテ、伊澄の居場所に\n心当たりはないか？",
-   "en": ""
+   "en": "Oh! Good point! Hayate, do you\nhave any idea where Isumi is?"
   },
   {
    "id": "0317.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええと、僕もまだ来たばかりで……",
-   "en": ""
+   "en": "Um, I only just got here myself..."
   },
   {
    "id": "0317.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、伊澄さんは\n自分の夢の中なのに\n迷子になっているんですね……",
-   "en": ""
+   "en": "Wait, so Isumi-san's gotten lost\neven inside her own dream..."
   },
   {
    "id": "0317.015",
@@ -117,14 +117,14 @@
    "speaker": "Nagi",
    "voice": 5336,
    "jp": "？？？\nハヤテ、何を訳のわからんことを\n言っているのだ？",
-   "en": ""
+   "en": "??? Hayate, what nonsense\nare you babbling?"
   },
   {
    "id": "0317.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえいえ、独り言です！！\n気にしないで下さい……ははは",
-   "en": ""
+   "en": "N-No, no, just talking to myself!!\nPlease don't mind me... Hahaha."
   },
   {
    "id": "0317.017",
@@ -132,14 +132,14 @@
    "speaker": "Nagi",
    "voice": 5337,
    "jp": "変なヤツだな……まぁ、よい……\n心当たりは無いということだな……",
-   "en": ""
+   "en": "What an odd fellow... Well, fine...\nSo you have no idea, then..."
   },
   {
    "id": "0317.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい……\nすみません……",
-   "en": ""
+   "en": "No... I'm sorry..."
   },
   {
    "id": "0317.019",
@@ -147,7 +147,7 @@
    "speaker": "Maria",
    "voice": 5330,
    "jp": "仕方ありませんね……\n事務所で待ちましょうか？",
-   "en": ""
+   "en": "It can't be helped... Shall\nwe wait at the office?"
   },
   {
    "id": "0317.020",
@@ -155,7 +155,7 @@
    "speaker": "Nagi",
    "voice": 5338,
    "jp": "うむ、ハヤテよ\nもし、伊澄を見つけたら\n事務所に来るように伝えてくれ。",
-   "en": ""
+   "en": "Mm. Hayate, if you find Isumi,\ntell her to come to the office."
   },
   {
    "id": "0317.021",
@@ -170,35 +170,35 @@
    "speaker": "Klaus?",
    "voice": 5328,
    "jp": "では、事務所に向かいましょう。\nハイヤーッ！",
-   "en": ""
+   "en": "Then let us head to the office. Hyah!"
   },
   {
    "id": "0317.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様は、この夢の中でも\nお嬢様みたいだな……。",
-   "en": ""
+   "en": "Milady seems to be a real\nlady even in this dream..."
   },
   {
    "id": "0317.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、伊澄さんは……\n助手を必要とする職業って\n何かの研究者とか、探偵とか……",
-   "en": ""
+   "en": "But Isumi-san... A job that needs\nan assistant... a researcher of\nsome kind, or a detective..."
   },
   {
    "id": "0317.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "例えば、研究者だったとして……",
-   "en": ""
+   "en": "Say she were a researcher..."
   },
   {
    "id": "0317.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さぁ、世紀の大研究者として\nこの実験を成し遂げましょう！！",
-   "en": ""
+   "en": "Now, as the greatest researcher of the\ncentury, let us complete this experiment!!"
   },
   {
    "id": "0317.027",
@@ -442,7 +442,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……",
-   "en": ""
+   "en": "Y-Yes..."
   },
   {
    "id": "0317.060",
@@ -679,7 +679,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい？",
-   "en": ""
+   "en": "Pardon?"
   },
   {
    "id": "0317.091",

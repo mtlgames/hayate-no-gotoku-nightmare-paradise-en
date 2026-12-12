@@ -24,14 +24,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（瀬川さんたち、まだいるみたいだ……\nマリアさんと、ヒナギクさんを見なかったか\n聞いてみようか……）",
-   "en": ""
+   "en": "(Looks like Segawa-san and the others\nare still here... I'll ask if they've seen\nMaria-san or Hinagiku-san...)"
   },
   {
    "id": "0282.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの、皆さん\nマリアさんかヒナギクさんを\n見かけませんでしたか？",
-   "en": ""
+   "en": "Um, everyone, have you seen\nMaria-san or Hinagiku-san?"
   },
   {
    "id": "0282.002",
@@ -47,7 +47,7 @@
    "speaker": "Miki or Risa?",
    "voice": 4952,
    "jp": "そうだな、部室の方に\nマリアさんらしき人が\n走っていくのはみたぞ……",
-   "en": ""
+   "en": "Well, I did see someone who looked like\nMaria-san running toward the club room..."
   },
   {
    "id": "0282.004",
@@ -69,7 +69,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、これは、モップですね……",
-   "en": ""
+   "en": "Th-This is a mop..."
   },
   {
    "id": "0282.007",
@@ -77,7 +77,7 @@
    "speaker": "Risa or Miki?",
    "voice": 4950,
    "jp": "うん、多分\nマリアさんの物じゃないかと？",
-   "en": ""
+   "en": "Yeah. It's probably Maria-san's, right?"
   },
   {
    "id": "0282.008",
@@ -91,7 +91,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ、ちょうど\nマリアさんを探しているんで\nこれ渡しておきますね。",
-   "en": ""
+   "en": "Oh, I'm looking for Maria-san\nanyway, so I'll give this back to her."
   },
   {
    "id": "0282.010",
@@ -114,7 +114,7 @@
    "speaker": "Izumi?",
    "voice": 4948,
    "jp": "あっ、ハヤ太くん！\nさっき、ヒナちゃんが走ってったよ〜",
-   "en": ""
+   "en": "Oh, Hayata-kun! Hina-chan\nran past just a minute ago~"
   },
   {
    "id": "0282.013",
@@ -152,7 +152,7 @@
    "speaker": "Izumi?",
    "voice": 4949,
    "jp": "うーん、私は機械のことは\nあんまりわからないなぁ……",
-   "en": ""
+   "en": "Hmm, I don't really know\nmuch about machines..."
   },
   {
    "id": "0282.018",
@@ -160,14 +160,14 @@
    "speaker": "Risa or Miki?",
    "voice": 4951,
    "jp": "まぁ、一種の通信機のようなものだな。",
-   "en": ""
+   "en": "Well, it's a kind of communication device."
   },
   {
    "id": "0282.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "通信機……ですか。\nでも、普段から持ち運ぶって……",
-   "en": ""
+   "en": "A communication device...? But\ncarrying it around everywhere..."
   },
   {
    "id": "0282.020",
@@ -175,14 +175,14 @@
    "speaker": "Miki or Risa?",
    "voice": 4943,
    "jp": "それは、本人に聞いてみるのが\n早いんじゃないのか？",
-   "en": ""
+   "en": "Wouldn't it be quicker to\njust ask her yourself?"
   },
   {
    "id": "0282.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それもそうですね……\nあの、ところで……\n何の練習をしてるんですか？",
-   "en": ""
+   "en": "Good point... Um, by the way...\nwhat are you all practicing?"
   },
   {
    "id": "0282.022",
@@ -190,14 +190,14 @@
    "speaker": "Izumi?",
    "voice": 4936,
    "jp": "んふふ……なんだかんだいって\nやっぱり気になるのかな？",
-   "en": ""
+   "en": "Nfufu... For all your protesting,\nyou're curious after all, huh?"
   },
   {
    "id": "0282.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……一応……",
-   "en": ""
+   "en": "Uh, well... sort of..."
   },
   {
    "id": "0282.024",
@@ -205,14 +205,14 @@
    "speaker": "Miki or Risa?",
    "voice": 4944,
    "jp": "ジャングルで生き抜く術を\n練習しているとでもいっておこうか。",
-   "en": ""
+   "en": "Let's just say we're practicing\nthe art of surviving in the jungle."
   },
   {
    "id": "0282.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ジ、ジャングルですか！？",
-   "en": ""
+   "en": "Th-The jungle?!"
   },
   {
    "id": "0282.026",
@@ -220,14 +220,14 @@
    "speaker": "Risa or Miki?",
    "voice": 4940,
    "jp": "まぁ、正確には\n山中での撮影にそなえての\n訓練なんだけどね。",
-   "en": ""
+   "en": "Well, to be exact, it's training to get\nready for a film shoot in the mountains."
   },
   {
    "id": "0282.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんだ、びっくりしましたよ。\nでも、朝練の成果が出るといいですね！",
-   "en": ""
+   "en": "Oh, you scared me there. Well, I hope\nyour morning practice pays off!"
   },
   {
    "id": "0282.028",
@@ -235,14 +235,14 @@
    "speaker": "Miki or Risa?",
    "voice": 4945,
    "jp": "そうだな、なぜかは分からないが\nこの練習には運命のようなモノを\n感じるんだ……。",
-   "en": ""
+   "en": "Yeah. I don't know why, but I feel\nsomething like destiny in this training..."
   },
   {
    "id": "0282.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ははは……\nそれじゃ、僕は失礼しますね。",
-   "en": ""
+   "en": "Hahaha... Well, I'll be going, then."
   },
   {
    "id": "0282.030",

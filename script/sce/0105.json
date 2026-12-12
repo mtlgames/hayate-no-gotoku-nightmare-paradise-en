@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ついにたどり着きましたね、\nお嬢様。",
-   "en": ""
+   "en": "We've finally made it, Milady."
   },
   {
    "id": "0105.001",
@@ -14,7 +14,7 @@
    "speaker": "Nagi",
    "voice": 2145,
    "jp": "ああ、最後の戦いだ！",
-   "en": ""
+   "en": "Yes, the final battle!"
   },
   {
    "id": "0105.002",
@@ -22,7 +22,7 @@
    "speaker": "Nagi",
    "voice": 2146,
    "jp": "武装ーーーーーーー！",
-   "en": ""
+   "en": "Busouuuuuuu!"
   },
   {
    "id": "0105.003",
@@ -30,14 +30,14 @@
    "speaker": "Nagi",
    "voice": 2147,
    "jp": "神姫ーーーーーー！！",
-   "en": ""
+   "en": "Shinkiiiiii!!"
   },
   {
    "id": "0105.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様？",
-   "en": ""
+   "en": "Milady?"
   },
   {
    "id": "0105.005",
@@ -45,7 +45,7 @@
    "speaker": "Nagi",
    "voice": 2148,
    "jp": "愛したはずの者さえも、\n武装を着けたら忘れられる。\n武装神姫ナギ！",
-   "en": ""
+   "en": "Even those she once loved are\nforgotten once she dons the\narmor! Busou Shinki Nagi!"
   },
   {
    "id": "0105.006",
@@ -53,21 +53,21 @@
    "speaker": "Nagi",
    "voice": 2149,
    "jp": "最初っから、パワー全開で行くぞ！",
-   "en": ""
+   "en": "We're going full power from the start!"
   },
   {
    "id": "0105.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お嬢様！",
-   "en": ""
+   "en": "Yes, Milady!"
   },
   {
    "id": "0105.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とはいえ、\nやっぱり戦うのは僕なんだろうな。\nお嬢様は僕が守らないと！）",
-   "en": ""
+   "en": "(Still, I bet I'm the one who'll end up\nfighting. I have to protect Milady!)"
   },
   {
    "id": "0105.009",
@@ -75,7 +75,7 @@
    "speaker": "(narrator/system)",
    "voice": 2155,
    "jp": "フッフッフ……。\nよくぞ、ここまで来た。\n勇者ナギ、そして騎士ハヤテ。",
-   "en": ""
+   "en": "Hehehe... You've done well to come this\nfar, Nagi the hero, and Hayate the knight."
   },
   {
    "id": "0105.010",
@@ -83,14 +83,14 @@
    "speaker": "Nagi",
    "voice": 2150,
    "jp": "何ぃ！",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "0105.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まさか！",
-   "en": ""
+   "en": "It can't be!"
   },
   {
    "id": "0105.012",
@@ -98,7 +98,7 @@
    "speaker": "(narrator/system)",
    "voice": 2156,
    "jp": "天の声とは世を忍ぶ仮の姿、\n我こそ、この世界を統べる魔王その人よ。\nさあ見せてやろう、我が姿を！",
-   "en": ""
+   "en": "The voice from the heavens was but my\ndisguise! I am the Demon Lord who rules\nthis world! Now, behold my true form!"
   },
   {
    "id": "0105.013",
@@ -106,7 +106,7 @@
    "speaker": "Nagi",
    "voice": 2151,
    "jp": "ボルテッカァァァァー！",
-   "en": ""
+   "en": "Voltekkaaaaaa!"
   },
   {
    "id": "0105.014",
@@ -114,14 +114,14 @@
    "speaker": "(narrator/system)",
    "voice": 2157,
    "jp": "ぶらああああぉう！",
-   "en": ""
+   "en": "Bwaaaaaargh!"
   },
   {
    "id": "0105.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "魔王を一撃で！？\nお、お嬢様！？",
-   "en": ""
+   "en": "The Demon Lord in one hit?! M-Milady?!"
   },
   {
    "id": "0105.016",
@@ -129,14 +129,14 @@
    "speaker": "Nagi",
    "voice": 2152,
    "jp": "ハヤテ、言い忘れていたが、\n長時間、武装神姫ナギを使用すると、\nラダムに体を支配され暴走してしまうのだ。",
-   "en": ""
+   "en": "Hayate, I forgot to mention: if I stay\nBusou Shinki Nagi too long, the Radam\ntake over my body and I go berserk."
   },
   {
    "id": "0105.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんですか！？\nその後付け設定は！？",
-   "en": ""
+   "en": "What?! Where did that\ntacked-on rule come from?!"
   },
   {
    "id": "0105.018",
@@ -144,14 +144,14 @@
    "speaker": "(narrator/system)",
    "voice": 2158,
    "jp": "しつこいようだが、\n武装神姫ナギは特別設定です。\n本家武装神姫とは、あまり関係ありません。",
-   "en": ""
+   "en": "Sorry to harp on it, but Busou Shinki\nNagi is a special edition. She has little\nto do with the real Busou Shinki."
   },
   {
    "id": "0105.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、復活してる。",
-   "en": ""
+   "en": "Oh, he's back."
   },
   {
    "id": "0105.020",
@@ -159,7 +159,7 @@
    "speaker": "(narrator/system)",
    "voice": 2159,
    "jp": "私、魔王は卒業して、\n普通の天の声に戻ります。",
-   "en": ""
+   "en": "I'm graduating from Demon Lord\nand going back to being an\nordinary voice from the heavens."
   },
   {
    "id": "0105.021",
@@ -167,14 +167,14 @@
    "speaker": "Nagi",
    "voice": 2153,
    "jp": "そういうわけで、ハヤテ。\n暴走を止めるには、私を倒すしかないぞ。",
-   "en": ""
+   "en": "And so, Hayate, the only way to\nstop my rampage is to defeat me."
   },
   {
    "id": "0105.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんなー！",
-   "en": ""
+   "en": "No way!"
   },
   {
    "id": "0105.023",
@@ -182,7 +182,7 @@
    "speaker": "Nagi",
    "voice": 2154,
    "jp": "どうやら、ラスボスは私だ。\nさあ、私と戦え！\nハヤテ！",
-   "en": ""
+   "en": "It seems the final boss is\nme. Now, fight me, Hayate!"
   }
  ]
 }

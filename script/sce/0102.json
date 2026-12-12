@@ -7,7 +7,7 @@
    "speaker": "Yukiji?",
    "voice": 2064,
    "jp": "はーっはっは……！\nよく来たな、\n勇者どもめ！",
-   "en": ""
+   "en": "Bwahahaha...! Welcome, ye heroes!"
   },
   {
    "id": "0102.001",
@@ -15,14 +15,14 @@
    "speaker": "Nagi",
    "voice": 2053,
    "jp": "ム！\nお前は何者だ！？",
-   "en": ""
+   "en": "Hmm! Who are you?!"
   },
   {
    "id": "0102.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（桂先生……）",
-   "en": ""
+   "en": "(Ms. Katsura...)"
   },
   {
    "id": "0102.003",
@@ -30,7 +30,7 @@
    "speaker": "Yukiji?",
    "voice": 2065,
    "jp": "我こそは、\n魔王四天王が１人！\n桂雪路！",
-   "en": ""
+   "en": "I am one of the Demon Lord's Four\nHeavenly Kings! Yukiji Katsura!"
   },
   {
    "id": "0102.004",
@@ -38,7 +38,7 @@
    "speaker": "Nagi",
    "voice": 2054,
    "jp": "おーい。\n四天王なら、\nすでに倒したって設定だぞ。",
-   "en": ""
+   "en": "Hey. We already beat the Four Heavenly\nKings, according to the setup."
   },
   {
    "id": "0102.005",
@@ -46,7 +46,7 @@
    "speaker": "Yukiji?",
    "voice": 2066,
    "jp": "え？　そうなの？\nじゃ、何にしようかな？\n８兄弟？　１０本刀？",
-   "en": ""
+   "en": "Huh? Really? Then what should I be?\nThe Eight Brothers? The Ten Swords?"
   },
   {
    "id": "0102.006",
@@ -54,7 +54,7 @@
    "speaker": "(narrator/system)",
    "voice": 2062,
    "jp": "懐刀とか？",
-   "en": ""
+   "en": "How about \"Right-Hand Blade\"?"
   },
   {
    "id": "0102.007",
@@ -62,14 +62,14 @@
    "speaker": "Yukiji?",
    "voice": 2067,
    "jp": "あ！　\nそうそう！\nそれそれ！",
-   "en": ""
+   "en": "Oh! Yeah, yeah! That one!"
   },
   {
    "id": "0102.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんなんでいいんですか？",
-   "en": ""
+   "en": "Is that really okay?"
   },
   {
    "id": "0102.009",
@@ -77,14 +77,14 @@
    "speaker": "Yukiji?",
    "voice": 2068,
    "jp": "我こそは、\n魔王の懐刀、桂雪路！\nここを通りたくば、私を倒して行け！",
-   "en": ""
+   "en": "I am the Demon Lord's Right-Hand\nBlade, Yukiji Katsura! If you wish\nto pass, you must defeat me first!"
   },
   {
    "id": "0102.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それで……\n何してるんですか、\n桂先生？",
-   "en": ""
+   "en": "So... what are you doing here, Ms. Katsura?"
   },
   {
    "id": "0102.011",
@@ -92,14 +92,14 @@
    "speaker": "Yukiji?",
    "voice": 2069,
    "jp": "いやあ、\nなんかダンジョンの奥にいた魔王とさ、\n屋台で一緒に飲むことになっちゃって……。",
-   "en": ""
+   "en": "Well, y'see, I ended up drinking\nwith the Demon Lord from the back\nof the dungeon at a food stall..."
   },
   {
    "id": "0102.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あるんですか、\n屋台？",
-   "en": ""
+   "en": "There's a food stall?"
   },
   {
    "id": "0102.013",
@@ -107,7 +107,7 @@
    "speaker": "Nagi",
    "voice": 2055,
    "jp": "屋台で飲んだくれる魔王というのも、\nなかなかシュールだがな。",
-   "en": ""
+   "en": "A Demon Lord getting drunk at a food\nstall is pretty surreal, I'll give you that."
   },
   {
    "id": "0102.014",
@@ -115,14 +115,14 @@
    "speaker": "Yukiji?",
    "voice": 2070,
    "jp": "んで、魔王と意気投合しちゃってさ。\n世界を半分やるから、\n中ボスやってくれって言われてね。",
-   "en": ""
+   "en": "And me and the Demon Lord really\nhit it off. He said he'd give me\nhalf the world if I'd be a mid-boss."
   },
   {
    "id": "0102.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それで……\n『はい』って、\n言っちゃったんですか？",
-   "en": ""
+   "en": "So... you said \"Yes\"?"
   },
   {
    "id": "0102.016",
@@ -130,7 +130,7 @@
    "speaker": "Yukiji?",
    "voice": 2071,
    "jp": "だって、世界の半分よ。世界の半分。\n中国とか入ってたら、\n飲茶・点心、全席食べ放題だよ！",
-   "en": ""
+   "en": "Well, it's half the world. HALF the\nworld. If it includes China, that's\nall-you-can-eat dim sum and banquets!"
   },
   {
    "id": "0102.017",
@@ -138,7 +138,7 @@
    "speaker": "(narrator/system)",
    "voice": 2063,
    "jp": "そんな訳ないだろう。",
-   "en": ""
+   "en": "That's not how it works."
   },
   {
    "id": "0102.018",
@@ -146,7 +146,7 @@
    "speaker": "Nagi",
    "voice": 2056,
    "jp": "欲に目がくらんだ悪の手下め、\nこの勇者ナギが成敗する！",
-   "en": ""
+   "en": "Minion of evil, blinded by greed!\nI, Nagi the hero, shall punish you!"
   },
   {
    "id": "0102.019",
@@ -154,14 +154,14 @@
    "speaker": "Yukiji?",
    "voice": 2072,
    "jp": "ええ！\n成敗されるの？　私！？",
-   "en": ""
+   "en": "What?! I'm getting punished?!"
   },
   {
    "id": "0102.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "『通りたかったら私を倒せ』って、\n言ってたじゃないですか。",
-   "en": ""
+   "en": "You did say, \"If you wish to\npass, you must defeat me.\""
   },
   {
    "id": "0102.021",
@@ -169,7 +169,7 @@
    "speaker": "Yukiji?",
    "voice": 2073,
    "jp": "業務上の挨拶の１つだもん。\n研修の時に教わったヤツだもん！",
-   "en": ""
+   "en": "That's just a standard work greeting!\nThey taught it to us in training!"
   },
   {
    "id": "0102.022",
@@ -177,7 +177,7 @@
    "speaker": "Nagi",
    "voice": 2057,
    "jp": "ええい、問答無用！",
-   "en": ""
+   "en": "Enough! No more arguments!"
   },
   {
    "id": "0102.023",
@@ -185,7 +185,7 @@
    "speaker": "Nagi",
    "voice": 2058,
    "jp": "武装ーーーーーーー！",
-   "en": ""
+   "en": "Busouuuuuuu!"
   },
   {
    "id": "0102.024",
@@ -193,7 +193,7 @@
    "speaker": "Nagi",
    "voice": 2059,
    "jp": "神姫ーーーーーー！！",
-   "en": ""
+   "en": "Shinkiiiiii!!"
   },
   {
    "id": "0102.025",
@@ -201,7 +201,7 @@
    "speaker": "Yukiji?",
    "voice": 2074,
    "jp": "な、なにぃ！",
-   "en": ""
+   "en": "Wh-Whaaat!"
   },
   {
    "id": "0102.026",
@@ -209,7 +209,7 @@
    "speaker": "Nagi",
    "voice": 2060,
    "jp": "待ちに待ってた出番が来たぜ！\nこの世の悪を散らすため\nついに参上！武装神姫ナギ！",
-   "en": ""
+   "en": "The moment you've been waiting for is\nhere! To scatter the evil of this world,\nat last she appears! Busou Shinki Nagi!"
   },
   {
    "id": "0102.027",
@@ -217,14 +217,14 @@
    "speaker": "Nagi",
    "voice": 2061,
    "jp": "と言うわけで、\n戦闘は任せたぞ、ハヤテ！\n私は例によって例のごとく、動けん。",
-   "en": ""
+   "en": "And so, I leave the fighting to you,\nHayate! As usual, I can't move."
   },
   {
    "id": "0102.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お嬢様。",
-   "en": ""
+   "en": "Yes, Milady?"
   },
   {
    "id": "0102.029",
@@ -232,14 +232,14 @@
    "speaker": "Yukiji?",
    "voice": 2075,
    "jp": "ちょっとー、\n勘弁してよー！",
-   "en": ""
+   "en": "Hey, c'mon, gimme a break!"
   },
   {
    "id": "0102.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とは言え、\nいくら桂先生が相手でも、\n倒してしまうのは……）",
-   "en": ""
+   "en": "(Even so, even if it's Ms. Katsura,\ndefeating her would be...)"
   }
  ]
 }

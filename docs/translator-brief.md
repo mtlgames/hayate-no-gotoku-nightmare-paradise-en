@@ -54,7 +54,14 @@ Dry-run one entry exactly as check will see it: `python -X utf8 tools/batches.py
   A line of only dots/punctuation becomes `...`, `?!`, `...!` - never empty.
 - Lines repeated word for word elsewhere were left out of your batch: the tools copy your English to them, so
   translate each line so it reads right on its own.
-- <Concrete mistakes from earlier reviews, added as batches progress.>
+- Mistakes from earlier batches:
+  - Honorifics only after personal names. On a title the check now fails "Hero-sama", "Demon Lord-san",
+    "student council president-san": write "the honorable hero", "this Demon Lord", "Madam President".
+  - Put 少しでも / ずっと / also-type words on the right part of the sentence (a Maria line said "avoid even a
+    little bit of danger" for "keep you out of danger as much as I can").
+  - Mikage laughs "Ufufu..." (フフフ, ふふふっ), never a generic "Hehehe".
+  - Watch for calques: "speaking Japanese" for a talking animal is "talking"; a stock phrase becomes its English
+    equivalent, not a word-for-word copy.
 
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it (items, keywords, places, attacks, parody names),

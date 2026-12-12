@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それでは……\nお嬢様の夢の中へ……",
-   "en": ""
+   "en": "And now... into Milady's dream..."
   },
   {
    "id": "0094.001",
@@ -27,21 +27,21 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0094.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "う、うーん……。",
-   "en": ""
+   "en": "Ngh, mmm..."
   },
   {
    "id": "0094.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "夢……\n終わったんですよね……。",
-   "en": ""
+   "en": "The dream... It's over, right...?"
   },
   {
    "id": "0094.006",
@@ -49,7 +49,7 @@
    "speaker": "Nagi",
    "voice": 545,
    "jp": "うー……ん………。",
-   "en": ""
+   "en": "Mmm... nnn..."
   },
   {
    "id": "0094.007",
@@ -57,7 +57,7 @@
    "speaker": "Nagi",
    "voice": 546,
    "jp": "ハヤテぇ……お前と私で……\nばろむくろすなのだぁ……、\nぐぅ。",
-   "en": ""
+   "en": "Hayateee... You and me...\nwe're Barom Cross... Zzz."
   },
   {
    "id": "0094.008",
@@ -71,14 +71,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……そうだ！",
-   "en": ""
+   "en": "...That's it!"
   },
   {
    "id": "0094.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "きっと、今までの全てが夢だったんです！\n本当は他のみんな、ただ寝てるだけで……\nそうに決まってます……",
-   "en": ""
+   "en": "I bet everything up to now was a\ndream! Everyone else is really just\nsleeping... That has to be it..."
   },
   {
    "id": "0094.011",
@@ -92,14 +92,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、これは……！？",
-   "en": ""
+   "en": "Wh-What is this...?!"
   },
   {
    "id": "0094.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……飛んでいってしまいました……。",
-   "en": ""
+   "en": "...It flew away..."
   },
   {
    "id": "0094.014",
@@ -107,14 +107,14 @@
    "speaker": "Mikage?",
    "voice": 535,
    "jp": "何を言うておる？\nこちらは現実じゃぞ？",
-   "en": ""
+   "en": "What are ye saying?\nThis is reality, ye know."
   },
   {
    "id": "0094.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わぁぁぁっ！",
-   "en": ""
+   "en": "Waaah!"
   },
   {
    "id": "0094.016",
@@ -122,7 +122,7 @@
    "speaker": "Mikage?",
    "voice": 536,
    "jp": "じゃが、夢の中では見事じゃ！\nなかなか楽しませてもらったぞ。",
-   "en": ""
+   "en": "But in the dream, ye were splendid!\nI was quite well entertained."
   },
   {
    "id": "0094.017",
@@ -130,14 +130,14 @@
    "speaker": "Mikage?",
    "voice": 537,
    "jp": "ん、どうした？\n神妙な顔をして。",
-   "en": ""
+   "en": "Hm, what is it? Ye look so solemn."
   },
   {
    "id": "0094.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、夢じゃないと思うと、\n何だか急に体と心が重くなって……。",
-   "en": ""
+   "en": "No, it's just... knowing it wasn't a dream,\nmy body and heart suddenly feel heavy..."
   },
   {
    "id": "0094.019",
@@ -145,14 +145,14 @@
    "speaker": "Mikage?",
    "voice": 538,
    "jp": "おお、重くなるで思い出したがの\n娘たちは夢から覚めても\nしばらく身動きはとれぬぞ……。",
-   "en": ""
+   "en": "Oh, speaking of heavy, that reminds\nme. Even after the girls wake, they\nshan't be able to move for a while..."
   },
   {
    "id": "0094.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、なんですって！？",
-   "en": ""
+   "en": "Wh-What did you say?!"
   },
   {
    "id": "0094.021",
@@ -160,14 +160,14 @@
    "speaker": "Mikage?",
    "voice": 539,
    "jp": "案ずるな、疲労が残るだけじゃ\nしばらく休めば良くなる。",
-   "en": ""
+   "en": "Worry not, 'tis only lingering fatigue.\nA little rest and they shall be well."
   },
   {
    "id": "0094.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ほっ……なら\n少し安心です。",
-   "en": ""
+   "en": "Phew... Then that's a bit of a relief."
   },
   {
    "id": "0094.023",
@@ -175,7 +175,7 @@
    "speaker": "Mikage?",
    "voice": 540,
    "jp": "もう、わちきの夢を見ることはないから\n娘たちを眠らせてあげるとよい……。",
-   "en": ""
+   "en": "They shall dream my dreams no\nmore, so ye may let the girls sleep..."
   },
   {
    "id": "0094.024",
@@ -183,7 +183,7 @@
    "speaker": "Mikage?",
    "voice": 541,
    "jp": "刻が満ちるまで……な",
-   "en": ""
+   "en": "Until the time is ripe... that is."
   },
   {
    "id": "0094.025",
@@ -198,7 +198,7 @@
    "speaker": "Mikage?",
    "voice": 542,
    "jp": "ふふふ……それまでは\n夢の世界を存分に楽しむことじゃな。",
-   "en": ""
+   "en": "Ufufu... Until then, enjoy the world\nof dreams to your heart's content."
   },
   {
    "id": "0094.027",
@@ -206,14 +206,14 @@
    "speaker": "Mikage?",
    "voice": 543,
    "jp": "まぁ、わちきはいずれにせよ\n楽しめるからよいがのぅ。",
-   "en": ""
+   "en": "Well, either way, I shall be\nentertained, so it matters little to me."
   },
   {
    "id": "0094.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いずれにせよ楽しめるって……。",
-   "en": ""
+   "en": "\"Entertained either way\"...?"
   },
   {
    "id": "0094.029",
@@ -221,14 +221,14 @@
    "speaker": "Mikage?",
    "voice": 544,
    "jp": "さて、次なる夢は\nどんな物語になるかのぉ。\nわちきは楽しみにしておるぞ……。",
-   "en": ""
+   "en": "Now, what sort of tale will the next dream\nbe, I wonder? I am looking forward to it..."
   },
   {
    "id": "0094.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……はぁ",
-   "en": ""
+   "en": "...Sigh."
   },
   {
    "id": "0094.031",
@@ -236,7 +236,7 @@
    "speaker": "Nagi",
    "voice": 547,
    "jp": "んうぅ……ん……ふぇ？",
-   "en": ""
+   "en": "Nnngh... mmm... huh?"
   },
   {
    "id": "0094.032",
@@ -244,14 +244,14 @@
    "speaker": "Nagi",
    "voice": 548,
    "jp": "むー……何だ、ハヤテ……、\n何してるのだ……ふむぅぅ……。",
-   "en": ""
+   "en": "Mmm... What is it, Hayate...\nWhat are you doing... mmmh..."
   },
   {
    "id": "0094.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あはは、ちょっと見回りで……\nそれよりお嬢様、まだ夜ですよ？",
-   "en": ""
+   "en": "Ah, ahaha, just making my\nrounds... More importantly,\nMilady, it's still night, you know."
   },
   {
    "id": "0094.034",
@@ -259,7 +259,7 @@
    "speaker": "Nagi",
    "voice": 549,
    "jp": "むー、確かにそうだな……\n何だか体も重いし……まだ眠い……\nふぁぁ……。",
-   "en": ""
+   "en": "Mmm, so it is... My body feels heavy\ntoo... I'm still sleepy... *yawn*..."
   },
   {
    "id": "0094.035",
@@ -267,14 +267,14 @@
    "speaker": "Nagi",
    "voice": 550,
    "jp": "……何かあったら呼んでくれ。",
-   "en": ""
+   "en": "...Call me if anything happens."
   },
   {
    "id": "0094.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おやすみなさい、お嬢様……ふぅ。",
-   "en": ""
+   "en": "Good night, Milady... Phew."
   },
   {
    "id": "0094.037",
@@ -290,21 +290,21 @@
    "speaker": "Nagi",
    "voice": 1780,
    "jp": "は、ハヤテか？",
-   "en": ""
+   "en": "H-Hayate, is that you?"
   },
   {
    "id": "0094.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あれ？\n起きてたんだ）",
-   "en": ""
+   "en": "(Huh? She was awake.)"
   },
   {
    "id": "0094.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、え？\nお嬢様……？",
-   "en": ""
+   "en": "Ah, huh? Milady...?"
   },
   {
    "id": "0094.041",
@@ -312,14 +312,14 @@
    "speaker": "Nagi",
    "voice": 1781,
    "jp": "ば、バカ、そんなに見るなハヤテ！\nいや、でもやっぱり……",
-   "en": ""
+   "en": "D-Don't stare like that, you\nfool, Hayate! No, but still..."
   },
   {
    "id": "0094.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "クス……。\n心配しなくても\nよくお似合いですよ、お嬢様。",
-   "en": ""
+   "en": "*chuckle*... You needn't worry.\nIt suits you very well, Milady."
   },
   {
    "id": "0094.043",
@@ -327,14 +327,14 @@
    "speaker": "Nagi",
    "voice": 1782,
    "jp": "ほ、ホントか？",
-   "en": ""
+   "en": "R-Really?"
   },
   {
    "id": "0094.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい。\nでも、どうしたんですか？\nそのドレス？",
-   "en": ""
+   "en": "Yes. But what's with that dress?"
   },
   {
    "id": "0094.045",
@@ -342,21 +342,21 @@
    "speaker": "Nagi",
    "voice": 1783,
    "jp": "いつのまにかクローゼットにあったのだ。\n大人っぽくていいかなと思って……。",
-   "en": ""
+   "en": "It just showed up in my closet. I thought\nit might look nice and grown-up..."
   },
   {
    "id": "0094.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね。\nでも、ちょっと丈が……。",
-   "en": ""
+   "en": "It does. Though the length is a little..."
   },
   {
    "id": "0094.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫ですよ。　きっといつか、\nこんなドレスの似合うレディになれますよ。",
-   "en": ""
+   "en": "Don't worry. I'm sure someday you'll be a\nlady who looks perfect in a dress like this."
   },
   {
    "id": "0094.048",
@@ -364,21 +364,21 @@
    "speaker": "Nagi",
    "voice": 1784,
    "jp": "むむむ、それは何か？\n今はあまり似合ってないと？\nそう言いたいのか？",
-   "en": ""
+   "en": "Hmmm, what's that supposed to\nmean? That it doesn't suit me\nnow? Is that what you're saying?"
   },
   {
    "id": "0094.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ、いや！\nそうじゃなくてですね！",
-   "en": ""
+   "en": "Ah, no! That's not what I meant!"
   },
   {
    "id": "0094.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕が言いたかったのは、\nお嬢様はいつもの格好でも\n充分ステキですよってことです。",
-   "en": ""
+   "en": "What I meant was, Milady, you're already\nplenty lovely just as you usually are."
   },
   {
    "id": "0094.051",
@@ -386,7 +386,7 @@
    "speaker": "Nagi",
    "voice": 1785,
    "jp": "なっ！",
-   "en": ""
+   "en": "Wha—!"
   },
   {
    "id": "0094.052",
@@ -394,14 +394,14 @@
    "speaker": "Nagi",
    "voice": 1786,
    "jp": "も、もういい！\nき、着替えるから出ていくのだ！",
-   "en": ""
+   "en": "E-Enough! I-I'm getting\nchanged, so get out!"
   },
   {
    "id": "0094.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい！",
-   "en": ""
+   "en": "Y-Yes, Milady!"
   },
   {
    "id": "0094.054",
@@ -409,7 +409,7 @@
    "speaker": "Nagi",
    "voice": 1787,
    "jp": "は、ハヤテ……\nあ、ありがとう。",
-   "en": ""
+   "en": "H-Hayate... Th-Thank you."
   },
   {
    "id": "0094.055",
@@ -431,14 +431,14 @@
    "speaker": "Nagi",
    "voice": 7407,
    "jp": "ん、ハヤテ……。",
-   "en": ""
+   "en": "Mm, Hayate..."
   },
   {
    "id": "0094.058",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様っ！",
-   "en": ""
+   "en": "Milady!"
   },
   {
    "id": "0094.059",
@@ -446,7 +446,7 @@
    "speaker": "Nagi",
    "voice": 7408,
    "jp": "……う、動けん……むにゃ\nすぅ……。",
-   "en": ""
+   "en": "...I-I can't move... mumble... Zzz..."
   },
   {
    "id": "0094.060",
@@ -460,7 +460,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様、必ず\n夢から救い出してみせます……）",
-   "en": ""
+   "en": "(Milady, I swear I'll rescue\nyou from that dream...)"
   },
   {
    "id": "0094.062",
@@ -475,7 +475,7 @@
    "speaker": "Nagi",
    "voice": 7409,
    "jp": "は、ハヤテっ！",
-   "en": ""
+   "en": "H-Hayate!"
   },
   {
    "id": "0094.064",
@@ -490,14 +490,14 @@
    "speaker": "Nagi",
    "voice": 7410,
    "jp": "……ど、どこを見ているのだ！\n……すぅ……。",
-   "en": ""
+   "en": "...Wh-Where do you think\nyou're looking?! ...Zzz..."
   },
   {
    "id": "0094.066",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ね、寝言か……ビックリした\n僕は、お嬢様の夢の中で\n何をしているんだ？",
-   "en": ""
+   "en": "S-Sleep talk... That startled me.\nWhat am I doing in Milady's dream?"
   },
   {
    "id": "0094.067",
@@ -512,7 +512,7 @@
    "speaker": "Nagi",
    "voice": 7411,
    "jp": "……うむむぅ……！",
-   "en": ""
+   "en": "...Mmmngh...!"
   },
   {
    "id": "0094.069",
@@ -527,14 +527,14 @@
    "speaker": "Nagi",
    "voice": 7412,
    "jp": "……世界の半分か悪くない\n……すぅ……。",
-   "en": ""
+   "en": "...Half the world, eh?\nNot a bad deal... Zzz..."
   },
   {
    "id": "0094.071",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……お嬢様は夢の中で\n何をしているんだ？",
-   "en": ""
+   "en": "...What is Milady doing in her dream?"
   },
   {
    "id": "0094.072",
@@ -548,7 +548,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様。",
-   "en": ""
+   "en": "Milady."
   },
   {
    "id": "0094.074",
@@ -556,14 +556,14 @@
    "speaker": "Nagi",
    "voice": 7413,
    "jp": "ん……どうしたハヤテ？",
-   "en": ""
+   "en": "Mm... What is it, Hayate?"
   },
   {
    "id": "0094.075",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様\n疲れは取れましたか？",
-   "en": ""
+   "en": "Milady, are you feeling less tired?"
   },
   {
    "id": "0094.076",
@@ -571,7 +571,7 @@
    "speaker": "Nagi",
    "voice": 7414,
    "jp": "う〜ん、まだ体が重いな……。",
-   "en": ""
+   "en": "Mmm, my body still feels heavy..."
   },
   {
    "id": "0094.077",
@@ -586,7 +586,7 @@
    "speaker": "Nagi",
    "voice": 7415,
    "jp": "すまんな、ハヤテ\nもう少し休ませてくれ……。",
-   "en": ""
+   "en": "Sorry, Hayate. Let me rest a little longer..."
   },
   {
    "id": "0094.079",
@@ -601,7 +601,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『武装神姫』\nですね……。",
-   "en": ""
+   "en": "This is the \"Busou Shinki\" from the dream..."
   },
   {
    "id": "0094.081",
@@ -609,7 +609,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『十字架祭壇』\nですね……。",
-   "en": ""
+   "en": "This is the \"Cross Altar\" from the dream..."
   },
   {
    "id": "0094.082",
@@ -617,7 +617,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『魔王雪路の像』\nですね……。",
-   "en": ""
+   "en": "This is the \"Statue of Demon\nLord Yukiji\" from the dream..."
   },
   {
    "id": "0094.083",
@@ -625,7 +625,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『宝箱』\nですね……。",
-   "en": ""
+   "en": "This is the \"Treasure\nChest\" from the dream..."
   },
   {
    "id": "0094.084",
@@ -633,7 +633,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『巨大な石柱』\nですね……。",
-   "en": ""
+   "en": "This is the \"Giant Stone\nPillar\" from the dream..."
   },
   {
    "id": "0094.085",
@@ -641,7 +641,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『ロマンチックストーン乙』\nですね……。",
-   "en": ""
+   "en": "This is the \"Romantic\nStone B\" from the dream..."
   },
   {
    "id": "0094.086",

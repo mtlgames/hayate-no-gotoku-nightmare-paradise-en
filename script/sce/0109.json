@@ -7,7 +7,7 @@
    "speaker": "(narrator/system)",
    "voice": 2204,
    "jp": "かくして、\n世界に平和が戻った。",
-   "en": ""
+   "en": "And so, peace returned to the world."
   },
   {
    "id": "0109.001",
@@ -15,7 +15,7 @@
    "speaker": "Nagi",
    "voice": 2213,
    "jp": "おーい、\nヒナギクー！",
-   "en": ""
+   "en": "Heeey, Hinagikuuu!"
   },
   {
    "id": "0109.002",
@@ -23,7 +23,7 @@
    "speaker": "Hinagiku",
    "voice": 2206,
    "jp": "あら、\nどうしたの２人とも。",
-   "en": ""
+   "en": "Oh, what's up, you two?"
   },
   {
    "id": "0109.003",
@@ -31,14 +31,14 @@
    "speaker": "Yukiji?",
    "voice": 2221,
    "jp": "あ、やっほー。\nナギちゃん、\nハヤテくーん。",
-   "en": ""
+   "en": "Oh, heyyy. Nagi-chan, Hayate-kuuun."
   },
   {
    "id": "0109.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "連行されてるのに、\n元気ですね。\n桂先生！",
-   "en": ""
+   "en": "You're pretty cheerful for someone\nbeing hauled off, Ms. Katsura!"
   },
   {
    "id": "0109.005",
@@ -46,7 +46,7 @@
    "speaker": "Yukiji?",
    "voice": 2222,
    "jp": "まあ、\n落ち込んでもしょうがないしね。",
-   "en": ""
+   "en": "Well, no point moping about it."
   },
   {
    "id": "0109.006",
@@ -54,7 +54,7 @@
    "speaker": "Hinagiku",
    "voice": 2207,
    "jp": "お姉ちゃんは、\nちょっとは反省しなさい！\nそれで、２人とも何か用？",
-   "en": ""
+   "en": "Sis, reflect on what you did a little!\nSo, do you two need something?"
   },
   {
    "id": "0109.007",
@@ -62,7 +62,7 @@
    "speaker": "Nagi",
    "voice": 2214,
    "jp": "何？\n世話になったので礼を言いに行こうと、\nハヤテがうるさくってな。",
-   "en": ""
+   "en": "What? Hayate kept nagging me that\nwe should go thank you for your help."
   },
   {
    "id": "0109.008",
@@ -70,14 +70,14 @@
    "speaker": "Hinagiku",
    "voice": 2208,
    "jp": "フフフ……\n何言ってるの？\nお世話になったのは、こっちの方じゃない。",
-   "en": ""
+   "en": "Hehe... What are you talking about? We're\nthe ones who should be thanking you."
   },
   {
    "id": "0109.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いやあ、\nそこは何と言いますか。\nイベント上お世話になったというか……。",
-   "en": ""
+   "en": "Well, how should I put it... You\nhelped us out, event-wise..."
   },
   {
    "id": "0109.010",
@@ -93,7 +93,7 @@
    "speaker": "Nagi",
    "voice": 2215,
    "jp": "ところで、ヒナギク……、\nひょっとして……。",
-   "en": ""
+   "en": "By the way, Hinagiku... could it be..."
   },
   {
    "id": "0109.012",
@@ -101,14 +101,14 @@
    "speaker": "Hinagiku",
    "voice": 2210,
    "jp": "あ、やっぱり分かっちゃった？\nさっき、デューダ神殿に寄ってきたの。",
-   "en": ""
+   "en": "Oh, so you noticed? I just\nstopped by the Temple of Indeed."
   },
   {
    "id": "0109.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でゅ、\nデューダ神殿ですか？",
-   "en": ""
+   "en": "Th-The Temple of Indeed?"
   },
   {
    "id": "0109.014",
@@ -116,7 +116,7 @@
    "speaker": "Hinagiku",
    "voice": 2211,
    "jp": "そう。生徒会長剣士から、\n生徒会長刑務官にジョブチェンジしたの。\nお姉ちゃんの更生のためにね。",
-   "en": ""
+   "en": "Yep. I changed jobs from Student Council\nPresident Swordswoman to Student\nCouncil President Jailer. To reform Sis."
   },
   {
    "id": "0109.015",
@@ -124,7 +124,7 @@
    "speaker": "Yukiji?",
    "voice": 2223,
    "jp": "あは、あはははははは……",
-   "en": ""
+   "en": "Aha, ahahahahaha..."
   },
   {
    "id": "0109.016",
@@ -132,14 +132,14 @@
    "speaker": "Nagi",
    "voice": 2216,
    "jp": "やっぱりな。\n一発でわかったぞ。",
-   "en": ""
+   "en": "I knew it. I could tell right away."
   },
   {
    "id": "0109.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いったいどこに、\n気づくポイントがあったんだろう？）",
-   "en": ""
+   "en": "(Where on earth was the\nclue that gave it away?)"
   },
   {
    "id": "0109.018",
@@ -147,14 +147,14 @@
    "speaker": "Nagi",
    "voice": 2217,
    "jp": "フム、転職か……、\nよし、ハヤテ！\n我々もジョブチェンジするぞ！",
-   "en": ""
+   "en": "Hmm, a career change, huh... All right,\nHayate! We're changing jobs too!"
   },
   {
    "id": "0109.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええ！",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "0109.020",
@@ -162,14 +162,14 @@
    "speaker": "Nagi",
    "voice": 2218,
    "jp": "お嬢様勇者は、もう古い！\n今度はお嬢様遊び人となって、\n新たな人生をスタートするのだ！",
-   "en": ""
+   "en": "Lady Hero is old news! Now I'll become a\nLady Jester and start a whole new life!"
   },
   {
    "id": "0109.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "本気ですか！？",
-   "en": ""
+   "en": "Are you serious?!"
   },
   {
    "id": "0109.022",
@@ -177,7 +177,7 @@
    "speaker": "Nagi",
    "voice": 2219,
    "jp": "当たり前だ！\nハヤテ、お前も一緒に転職するのだぞ！\n執事侍とかどうだ？",
-   "en": ""
+   "en": "Of course! Hayate, you're changing jobs\nwith me! How about Butler Samurai?"
   },
   {
    "id": "0109.023",
@@ -185,7 +185,7 @@
    "speaker": "Yukiji?",
    "voice": 2224,
    "jp": "いや、すっぴん執事とか？",
-   "en": ""
+   "en": "Nah, how about Freelancer Butler?"
   },
   {
    "id": "0109.024",
@@ -193,7 +193,7 @@
    "speaker": "Hinagiku",
    "voice": 2212,
    "jp": "執事王子とか、\n流行るんじゃない！？",
-   "en": ""
+   "en": "Butler Prince might really\ncatch on, don't you think?!"
   },
   {
    "id": "0109.025",
@@ -201,14 +201,14 @@
    "speaker": "(narrator/system)",
    "voice": 2220,
    "jp": "１周して借金執事とか。",
-   "en": ""
+   "en": "Or come full circle back to Debt Butler."
   },
   {
    "id": "0109.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕の職業で、\n遊ばないでくださいよー！",
-   "en": ""
+   "en": "Please stop playing around with my job!"
   }
  ]
 }

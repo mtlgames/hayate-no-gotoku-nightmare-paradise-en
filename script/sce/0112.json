@@ -7,7 +7,7 @@
    "speaker": "(narrator/system)",
    "voice": 2204,
    "jp": "かくして、\n世界に平和が戻った。",
-   "en": ""
+   "en": "And so, peace returned to the world."
   },
   {
    "id": "0112.001",
@@ -15,7 +15,7 @@
    "speaker": "Nagi",
    "voice": 2264,
    "jp": "お、いたぞ！\nおーい、\nハムスター！",
-   "en": ""
+   "en": "Oh, there she is! Heeey, Hamster!"
   },
   {
    "id": "0112.002",
@@ -23,14 +23,14 @@
    "speaker": "Ayumu",
    "voice": 2255,
    "jp": "ナギちゃんとハヤテくん？",
-   "en": ""
+   "en": "Nagi-chan and Hayate-kun?"
   },
   {
    "id": "0112.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "探しましたよ、\n西沢さん。",
-   "en": ""
+   "en": "We've been looking for you, Nishizawa-san."
   },
   {
    "id": "0112.004",
@@ -38,7 +38,7 @@
    "speaker": "Ayumu",
    "voice": 2256,
    "jp": "どーしたの？",
-   "en": ""
+   "en": "What's up?"
   },
   {
    "id": "0112.005",
@@ -46,7 +46,7 @@
    "speaker": "Nagi",
    "voice": 2265,
    "jp": "うむ、その、なんだ……。\nやっぱり、お前も仲間にしてやろうと、\n思い直してな。",
-   "en": ""
+   "en": "Mm, well, you see... I've reconsidered and\ndecided to let you join our party after all."
   },
   {
    "id": "0112.006",
@@ -54,7 +54,7 @@
    "speaker": "Ayumu",
    "voice": 2257,
    "jp": "ナギちゃん……。",
-   "en": ""
+   "en": "Nagi-chan..."
   },
   {
    "id": "0112.007",
@@ -62,7 +62,7 @@
    "speaker": "Nagi",
    "voice": 2266,
    "jp": "ウム。\n私の仲間になるからには、\n貴様は世界一のハムスターを目指すのだ！",
-   "en": ""
+   "en": "Mm. Now that you're in my party, you shall\naim to be the world's greatest Hamster!"
   },
   {
    "id": "0112.008",
@@ -70,14 +70,14 @@
    "speaker": "Ayumu",
    "voice": 2258,
    "jp": "えー！",
-   "en": ""
+   "en": "Whaaat?!"
   },
   {
    "id": "0112.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういう訳なんで、\n西沢さん。\nよろしくお願いします。",
-   "en": ""
+   "en": "So that's how it is, Nishizawa-san.\nWe're counting on you."
   },
   {
    "id": "0112.010",
@@ -85,7 +85,7 @@
    "speaker": "Nagi",
    "voice": 2267,
    "jp": "ハムスターバトルで連戦連勝し、\n世界大会に出場して、\nタイトルを奪うのだ！",
-   "en": ""
+   "en": "You'll win Hamster battle after\nHamster battle, enter the world\nchampionship and take the title!"
   },
   {
    "id": "0112.011",
@@ -93,7 +93,7 @@
    "speaker": "Ayumu",
    "voice": 2259,
    "jp": "ムリだよー！",
-   "en": ""
+   "en": "No way, I can't!"
   },
   {
    "id": "0112.012",
@@ -101,7 +101,7 @@
    "speaker": "Nagi",
    "voice": 2268,
    "jp": "案ずるな！\n世界一のハムスターマスターたる、\nこの私がついているのだ！",
-   "en": ""
+   "en": "Fear not! I, the world's greatest\nHamster master, am at your side!"
   },
   {
    "id": "0112.013",
@@ -109,14 +109,14 @@
    "speaker": "Ayumu",
    "voice": 2260,
    "jp": "助けて、ハヤテくん！",
-   "en": ""
+   "en": "Help me, Hayate-kun!"
   },
   {
    "id": "0112.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様は、\n言い出したら聞かないので、\nあきらめて世界を目指しましょう。",
-   "en": ""
+   "en": "Once Milady says something,\nshe won't listen, so let's just\ngive up and aim for the world."
   },
   {
    "id": "0112.015",
@@ -124,7 +124,7 @@
    "speaker": "Ayumu",
    "voice": 2261,
    "jp": "そんなー！",
-   "en": ""
+   "en": "No waaay!"
   },
   {
    "id": "0112.016",
@@ -132,7 +132,7 @@
    "speaker": "Nagi",
    "voice": 2269,
    "jp": "そんなに嬉しいか、\nハムスター！\nそうだろう、そうだろう。",
-   "en": ""
+   "en": "Are you that happy, Hamster? Of\ncourse you are, of course you are."
   },
   {
    "id": "0112.017",
@@ -140,7 +140,7 @@
    "speaker": "Ayumu",
    "voice": 2262,
    "jp": "嬉しくないよー！",
-   "en": ""
+   "en": "I'm not happy at all!"
   },
   {
    "id": "0112.018",
@@ -148,14 +148,14 @@
    "speaker": "Nagi",
    "voice": 2270,
    "jp": "しかーし！私の特訓は厳しいぞ。\nとりあえずはうしろからくる\nビームをさけられるようになるのだ！",
-   "en": ""
+   "en": "Buuut! My training is harsh.\nFirst, you'll learn to dodge\nbeams coming from behind you!"
   },
   {
    "id": "0112.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いきなりハードル高いですよ、\nお嬢様。",
-   "en": ""
+   "en": "That's setting the bar pretty\nhigh right off the bat, Milady."
   },
   {
    "id": "0112.020",
@@ -163,7 +163,7 @@
    "speaker": "Nagi",
    "voice": 2271,
    "jp": "いーや、まだまだだ。\nすくなくとも強化人間程度の能力を、\n身につけなくては話にならん。",
-   "en": ""
+   "en": "Nope, that's nothing. You need at\nleast the abilities of an Enhanced\nHuman, or we're not even talking."
   },
   {
    "id": "0112.021",
@@ -171,7 +171,7 @@
    "speaker": "Ayumu",
    "voice": 2263,
    "jp": "ムチャクチャだよー！",
-   "en": ""
+   "en": "That's insane!"
   },
   {
    "id": "0112.022",
@@ -179,14 +179,14 @@
    "speaker": "Nagi",
    "voice": 2272,
    "jp": "最終的には、\n頭の中で、\nヒマワリの種がはじけるようになるのだ！",
-   "en": ""
+   "en": "In the end, a sunflower SEED\nwill burst open in your head!"
   },
   {
    "id": "0112.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "応援してますよ、\n西沢さーん。",
-   "en": ""
+   "en": "I'm rooting for you, Nishizawa-saaan."
   },
   {
    "id": "0112.024",
@@ -194,7 +194,7 @@
    "speaker": "Nagi",
    "voice": 2273,
    "jp": "さあ、特訓開始だー！",
-   "en": ""
+   "en": "Now, let the training begin!"
   }
  ]
 }

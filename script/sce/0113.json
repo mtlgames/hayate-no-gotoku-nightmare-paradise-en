@@ -7,14 +7,14 @@
    "speaker": "(narrator/system)",
    "voice": 2294,
    "jp": "かくして、\n勇者ナギの軍団が旗揚げされた。",
-   "en": ""
+   "en": "And so, the army of Nagi\nthe hero was raised."
   },
   {
    "id": "0113.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "本当にやるんですか、\nお嬢様？",
-   "en": ""
+   "en": "Are you really doing this, Milady?"
   },
   {
    "id": "0113.002",
@@ -22,14 +22,14 @@
    "speaker": "Nagi",
    "voice": 2274,
    "jp": "当たり前だ。\n伊達や酔狂で世界征服するヤツがあるか！",
-   "en": ""
+   "en": "Of course. Who conquers the\nworld on a whim or for kicks?!"
   },
   {
    "id": "0113.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……\n割と思いつきで、\n世界征服に乗り出したように見えたので。",
-   "en": ""
+   "en": "Well... it kind of looked like you set\nout to conquer the world on a whim."
   },
   {
    "id": "0113.004",
@@ -37,14 +37,14 @@
    "speaker": "Nagi",
    "voice": 2275,
    "jp": "な！\n馬鹿にするな、ハヤテ。\nちゃんと考えてある！",
-   "en": ""
+   "en": "Wha?! Don't patronize me,\nHayate. I've thought it through!"
   },
   {
    "id": "0113.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "具体的に、\nどうするんですか？",
-   "en": ""
+   "en": "What exactly are you going to do?"
   },
   {
    "id": "0113.006",
@@ -52,14 +52,14 @@
    "speaker": "Nagi",
    "voice": 2276,
    "jp": "ウム！\nまずは内政だ。",
-   "en": ""
+   "en": "Mm! First, domestic affairs."
   },
   {
    "id": "0113.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おお！",
-   "en": ""
+   "en": "Ooh!"
   },
   {
    "id": "0113.008",
@@ -67,14 +67,14 @@
    "speaker": "Nagi",
    "voice": 2277,
    "jp": "生産力を維持コスト以上にして、\n１ターンの収支を黒字にする！",
-   "en": ""
+   "en": "Get production above upkeep costs and\nmake the per-turn balance turn a profit!"
   },
   {
    "id": "0113.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "維持コスト？\n１ターン？",
-   "en": ""
+   "en": "Upkeep costs? Per turn?"
   },
   {
    "id": "0113.010",
@@ -82,14 +82,14 @@
    "speaker": "Nagi",
    "voice": 2278,
    "jp": "然る後に、軍備を増強し、\n魔王の領土を１つずつ、\n攻略していくのだ！",
-   "en": ""
+   "en": "After that, we build up our\nmilitary and conquer the Demon\nLord's territories one by one!"
   },
   {
    "id": "0113.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ああ、今度は、\n戦略シュミレーションの世界な訳ですね）",
-   "en": ""
+   "en": "(Ah, so now it's a strategy\nsimulation world.)"
   },
   {
    "id": "0113.012",
@@ -97,7 +97,7 @@
    "speaker": "Nagi",
    "voice": 2279,
    "jp": "今は使える部下が２人と少な目だが、\nイベントをこなして、\nどんどん新キャラを仲間にしていくのだ！",
-   "en": ""
+   "en": "Right now I only have two usable\nsubordinates, but we'll clear events and\nrecruit new characters one after another!"
   },
   {
    "id": "0113.013",
@@ -105,7 +105,7 @@
    "speaker": "Yukiji?",
    "voice": 2297,
    "jp": "あれ？\nひょっとして、\n私も数に入ってる？",
-   "en": ""
+   "en": "Huh? Wait, am I counted in that?"
   },
   {
    "id": "0113.014",
@@ -113,7 +113,7 @@
    "speaker": "Nagi",
    "voice": 2280,
    "jp": "当たり前だろう。\nこういう時は、使えないキャラでも、\n役割を与えて育成していくものだ。",
-   "en": ""
+   "en": "Of course. At times like this, you\ngive even the useless characters\na role and level them up."
   },
   {
    "id": "0113.015",
@@ -121,14 +121,14 @@
    "speaker": "Yukiji?",
    "voice": 2298,
    "jp": "うわっ！\n何気にひどいこと言われてるよ！？",
-   "en": ""
+   "en": "Whoa! That's kinda harsh, isn't it?!"
   },
   {
    "id": "0113.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まあまあ、\nそれだけの罪を犯したんですから。",
-   "en": ""
+   "en": "Now, now, you did commit quite a crime."
   },
   {
    "id": "0113.017",
@@ -136,7 +136,7 @@
    "speaker": "Yukiji?",
    "voice": 2299,
    "jp": "ちょっと、\n魔王の片棒担いだだけじゃない！",
-   "en": ""
+   "en": "Hey, all I did was help out\nthe Demon Lord a little!"
   },
   {
    "id": "0113.018",
@@ -144,14 +144,14 @@
    "speaker": "Nagi",
    "voice": 2281,
    "jp": "ええい、おしゃべりはそこまでだ！\nさあ、者共！\n戦略開始だ！",
-   "en": ""
+   "en": "Enough chatter! Now, my\nminions! Commence strategy!"
   },
   {
    "id": "0113.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "サー！",
-   "en": ""
+   "en": "Sir!"
   },
   {
    "id": "0113.020",
@@ -159,7 +159,7 @@
    "speaker": "Yukiji?",
    "voice": 2300,
    "jp": "イエッサー！",
-   "en": ""
+   "en": "Yes, sir!"
   },
   {
    "id": "0113.021",
@@ -167,14 +167,14 @@
    "speaker": "Nagi",
    "voice": 2282,
    "jp": "まずは、\nこのダンジョンを拠点にして、\n魔王軍に反旗を翻すのだ！",
-   "en": ""
+   "en": "First, we'll make this dungeon our\nbase and raise the banner of revolt\nagainst the Demon Lord's army!"
   },
   {
    "id": "0113.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……\nこのダンジョンが、\n魔王の本拠地なんですが……。",
-   "en": ""
+   "en": "Um... This dungeon is the\nDemon Lord's home base..."
   },
   {
    "id": "0113.023",
@@ -182,7 +182,7 @@
    "speaker": "Nagi",
    "voice": 2283,
    "jp": "問題ない！\nすでに土地の権利はこっちのものだ。",
-   "en": ""
+   "en": "No problem! The land\nrights are already ours."
   },
   {
    "id": "0113.024",
@@ -190,7 +190,7 @@
    "speaker": "(narrator/system)",
    "voice": 2295,
    "jp": "そう言えば、\nプロローグでそんなことを言ってたよなぁ。",
-   "en": ""
+   "en": "Come to think of it, she did say\nsomething like that in the prologue."
   },
   {
    "id": "0113.025",
@@ -198,14 +198,14 @@
    "speaker": "Nagi",
    "voice": 2284,
    "jp": "魔王には、丁重に出て行ってもらう。\nどこか余所の土地に、\n拠点を築いてもらう手筈だ。",
-   "en": ""
+   "en": "We'll politely ask the Demon Lord to\nleave. Arrangements have been made for\nhim to build his base on some other land."
   },
   {
    "id": "0113.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんなことしなくても、\n本拠地を乗っ取った時点で、\nお嬢様の勝利なんじゃ？",
-   "en": ""
+   "en": "Even without all that, isn't it\nyour victory the moment you\ntake over his home base, Milady?"
   },
   {
    "id": "0113.027",
@@ -213,14 +213,14 @@
    "speaker": "Nagi",
    "voice": 2285,
    "jp": "バカモノ！\nそれでは攻略し甲斐がないではないか！",
-   "en": ""
+   "en": "Fool! Then there'd be\nnothing worth conquering!"
   },
   {
    "id": "0113.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "攻略……、\nですか？",
-   "en": ""
+   "en": "Conquering...?"
   },
   {
    "id": "0113.029",
@@ -228,7 +228,7 @@
    "speaker": "Nagi",
    "voice": 2286,
    "jp": "ウム！　弱小勢力から始めて、\n徐々に勢力を拡大していくことこそ、\n醍醐味なのだ！",
-   "en": ""
+   "en": "Mm! Starting as a tiny faction\nand slowly expanding your\npower: that's the real thrill!"
   },
   {
    "id": "0113.030",
@@ -243,7 +243,7 @@
    "speaker": "Nagi",
    "voice": 2287,
    "jp": "わかったら、\nハヤテは内政だ！\n先生はモンスター軍の訓練！",
-   "en": ""
+   "en": "Now that you understand, Hayate,\nyou're on domestic affairs! Sensei,\nyou train the monster army!"
   },
   {
    "id": "0113.032",
@@ -251,14 +251,14 @@
    "speaker": "Yukiji?",
    "voice": 2301,
    "jp": "はいいー！",
-   "en": ""
+   "en": "Yes, ma'aaam!"
   },
   {
    "id": "0113.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お嬢様！",
-   "en": ""
+   "en": "Yes, Milady!"
   },
   {
    "id": "0113.034",
@@ -266,14 +266,14 @@
    "speaker": "Nagi",
    "voice": 2288,
    "jp": "お嬢様ではない！\nナギン公王と呼べ！",
-   "en": ""
+   "en": "Not \"Milady\"! Call me Sovereign Nagin!"
   },
   {
    "id": "0113.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、ナギン公王！？",
-   "en": ""
+   "en": "S-Sovereign Nagin?!"
   },
   {
    "id": "0113.036",
@@ -281,14 +281,14 @@
    "speaker": "Nagi",
    "voice": 2289,
    "jp": "ウム！　\nこれよりこの城を、\n『グレート・ナギン』と改名する！",
-   "en": ""
+   "en": "Mm! From this day forth, this castle\nshall be renamed \"Great Nagin\"!"
   },
   {
    "id": "0113.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……\nお嬢様？",
-   "en": ""
+   "en": "Um... Milady?"
   },
   {
    "id": "0113.038",
@@ -296,7 +296,7 @@
    "speaker": "Nagi",
    "voice": 2290,
    "jp": "立てよ！\n国民！\nジーク・ナギン！",
-   "en": ""
+   "en": "Rise up, my people! Sieg Nagin!"
   },
   {
    "id": "0113.039",
@@ -304,7 +304,7 @@
    "speaker": "Yukiji?",
    "voice": 2302,
    "jp": "じ、じーく・なぎん。",
-   "en": ""
+   "en": "S-Sieg Nagin."
   },
   {
    "id": "0113.040",
@@ -312,7 +312,7 @@
    "speaker": "Nagi",
    "voice": 2291,
    "jp": "声が小さい！\nジーク・ナギン！",
-   "en": ""
+   "en": "Too quiet! Sieg Nagin!"
   },
   {
    "id": "0113.041",
@@ -320,7 +320,7 @@
    "speaker": "Yukiji?",
    "voice": 2303,
    "jp": "ジーク・ナギン！",
-   "en": ""
+   "en": "Sieg Nagin!"
   },
   {
    "id": "0113.042",
@@ -328,14 +328,14 @@
    "speaker": "Nagi",
    "voice": 2292,
    "jp": "ハヤテも一緒に！\nジーク・ナギン！",
-   "en": ""
+   "en": "You too, Hayate! Sieg Nagin!"
   },
   {
    "id": "0113.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ジーク・ナギン！",
-   "en": ""
+   "en": "Sieg Nagin!"
   },
   {
    "id": "0113.044",
@@ -343,7 +343,7 @@
    "speaker": "Nagi",
    "voice": 2293,
    "jp": "声は大きくお腹から！\nジーク・ナギン！",
-   "en": ""
+   "en": "Loud, and from the gut! Sieg Nagin!"
   },
   {
    "id": "0113.045",
@@ -351,7 +351,7 @@
    "speaker": "(narrator/system)",
    "voice": 2296,
    "jp": "ジーク・ナギン！",
-   "en": ""
+   "en": "Sieg Nagin!"
   }
  ]
 }

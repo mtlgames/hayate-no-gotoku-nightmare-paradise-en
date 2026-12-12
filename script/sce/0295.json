@@ -5,32 +5,32 @@
    "id": "0295.n00",
    "form": "place",
    "jp": "屋上・出入り口\n",
-   "en": ""
+   "en": "Rooftop Exit"
   },
   {
    "id": "0295.n01",
    "form": "place",
    "jp": "廊下\n",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "0295.n02",
    "form": "place",
    "jp": "大会議室\n",
-   "en": ""
+   "en": "Main Conference Room"
   },
   {
    "id": "0295.n03",
    "form": "place",
    "jp": "空き部屋\n",
-   "en": ""
+   "en": "Empty Room"
   },
   {
    "id": "0295.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは……",
-   "en": ""
+   "en": "This place is..."
   },
   {
    "id": "0295.001",
@@ -38,14 +38,14 @@
    "speaker": "Sakuya",
    "voice": 5013,
    "jp": "ここは、屋上への出入り口や！\n今回、ここから脱出する予定やったんやで。",
-   "en": ""
+   "en": "This is the exit to the roof!\nWe were plannin' to make our\ngetaway from here this time."
   },
   {
    "id": "0295.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうなんですか。",
-   "en": ""
+   "en": "Is that so?"
   },
   {
    "id": "0295.003",
@@ -53,7 +53,7 @@
    "speaker": "Sakuya",
    "voice": 5014,
    "jp": "せや、でもウチらだけで\n脱出するわけにもいかんからな\nはよ、皆を探すで！",
-   "en": ""
+   "en": "Yep. But we can't just escape by ourselves,\nso let's hurry and find everybody!"
   },
   {
    "id": "0295.004",
@@ -66,13 +66,13 @@
    "id": "0295.005",
    "form": "msg",
    "jp": "（随分と閑散とした部屋ですね。）",
-   "en": ""
+   "en": "(What a bare, empty room.)"
   },
   {
    "id": "0295.006",
    "form": "msg",
    "jp": "（怪しい操作パネルがあるけど\n何に使うんでしょう？）",
-   "en": ""
+   "en": "(There's a suspicious control\npanel, but what's it for?)"
   }
  ]
 }

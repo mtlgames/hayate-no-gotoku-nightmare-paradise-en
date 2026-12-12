@@ -7,7 +7,7 @@
    "speaker": "(narrator/system)",
    "voice": 1964,
    "jp": "モンスターがあらわれた。",
-   "en": ""
+   "en": "A monster appears!"
   },
   {
    "id": "0099.001",
@@ -15,7 +15,7 @@
    "speaker": "Tama?",
    "voice": 1957,
    "jp": "ニャー。",
-   "en": ""
+   "en": "Meow."
   },
   {
    "id": "0099.002",
@@ -23,14 +23,14 @@
    "speaker": "Nagi",
    "voice": 1944,
    "jp": "気をつけろ、ハヤテ！\n地獄の番犬ケルベロスだ！",
-   "en": ""
+   "en": "Watch out, Hayate! It's\nCerberus, the hound of hell!"
   },
   {
    "id": "0099.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、虎ですよ。",
-   "en": ""
+   "en": "But it's a tiger."
   },
   {
    "id": "0099.004",
@@ -38,7 +38,7 @@
    "speaker": "Nagi",
    "voice": 1945,
    "jp": "いや、猫だがな。",
-   "en": ""
+   "en": "Well, actually, it's a cat."
   },
   {
    "id": "0099.005",
@@ -46,7 +46,7 @@
    "speaker": "(narrator/system)",
    "voice": 1965,
    "jp": "ぶっちゃけ、タマです。",
-   "en": ""
+   "en": "Let's be honest: it's Tama."
   },
   {
    "id": "0099.006",
@@ -54,14 +54,14 @@
    "speaker": "Nagi",
    "voice": 1946,
    "jp": "猫妖怪が萌えキャラになるご時世だ。\n猫が番犬を名乗るくらい、\nどうってことないだろう。",
-   "en": ""
+   "en": "We live in an age where cat yokai\nbecome moe characters. A cat calling\nitself a hellhound is no big deal."
   },
   {
    "id": "0099.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういうものですか。",
-   "en": ""
+   "en": "Is that how it works?"
   },
   {
    "id": "0099.008",
@@ -69,14 +69,14 @@
    "speaker": "Tama?",
    "voice": 1958,
    "jp": "ニャー！",
-   "en": ""
+   "en": "Meow!"
   },
   {
    "id": "0099.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おっと！",
-   "en": ""
+   "en": "Whoa!"
   },
   {
    "id": "0099.010",
@@ -84,14 +84,14 @@
    "speaker": "Tama?",
    "voice": 1959,
    "jp": "チッ。",
-   "en": ""
+   "en": "Tch."
   },
   {
    "id": "0099.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "タマ……\nお前、ちょうどいい機会だから、\nこのまま僕を葬りさろうとか考えてるな。",
-   "en": ""
+   "en": "Tama... You're thinking this is the perfect\nchance to finish me off, aren't you?"
   },
   {
    "id": "0099.012",
@@ -99,14 +99,14 @@
    "speaker": "Tama?",
    "voice": 1960,
    "jp": "ニヤリ。\nばれたんじゃしょうがない。",
-   "en": ""
+   "en": "*smirk* Well, guess the\ncat's out of the bag."
   },
   {
    "id": "0099.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、おい。\nお嬢様の前だぞ！\nしゃべっていいのか、お前？",
-   "en": ""
+   "en": "H-Hey! Milady's right here!\nAre you allowed to talk?"
   },
   {
    "id": "0099.014",
@@ -114,14 +114,14 @@
    "speaker": "Nagi",
    "voice": 1947,
    "jp": "何を慌てておるのだ、ハヤテ。\n猫がしゃべるくらい、\nこの世界では当たり前だぞ。",
-   "en": ""
+   "en": "What are you so flustered\nabout, Hayate? A talking cat is\nperfectly normal in this world."
   },
   {
    "id": "0099.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうなんですか？",
-   "en": ""
+   "en": "I-Is that so?"
   },
   {
    "id": "0099.016",
@@ -129,14 +129,14 @@
    "speaker": "Tama?",
    "voice": 1961,
    "jp": "そういう訳だ！\nお前は大人しく死ね！",
-   "en": ""
+   "en": "So that's how it is! Now\nbe a good boy and die!"
   },
   {
    "id": "0099.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういう訳で……って\n死ねるかーーー！！",
-   "en": ""
+   "en": "\"So that's how it is\"... Like I'm gonna die!!"
   },
   {
    "id": "0099.018",
@@ -144,7 +144,7 @@
    "speaker": "Nagi",
    "voice": 1948,
    "jp": "ム！\nハヤテのピンチだ！",
-   "en": ""
+   "en": "Hmm! Hayate's in trouble!"
   },
   {
    "id": "0099.019",
@@ -152,7 +152,7 @@
    "speaker": "Nagi",
    "voice": 1949,
    "jp": "武装ーーーーーーー！",
-   "en": ""
+   "en": "Busouuuuuuu!"
   },
   {
    "id": "0099.020",
@@ -160,7 +160,7 @@
    "speaker": "Nagi",
    "voice": 1950,
    "jp": "神姫ーーーーーー！！",
-   "en": ""
+   "en": "Shinkiiiiii!!"
   },
   {
    "id": "0099.021",
@@ -168,7 +168,7 @@
    "speaker": "Tama?",
    "voice": 1962,
    "jp": "にゃにー！",
-   "en": ""
+   "en": "Wha-meow?!"
   },
   {
    "id": "0099.022",
@@ -176,7 +176,7 @@
    "speaker": "Nagi",
    "voice": 1951,
    "jp": "武装神姫ナギって知ってるかい？　むかし、\n練馬で馴らしてたって言うぜ。今も荒れ放題の\n世の中をぶった切る！それが武装神姫ナギ！",
-   "en": ""
+   "en": "Know Busou Shinki Nagi? She once ran wild\nin Nerima, they say. Cutting through this\nlawless world: that's Busou Shinki Nagi!"
   },
   {
    "id": "0099.023",
@@ -184,14 +184,14 @@
    "speaker": "Nagi",
    "voice": 1952,
    "jp": "今も世の中荒れ放題。\nぼやぼやしてると後ろからばっさりだ。\nどっちもどっちも、どっちもどっちもぉ！",
-   "en": ""
+   "en": "The world's still lawless. Dawdle and\nyou'll be cut down from behind. Both sides,\nboth sides, both sides are just as bad!"
   },
   {
    "id": "0099.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えらく、意味不明な前口上ですね。",
-   "en": ""
+   "en": "That's a weirdly baffling intro speech."
   },
   {
    "id": "0099.025",
@@ -199,7 +199,7 @@
    "speaker": "Nagi",
    "voice": 1953,
    "jp": "そこが良いのだ！",
-   "en": ""
+   "en": "That's what makes it good!"
   },
   {
    "id": "0099.026",
@@ -207,14 +207,14 @@
    "speaker": "Nagi",
    "voice": 1954,
    "jp": "ところで、ハヤテ。",
-   "en": ""
+   "en": "By the way, Hayate."
   },
   {
    "id": "0099.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうしました、お嬢様？",
-   "en": ""
+   "en": "What is it, Milady?"
   },
   {
    "id": "0099.028",
@@ -222,14 +222,14 @@
    "speaker": "Nagi",
    "voice": 1955,
    "jp": "重くて身動きが取れん。\n私のピンチだ！",
-   "en": ""
+   "en": "It's so heavy I can't move. I'm in trouble!"
   },
   {
    "id": "0099.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "後で、必ずお救いしますので、\n少しの間、そのままご辛抱ください。",
-   "en": ""
+   "en": "I'll definitely rescue you later, so\nplease bear with it a little while."
   },
   {
    "id": "0099.030",
@@ -237,14 +237,14 @@
    "speaker": "Nagi",
    "voice": 1956,
    "jp": "うむ。\n少しだけだぞ、ハヤテ！",
-   "en": ""
+   "en": "Mm. Only a little while, Hayate!"
   },
   {
    "id": "0099.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まずは……\nお前をなんとかしないとな。",
-   "en": ""
+   "en": "First... I need to deal with you."
   },
   {
    "id": "0099.032",
@@ -252,14 +252,14 @@
    "speaker": "Tama?",
    "voice": 1963,
    "jp": "フッ……\nお嬢のことはオレに任せて、\nお前は安心して死ね。",
-   "en": ""
+   "en": "Heh... Leave Missy to me, and die in peace."
   },
   {
    "id": "0099.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんなこと……\nできるわけないだろう！",
-   "en": ""
+   "en": "As if... I could ever do that!"
   }
  ]
 }

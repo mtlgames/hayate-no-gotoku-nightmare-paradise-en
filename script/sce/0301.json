@@ -5,25 +5,25 @@
    "id": "0301.n00",
    "form": "place",
    "jp": "廊下\n",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "0301.n01",
    "form": "place",
    "jp": "大会議室\n",
-   "en": ""
+   "en": "Main Conference Room"
   },
   {
    "id": "0301.n02",
    "form": "place",
    "jp": "空き部屋\n",
-   "en": ""
+   "en": "Empty Room"
   },
   {
    "id": "0301.n03",
    "form": "place",
    "jp": "屋上・出入り口\n",
-   "en": ""
+   "en": "Rooftop Exit"
   },
   {
    "id": "0301.000",
@@ -31,7 +31,7 @@
    "speaker": "Sakuya",
    "voice": 5108,
    "jp": "マリアさんも助けたことやし\n他の皆も助けようやないか！",
-   "en": ""
+   "en": "Now that we've rescued Maria-san,\nlet's go save the rest of 'em too!"
   },
   {
    "id": "0301.001",
@@ -46,14 +46,14 @@
    "speaker": "Maria",
    "voice": 5105,
    "jp": "では、さっそくビル内を\n捜索しましょう！！",
-   "en": ""
+   "en": "Then let's search the building right away!!"
   },
   {
    "id": "0301.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、マリアさん\nそっちは戻っちゃいますよ……",
-   "en": ""
+   "en": "Ah, Maria-san, that way takes us back..."
   },
   {
    "id": "0301.004",
@@ -61,14 +61,14 @@
    "speaker": "Maria",
    "voice": 5106,
    "jp": "あ、あら……私としたことが……",
-   "en": ""
+   "en": "Oh, my... How unlike me..."
   },
   {
    "id": "0301.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（マリアさん、大丈夫かなぁ……）",
-   "en": ""
+   "en": "(Is Maria-san going to be okay...?)"
   }
  ]
 }

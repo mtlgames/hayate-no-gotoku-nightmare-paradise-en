@@ -7,7 +7,7 @@
    "speaker": "(narrator/system)",
    "voice": 1918,
    "jp": "モンスターがあらわれた。",
-   "en": ""
+   "en": "A monster appears!"
   },
   {
    "id": "0098.001",
@@ -23,7 +23,7 @@
    "speaker": "Nagi",
    "voice": 1931,
    "jp": "出たぞ！　ハヤテ！\n雑魚モンスターだ！",
-   "en": ""
+   "en": "Here it comes, Hayate!\nA small-fry monster!"
   },
   {
    "id": "0098.003",
@@ -31,14 +31,14 @@
    "speaker": "Ayumu",
    "voice": 1923,
    "jp": "何、何、この格好？\nモンスターってどういうことカナ？",
-   "en": ""
+   "en": "What, what, what's with this outfit?\nWhat do you mean, monster, I wonder?"
   },
   {
    "id": "0098.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、\nどう見ても西沢さんですが……",
-   "en": ""
+   "en": "Um, no matter how you look\nat it, that's Nishizawa-san..."
   },
   {
    "id": "0098.005",
@@ -46,7 +46,7 @@
    "speaker": "Nagi",
    "voice": 1932,
    "jp": "何を言っておるのだ、ハヤテ。\nヤツは敵だ。涙を飲んでやっつけて、\nお金と経験値を手に入れるのだ！",
-   "en": ""
+   "en": "What are you talking about, Hayate?\nShe's the enemy. Fight back your tears,\ndefeat her and take her gold and EXP!"
   },
   {
    "id": "0098.006",
@@ -54,21 +54,21 @@
    "speaker": "Ayumu",
    "voice": 1924,
    "jp": "酷いよーーーー！",
-   "en": ""
+   "en": "That's so meeean!"
   },
   {
    "id": "0098.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "困りましたねー。",
-   "en": ""
+   "en": "Well, this is a problem."
   },
   {
    "id": "0098.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（この西沢さんは\nお嬢様の夢の中の存在、本物じゃない）",
-   "en": ""
+   "en": "(This Nishizawa-san exists in Milady's\ndream. She's not the real one.)"
   },
   {
    "id": "0098.009",
@@ -76,14 +76,14 @@
    "speaker": "Ayumu",
    "voice": 1925,
    "jp": "ふえーん。",
-   "en": ""
+   "en": "Waaah..."
   },
   {
    "id": "0098.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（それでも、\n西沢さんに手をあげる訳には……）",
-   "en": ""
+   "en": "(Even so, I can't raise a hand\nagainst Nishizawa-san...)"
   },
   {
    "id": "0098.011",
@@ -91,14 +91,14 @@
    "speaker": "Nagi",
    "voice": 1933,
    "jp": "ええい！\n何をまごまごしておるのだ！\nこうなったら私がやる！",
-   "en": ""
+   "en": "Gah! What are you dithering\nabout?! Fine, then I'll do it!"
   },
   {
    "id": "0098.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様！？",
-   "en": ""
+   "en": "Milady?!"
   },
   {
    "id": "0098.013",
@@ -106,7 +106,7 @@
    "speaker": "Ayumu",
    "voice": 1926,
    "jp": "ナギちゃん？",
-   "en": ""
+   "en": "Nagi-chan?"
   },
   {
    "id": "0098.014",
@@ -114,7 +114,7 @@
    "speaker": "Nagi",
    "voice": 1934,
    "jp": "武装ーーーーーーー！",
-   "en": ""
+   "en": "Busouuuuuuu!"
   },
   {
    "id": "0098.015",
@@ -122,7 +122,7 @@
    "speaker": "Nagi",
    "voice": 1935,
    "jp": "神姫ーーーーーー！！",
-   "en": ""
+   "en": "Shinkiiiiii!!"
   },
   {
    "id": "0098.016",
@@ -130,7 +130,7 @@
    "speaker": "Ayumu",
    "voice": 1927,
    "jp": "何、何、何なの？",
-   "en": ""
+   "en": "What, what, what is it?"
   },
   {
    "id": "0098.017",
@@ -138,14 +138,14 @@
    "speaker": "Nagi",
    "voice": 1936,
    "jp": "ナギの心を武装が走る。\n武装神姫ナギ、\nただいま見参なのだ！",
-   "en": ""
+   "en": "Armor surges through Nagi's heart!\nBusou Shinki Nagi has arrived!"
   },
   {
    "id": "0098.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "前口上は毎回違うんですね",
-   "en": ""
+   "en": "So the intro speech is different every time."
   },
   {
    "id": "0098.019",
@@ -153,14 +153,14 @@
    "speaker": "Ayumu",
    "voice": 1928,
    "jp": "えー？\nナギちゃんだけ、ずるいー！",
-   "en": ""
+   "en": "Huh? No fair, Nagi-chan, just you!"
   },
   {
    "id": "0098.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様。\nせめてバスタオルを巻いてから、\n変身しては……",
-   "en": ""
+   "en": "Milady, could you at least wrap\na bath towel around yourself\nbefore you transform...?"
   },
   {
    "id": "0098.021",
@@ -168,7 +168,7 @@
    "speaker": "Nagi",
    "voice": 1937,
    "jp": "そんな水泳時間のお着替えみたいな\n変身があるかー！",
-   "en": ""
+   "en": "What kind of transformation is\nlike changing for swim class?!"
   },
   {
    "id": "0098.022",
@@ -176,7 +176,7 @@
    "speaker": "(narrator/system)",
    "voice": 1942,
    "jp": "案外、アリかもしれません。\n現在、特許出願中。",
-   "en": ""
+   "en": "Actually, that might work. Patent pending."
   },
   {
    "id": "0098.023",
@@ -184,7 +184,7 @@
    "speaker": "Nagi",
    "voice": 1938,
    "jp": "ともかく、この私が変身したからには、\nハムスター魔獣なんか、\n八つ裂きなのだ！",
-   "en": ""
+   "en": "Anyway, now that I've transformed,\nI'll tear that Hamster beast to shreds!"
   },
   {
    "id": "0098.024",
@@ -192,7 +192,7 @@
    "speaker": "Ayumu",
    "voice": 1929,
    "jp": "ちょっとー！",
-   "en": ""
+   "en": "Hey, come on!"
   },
   {
    "id": "0098.025",
@@ -200,7 +200,7 @@
    "speaker": "(narrator/system)",
    "voice": 1943,
    "jp": "モンスターはおどろきとまどっている。\n先制攻撃のチャーンス！",
-   "en": ""
+   "en": "The monster is stunned and\nconfused. A chance for a first strike!"
   },
   {
    "id": "0098.026",
@@ -208,14 +208,14 @@
    "speaker": "Nagi",
    "voice": 1939,
    "jp": "ところでハヤテ",
-   "en": ""
+   "en": "By the way, Hayate."
   },
   {
    "id": "0098.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "0098.028",
@@ -223,14 +223,14 @@
    "speaker": "Nagi",
    "voice": 1940,
    "jp": "ヤツの前まで、押していってくれ。\n重くて動けん",
-   "en": ""
+   "en": "Push me over in front of\nher. It's too heavy to move."
   },
   {
    "id": "0098.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんなところじゃないかと思ってました。\nお嬢様、お下がりください。\nここは僕が引き受けます",
-   "en": ""
+   "en": "I thought it might be something like that.\nMilady, please stand back. I'll handle this."
   },
   {
    "id": "0098.030",
@@ -238,14 +238,14 @@
    "speaker": "Nagi",
    "voice": 1941,
    "jp": "おお！\nいいぞ、ハヤテ！\n頑張れ！",
-   "en": ""
+   "en": "Ooh! Good, Hayate! Go get her!"
   },
   {
    "id": "0098.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "行きますよ。\n西沢さん",
-   "en": ""
+   "en": "Here I come, Nishizawa-san."
   },
   {
    "id": "0098.032",
@@ -253,14 +253,14 @@
    "speaker": "Ayumu",
    "voice": 1930,
    "jp": "ハヤテくん……。",
-   "en": ""
+   "en": "Hayate-kun..."
   },
   {
    "id": "0098.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（さて……ここはどうごまかそうか？）",
-   "en": ""
+   "en": "(Now then... how do I fake\nmy way through this?)"
   }
  ]
 }

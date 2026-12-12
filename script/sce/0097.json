@@ -7,7 +7,7 @@
    "speaker": "(narrator/system)",
    "voice": 1918,
    "jp": "モンスターがあらわれた。",
-   "en": ""
+   "en": "A monster appears!"
   },
   {
    "id": "0097.001",
@@ -15,7 +15,7 @@
    "speaker": "(enemy)",
    "voice": 1901,
    "jp": "フッフッフ……\n侵入者発見。\nこれより抹殺する！",
-   "en": ""
+   "en": "Hehehe... Intruders detected.\nCommencing elimination!"
   },
   {
    "id": "0097.002",
@@ -23,14 +23,14 @@
    "speaker": "Nagi",
    "voice": 1910,
    "jp": "敵だぞ、ハヤテ！\n気をつけろ！",
-   "en": ""
+   "en": "It's an enemy, Hayate! Be careful!"
   },
   {
    "id": "0097.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……\nどこかで見たような敵ですねえ。",
-   "en": ""
+   "en": "Huh... I feel like I've seen this\nenemy somewhere before."
   },
   {
    "id": "0097.004",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 1911,
    "jp": "『介護ロボ・エイトＶｅｒ８．２』。\n攻撃力と防御力が高い強敵なのだ！",
-   "en": ""
+   "en": "\"Caregiver Robot Eight Ver. 8.2.\" A tough\nenemy with high attack and defense!"
   },
   {
    "id": "0097.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "確かに……\nまともに相手をするのは厄介ですね。",
-   "en": ""
+   "en": "True... Fighting it head-on would be a pain."
   },
   {
    "id": "0097.006",
@@ -53,7 +53,7 @@
    "speaker": "Nagi",
    "voice": 1912,
    "jp": "心配するな、ハヤテ！",
-   "en": ""
+   "en": "Don't worry, Hayate!"
   },
   {
    "id": "0097.007",
@@ -61,7 +61,7 @@
    "speaker": "Nagi",
    "voice": 1913,
    "jp": "武装ーーーーーーー！",
-   "en": ""
+   "en": "Busouuuuuuu!"
   },
   {
    "id": "0097.008",
@@ -69,7 +69,7 @@
    "speaker": "Nagi",
    "voice": 1914,
    "jp": "神姫ーーーーーー！！",
-   "en": ""
+   "en": "Shinkiiiiii!!"
   },
   {
    "id": "0097.009",
@@ -77,7 +77,7 @@
    "speaker": "(enemy)",
    "voice": 1902,
    "jp": "おお！",
-   "en": ""
+   "en": "Ooh!"
   },
   {
    "id": "0097.010",
@@ -85,14 +85,14 @@
    "speaker": "Nagi",
    "voice": 1915,
    "jp": "サクッと参上！　サクッと解決！\n人呼んで、ツンデレのヒロイン！\n武装神姫・三千院ナギ！",
-   "en": ""
+   "en": "Swift to arrive! Swift to resolve!\nThey call me the tsundere heroine!\nBusou Shinki Nagi Sanzenin!"
   },
   {
    "id": "0097.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、前口上は毎回違うんですね。",
-   "en": ""
+   "en": "Oh, so the intro speech\nis different every time."
   },
   {
    "id": "0097.012",
@@ -100,14 +100,14 @@
    "speaker": "(enemy)",
    "voice": 1903,
    "jp": "録画完了。\n巻戻し。\nスロー再せ……。",
-   "en": ""
+   "en": "Recording complete. Rewinding.\nSlow-motion playba..."
   },
   {
    "id": "0097.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "よさんかー！",
-   "en": ""
+   "en": "Knock it off!"
   },
   {
    "id": "0097.014",
@@ -115,7 +115,7 @@
    "speaker": "(narrator/system)",
    "voice": 1919,
    "jp": "かいしんのいちげき。\nエイトに１５８のダメージ。",
-   "en": ""
+   "en": "A terrific blow! Eight takes 158 damage."
   },
   {
    "id": "0097.015",
@@ -123,14 +123,14 @@
    "speaker": "(enemy)",
    "voice": 1904,
    "jp": "な、何をする！？",
-   "en": ""
+   "en": "Wh-What are you doing?!"
   },
   {
    "id": "0097.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それはこっちの台詞だ！",
-   "en": ""
+   "en": "That's my line!"
   },
   {
    "id": "0097.017",
@@ -138,14 +138,14 @@
    "speaker": "(enemy)",
    "voice": 1905,
    "jp": "（ポッ）もちろん。\nヒップラインとポッチの確に……。",
-   "en": ""
+   "en": "(Blush) Why, checking her hip line\nand her little bumps, of cou..."
   },
   {
    "id": "0097.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だから、やめんかー！",
-   "en": ""
+   "en": "I said knock it off!"
   },
   {
    "id": "0097.019",
@@ -153,7 +153,7 @@
    "speaker": "(narrator/system)",
    "voice": 1920,
    "jp": "クリティカルヒット！\nエイトに９９９９のダメージ！",
-   "en": ""
+   "en": "Critical hit! Eight takes 9999 damage!"
   },
   {
    "id": "0097.020",
@@ -161,14 +161,14 @@
    "speaker": "(enemy)",
    "voice": 1906,
    "jp": "うう……\nさっきから不意打ちばかり、\n卑怯な！",
-   "en": ""
+   "en": "Ugh... Nothing but sneak attacks\nthis whole time. How cowardly!"
   },
   {
    "id": "0097.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "卑劣なヤツに、\n言われる筋合いはない！",
-   "en": ""
+   "en": "I won't take that from a creep like you!"
   },
   {
    "id": "0097.022",
@@ -176,7 +176,7 @@
    "speaker": "(narrator/system)",
    "voice": 1921,
    "jp": "盗撮は立派な犯罪です。\n良い子は真似するなよ！",
-   "en": ""
+   "en": "Voyeurism is a serious crime.\nGood kids, don't try this!"
   },
   {
    "id": "0097.023",
@@ -184,14 +184,14 @@
    "speaker": "(enemy)",
    "voice": 1907,
    "jp": "正々堂々、正面から撮ったのに。",
-   "en": ""
+   "en": "But I filmed her fair and\nsquare, right from the front."
   },
   {
    "id": "0097.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それでも、犯罪だ！\nお嬢様からも何か言ってやってください。",
-   "en": ""
+   "en": "It's still a crime! Milady, please\nsay something to him too."
   },
   {
    "id": "0097.025",
@@ -199,14 +199,14 @@
    "speaker": "Nagi",
    "voice": 1916,
    "jp": "ウム。\nそうしたいのはやまやまだが……\n武装が重くて動けん。",
-   "en": ""
+   "en": "Mm. I'd love to, but... my\narmor's too heavy to move."
   },
   {
    "id": "0097.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "やっぱりですか……\nしょうがない、僕が相手です。\nかかってこい！",
-   "en": ""
+   "en": "I thought so... Fine, I'll be\nyour opponent. Bring it on!"
   },
   {
    "id": "0097.027",
@@ -214,7 +214,7 @@
    "speaker": "Nagi",
    "voice": 1917,
    "jp": "おお！\n頼もしいぞ、ハヤテ！\n頑張れ！",
-   "en": ""
+   "en": "Ooh! How reliable, Hayate! Go get him!"
   },
   {
    "id": "0097.028",
@@ -222,14 +222,14 @@
    "speaker": "(enemy)",
    "voice": 1908,
    "jp": "フフフフフフ……。",
-   "en": ""
+   "en": "Hehehehehe..."
   },
   {
    "id": "0097.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん？\n何がおかしい？",
-   "en": ""
+   "en": "Hm? What's so funny?"
   },
   {
    "id": "0097.030",
@@ -237,21 +237,21 @@
    "speaker": "(enemy)",
    "voice": 1909,
    "jp": "自分に有利な条件を、\n逃がすわけないだろう！\nそっちの動けないヤツから狙ってやる。",
-   "en": ""
+   "en": "As if I'd pass up an advantage! I'll go\nafter the one who can't move first."
   },
   {
    "id": "0097.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんだって！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "0097.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（困ったな。\nお嬢様をかばいながら、\n戦うしかないか！）",
-   "en": ""
+   "en": "(This is bad. I'll have to fight\nwhile shielding Milady!)"
   }
  ]
 }

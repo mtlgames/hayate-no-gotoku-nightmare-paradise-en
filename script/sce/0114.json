@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ？\nここは？\nなんだか暖かいような……。",
-   "en": ""
+   "en": "Huh? Where are we? It feels kind of warm..."
   },
   {
    "id": "0114.001",
@@ -14,14 +14,14 @@
    "speaker": "Nagi",
    "voice": 2312,
    "jp": "み、見るな！\nハヤテ！",
-   "en": ""
+   "en": "D-Don't look, Hayate!"
   },
   {
    "id": "0114.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わあ、お嬢様！\nなんで、目隠しするんですか！？",
-   "en": ""
+   "en": "Whoa, Milady! Why are\nyou covering my eyes?!"
   },
   {
    "id": "0114.003",
@@ -29,7 +29,7 @@
    "speaker": "Isumi",
    "voice": 2304,
    "jp": "女湯だから……ですね。",
-   "en": ""
+   "en": "Because... this is the women's bath."
   },
   {
    "id": "0114.004",
@@ -37,7 +37,7 @@
    "speaker": "(narrator/system)",
    "voice": 2317,
    "jp": "お見せできないのが残念です。",
-   "en": ""
+   "en": "We regret that we cannot show you."
   },
   {
    "id": "0114.005",
@@ -45,7 +45,7 @@
    "speaker": "Nagi",
    "voice": 2313,
    "jp": "伊澄！\n次の場所だ！",
-   "en": ""
+   "en": "Isumi! Next location!"
   },
   {
    "id": "0114.006",
@@ -53,14 +53,14 @@
    "speaker": "Isumi",
    "voice": 2305,
    "jp": "それでは……\n『マッハエンドロール』！",
-   "en": ""
+   "en": "Very well... \"Mach End Roll\"!"
   },
   {
    "id": "0114.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ？\nここ、ひょっとして現代ですか？",
-   "en": ""
+   "en": "Huh? Is this, by any\nchance, the modern day?"
   },
   {
    "id": "0114.008",
@@ -68,7 +68,7 @@
    "speaker": "Maria",
    "voice": 2310,
    "jp": "見つけたわよ。ハヤテくん。",
-   "en": ""
+   "en": "Found you, Hayate-kun."
   },
   {
    "id": "0114.009",
@@ -83,14 +83,14 @@
    "speaker": "Maria",
    "voice": 2311,
    "jp": "私はスイーパー。\nアナタは逃さないわよ！",
-   "en": ""
+   "en": "I'm a sweeper. You won't get away from me!"
   },
   {
    "id": "0114.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええ！",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "0114.012",
@@ -98,7 +98,7 @@
    "speaker": "Nagi",
    "voice": 2314,
    "jp": "ん？\n一体、どういうことだ？",
-   "en": ""
+   "en": "Hm? What on earth is going on?"
   },
   {
    "id": "0114.013",
@@ -106,14 +106,14 @@
    "speaker": "Isumi",
    "voice": 2306,
    "jp": "どうやら、別の世界へ\nきてしまったようです……。",
-   "en": ""
+   "en": "It seems we have ended\nup in a different world..."
   },
   {
    "id": "0114.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えええ！",
-   "en": ""
+   "en": "Whaaat?!"
   },
   {
    "id": "0114.015",
@@ -121,7 +121,7 @@
    "speaker": "Isumi",
    "voice": 2307,
    "jp": "ど、どうしましょう……",
-   "en": ""
+   "en": "Wh-What shall I do..."
   },
   {
    "id": "0114.016",
@@ -129,14 +129,14 @@
    "speaker": "Isumi",
    "voice": 2308,
    "jp": "も、もう一回……。\n『マッハエンドロール』！",
-   "en": ""
+   "en": "O-One more time... \"Mach End Roll\"!"
   },
   {
    "id": "0114.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "また、真っ暗だ。\nしかも、今度は動けませんよ！",
-   "en": ""
+   "en": "It's pitch-black again.\nAnd this time I can't move!"
   },
   {
    "id": "0114.018",
@@ -144,7 +144,7 @@
    "speaker": "Nagi",
    "voice": 2315,
    "jp": "私もだ。\nいったい、ここはどこだ！？",
-   "en": ""
+   "en": "Neither can I. Where on earth are we?!"
   },
   {
    "id": "0114.019",
@@ -152,14 +152,14 @@
    "speaker": "(narrator/system)",
    "voice": 2318,
    "jp": "いしのなかにいる。",
-   "en": ""
+   "en": "*You are inside a rock.*"
   },
   {
    "id": "0114.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃ、\nゲームオーバーじゃないですか！",
-   "en": ""
+   "en": "Then that's a game over!"
   },
   {
    "id": "0114.021",
@@ -167,7 +167,7 @@
    "speaker": "(narrator/system)",
    "voice": 2319,
    "jp": "ま、ＢＡＤ　ＥＮＤですから",
-   "en": ""
+   "en": "Well, it IS a BAD END."
   },
   {
    "id": "0114.022",
@@ -175,7 +175,7 @@
    "speaker": "Nagi",
    "voice": 2316,
    "jp": "なんとかならんのか？\n伊澄！",
-   "en": ""
+   "en": "Can't you do something, Isumi?!"
   },
   {
    "id": "0114.023",
@@ -183,14 +183,14 @@
    "speaker": "Isumi",
    "voice": 2309,
    "jp": "体が動かせませんので……\n困りました……",
-   "en": ""
+   "en": "I cannot move my body... This is a problem..."
   },
   {
    "id": "0114.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんなー！",
-   "en": ""
+   "en": "No way!"
   }
  ]
 }

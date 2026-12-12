@@ -5,7 +5,7 @@
    "id": "0286.n00",
    "form": "place",
    "jp": "会議室\n",
-   "en": ""
+   "en": "Conference Room"
   },
   {
    "id": "0286.n01",
@@ -23,14 +23,14 @@
    "id": "0286.n03",
    "form": "place",
    "jp": "宝物安置所\n",
-   "en": ""
+   "en": "Treasure Vault"
   },
   {
    "id": "0286.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ココに対策本部が\n置かれているんだな。",
-   "en": ""
+   "en": "So this is where they set\nup the task force HQ."
   },
   {
    "id": "0286.001",
@@ -38,14 +38,14 @@
    "speaker": "Yukiji?",
    "voice": 7458,
    "jp": "どうしたの、綾崎君？\n宝物庫の様子は確認してきた？",
-   "en": ""
+   "en": "What's wrong, Ayasaki-kun?\nDid you check on the vault?"
   },
   {
    "id": "0286.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ、まだ……",
-   "en": ""
+   "en": "N-No, not yet..."
   },
   {
    "id": "0286.003",
@@ -53,7 +53,7 @@
    "speaker": "Yukiji?",
    "voice": 7459,
    "jp": "まったく、私は準備で忙しいから\n急いで様子を見てきて\n私に報告して頂裁ね。",
-   "en": ""
+   "en": "Honestly... I'm busy getting ready,\nso hurry up, go take a look, and\nreport back to me, pretty please."
   },
   {
    "id": "0286.004",
@@ -61,14 +61,14 @@
    "speaker": "Yukiji?",
    "voice": 7458,
    "jp": "どうしたの、綾崎君？\n宝物庫の様子は確認してきた？",
-   "en": ""
+   "en": "What's wrong, Ayasaki-kun?\nDid you check on the vault?"
   },
   {
    "id": "0286.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、一応見てきましたが、\nまだ、何も起こっていないようでした。",
-   "en": ""
+   "en": "Yes, I took a look, and it seems\nnothing has happened yet."
   },
   {
    "id": "0286.006",
@@ -76,26 +76,26 @@
    "speaker": "Yukiji?",
    "voice": 7460,
    "jp": "よかった、ちょうど準備も終わったし\nよし、綾崎君、宝物安置所で\n待ち伏せするわよ！",
-   "en": ""
+   "en": "Good, I just finished getting ready too.\nAll right, Ayasaki-kun, we're going to\nlie in wait in the treasure vault!"
   },
   {
    "id": "0286.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "了解しました！",
-   "en": ""
+   "en": "Roger that!"
   },
   {
    "id": "0286.008",
    "form": "msg",
    "jp": "（随分と大きい会議室ですね……）",
-   "en": ""
+   "en": "(What a huge conference room...)"
   },
   {
    "id": "0286.009",
    "form": "msg",
    "jp": "（液晶テレビがありますね。\nやっぱり会議に使うんでしょうか？）",
-   "en": ""
+   "en": "(There's an LCD TV. I guess\nthey use it for meetings?)"
   }
  ]
 }

@@ -7,7 +7,7 @@
    "speaker": "Yukiji?",
    "voice": 7466,
    "jp": "綾崎君！　また怪盗義賊団から\n予告状が来てるわよ。\nご丁寧に指名入りでね。",
-   "en": ""
+   "en": "Ayasaki-kun! Another calling card from\nthe Phantom Thieves. And they were\nkind enough to request you by name."
   },
   {
    "id": "0316.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 5285,
    "jp": "指名ですか……",
-   "en": ""
+   "en": "By name...?"
   },
   {
    "id": "0316.002",
@@ -23,7 +23,7 @@
    "speaker": "Yukiji?",
    "voice": 7467,
    "jp": "綾崎君、人気者ね〜。\n最近、毎日のように怪盗義賊団から\nご指名が入っているみたいだし。",
-   "en": ""
+   "en": "You're so popular, Ayasaki-kun~\nLately the Phantom Thieves seem to be\nrequesting you practically every day."
   },
   {
    "id": "0316.003",
@@ -31,7 +31,7 @@
    "speaker": "Yukiji?",
    "voice": 7468,
    "jp": "しかも、毎回、取り逃がすなんて……\n私の給料……もとい、国民の利益を\nなんだと思っているのかしら！",
-   "en": ""
+   "en": "And you let them slip away every single\ntime... What do they think my salary...\nI mean, the public interest is?!"
   },
   {
    "id": "0316.004",
@@ -39,7 +39,7 @@
    "speaker": "Hayate",
    "voice": 5286,
    "jp": "返す言葉もありません……",
-   "en": ""
+   "en": "I have no excuse..."
   },
   {
    "id": "0316.005",
@@ -47,7 +47,7 @@
    "speaker": "Hayate",
    "voice": 5287,
    "jp": "ええっと……\nこの予告状は……！！",
-   "en": ""
+   "en": "Let's see... This calling card is...!!"
   },
   {
    "id": "0316.006",
@@ -55,7 +55,7 @@
    "speaker": "Hayate",
    "voice": 5288,
    "jp": "予告状というより\n助けを求めるメッセージじゃないか……",
-   "en": ""
+   "en": "This isn't a calling card,\nit's a cry for help..."
   },
   {
    "id": "0316.007",
@@ -63,13 +63,13 @@
    "speaker": "Hayate",
    "voice": 5289,
    "jp": "どうしよう……",
-   "en": ""
+   "en": "What should I do..."
   },
   {
    "id": "0316.008",
    "form": "msg",
    "jp": "（咲夜さんが心配だ。\n急いで指定の場所に行こう……）",
-   "en": ""
+   "en": "(I'm worried about Sakuya-san. I'd\nbetter hurry to the place it names...)"
   },
   {
    "id": "0316.009",
@@ -77,13 +77,13 @@
    "speaker": "Hayate",
    "voice": 5291,
    "jp": "すみません、桂先生\nちょっと、出かけてきます！！",
-   "en": ""
+   "en": "Sorry, Ms. Katsura, I'm\nstepping out for a bit!!"
   },
   {
    "id": "0316.010",
    "form": "msg",
    "jp": "（お嬢様が心配だ。\n急いで指定の場所に行こう……）",
-   "en": ""
+   "en": "(I'm worried about Milady. I'd better\nhurry to the place it names...)"
   },
   {
    "id": "0316.011",
@@ -91,13 +91,13 @@
    "speaker": "Hayate",
    "voice": 5291,
    "jp": "すみません、桂先生\nちょっと、出かけてきます！！",
-   "en": ""
+   "en": "Sorry, Ms. Katsura, I'm\nstepping out for a bit!!"
   },
   {
    "id": "0316.012",
    "form": "msg",
    "jp": "（西沢さんが心配だ。\n急いで指定の場所に行こう……）",
-   "en": ""
+   "en": "(I'm worried about Nishizawa-san. I'd\nbetter hurry to the place it names...)"
   },
   {
    "id": "0316.013",
@@ -105,13 +105,13 @@
    "speaker": "Hayate",
    "voice": 5291,
    "jp": "すみません、桂先生\nちょっと、出かけてきます！！",
-   "en": ""
+   "en": "Sorry, Ms. Katsura, I'm\nstepping out for a bit!!"
   },
   {
    "id": "0316.014",
    "form": "msg",
    "jp": "（伊澄さんが心配だ。\n急いで指定の場所に行こう……）",
-   "en": ""
+   "en": "(I'm worried about Isumi-san. I'd\nbetter hurry to the place it names...)"
   },
   {
    "id": "0316.015",
@@ -119,13 +119,13 @@
    "speaker": "Hayate",
    "voice": 5291,
    "jp": "すみません、桂先生\nちょっと、出かけてきます！！",
-   "en": ""
+   "en": "Sorry, Ms. Katsura, I'm\nstepping out for a bit!!"
   },
   {
    "id": "0316.016",
    "form": "msg",
    "jp": "（マリアさんが心配だ。\n急いで指定の場所に行こう……）",
-   "en": ""
+   "en": "(I'm worried about Maria-san. I'd\nbetter hurry to the place it names...)"
   },
   {
    "id": "0316.017",
@@ -133,13 +133,13 @@
    "speaker": "Hayate",
    "voice": 5291,
    "jp": "すみません、桂先生\nちょっと、出かけてきます！！",
-   "en": ""
+   "en": "Sorry, Ms. Katsura, I'm\nstepping out for a bit!!"
   },
   {
    "id": "0316.018",
    "form": "msg",
    "jp": "（ヒナギクさんが心配だ。\n急いで指定の場所に行こう……）",
-   "en": ""
+   "en": "(I'm worried about Hinagiku-san. I'd\nbetter hurry to the place it names...)"
   },
   {
    "id": "0316.019",
@@ -147,49 +147,49 @@
    "speaker": "Hayate",
    "voice": 5291,
    "jp": "すみません、桂先生\nちょっと、出かけてきます！！",
-   "en": ""
+   "en": "Sorry, Ms. Katsura, I'm\nstepping out for a bit!!"
   },
   {
    "id": "0316.020",
    "form": "msg",
    "jp": "（待てよ……\n本当にコレでいいのか……？",
-   "en": ""
+   "en": "(Wait... Is this really the right call...?)"
   },
   {
    "id": "0316.021",
    "form": "msg",
    "jp": "（どうする、ハヤテ……\nお嬢様の所へ行くべきか……",
-   "en": ""
+   "en": "(What'll it be, Hayate...\nShould I go to Milady...?)"
   },
   {
    "id": "0316.022",
    "form": "msg",
    "jp": "（どうする、ハヤテ……\n西沢さんの所へ行くべきか……",
-   "en": ""
+   "en": "(What'll it be, Hayate... Should\nI go to Nishizawa-san...?)"
   },
   {
    "id": "0316.023",
    "form": "msg",
    "jp": "（どうする、ハヤテ……\n伊澄さんの所へ行くべきか……",
-   "en": ""
+   "en": "(What'll it be, Hayate...\nShould I go to Isumi-san...?)"
   },
   {
    "id": "0316.024",
    "form": "msg",
    "jp": "（どうする、ハヤテ……\nマリアさんの所へ行くべきか……",
-   "en": ""
+   "en": "(What'll it be, Hayate...\nShould I go to Maria-san...?)"
   },
   {
    "id": "0316.025",
    "form": "msg",
    "jp": "（どうする、ハヤテ……\nヒナギクさんの所へ行くべきか……",
-   "en": ""
+   "en": "(What'll it be, Hayate... Should\nI go to Hinagiku-san...?)"
   },
   {
    "id": "0316.026",
    "form": "msg",
    "jp": "（コレは、今は必要ないかな……）",
-   "en": ""
+   "en": "(I don't think I need this right now...)"
   }
  ]
 }

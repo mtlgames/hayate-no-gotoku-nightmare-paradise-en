@@ -24,7 +24,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれはヒナギクさん……",
-   "en": ""
+   "en": "Ah, that's Hinagiku-san..."
   },
   {
    "id": "0281.001",
@@ -32,7 +32,7 @@
    "speaker": "Hinagiku",
    "voice": 4947,
    "jp": "！？",
-   "en": ""
+   "en": "?!"
   },
   {
    "id": "0281.002",
@@ -40,7 +40,7 @@
    "speaker": "(narrator/system)",
    "voice": 4953,
    "jp": "ヒナギクは逃げ出した",
-   "en": ""
+   "en": "Hinagiku ran away!"
   },
   {
    "id": "0281.003",

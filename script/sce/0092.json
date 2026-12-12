@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それでは、伊澄さん……\n伊澄さんの夢の中へ……",
-   "en": ""
+   "en": "Well then, Isumi-san... Into your dream..."
   },
   {
    "id": "0092.001",
@@ -34,7 +34,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん、喜んでくれたかな？",
-   "en": ""
+   "en": "I wonder if Isumi-san enjoyed it?"
   },
   {
    "id": "0092.005",
@@ -42,14 +42,14 @@
    "speaker": "Isumi",
    "voice": 594,
    "jp": "はい、それはもう。",
-   "en": ""
+   "en": "Yes, very much so."
   },
   {
    "id": "0092.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわあ！",
-   "en": ""
+   "en": "Whoa!"
   },
   {
    "id": "0092.007",
@@ -57,7 +57,7 @@
    "speaker": "Isumi",
    "voice": 595,
    "jp": "……すやすや。",
-   "en": ""
+   "en": "...Zzz."
   },
   {
    "id": "0092.008",
@@ -65,14 +65,14 @@
    "speaker": "Mikage?",
    "voice": 600,
    "jp": "どうやら、その娘も\nご満悦のようじゃな。",
-   "en": ""
+   "en": "It seems that girl is well pleased too."
   },
   {
    "id": "0092.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わかるんですか？",
-   "en": ""
+   "en": "You can tell?"
   },
   {
    "id": "0092.010",
@@ -80,14 +80,14 @@
    "speaker": "Mikage?",
    "voice": 601,
    "jp": "無諭じゃ、わちきを\n誰だと思うておる？",
-   "en": ""
+   "en": "Naturally. Who do ye take me for?"
   },
   {
    "id": "0092.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええと……、\n夢を司るなんとかかんとか……。",
-   "en": ""
+   "en": "Umm... the something-or-other\nwho rules over dreams..."
   },
   {
    "id": "0092.012",
@@ -95,14 +95,14 @@
    "speaker": "Mikage?",
    "voice": 602,
    "jp": "むむぅ……。\nそれより次の物語じゃ。\nおぬし、早うせいっ！",
-   "en": ""
+   "en": "Hmph... Never mind that. On to\nthe next tale. Make haste, boy!"
   },
   {
    "id": "0092.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そんなに怒らなくても……",
-   "en": ""
+   "en": "Y-You don't have to get so angry..."
   },
   {
    "id": "0092.014",
@@ -118,28 +118,28 @@
    "speaker": "Isumi",
    "voice": 1825,
    "jp": "ハヤテさま、それは……？",
-   "en": ""
+   "en": "Hayate-sama, what is that...?"
   },
   {
    "id": "0092.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ、これは……\nなんて説明したらいいんでしょう……？",
-   "en": ""
+   "en": "Huh? This is... How should I explain it...?"
   },
   {
    "id": "0092.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（これは……咲夜さんの\n夢で手に入れた……\n確か『黄金のハリセン』ですね。）",
-   "en": ""
+   "en": "(This is... what I got in\nSakuya-san's dream... The \"Golden\nHarisen,\" if I remember right.)"
   },
   {
    "id": "0092.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（どうして、こっちの世界にあるのか\nわかりませんが……。）",
-   "en": ""
+   "en": "(I don't know why it's here\nin this world, though...)"
   },
   {
    "id": "0092.019",
@@ -154,14 +154,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0092.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ハ、ハリセンが光り出した！？",
-   "en": ""
+   "en": "Th-The harisen started glowing?!"
   },
   {
    "id": "0092.022",
@@ -169,21 +169,21 @@
    "speaker": "Isumi",
    "voice": 1826,
    "jp": "感じます……\nこのハリセンに、強い何かが……！",
-   "en": ""
+   "en": "I sense it... Something\npowerful in this harisen...!"
   },
   {
    "id": "0092.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だ、だめです、伊澄さん、\nさわったら危険……！",
-   "en": ""
+   "en": "N-No, Isumi-san, it's\ndangerous to touch...!"
   },
   {
    "id": "0092.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええーーーーっ！？",
-   "en": ""
+   "en": "Whaaaaat?!"
   },
   {
    "id": "0092.025",
@@ -191,21 +191,21 @@
    "speaker": "Isumi",
    "voice": 1827,
    "jp": "……まぁ……",
-   "en": ""
+   "en": "...My."
   },
   {
    "id": "0092.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さんの服が……\nどつき漫才師風衣装に\nなってしまいました！",
-   "en": ""
+   "en": "Isumi-san's clothes... turned into\na slapstick comedian's costume!"
   },
   {
    "id": "0092.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "しかも何だか思いきり\nメイドさんが入ってます！",
-   "en": ""
+   "en": "And there's a whole lot\nof maid mixed in, too!"
   },
   {
    "id": "0092.028",
@@ -213,14 +213,14 @@
    "speaker": "Isumi",
    "voice": 1828,
    "jp": "いやいや……\nどんな衣装やねん……！",
-   "en": ""
+   "en": "C'mon now... What kinda getup is this...?!"
   },
   {
    "id": "0092.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、伊澄さんがツッコミを！！",
-   "en": ""
+   "en": "I-Isumi-san just did a tsukkomi!!"
   },
   {
    "id": "0092.030",
@@ -228,7 +228,7 @@
    "speaker": "Isumi",
    "voice": 1829,
    "jp": "わ、私のせいでは……",
-   "en": ""
+   "en": "Th-That was not my doing..."
   },
   {
    "id": "0092.031",
@@ -236,14 +236,14 @@
    "speaker": "Isumi",
    "voice": 1830,
    "jp": "でも、ハヤテさま、あの……\nに、似合いますか？",
-   "en": ""
+   "en": "But, Hayate-sama, um... d-does it suit me?"
   },
   {
    "id": "0092.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい！　なんていうか……\n似合ってると思います、すごく。",
-   "en": ""
+   "en": "Y-Yes! How should I put it... I\nthink it suits you really well."
   },
   {
    "id": "0092.033",
@@ -251,21 +251,21 @@
    "speaker": "Hayate",
    "voice": 1823,
    "jp": "……良かった。",
-   "en": ""
+   "en": "...I'm glad."
   },
   {
    "id": "0092.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん、いつも和服姿を\n見慣れているせいか、\nこんな華やかな服……",
-   "en": ""
+   "en": "Maybe it's because I'm used to always\nseeing you in kimono, Isumi-san, but\na flashy outfit like this..."
   },
   {
    "id": "0092.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ちょっと、新鮮です。",
-   "en": ""
+   "en": "...feels kind of refreshing."
   },
   {
    "id": "0092.036",
@@ -273,7 +273,7 @@
    "speaker": "Isumi",
    "voice": 1831,
    "jp": "なんでやねん！",
-   "en": ""
+   "en": "Hey, what's that supposed to mean?!"
   },
   {
    "id": "0092.037",
@@ -288,14 +288,14 @@
    "speaker": "Isumi",
    "voice": 1832,
    "jp": "あ、あら？",
-   "en": ""
+   "en": "Oh, my?"
   },
   {
    "id": "0092.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、さっきより力強い\nツッコミなんですが……！",
-   "en": ""
+   "en": "Th-That tsukkomi was even\nharder than the last one...!"
   },
   {
    "id": "0092.040",
@@ -303,14 +303,14 @@
    "speaker": "Isumi",
    "voice": 1833,
    "jp": "か、体が勝手に……",
-   "en": ""
+   "en": "M-My body moved on its own..."
   },
   {
    "id": "0092.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、まさか、そのハリセン\n呪われているのでは？",
-   "en": ""
+   "en": "D-Don't tell me that harisen is cursed?"
   },
   {
    "id": "0092.042",
@@ -318,21 +318,21 @@
    "speaker": "Isumi",
    "voice": 1834,
    "jp": "そんなはずはありません。\nだとしたら私が気付きますし。",
-   "en": ""
+   "en": "That cannot be. If it were,\nI would have noticed."
   },
   {
    "id": "0092.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それもそうですね……",
-   "en": ""
+   "en": "That's true..."
   },
   {
    "id": "0092.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、それじゃ\n伊澄さんがワザとやってる\nことになるじゃないですかー！",
-   "en": ""
+   "en": "Wait, then that means you're\ndoing it on purpose, Isumi-san!"
   },
   {
    "id": "0092.045",
@@ -348,14 +348,14 @@
    "speaker": "Isumi",
    "voice": 1835,
    "jp": "すやすや……。",
-   "en": ""
+   "en": "Zzz..."
   },
   {
    "id": "0092.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だー、寝たフリですかーー！！\n……って、思わずツッコンで\nしまいましたーー！！",
-   "en": ""
+   "en": "Gah, you're pretending to sleep?! ...Oh no,\nI did a tsukkomi without even thinking!!"
   },
   {
    "id": "0092.048",
@@ -363,14 +363,14 @@
    "speaker": "Isumi",
    "voice": 1836,
    "jp": "………にこっ",
-   "en": ""
+   "en": "...*smile*"
   },
   {
    "id": "0092.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まぁ、伊澄さんの\n意外な一面を見られたから\nよかったのかな……。",
-   "en": ""
+   "en": "Well, I got to see an unexpected side of\nIsumi-san, so maybe it was worth it..."
   },
   {
    "id": "0092.050",
@@ -392,14 +392,14 @@
    "speaker": "Isumi",
    "voice": 7394,
    "jp": "ん、ハヤテさま……。",
-   "en": ""
+   "en": "Mm, Hayate-sama..."
   },
   {
    "id": "0092.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん？",
-   "en": ""
+   "en": "Isumi-san?"
   },
   {
    "id": "0092.054",
@@ -407,7 +407,7 @@
    "speaker": "Isumi",
    "voice": 7395,
    "jp": "すやすや……。",
-   "en": ""
+   "en": "Zzz..."
   },
   {
    "id": "0092.055",
@@ -421,7 +421,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さん、必ず\n夢から救い出してみせます……）",
-   "en": ""
+   "en": "(Isumi-san, I promise I'll\nsave you from the dream...)"
   },
   {
    "id": "0092.057",
@@ -436,7 +436,7 @@
    "speaker": "Isumi",
    "voice": 7396,
    "jp": "ハヤテさま！",
-   "en": ""
+   "en": "Hayate-sama!"
   },
   {
    "id": "0092.059",
@@ -451,14 +451,14 @@
    "speaker": "Isumi",
    "voice": 7397,
    "jp": "……次はあちらに行きましょう。\n……すぅ……。",
-   "en": ""
+   "en": "...Let us go over there next. ...Zzz..."
   },
   {
    "id": "0092.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ね、寝言か……ビックリした\n僕は、伊澄さんの夢の中で\n何をしているんだ？",
-   "en": ""
+   "en": "Sh-She's talking in her sleep...\nThat startled me. What am I\ndoing in Isumi-san's dream?"
   },
   {
    "id": "0092.062",
@@ -473,7 +473,7 @@
    "speaker": "Isumi",
    "voice": 7398,
    "jp": "……うっ……！",
-   "en": ""
+   "en": "...Ugh...!"
   },
   {
    "id": "0092.064",
@@ -488,14 +488,14 @@
    "speaker": "Isumi",
    "voice": 7399,
    "jp": "……壊れてしまいました\n……すぅ……。",
-   "en": ""
+   "en": "...It broke. ...Zzz..."
   },
   {
    "id": "0092.066",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……伊澄さんは夢の中で\n何をしているんだ？",
-   "en": ""
+   "en": "...What is Isumi-san doing in her dream?"
   },
   {
    "id": "0092.067",
@@ -509,7 +509,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん。",
-   "en": ""
+   "en": "Isumi-san."
   },
   {
    "id": "0092.069",
@@ -517,14 +517,14 @@
    "speaker": "Isumi",
    "voice": 7400,
    "jp": "ん……ハヤテさま\nどうしました？",
-   "en": ""
+   "en": "Mm... Hayate-sama, what is the matter?"
   },
   {
    "id": "0092.070",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん\n疲れは取れましたか？",
-   "en": ""
+   "en": "Isumi-san, are you feeling less tired?"
   },
   {
    "id": "0092.071",
@@ -532,7 +532,7 @@
    "speaker": "Isumi",
    "voice": 7401,
    "jp": "うーん、なんだか\nまだ体が重いです。",
-   "en": ""
+   "en": "Hmm, my body still feels rather heavy."
   },
   {
    "id": "0092.072",
@@ -547,7 +547,7 @@
    "speaker": "Isumi",
    "voice": 7402,
    "jp": "すみません、ハヤテさま\n少し、休ませて下さい……。",
-   "en": ""
+   "en": "I am sorry, Hayate-sama.\nPlease let me rest a little..."
   },
   {
    "id": "0092.074",
@@ -562,7 +562,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『ロボットの起動キー』\nですね……。",
-   "en": ""
+   "en": "This is the \"Robot Start\nKey\" from the dream..."
   },
   {
    "id": "0092.076",
@@ -570,7 +570,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『蒸気超チャージャモーター』\nですね……。",
-   "en": ""
+   "en": "This is the \"Steam\nSupercharger\" from the dream..."
   },
   {
    "id": "0092.077",
@@ -578,7 +578,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『工具箱』\nですね……。",
-   "en": ""
+   "en": "This is the \"Toolbox\" from the dream..."
   },
   {
    "id": "0092.078",
@@ -586,7 +586,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『ゆきだおれ一郎のメガネ』\nですね……。",
-   "en": ""
+   "en": "This is \"Yukidaore Ichiro's\nGlasses\" from the dream..."
   },
   {
    "id": "0092.079",
@@ -594,7 +594,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『ヒーローの変身ベルト』\nですね……。",
-   "en": ""
+   "en": "This is the \"Hero Transform\nBelt\" from the dream..."
   },
   {
    "id": "0092.080",
@@ -602,7 +602,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『発信機』\nですね……。",
-   "en": ""
+   "en": "This is the \"Transmitter\" from the dream..."
   },
   {
    "id": "0092.081",
@@ -634,7 +634,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "このメイド服は……。",
-   "en": ""
+   "en": "This maid outfit is..."
   },
   {
    "id": "0092.085",
@@ -690,7 +690,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "この着物は……。",
-   "en": ""
+   "en": "This kimono is..."
   },
   {
    "id": "0092.092",

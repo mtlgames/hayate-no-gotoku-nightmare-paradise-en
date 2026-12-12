@@ -7,7 +7,7 @@
    "speaker": "Sakuya",
    "voice": 5055,
    "jp": "よし、あともう少しで出口や！\nみんな、今日はすまんかったな。",
-   "en": ""
+   "en": "All right, we're almost at the exit!\nSorry about today, everybody."
   },
   {
    "id": "0300.001",
@@ -15,7 +15,7 @@
    "speaker": "Nagi",
    "voice": 5047,
    "jp": "みんなが捕まったのは、\n咲夜のせいじゃないさ。\n気にするな。",
-   "en": ""
+   "en": "It's not your fault everyone got\ncaught, Sakuya. Don't worry about it."
   },
   {
    "id": "0300.002",
@@ -23,7 +23,7 @@
    "speaker": "Maria",
    "voice": 5041,
    "jp": "そうですよ。\n皆さん、こうして助かったのですから。\n気にしないでください。",
-   "en": ""
+   "en": "That's right. Everyone's been rescued,\nafter all. Please don't worry about it."
   },
   {
    "id": "0300.003",
@@ -31,14 +31,14 @@
    "speaker": "Hinagiku",
    "voice": 5032,
    "jp": "今日は、収穫なしだけど\nまぁ、しょうがないわね。",
-   "en": ""
+   "en": "We came away empty-handed today,\nbut oh well, it can't be helped."
   },
   {
    "id": "0300.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの、僕もいるんですけど\n無視しないでください……",
-   "en": ""
+   "en": "Um, I'm here too, you know.\nPlease don't ignore me..."
   },
   {
    "id": "0300.005",
@@ -46,14 +46,14 @@
    "speaker": "Sakuya",
    "voice": 5056,
    "jp": "そうやった、\nハヤテが仲間になったんやった。\n警察を裏切って泥棒になったんやで！",
-   "en": ""
+   "en": "Oh yeah, Hayate joined our crew. He\nbetrayed the cops and turned thief!"
   },
   {
    "id": "0300.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "泥棒にはなってませんよ……\nまだ、身分は警察官です。",
-   "en": ""
+   "en": "I haven't turned thief...\nI'm still a police officer."
   },
   {
    "id": "0300.007",
@@ -61,28 +61,28 @@
    "speaker": "Sakuya",
    "voice": 5057,
    "jp": "なら、なんでウチらと\n一緒に行動してるんや？",
-   "en": ""
+   "en": "Then how come you're\nrunnin' around with us?"
   },
   {
    "id": "0300.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それは……",
-   "en": ""
+   "en": "That's..."
   },
   {
    "id": "0300.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それは、皆さんを\n犯人にしたくないからです……",
-   "en": ""
+   "en": "That's because... I don't want\nyou all to become criminals..."
   },
   {
    "id": "0300.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "皆さんが好きだから……\nもし、警察に捕まったらと思うと……",
-   "en": ""
+   "en": "Because I like all of you... When I think\nabout you getting caught by the police..."
   },
   {
    "id": "0300.011",
@@ -90,7 +90,7 @@
    "speaker": "Sakuya",
    "voice": 5058,
    "jp": "もう捕まらへんから、安心してええよ",
-   "en": ""
+   "en": "Relax, we ain't gettin' caught anymore."
   },
   {
    "id": "0300.012",
@@ -98,14 +98,14 @@
    "speaker": "(narrator/system)",
    "voice": 5090,
    "jp": "さっき、思いっきり\n捕まっていたけどな。",
-   "en": ""
+   "en": "You got caught big time\njust a minute ago, though."
   },
   {
    "id": "0300.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とにかく、もう\n怪盗義賊団はやめてください。",
-   "en": ""
+   "en": "Anyway, please give up\nbeing the Phantom Thieves."
   },
   {
    "id": "0300.014",
@@ -113,7 +113,7 @@
    "speaker": "Sakuya",
    "voice": 5059,
    "jp": "どないする、みんな？",
-   "en": ""
+   "en": "Whaddya say, everybody?"
   },
   {
    "id": "0300.015",
@@ -121,7 +121,7 @@
    "speaker": "Nagi",
    "voice": 5048,
    "jp": "そうだな……充分楽しんだしな。",
-   "en": ""
+   "en": "Well... we've had our fill of fun."
   },
   {
    "id": "0300.016",
@@ -129,7 +129,7 @@
    "speaker": "Maria",
    "voice": 5042,
    "jp": "そろそろ潮時かもしれませんね……",
-   "en": ""
+   "en": "Perhaps it's about time we called it quits..."
   },
   {
    "id": "0300.017",
@@ -137,7 +137,7 @@
    "speaker": "Hinagiku",
    "voice": 5033,
    "jp": "ハヤテ君に正体もバレちゃったしね……",
-   "en": ""
+   "en": "Hayate-kun's figured\nout who we are, too..."
   },
   {
    "id": "0300.018",
@@ -145,7 +145,7 @@
    "speaker": "Isumi",
    "voice": 5037,
    "jp": "今日は、大失敗しましたから……",
-   "en": ""
+   "en": "We failed miserably today, after all..."
   },
   {
    "id": "0300.019",
@@ -153,7 +153,7 @@
    "speaker": "Ayumu",
    "voice": 5027,
    "jp": "伊澄さん、はっきり言いすぎかな……",
-   "en": ""
+   "en": "Isumi-san, isn't that a\nlittle too blunt, maybe...?"
   },
   {
    "id": "0300.020",
@@ -161,7 +161,7 @@
    "speaker": "Sakuya",
    "voice": 5060,
    "jp": "そうか……\nみんながそう思ってるなら、\n今日が最後やな……",
-   "en": ""
+   "en": "I see... If that's how everybody\nfeels, then tonight's our last job..."
   },
   {
    "id": "0300.021",
@@ -169,14 +169,14 @@
    "speaker": "Sakuya",
    "voice": 5061,
    "jp": "な、なんや！！",
-   "en": ""
+   "en": "Wh-What the?!!"
   },
   {
    "id": "0300.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さんッ！",
-   "en": ""
+   "en": "Sakuya-san!"
   },
   {
    "id": "0300.023",
@@ -184,7 +184,7 @@
    "speaker": "Nagi",
    "voice": 5049,
    "jp": "咲夜っ！　ハヤテっ！",
-   "en": ""
+   "en": "Sakuya! Hayate!"
   },
   {
    "id": "0300.024",
@@ -192,7 +192,7 @@
    "speaker": "Isumi",
    "voice": 5038,
    "jp": "ハヤテ様と咲夜、\n一緒に落ちてしまいました……",
-   "en": ""
+   "en": "Hayate-sama and Sakuya\nhave fallen down together..."
   },
   {
    "id": "0300.025",
@@ -200,7 +200,7 @@
    "speaker": "Hinagiku",
    "voice": 5034,
    "jp": "とにかく、下に降りましょう！\n二人なら必ず無事なはず……",
-   "en": ""
+   "en": "Anyway, let's go down there!\nThose two are bound to be fine..."
   },
   {
    "id": "0300.026",
@@ -223,7 +223,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "イタタタタ……\n穴におちたみたいだけど……\nここはどこだろう……？",
-   "en": ""
+   "en": "Ow, ow, ow, ow... Looks like I\nfell down a hole... Where am I...?"
   },
   {
    "id": "0300.029",
@@ -231,14 +231,14 @@
    "speaker": "Sakuya",
    "voice": 5062,
    "jp": "どうやら、閉じこめられたみたいや……",
-   "en": ""
+   "en": "Looks like we're trapped in here..."
   },
   {
    "id": "0300.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、咲夜さん\n無事ですか？",
-   "en": ""
+   "en": "S-Sakuya-san, are you all right?"
   },
   {
    "id": "0300.031",
@@ -246,14 +246,14 @@
    "speaker": "Sakuya",
    "voice": 5063,
    "jp": "当たり前や！\nウチは不死身なんや！",
-   "en": ""
+   "en": "'Course I am! I'm indestructible!"
   },
   {
    "id": "0300.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "よかった……\n咲夜さんが無事でよかったです。",
-   "en": ""
+   "en": "Thank goodness... I'm so glad\nyou're all right, Sakuya-san."
   },
   {
    "id": "0300.033",
@@ -261,14 +261,14 @@
    "speaker": "Sakuya",
    "voice": 5064,
    "jp": "よくないやろ！\n閉じ込められとるんやで！",
-   "en": ""
+   "en": "It ain't all right! We're trapped in here!"
   },
   {
    "id": "0300.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず\n無事ならいいじゃないですか？\nね、咲夜さん。",
-   "en": ""
+   "en": "Well, as long as you're safe, that's what\nmatters, isn't it? Right, Sakuya-san?"
   },
   {
    "id": "0300.035",
@@ -276,14 +276,14 @@
    "speaker": "Sakuya",
    "voice": 5065,
    "jp": "まぁな……あのな……\nその、ありがとうな、ハヤテ。",
-   "en": ""
+   "en": "I guess... Hey, um... Thanks, Hayate."
   },
   {
    "id": "0300.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いきなりなんですか？\nび、びっくりしますよ。\n急に『ありがとう』だなんて",
-   "en": ""
+   "en": "Wh-What's this all of a sudden?\nY-You startled me, saying\n\"thanks\" out of nowhere."
   },
   {
    "id": "0300.037",
@@ -291,14 +291,14 @@
    "speaker": "Sakuya",
    "voice": 5066,
    "jp": "いやな、ハヤテがおらんかったら、\nみんなを助けることができんかったから、\n感謝してるんや。",
-   "en": ""
+   "en": "Well, without you, Hayate, I couldn't\nhave saved everybody, so I'm grateful."
   },
   {
    "id": "0300.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん、聞いてもいいですか？",
-   "en": ""
+   "en": "Sakuya-san, may I ask you something?"
   },
   {
    "id": "0300.039",
@@ -306,14 +306,14 @@
    "speaker": "Sakuya",
    "voice": 5067,
    "jp": "なんや？　聞くだけならタダやで！\n遠慮なく聞いてええで。",
-   "en": ""
+   "en": "What? Askin's free! Go ahead, ask away."
   },
   {
    "id": "0300.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうして、怪盗をやってるんですか？",
-   "en": ""
+   "en": "Why are you a phantom thief?"
   },
   {
    "id": "0300.041",
@@ -321,14 +321,14 @@
    "speaker": "Sakuya",
    "voice": 5068,
    "jp": "本当の悪党が許せないからやな。",
-   "en": ""
+   "en": "'Cause I can't stand the\nreal crooks, I guess."
   },
   {
    "id": "0300.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "本当の悪党って？",
-   "en": ""
+   "en": "The real crooks?"
   },
   {
    "id": "0300.043",
@@ -336,14 +336,14 @@
    "speaker": "Sakuya",
    "voice": 5069,
    "jp": "あるべき場所にあるものを盗んだり\n富と権力を盾に無理矢理\n自分のモノにしてる奴らのことやな。",
-   "en": ""
+   "en": "The ones who steal stuff from where it\nbelongs, or use their money and power as a\nshield to take it for themselves by force."
   },
   {
    "id": "0300.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "怪盗だって悪いことです。",
-   "en": ""
+   "en": "Being a phantom thief is wrong too."
   },
   {
    "id": "0300.045",
@@ -351,14 +351,14 @@
    "speaker": "Sakuya",
    "voice": 5070,
    "jp": "そりゃそうやけど、\nウチらが盗むものは\nその悪党どもが盗んだものだけや。",
-   "en": ""
+   "en": "Well, sure, but the only things we steal\nare the things those crooks stole."
   },
   {
    "id": "0300.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ダメです。悪いことは悪いことです。\n例外はありませんよ。",
-   "en": ""
+   "en": "No. Wrong is wrong.\nThere are no exceptions."
   },
   {
    "id": "0300.047",
@@ -366,14 +366,14 @@
    "speaker": "Sakuya",
    "voice": 5071,
    "jp": "せやな……ハヤテのゆうことは\n間違ってへん。その通りや。",
-   "en": ""
+   "en": "Yeah... You ain't wrong,\nHayate. You're exactly right."
   },
   {
    "id": "0300.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なら……！",
-   "en": ""
+   "en": "Then...!"
   },
   {
    "id": "0300.049",
@@ -381,14 +381,14 @@
    "speaker": "Sakuya",
    "voice": 5072,
    "jp": "でもな、この世界では\n悪を背負うことでしか\n人を救えないこともあるんや……",
-   "en": ""
+   "en": "But ya know, in this world, sometimes\nthe only way to save people is by\ntakin' the bad on yourself..."
   },
   {
    "id": "0300.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん……",
-   "en": ""
+   "en": "Sakuya-san..."
   },
   {
    "id": "0300.051",
@@ -396,14 +396,14 @@
    "speaker": "Sakuya",
    "voice": 5073,
    "jp": "でも、ハヤテがそうゆうなら……\n怪盗義賊団の解散も考えとくわ！",
-   "en": ""
+   "en": "But if that's what you say,\nHayate... I'll think about\nbreakin' up the Phantom Thieves!"
   },
   {
    "id": "0300.052",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "か、考えておくですか？\n解散決定な雰囲気でしたけど……",
-   "en": ""
+   "en": "Y-You'll \"think about it\"? It sounded\nlike breaking up was already decided..."
   },
   {
    "id": "0300.053",
@@ -411,14 +411,14 @@
    "speaker": "Sakuya",
    "voice": 5074,
    "jp": "解散を考えるだけでも\n大きな一歩やないか！",
-   "en": ""
+   "en": "Even just thinkin' about breakin'\nup is a big step, ain't it?!"
   },
   {
    "id": "0300.054",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね……\nちゃんと考えてくださいよ？",
-   "en": ""
+   "en": "I suppose so... But please do\nthink it over properly, okay?"
   },
   {
    "id": "0300.055",
@@ -426,14 +426,14 @@
    "speaker": "Sakuya",
    "voice": 5075,
    "jp": "わかっとる！\nただし、考えるのはここを脱出してからや！\nええな、ハヤテ？",
-   "en": ""
+   "en": "I know! But the thinkin' comes after\nwe get outta here! Got it, Hayate?"
   },
   {
    "id": "0300.056",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい。まずは脱出しましょう！",
-   "en": ""
+   "en": "Yes. First, let's get out of here!"
   },
   {
    "id": "0300.057",
@@ -441,7 +441,7 @@
    "speaker": "Sakuya",
    "voice": 5076,
    "jp": "お、さっそくロープが降りてきた\nさすが、今のゲームは親切やな\nもう助かったやないか！",
-   "en": ""
+   "en": "Oh, a rope's comin' down\nalready! Games these days sure\nare considerate. We're saved!"
   },
   {
    "id": "0300.058",
@@ -449,7 +449,7 @@
    "speaker": "Nagi",
    "voice": 5050,
    "jp": "咲夜！　ハヤテ！\nこのロープにつかまれ！\n私は辞退するが他の四人が引っ張るぞ！",
-   "en": ""
+   "en": "Sakuya! Hayate! Grab on to this rope! I\nshall abstain, but the other four will pull!"
   },
   {
    "id": "0300.059",
@@ -457,7 +457,7 @@
    "speaker": "Maria",
    "voice": 5044,
    "jp": "ナギも引っ張りなさい。",
-   "en": ""
+   "en": "You pull too, Nagi."
   },
   {
    "id": "0300.060",
@@ -465,14 +465,14 @@
    "speaker": "Hinagiku",
    "voice": 5035,
    "jp": "私たち四人で下にいる\n二人を引っ張りあげるなんて無理よ！",
-   "en": ""
+   "en": "There's no way the four of us can haul\nthe two of you up from down there!"
   },
   {
    "id": "0300.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "引っ張ってもらうのは……\n無理みたいですね……",
-   "en": ""
+   "en": "Being pulled up... looks impossible..."
   },
   {
    "id": "0300.062",
@@ -480,7 +480,7 @@
    "speaker": "Sakuya",
    "voice": 5077,
    "jp": "そ、そうみたいやな……",
-   "en": ""
+   "en": "L-Looks that way..."
   },
   {
    "id": "0300.063",
@@ -488,7 +488,7 @@
    "speaker": "Isumi",
    "voice": 5039,
    "jp": "あの……ロープを柱に結び付けて\nハヤテさまにのぼってきてもらうのは\nいかかでしょうか？",
-   "en": ""
+   "en": "Um... What if we tie the rope to a\npillar and have Hayate-sama climb up?"
   },
   {
    "id": "0300.064",
@@ -496,7 +496,7 @@
    "speaker": "Nagi",
    "voice": 5051,
    "jp": "伊澄！　名案だぞ！\nそういうことだ、ハヤテ！\nロープをのぼる準備はいいな？",
-   "en": ""
+   "en": "Isumi! Brilliant idea! You heard her,\nHayate! Ready to climb the rope?"
   },
   {
    "id": "0300.065",
@@ -510,7 +510,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ふぅ、ようやくついた……",
-   "en": ""
+   "en": "Phew, finally made it..."
   },
   {
    "id": "0300.067",
@@ -518,7 +518,7 @@
    "speaker": "Nagi",
    "voice": 5052,
    "jp": "すごいぞ、ハヤテ！\nよし、次は咲夜を引き上げるのだ！",
-   "en": ""
+   "en": "Amazing, Hayate! All right,\nnext, pull Sakuya up!"
   },
   {
    "id": "0300.068",
@@ -532,7 +532,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "よいしょ……。\nもう少しです、咲夜さん。",
-   "en": ""
+   "en": "Hup... Almost there, Sakuya-san."
   },
   {
    "id": "0300.070",
@@ -540,7 +540,7 @@
    "speaker": "Ayumu",
    "voice": 5029,
    "jp": "頑張って！　ハヤテ君！",
-   "en": ""
+   "en": "You can do it, Hayate-kun!"
   },
   {
    "id": "0300.071",
@@ -548,14 +548,14 @@
    "speaker": "Sakuya",
    "voice": 5078,
    "jp": "ふう、助かったで\nありがとな、自分。",
-   "en": ""
+   "en": "Phew, ya saved me. Thanks, pal."
   },
   {
    "id": "0300.072",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ど、どういたしまして。",
-   "en": ""
+   "en": "Y-You're welcome."
   },
   {
    "id": "0300.073",
@@ -563,7 +563,7 @@
    "speaker": "Nagi",
    "voice": 5053,
    "jp": "二人とも無事で良かった。\nよし、早く逃げるぞ！",
-   "en": ""
+   "en": "I'm glad you're both safe. All\nright, let's hurry and escape!"
   },
   {
    "id": "0300.074",
@@ -571,7 +571,7 @@
    "speaker": "Sakuya",
    "voice": 5079,
    "jp": "あかん、先に行っててくれ！",
-   "en": ""
+   "en": "No good, you go on ahead!"
   },
   {
    "id": "0300.075",
@@ -579,7 +579,7 @@
    "speaker": "Maria",
    "voice": 5045,
    "jp": "どうしました、咲夜さん？",
-   "en": ""
+   "en": "What's wrong, Sakuya-san?"
   },
   {
    "id": "0300.076",
@@ -587,7 +587,7 @@
    "speaker": "Sakuya",
    "voice": 5080,
    "jp": "いや、少し疲れてな……\nウチは少し休んでから行くで。",
-   "en": ""
+   "en": "Nah, I'm just a little tired... I'll\nrest a bit and then catch up."
   },
   {
    "id": "0300.077",
@@ -595,7 +595,7 @@
    "speaker": "Ayumu",
    "voice": 5030,
    "jp": "そんな！　一緒に逃げようよ！",
-   "en": ""
+   "en": "No way! Let's escape together!"
   },
   {
    "id": "0300.078",
@@ -603,7 +603,7 @@
    "speaker": "Sakuya",
    "voice": 5081,
    "jp": "ウチもそうしたいけど、\n体がゆうこと聞かへんのや……",
-   "en": ""
+   "en": "I'd like to, but my body won't listen to me..."
   },
   {
    "id": "0300.079",
@@ -611,14 +611,14 @@
    "speaker": "Sakuya",
    "voice": 5082,
    "jp": "わぁ！　わぁ！　ハヤテ！\nいきなりなにすんねん！",
-   "en": ""
+   "en": "Whoa! Whoa! Hayate! What're\nya doin' all of a sudden?!"
   },
   {
    "id": "0300.080",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "一緒に行きましょう！\n咲夜さん！！",
-   "en": ""
+   "en": "Let's go together, Sakuya-san!!"
   },
   {
    "id": "0300.081",
@@ -626,7 +626,7 @@
    "speaker": "Sakuya",
    "voice": 5083,
    "jp": "は、恥ずかしいわ！",
-   "en": ""
+   "en": "Th-This is embarrassin'!"
   },
   {
    "id": "0300.082",
@@ -634,7 +634,7 @@
    "speaker": "Maria",
    "voice": 5046,
    "jp": "みんなじーっと\nお二人を見てますよ〜",
-   "en": ""
+   "en": "Everyone's staring at you two~"
   },
   {
    "id": "0300.083",
@@ -642,7 +642,7 @@
    "speaker": "Nagi",
    "voice": 5119,
    "jp": "じ―――――っ！",
-   "en": ""
+   "en": "Staaaaaare!"
   },
   {
    "id": "0300.084",
@@ -650,14 +650,14 @@
    "speaker": "Sakuya",
    "voice": 5084,
    "jp": "ハヤテ……\nやっぱり下ろしてくれへん？\nこの視線が耐えられんわ。",
-   "en": ""
+   "en": "Hayate... Could ya put me down\nafter all? I can't stand these looks."
   },
   {
    "id": "0300.085",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ダメですよ\n屋上まで我慢して下さいね。",
-   "en": ""
+   "en": "No, I won't. Please bear with\nit until we reach the roof."
   },
   {
    "id": "0300.086",
@@ -665,7 +665,7 @@
    "speaker": "Sakuya",
    "voice": 5085,
    "jp": "そ、そか……\nそ、それじゃ、屋上までやで。",
-   "en": ""
+   "en": "O-Oh, okay... Th-Then\njust till the roof, got it?"
   },
   {
    "id": "0300.087",
@@ -673,14 +673,14 @@
    "speaker": "Sakuya",
    "voice": 5086,
    "jp": "どうやら屋上についたな\nあ、ありがとなハヤテ。",
-   "en": ""
+   "en": "Looks like we made it to the\nroof. Th-Thanks, Hayate."
   },
   {
    "id": "0300.088",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どういたしまして。",
-   "en": ""
+   "en": "You're welcome."
   },
   {
    "id": "0300.089",
@@ -688,14 +688,14 @@
    "speaker": "Sakuya",
    "voice": 5087,
    "jp": "それじゃ、ハヤテはココまでやな！",
-   "en": ""
+   "en": "Well then, this is as far as you go, Hayate!"
   },
   {
    "id": "0300.090",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ココまでって？",
-   "en": ""
+   "en": "As far as I go?"
   },
   {
    "id": "0300.091",
@@ -703,14 +703,14 @@
    "speaker": "Sakuya",
    "voice": 5088,
    "jp": "だって、ウチらは\nこれからも、怪盗と警察官や……\n一緒には行かれへんて",
-   "en": ""
+   "en": "'Cause from here on, we're still a phantom\nthief and a cop... We can't go together."
   },
   {
    "id": "0300.092",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そんな！　待ってくださ〜い！\n怪盗やめるんじゃなかったんですか？",
-   "en": ""
+   "en": "Wh-What?! Wait a minuuute! Weren't you\ngoing to quit the phantom thief business?"
   },
   {
    "id": "0300.093",
@@ -718,14 +718,14 @@
    "speaker": "Sakuya",
    "voice": 5089,
    "jp": "考えとくわ！\nでもまだまだウチらの出番が必要やしな！",
-   "en": ""
+   "en": "I'll think about it! But folks still\nneed us for a good while yet!"
   },
   {
    "id": "0300.094",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "行ってしまった……\n本当に、これで良かったんでしょうか……\n咲夜さん……",
-   "en": ""
+   "en": "She's gone... Was this really\nfor the best...? Sakuya-san..."
   }
  ]
 }

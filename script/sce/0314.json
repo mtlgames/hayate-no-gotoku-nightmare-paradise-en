@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 5212,
    "jp": "これは内部情報ですけど、\n捕まった皆さんは、各階で別々に\n身柄を拘束することにしたようです。",
-   "en": ""
+   "en": "This is inside information, but it seems\nthey've decided to hold everyone who was\ncaught separately, on different floors."
   },
   {
    "id": "0314.001",
@@ -15,7 +15,7 @@
    "speaker": "Sakuya",
    "voice": 5234,
    "jp": "なんやて！\nみんな一緒の場所にいると違うんか！",
-   "en": ""
+   "en": "Say what?! They ain't all\nbein' held in the same place?!"
   },
   {
    "id": "0314.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 5213,
    "jp": "ええ、警察も逃走や救出を警戒して\n対策をとってるんです。",
-   "en": ""
+   "en": "Right. The police are wary of escapes and\nrescues, so they're taking precautions."
   },
   {
    "id": "0314.003",
@@ -31,7 +31,7 @@
    "speaker": "Sakuya",
    "voice": 5235,
    "jp": "ううむ……\nそれはやっかいやな……",
-   "en": ""
+   "en": "Hmmm... That's a pain..."
   },
   {
    "id": "0314.004",
@@ -39,7 +39,7 @@
    "speaker": "Hayate",
    "voice": 5214,
    "jp": "いえ、コレはある意味チャンスです。",
-   "en": ""
+   "en": "No, in a way, this is a chance."
   },
   {
    "id": "0314.005",
@@ -47,7 +47,7 @@
    "speaker": "Sakuya",
    "voice": 5236,
    "jp": "なんで、チャンスなんや？",
-   "en": ""
+   "en": "How's that a chance?"
   },
   {
    "id": "0314.006",
@@ -55,7 +55,7 @@
    "speaker": "Hayate",
    "voice": 5215,
    "jp": "まず、戦力が分散している状況では\n人的な『質』がモノを言います。",
-   "en": ""
+   "en": "First, when forces are split up,\nindividual \"quality\" is what counts."
   },
   {
    "id": "0314.007",
@@ -63,7 +63,7 @@
    "speaker": "Sakuya",
    "voice": 5237,
    "jp": "確かに、下手に戦力を分けると\n個々に撃破されてしまうというのは\n歴史モノではありがちやな……",
-   "en": ""
+   "en": "True, split your forces carelessly and\nthey get picked off one by one.\nHappens all the time in history stuff..."
   },
   {
    "id": "0314.008",
@@ -71,7 +71,7 @@
    "speaker": "Hayate",
    "voice": 5216,
    "jp": "そうです。\n同じ人数を相手にするなら\n『質』という点で僕たちに有利です。",
-   "en": ""
+   "en": "Exactly. If we face the same number of\nenemies, we have the edge in \"quality.\""
   },
   {
    "id": "0314.009",
@@ -79,7 +79,7 @@
    "speaker": "Sakuya",
    "voice": 5238,
    "jp": "確かにそうやな……",
-   "en": ""
+   "en": "Yeah, that's true..."
   },
   {
    "id": "0314.010",
@@ -87,7 +87,7 @@
    "speaker": "Hayate",
    "voice": 5217,
    "jp": "問題は、救出する順番です。",
-   "en": ""
+   "en": "The problem is the order we rescue them in."
   },
   {
    "id": "0314.011",
@@ -95,7 +95,7 @@
    "speaker": "Sakuya",
    "voice": 5239,
    "jp": "それは、なんでや？",
-   "en": ""
+   "en": "How come?"
   },
   {
    "id": "0314.012",
@@ -103,7 +103,7 @@
    "speaker": "Hayate",
    "voice": 5218,
    "jp": "全員を救出するまでのあいだ\n相手を上回る、人的な『質』を\n保つ必要があります。",
-   "en": ""
+   "en": "Until everyone's rescued, we need to keep\nour \"quality\" higher than the enemy's."
   },
   {
    "id": "0314.013",
@@ -111,7 +111,7 @@
    "speaker": "Hayate",
    "voice": 5219,
    "jp": "なので、そこは皆さんを\n良く把握している、咲夜さんに\n意見を求めたいところではあります。",
-   "en": ""
+   "en": "So that's where I'd like the\nopinion of someone who knows\neveryone well: you, Sakuya-san."
   },
   {
    "id": "0314.014",
@@ -119,7 +119,7 @@
    "speaker": "Sakuya",
    "voice": 5240,
    "jp": "うーん、そういわれると迷うで……",
-   "en": ""
+   "en": "Hmm, when ya put it like\nthat, it's a tough call..."
   },
   {
    "id": "0314.015",
@@ -127,7 +127,7 @@
    "speaker": "Hayate",
    "voice": 5220,
    "jp": "こちら綾崎、こちら綾崎！\nただいま、残りの一人を追跡中ですが、\n他のメンバーの状況はどうでしょうか？",
-   "en": ""
+   "en": "This is Ayasaki, this is Ayasaki! I'm\ncurrently pursuing the last suspect.\nWhat's the status of the other members?"
   },
   {
    "id": "0314.016",
@@ -135,7 +135,7 @@
    "speaker": "Hayate",
    "voice": 5221,
    "jp": "ふんふん……了解しました。\n追跡を続けます。",
-   "en": ""
+   "en": "Uh-huh, uh-huh... Understood.\nContinuing pursuit."
   },
   {
    "id": "0314.017",
@@ -143,7 +143,7 @@
    "speaker": "Sakuya",
    "voice": 5241,
    "jp": "どうや、なんかわかったか？",
-   "en": ""
+   "en": "Well? Find anything out?"
   },
   {
    "id": "0314.018",
@@ -151,7 +151,7 @@
    "speaker": "Hayate",
    "voice": 5224,
    "jp": "普通にいけば、一番近い\nお嬢様から助けたいところだけど……",
-   "en": ""
+   "en": "Normally, I'd want to rescue\nMilady first, since she's closest..."
   },
   {
    "id": "0314.019",
@@ -159,7 +159,7 @@
    "speaker": "Sakuya",
    "voice": 5259,
    "jp": "なんやそれ、どないしたん？",
-   "en": ""
+   "en": "What's that? Where'd ya get it?"
   },
   {
    "id": "0314.020",
@@ -167,7 +167,7 @@
    "speaker": "Hayate",
    "voice": 5264,
    "jp": "『モップ』です。\n今日、学校でマリアさんが\n落としていったんです……",
-   "en": ""
+   "en": "It's a \"Mop.\" Maria-san\ndropped it at school today..."
   },
   {
    "id": "0314.021",
@@ -175,7 +175,7 @@
    "speaker": "(narrator/system)",
    "voice": 5276,
    "jp": "どこにしまっていたのかは……\n聞かないで下さい。",
-   "en": ""
+   "en": "Where he was keeping it... please don't ask."
   },
   {
    "id": "0314.022",
@@ -183,7 +183,7 @@
    "speaker": "Sakuya",
    "voice": 5270,
    "jp": "『モップ』があるんか……",
-   "en": ""
+   "en": "So ya got a \"Mop,\" huh..."
   },
   {
    "id": "0314.023",
@@ -191,7 +191,7 @@
    "speaker": "Hayate",
    "voice": 5265,
    "jp": "でも、これって\n役にたつんですか？",
-   "en": ""
+   "en": "But is this actually useful?"
   },
   {
    "id": "0314.024",
@@ -199,7 +199,7 @@
    "speaker": "Sakuya",
    "voice": 5271,
    "jp": "うーん、ウチらが持っても\n何の役にも立たんけど\nマリアさんだったら話は別や！",
-   "en": ""
+   "en": "Hmm, in our hands it ain't good\nfor nothin', but with Maria-san,\nit's a whole different story!"
   },
   {
    "id": "0314.025",
@@ -207,7 +207,7 @@
    "speaker": "Hayate",
    "voice": 5266,
    "jp": "そ、そうなんですか！？",
-   "en": ""
+   "en": "R-Really?!"
   },
   {
    "id": "0314.026",
@@ -215,7 +215,7 @@
    "speaker": "Sakuya",
    "voice": 5272,
    "jp": "せや、『モップ』を持ったら\nマリアさん、お掃除始めるんや……",
-   "en": ""
+   "en": "Yep. Hand Maria-san a \"Mop,\"\nand she starts cleanin' up..."
   },
   {
    "id": "0314.027",
@@ -223,7 +223,7 @@
    "speaker": "Sakuya",
    "voice": 5273,
    "jp": "敵さんのな……",
-   "en": ""
+   "en": "...the enemy, that is..."
   },
   {
    "id": "0314.028",
@@ -239,7 +239,7 @@
    "speaker": "Sakuya",
    "voice": 5274,
    "jp": "マリアさんの手に掛かったら\nあっと言う間やで、ホンマに。",
-   "en": ""
+   "en": "Once Maria-san gets her hands on\n'em, it's over in a flash. Seriously."
   },
   {
    "id": "0314.030",
@@ -247,13 +247,13 @@
    "speaker": "Sakuya",
    "voice": 5275,
    "jp": "どうする？\n最初にマリアさんから助けるんか？",
-   "en": ""
+   "en": "So whaddya say? We\nsavin' Maria-san first?"
   },
   {
    "id": "0314.031",
    "form": "msg",
    "jp": "（どうしようかな……？）",
-   "en": ""
+   "en": "(What should I do...?)"
   },
   {
    "id": "0314.032",
@@ -261,7 +261,7 @@
    "speaker": "Hayate",
    "voice": 5229,
    "jp": "やっぱり\nお嬢様からにしましょう！",
-   "en": ""
+   "en": "On second thought, let's start with Milady!"
   },
   {
    "id": "0314.033",
@@ -269,7 +269,7 @@
    "speaker": "Sakuya",
    "voice": 5247,
    "jp": "よっしゃ！　ほな行くで！\nいざ五階を目指してエレベーターに\n乗りこむで！",
-   "en": ""
+   "en": "All right! Let's go! Into the elevator,\nwe're headin' for the fifth floor!"
   },
   {
    "id": "0314.034",
@@ -277,7 +277,7 @@
    "speaker": "Hayate",
    "voice": 5268,
    "jp": "そうですね、『モップ』を持った\nマリアさんにかけてみましょう！",
-   "en": ""
+   "en": "Yes. Let's bet on Maria-san\nwith a \"Mop\" in her hands!"
   },
   {
    "id": "0314.035",
@@ -285,7 +285,7 @@
    "speaker": "Sakuya",
    "voice": 5248,
    "jp": "よっしゃ！　ほな行くで！\nエレベーターに乗りこむで！",
-   "en": ""
+   "en": "All right! Let's go! Into the elevator!"
   },
   {
    "id": "0314.036",
@@ -293,7 +293,7 @@
    "speaker": "Sakuya",
    "voice": 5249,
    "jp": "何いうとるんや？　自分？",
-   "en": ""
+   "en": "What're ya talkin' about, pal?"
   },
   {
    "id": "0314.037",
@@ -301,7 +301,7 @@
    "speaker": "Hayate",
    "voice": 5231,
    "jp": "ははは……新手のボケですかね……",
-   "en": ""
+   "en": "Hahaha... Just trying out a new gag..."
   },
   {
    "id": "0314.038",
@@ -309,7 +309,7 @@
    "speaker": "Sakuya",
    "voice": 5250,
    "jp": "さすがに、言うてもええときと\n悪いときはあるで。",
-   "en": ""
+   "en": "C'mon, there's a time and\na place for jokes, ya know."
   },
   {
    "id": "0314.039",
@@ -325,7 +325,7 @@
    "speaker": "Sakuya",
    "voice": 5275,
    "jp": "どうする？\n最初にマリアさんから助けるんか？",
-   "en": ""
+   "en": "So whaddya say? We\nsavin' Maria-san first?"
   },
   {
    "id": "0314.041",
@@ -333,7 +333,7 @@
    "speaker": "Hayate",
    "voice": 5269,
    "jp": "う、うーん\nもう少しだけ考えさせてください。",
-   "en": ""
+   "en": "U-Umm... Please let me\nthink it over a little longer."
   },
   {
    "id": "0314.042",
@@ -341,7 +341,7 @@
    "speaker": "Sakuya",
    "voice": 5252,
    "jp": "それは、いま関係ないんとちがうか？",
-   "en": ""
+   "en": "Ain't that got nothin'\nto do with it right now?"
   }
  ]
 }

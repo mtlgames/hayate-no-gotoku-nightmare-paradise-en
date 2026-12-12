@@ -7,7 +7,7 @@
    "speaker": "Maria",
    "voice": 1966,
    "jp": "あの……\nあなたたちですか？\n勇者ナギ一行は？",
-   "en": ""
+   "en": "Um... Are you the party of Nagi the hero?"
   },
   {
    "id": "0100.001",
@@ -15,7 +15,7 @@
    "speaker": "Nagi",
    "voice": 1985,
    "jp": "いかにも！\n私がお嬢様勇者ナギなのだ！\nこっちは執事騎士ハヤテ！",
-   "en": ""
+   "en": "Indeed I am! I am the Lady Hero Nagi!\nAnd this is Hayate the Butler Knight!"
   },
   {
    "id": "0100.002",
@@ -23,7 +23,7 @@
    "speaker": "Maria",
    "voice": 1967,
    "jp": "申し遅れました。\n私はメイド僧侶のマリア。",
-   "en": ""
+   "en": "Forgive me for not introducing\nmyself. I am Maria, a Maid Priest."
   },
   {
    "id": "0100.003",
@@ -31,7 +31,7 @@
    "speaker": "Maria",
    "voice": 1968,
    "jp": "クラウス司祭の命で、\n『伝説のアイテム』を探しています。",
-   "en": ""
+   "en": "On the orders of Father Klaus, I am\nsearching for the \"Legendary Item.\""
   },
   {
    "id": "0100.004",
@@ -39,7 +39,7 @@
    "speaker": "Nagi",
    "voice": 1986,
    "jp": "おお！\n『伝説のアイテム』！！",
-   "en": ""
+   "en": "Ooh! The \"Legendary Item\"!!"
   },
   {
    "id": "0100.005",
@@ -47,14 +47,14 @@
    "speaker": "Maria",
    "voice": 1969,
    "jp": "それで、\n『伝説のアイテム』探しを、\n手伝って欲しいのですが……。",
-   "en": ""
+   "en": "So I was hoping you would help me\nsearch for the \"Legendary Item\"..."
   },
   {
    "id": "0100.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさんの頼みですし、\n引き受けましょうか。",
-   "en": ""
+   "en": "It's Maria-san asking, so shall we accept?"
   },
   {
    "id": "0100.007",
@@ -62,7 +62,7 @@
    "speaker": "Nagi",
    "voice": 1987,
    "jp": "ウム！\nそうだな！",
-   "en": ""
+   "en": "Mm! Let's!"
   },
   {
    "id": "0100.008",
@@ -70,7 +70,7 @@
    "speaker": "Maria",
    "voice": 1970,
    "jp": "ありがとうございます。\n私一人じゃ心細かったもので……。",
-   "en": ""
+   "en": "Thank you so much. I felt\na bit uneasy on my own..."
   },
   {
    "id": "0100.009",
@@ -78,7 +78,7 @@
    "speaker": "Nagi",
    "voice": 1988,
    "jp": "それで、\nお前が探している、\n『伝説のアイテム』とは一体何なのだ？",
-   "en": ""
+   "en": "So, what exactly is this \"Legendary\nItem\" you're looking for?"
   },
   {
    "id": "0100.010",
@@ -86,7 +86,7 @@
    "speaker": "Maria",
    "voice": 1971,
    "jp": "それが……、\n私も詳細は知らされてないんです。",
-   "en": ""
+   "en": "Well... I haven't been\ntold the details either."
   },
   {
    "id": "0100.011",
@@ -94,7 +94,7 @@
    "speaker": "Nagi",
    "voice": 1989,
    "jp": "なんだ？\nそれでは見つけようがないではないか。",
-   "en": ""
+   "en": "What? Then how are we\nsupposed to find it?"
   },
   {
    "id": "0100.012",
@@ -102,14 +102,14 @@
    "speaker": "Maria",
    "voice": 1972,
    "jp": "いえ、クラウス司祭の話によると、\n見ればすぐにわかる、と。",
-   "en": ""
+   "en": "No, according to Father Klaus,\nwe'll know it the moment we see it."
   },
   {
    "id": "0100.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "見ればすぐ？",
-   "en": ""
+   "en": "The moment we see it?"
   },
   {
    "id": "0100.014",
@@ -117,21 +117,21 @@
    "speaker": "Maria",
    "voice": 1973,
    "jp": "なんでも、\nとてつもない威力を誇る装備だとか。",
-   "en": ""
+   "en": "Apparently it's equipment\nof tremendous power."
   },
   {
    "id": "0100.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とてつもない威力を誇る装備……？",
-   "en": ""
+   "en": "Equipment of tremendous power...?"
   },
   {
    "id": "0100.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、まさか……、お嬢様の、\n武装神姫のことじゃないですよね？",
-   "en": ""
+   "en": "Y-You don't mean... Milady's\nBusou Shinki, do you?"
   },
   {
    "id": "0100.017",
@@ -139,14 +139,14 @@
    "speaker": "Nagi",
    "voice": 1990,
    "jp": "それなら直接私に交渉に来るだろう。",
-   "en": ""
+   "en": "In that case, they'd come\nnegotiate with me directly."
   },
   {
    "id": "0100.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "アレ……、\n割と有名だったんですか？",
-   "en": ""
+   "en": "Wait... Is that thing\nactually kind of famous?"
   },
   {
    "id": "0100.019",
@@ -154,7 +154,7 @@
    "speaker": "Nagi",
    "voice": 1991,
    "jp": "ウム！",
-   "en": ""
+   "en": "Mm!"
   },
   {
    "id": "0100.020",
@@ -162,14 +162,14 @@
    "speaker": "Maria",
    "voice": 1974,
    "jp": "何せ、行く先々で変身してますので、\n世間で噂になってますよ。",
-   "en": ""
+   "en": "Well, she transforms everywhere she\ngoes, so people are talking about it."
   },
   {
    "id": "0100.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……、\nそうなんですか。",
-   "en": ""
+   "en": "Uh... I see."
   },
   {
    "id": "0100.022",
@@ -177,7 +177,7 @@
    "speaker": "Nagi",
    "voice": 1992,
    "jp": "それはさておき、\nアイテムの手がかりくらいはないのか？",
-   "en": ""
+   "en": "Setting that aside, don't you\nhave even a clue about the item?"
   },
   {
    "id": "0100.023",
@@ -185,14 +185,14 @@
    "speaker": "Maria",
    "voice": 1975,
    "jp": "ああ、それなら……、\nここのどこかにあるそうです。",
-   "en": ""
+   "en": "Oh, about that... I hear it's\nsomewhere around here."
   },
   {
    "id": "0100.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここって……、\nこの毒の沼地のことですか！？",
-   "en": ""
+   "en": "Around here... You mean\nthis poison swamp?!"
   },
   {
    "id": "0100.025",
@@ -200,7 +200,7 @@
    "speaker": "Maria",
    "voice": 1976,
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0100.026",
@@ -208,7 +208,7 @@
    "speaker": "Nagi",
    "voice": 1993,
    "jp": "それはつまり、\n毒の沼地に入って、\n一歩一歩、調べるコマンドを試せと……。",
-   "en": ""
+   "en": "So what you're saying is, we wade\ninto the poison swamp and try the\nSearch command one step at a time..."
   },
   {
    "id": "0100.027",
@@ -216,14 +216,14 @@
    "speaker": "Maria",
    "voice": 1977,
    "jp": "まあ、そうなりますね。",
-   "en": ""
+   "en": "Well, yes, that's about it."
   },
   {
    "id": "0100.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えええ！\n普通死にますよ！\nそれ！",
-   "en": ""
+   "en": "Whaaat?! Normally you'd die doing that!"
   },
   {
    "id": "0100.029",
@@ -231,7 +231,7 @@
    "speaker": "Nagi",
    "voice": 1994,
    "jp": "フ……。\n慌てるな、ハヤテ。\nこういう時こそ……。",
-   "en": ""
+   "en": "Heh... Calm down, Hayate.\nAt times like this..."
   },
   {
    "id": "0100.030",
@@ -239,7 +239,7 @@
    "speaker": "Nagi",
    "voice": 1995,
    "jp": "武装ーーーーーーー！",
-   "en": ""
+   "en": "Busouuuuuuu!"
   },
   {
    "id": "0100.031",
@@ -247,7 +247,7 @@
    "speaker": "Nagi",
    "voice": 1996,
    "jp": "神姫ーーーーーー！！",
-   "en": ""
+   "en": "Shinkiiiiii!!"
   },
   {
    "id": "0100.032",
@@ -255,7 +255,7 @@
    "speaker": "Maria",
    "voice": 1978,
    "jp": "まあ！",
-   "en": ""
+   "en": "My!"
   },
   {
    "id": "0100.033",
@@ -263,7 +263,7 @@
    "speaker": "Nagi",
    "voice": 1997,
    "jp": "勇気凛々、装備はギンギン！\nジェットの音色を轟かせ！\n武装神姫ナギ。ナンバー１！！",
-   "en": ""
+   "en": "Bold of heart, armor fully charged!\nLet the jets roar their song! Busou\nShinki Nagi, Number One!!"
   },
   {
    "id": "0100.034",
@@ -278,7 +278,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お嬢様！",
-   "en": ""
+   "en": "Yes, Milady!"
   },
   {
    "id": "0100.036",
@@ -286,14 +286,14 @@
    "speaker": "Nagi",
    "voice": 1999,
    "jp": "重くて一歩も動けん。\nどうしよう？",
-   "en": ""
+   "en": "It's so heavy I can't take a\nsingle step. What do I do?"
   },
   {
    "id": "0100.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……危ないですから、\nそのまま動かないでいてください。",
-   "en": ""
+   "en": "Um... It's dangerous, so please\njust stay right where you are."
   },
   {
    "id": "0100.038",
@@ -301,14 +301,14 @@
    "speaker": "Nagi",
    "voice": 2000,
    "jp": "ムウ！",
-   "en": ""
+   "en": "Hmph!"
   },
   {
    "id": "0100.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕が沼地に入って探しますので、\nお嬢様は指示をお願いします。",
-   "en": ""
+   "en": "I'll go into the swamp and search, so\nplease give me directions, Milady."
   },
   {
    "id": "0100.040",
@@ -316,21 +316,21 @@
    "speaker": "Nagi",
    "voice": 2001,
    "jp": "仕方ないな。\nハヤテがそう言うなら、\nそうしよう。",
-   "en": ""
+   "en": "Oh, very well. If you say\nso, Hayate, we'll do that."
   },
   {
    "id": "0100.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "では、行って来ます。",
-   "en": ""
+   "en": "Well, here I go."
   },
   {
    "id": "0100.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ぐはっ！",
-   "en": ""
+   "en": "Gwah!"
   },
   {
    "id": "0100.043",
@@ -338,14 +338,14 @@
    "speaker": "Nagi",
    "voice": 2002,
    "jp": "どうした！？\nハヤテ！？",
-   "en": ""
+   "en": "What's wrong?! Hayate?!"
   },
   {
    "id": "0100.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "予想以上の激痛が……。",
-   "en": ""
+   "en": "It hurts way more than I expected..."
   },
   {
    "id": "0100.045",
@@ -353,14 +353,14 @@
    "speaker": "Maria",
    "voice": 1979,
    "jp": "まあ、\n毒の沼地ですから……。",
-   "en": ""
+   "en": "Well, it is a poison swamp..."
   },
   {
    "id": "0100.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "流石に、\nこの沼地全部を探すのは、\nちょっと……。",
-   "en": ""
+   "en": "Searching this whole\nswamp would be a bit, um..."
   },
   {
    "id": "0100.047",
@@ -368,7 +368,7 @@
    "speaker": "Maria",
    "voice": 1980,
    "jp": "安心してください、\nハヤテ君。\n私は回復魔法が使えます。",
-   "en": ""
+   "en": "Don't worry, Hayate-kun.\nI can use healing magic."
   },
   {
    "id": "0100.048",
@@ -383,14 +383,14 @@
    "speaker": "Maria",
    "voice": 1981,
    "jp": "ですから、言ってくだされば、\nＨＰは、回復できます。",
-   "en": ""
+   "en": "So if you just tell me, I can restore your HP."
   },
   {
    "id": "0100.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……、\n激痛の方は？",
-   "en": ""
+   "en": "Um... and what about\nthe excruciating pain?"
   },
   {
    "id": "0100.051",
@@ -398,14 +398,14 @@
    "speaker": "Maria",
    "voice": 1982,
    "jp": "………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0100.052",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0100.053",
@@ -413,7 +413,7 @@
    "speaker": "Maria",
    "voice": 1983,
    "jp": "は、ハヤテ君。\n男の子でしょ！",
-   "en": ""
+   "en": "H-Hayate-kun, you're a boy, aren't you!"
   },
   {
    "id": "0100.054",
@@ -421,7 +421,7 @@
    "speaker": "(narrator/system)",
    "voice": 2004,
    "jp": "訳、大人しく我慢しろや。",
-   "en": ""
+   "en": "Translation: shut up and tough it out."
   },
   {
    "id": "0100.055",
@@ -429,7 +429,7 @@
    "speaker": "Maria",
    "voice": 1984,
    "jp": "死にそうになったら、\n恥ずかしがらずに、\n言うんですよ。",
-   "en": ""
+   "en": "If you feel like you're about to\ndie, don't be shy. Tell me, okay?"
   },
   {
    "id": "0100.056",
@@ -437,14 +437,14 @@
    "speaker": "Nagi",
    "voice": 2003,
    "jp": "ハヤテ、\nファイトだ！",
-   "en": ""
+   "en": "Hayate, fight on!"
   },
   {
    "id": "0100.057",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わかりました……。\nなんとかやってみます！",
-   "en": ""
+   "en": "Understood... I'll do my best somehow!"
   }
  ]
 }

@@ -7,14 +7,14 @@
    "speaker": "(narrator/system)",
    "voice": 2184,
    "jp": "かくして、\n世界に平和が戻った。",
-   "en": ""
+   "en": "And so, peace returned to the world."
   },
   {
    "id": "0107.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "やりましたね、\nお嬢様。",
-   "en": ""
+   "en": "We did it, Milady."
   },
   {
    "id": "0107.002",
@@ -22,7 +22,7 @@
    "speaker": "Nagi",
    "voice": 2173,
    "jp": "いや、\nまだだ、\nハヤテ！",
-   "en": ""
+   "en": "No, not yet, Hayate!"
   },
   {
    "id": "0107.003",
@@ -37,14 +37,14 @@
    "speaker": "Nagi",
    "voice": 2174,
    "jp": "まだ、遊び足りん！",
-   "en": ""
+   "en": "I haven't played enough yet!"
   },
   {
    "id": "0107.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、\n魔王はもう、\nお嬢様が倒しちゃいましたし……。",
-   "en": ""
+   "en": "But you've already defeated\nthe Demon Lord, Milady..."
   },
   {
    "id": "0107.006",
@@ -52,7 +52,7 @@
    "speaker": "Nagi",
    "voice": 2175,
    "jp": "引きこもりの、\nニート魔王を倒した所で、\n何の自慢になる！",
-   "en": ""
+   "en": "What's there to brag about in\nbeating a shut-in NEET Demon Lord?!"
   },
   {
    "id": "0107.007",
@@ -60,7 +60,7 @@
    "speaker": "(narrator/system)",
    "voice": 2185,
    "jp": "ニート魔王ですいません。",
-   "en": ""
+   "en": "Sorry for being a NEET Demon Lord."
   },
   {
    "id": "0107.008",
@@ -68,14 +68,14 @@
    "speaker": "Nagi",
    "voice": 2176,
    "jp": "世界は広い。\nもっと強いヤツを倒しに行くぞ！",
-   "en": ""
+   "en": "The world is wide. We're going\nafter someone stronger!"
   },
   {
    "id": "0107.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええ！\nまだやるんですか！？",
-   "en": ""
+   "en": "What?! We're still going?!"
   },
   {
    "id": "0107.010",
@@ -83,14 +83,14 @@
    "speaker": "Nagi",
    "voice": 2177,
    "jp": "当たり前だ！\n今度は世界の破滅をたくらむ、\n闇の帝王が相手だ！",
-   "en": ""
+   "en": "Of course! This time our foe is\nthe Emperor of Darkness, who\nplots to destroy the world!"
   },
   {
    "id": "0107.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんなのいるんですか！？",
-   "en": ""
+   "en": "Is there even such a person?!"
   },
   {
    "id": "0107.012",
@@ -98,14 +98,14 @@
    "speaker": "Nagi",
    "voice": 2178,
    "jp": "それを探しに冒険するのだ！\n何、見つからなかったら、\nクラウスか誰かにやってもらおう！",
-   "en": ""
+   "en": "That's what we'll go adventuring to\nfind out! And if we can't find one,\nwe'll have Klaus or somebody do it!"
   },
   {
    "id": "0107.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんなムチャクチャな！",
-   "en": ""
+   "en": "That's ridiculous!"
   },
   {
    "id": "0107.014",
@@ -113,14 +113,14 @@
    "speaker": "Nagi",
    "voice": 2179,
    "jp": "次の冒険はもっとすごいぞ！\n平均プレイ時間１０００時間！\n超大作ＲＰＧだ！",
-   "en": ""
+   "en": "The next adventure will be even\nmore amazing! An average play\ntime of 1,000 hours! An epic RPG!"
   },
   {
    "id": "0107.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "勘弁してください、\nお嬢様！",
-   "en": ""
+   "en": "Please, have mercy, Milady!"
   },
   {
    "id": "0107.016",
@@ -128,7 +128,7 @@
    "speaker": "Nagi",
    "voice": 2180,
    "jp": "それだけではないぞ！\nミニゲーム満載、豪華初回特典付き、\nついでにフルＣＧフルボイスだ！",
-   "en": ""
+   "en": "And that's not all! Packed with\nminigames, a deluxe first-print bonus,\nand full CG and full voice to boot!"
   },
   {
    "id": "0107.017",
@@ -136,14 +136,14 @@
    "speaker": "Nagi",
    "voice": 2181,
    "jp": "ざっとこんな感じなのだ！",
-   "en": ""
+   "en": "Roughly like this!"
   },
   {
    "id": "0107.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわあ！\nいきなりＣＧですか！？",
-   "en": ""
+   "en": "Whoa! It's suddenly CG?!"
   },
   {
    "id": "0107.019",
@@ -151,14 +151,14 @@
    "speaker": "Nagi",
    "voice": 2182,
    "jp": "ウム！\nドット絵も捨て難いが、\n時代はやはりＣＧだ！",
-   "en": ""
+   "en": "Mm! Pixel art is hard to give up,\nbut CG is the way of the times!"
   },
   {
    "id": "0107.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……\nカクカクしてて動きづらいんですけど。",
-   "en": ""
+   "en": "Um... Everything's so\nblocky it's hard to move."
   },
   {
    "id": "0107.021",
@@ -166,7 +166,7 @@
    "speaker": "(narrator/system)",
    "voice": 2186,
    "jp": "いつの時代のポリゴンだよ。",
-   "en": ""
+   "en": "What decade are these polygons from?"
   },
   {
    "id": "0107.022",
@@ -174,7 +174,7 @@
    "speaker": "Nagi",
    "voice": 2183,
    "jp": "気にするな！\nさあ、\n新たな冒険へしゅっぱーつ！",
-   "en": ""
+   "en": "Never mind that! Now, off\non a new adventuuure!"
   }
  ]
 }

@@ -17,34 +17,34 @@
    "id": "0284.n02",
    "form": "place",
    "jp": "会議室\n",
-   "en": ""
+   "en": "Conference Room"
   },
   {
    "id": "0284.n03",
    "form": "place",
    "jp": "宝物安置所\n",
-   "en": ""
+   "en": "Treasure Vault"
   },
   {
    "id": "0284.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あぶなかった……\n盗み聞きしたことがバレたら\n咲夜さんに、何をされることか……",
-   "en": ""
+   "en": "Th-That was close... If she found out\nI'd been eavesdropping, who knows\nwhat Sakuya-san would do to me..."
   },
   {
    "id": "0284.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、咲夜さんの目的は\n盗みをすることなのか……",
-   "en": ""
+   "en": "But is Sakuya-san's goal\njust to steal things...?"
   },
   {
    "id": "0284.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それとも、盗みの過程で\n別の目的を達成することなのか……",
-   "en": ""
+   "en": "Or is she after something else, and\nstealing is just how she gets there...?"
   },
   {
    "id": "0284.003",
@@ -52,35 +52,35 @@
    "speaker": "(narrator/system)",
    "voice": 4978,
    "jp": "どうするのだ、少年よ",
-   "en": ""
+   "en": "What will you do, young man?"
   },
   {
    "id": "0284.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "今、考えてるところですよ！\nどちらにしても、僕が刑事という設定は\n何か、意味があるはずなんだ……",
-   "en": ""
+   "en": "I'm thinking about that right now!\nEither way, the setup where I'm a\ndetective has to mean something..."
   },
   {
    "id": "0284.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは、その設定に忠実に\n動いた方がいいかもしれない……",
-   "en": ""
+   "en": "Maybe I'd better stay\ntrue to that setup here..."
   },
   {
    "id": "0284.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "よし、部室に戻って\n現場を押さえよう！",
-   "en": ""
+   "en": "All right, I'll go back to the club\nroom and catch them in the act!"
   },
   {
    "id": "0284.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（よりによって、こんな時に……）",
-   "en": ""
+   "en": "(Of all the times for this...)"
   },
   {
    "id": "0284.008",
@@ -88,14 +88,14 @@
    "speaker": "Yukiji?",
    "voice": 7439,
    "jp": "綾崎君！　大変よ！\n早く現場に来て！",
-   "en": ""
+   "en": "Ayasaki-kun! We've got trouble!\nGet to the scene, quick!"
   },
   {
    "id": "0284.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いったい、何があったんですか？",
-   "en": ""
+   "en": "What on earth happened?"
   },
   {
    "id": "0284.010",
@@ -103,7 +103,7 @@
    "speaker": "Yukiji?",
    "voice": 7440,
    "jp": "怪盗義賊団から\n犯行予告があったのよ！",
-   "en": ""
+   "en": "The Phantom Thieves sent a calling card!"
   },
   {
    "id": "0284.011",
@@ -118,21 +118,21 @@
    "speaker": "Yukiji?",
    "voice": 7441,
    "jp": "これから警備対策会議をするから\n急いで現場まで来て頂裁！！",
-   "en": ""
+   "en": "We're holding a security strategy meeting,\nso hurry over to the scene, pretty please!!"
   },
   {
    "id": "0284.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わ、わかりました！",
-   "en": ""
+   "en": "R-Right!"
   },
   {
    "id": "0284.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（くっ、こうなったら\n現場で捕まえるしかないな……）",
-   "en": ""
+   "en": "(Ugh, then I'll just have to\ncatch them at the scene...)"
   },
   {
    "id": "0284.015",
@@ -140,14 +140,14 @@
    "speaker": "Yukiji?",
    "voice": 7442,
    "jp": "あと、綾崎君。\n会議に足りないモノがあって\n来る途中で、買ってきて欲しいの……",
-   "en": ""
+   "en": "Oh, and Ayasaki-kun. We're short\non something for the meeting, so\ncould you pick it up on the way..."
   },
   {
    "id": "0284.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わかりました！！\nそれで、何を買っていけば？",
-   "en": ""
+   "en": "Understood!! So, what should I buy?"
   },
   {
    "id": "0284.017",
@@ -155,7 +155,7 @@
    "speaker": "Yukiji?",
    "voice": 7443,
    "jp": "会議と言えば、ほら……ね？\nお酒とおつまみを……",
-   "en": ""
+   "en": "A meeting means, you know...\nright? Booze and snacks..."
   },
   {
    "id": "0284.018",
@@ -169,7 +169,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それは、聞かなかったことにして\nすぐに現場に向かいますね。",
-   "en": ""
+   "en": "I'll pretend I didn't hear that\nand head straight to the scene."
   },
   {
    "id": "0284.020",
@@ -177,7 +177,7 @@
    "speaker": "Yukiji?",
    "voice": 7444,
    "jp": "むむむ、綾崎君のケチ！\nひとでなし〜！",
-   "en": ""
+   "en": "Hmph, Ayasaki-kun, you\ncheapskate! You heartless meanie~!"
   },
   {
    "id": "0284.021",

@@ -5,25 +5,25 @@
    "id": "0303.n00",
    "form": "place",
    "jp": "空き部屋\n",
-   "en": ""
+   "en": "Empty Room"
   },
   {
    "id": "0303.n01",
    "form": "place",
    "jp": "廊下\n",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "0303.n02",
    "form": "place",
    "jp": "大会議室\n",
-   "en": ""
+   "en": "Main Conference Room"
   },
   {
    "id": "0303.n03",
    "form": "place",
    "jp": "屋上・出入り口\n",
-   "en": ""
+   "en": "Rooftop Exit"
   },
   {
    "id": "0303.000",
@@ -31,21 +31,21 @@
    "speaker": "Sakuya",
    "voice": 5008,
    "jp": "ハヤテ、誰かいるみたいやで？",
-   "en": ""
+   "en": "Hayate, looks like somebody's over there."
   },
   {
    "id": "0303.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは……\nヒナギクさんに西沢さん……",
-   "en": ""
+   "en": "That's... Hinagiku-san\nand Nishizawa-san..."
   },
   {
    "id": "0303.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん！！",
-   "en": ""
+   "en": "Hinagiku-san!!"
   },
   {
    "id": "0303.003",
@@ -53,7 +53,7 @@
    "speaker": "Hinagiku",
    "voice": 4987,
    "jp": "！？\nどうしてハヤテ君がこんなところに？",
-   "en": ""
+   "en": "?! Hayate-kun, what are you\ndoing in a place like this?"
   },
   {
    "id": "0303.004",
@@ -61,7 +61,7 @@
    "speaker": "Sakuya",
    "voice": 5009,
    "jp": "それを話すと長い話になるけどな\nとりあえず、皆を助けに来たのは確かやで。",
-   "en": ""
+   "en": "That's a long story, but anyway, we came\nto rescue everybody, that much is for sure."
   },
   {
    "id": "0303.005",
@@ -69,7 +69,7 @@
    "speaker": "Maria",
    "voice": 4996,
    "jp": "私も一緒ですよ。",
-   "en": ""
+   "en": "I'm here too, you know."
   },
   {
    "id": "0303.006",
@@ -77,7 +77,7 @@
    "speaker": "Ayumu",
    "voice": 5102,
    "jp": "あ、マリアさんも一緒なんだね！",
-   "en": ""
+   "en": "Oh, Maria-san's with you too!"
   },
   {
    "id": "0303.007",
@@ -85,7 +85,7 @@
    "speaker": "Hinagiku",
    "voice": 5104,
    "jp": "やっぱり、人数が増えるのは\n心強いわね♪",
-   "en": ""
+   "en": "Having more of us really is reassuring~"
   },
   {
    "id": "0303.008",
@@ -93,14 +93,14 @@
    "speaker": "Ayumu",
    "voice": 5103,
    "jp": "そうですね！\nありがとう、ハヤテ君！",
-   "en": ""
+   "en": "Yeah! Thank you, Hayate-kun!"
   },
   {
    "id": "0303.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どういたしまして。",
-   "en": ""
+   "en": "You're welcome."
   },
   {
    "id": "0303.010",
@@ -108,14 +108,14 @@
    "speaker": "Sakuya",
    "voice": 5109,
    "jp": "これで、残りは……\nナギと伊澄さん……\nもうひとふんばりやな……",
-   "en": ""
+   "en": "So that leaves... Nagi and\nIsumi-san... Just a little more push..."
   },
   {
    "id": "0303.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん！！",
-   "en": ""
+   "en": "Hinagiku-san!!"
   },
   {
    "id": "0303.012",
@@ -123,7 +123,7 @@
    "speaker": "Hinagiku",
    "voice": 4987,
    "jp": "！？\nどうしてハヤテ君がこんなところに？",
-   "en": ""
+   "en": "?! Hayate-kun, what are you\ndoing in a place like this?"
   },
   {
    "id": "0303.013",
@@ -131,7 +131,7 @@
    "speaker": "Sakuya",
    "voice": 5009,
    "jp": "それを話すと長い話になるけどな\nとりあえず、皆を助けに来たのは確かやで。",
-   "en": ""
+   "en": "That's a long story, but anyway, we came\nto rescue everybody, that much is for sure."
   },
   {
    "id": "0303.014",
@@ -139,7 +139,7 @@
    "speaker": "Maria",
    "voice": 4996,
    "jp": "私も一緒ですよ。",
-   "en": ""
+   "en": "I'm here too, you know."
   },
   {
    "id": "0303.015",
@@ -147,7 +147,7 @@
    "speaker": "Hinagiku",
    "voice": 4990,
    "jp": "マリアさんも一緒なのね！？",
-   "en": ""
+   "en": "Maria-san, you're here too?!"
   },
   {
    "id": "0303.016",
@@ -155,7 +155,7 @@
    "speaker": "Ayumu",
    "voice": 5016,
    "jp": "やった、これなら心強いかも。",
-   "en": ""
+   "en": "Yay, with her here, I might feel a lot safer."
   },
   {
    "id": "0303.017",
@@ -163,7 +163,7 @@
    "speaker": "Nagi",
    "voice": 5005,
    "jp": "よかったな、ハムスター！",
-   "en": ""
+   "en": "Good for you, Hamster!"
   },
   {
    "id": "0303.018",
@@ -171,7 +171,7 @@
    "speaker": "Ayumu",
    "voice": 4984,
    "jp": "むむっ\nいくら助けてくれたとはいえ\nハムスターはないんじゃないかな！",
-   "en": ""
+   "en": "Hey! Okay, you rescued me, but \"Hamster\"\nis still kind of uncalled for, isn't it?!"
   },
   {
    "id": "0303.019",
@@ -179,7 +179,7 @@
    "speaker": "Maria",
    "voice": 4995,
    "jp": "まぁまぁ\n二人とも落ち着いてください。\n人数が増えれば心強いじゃないですか♪",
-   "en": ""
+   "en": "Now, now, both of you, please calm down.\nHaving more of us is reassuring, isn't it~?"
   },
   {
    "id": "0303.020",
@@ -187,7 +187,7 @@
    "speaker": "Nagi",
    "voice": 5006,
    "jp": "うむ……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "0303.021",
@@ -195,14 +195,14 @@
    "speaker": "Ayumu",
    "voice": 4985,
    "jp": "ありがとう、ハヤテ君！",
-   "en": ""
+   "en": "Thank you, Hayate-kun!"
   },
   {
    "id": "0303.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どういたしまして。",
-   "en": ""
+   "en": "You're welcome."
   },
   {
    "id": "0303.023",
@@ -210,19 +210,19 @@
    "speaker": "Sakuya",
    "voice": 5011,
    "jp": "これで、皆そろったな！\nよし、脱出やで！",
-   "en": ""
+   "en": "That's everybody together! All\nright, time to bust outta here!"
   },
   {
    "id": "0303.024",
    "form": "msg",
    "jp": "（ここから、ビルの周りが\n一望できるようですね。）",
-   "en": ""
+   "en": "(Looks like you can see all\naround the building from here.)"
   },
   {
    "id": "0303.025",
    "form": "msg",
    "jp": "（会議用のホワイトボードですね。）",
-   "en": ""
+   "en": "(A whiteboard for meetings.)"
   }
  ]
 }

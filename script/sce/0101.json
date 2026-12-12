@@ -7,7 +7,7 @@
    "speaker": "Hinagiku",
    "voice": 2005,
    "jp": "ねえ、\nあなたたち……。",
-   "en": ""
+   "en": "Hey, you guys..."
   },
   {
    "id": "0101.001",
@@ -15,7 +15,7 @@
    "speaker": "Nagi",
    "voice": 2019,
    "jp": "ん？\nなんだ、お前は？",
-   "en": ""
+   "en": "Hm? And who are you?"
   },
   {
    "id": "0101.002",
@@ -23,14 +23,14 @@
    "speaker": "Hinagiku",
    "voice": 2006,
    "jp": "私はヒナギク。\n生徒会長剣士よ。",
-   "en": ""
+   "en": "I'm Hinagiku. Student Council\nPresident Swordswoman."
   },
   {
    "id": "0101.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "せ、生徒会長剣士……。",
-   "en": ""
+   "en": "S-Student Council\nPresident Swordswoman..."
   },
   {
    "id": "0101.004",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 2020,
    "jp": "私はナギ。\nお嬢様勇者だ。\nこっちは執事騎士のハヤテ。",
-   "en": ""
+   "en": "I am Nagi, the Lady Hero. And\nthis is Hayate, the Butler Knight."
   },
   {
    "id": "0101.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様。\n張り合わなくても……。",
-   "en": ""
+   "en": "Milady, you don't have\nto compete with her..."
   },
   {
    "id": "0101.006",
@@ -53,7 +53,7 @@
    "speaker": "Hinagiku",
    "voice": 2007,
    "jp": "やっぱり、あなたが勇者ナギなのね。\nお願い！\n行方不明のお姉ちゃんを探して欲しいの。",
-   "en": ""
+   "en": "So you really are Nagi the hero. Please!\nI need you to find my missing sister."
   },
   {
    "id": "0101.007",
@@ -61,14 +61,14 @@
    "speaker": "Nagi",
    "voice": 2021,
    "jp": "フム……\nどうする？\nハヤテ。",
-   "en": ""
+   "en": "Hmm... What shall we do, Hayate?"
   },
   {
    "id": "0101.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは、勇者の出番では？",
-   "en": ""
+   "en": "Isn't this a job for the hero?"
   },
   {
    "id": "0101.009",
@@ -76,7 +76,7 @@
    "speaker": "Nagi",
    "voice": 2022,
    "jp": "ウム、そうだな。\nお嬢様勇者にお任せなのだ！",
-   "en": ""
+   "en": "Mm, you're right. Leave it to the Lady Hero!"
   },
   {
    "id": "0101.010",
@@ -84,7 +84,7 @@
    "speaker": "Nagi",
    "voice": 2023,
    "jp": "それで、\n行方不明の姉とやらは、\nどんなヤツなのだ？",
-   "en": ""
+   "en": "So, what is this missing\nsister of yours like?"
   },
   {
    "id": "0101.011",
@@ -92,7 +92,7 @@
    "speaker": "Hinagiku",
    "voice": 2008,
    "jp": "えっと……うちのお姉ちゃんは、\n生活がだらしなくて、お金にだらしなくて、\nお酒飲んでばっかりで……。",
-   "en": ""
+   "en": "Well... my sister is a slob,\nshe's hopeless with money, and\nshe does nothing but drink..."
   },
   {
    "id": "0101.012",
@@ -100,7 +100,7 @@
    "speaker": "Yukiji?",
    "voice": 2036,
    "jp": "ヘップシ！うう……風邪引いたかな？",
-   "en": ""
+   "en": "Achoo! Ugh... Did I catch a cold?"
   },
   {
    "id": "0101.013",
@@ -108,7 +108,7 @@
    "speaker": "Hinagiku",
    "voice": 2009,
    "jp": "お姉ちゃん……。",
-   "en": ""
+   "en": "Sis..."
   },
   {
    "id": "0101.014",
@@ -116,14 +116,14 @@
    "speaker": "Yukiji?",
    "voice": 2037,
    "jp": "あ、あれ？　ヒナ？\n何でここに？",
-   "en": ""
+   "en": "Oh, huh? Hina? What are you doing here?"
   },
   {
    "id": "0101.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、いた……。",
-   "en": ""
+   "en": "Ah, there she is..."
   },
   {
    "id": "0101.016",
@@ -131,7 +131,7 @@
    "speaker": "Hinagiku",
    "voice": 2010,
    "jp": "ちょっと！　お姉ちゃん！\nなんで逃げるのよ！",
-   "en": ""
+   "en": "Hey! Sis! Why are you running away?!"
   },
   {
    "id": "0101.017",
@@ -139,7 +139,7 @@
    "speaker": "Yukiji?",
    "voice": 2038,
    "jp": "ただいま留守にしております。\n御用の方は潔くあきらめてください。",
-   "en": ""
+   "en": "No one is home right now. If you need\nsomething, please give up gracefully."
   },
   {
    "id": "0101.018",
@@ -147,7 +147,7 @@
    "speaker": "Hinagiku",
    "voice": 2011,
    "jp": "そんなのでごまかせると思ってるの！\nいいから、ここを開けなさい！",
-   "en": ""
+   "en": "You think that's going to fool\nanyone?! Just open this door!"
   },
   {
    "id": "0101.019",
@@ -155,14 +155,14 @@
    "speaker": "Nagi",
    "voice": 2024,
    "jp": "ハヤテ、頼んだぞ。",
-   "en": ""
+   "en": "Hayate, I'm counting on you."
   },
   {
    "id": "0101.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お嬢様。",
-   "en": ""
+   "en": "Yes, Milady?"
   },
   {
    "id": "0101.021",
@@ -170,14 +170,14 @@
    "speaker": "Yukiji?",
    "voice": 2039,
    "jp": "って、えええ？\nなんで簡単に開けられるの？",
-   "en": ""
+   "en": "Wait, whaaat? How'd you open it so easily?"
   },
   {
    "id": "0101.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "鍵開け技能も執事のたしなみです。",
-   "en": ""
+   "en": "Lockpicking is part of a butler's skill set."
   },
   {
    "id": "0101.023",
@@ -185,7 +185,7 @@
    "speaker": "(narrator/system)",
    "voice": 2035,
    "jp": "おいおい、\n一応職業、騎士じゃないのか？",
-   "en": ""
+   "en": "Hey now, isn't his class\nsupposed to be \"knight\"?"
   },
   {
    "id": "0101.024",
@@ -193,7 +193,7 @@
    "speaker": "Nagi",
    "voice": 2025,
    "jp": "かまわん。\n非常時だ！",
-   "en": ""
+   "en": "Never mind that. This is an emergency!"
   },
   {
    "id": "0101.025",
@@ -201,7 +201,7 @@
    "speaker": "Hinagiku",
    "voice": 2012,
    "jp": "それで？\nお姉ちゃんは、\nいったい、ここで何してるのかしら？",
-   "en": ""
+   "en": "So? What exactly are you doing here, Sis?"
   },
   {
    "id": "0101.026",
@@ -209,7 +209,7 @@
    "speaker": "Yukiji?",
    "voice": 2040,
    "jp": "いやあ、まあ何て言うか……\n中ボス？……みたいな。",
-   "en": ""
+   "en": "Well, uh, how do I put it...\nA mid-boss? ...Kinda?"
   },
   {
    "id": "0101.027",
@@ -224,7 +224,7 @@
    "speaker": "Yukiji?",
    "voice": 2041,
    "jp": "このダンジョンの奥にいた人からね、\n世界の半分をあげるから、\n手下にならないかって言われて……。",
-   "en": ""
+   "en": "The guy at the back of this\ndungeon said he'd give me half the\nworld if I became his minion, so..."
   },
   {
    "id": "0101.029",
@@ -232,7 +232,7 @@
    "speaker": "Hinagiku",
    "voice": 2013,
    "jp": "そ・れ・で……\n手下になったの？",
-   "en": ""
+   "en": "And... so... you became his minion?"
   },
   {
    "id": "0101.030",
@@ -240,14 +240,14 @@
    "speaker": "Yukiji?",
    "voice": 2042,
    "jp": "いや、だって、世界の半分だよ！\n運がよければ、ラスベガスとか、\nハワイとか入ってるかもよ！",
-   "en": ""
+   "en": "Well, c'mon, it's half the\nworld! If you're lucky, it might\nhave Las Vegas or Hawaii in it!"
   },
   {
    "id": "0101.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "福袋じゃないんですから。",
-   "en": ""
+   "en": "It's not a lucky grab bag."
   },
   {
    "id": "0101.032",
@@ -255,7 +255,7 @@
    "speaker": "Hinagiku",
    "voice": 2014,
    "jp": "だからって、\n悪い人の味方になることないじゃない！",
-   "en": ""
+   "en": "That's no reason to side with the bad guy!"
   },
   {
    "id": "0101.033",
@@ -263,7 +263,7 @@
    "speaker": "Yukiji?",
    "voice": 2043,
    "jp": "でも、待遇もけっこういいんだよ。\nお客さん来るまではヒマしてていいし、\n時給けっこう高いし……。",
-   "en": ""
+   "en": "But the perks are pretty good, too. I\nget to slack off until visitors show\nup, and the hourly pay's pretty high..."
   },
   {
    "id": "0101.034",
@@ -271,7 +271,7 @@
    "speaker": "Hinagiku",
    "voice": 2009,
    "jp": "お姉ちゃん……。",
-   "en": ""
+   "en": "Sis..."
   },
   {
    "id": "0101.035",
@@ -279,7 +279,7 @@
    "speaker": "Yukiji?",
    "voice": 2044,
    "jp": "あ、そうだ！　みんなも一緒にやらない？\n１人、世界の半分だから、４人だと……",
-   "en": ""
+   "en": "Oh, I know! Why don't you all join too? It's\nhalf the world each, so with four of us..."
   },
   {
    "id": "0101.036",
@@ -287,7 +287,7 @@
    "speaker": "Yukiji?",
    "voice": 2045,
    "jp": "えーと、世界２つ分も貰えるわよ！",
-   "en": ""
+   "en": "Um... we'd get two whole worlds!"
   },
   {
    "id": "0101.037",
@@ -295,7 +295,7 @@
    "speaker": "Nagi",
    "voice": 2026,
    "jp": "そんな訳ないだろう。",
-   "en": ""
+   "en": "That's not how it works."
   },
   {
    "id": "0101.038",
@@ -303,7 +303,7 @@
    "speaker": "Hinagiku",
    "voice": 2015,
    "jp": "冗談じゃないわ！\nそんな真似、\n私が絶対許さないわよ！",
-   "en": ""
+   "en": "Don't be ridiculous! I will never\nallow anything like that!"
   },
   {
    "id": "0101.039",
@@ -311,14 +311,14 @@
    "speaker": "Yukiji?",
    "voice": 2046,
    "jp": "ええー！\nそんな固いこと、\n言わなくていいじゃない！",
-   "en": ""
+   "en": "Aww! You don't have to\nbe so uptight about it!"
   },
   {
    "id": "0101.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうしましょう、お嬢様？",
-   "en": ""
+   "en": "What should we do, Milady?"
   },
   {
    "id": "0101.041",
@@ -326,7 +326,7 @@
    "speaker": "Nagi",
    "voice": 2027,
    "jp": "よし、話はわかった。\nここは一つ、中ボスらしくバトルして、\n根性を叩き直してだな……。",
-   "en": ""
+   "en": "Right, I get the picture. We'll have\na proper mid-boss battle and beat\nsome sense back into her..."
   },
   {
    "id": "0101.042",
@@ -334,7 +334,7 @@
    "speaker": "Yukiji?",
    "voice": 2047,
    "jp": "え？\nバトルって？　そっち３人だよ？\n２人ほど戦闘力高そうだよ？",
-   "en": ""
+   "en": "Huh? A battle? There's three of you!\nAnd two of you look pretty strong!"
   },
   {
    "id": "0101.043",
@@ -342,14 +342,14 @@
    "speaker": "Nagi",
    "voice": 2028,
    "jp": "問題ない。\n何せボス戦だからな。\n３対１でも少ないくらいだ。",
-   "en": ""
+   "en": "No problem. It's a boss battle, after\nall. Three on one is hardly enough."
   },
   {
    "id": "0101.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね。\nボス戦ですし。",
-   "en": ""
+   "en": "That's right. It's a boss battle."
   },
   {
    "id": "0101.045",
@@ -357,7 +357,7 @@
    "speaker": "Hinagiku",
    "voice": 2016,
    "jp": "容赦しないわよ、お姉ちゃん！",
-   "en": ""
+   "en": "I won't go easy on you, Sis!"
   },
   {
    "id": "0101.046",
@@ -365,7 +365,7 @@
    "speaker": "Yukiji?",
    "voice": 2048,
    "jp": "ひええええええー！\nちょ、ちょっとぉーーー！\nこっちに拒否権ないのー！？",
-   "en": ""
+   "en": "Eeeeeek! H-Hold on a secooond!\nDon't I get any say in this?!"
   },
   {
    "id": "0101.047",
@@ -373,7 +373,7 @@
    "speaker": "Nagi",
    "voice": 2029,
    "jp": "と、いうわけで……。",
-   "en": ""
+   "en": "And so..."
   },
   {
    "id": "0101.048",
@@ -381,7 +381,7 @@
    "speaker": "Nagi",
    "voice": 2030,
    "jp": "武装ーーーーーーー！",
-   "en": ""
+   "en": "Busouuuuuuu!"
   },
   {
    "id": "0101.049",
@@ -389,7 +389,7 @@
    "speaker": "Nagi",
    "voice": 2031,
    "jp": "神姫ーーーーーー！！",
-   "en": ""
+   "en": "Shinkiiiiii!!"
   },
   {
    "id": "0101.050",
@@ -397,7 +397,7 @@
    "speaker": "Hinagiku",
    "voice": 2017,
    "jp": "ええ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0101.051",
@@ -405,7 +405,7 @@
    "speaker": "Yukiji?",
    "voice": 2049,
    "jp": "何い？",
-   "en": ""
+   "en": "Whaaat?"
   },
   {
    "id": "0101.052",
@@ -413,7 +413,7 @@
    "speaker": "Nagi",
    "voice": 2032,
    "jp": "曲がった根性、叩いて直す。\n人、それを『修正』という。",
-   "en": ""
+   "en": "To beat a twisted spirit straight...\nPeople call that \"correction.\""
   },
   {
    "id": "0101.053",
@@ -421,7 +421,7 @@
    "speaker": "Yukiji?",
    "voice": 2050,
    "jp": "な、何？\n何の真似？　それ？",
-   "en": ""
+   "en": "Wh-What? What's that supposed to be?"
   },
   {
    "id": "0101.054",
@@ -429,7 +429,7 @@
    "speaker": "Nagi",
    "voice": 2033,
    "jp": "貴様に名乗る名などない！",
-   "en": ""
+   "en": "I have no name to give the likes of you!"
   },
   {
    "id": "0101.055",
@@ -437,7 +437,7 @@
    "speaker": "Yukiji?",
    "voice": 2051,
    "jp": "いや、そんなこと言われても……。",
-   "en": ""
+   "en": "Uh, I didn't even ask..."
   },
   {
    "id": "0101.056",
@@ -445,7 +445,7 @@
    "speaker": "Nagi",
    "voice": 2034,
    "jp": "さあ、思いっきりぶん殴って、\n『これが若さか……』、\nとか言わせてやるのだ、ハヤテ。",
-   "en": ""
+   "en": "Now, Hayate, punch her as hard as you can\nand make her say \"So this is... youth...!\""
   },
   {
    "id": "0101.057",
@@ -453,7 +453,7 @@
    "speaker": "Hinagiku",
    "voice": 2018,
    "jp": "お姉ちゃん、お仕置きよ！",
-   "en": ""
+   "en": "Time for your punishment, Sis!"
   },
   {
    "id": "0101.058",
@@ -461,14 +461,14 @@
    "speaker": "Yukiji?",
    "voice": 2052,
    "jp": "ちょ、ちょっと、\n勘弁してよー！",
-   "en": ""
+   "en": "H-Hey, gimme a break!"
   },
   {
    "id": "0101.059",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いくら相手が桂先生とはいえ、\n流石にこれは可哀想かも。\n助け舟を出すべきかな？）",
-   "en": ""
+   "en": "(Even if it's Ms. Katsura, this might be a\nlittle cruel. Should I throw her a lifeline?)"
   }
  ]
 }

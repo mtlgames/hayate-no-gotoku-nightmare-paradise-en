@@ -5,25 +5,25 @@
    "id": "0297.n00",
    "form": "place",
    "jp": "大会議室\n",
-   "en": ""
+   "en": "Main Conference Room"
   },
   {
    "id": "0297.n01",
    "form": "place",
    "jp": "廊下\n",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "0297.n02",
    "form": "place",
    "jp": "空き部屋\n",
-   "en": ""
+   "en": "Empty Room"
   },
   {
    "id": "0297.n03",
    "form": "place",
    "jp": "屋上・出入り口\n",
-   "en": ""
+   "en": "Rooftop Exit"
   },
   {
    "id": "0297.000",
@@ -31,21 +31,21 @@
    "speaker": "Sakuya",
    "voice": 5008,
    "jp": "ハヤテ、誰かいるみたいやで？",
-   "en": ""
+   "en": "Hayate, looks like somebody's over there."
   },
   {
    "id": "0297.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは……\nお嬢様にマリアさん……",
-   "en": ""
+   "en": "That's... Milady and Maria-san..."
   },
   {
    "id": "0297.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様！！",
-   "en": ""
+   "en": "Milady!!"
   },
   {
    "id": "0297.003",
@@ -53,7 +53,7 @@
    "speaker": "Nagi",
    "voice": 4997,
    "jp": "！？\nどうしてハヤテがこんな所にいるのだ？",
-   "en": ""
+   "en": "?! Why are you in a place like this, Hayate?"
   },
   {
    "id": "0297.004",
@@ -61,7 +61,7 @@
    "speaker": "Sakuya",
    "voice": 5009,
    "jp": "それを話すと長い話になるけどな\nとりあえず、皆を助けに来たのは確かやで。",
-   "en": ""
+   "en": "That's a long story, but anyway, we came\nto rescue everybody, that much is for sure."
   },
   {
    "id": "0297.005",
@@ -69,7 +69,7 @@
    "speaker": "Ayumu",
    "voice": 4980,
    "jp": "私も一緒だけどね……",
-   "en": ""
+   "en": "I'm here too, y'know..."
   },
   {
    "id": "0297.006",
@@ -77,7 +77,7 @@
    "speaker": "Nagi",
    "voice": 5002,
    "jp": "むむっ、ハムスターも一緒なのか……",
-   "en": ""
+   "en": "Hmm, so the Hamster's here too..."
   },
   {
    "id": "0297.007",
@@ -85,7 +85,7 @@
    "speaker": "Ayumu",
    "voice": 4981,
    "jp": "ああっ、助けに来たのに\nハムスターは、ないんじゃないかな！",
-   "en": ""
+   "en": "Aww, I came to rescue you, and you still call\nme \"Hamster\"? Isn't that kind of mean?!"
   },
   {
    "id": "0297.008",
@@ -93,7 +93,7 @@
    "speaker": "Maria",
    "voice": 4995,
    "jp": "まぁまぁ\n二人とも落ち着いてください。\n人数が増えれば心強いじゃないですか♪",
-   "en": ""
+   "en": "Now, now, both of you, please calm down.\nHaving more of us is reassuring, isn't it~?"
   },
   {
    "id": "0297.009",
@@ -101,7 +101,7 @@
    "speaker": "Nagi",
    "voice": 5003,
    "jp": "うむ、それもそうだな……",
-   "en": ""
+   "en": "Mm, I suppose that's true..."
   },
   {
    "id": "0297.010",
@@ -109,14 +109,14 @@
    "speaker": "Nagi",
    "voice": 5004,
    "jp": "ハヤテに助けられるのは\nなぜだか当然のような気もするが\nとりあえず、礼を言うぞ。",
-   "en": ""
+   "en": "Somehow it feels only natural for Hayate\nto rescue me, but I'll thank you anyway."
   },
   {
    "id": "0297.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どういたしまして。",
-   "en": ""
+   "en": "You're welcome."
   },
   {
    "id": "0297.012",
@@ -124,14 +124,14 @@
    "speaker": "Sakuya",
    "voice": 5100,
    "jp": "これで、残りは……\nヒナギクさんと伊澄さん……\nもうひとふんばりやな……",
-   "en": ""
+   "en": "So that leaves... Hinagiku-san and\nIsumi-san... Just a little more push..."
   },
   {
    "id": "0297.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様！！",
-   "en": ""
+   "en": "Milady!!"
   },
   {
    "id": "0297.014",
@@ -139,7 +139,7 @@
    "speaker": "Nagi",
    "voice": 4997,
    "jp": "！？\nどうしてハヤテがこんな所にいるのだ？",
-   "en": ""
+   "en": "?! Why are you in a place like this, Hayate?"
   },
   {
    "id": "0297.015",
@@ -147,7 +147,7 @@
    "speaker": "Sakuya",
    "voice": 5009,
    "jp": "それを話すと長い話になるけどな\nとりあえず、皆を助けに来たのは確かやで。",
-   "en": ""
+   "en": "That's a long story, but anyway, we came\nto rescue everybody, that much is for sure."
   },
   {
    "id": "0297.016",
@@ -155,7 +155,7 @@
    "speaker": "Hinagiku",
    "voice": 5095,
    "jp": "私たちも一緒よ♪",
-   "en": ""
+   "en": "We're here too~"
   },
   {
    "id": "0297.017",
@@ -163,7 +163,7 @@
    "speaker": "Nagi",
    "voice": 5001,
    "jp": "おお！\nヒナギクもいたのか！？",
-   "en": ""
+   "en": "Oh! Hinagiku, you're here too?!"
   },
   {
    "id": "0297.018",
@@ -171,7 +171,7 @@
    "speaker": "Ayumu",
    "voice": 4980,
    "jp": "私も一緒だけどね……",
-   "en": ""
+   "en": "I'm here too, y'know..."
   },
   {
    "id": "0297.019",
@@ -179,7 +179,7 @@
    "speaker": "Nagi",
    "voice": 5002,
    "jp": "むむっ、ハムスターも一緒なのか……",
-   "en": ""
+   "en": "Hmm, so the Hamster's here too..."
   },
   {
    "id": "0297.020",
@@ -187,7 +187,7 @@
    "speaker": "Ayumu",
    "voice": 4981,
    "jp": "ああっ、助けに来たのに\nハムスターは、ないんじゃないかな！",
-   "en": ""
+   "en": "Aww, I came to rescue you, and you still call\nme \"Hamster\"? Isn't that kind of mean?!"
   },
   {
    "id": "0297.021",
@@ -195,7 +195,7 @@
    "speaker": "Maria",
    "voice": 4995,
    "jp": "まぁまぁ\n二人とも落ち着いてください。\n人数が増えれば心強いじゃないですか♪",
-   "en": ""
+   "en": "Now, now, both of you, please calm down.\nHaving more of us is reassuring, isn't it~?"
   },
   {
    "id": "0297.022",
@@ -203,7 +203,7 @@
    "speaker": "Nagi",
    "voice": 5003,
    "jp": "うむ、それもそうだな……",
-   "en": ""
+   "en": "Mm, I suppose that's true..."
   },
   {
    "id": "0297.023",
@@ -211,14 +211,14 @@
    "speaker": "Nagi",
    "voice": 5004,
    "jp": "ハヤテに助けられるのは\nなぜだか当然のような気もするが\nとりあえず、礼を言うぞ。",
-   "en": ""
+   "en": "Somehow it feels only natural for Hayate\nto rescue me, but I'll thank you anyway."
   },
   {
    "id": "0297.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どういたしまして。",
-   "en": ""
+   "en": "You're welcome."
   },
   {
    "id": "0297.025",
@@ -226,25 +226,25 @@
    "speaker": "Sakuya",
    "voice": 5011,
    "jp": "これで、皆そろったな！\nよし、脱出やで！",
-   "en": ""
+   "en": "That's everybody together! All\nright, time to bust outta here!"
   },
   {
    "id": "0297.026",
    "form": "msg",
    "jp": "（随分と大きい会議室ですね……）",
-   "en": ""
+   "en": "(What a huge conference room...)"
   },
   {
    "id": "0297.027",
    "form": "msg",
    "jp": "（液晶テレビがありますね。\nやっぱり会議に使うんでしょうか？）",
-   "en": ""
+   "en": "(There's an LCD TV. I guess\nthey use it for meetings?)"
   },
   {
    "id": "0297.028",
    "form": "msg",
    "jp": "（随分と大きい会議室ですね……）",
-   "en": ""
+   "en": "(What a huge conference room...)"
   }
  ]
 }

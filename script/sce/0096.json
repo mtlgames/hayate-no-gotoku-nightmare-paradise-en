@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれ？\n石の床と壁……\nここは？",
-   "en": ""
+   "en": "H-Huh? Stone floors and\nwalls... Where is this?"
   },
   {
    "id": "0096.001",
@@ -14,14 +14,14 @@
    "speaker": "Nagi",
    "voice": 1852,
    "jp": "どうしたのだ、ハヤテ？",
-   "en": ""
+   "en": "What's wrong, Hayate?"
   },
   {
    "id": "0096.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様！？",
-   "en": ""
+   "en": "Milady?!"
   },
   {
    "id": "0096.003",
@@ -29,14 +29,14 @@
    "speaker": "Nagi",
    "voice": 1853,
    "jp": "何を事故のショックで、\n記憶喪失になった主人公（美形）\nみたいなことを言っておるのだ？",
-   "en": ""
+   "en": "Why are you talking like the\nhero (gorgeous) who lost\nhis memory in an accident?"
   },
   {
    "id": "0096.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、いえ……\n記憶は失ってませんが、\nここは、どこなんですか？",
-   "en": ""
+   "en": "Ah, no... I haven't lost my\nmemory, but where are we?"
   },
   {
    "id": "0096.005",
@@ -44,14 +44,14 @@
    "speaker": "Nagi",
    "voice": 1854,
    "jp": "ここは世界を支配する、\n魔王のダンジョンだぞ。",
-   "en": ""
+   "en": "This is the dungeon of the\nDemon Lord who rules the world."
   },
   {
    "id": "0096.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、魔王のダンジョン！？\n玉座の後ろに階段があったりする、\nあの！",
-   "en": ""
+   "en": "Th-The Demon Lord's dungeon?! The kind\nwith stairs hidden behind the throne?!"
   },
   {
    "id": "0096.007",
@@ -59,7 +59,7 @@
    "speaker": "Nagi",
    "voice": 1855,
    "jp": "そうだ、お姫様をさらって、\nひきこもったりする、\nあの魔王のダンジョンだ！",
-   "en": ""
+   "en": "Yes, the dungeon of that Demon Lord who\nkidnaps princesses and shuts himself in!"
   },
   {
    "id": "0096.008",
@@ -67,7 +67,7 @@
    "speaker": "(narrator/system)",
    "voice": 1893,
    "jp": "本作はフィクションでーす。\n某国民的ＲＰＧも、\n某国民的ヒゲのおじさんも関係ありません。",
-   "en": ""
+   "en": "This is a work of fiction. It has nothing\nto do with a certain beloved national RPG\nor a certain beloved mustached plumber."
   },
   {
    "id": "0096.009",
@@ -75,14 +75,14 @@
    "speaker": "Nagi",
    "voice": 1856,
    "jp": "油断するな、ハヤテ。\nここはもう敵地、\n凶悪なトラップやモンスターが満載なのだ！",
-   "en": ""
+   "en": "Don't let your guard down, Hayate.\nWe're in enemy territory now, packed\nwith vicious traps and monsters!"
   },
   {
    "id": "0096.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（なるほど、\nここはお嬢様の好きな\nファンタジーＲＰＧの世界なのか。）",
-   "en": ""
+   "en": "(I see. So this is the fantasy\nRPG world Milady loves.)"
   },
   {
    "id": "0096.011",
@@ -90,7 +90,7 @@
    "speaker": "Nagi",
    "voice": 1857,
    "jp": "全４階層のダンジョンを冒険し、\n各フロアにあるアイテムを手に入れて、\n立ちはだかる中ボスを倒すのだぞ！",
-   "en": ""
+   "en": "We'll explore the dungeon's four\nfloors, get the item on each floor,\nand defeat the mid-bosses in our way!"
   },
   {
    "id": "0096.012",
@@ -98,7 +98,7 @@
    "speaker": "(narrator/system)",
    "voice": 1894,
    "jp": "つまりは……\n４階建てマンションに押し入り……。",
-   "en": ""
+   "en": "In other words... breaking into a\nfour-story apartment building..."
   },
   {
    "id": "0096.013",
@@ -106,14 +106,14 @@
    "speaker": "(narrator/system)",
    "voice": 1895,
    "jp": "各階で、人様の物に手を出して、\nなおかつ邪魔な住人を排除する……\nということだ。",
-   "en": ""
+   "en": "...helping yourself to other people's\nstuff on every floor, and getting\nrid of any residents in the way."
   },
   {
    "id": "0096.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わー！！\nな、何てことを言うんですか！？",
-   "en": ""
+   "en": "Waaah!! Wh-What are you saying?!"
   },
   {
    "id": "0096.015",
@@ -121,14 +121,14 @@
    "speaker": "Nagi",
    "voice": 1858,
    "jp": "これも正義のためだ。",
-   "en": ""
+   "en": "It's all for the sake of justice."
   },
   {
    "id": "0096.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……\n一番教育上よろしくない、\nしめ方なんですが……。",
-   "en": ""
+   "en": "Um... that's the worst possible way to\nwrap that up, educationally speaking..."
   },
   {
    "id": "0096.017",
@@ -136,7 +136,7 @@
    "speaker": "Nagi",
    "voice": 1859,
    "jp": "問題ない。\nダンジョンの敷地は、アイテムも含め、\n事前に買い取ってある。",
-   "en": ""
+   "en": "No problem. I bought the dungeon\ngrounds in advance, items and all."
   },
   {
    "id": "0096.018",
@@ -151,14 +151,14 @@
    "speaker": "Nagi",
    "voice": 1860,
    "jp": "さらにダンジョン内のモンスターにも、\n判読不能な書類にハンコを押させた。\n訴訟になっても大丈夫だ。",
-   "en": ""
+   "en": "I also had the dungeon's monsters\nstamp some illegible paperwork.\nWe're safe even if they sue."
   },
   {
    "id": "0096.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "一応、\n僕たち正義……\nなんですよね？",
-   "en": ""
+   "en": "We are... the good guys... right?"
   },
   {
    "id": "0096.021",
@@ -166,14 +166,14 @@
    "speaker": "Nagi",
    "voice": 1861,
    "jp": "良い子は真似しちゃダメだぞ。",
-   "en": ""
+   "en": "Good kids, don't try this at home."
   },
   {
    "id": "0096.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それで、あの……\n魔王さんは具体的に、\nどのような悪事を？",
-   "en": ""
+   "en": "So, um... what kind of evil deeds\nhas this Demon Lord actually done?"
   },
   {
    "id": "0096.023",
@@ -181,14 +181,14 @@
    "speaker": "Nagi",
    "voice": 1862,
    "jp": "ウム！\nよくぞ聞いた！\nハヤテよ。",
-   "en": ""
+   "en": "Mm! I'm glad you asked, Hayate!"
   },
   {
    "id": "0096.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい……\nゴクリ。",
-   "en": ""
+   "en": "Yes... *gulp*."
   },
   {
    "id": "0096.025",
@@ -196,7 +196,7 @@
    "speaker": "Nagi",
    "voice": 1863,
    "jp": "いいか、地上波アニメの様々な規制も、\n『見せられないよ』君による放送規制も、\n実はすべて魔王の仕業なのだ！",
-   "en": ""
+   "en": "Listen. All the restrictions on broadcast\nanime, the censoring by that \"Can't Show\nYou!\" guy... it's all the Demon Lord's doing!"
   },
   {
    "id": "0096.026",
@@ -211,14 +211,14 @@
    "speaker": "Nagi",
    "voice": 1864,
    "jp": "魔王の謀略を阻止すべく、\n立ち上がった２人……\nそれが我々勇者様ご一行なのだ。",
-   "en": ""
+   "en": "Two people rose up to thwart the\nDemon Lord's schemes... We are that\nparty: the noble hero and company!"
   },
   {
    "id": "0096.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それで……\n魔王を倒せば、\n規制はなくなるんですか？",
-   "en": ""
+   "en": "So... if we defeat the Demon Lord,\nwill the restrictions go away?"
   },
   {
    "id": "0096.029",
@@ -226,14 +226,14 @@
    "speaker": "Nagi",
    "voice": 1865,
    "jp": "フッ……まだまだハヤテはお子様だな。\n悪の親玉を倒したからといって、\n起きてしまった事件は変わらないのだよ。",
-   "en": ""
+   "en": "Heh... You're still such a child, Hayate.\nDefeating the big boss of evil doesn't\nundo what's already happened."
   },
   {
    "id": "0096.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ようするに、\n規制はそのままなんですね。",
-   "en": ""
+   "en": "In other words, the restrictions stay."
   },
   {
    "id": "0096.031",
@@ -241,14 +241,14 @@
    "speaker": "Nagi",
    "voice": 1866,
    "jp": "しかーし！\nそれでも誰かがこれをやらねばならない！\n我々２人で、魔王を倒すのだ！！",
-   "en": ""
+   "en": "Buuut! Even so, someone has to do it! The\ntwo of us will defeat the Demon Lord!!"
   },
   {
    "id": "0096.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……。\nでも今時、２人パーティですか。",
-   "en": ""
+   "en": "Okay... But a two-person\nparty, in this day and age?"
   },
   {
    "id": "0096.033",
@@ -256,14 +256,14 @@
    "speaker": "Nagi",
    "voice": 1867,
    "jp": "心配するな、ハヤテ。\n攻撃、防御、回復も、\nすべて勇者ナギにお任せなのだ。",
-   "en": ""
+   "en": "Don't worry, Hayate. Attack, defense,\nhealing... leave it all to Nagi the hero."
   },
   {
    "id": "0096.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ああ、\nお嬢様が勇者なんですね。",
-   "en": ""
+   "en": "Ah, so you're the hero, Milady."
   },
   {
    "id": "0096.035",
@@ -271,21 +271,21 @@
    "speaker": "Nagi",
    "voice": 1868,
    "jp": "ウム！　見ていろ、ハヤテ！\n鋼のネトゲ廃人と呼ばれた私にかかれば、\n魔王の１人や２人、赤子も同然だ！",
-   "en": ""
+   "en": "Mm! Watch me, Hayate! For me, the one\nthey call the Fullmetal MMO Junkie, a\nDemon Lord or two is child's play!"
   },
   {
    "id": "0096.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そうか、\nお嬢様が大活躍して、\n魔王を倒せばハッピーエンドなんだな。）",
-   "en": ""
+   "en": "(I see. If Milady gets to shine and defeats\nthe Demon Lord, that's the happy ending.)"
   },
   {
    "id": "0096.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー……\nそれで僕は何をすれば？",
-   "en": ""
+   "en": "Um... So what should I do?"
   },
   {
    "id": "0096.038",
@@ -293,14 +293,14 @@
    "speaker": "Nagi",
    "voice": 1869,
    "jp": "ハヤテ！\nお前は、わ、私のナイトだから、\nしっかり私を守るんだゾ！！",
-   "en": ""
+   "en": "Hayate! You're m-my knight, so\nyou'd better protect me properly!!"
   },
   {
    "id": "0096.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お嬢様！\nお任せください！！",
-   "en": ""
+   "en": "Yes, Milady! Leave it to me!!"
   },
   {
    "id": "0096.040",
@@ -308,14 +308,14 @@
    "speaker": "Nagi",
    "voice": 1870,
    "jp": "う……ウム！",
-   "en": ""
+   "en": "M... Mm!"
   },
   {
    "id": "0096.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ところで、\nその割には、\nいつもと変わらない格好ですねえ。",
-   "en": ""
+   "en": "By the way, for all that, we're\ndressed the same as always."
   },
   {
    "id": "0096.042",
@@ -323,7 +323,7 @@
    "speaker": "(narrator/system)",
    "voice": 1896,
    "jp": "おいおい、\nツッコむなよ。\n仕方なかったんだって。",
-   "en": ""
+   "en": "Hey, hey, don't go there.\nWe had no choice, okay?"
   },
   {
    "id": "0096.043",
@@ -331,7 +331,7 @@
    "speaker": "Nagi",
    "voice": 1871,
    "jp": "何を言っておるのだ、ハヤテ？",
-   "en": ""
+   "en": "What are you talking about, Hayate?"
   },
   {
    "id": "0096.044",
@@ -339,14 +339,14 @@
    "speaker": "Nagi",
    "voice": 1872,
    "jp": "お前が着ているのは、\n元祖執事セバスチャンが愛用したという、\n『伝説の執事服』。",
-   "en": ""
+   "en": "What you're wearing is the \"Legendary\nButler Suit,\" said to be the favorite\nof Sebastian, the original butler."
   },
   {
    "id": "0096.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "で、伝説の！？",
-   "en": ""
+   "en": "L-Legendary?!"
   },
   {
    "id": "0096.046",
@@ -354,14 +354,14 @@
    "speaker": "Nagi",
    "voice": 1873,
    "jp": "数々のフラグ立てと隠しイベントをこなし、\n魔王四天王を倒して手に入れた\nレアアイテムなんだぞ！",
-   "en": ""
+   "en": "It's a rare item I got through countless\nflags and hidden events, and by beating\nthe Demon Lord's Four Heavenly Kings!"
   },
   {
    "id": "0096.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……\nある意味、\n勇者ですね。",
-   "en": ""
+   "en": "Wow... In a way, you're quite the hero."
   },
   {
    "id": "0096.048",
@@ -369,14 +369,14 @@
    "speaker": "Nagi",
    "voice": 1874,
    "jp": "そして、私にはだな、\n伝説の勇者『食パンくわえた少女』ご用達、\n『伝説の白皇学院指定制服』がある……",
-   "en": ""
+   "en": "And I have the \"Legendary Hakuo Academy\nUniform,\" worn by the legendary hero \"Girl\nRunning Late with Toast in Her Mouth\"..."
   },
   {
    "id": "0096.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……\n普段から良く着られている\nお洋服に見えますが……。",
-   "en": ""
+   "en": "Um... It looks like the\noutfit you always wear..."
   },
   {
    "id": "0096.050",
@@ -384,7 +384,7 @@
    "speaker": "Nagi",
    "voice": 1875,
    "jp": "ふふふ……\nこれが、その証拠だ、よく見ろ！",
-   "en": ""
+   "en": "Hehehe... Here's the\nproof. Take a good look!"
   },
   {
    "id": "0096.051",
@@ -392,7 +392,7 @@
    "speaker": "Nagi",
    "voice": 1876,
    "jp": "武装ーーーーーーー！",
-   "en": ""
+   "en": "Busouuuuuuu!"
   },
   {
    "id": "0096.052",
@@ -400,7 +400,7 @@
    "speaker": "Nagi",
    "voice": 1877,
    "jp": "神姫ーーーーーー！！",
-   "en": ""
+   "en": "Shinkiiiiii!!"
   },
   {
    "id": "0096.053",
@@ -408,7 +408,7 @@
    "speaker": "Nagi",
    "voice": 1878,
    "jp": "水が呼ぶ火が呼ぶ風が呼ぶ、\n攻略情報キボンヌと私を呼ぶ、\n武装神姫ナギ！ただ今参上なのだ！",
-   "en": ""
+   "en": "Water calls, fire calls, wind calls, and\n\"walkthrough plz\" calls me! Busou\nShinki Nagi, here at your service!"
   },
   {
    "id": "0096.054",
@@ -416,14 +416,14 @@
    "speaker": "Nagi",
    "voice": 1879,
    "jp": "どうだ！\nハヤテ！\n",
-   "en": ""
+   "en": "How's that, Hayate?!"
   },
   {
    "id": "0096.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "す、すごいです！\nお嬢様！！",
-   "en": ""
+   "en": "Th-That's amazing, Milady!!"
   },
   {
    "id": "0096.056",
@@ -431,7 +431,7 @@
    "speaker": "Nagi",
    "voice": 1880,
    "jp": "フフン。\nそうだろう、そうだろう。",
-   "en": ""
+   "en": "Hmph. Of course it is, of course it is."
   },
   {
    "id": "0096.057",
@@ -439,14 +439,14 @@
    "speaker": "(narrator/system)",
    "voice": 1897,
    "jp": "スタッフさんが頑張りました。",
-   "en": ""
+   "en": "The staff worked really hard on this."
   },
   {
    "id": "0096.058",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、お嬢様。\n変身の時に一瞬裸になるのは、\nはしたないですよ。",
-   "en": ""
+   "en": "But, Milady, being naked for an\ninstant during the transformation\nis rather unladylike."
   },
   {
    "id": "0096.059",
@@ -454,7 +454,7 @@
    "speaker": "(narrator/system)",
    "voice": 1898,
    "jp": "それは美少女変身モノのお約束。",
-   "en": ""
+   "en": "That's standard for magical\ngirl transformations."
   },
   {
    "id": "0096.060",
@@ -462,14 +462,14 @@
    "speaker": "Nagi",
    "voice": 1881,
    "jp": "なっ！？\nどこを見ておるのだ！\nハヤテーーーーーーーーーーー！！",
-   "en": ""
+   "en": "Wha?! Where do you think you're\nlooking?! Hayateeeeeeeeee!!"
   },
   {
    "id": "0096.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわあ！　\nイタイ、イタイです。\nお嬢様！",
-   "en": ""
+   "en": "Waah! Ow, ow, that hurts, Milady!"
   },
   {
    "id": "0096.062",
@@ -477,14 +477,14 @@
    "speaker": "Nagi",
    "voice": 1882,
    "jp": "せっかくの変身シーンを、\n何だと思っておるのだ！\nまったく、ハヤテはまったく！",
-   "en": ""
+   "en": "What do you take my big transformation\nscene for?! Honestly, Hayate, honestly!"
   },
   {
    "id": "0096.063",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "すいません、お嬢様。",
-   "en": ""
+   "en": "I'm sorry, Milady."
   },
   {
    "id": "0096.064",
@@ -492,14 +492,14 @@
    "speaker": "Nagi",
    "voice": 1883,
    "jp": "大きなお友達は、\nそーゆーところはスルーするものだぞ！\n良いな、ハヤテ。",
-   "en": ""
+   "en": "The big kids in the audience just let\nthat sort of thing slide! Got it, Hayate?"
   },
   {
    "id": "0096.065",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！\n大きなお友達ではありませんが、\nわかりました。",
-   "en": ""
+   "en": "Yes! I'm not one of the\nbig kids, but understood."
   },
   {
    "id": "0096.066",
@@ -507,14 +507,14 @@
    "speaker": "Nagi",
    "voice": 1884,
    "jp": "ウム！\nでは、次はお前だ！\nハヤテ！",
-   "en": ""
+   "en": "Mm! Now then, you're next, Hayate!"
   },
   {
    "id": "0096.067",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい？",
-   "en": ""
+   "en": "Pardon?"
   },
   {
    "id": "0096.068",
@@ -522,14 +522,14 @@
    "speaker": "Nagi",
    "voice": 1885,
    "jp": "次はお前が、\n変身するのだ！",
-   "en": ""
+   "en": "Next, you're going to transform!"
   },
   {
    "id": "0096.069",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いやいやいや、\n絶対無理ですって！",
-   "en": ""
+   "en": "No no no, there's absolutely no way!"
   },
   {
    "id": "0096.070",
@@ -537,7 +537,7 @@
    "speaker": "Nagi",
    "voice": 1886,
    "jp": "絶対も可憐もない！\n私に出来て、\nお前に出来ないはずはないのだ！",
-   "en": ""
+   "en": "Absolutely, schmabsolutely! If I\ncan do it, there's no way you can't!"
   },
   {
    "id": "0096.071",
@@ -552,14 +552,14 @@
    "speaker": "Nagi",
    "voice": 1887,
    "jp": "購入者特典は無理かもしれんが、\n頑張って、変身し、\n応募者全員サービスになるのだ！",
-   "en": ""
+   "en": "You might not make it as a pre-order\nbonus, but transform and you can be\na mail-in gift for every applicant!"
   },
   {
    "id": "0096.073",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "色んな意味で無理です、\nお嬢様！",
-   "en": ""
+   "en": "That's impossible in so many ways, Milady!"
   },
   {
    "id": "0096.074",
@@ -567,7 +567,7 @@
    "speaker": "(narrator/system)",
    "voice": 1899,
    "jp": "勘弁してあげてください。",
-   "en": ""
+   "en": "Please, give the poor guy a break."
   },
   {
    "id": "0096.075",
@@ -575,14 +575,14 @@
    "speaker": "Nagi",
    "voice": 1888,
    "jp": "ムム……残念だ。\n武装神姫ハーマイオニーとして、\nせっかく商品化できるチャンスなのに。",
-   "en": ""
+   "en": "Hmm... What a shame. It was the\nperfect chance to get you made into\nmerchandise as Busou Shinki Hermione."
   },
   {
    "id": "0096.076",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そっちに変身させる気だったんですか？",
-   "en": ""
+   "en": "THAT's what you wanted\nme to transform into?!"
   },
   {
    "id": "0096.077",
@@ -590,14 +590,14 @@
    "speaker": "Nagi",
    "voice": 1889,
    "jp": "２段変身は、\n番組中期の中だるみを回避する、\n重要イベントだぞ。",
-   "en": ""
+   "en": "A two-stage transformation is a key\nevent for avoiding the mid-season slump."
   },
   {
    "id": "0096.078",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、\n２段変身の意味が違います。",
-   "en": ""
+   "en": "No, that's a different kind of\ntwo-stage transformation."
   },
   {
    "id": "0096.079",
@@ -605,14 +605,14 @@
    "speaker": "Nagi",
    "voice": 1890,
    "jp": "まあいい。\n今回は武装神姫ナギ大活躍の巻で、\n手を打つとしよう。",
-   "en": ""
+   "en": "Oh, well. This time I'll settle\nfor \"The Episode Where Busou\nShinki Nagi Saves the Day.\""
   },
   {
    "id": "0096.080",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "是非、そうしてください。",
-   "en": ""
+   "en": "Yes, please do."
   },
   {
    "id": "0096.081",
@@ -620,14 +620,14 @@
    "speaker": "Nagi",
    "voice": 1891,
    "jp": "時に、ハヤテ……。",
-   "en": ""
+   "en": "By the way, Hayate..."
   },
   {
    "id": "0096.082",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お嬢様。",
-   "en": ""
+   "en": "Yes, Milady?"
   },
   {
    "id": "0096.083",
@@ -635,7 +635,7 @@
    "speaker": "Nagi",
    "voice": 1892,
    "jp": "武装が重くて歩けん。\nナントカしてくれ。",
-   "en": ""
+   "en": "This armor's too heavy to walk\nin. Do something about it."
   },
   {
    "id": "0096.084",
@@ -643,14 +643,14 @@
    "speaker": "(narrator/system)",
    "voice": 1900,
    "jp": "武装神姫ナギは特別設定です。\n本家武装神姫とは、\nあんまり関わりありません。",
-   "en": ""
+   "en": "Busou Shinki Nagi is a special edition. She\nhas little to do with the real Busou Shinki."
   },
   {
    "id": "0096.085",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（やれやれ、\nこれで活躍できるんですかね？）",
-   "en": ""
+   "en": "(Good grief. Is she really\ngoing to be any use like this?)"
   }
  ]
 }

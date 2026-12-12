@@ -7,7 +7,7 @@
    "speaker": "(narrator/system)",
    "voice": 2204,
    "jp": "かくして、\n世界に平和が戻った。",
-   "en": ""
+   "en": "And so, peace returned to the world."
   },
   {
    "id": "0110.001",
@@ -15,7 +15,7 @@
    "speaker": "Nagi",
    "voice": 2225,
    "jp": "おーい、\n咲―！",
-   "en": ""
+   "en": "Heeey, Sakuuu!"
   },
   {
    "id": "0110.002",
@@ -23,14 +23,14 @@
    "speaker": "Sakuya",
    "voice": 2230,
    "jp": "なんや、\nお嬢様勇者に、\n借金執事やないか。",
-   "en": ""
+   "en": "Well, if it ain't the Lady\nHero and the Debt Butler."
   },
   {
    "id": "0110.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "一応、執事騎士です。",
-   "en": ""
+   "en": "Technically, I'm a Butler Knight."
   },
   {
    "id": "0110.004",
@@ -38,14 +38,14 @@
    "speaker": "Sakuya",
    "voice": 2231,
    "jp": "まあ、どっちでもええやろ。\nそれで、どしたん？",
-   "en": ""
+   "en": "Eh, same difference. So, what's up?"
   },
   {
    "id": "0110.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、\nお世話になったので、\nお礼を言いに……。",
-   "en": ""
+   "en": "Well, you helped us out,\nso we came to thank you..."
   },
   {
    "id": "0110.006",
@@ -53,7 +53,7 @@
    "speaker": "Sakuya",
    "voice": 2232,
    "jp": "礼なら、\n言葉よりモノがええな。",
-   "en": ""
+   "en": "If you're thankin' me, I'd\nrather have stuff than words."
   },
   {
    "id": "0110.007",
@@ -61,7 +61,7 @@
    "speaker": "Nagi",
    "voice": 2226,
    "jp": "やれやれ、\nガメツイのもいい加減にしろよ。",
-   "en": ""
+   "en": "Good grief, enough with the greed already."
   },
   {
    "id": "0110.008",
@@ -69,14 +69,14 @@
    "speaker": "Sakuya",
    "voice": 2233,
    "jp": "おっと、勘違いしなさんな。\nダンジョンで拾ったアイテムを買い取る、\nって言いたかったんや。",
-   "en": ""
+   "en": "Whoa, don't get the wrong idea. I meant I'll\nbuy the items ya pick up in the dungeon."
   },
   {
    "id": "0110.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "アイテムを……、\nですか？",
-   "en": ""
+   "en": "The items...?"
   },
   {
    "id": "0110.010",
@@ -84,14 +84,14 @@
    "speaker": "Sakuya",
    "voice": 2234,
    "jp": "せや！\nこの部屋で商売始めようか思ってな。\n名づけてボッタクル商店！",
-   "en": ""
+   "en": "Yup! I'm thinkin' of startin' a\nbusiness in this room. I'm\ncallin' it the Rip-Off Emporium!"
   },
   {
    "id": "0110.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どこかで聞いたような名前ですね。",
-   "en": ""
+   "en": "That name sounds kind of familiar."
   },
   {
    "id": "0110.012",
@@ -99,7 +99,7 @@
    "speaker": "(narrator/system)",
    "voice": 2238,
    "jp": "それは言わないお約束。",
-   "en": ""
+   "en": "We agreed not to mention that."
   },
   {
    "id": "0110.013",
@@ -107,14 +107,14 @@
    "speaker": "Sakuya",
    "voice": 2235,
    "jp": "ルールは簡単や。\nダンジョンで拾ったアイテムを買い取り、\nウチが仕入れ値の十倍で売る！",
-   "en": ""
+   "en": "The rules are simple. I buy the\nitems ya find in the dungeon, and\nsell 'em for ten times what I paid!"
   },
   {
    "id": "0110.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "暴利じゃないですか！",
-   "en": ""
+   "en": "That's extortion!"
   },
   {
    "id": "0110.015",
@@ -122,14 +122,14 @@
    "speaker": "Nagi",
    "voice": 2227,
    "jp": "いや、\nしかし、\n伝統的だ！",
-   "en": ""
+   "en": "No... but it IS traditional!"
   },
   {
    "id": "0110.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……、\nそうなんですか。",
-   "en": ""
+   "en": "Uh... I see."
   },
   {
    "id": "0110.017",
@@ -137,7 +137,7 @@
    "speaker": "Sakuya",
    "voice": 2236,
    "jp": "と、言う訳や。\n２人とも協力してや！",
-   "en": ""
+   "en": "So that's the deal. C'mon,\nyou two, help me out!"
   },
   {
    "id": "0110.018",
@@ -145,14 +145,14 @@
    "speaker": "Nagi",
    "voice": 2228,
    "jp": "そういうことなら、\n仕方ない。",
-   "en": ""
+   "en": "If that's how it is, I suppose\nthere's no helping it."
   },
   {
    "id": "0110.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様が、それでいいのでしたら……。",
-   "en": ""
+   "en": "If that's all right with you, Milady..."
   },
   {
    "id": "0110.020",
@@ -160,14 +160,14 @@
    "speaker": "Nagi",
    "voice": 2229,
    "jp": "よし、行くぞハヤテ！\nいろんなアイテムを手に入れて、\n店のラインナップを充実させるのだ！",
-   "en": ""
+   "en": "All right, let's go, Hayate!\nWe'll collect all sorts of items\nand fill out the shop's lineup!"
   },
   {
    "id": "0110.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お嬢様！",
-   "en": ""
+   "en": "Yes, Milady!"
   },
   {
    "id": "0110.022",
@@ -175,7 +175,7 @@
    "speaker": "Sakuya",
    "voice": 2237,
    "jp": "頑張りやー！",
-   "en": ""
+   "en": "Go get 'em!"
   }
  ]
 }

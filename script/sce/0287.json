@@ -5,7 +5,7 @@
    "id": "0287.n00",
    "form": "place",
    "jp": "宝物安置所\n",
-   "en": ""
+   "en": "Treasure Vault"
   },
   {
    "id": "0287.n01",
@@ -23,21 +23,21 @@
    "id": "0287.n03",
    "form": "place",
    "jp": "会議室\n",
-   "en": ""
+   "en": "Conference Room"
   },
   {
    "id": "0287.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここが、宝物安置所か……\nまだ、咲夜さんたちは\n来ていないみたいだ……。",
-   "en": ""
+   "en": "So this is the treasure vault...\nLooks like Sakuya-san and the\nothers haven't come yet..."
   },
   {
    "id": "0287.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず、桂先生に\nまだ怪盗義賊団は来ていないことを\n報告しにいこう……。",
-   "en": ""
+   "en": "For now, I'll go report to Ms.\nKatsura that the Phantom\nThieves haven't shown up yet..."
   },
   {
    "id": "0287.002",
@@ -45,7 +45,7 @@
    "speaker": "Sakuya",
    "voice": 4964,
    "jp": "なんや！\n思っとったより全然楽勝やったな！\n余裕で今日のお宝の部屋に忍びこめたで！",
-   "en": ""
+   "en": "Hah! That was way easier than I\nfigured! We snuck into tonight's\ntreasure room, no sweat!"
   },
   {
    "id": "0287.003",
@@ -53,7 +53,7 @@
    "speaker": "Maria",
    "voice": 4960,
    "jp": "おかしいですね……\n最新鋭のセキュリティがあるはずなのに……",
-   "en": ""
+   "en": "How strange... There's supposed to\nbe state-of-the-art security here..."
   },
   {
    "id": "0287.004",
@@ -61,7 +61,7 @@
    "speaker": "Hinagiku",
    "voice": 4957,
    "jp": "確かに驚くほど\n簡単に侵入できたわね……\nかえって不気味だわ……",
-   "en": ""
+   "en": "It really was surprisingly easy to\nget in... If anything, that's creepy..."
   },
   {
    "id": "0287.005",
@@ -69,7 +69,7 @@
    "speaker": "Nagi",
    "voice": 4962,
    "jp": "こんな、簡単なミッションは初めてだな。\nさあ、早く宝とやらを手に入れて\n帰るとしよう！",
-   "en": ""
+   "en": "This is the easiest mission I've\never had. Come, let us grab this\nso-called treasure and go home!"
   },
   {
    "id": "0287.006",
@@ -77,7 +77,7 @@
    "speaker": "Ayumu",
    "voice": 4954,
    "jp": "伊澄さん、どうしたのかな？",
-   "en": ""
+   "en": "Isumi-san, is something wrong, maybe?"
   },
   {
    "id": "0287.007",
@@ -85,7 +85,7 @@
    "speaker": "Isumi",
    "voice": 4958,
    "jp": "……あれは何でしょう？",
-   "en": ""
+   "en": "...What might that be?"
   },
   {
    "id": "0287.008",
@@ -93,7 +93,7 @@
    "speaker": "Ayumu",
    "voice": 4955,
    "jp": "あれって……？",
-   "en": ""
+   "en": "\"That\"...?"
   },
   {
    "id": "0287.009",
@@ -101,7 +101,7 @@
    "speaker": "Maria",
    "voice": 4961,
    "jp": "いけません！\nやっぱり罠だったんです！！",
-   "en": ""
+   "en": "Oh no! It was a trap after all!!"
   },
   {
    "id": "0287.010",
@@ -109,7 +109,7 @@
    "speaker": "Yukiji?",
    "voice": 7461,
    "jp": "はーっはっはっはー！\nお前たちは袋のネズミ同然！",
-   "en": ""
+   "en": "Ha-ha-ha-haaa! You're\nas good as rats in a trap!"
   },
   {
    "id": "0287.011",
@@ -117,7 +117,7 @@
    "speaker": "Sakuya",
    "voice": 4965,
    "jp": "あかん！　みんな逃げるんや！\nバラバラで逃げて後で合流や！",
-   "en": ""
+   "en": "Aw, man! Everybody run! Split\nup, and we'll meet up later!"
   },
   {
    "id": "0287.012",
@@ -125,7 +125,7 @@
    "speaker": "Yukiji?",
    "voice": 7462,
    "jp": "甘い！　そんなのお見通しよ！\n最新鋭の警備システム解禁！！",
-   "en": ""
+   "en": "Too naive! I saw that coming a mile\naway! Activate the\nstate-of-the-art security system!!"
   },
   {
    "id": "0287.013",
@@ -133,7 +133,7 @@
    "speaker": "Nagi",
    "voice": 4963,
    "jp": "な、何なのだこれは！？",
-   "en": ""
+   "en": "Wh-What is this?!"
   },
   {
    "id": "0287.014",
@@ -141,7 +141,7 @@
    "speaker": "Ayumu",
    "voice": 4956,
    "jp": "こ、これは大ピンチじゃないのかな！",
-   "en": ""
+   "en": "Th-This is kind of a huge pinch, isn't it?!"
   },
   {
    "id": "0287.015",
@@ -149,7 +149,7 @@
    "speaker": "Isumi",
    "voice": 4959,
    "jp": "オロオロ、オロオロ……",
-   "en": ""
+   "en": "Oh dear, oh dear..."
   },
   {
    "id": "0287.016",
@@ -157,7 +157,7 @@
    "speaker": "Sakuya",
    "voice": 4966,
    "jp": "み、みんな、大丈夫か！\n今、助けにいくからな！",
-   "en": ""
+   "en": "Y-You guys okay?! Hang\non, I'm comin' to help!"
   },
   {
    "id": "0287.017",
@@ -165,7 +165,7 @@
    "speaker": "Sakuya",
    "voice": 4967,
    "jp": "あかん！　睡眠ガスや！\nこ、こんな時に！\n敵さんもなかなかやるやないか！",
-   "en": ""
+   "en": "Aw, man! Sleeping gas! N-Now of all\ntimes! These guys are pretty good, huh!"
   },
   {
    "id": "0287.018",
@@ -173,7 +173,7 @@
    "speaker": "Yukiji?",
    "voice": 7463,
    "jp": "あとはお前だけだ！\n観念しろー！",
-   "en": ""
+   "en": "You're the only one left! Give it up!"
   },
   {
    "id": "0287.019",
@@ -181,7 +181,7 @@
    "speaker": "Sakuya",
    "voice": 4968,
    "jp": "すまん、みんな！\n必ずあとで助けるからな！\n今は堪忍やで！",
-   "en": ""
+   "en": "Sorry, guys! I'll come back and save\nya, I swear! Forgive me for now!"
   },
   {
    "id": "0287.020",
@@ -189,7 +189,7 @@
    "speaker": "Yukiji?",
    "voice": 7464,
    "jp": "くっ……\n一人逃げられたか……\n綾崎君！　出番よー！",
-   "en": ""
+   "en": "Grr... One of them got away...\nAyasaki-kun! You're up!"
   },
   {
    "id": "0287.021",
@@ -204,21 +204,21 @@
    "speaker": "Yukiji?",
    "voice": 7465,
    "jp": "よし、私はココで待機して\nメンバーの身柄を引き渡すから\n綾崎君は逃げた一人を追って頂裁！",
-   "en": ""
+   "en": "Okay, I'll wait here and hand the members\nover into custody, so you go after the one\nwho got away, Ayasaki-kun, pretty please!"
   },
   {
    "id": "0287.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい！\nわかりました！",
-   "en": ""
+   "en": "Y-Yes! Understood!"
   },
   {
    "id": "0287.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれは、\n咲夜さん……",
-   "en": ""
+   "en": "Th-That's... Sakuya-san..."
   },
   {
    "id": "0287.025",
@@ -226,14 +226,14 @@
    "speaker": "Sakuya",
    "voice": 4969,
    "jp": "ハヤテ……",
-   "en": ""
+   "en": "Hayate..."
   },
   {
    "id": "0287.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "怪盗義賊団は\n咲夜さんたちだったんですね……",
-   "en": ""
+   "en": "So the Phantom Thieves were you\nand the others, Sakuya-san..."
   },
   {
    "id": "0287.027",
@@ -241,7 +241,7 @@
    "speaker": "Sakuya",
    "voice": 4970,
    "jp": "ウチらを追っていた刑事は\n自分やったんやな……",
-   "en": ""
+   "en": "And the detective who was\nchasin' us was you, huh..."
   },
   {
    "id": "0287.028",
@@ -249,7 +249,7 @@
    "speaker": "Sakuya",
    "voice": 4971,
    "jp": "捕まえてええで……\nギブアップや……\nみんな捕まってしもうた……",
-   "en": ""
+   "en": "Go ahead and arrest me... I give\nup... Everybody got caught..."
   },
   {
    "id": "0287.029",
@@ -257,14 +257,14 @@
    "speaker": "Sakuya",
    "voice": 4972,
    "jp": "ウチひとりだけで\n逃げるわけにもいかん……",
-   "en": ""
+   "en": "I can't just run off all by myself..."
   },
   {
    "id": "0287.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いつも元気な\n咲夜さんらしくないですよ……",
-   "en": ""
+   "en": "This isn't like you at all, Sakuya-san.\nYou're always so full of energy..."
   },
   {
    "id": "0287.031",
@@ -272,14 +272,14 @@
    "speaker": "Sakuya",
    "voice": 4973,
    "jp": "でも一人じゃ、どうにもでけへん……",
-   "en": ""
+   "en": "But on my own, there\nain't nothin' I can do..."
   },
   {
    "id": "0287.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……わかりました。",
-   "en": ""
+   "en": "...All right."
   },
   {
    "id": "0287.033",
@@ -294,7 +294,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕が、咲夜さんに協力しますよ\nみんなを助けましょう！",
-   "en": ""
+   "en": "I'll help you, Sakuya-san.\nLet's save everyone!"
   },
   {
    "id": "0287.035",
@@ -302,14 +302,14 @@
    "speaker": "Sakuya",
    "voice": 4975,
    "jp": "ほんまか、ハヤテ！\n自分、刑事やないのか？",
-   "en": ""
+   "en": "Seriously, Hayate?! Ain't you a detective?"
   },
   {
    "id": "0287.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、目の前で悲しむ咲夜さんを見て\n僕は放っておけないんです。",
-   "en": ""
+   "en": "Even so, when I see you this sad\nright in front of me, Sakuya-san,\nI can't just leave you be."
   },
   {
    "id": "0287.037",
@@ -324,7 +324,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さあ、いつもの咲夜さんに戻って\nみんなを助けましょう！！",
-   "en": ""
+   "en": "Come on, go back to being the usual\nSakuya-san, and let's save everyone!!"
   },
   {
    "id": "0287.039",
@@ -332,25 +332,25 @@
    "speaker": "Sakuya",
    "voice": 4977,
    "jp": "せやな！　ほな、行くで！\nウチの助けをみんな待ってるんや！",
-   "en": ""
+   "en": "Yeah, you're right! Okay,\nlet's go! Everybody's waitin'\nfor me to come save 'em!"
   },
   {
    "id": "0287.040",
    "form": "msg",
    "jp": "（たくさんの美術品が安置されている……）",
-   "en": ""
+   "en": "(A lot of artwork is kept in here...)"
   },
   {
    "id": "0287.041",
    "form": "msg",
    "jp": "（いたる所にセンサーがあって\n防犯対策は万全みたいですね。）",
-   "en": ""
+   "en": "(There are sensors everywhere.\nLooks like security is airtight.)"
   },
   {
    "id": "0287.042",
    "form": "msg",
    "jp": "（これも、美術品なんですかね。）",
-   "en": ""
+   "en": "(I wonder if this is an art piece too.)"
   }
  ]
 }

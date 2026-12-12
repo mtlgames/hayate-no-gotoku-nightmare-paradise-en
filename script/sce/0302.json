@@ -5,25 +5,25 @@
    "id": "0302.n00",
    "form": "place",
    "jp": "大会議室\n",
-   "en": ""
+   "en": "Main Conference Room"
   },
   {
    "id": "0302.n01",
    "form": "place",
    "jp": "廊下\n",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "0302.n02",
    "form": "place",
    "jp": "空き部屋\n",
-   "en": ""
+   "en": "Empty Room"
   },
   {
    "id": "0302.n03",
    "form": "place",
    "jp": "屋上・出入り口\n",
-   "en": ""
+   "en": "Rooftop Exit"
   },
   {
    "id": "0302.000",
@@ -31,21 +31,21 @@
    "speaker": "Sakuya",
    "voice": 5008,
    "jp": "ハヤテ、誰かいるみたいやで？",
-   "en": ""
+   "en": "Hayate, looks like somebody's over there."
   },
   {
    "id": "0302.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは……\nお嬢様に伊澄さん……",
-   "en": ""
+   "en": "That's... Milady and Isumi-san..."
   },
   {
    "id": "0302.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様！！",
-   "en": ""
+   "en": "Milady!!"
   },
   {
    "id": "0302.003",
@@ -53,7 +53,7 @@
    "speaker": "Nagi",
    "voice": 4997,
    "jp": "！？\nどうしてハヤテがこんな所にいるのだ？",
-   "en": ""
+   "en": "?! Why are you in a place like this, Hayate?"
   },
   {
    "id": "0302.004",
@@ -61,7 +61,7 @@
    "speaker": "Sakuya",
    "voice": 5009,
    "jp": "それを話すと長い話になるけどな\nとりあえず、皆を助けに来たのは確かやで。",
-   "en": ""
+   "en": "That's a long story, but anyway, we came\nto rescue everybody, that much is for sure."
   },
   {
    "id": "0302.005",
@@ -69,7 +69,7 @@
    "speaker": "Maria",
    "voice": 5019,
    "jp": "ナギ、無事でしたか。",
-   "en": ""
+   "en": "Nagi, you're safe!"
   },
   {
    "id": "0302.006",
@@ -77,14 +77,14 @@
    "speaker": "Nagi",
    "voice": 5107,
    "jp": "おお！\nマリアもいたのか！？",
-   "en": ""
+   "en": "Oh! Maria, you're here too?!"
   },
   {
    "id": "0302.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様が無事で良かったです。",
-   "en": ""
+   "en": "I'm glad you're safe, Milady."
   },
   {
    "id": "0302.008",
@@ -92,14 +92,14 @@
    "speaker": "Nagi",
    "voice": 5004,
    "jp": "ハヤテに助けられるのは\nなぜだか当然のような気もするが\nとりあえず、礼を言うぞ。",
-   "en": ""
+   "en": "Somehow it feels only natural for Hayate\nto rescue me, but I'll thank you anyway."
   },
   {
    "id": "0302.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どういたしまして。",
-   "en": ""
+   "en": "You're welcome."
   },
   {
    "id": "0302.010",
@@ -107,14 +107,14 @@
    "speaker": "Sakuya",
    "voice": 5010,
    "jp": "これで、残りは……\nヒナギクさんと西沢さん……\nもうひとふんばりやな……",
-   "en": ""
+   "en": "So that leaves... Hinagiku-san and\nNishizawa-san... Just a little more push..."
   },
   {
    "id": "0302.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様！！",
-   "en": ""
+   "en": "Milady!!"
   },
   {
    "id": "0302.012",
@@ -122,7 +122,7 @@
    "speaker": "Nagi",
    "voice": 4997,
    "jp": "！？\nどうしてハヤテがこんな所にいるのだ？",
-   "en": ""
+   "en": "?! Why are you in a place like this, Hayate?"
   },
   {
    "id": "0302.013",
@@ -130,7 +130,7 @@
    "speaker": "Sakuya",
    "voice": 5009,
    "jp": "それを話すと長い話になるけどな\nとりあえず、皆を助けに来たのは確かやで。",
-   "en": ""
+   "en": "That's a long story, but anyway, we came\nto rescue everybody, that much is for sure."
   },
   {
    "id": "0302.014",
@@ -138,7 +138,7 @@
    "speaker": "Maria",
    "voice": 5019,
    "jp": "ナギ、無事でしたか。",
-   "en": ""
+   "en": "Nagi, you're safe!"
   },
   {
    "id": "0302.015",
@@ -146,14 +146,14 @@
    "speaker": "Nagi",
    "voice": 5107,
    "jp": "おお！\nマリアもいたのか！？",
-   "en": ""
+   "en": "Oh! Maria, you're here too?!"
   },
   {
    "id": "0302.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様が無事で良かったです。",
-   "en": ""
+   "en": "I'm glad you're safe, Milady."
   },
   {
    "id": "0302.017",
@@ -161,7 +161,7 @@
    "speaker": "Ayumu",
    "voice": 4980,
    "jp": "私も一緒だけどね……",
-   "en": ""
+   "en": "I'm here too, y'know..."
   },
   {
    "id": "0302.018",
@@ -169,7 +169,7 @@
    "speaker": "Nagi",
    "voice": 5002,
    "jp": "むむっ、ハムスターも一緒なのか……",
-   "en": ""
+   "en": "Hmm, so the Hamster's here too..."
   },
   {
    "id": "0302.019",
@@ -177,7 +177,7 @@
    "speaker": "Ayumu",
    "voice": 5101,
    "jp": "ああっ、助けに来たのに\nハムスターはないんじゃないかな！",
-   "en": ""
+   "en": "Aww, I came to rescue you, and you call\nme \"Hamster\"? Isn't that kind of mean?!"
   },
   {
    "id": "0302.020",
@@ -185,7 +185,7 @@
    "speaker": "Maria",
    "voice": 4995,
    "jp": "まぁまぁ\n二人とも落ち着いてください。\n人数が増えれば心強いじゃないですか♪",
-   "en": ""
+   "en": "Now, now, both of you, please calm down.\nHaving more of us is reassuring, isn't it~?"
   },
   {
    "id": "0302.021",
@@ -193,7 +193,7 @@
    "speaker": "Nagi",
    "voice": 5003,
    "jp": "うむ、それもそうだな……",
-   "en": ""
+   "en": "Mm, I suppose that's true..."
   },
   {
    "id": "0302.022",
@@ -201,25 +201,25 @@
    "speaker": "Sakuya",
    "voice": 5011,
    "jp": "これで、皆そろったな！\nよし、脱出やで！",
-   "en": ""
+   "en": "That's everybody together! All\nright, time to bust outta here!"
   },
   {
    "id": "0302.023",
    "form": "msg",
    "jp": "（随分と大きい会議室ですね……）",
-   "en": ""
+   "en": "(What a huge conference room...)"
   },
   {
    "id": "0302.024",
    "form": "msg",
    "jp": "（液晶テレビがありますね。\nやっぱり会議に使うんでしょうか？）",
-   "en": ""
+   "en": "(There's an LCD TV. I guess\nthey use it for meetings?)"
   },
   {
    "id": "0302.025",
    "form": "msg",
    "jp": "（随分と大きい会議室ですね……）",
-   "en": ""
+   "en": "(What a huge conference room...)"
   }
  ]
 }

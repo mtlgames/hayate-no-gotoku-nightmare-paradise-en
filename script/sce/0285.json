@@ -17,13 +17,13 @@
    "id": "0285.n02",
    "form": "place",
    "jp": "会議室\n",
-   "en": ""
+   "en": "Conference Room"
   },
   {
    "id": "0285.n03",
    "form": "place",
    "jp": "宝物安置所\n",
-   "en": ""
+   "en": "Treasure Vault"
   },
   {
    "id": "0285.000",
@@ -31,14 +31,14 @@
    "speaker": "Yukiji?",
    "voice": 7445,
    "jp": "綾崎君、おそいわよ！",
-   "en": ""
+   "en": "Ayasaki-kun, you're late!"
   },
   {
    "id": "0285.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "すみません。",
-   "en": ""
+   "en": "I'm sorry."
   },
   {
    "id": "0285.002",
@@ -46,7 +46,7 @@
    "speaker": "Yukiji?",
    "voice": 7446,
    "jp": "まったく……たるんでるぞ\n罰として、今夜は飲みに行くからね！",
-   "en": ""
+   "en": "Honestly... you're getting sloppy. As\npunishment, we're going drinking tonight!"
   },
   {
    "id": "0285.003",
@@ -54,14 +54,14 @@
    "speaker": "(narrator/system)",
    "voice": 4979,
    "jp": "『今夜も』の間違いではないのか？",
-   "en": ""
+   "en": "Don't you mean \"drinking AGAIN tonight\"?"
   },
   {
    "id": "0285.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あのぉ、昨日も言いましたが\n僕まだ未成年ですけど……",
-   "en": ""
+   "en": "U-Um, like I said yesterday,\nI'm still underage..."
   },
   {
    "id": "0285.005",
@@ -69,14 +69,14 @@
    "speaker": "Yukiji?",
    "voice": 7447,
    "jp": "大丈夫、そこは\n人の道を踏み外さないように\nしっかりと考えてあるわ！",
-   "en": ""
+   "en": "Relax, I've thought it all through so neither\nof us strays from the path of decency!"
   },
   {
    "id": "0285.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……",
-   "en": ""
+   "en": "R-Right..."
   },
   {
    "id": "0285.007",
@@ -84,21 +84,21 @@
    "speaker": "Yukiji?",
    "voice": 7448,
    "jp": "飲み放題のコースを注文すれば、\n飲み代だけ置いて帰れるでしょ？\n我ながらグッドアイディア！！",
-   "en": ""
+   "en": "Order the all-you-can-drink course, and\nyou can just leave money for the drinks and\ngo home, right? Genius, if I say so myself!!"
   },
   {
    "id": "0285.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（まともな大人のやることでは\n全くもってないんですが……）",
-   "en": ""
+   "en": "(That is absolutely not what\na responsible adult does...)"
   },
   {
    "id": "0285.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、えーと、最近は\n未成年者は入店すらできませんよ……",
-   "en": ""
+   "en": "U-Umm, these days minors\naren't even allowed inside..."
   },
   {
    "id": "0285.010",
@@ -106,14 +106,14 @@
    "speaker": "Yukiji?",
    "voice": 7449,
    "jp": "な、なんですってぇ！！",
-   "en": ""
+   "en": "Wh-Whaaat?!!"
   },
   {
    "id": "0285.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それに、そもそも、\n僕たちはそれを取り締まる側の\n人間のような気もするんですが……",
-   "en": ""
+   "en": "Besides, I kind of feel like we're\nthe ones who are supposed to\nbe cracking down on that..."
   },
   {
    "id": "0285.012",
@@ -121,7 +121,7 @@
    "speaker": "Yukiji?",
    "voice": 7450,
    "jp": "そ、それもそうね……\nじゃ、私一人で行くことにするとして\nだから、綾崎君……",
-   "en": ""
+   "en": "Y-You've got a point... Then I'll just go\nby myself, which means, Ayasaki-kun..."
   },
   {
    "id": "0285.013",
@@ -129,21 +129,21 @@
    "speaker": "Yukiji?",
    "voice": 7451,
    "jp": "財布はいただいていくわよ！",
-   "en": ""
+   "en": "I'll be taking your wallet!"
   },
   {
    "id": "0285.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "む、むちゃくちゃですよ……\nそれじゃ泥棒とかわらない……って",
-   "en": ""
+   "en": "Th-That's outrageous... That makes\nyou no better than a thief... Hold on!"
   },
   {
    "id": "0285.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "怪盗義賊団の件は\nどうなったんですか！？",
-   "en": ""
+   "en": "What happened with the\nPhantom Thieves case?!"
   },
   {
    "id": "0285.016",
@@ -151,7 +151,7 @@
    "speaker": "Yukiji?",
    "voice": 7452,
    "jp": "し、しまったぁ！！\n時間が無いんだったぁ！！",
-   "en": ""
+   "en": "Oh, crap!! We're out of time!!"
   },
   {
    "id": "0285.017",
@@ -159,14 +159,14 @@
    "speaker": "Yukiji?",
    "voice": 7453,
    "jp": "とりあえず、私は会議室に行って\n準備をしてくるから、綾崎君は宝物安置室の\n様子を見てきて頂裁！！",
-   "en": ""
+   "en": "I'll go get things ready in the conference\nroom, so you check on the treasure\nvault, Ayasaki-kun, pretty please!!"
   },
   {
    "id": "0285.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わ、わかりました！",
-   "en": ""
+   "en": "R-Right!"
   },
   {
    "id": "0285.019",
@@ -174,14 +174,14 @@
    "speaker": "Yukiji?",
    "voice": 7454,
    "jp": "それと、これを渡しておくわ。\n今日、警備するビルのマスターキーと\n護身用の銃よ。",
-   "en": ""
+   "en": "Also, I'll give you these. The master\nkey to the building we're guarding\ntoday, and a gun for self-defense."
   },
   {
    "id": "0285.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、これは……\nこんなもの持っていいんですか？",
-   "en": ""
+   "en": "Th-These are... Am I really allowed\nto carry something like this?"
   },
   {
    "id": "0285.021",
@@ -189,14 +189,14 @@
    "speaker": "Yukiji?",
    "voice": 7455,
    "jp": "あなたには、コレを使って\nケジメをつけてもらうかもしれないわ……",
-   "en": ""
+   "en": "You may need to use this to\nsettle things once and for all..."
   },
   {
    "id": "0285.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、まさか……\nこの護身用の銃で怪盗義賊団を……",
-   "en": ""
+   "en": "Y-You can't mean... use this self-defense\ngun on the Phantom Thieves..."
   },
   {
    "id": "0285.023",
@@ -204,14 +204,14 @@
    "speaker": "Yukiji?",
    "voice": 7456,
    "jp": "万が一の場合よ。\n別に未来を予知している\nわけじゃないわよ。",
-   "en": ""
+   "en": "Only in an emergency. It's not like\nI can see the future or anything."
   },
   {
    "id": "0285.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……",
-   "en": ""
+   "en": "Y-Yes..."
   },
   {
    "id": "0285.025",
@@ -219,7 +219,7 @@
    "speaker": "Yukiji?",
    "voice": 7457,
    "jp": "それじゃ、急ぐわよ！",
-   "en": ""
+   "en": "Now, let's hurry!"
   },
   {
    "id": "0285.026",

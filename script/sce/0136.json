@@ -46,7 +46,7 @@
    "speaker": "Hinagiku",
    "voice": 2005,
    "jp": "ねえ、\nあなたたち……。",
-   "en": ""
+   "en": "Hey, you guys..."
   },
   {
    "id": "0136.003",
@@ -54,7 +54,7 @@
    "speaker": "Nagi",
    "voice": 2019,
    "jp": "ん？\nなんだ、お前は？",
-   "en": ""
+   "en": "Hm? And who are you?"
   },
   {
    "id": "0136.004",
@@ -62,14 +62,14 @@
    "speaker": "Hinagiku",
    "voice": 2006,
    "jp": "私はヒナギク。\n生徒会長剣士よ。",
-   "en": ""
+   "en": "I'm Hinagiku. Student Council\nPresident Swordswoman."
   },
   {
    "id": "0136.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "せ、生徒会長剣士……。",
-   "en": ""
+   "en": "S-Student Council\nPresident Swordswoman..."
   },
   {
    "id": "0136.006",
@@ -77,14 +77,14 @@
    "speaker": "Nagi",
    "voice": 2020,
    "jp": "私はナギ。\nお嬢様勇者だ。\nこっちは執事騎士のハヤテ。",
-   "en": ""
+   "en": "I am Nagi, the Lady Hero. And\nthis is Hayate, the Butler Knight."
   },
   {
    "id": "0136.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様。\n張り合わなくても……。",
-   "en": ""
+   "en": "Milady, you don't have\nto compete with her..."
   },
   {
    "id": "0136.008",

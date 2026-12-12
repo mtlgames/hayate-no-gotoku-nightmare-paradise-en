@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 5182,
    "jp": "お嬢様、足早に行っちゃいましたね。\nなにか後ろめたいことでもあるんですかね",
-   "en": ""
+   "en": "Milady sure hurried off. I wonder if she's\ngot something to feel guilty about."
   },
   {
    "id": "0311.001",
@@ -15,7 +15,7 @@
    "speaker": "Maria",
    "voice": 5203,
    "jp": "ど、どうなんでしょう……\nヒナギクさん、なにかご存知ですか？",
-   "en": ""
+   "en": "H-Hard to say... Hinagiku-san,\ndo you know anything?"
   },
   {
    "id": "0311.002",
@@ -23,7 +23,7 @@
    "speaker": "Hinagiku",
    "voice": 5195,
    "jp": "わ、わたしに聞かれても……\nそ、そうだ、ナギのことだから\n黒板の掃除でもしてるんじゃないかな？",
-   "en": ""
+   "en": "D-Don't ask me... Oh, I know!\nKnowing Nagi, maybe she's cleaning\nthe blackboard or something?"
   },
   {
    "id": "0311.003",
@@ -31,49 +31,49 @@
    "speaker": "Maria",
    "voice": 5204,
    "jp": "そ、そうですよね\n誰よりも早く教室に行って\nみんなのためにお掃除を……ははは",
-   "en": ""
+   "en": "Y-Yes, that must be it. Getting to the\nclassroom before anyone else and\ncleaning for everyone's sake... Hahaha."
   },
   {
    "id": "0311.004",
    "form": "msg",
    "jp": "（どう考えても\nお嬢様はしないと思うけど……）",
-   "en": ""
+   "en": "(No matter how I look at it, I don't\nthink Milady would do that...)"
   },
   {
    "id": "0311.005",
    "form": "msg",
    "jp": "（とにかく、一つでも多く\n昨日の夜の情報を掴まないと……）",
-   "en": ""
+   "en": "(Anyway, I have to get as much\ninformation about last night as I can...)"
   },
   {
    "id": "0311.006",
    "form": "msg",
    "jp": "（とりあえず、なにか話の糸口に\nできるものがあればいいんだけど……）",
-   "en": ""
+   "en": "(For now, I just need something I can\nuse to get the conversation going...)"
   },
   {
    "id": "0311.007",
    "form": "msg",
    "jp": "（モップに、インカム型マイク……）",
-   "en": ""
+   "en": "(A mop, and a headset mic...)"
   },
   {
    "id": "0311.008",
    "form": "msg",
    "jp": "（普通に考えると\n常に携帯するようなものではないよな……）",
-   "en": ""
+   "en": "(Normally, those aren't the kind of\nthings you'd carry around all the time...)"
   },
   {
    "id": "0311.009",
    "form": "msg",
    "jp": "（さて、どうしたものか……）",
-   "en": ""
+   "en": "(Now, what to do...)"
   },
   {
    "id": "0311.010",
    "form": "msg",
    "jp": "（よし、マリアさんに聞こう！）",
-   "en": ""
+   "en": "(All right, I'll ask Maria-san!)"
   },
   {
    "id": "0311.011",
@@ -81,7 +81,7 @@
    "speaker": "Hayate",
    "voice": 5190,
    "jp": "マリアさん、ちょっといいですか？",
-   "en": ""
+   "en": "Maria-san, do you have a moment?"
   },
   {
    "id": "0311.012",
@@ -89,7 +89,7 @@
    "speaker": "Maria",
    "voice": 5205,
    "jp": "は、はい？\nなんでしょうか？",
-   "en": ""
+   "en": "Y-Yes? What is it?"
   },
   {
    "id": "0311.013",
@@ -97,7 +97,7 @@
    "speaker": "Hinagiku",
    "voice": 5196,
    "jp": "そ、それじゃ、私は先に行きますね。",
-   "en": ""
+   "en": "W-Well then, I'll be going on ahead."
   },
   {
    "id": "0311.014",
@@ -105,7 +105,7 @@
    "speaker": "Maria",
    "voice": 5206,
    "jp": "あ！　ヒナギクさん！",
-   "en": ""
+   "en": "Ah! Hinagiku-san!"
   },
   {
    "id": "0311.015",
@@ -113,7 +113,7 @@
    "speaker": "Maria",
    "voice": 5207,
    "jp": "行っちゃいました……",
-   "en": ""
+   "en": "She's gone..."
   },
   {
    "id": "0311.016",
@@ -121,7 +121,7 @@
    "speaker": "Hayate",
    "voice": 5191,
    "jp": "では、マリアさんに\n聞きたいことがあるんですが……",
-   "en": ""
+   "en": "Well then, Maria-san, there's\nsomething I'd like to ask you..."
   },
   {
    "id": "0311.017",
@@ -129,13 +129,13 @@
    "speaker": "Maria",
    "voice": 5208,
    "jp": "な、なんでしょう？",
-   "en": ""
+   "en": "Wh-What might that be?"
   },
   {
    "id": "0311.018",
    "form": "msg",
    "jp": "（よし、ヒナギクさんに聞こう！）",
-   "en": ""
+   "en": "(All right, I'll ask Hinagiku-san!)"
   },
   {
    "id": "0311.019",
@@ -143,7 +143,7 @@
    "speaker": "Hayate",
    "voice": 5193,
    "jp": "ヒナギクさん、ちょっといいですか？",
-   "en": ""
+   "en": "Hinagiku-san, do you have a moment?"
   },
   {
    "id": "0311.020",
@@ -151,7 +151,7 @@
    "speaker": "Hinagiku",
    "voice": 5197,
    "jp": "な、何かしら？",
-   "en": ""
+   "en": "Wh-What is it?"
   },
   {
    "id": "0311.021",
@@ -159,7 +159,7 @@
    "speaker": "Maria",
    "voice": 5209,
    "jp": "じゃ、ここはお二人でゆっくり♪\n私は先に行きますから〜。",
-   "en": ""
+   "en": "Well then, you two take your\ntime~ I'll be going on ahead~"
   },
   {
    "id": "0311.022",
@@ -167,7 +167,7 @@
    "speaker": "Hinagiku",
    "voice": 5198,
    "jp": "マ、マリアさん！",
-   "en": ""
+   "en": "M-Maria-san!"
   },
   {
    "id": "0311.023",
@@ -175,7 +175,7 @@
    "speaker": "Hinagiku",
    "voice": 5199,
    "jp": "行っちゃった。",
-   "en": ""
+   "en": "She's gone."
   },
   {
    "id": "0311.024",
@@ -183,7 +183,7 @@
    "speaker": "Hayate",
    "voice": 5194,
    "jp": "では、ヒナギクさんに\n聞きたいことがあるんですが……",
-   "en": ""
+   "en": "Well then, Hinagiku-san, there's\nsomething I'd like to ask you..."
   },
   {
    "id": "0311.025",
@@ -191,7 +191,7 @@
    "speaker": "Hinagiku",
    "voice": 5200,
    "jp": "な、なにかしら？",
-   "en": ""
+   "en": "Wh-What is it?"
   },
   {
    "id": "0311.026",
@@ -199,7 +199,7 @@
    "speaker": "Hinagiku",
    "voice": 5201,
    "jp": "と、突然、なにかしら？",
-   "en": ""
+   "en": "Wh-What's this, all of a sudden?"
   },
   {
    "id": "0311.027",
@@ -207,7 +207,7 @@
    "speaker": "Maria",
    "voice": 5210,
    "jp": "な、なんですか？",
-   "en": ""
+   "en": "Wh-What is it?"
   },
   {
    "id": "0311.028",
@@ -215,13 +215,13 @@
    "speaker": "Hinagiku",
    "voice": 5202,
    "jp": "モップなんて持ち出して\nいったいどうするつもり？",
-   "en": ""
+   "en": "What are you planning to do,\npulling out a mop like that?"
   },
   {
    "id": "0311.029",
    "form": "msg",
    "jp": "（うーん、マリアさんに聞きたいのに\n間がわるいなぁ……）",
-   "en": ""
+   "en": "(Hmm, I want to ask Maria-san,\nbut the timing's bad...)"
   },
   {
    "id": "0311.030",
@@ -229,13 +229,13 @@
    "speaker": "Maria",
    "voice": 5211,
    "jp": "まぁ、それはなんですか？",
-   "en": ""
+   "en": "My, what is that?"
   },
   {
    "id": "0311.031",
    "form": "msg",
    "jp": "（うーん、ヒナギクさんに聞きたいのに\n間がわるいなぁ……）",
-   "en": ""
+   "en": "(Hmm, I want to ask Hinagiku-san,\nbut the timing's bad...)"
   }
  ]
 }

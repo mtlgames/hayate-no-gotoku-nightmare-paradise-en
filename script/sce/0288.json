@@ -5,25 +5,25 @@
    "id": "0288.n00",
    "form": "place",
    "jp": "廊下\n",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "0288.n01",
    "form": "place",
    "jp": "大会議室\n",
-   "en": ""
+   "en": "Main Conference Room"
   },
   {
    "id": "0288.n02",
    "form": "place",
    "jp": "空き部屋\n",
-   "en": ""
+   "en": "Empty Room"
   },
   {
    "id": "0288.n03",
    "form": "place",
    "jp": "屋上・出入り口\n",
-   "en": ""
+   "en": "Rooftop Exit"
   },
   {
    "id": "0288.000",
@@ -31,7 +31,7 @@
    "speaker": "Sakuya",
    "voice": 5007,
    "jp": "伊澄さんも助けたことやし\n他の皆も助けようやないか！",
-   "en": ""
+   "en": "Now that we've rescued Isumi-san,\nlet's go save the rest of 'em too!"
   },
   {
    "id": "0288.001",
@@ -46,14 +46,14 @@
    "speaker": "Isumi",
    "voice": 4991,
    "jp": "では、ビル内を探しましょう……",
-   "en": ""
+   "en": "Then let us search the building..."
   },
   {
    "id": "0288.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、伊澄さん\nそっちは戻っちゃいますよ……",
-   "en": ""
+   "en": "Ah, Isumi-san, that way takes us back..."
   },
   {
    "id": "0288.004",
@@ -61,14 +61,14 @@
    "speaker": "Isumi",
    "voice": 4992,
    "jp": "あわわ……危ないところでした……",
-   "en": ""
+   "en": "Oh my... That was a close call..."
   },
   {
    "id": "0288.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さん、大丈夫かなぁ……）",
-   "en": ""
+   "en": "(Is Isumi-san going to be okay...?)"
   }
  ]
 }

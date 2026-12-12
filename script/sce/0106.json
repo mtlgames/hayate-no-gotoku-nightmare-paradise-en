@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ついにたどり着きましたね、\nお嬢様。",
-   "en": ""
+   "en": "We've finally made it, Milady."
   },
   {
    "id": "0106.001",
@@ -14,7 +14,7 @@
    "speaker": "Nagi",
    "voice": 2160,
    "jp": "ああ、最後の戦いだ！",
-   "en": ""
+   "en": "Yes, the final battle!"
   },
   {
    "id": "0106.002",
@@ -22,7 +22,7 @@
    "speaker": "Nagi",
    "voice": 2161,
    "jp": "武装ーーーーーーー！",
-   "en": ""
+   "en": "Busouuuuuuu!"
   },
   {
    "id": "0106.003",
@@ -30,14 +30,14 @@
    "speaker": "Nagi",
    "voice": 2162,
    "jp": "神姫ーーーーーー！！",
-   "en": ""
+   "en": "Shinkiiiiii!!"
   },
   {
    "id": "0106.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様？",
-   "en": ""
+   "en": "Milady?"
   },
   {
    "id": "0106.005",
@@ -45,7 +45,7 @@
    "speaker": "Nagi",
    "voice": 2163,
    "jp": "キミは宇宙を感じたことがあるか！？\n武装神姫ナギ！",
-   "en": ""
+   "en": "Have you ever felt the\ncosmos?! Busou Shinki Nagi!"
   },
   {
    "id": "0106.006",
@@ -53,21 +53,21 @@
    "speaker": "Nagi",
    "voice": 2164,
    "jp": "最初っから、パワー全開で行くぞ！",
-   "en": ""
+   "en": "We're going full power from the start!"
   },
   {
    "id": "0106.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お嬢様！",
-   "en": ""
+   "en": "Yes, Milady!"
   },
   {
    "id": "0106.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とはいえ、\nやっぱり戦うのは僕なんだろうな。\nお嬢様は僕が守らないと！）",
-   "en": ""
+   "en": "(Still, I bet I'm the one who'll end up\nfighting. I have to protect Milady!)"
   },
   {
    "id": "0106.009",
@@ -75,7 +75,7 @@
    "speaker": "(narrator/system)",
    "voice": 2155,
    "jp": "フッフッフ……。\nよくぞ、ここまで来た。\n勇者ナギ、そして騎士ハヤテ。",
-   "en": ""
+   "en": "Hehehe... You've done well to come this\nfar, Nagi the hero, and Hayate the knight."
   },
   {
    "id": "0106.010",
@@ -83,14 +83,14 @@
    "speaker": "Nagi",
    "voice": 2165,
    "jp": "何ぃ！",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "0106.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まさか！",
-   "en": ""
+   "en": "It can't be!"
   },
   {
    "id": "0106.012",
@@ -98,7 +98,7 @@
    "speaker": "(narrator/system)",
    "voice": 2156,
    "jp": "天の声とは世を忍ぶ仮の姿、\n我こそ、この世界を統べる魔王その人よ。\nさあ見せてやろう、我が姿を！",
-   "en": ""
+   "en": "The voice from the heavens was but my\ndisguise! I am the Demon Lord who rules\nthis world! Now, behold my true form!"
   },
   {
    "id": "0106.013",
@@ -106,7 +106,7 @@
    "speaker": "Nagi",
    "voice": 2166,
    "jp": "獅子座流星ぐーん！",
-   "en": ""
+   "en": "Leo Meteor Fiiist!"
   },
   {
    "id": "0106.014",
@@ -114,14 +114,14 @@
    "speaker": "(narrator/system)",
    "voice": 2157,
    "jp": "ぶらああああぉう！",
-   "en": ""
+   "en": "Bwaaaaaargh!"
   },
   {
    "id": "0106.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "魔王を一撃で！？\nお、お嬢様！？",
-   "en": ""
+   "en": "The Demon Lord in one hit?! M-Milady?!"
   },
   {
    "id": "0106.016",
@@ -129,7 +129,7 @@
    "speaker": "Nagi",
    "voice": 2167,
    "jp": "ひとつ言い忘れていたが。",
-   "en": ""
+   "en": "There's one thing I forgot to mention."
   },
   {
    "id": "0106.017",
@@ -137,14 +137,14 @@
    "speaker": "Nagi",
    "voice": 2168,
    "jp": "変身一回につきポイントが入り、\nポイントカードが満タンになると、\n敵を一撃で倒す必殺技が手に入るのだ。",
-   "en": ""
+   "en": "Each transformation earns a point, and\na full point card unlocks a special move\nthat defeats any enemy in one hit."
   },
   {
    "id": "0106.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "無駄に変身してた訳じゃないんですね。",
-   "en": ""
+   "en": "So you weren't just\ntransforming for nothing."
   },
   {
    "id": "0106.019",
@@ -152,7 +152,7 @@
    "speaker": "(narrator/system)",
    "voice": 2171,
    "jp": "何だよ、その後付け設定。",
-   "en": ""
+   "en": "Where'd that tacked-on rule come from?"
   },
   {
    "id": "0106.020",
@@ -160,7 +160,7 @@
    "speaker": "Nagi",
    "voice": 2169,
    "jp": "もう復活したのか。\nでは、もう一発。\n獅子座……。",
-   "en": ""
+   "en": "Back already? Then one more. Leo..."
   },
   {
    "id": "0106.021",
@@ -168,14 +168,14 @@
    "speaker": "(narrator/system)",
    "voice": 2172,
    "jp": "いやいやいや、\n魔王はもうヤメ。\n今は普通の天の声です。",
-   "en": ""
+   "en": "No no no, I quit being the Demon\nLord. I'm just an ordinary voice\nfrom the heavens now."
   },
   {
    "id": "0106.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "と、いうことは？",
-   "en": ""
+   "en": "Which means...?"
   },
   {
    "id": "0106.023",
@@ -183,7 +183,7 @@
    "speaker": "Nagi",
    "voice": 2170,
    "jp": "ウム！\nエンディングだ！",
-   "en": ""
+   "en": "Mm! It's the ending!"
   }
  ]
 }
