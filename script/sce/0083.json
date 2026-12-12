@@ -7,7 +7,7 @@
    "speaker": "Hinagiku",
    "voice": 1686,
    "jp": "ハヤテくん、行くわよー！",
-   "en": ""
+   "en": "Hayate-kun, here it comes!"
   },
   {
    "id": "0083.001",
@@ -15,7 +15,7 @@
    "speaker": "Hinagiku",
    "voice": 1687,
    "jp": "それっ！",
-   "en": ""
+   "en": "Hyah!"
   },
   {
    "id": "0083.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 1675,
    "jp": "はいっ！",
-   "en": ""
+   "en": "Got it!"
   },
   {
    "id": "0083.003",
@@ -31,7 +31,7 @@
    "speaker": "Hinagiku",
    "voice": 1688,
    "jp": "相変わらずテニス上手よね、\nハヤテ君。",
-   "en": ""
+   "en": "You're as good at tennis\nas ever, Hayate-kun."
   },
   {
    "id": "0083.004",
@@ -39,7 +39,7 @@
    "speaker": "Hayate",
    "voice": 1676,
    "jp": "いえいえ、\nヒナギクさんほどでは…",
-   "en": ""
+   "en": "Oh, no, nowhere near as\ngood as you, Hinagiku-san..."
   },
   {
    "id": "0083.005",
@@ -47,7 +47,7 @@
    "speaker": "Hinagiku",
    "voice": 1689,
    "jp": "ん？　なんか\n余裕の発言ね……。",
-   "en": ""
+   "en": "Hm? That sounds awfully relaxed of you..."
   },
   {
    "id": "0083.006",
@@ -55,7 +55,7 @@
    "speaker": "Hinagiku",
    "voice": 1690,
    "jp": "ハヤテ君。次は本気で行くから\n気をつけてね。",
-   "en": ""
+   "en": "Hayate-kun. I'm going all out on\nthe next one, so watch yourself."
   },
   {
    "id": "0083.007",
@@ -63,7 +63,7 @@
    "speaker": "Hayate",
    "voice": 1677,
    "jp": "え？　いや！\nそんなつもりじゃ…！",
-   "en": ""
+   "en": "Huh? No! That's not what I meant...!"
   },
   {
    "id": "0083.008",
@@ -71,7 +71,7 @@
    "speaker": "Hinagiku",
    "voice": 1691,
    "jp": "ふふふ。冗談よ。\n今日は気楽に\nテニスを楽しみましょう。",
-   "en": ""
+   "en": "Hehe. Just kidding. Let's just have\na relaxed game of tennis today."
   },
   {
    "id": "0083.009",
@@ -79,7 +79,7 @@
    "speaker": "Hayate",
    "voice": 1678,
    "jp": "はい。僕も本気で勝負するより\nヒナギクさんと\nラリーを楽しみたい気分です。",
-   "en": ""
+   "en": "Yes. I'm more in the mood to enjoy\na rally with you, Hinagiku-san,\nthan to play a serious match."
   },
   {
    "id": "0083.010",
@@ -87,7 +87,7 @@
    "speaker": "Hinagiku",
    "voice": 1692,
    "jp": "たまにはいいわね。こういうのも。\n私、いっつも本気で\n勝負しちゃうから……",
-   "en": ""
+   "en": "This is nice once in a while. I always\nend up playing to win for real..."
   },
   {
    "id": "0083.011",
@@ -95,7 +95,7 @@
    "speaker": "Hinagiku",
    "voice": 1693,
    "jp": "ラリーを楽しむっていうのは、\nあまり考えたことなかったかも。",
-   "en": ""
+   "en": "I guess I never really thought\nabout just enjoying a rally."
   },
   {
    "id": "0083.012",
@@ -103,7 +103,7 @@
    "speaker": "Hayate",
    "voice": 1679,
    "jp": "ヒナギクさんは\nすごく真面目な方で\n僕も尊敬してますけど、",
-   "en": ""
+   "en": "Hinagiku-san, you're a very earnest\nperson, and I respect you for it, but"
   },
   {
    "id": "0083.013",
@@ -111,7 +111,7 @@
    "speaker": "Hayate",
    "voice": 1680,
    "jp": "いつも、全力で\n何かにぶつかっていますから。",
-   "en": ""
+   "en": "you always throw yourself at\neverything with all you've got."
   },
   {
    "id": "0083.014",
@@ -119,7 +119,7 @@
    "speaker": "Hayate",
    "voice": 1681,
    "jp": "時には、肩の力を抜くことがあっても\nいいんじゃないかなって思います。",
-   "en": ""
+   "en": "I think it'd be fine to loosen\nup every now and then."
   },
   {
    "id": "0083.015",
@@ -127,7 +127,7 @@
    "speaker": "Hinagiku",
    "voice": 1694,
    "jp": "うーん……。\n肩の力を抜く……かぁ。",
-   "en": ""
+   "en": "Hmm... Loosen up... huh."
   },
   {
    "id": "0083.016",
@@ -135,7 +135,7 @@
    "speaker": "Hinagiku",
    "voice": 1695,
    "jp": "む…難しそうね……。",
-   "en": ""
+   "en": "Th-That sounds hard..."
   },
   {
    "id": "0083.017",
@@ -143,7 +143,7 @@
    "speaker": "Hayate",
    "voice": 1682,
    "jp": "……いや、\nそんなに難しいとは思えませんけど……",
-   "en": ""
+   "en": "...Um, I really don't think it's that hard..."
   },
   {
    "id": "0083.018",
@@ -151,7 +151,7 @@
    "speaker": "Hayate",
    "voice": 1683,
    "jp": "ま、まあでも、無理に\nっていうわけじゃありませんから。",
-   "en": ""
+   "en": "W-Well, anyway, it's not\nlike you have to force it."
   },
   {
    "id": "0083.019",
@@ -159,7 +159,7 @@
    "speaker": "Hinagiku",
    "voice": 1696,
    "jp": "ううん、\nせっかくハヤテ君が\n言ってくれたんだから、",
-   "en": ""
+   "en": "No, you went to the trouble\nof saying it, Hayate-kun, so"
   },
   {
    "id": "0083.020",
@@ -167,7 +167,7 @@
    "speaker": "Hinagiku",
    "voice": 1697,
    "jp": "力抜いてやってみるわ。",
-   "en": ""
+   "en": "I'll try loosening up."
   },
   {
    "id": "0083.021",
@@ -175,7 +175,7 @@
    "speaker": "Hayate",
    "voice": 1684,
    "jp": "ははは……",
-   "en": ""
+   "en": "Hahaha..."
   },
   {
    "id": "0083.022",
@@ -183,7 +183,7 @@
    "speaker": "Hinagiku",
    "voice": 1698,
    "jp": "それじゃ行くわよー。",
-   "en": ""
+   "en": "Here I go, then."
   },
   {
    "id": "0083.023",
@@ -191,7 +191,7 @@
    "speaker": "Hinagiku",
    "voice": 1687,
    "jp": "それっ！",
-   "en": ""
+   "en": "Hyah!"
   },
   {
    "id": "0083.024",
@@ -199,7 +199,7 @@
    "speaker": "Hinagiku",
    "voice": 1699,
    "jp": "あ、あれ？",
-   "en": ""
+   "en": "Huh? Wh-What?"
   },
   {
    "id": "0083.025",
@@ -207,7 +207,7 @@
    "speaker": "Hayate",
    "voice": 1685,
    "jp": "あ、あの、ヒナギクさん、\nそれはあまりにも力を\n抜きすぎではないかと……。",
-   "en": ""
+   "en": "U-Um, Hinagiku-san, I think that's\nloosening up a little too much..."
   },
   {
    "id": "0083.026",
@@ -215,7 +215,7 @@
    "speaker": "Hinagiku",
    "voice": 1700,
    "jp": "う……、\nわ、わかってるわよー。",
-   "en": ""
+   "en": "Ugh... I-I know that!"
   },
   {
    "id": "0083.027",
@@ -223,7 +223,7 @@
    "speaker": "Hinagiku",
    "voice": 1701,
    "jp": "肩の力を抜くって\nやっぱり難しいわね……。",
-   "en": ""
+   "en": "Loosening up really is hard..."
   },
   {
    "id": "0083.028",
@@ -231,7 +231,7 @@
    "speaker": "Hinagiku",
    "voice": 1702,
    "jp": "こうなったら\n肩の力が抜けるまで\n頑張るんだから！",
-   "en": ""
+   "en": "Fine! Then I'll keep working\nat it until I'm loose!"
   },
   {
    "id": "0083.029",
@@ -239,21 +239,21 @@
    "speaker": "Hinagiku",
    "voice": 1703,
    "jp": "いくわよーっ！",
-   "en": ""
+   "en": "Here I gooo!"
   },
   {
    "id": "0083.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いつも全力で頑張る\nヒナギクさんだから、\n逆に難しいんだろうな）",
-   "en": ""
+   "en": "(Hinagiku-san always gives\neverything her all, so it's probably\nharder for her than anyone.)"
   },
   {
    "id": "0083.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも、何だか、\nこういうのも楽しいですね。）",
-   "en": ""
+   "en": "(But somehow, this is fun too.)"
   }
  ]
 }

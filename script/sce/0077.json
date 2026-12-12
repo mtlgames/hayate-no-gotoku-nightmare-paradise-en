@@ -58,7 +58,7 @@
    "speaker": "Isumi",
    "voice": 1362,
    "jp": "ハヤテさま……",
-   "en": ""
+   "en": "Hayate-sama..."
   },
   {
    "id": "0077.008",
@@ -66,7 +66,7 @@
    "speaker": "Sakuya",
    "voice": 1449,
    "jp": "なんや、伊澄さん、\nどないしたんや？",
-   "en": ""
+   "en": "What's up, Isumi-san? Somethin' wrong?"
   },
   {
    "id": "0077.009",
@@ -74,7 +74,7 @@
    "speaker": "Isumi",
    "voice": 1363,
    "jp": "……今、聞こえました。",
-   "en": ""
+   "en": "...I heard it just now."
   },
   {
    "id": "0077.010",
@@ -82,7 +82,7 @@
    "speaker": "Sakuya",
    "voice": 1450,
    "jp": "ん、何がや？\nウチには何も聞こえへんけど",
-   "en": ""
+   "en": "Huh, heard what? I didn't hear nothin'."
   },
   {
    "id": "0077.011",
@@ -90,7 +90,7 @@
    "speaker": "Isumi",
    "voice": 1364,
    "jp": "……いいえ。",
-   "en": ""
+   "en": "...No."
   },
   {
    "id": "0077.012",
@@ -98,13 +98,13 @@
    "speaker": "Isumi",
    "voice": 1365,
    "jp": "確かに、聞こえました……。\n本の中から……ハヤテさまの声が。",
-   "en": ""
+   "en": "I definitely heard it... From inside\nthe book... Hayate-sama's voice."
   },
   {
    "id": "0077.013",
    "form": "msg",
    "jp": "（伊澄さん……）",
-   "en": ""
+   "en": "(Isumi-san...)"
   },
   {
    "id": "0077.014",
@@ -112,7 +112,7 @@
    "speaker": "Isumi",
    "voice": 1366,
    "jp": "応えなくては……。",
-   "en": ""
+   "en": "I must answer him..."
   },
   {
    "id": "0077.015",
@@ -120,7 +120,7 @@
    "speaker": "Sakuya",
    "voice": 1451,
    "jp": "な、なんやわからんけど……\nつまり、ハヤテがあんたを\n呼んでるっちゅー事やな",
-   "en": ""
+   "en": "I-I dunno what's goin' on... but basically,\nHayate's callin' for you, right?"
   },
   {
    "id": "0077.016",
@@ -128,7 +128,7 @@
    "speaker": "Sakuya",
    "voice": 1452,
    "jp": "だったら、応えてやり。\nちょっと悔しいけど……\nアンタの出番やからな！",
-   "en": ""
+   "en": "Then go answer him. Kinda stings,\nbut... this is your big moment!"
   },
   {
    "id": "0077.017",
@@ -143,7 +143,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さん……！）",
-   "en": ""
+   "en": "(Isumi-san...!)"
   },
   {
    "id": "0077.019",
@@ -151,7 +151,7 @@
    "speaker": "Isumi",
    "voice": 1368,
    "jp": "ハヤテさま……！！！",
-   "en": ""
+   "en": "Hayate-sama...!!!"
   },
   {
    "id": "0077.020",
@@ -159,7 +159,7 @@
    "speaker": "Hayate",
    "voice": 1336,
    "jp": "……伊澄さん。",
-   "en": ""
+   "en": "...Isumi-san."
   },
   {
    "id": "0077.021",
@@ -175,7 +175,7 @@
    "speaker": "Hayate",
    "voice": 1337,
    "jp": "伊澄さん……！",
-   "en": ""
+   "en": "Isumi-san...!"
   },
   {
    "id": "0077.023",
@@ -199,7 +199,7 @@
    "speaker": "Mikage?",
    "voice": 1435,
    "jp": "え……？",
-   "en": ""
+   "en": "Wha...?"
   },
   {
    "id": "0077.026",
@@ -207,7 +207,7 @@
    "speaker": "Isumi",
    "voice": 1369,
    "jp": "お待たせしました、ハヤテさま。",
-   "en": ""
+   "en": "I am sorry to have kept you\nwaiting, Hayate-sama."
   },
   {
    "id": "0077.027",
@@ -215,7 +215,7 @@
    "speaker": "(misc)",
    "voice": 1361,
    "jp": "ええっ！",
-   "en": ""
+   "en": "Whaaat?!"
   },
   {
    "id": "0077.028",
@@ -223,7 +223,7 @@
    "speaker": "Hayate",
    "voice": 1339,
    "jp": "い、伊澄さん、どうして……",
-   "en": ""
+   "en": "I-Isumi-san, how did you..."
   },
   {
    "id": "0077.029",
@@ -239,7 +239,7 @@
    "speaker": "Isumi",
    "voice": 1370,
    "jp": "呼んでいただきましたから、\nハヤテさまに。",
-   "en": ""
+   "en": "Because I was called. By Hayate-sama."
   },
   {
    "id": "0077.031",
@@ -255,7 +255,7 @@
    "speaker": "Isumi",
    "voice": 1371,
    "jp": "はい。　想いは夢の中でも\nつながるのです……。",
-   "en": ""
+   "en": "Yes. Feelings stay connected,\neven inside dreams..."
   },
   {
    "id": "0077.033",
@@ -279,7 +279,7 @@
    "speaker": "Isumi",
    "voice": 1372,
    "jp": "……それは、困りました。",
-   "en": ""
+   "en": "...My. That is a problem."
   },
   {
    "id": "0077.036",
@@ -303,7 +303,7 @@
    "speaker": "Isumi",
    "voice": 1373,
    "jp": "それも、いいですね。",
-   "en": ""
+   "en": "That does sound nice."
   },
   {
    "id": "0077.039",
@@ -311,7 +311,7 @@
    "speaker": "Hayate",
    "voice": 3965,
    "jp": "い、伊澄さん！",
-   "en": ""
+   "en": "I-Isumi-san!"
   },
   {
    "id": "0077.040",
@@ -319,7 +319,7 @@
    "speaker": "Isumi",
    "voice": 1374,
    "jp": "とても、楽しかったですから。\n私、名探偵でしたよね？",
-   "en": ""
+   "en": "It was a great deal of fun, after all.\nI was a great detective, was I not?"
   },
   {
    "id": "0077.041",
@@ -335,7 +335,7 @@
    "speaker": "Isumi",
    "voice": 1375,
    "jp": "でも、やっぱり遠慮しておきます。",
-   "en": ""
+   "en": "But I think I will decline after all."
   },
   {
    "id": "0077.043",
@@ -351,7 +351,7 @@
    "speaker": "Isumi",
    "voice": 1376,
    "jp": "だって、夢は夢、ですから。\n現実とは違います。",
-   "en": ""
+   "en": "Because a dream is a dream.\nIt is not the same as reality."
   },
   {
    "id": "0077.045",
@@ -367,7 +367,7 @@
    "speaker": "Isumi",
    "voice": 1377,
    "jp": "一つ、お聞きしたいのですが",
-   "en": ""
+   "en": "There is one thing I would like to ask you."
   },
   {
    "id": "0077.047",
@@ -375,7 +375,7 @@
    "speaker": "Isumi",
    "voice": 1378,
    "jp": "あなたはどうして\n物語を作ろうと思ったのですか。",
-   "en": ""
+   "en": "Why did you decide to create stories?"
   },
   {
    "id": "0077.048",
@@ -391,7 +391,7 @@
    "speaker": "Isumi",
    "voice": 1379,
    "jp": "……それだけでしょうか。",
-   "en": ""
+   "en": "...Is that all?"
   },
   {
    "id": "0077.050",
@@ -407,7 +407,7 @@
    "speaker": "Isumi",
    "voice": 1380,
    "jp": "あなたはとても現実に戻りたいのだと\n思っていましたから。",
-   "en": ""
+   "en": "Because I believed you wanted\nvery much to return to reality."
   },
   {
    "id": "0077.052",
@@ -423,7 +423,7 @@
    "speaker": "Isumi",
    "voice": 1381,
    "jp": "それに、あの万博は、\n外でいろんなものを見たい、いろんなものに\n触れたいという、心の表れで……",
-   "en": ""
+   "en": "And that World's Fair showed your\nheart... wanting to see all sorts of things\noutside, to touch all sorts of things..."
   },
   {
    "id": "0077.054",
@@ -431,7 +431,7 @@
    "speaker": "Isumi",
    "voice": 1382,
    "jp": "それに、私たちを呼んだのは、\nいろんな人と触れあいたいと\nいう事なのだと思いましたから……。",
-   "en": ""
+   "en": "And I thought you called us\nhere because you wished to be\nclose to all sorts of people..."
   },
   {
    "id": "0077.055",
@@ -479,7 +479,7 @@
    "speaker": "Hayate",
    "voice": 1340,
    "jp": "じゃあ、どうして伊澄さんたちを\n夢の中に招いたんですか？",
-   "en": ""
+   "en": "Then why did you invite Isumi-san\nand the others into the dreams?"
   },
   {
    "id": "0077.061",
@@ -495,7 +495,7 @@
    "speaker": "Isumi",
    "voice": 1383,
    "jp": "寂しかったのですね。\n本の中で、一人で……。",
-   "en": ""
+   "en": "You were lonely, were you\nnot? All alone in the book..."
   },
   {
    "id": "0077.063",
@@ -551,7 +551,7 @@
    "speaker": "Isumi",
    "voice": 1384,
    "jp": "本になってしまいました！",
-   "en": ""
+   "en": "She has turned into a book!"
   },
   {
    "id": "0077.070",
@@ -591,7 +591,7 @@
    "speaker": "Isumi",
    "voice": 1385,
    "jp": "もちろん、あの方を探さないと。",
-   "en": ""
+   "en": "We must look for her, of course."
   },
   {
    "id": "0077.075",
@@ -639,7 +639,7 @@
    "speaker": "Isumi",
    "voice": 1386,
    "jp": "大丈夫です。",
-   "en": ""
+   "en": "It will be all right."
   },
   {
    "id": "0077.081",
@@ -647,7 +647,7 @@
    "speaker": "Isumi",
    "voice": 1387,
    "jp": "私、夢の中では名探偵ですから。\nそして、ここは夢の中なのですから。",
-   "en": ""
+   "en": "In dreams, I am a great detective.\nAnd this is a dream, after all."
   },
   {
    "id": "0077.082",
@@ -655,7 +655,7 @@
    "speaker": "Hayate",
    "voice": 1341,
    "jp": "……はぁ。",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "0077.083",
@@ -663,7 +663,7 @@
    "speaker": "Isumi",
    "voice": 1388,
    "jp": "ではハヤテさま、\n早く行きましょう、さあ。",
-   "en": ""
+   "en": "Now then, Hayate-sama, let us hurry. Come."
   },
   {
    "id": "0077.084",
@@ -671,7 +671,7 @@
    "speaker": "Hayate",
    "voice": 1342,
    "jp": "あ、あの、伊澄さん？\n先に行ったら、また迷子に\nなってしまうんじゃ……。",
-   "en": ""
+   "en": "U-Um, Isumi-san? If you go first,\nwon't you just get lost again...?"
   },
   {
    "id": "0077.085",
@@ -679,7 +679,7 @@
    "speaker": "Isumi",
    "voice": 1389,
    "jp": "………。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0077.086",
@@ -687,7 +687,7 @@
    "speaker": "Isumi",
    "voice": 1390,
    "jp": "……では、ハヤテさまが先に……。",
-   "en": ""
+   "en": "...Then, Hayate-sama, after you..."
   },
   {
    "id": "0077.087",
@@ -695,7 +695,7 @@
    "speaker": "Hayate",
    "voice": 1343,
    "jp": "行きましょう、伊澄さん。",
-   "en": ""
+   "en": "Let's go, Isumi-san."
   },
   {
    "id": "0077.088",
@@ -831,7 +831,7 @@
    "speaker": "Hayate",
    "voice": 1344,
    "jp": "書庫の向こうに、また書庫ですか……？",
-   "en": ""
+   "en": "Past the library... there's\nanother library...?"
   },
   {
    "id": "0077.105",
@@ -839,7 +839,7 @@
    "speaker": "Isumi",
    "voice": 1391,
    "jp": "さっきまでの書庫とは\n違う場所みたいですね。",
-   "en": ""
+   "en": "It seems to be a different place\nfrom the library we were in before."
   },
   {
    "id": "0077.106",
@@ -847,7 +847,7 @@
    "speaker": "Hayate",
    "voice": 1345,
    "jp": "別の書庫、というより……\n何だか全く違うお屋敷の書斎みたいな……。",
-   "en": ""
+   "en": "It's less like another library...\nmore like the study of some\ncompletely different mansion..."
   },
   {
    "id": "0077.107",
@@ -855,7 +855,7 @@
    "speaker": "Isumi",
    "voice": 1392,
    "jp": "……感じます。",
-   "en": ""
+   "en": "...I can feel it."
   },
   {
    "id": "0077.108",
@@ -863,7 +863,7 @@
    "speaker": "Isumi",
    "voice": 1393,
    "jp": "……あの方の、こころ。",
-   "en": ""
+   "en": "...Her heart."
   },
   {
    "id": "0077.109",
@@ -975,7 +975,7 @@
    "speaker": "Isumi",
    "voice": 1394,
    "jp": "あの、ハヤテさま。それは幻です。",
-   "en": ""
+   "en": "Um, Hayate-sama. That is an illusion."
   },
   {
    "id": "0077.123",
@@ -1119,7 +1119,7 @@
    "speaker": "Isumi",
    "voice": 1395,
    "jp": "……素敵ですね。",
-   "en": ""
+   "en": "...How lovely."
   },
   {
    "id": "0077.141",
@@ -1127,7 +1127,7 @@
    "speaker": "Hayate",
    "voice": 1346,
    "jp": "い、伊澄さん！？",
-   "en": ""
+   "en": "I-Isumi-san?!"
   },
   {
    "id": "0077.142",
@@ -1135,7 +1135,7 @@
    "speaker": "Isumi",
    "voice": 1396,
    "jp": "でも、だめですよ。",
-   "en": ""
+   "en": "But you must not."
   },
   {
    "id": "0077.143",
@@ -1143,7 +1143,7 @@
    "speaker": "Isumi",
    "voice": 1397,
    "jp": "ハヤテさまはナギの執事ですから。\nそれに、咲夜やマリアさん、\nヒナギクさんに西沢さん……",
-   "en": ""
+   "en": "Hayate-sama is Nagi's butler. And\nthere are Sakuya, Maria-san,\nHinagiku-san, and Nishizawa-san..."
   },
   {
    "id": "0077.144",
@@ -1151,7 +1151,7 @@
    "speaker": "Isumi",
    "voice": 1398,
    "jp": "もちろん……私も。",
-   "en": ""
+   "en": "And of course... me, as well."
   },
   {
    "id": "0077.145",
@@ -1159,7 +1159,7 @@
    "speaker": "Isumi",
    "voice": 1399,
    "jp": "ハヤテさまを好きな人が\nたくさんいますから……\n独り占めなんてだめですよ。",
-   "en": ""
+   "en": "There are many people who love\nHayate-sama... so you must\nnot keep him all to yourself."
   },
   {
    "id": "0077.146",
@@ -1167,7 +1167,7 @@
    "speaker": "Isumi",
    "voice": 1400,
    "jp": "あなたにも、現実に好きな人が\n心配してる人がいるはずですから……。",
-   "en": ""
+   "en": "You, too, must have someone\nin the real world who loves\nyou, who worries about you..."
   },
   {
    "id": "0077.147",
@@ -1231,7 +1231,7 @@
    "speaker": "Hayate",
    "voice": 1347,
    "jp": "……っていうか！\n部屋がすぐそこまで凍りついて！",
-   "en": ""
+   "en": "...Or rather! The room's\nfrozen over right up to us!"
   },
   {
    "id": "0077.155",
@@ -1239,7 +1239,7 @@
    "speaker": "Isumi",
    "voice": 1401,
    "jp": "安心してください。\nハヤテさまは私が守りますから。",
-   "en": ""
+   "en": "Please do not worry. I will\nprotect you, Hayate-sama."
   },
   {
    "id": "0077.156",
@@ -1255,7 +1255,7 @@
    "speaker": "Hayate",
    "voice": 1348,
    "jp": "で、でも、どんどん凍って……。",
-   "en": ""
+   "en": "B-But it keeps freezing more and more..."
   },
   {
    "id": "0077.158",
@@ -1271,7 +1271,7 @@
    "speaker": "Isumi",
    "voice": 1402,
    "jp": "あっ……！",
-   "en": ""
+   "en": "Ah...!"
   },
   {
    "id": "0077.160",
@@ -1287,7 +1287,7 @@
    "speaker": "Hayate",
    "voice": 1349,
    "jp": "氷の壁が僕らを包んで……",
-   "en": ""
+   "en": "The walls of ice are closing in around us..."
   },
   {
    "id": "0077.162",
@@ -1295,7 +1295,7 @@
    "speaker": "Isumi",
    "voice": 1403,
    "jp": "これは、あの方の心の氷……。",
-   "en": ""
+   "en": "This is the ice of her heart..."
   },
   {
    "id": "0077.163",
@@ -1303,7 +1303,7 @@
    "speaker": "Hayate",
    "voice": 1350,
    "jp": "こころ……？",
-   "en": ""
+   "en": "Her heart...?"
   },
   {
    "id": "0077.164",
@@ -1311,7 +1311,7 @@
    "speaker": "Isumi",
    "voice": 1404,
    "jp": "ハヤテさま、危険ですから\n私のそばに……。",
-   "en": ""
+   "en": "Hayate-sama, it is dangerous,\nso please stay by my side..."
   },
   {
    "id": "0077.165",
@@ -1319,7 +1319,7 @@
    "speaker": "Hayate",
    "voice": 1351,
    "jp": "は、はい……。",
-   "en": ""
+   "en": "O-Okay..."
   },
   {
    "id": "0077.166",
@@ -1391,7 +1391,7 @@
    "speaker": "Mikage?",
    "voice": 1437,
    "jp": "『ヒナギクの物語は……\nお友達と思いきりスポーツしたり、\n競い合いという想い……。』",
-   "en": ""
+   "en": "\"Hinagiku's story is... my wish\nto play sports with friends with\nall my might, and compete...\""
   },
   {
    "id": "0077.175",
@@ -1415,7 +1415,7 @@
    "speaker": "Mikage?",
    "voice": 1438,
    "jp": "『そして、伊澄の物語は……\nいろんな物を見たい……\n好奇心……。』",
-   "en": ""
+   "en": "\"And Isumi's story is... wanting to\nsee all sorts of things... curiosity...\""
   },
   {
    "id": "0077.178",
@@ -1431,7 +1431,7 @@
    "speaker": "Hayate",
    "voice": 1352,
    "jp": "……やっぱり、そうだったんですね……。",
-   "en": ""
+   "en": "...So it was just as I thought..."
   },
   {
    "id": "0077.180",
@@ -1439,7 +1439,7 @@
    "speaker": "Isumi",
    "voice": 1405,
    "jp": "気づきましたか、ハヤテさま？\nあの方の言葉遣いが変わっています。",
-   "en": ""
+   "en": "Did you notice, Hayate-sama?\nThe way she speaks has changed."
   },
   {
    "id": "0077.181",
@@ -1487,7 +1487,7 @@
    "speaker": "Hayate",
    "voice": 1353,
    "jp": "こ、氷がすぐそこまで……！",
-   "en": ""
+   "en": "Th-The ice is right on top of us...!"
   },
   {
    "id": "0077.187",
@@ -1495,7 +1495,7 @@
    "speaker": "Isumi",
    "voice": 1406,
    "jp": "とても強く悲しい想い……",
-   "en": ""
+   "en": "Such strong, sad feelings..."
   },
   {
    "id": "0077.188",
@@ -1647,7 +1647,7 @@
    "speaker": "Hayate",
    "voice": 1354,
    "jp": "うわぁぁっ！？",
-   "en": ""
+   "en": "Waaah?!"
   },
   {
    "id": "0077.207",
@@ -1655,7 +1655,7 @@
    "speaker": "Hayate",
    "voice": 1355,
    "jp": "ぼ、僕たち取り巻く氷が……。\n……このままじゃ……\n本当に、閉じ込められたままに……！",
-   "en": ""
+   "en": "Th-The ice around us is...\n...At this rate... we really will\nbe trapped in here for good...!"
   },
   {
    "id": "0077.208",
@@ -1663,7 +1663,7 @@
    "speaker": "Hayate",
    "voice": 1356,
    "jp": "それに、寒くなってきました……。",
-   "en": ""
+   "en": "And it's getting cold, too..."
   },
   {
    "id": "0077.209",
@@ -1671,7 +1671,7 @@
    "speaker": "Isumi",
    "voice": 1407,
    "jp": "この想いはとても強力です。\nあの方の心を開かなくては……。",
-   "en": ""
+   "en": "These feelings are very powerful.\nWe must open her heart..."
   },
   {
    "id": "0077.210",
@@ -1703,7 +1703,7 @@
    "speaker": "Mikage?",
    "voice": 1440,
    "jp": "探偵でも、助手でも、\nおぬしの望むまんまの役で、\nええんじゃから……。",
-   "en": ""
+   "en": "A detective, an assistant... whatever\nrole ye wish for, I'll gladly give..."
   },
   {
    "id": "0077.214",
@@ -1719,7 +1719,7 @@
    "speaker": "Isumi",
    "voice": 1408,
    "jp": "……あの。",
-   "en": ""
+   "en": "...Um."
   },
   {
    "id": "0077.216",
@@ -1735,7 +1735,7 @@
    "speaker": "Isumi",
    "voice": 1409,
    "jp": "私は、皆さまと一緒にいたいです。\nそして、これから出会う事も\n皆さまと楽しみたいと思っています……。",
-   "en": ""
+   "en": "I wish to be with everyone. And whatever\nwe come across from now on, I want to\nenjoy it together with everyone..."
   },
   {
    "id": "0077.218",
@@ -1759,7 +1759,7 @@
    "speaker": "Hayate",
    "voice": 1357,
    "jp": "い、伊澄さん……！",
-   "en": ""
+   "en": "I-Isumi-san...!"
   },
   {
    "id": "0077.221",
@@ -1767,7 +1767,7 @@
    "speaker": "Isumi",
    "voice": 1410,
    "jp": "こ、この力は……。",
-   "en": ""
+   "en": "Th-This power is..."
   },
   {
    "id": "0077.222",
@@ -1783,7 +1783,7 @@
    "speaker": "Isumi",
    "voice": 365,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0077.224",
@@ -1791,7 +1791,7 @@
    "speaker": "Isumi",
    "voice": 365,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0077.225",
@@ -1799,7 +1799,7 @@
    "speaker": "Isumi",
    "voice": 1411,
    "jp": "そこまでです。",
-   "en": ""
+   "en": "That is enough."
   },
   {
    "id": "0077.226",
@@ -1823,7 +1823,7 @@
    "speaker": "Isumi",
    "voice": 1412,
    "jp": "あなたのお気持ちは\nよく分かります、けど……！",
-   "en": ""
+   "en": "I understand your feelings very well, but...!"
   },
   {
    "id": "0077.229",
@@ -1831,7 +1831,7 @@
    "speaker": "Isumi",
    "voice": 1413,
    "jp": "私はナギたちと……",
-   "en": ""
+   "en": "I... with Nagi and the others..."
   },
   {
    "id": "0077.230",
@@ -1847,7 +1847,7 @@
    "speaker": "Isumi",
    "voice": 1414,
    "jp": "私たちの現実の世界で……",
-   "en": ""
+   "en": "...in our real world..."
   },
   {
    "id": "0077.232",
@@ -1855,7 +1855,7 @@
    "speaker": "Mikage?",
    "voice": 1441,
    "jp": "いや……。",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "0077.233",
@@ -1863,7 +1863,7 @@
    "speaker": "Isumi",
    "voice": 1415,
    "jp": "皆さまと一緒に……",
-   "en": ""
+   "en": "...together with everyone..."
   },
   {
    "id": "0077.234",
@@ -1879,7 +1879,7 @@
    "speaker": "Isumi",
    "voice": 1416,
    "jp": "一緒にいたいですから。",
-   "en": ""
+   "en": "...I want to be with them."
   },
   {
    "id": "0077.236",
@@ -1903,7 +1903,7 @@
    "speaker": "Isumi",
    "voice": 1417,
    "jp": "ハヤテさま。",
-   "en": ""
+   "en": "Hayate-sama."
   },
   {
    "id": "0077.239",
@@ -1911,7 +1911,7 @@
    "speaker": "Isumi",
    "voice": 1418,
    "jp": "あなたの気持ちを、あの方に……。",
-   "en": ""
+   "en": "Your feelings... tell them to her..."
   },
   {
    "id": "0077.240",
@@ -1919,7 +1919,7 @@
    "speaker": "Isumi",
    "voice": 1419,
    "jp": "あの方にとって一番大切なのは、\nあなたの気持ちですから。",
-   "en": ""
+   "en": "What matters most to her is how you feel."
   },
   {
    "id": "0077.241",
@@ -1927,7 +1927,7 @@
    "speaker": "Hayate",
    "voice": 1358,
    "jp": "わかりました、伊澄さん。\nあの……ミカゲさんの気持ち、分かります。",
-   "en": ""
+   "en": "Understood, Isumi-san. Um... I\nunderstand how you feel, Mikage-san."
   },
   {
    "id": "0077.242",
@@ -1935,7 +1935,7 @@
    "speaker": "Hayate",
    "voice": 1256,
    "jp": "僕にもつらい事はありました。\nでも、今は……この現実が好きなんです。",
-   "en": ""
+   "en": "I've been through hard times too. But\nnow... I love the real world I live in."
   },
   {
    "id": "0077.243",
@@ -1959,7 +1959,7 @@
    "speaker": "Hayate",
    "voice": 1359,
    "jp": "伊澄さんが、いるから……！",
-   "en": ""
+   "en": "Because you're here, Isumi-san...!"
   },
   {
    "id": "0077.246",
@@ -1975,7 +1975,7 @@
    "speaker": "Mikage?",
    "voice": 1442,
    "jp": "……………！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "0077.248",
@@ -1983,7 +1983,7 @@
    "speaker": "Mikage?",
    "voice": 1443,
    "jp": "……暖かい……！",
-   "en": ""
+   "en": "...It's warm...!"
   },
   {
    "id": "0077.249",
@@ -2079,7 +2079,7 @@
    "speaker": "Mikage?",
    "voice": 1444,
    "jp": "戻りたい……大切な人の所に……。",
-   "en": ""
+   "en": "I want to go back... to the people I love..."
   },
   {
    "id": "0077.261",
@@ -2119,7 +2119,7 @@
    "speaker": "Isumi",
    "voice": 1420,
    "jp": "夢の物語、面白かったです。\nあなたの想いがあふれていて……。",
-   "en": ""
+   "en": "Your dream stories were wonderful. They\nwere overflowing with your feelings..."
   },
   {
    "id": "0077.266",
@@ -2127,7 +2127,7 @@
    "speaker": "Isumi",
    "voice": 1421,
    "jp": "その想いがあれば、きっと。",
-   "en": ""
+   "en": "With feelings like those,\nI am sure you will be fine."
   },
   {
    "id": "0077.267",
@@ -2159,7 +2159,7 @@
    "speaker": "Isumi",
    "voice": 1422,
    "jp": "さぁ、目覚めてください……。",
-   "en": ""
+   "en": "Now, please awaken..."
   },
   {
    "id": "0077.271",
@@ -2175,7 +2175,7 @@
    "speaker": "Mikage?",
    "voice": 1445,
    "jp": "そう、だ……思い出した……",
-   "en": ""
+   "en": "That's... right... I remember now..."
   },
   {
    "id": "0077.273",
@@ -2215,7 +2215,7 @@
    "speaker": "Mikage?",
    "voice": 1446,
    "jp": "……やっぱり……\n本当は、戻りたかった……",
-   "en": ""
+   "en": "...After all... I really did want to go back..."
   },
   {
    "id": "0077.278",
@@ -2223,7 +2223,7 @@
    "speaker": "Isumi",
    "voice": 1423,
    "jp": "ところで、あの……\n言葉遣いが……。",
-   "en": ""
+   "en": "By the way, um... the\nway you are speaking..."
   },
   {
    "id": "0077.279",
@@ -2255,7 +2255,7 @@
    "speaker": "Isumi",
    "voice": 1424,
    "jp": "自分の中に閉じこもっていても\n誰も助けになど来てくれません。",
-   "en": ""
+   "en": "If you shut yourself away inside,\nno one will come to save you."
   },
   {
    "id": "0077.283",
@@ -2263,7 +2263,7 @@
    "speaker": "Isumi",
    "voice": 1425,
    "jp": "主といえど、執事といえども。",
-   "en": ""
+   "en": "Not the hero... and not even a butler."
   },
   {
    "id": "0077.284",
@@ -2271,7 +2271,7 @@
    "speaker": "Hayate",
    "voice": 1360,
    "jp": "伊澄さん……。",
-   "en": ""
+   "en": "Isumi-san..."
   },
   {
    "id": "0077.285",
@@ -2295,7 +2295,7 @@
    "speaker": "Mikage?",
    "voice": 1447,
    "jp": "それに伊澄……ありがとう。",
-   "en": ""
+   "en": "And Isumi... thank you."
   },
   {
    "id": "0077.288",
@@ -2303,7 +2303,7 @@
    "speaker": "Isumi",
    "voice": 1426,
    "jp": "私も、楽しかったですから。",
-   "en": ""
+   "en": "I had fun as well."
   },
   {
    "id": "0077.289",
@@ -2375,7 +2375,7 @@
    "speaker": "Isumi",
    "voice": 1427,
    "jp": "はい、大丈夫です。",
-   "en": ""
+   "en": "Yes. It will be all right."
   },
   {
    "id": "0077.298",
@@ -2391,7 +2391,7 @@
    "speaker": "Isumi",
    "voice": 1428,
    "jp": "信じてますから……\n心のどこかで、覚えてるって。",
-   "en": ""
+   "en": "Because I believe... that somewhere\nin your heart, you will remember."
   },
   {
    "id": "0077.300",
@@ -2399,7 +2399,7 @@
    "speaker": "Mikage?",
    "voice": 1448,
    "jp": "ハヤテ、伊澄……。",
-   "en": ""
+   "en": "Hayate, Isumi..."
   },
   {
    "id": "0077.301",
@@ -2439,7 +2439,7 @@
    "speaker": "Isumi",
    "voice": 1429,
    "jp": "……ハヤテさま。",
-   "en": ""
+   "en": "...Hayate-sama."
   },
   {
    "id": "0077.306",
@@ -2447,7 +2447,7 @@
    "speaker": "Isumi",
    "voice": 1430,
    "jp": "私も、忘れません。",
-   "en": ""
+   "en": "I will not forget either."
   },
   {
    "id": "0077.307",
@@ -2455,7 +2455,7 @@
    "speaker": "Isumi",
    "voice": 1431,
    "jp": "夢の中でハヤテさまと過ごした事……。\nハヤテさまへの想い……。",
-   "en": ""
+   "en": "The time I spent with you in the\ndream, Hayate-sama... My\nfeelings for you, Hayate-sama..."
   },
   {
    "id": "0077.308",
@@ -2463,7 +2463,7 @@
    "speaker": "Isumi",
    "voice": 1432,
    "jp": "心のどこかで……絶対に。",
-   "en": ""
+   "en": "Somewhere in my heart...\nI will, without fail."
   },
   {
    "id": "0077.309",
@@ -2471,7 +2471,7 @@
    "speaker": "Isumi",
    "voice": 1433,
    "jp": "…………あ。",
-   "en": ""
+   "en": "...Oh."
   },
   {
    "id": "0077.310",
@@ -2479,7 +2479,7 @@
    "speaker": "Isumi",
    "voice": 1434,
    "jp": "名探偵だった事も、です。",
-   "en": ""
+   "en": "Nor that I was a great detective."
   }
  ]
 }

@@ -497,7 +497,7 @@
    "speaker": "Mikage?",
    "voice": 1238,
    "jp": "ちがう！　\nわちきは寂しくなんぞありんせん！",
-   "en": ""
+   "en": "No! I am not lonely in the least!"
   },
   {
    "id": "0075.063",
@@ -545,7 +545,7 @@
    "speaker": "Hinagiku",
    "voice": 1194,
    "jp": "本になった！",
-   "en": ""
+   "en": "She turned into a book!"
   },
   {
    "id": "0075.069",
@@ -577,7 +577,7 @@
    "speaker": "Hayate",
    "voice": 1163,
    "jp": "どうしましょう、ヒナギクさん……？",
-   "en": ""
+   "en": "What should we do, Hinagiku-san...?"
   },
   {
    "id": "0075.073",
@@ -585,7 +585,7 @@
    "speaker": "Hinagiku",
    "voice": 1195,
    "jp": "探しましょう！",
-   "en": ""
+   "en": "We find her, obviously!"
   },
   {
    "id": "0075.074",
@@ -633,7 +633,7 @@
    "speaker": "Hinagiku",
    "voice": 1196,
    "jp": "こういうときは\n二人のコンビネーションを\n活かせばいいんじゃないの？",
-   "en": ""
+   "en": "At times like this, we should put\nour teamwork to use, shouldn't we?"
   },
   {
    "id": "0075.080",
@@ -649,7 +649,7 @@
    "speaker": "Hinagiku",
    "voice": 1197,
    "jp": "私たち、\n夢のなかでいくつも困難を\n乗り越えたコンビじゃない。",
-   "en": ""
+   "en": "We're a team that got through plenty of\ntrouble together in the dreams, aren't we?"
   },
   {
    "id": "0075.082",
@@ -657,7 +657,7 @@
    "speaker": "Hinagiku",
    "voice": 1198,
    "jp": "きっとここでも\n二人で協力すれば……！",
-   "en": ""
+   "en": "I'm sure if the two of us\nwork together here too...!"
   },
   {
    "id": "0075.083",
@@ -665,7 +665,7 @@
    "speaker": "Hayate",
    "voice": 1164,
    "jp": "……そうですね、\nわかりました！",
-   "en": ""
+   "en": "...You're right. All right!"
   },
   {
    "id": "0075.084",
@@ -673,7 +673,7 @@
    "speaker": "Hinagiku",
    "voice": 1199,
    "jp": "耳を澄まして……",
-   "en": ""
+   "en": "Listen carefully..."
   },
   {
    "id": "0075.085",
@@ -681,7 +681,7 @@
    "speaker": "Hayate",
    "voice": 1165,
    "jp": "声の場所を……",
-   "en": ""
+   "en": "...for where the voice is coming from..."
   },
   {
    "id": "0075.086",
@@ -689,7 +689,7 @@
    "speaker": "Hinagiku",
    "voice": 1200,
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0075.087",
@@ -697,7 +697,7 @@
    "speaker": "Hayate",
    "voice": 1166,
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0075.088",
@@ -705,7 +705,7 @@
    "speaker": "Hinagiku",
    "voice": 1201,
    "jp": "こっちよ、ハヤテ君！",
-   "en": ""
+   "en": "This way, Hayate-kun!"
   },
   {
    "id": "0075.089",
@@ -937,7 +937,7 @@
    "speaker": "Hinagiku",
    "voice": 1202,
    "jp": "ハヤテ君、気をつけて！\nそれは幻よ！",
-   "en": ""
+   "en": "Hayate-kun, careful! That's an illusion!"
   },
   {
    "id": "0075.118",
@@ -1081,7 +1081,7 @@
    "speaker": "Hinagiku",
    "voice": 1203,
    "jp": "それはあなたのわがままよ。",
-   "en": ""
+   "en": "That's just you being selfish."
   },
   {
    "id": "0075.136",
@@ -1089,7 +1089,7 @@
    "speaker": "Hayate",
    "voice": 1167,
    "jp": "ヒナギクさん……。",
-   "en": ""
+   "en": "Hinagiku-san..."
   },
   {
    "id": "0075.137",
@@ -1097,7 +1097,7 @@
    "speaker": "Hinagiku",
    "voice": 1204,
    "jp": "誰かに側にいてほしいなら、\nまずはそこから出てきなさい。",
-   "en": ""
+   "en": "If you want someone by your side,\nstart by coming out of there yourself."
   },
   {
    "id": "0075.138",
@@ -1105,7 +1105,7 @@
    "speaker": "Hinagiku",
    "voice": 1205,
    "jp": "それに……\nこんなに息のあったパートナーを",
-   "en": ""
+   "en": "Besides... a partner I'm this in sync with..."
   },
   {
    "id": "0075.139",
@@ -1113,7 +1113,7 @@
    "speaker": "Hinagiku",
    "voice": 1206,
    "jp": "そう簡単に、渡す訳にはいかないわ。",
-   "en": ""
+   "en": "...isn't someone I'm going\nto hand over that easily."
   },
   {
    "id": "0075.140",
@@ -1121,7 +1121,7 @@
    "speaker": "Hayate",
    "voice": 1167,
    "jp": "ヒナギクさん……。",
-   "en": ""
+   "en": "Hinagiku-san..."
   },
   {
    "id": "0075.141",
@@ -1129,7 +1129,7 @@
    "speaker": "Hinagiku",
    "voice": 1207,
    "jp": "それに、あなたにだって\n心配してくれる人がいるでしょう？",
-   "en": ""
+   "en": "And besides, there must be someone\nwho worries about you too, right?"
   },
   {
    "id": "0075.142",
@@ -1201,7 +1201,7 @@
    "speaker": "Hinagiku",
    "voice": 1208,
    "jp": "足元が……凍ってる！？",
-   "en": ""
+   "en": "The floor under our feet... it's frozen?!"
   },
   {
    "id": "0075.151",
@@ -1233,7 +1233,7 @@
    "speaker": "Hinagiku",
    "voice": 1209,
    "jp": "きゃああああ！",
-   "en": ""
+   "en": "Kyaaaah!"
   },
   {
    "id": "0075.155",
@@ -1281,7 +1281,7 @@
    "speaker": "Hinagiku",
    "voice": 1210,
    "jp": "これは……\nあの子の心……？",
-   "en": ""
+   "en": "Is this... that girl's heart...?"
   },
   {
    "id": "0075.161",
@@ -1377,7 +1377,7 @@
    "speaker": "Mikage?",
    "voice": 1240,
    "jp": "『そして、ヒナギクの物語は……\n思いっきり体を動かして\n競い合いたいという競争心……。』",
-   "en": ""
+   "en": "\"And Hinagiku's story is... my\ncompetitive spirit... wanting to move as\nhard as I can and compete with others...\""
   },
   {
    "id": "0075.173",
@@ -1401,7 +1401,7 @@
    "speaker": "Hinagiku",
    "voice": 1211,
    "jp": "あの子の話し方が……\n変わった……。",
-   "en": ""
+   "en": "The way she talks... it changed..."
   },
   {
    "id": "0075.176",
@@ -1665,7 +1665,7 @@
    "speaker": "Hinagiku",
    "voice": 1212,
    "jp": "さっきから黙って\n聞いてたら……",
-   "en": ""
+   "en": "I've been listening quietly\nthis whole time, but..."
   },
   {
    "id": "0075.209",
@@ -1681,7 +1681,7 @@
    "speaker": "Hinagiku",
    "voice": 1213,
    "jp": "全部、あなたの都合じゃない！",
-   "en": ""
+   "en": "Everything you say is about what you want!"
   },
   {
    "id": "0075.211",
@@ -1689,7 +1689,7 @@
    "speaker": "Hinagiku",
    "voice": 1214,
    "jp": "ハヤテ君や他のみんなの気持ちは\nどうなるの！",
-   "en": ""
+   "en": "What about how Hayate-kun\nand everyone else feel?!"
   },
   {
    "id": "0075.212",
@@ -1737,7 +1737,7 @@
    "speaker": "Hinagiku",
    "voice": 1215,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0075.218",
@@ -1745,7 +1745,7 @@
    "speaker": "Hinagiku",
    "voice": 1215,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0075.219",
@@ -1753,7 +1753,7 @@
    "speaker": "Hinagiku",
    "voice": 1216,
    "jp": "もうやめなさいっ！！！！！",
-   "en": ""
+   "en": "That's enough!!!!!"
   },
   {
    "id": "0075.220",
@@ -1777,7 +1777,7 @@
    "speaker": "Hinagiku",
    "voice": 1217,
    "jp": "あなたの気持ち、\nわからなくはないわ。\n……でも！",
-   "en": ""
+   "en": "I can understand how you feel. ...But!"
   },
   {
    "id": "0075.223",
@@ -1785,7 +1785,7 @@
    "speaker": "Hinagiku",
    "voice": 1218,
    "jp": "ハヤテ君は……",
-   "en": ""
+   "en": "Hayate-kun is..."
   },
   {
    "id": "0075.224",
@@ -1801,7 +1801,7 @@
    "speaker": "Hinagiku",
    "voice": 1219,
    "jp": "夢でも現実でも……",
-   "en": ""
+   "en": "In dreams and in reality..."
   },
   {
    "id": "0075.226",
@@ -1817,7 +1817,7 @@
    "speaker": "Hinagiku",
    "voice": 1220,
    "jp": "私にとって……いえ",
-   "en": ""
+   "en": "To me... no,"
   },
   {
    "id": "0075.228",
@@ -1833,7 +1833,7 @@
    "speaker": "Hinagiku",
    "voice": 1221,
    "jp": "私たちにとって\n最高のパートナーなんだから！！",
-   "en": ""
+   "en": "To all of us, he's the best partner there is!!"
   },
   {
    "id": "0075.230",
@@ -1857,7 +1857,7 @@
    "speaker": "Hinagiku",
    "voice": 1222,
    "jp": "ハヤテ君、\n私に言えるのはここまで。",
-   "en": ""
+   "en": "Hayate-kun, that's as far as I can go."
   },
   {
    "id": "0075.233",
@@ -1865,7 +1865,7 @@
    "speaker": "Hinagiku",
    "voice": 1223,
    "jp": "あとは、ハヤテ君が\nあの子に言ってあげて。",
-   "en": ""
+   "en": "The rest, Hayate-kun, you\nshould tell her yourself."
   },
   {
    "id": "0075.234",
@@ -1873,7 +1873,7 @@
    "speaker": "Hayate",
    "voice": 1168,
    "jp": "わかりました、ヒナギクさん。\nあの……ミカゲさんの気持ち、分かります。",
-   "en": ""
+   "en": "Understood, Hinagiku-san. Um... I\nunderstand how you feel, Mikage-san."
   },
   {
    "id": "0075.235",
@@ -1905,7 +1905,7 @@
    "speaker": "Hayate",
    "voice": 1169,
    "jp": "ヒナギクさんが、僕を必要としてくれるから！",
-   "en": ""
+   "en": "Because Hinagiku-san needs me!"
   },
   {
    "id": "0075.239",
@@ -2065,7 +2065,7 @@
    "speaker": "Hinagiku",
    "voice": 1224,
    "jp": "そうね。あなたの物語\nなかなか面白かったもの。",
-   "en": ""
+   "en": "That's right. Your stories\nwere pretty good, you know."
   },
   {
    "id": "0075.259",
@@ -2097,7 +2097,7 @@
    "speaker": "Hinagiku",
    "voice": 1225,
    "jp": "さあ、目を覚まして……。",
-   "en": ""
+   "en": "Now, wake up..."
   },
   {
    "id": "0075.263",
@@ -2161,7 +2161,7 @@
    "speaker": "Hinagiku",
    "voice": 1226,
    "jp": "ところで……。\nこんなことツッコむのも何だけど、\nしゃべり方、変わってるわよ？",
-   "en": ""
+   "en": "By the way... I hate to nitpick at\na time like this, but the way you\ntalk has changed, you know?"
   },
   {
    "id": "0075.271",
@@ -2193,7 +2193,7 @@
    "speaker": "Hinagiku",
    "voice": 1227,
    "jp": "やりたいと思うのは勝手だけど、\n人に迷惑かけちゃ\nダメでしょ？",
-   "en": ""
+   "en": "Wanting to do it is your business,\nbut you can't go causing trouble\nfor other people, can you?"
   },
   {
    "id": "0075.275",
@@ -2201,7 +2201,7 @@
    "speaker": "Hinagiku",
    "voice": 1228,
    "jp": "そんな人のところに\n本当のハッピーエンドなんて\n訪れるわけないんだもの。",
-   "en": ""
+   "en": "A real happy ending would never\ncome to someone like that."
   },
   {
    "id": "0075.276",
@@ -2233,7 +2233,7 @@
    "speaker": "Mikage?",
    "voice": 1242,
    "jp": "それにヒナギク……ありがとう。",
-   "en": ""
+   "en": "And Hinagiku... thank you."
   },
   {
    "id": "0075.280",
@@ -2241,7 +2241,7 @@
    "speaker": "Hinagiku",
    "voice": 1229,
    "jp": "いえいえ、どういたしまして。\n何だかんだいっても、\n楽しませてもらっちゃったし。",
-   "en": ""
+   "en": "Oh, don't mention it. When all's\nsaid and done, I had fun too."
   },
   {
    "id": "0075.281",
@@ -2313,7 +2313,7 @@
    "speaker": "Hinagiku",
    "voice": 1230,
    "jp": "うん。",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "0075.290",
@@ -2329,7 +2329,7 @@
    "speaker": "Hinagiku",
    "voice": 1231,
    "jp": "私、何だかあなたのこと、\nずっと覚えていられるような\n気がするのよね。",
-   "en": ""
+   "en": "Somehow, I feel like I'll be\nable to remember you forever."
   },
   {
    "id": "0075.292",
@@ -2337,7 +2337,7 @@
    "speaker": "Mikage?",
    "voice": 1243,
    "jp": "ヒナギク、ハヤテ……。",
-   "en": ""
+   "en": "Hinagiku, Hayate..."
   },
   {
    "id": "0075.293",
@@ -2377,7 +2377,7 @@
    "speaker": "Hinagiku",
    "voice": 1232,
    "jp": "私、忘れないわ……。",
-   "en": ""
+   "en": "I won't forget..."
   },
   {
    "id": "0075.298",
@@ -2385,7 +2385,7 @@
    "speaker": "Hinagiku",
    "voice": 1233,
    "jp": "一生懸命にボールを追いかけた日々を\nそして、私のために頑張ってくれる人が\nいること……。",
-   "en": ""
+   "en": "The days I chased the ball with\neverything I had... and that there's\nsomeone who works so hard for my sake..."
   },
   {
    "id": "0075.299",
@@ -2393,7 +2393,7 @@
    "speaker": "Hinagiku",
    "voice": 1234,
    "jp": "絶対に忘れない……。",
-   "en": ""
+   "en": "I'll never forget..."
   }
  ]
 }

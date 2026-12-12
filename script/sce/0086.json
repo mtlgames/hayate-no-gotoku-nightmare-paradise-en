@@ -7,7 +7,7 @@
    "speaker": "Ayumu",
    "voice": 1758,
    "jp": "ナギちゃんたちを置いといて\n私に付き合ってくれていいのかな？\nハヤテ君？",
-   "en": ""
+   "en": "Is it really okay to leave Nagi-chan\nand the others and hang out with\nme, I wonder? Hayate-kun?"
   },
   {
    "id": "0086.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 1771,
    "jp": "今日は西沢さんと\n一緒にいるのがいいのかなって\nなぜだか思うんです。",
-   "en": ""
+   "en": "For some reason, I just feel like today\nI should be with you, Nishizawa-san."
   },
   {
    "id": "0086.002",
@@ -23,7 +23,7 @@
    "speaker": "Ayumu",
    "voice": 1759,
    "jp": "は…ハヤテ君……\nも、もしかして私の魅力にめざめたとか？\nち、違うよねぇ〜ははは……",
-   "en": ""
+   "en": "H-Hayate-kun... D-Don't tell me\nyou've finally woken up to my\ncharms? N-No, I guess not~ Hahaha..."
   },
   {
    "id": "0086.003",
@@ -31,7 +31,7 @@
    "speaker": "Hayate",
    "voice": 1772,
    "jp": "さっきから頭の奥の奥の奥の方に、\n西沢さんと秘宝を求めてジャングルを\n冒険した記憶があるんですよね。",
-   "en": ""
+   "en": "Deep, deep, deep in the back of my mind, I\nremember exploring a jungle with you,\nNishizawa-san, hunting a secret treasure."
   },
   {
    "id": "0086.004",
@@ -39,7 +39,7 @@
    "speaker": "Ayumu",
    "voice": 1760,
    "jp": "そのハヤテ君の記憶って……\nなんかハリウッド映画みたいだよね。",
-   "en": ""
+   "en": "That memory of yours,\nHayate-kun... sounds kind of\nlike a Hollywood movie, right?"
   },
   {
    "id": "0086.005",
@@ -47,7 +47,7 @@
    "speaker": "Hayate",
    "voice": 1773,
    "jp": "……たしかにそうですね。",
-   "en": ""
+   "en": "...It really does."
   },
   {
    "id": "0086.006",
@@ -55,7 +55,7 @@
    "speaker": "Ayumu",
    "voice": 1761,
    "jp": "……よくわからないけど\nとにかく、ハヤテ君が一緒に\nいてくれるなら嬉しいよ！",
-   "en": ""
+   "en": "...I don't really get it, but\nanyway, if you're spending the day\nwith me, Hayate-kun, I'm happy!"
   },
   {
    "id": "0086.007",
@@ -63,7 +63,7 @@
    "speaker": "Hayate",
    "voice": 1774,
    "jp": "ところで、今日は\nどこに行くんでしたっけ？",
-   "en": ""
+   "en": "By the way, where were\nwe going today again?"
   },
   {
    "id": "0086.008",
@@ -71,7 +71,7 @@
    "speaker": "Ayumu",
    "voice": 1762,
    "jp": "もちろん食べ歩きだよ！\nハヤテ君！",
-   "en": ""
+   "en": "A snack tour, of course! Hayate-kun!"
   },
   {
    "id": "0086.009",
@@ -79,7 +79,7 @@
    "speaker": "Hayate",
    "voice": 1775,
    "jp": "おいしそうですね、この焼き芋。",
-   "en": ""
+   "en": "These roasted sweet\npotatoes look delicious."
   },
   {
    "id": "0086.010",
@@ -87,7 +87,7 @@
    "speaker": "Ayumu",
    "voice": 1763,
    "jp": "ほんとだね！\nナギちゃんたちの分も買ったんだけど\n喜んでくれるかな？",
-   "en": ""
+   "en": "They really do! I bought some for\nNagi-chan and the others too,\nbut will they like them, I wonder?"
   },
   {
    "id": "0086.011",
@@ -95,7 +95,7 @@
    "speaker": "Hayate",
    "voice": 1776,
    "jp": "……た、たぶん\n喜んでくれますよ！",
-   "en": ""
+   "en": "...P-Probably they'll love them!"
   },
   {
    "id": "0086.012",
@@ -103,14 +103,14 @@
    "speaker": "Ayumu",
    "voice": 1764,
    "jp": "そうだよね\nきっと喜んでくれるよね。\nところで、ハヤテ君……あのっ！",
-   "en": ""
+   "en": "Right, I'm sure they'll love them.\nBy the way, Hayate-kun... um!"
   },
   {
    "id": "0086.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そういえば、焼き芋って\nお嬢様は食べたことあるのかな……）",
-   "en": ""
+   "en": "(Come to think of it, has Milady ever\neven eaten a roasted sweet potato...?)"
   },
   {
    "id": "0086.014",
@@ -118,7 +118,7 @@
    "speaker": "Ayumu",
    "voice": 1765,
    "jp": "……って聞いてるのかな？\nハヤテ君。",
-   "en": ""
+   "en": "...Are you even listening, Hayate-kun?"
   },
   {
    "id": "0086.015",
@@ -126,7 +126,7 @@
    "speaker": "Hayate",
    "voice": 1777,
    "jp": "あっ、す、すみません。\nつい、焼き芋に夢中になっちゃって……\nもう一度、言ってもらえれば……。",
-   "en": ""
+   "en": "Ah, s-sorry. I got so caught up\nin the sweet potatoes... If you\ncould say it one more time..."
   },
   {
    "id": "0086.016",
@@ -134,7 +134,7 @@
    "speaker": "Ayumu",
    "voice": 1766,
    "jp": "えーっと…そ、それは……\nハヤテ君とこうして歩いてると…\n……えっと……",
-   "en": ""
+   "en": "Uhh... w-well, that's... when I'm walking\nwith you like this, Hayate-kun... ...um..."
   },
   {
    "id": "0086.017",
@@ -142,7 +142,7 @@
    "speaker": "Ayumu",
    "voice": 1767,
    "jp": "だ……大事な話なんだから\nな、何度も言うのは\nはずかしいんじゃないかな！",
-   "en": ""
+   "en": "I-It's something important, so\ns-saying it over and over would be\nembarrassing, don't you think?!"
   },
   {
    "id": "0086.018",
@@ -150,7 +150,7 @@
    "speaker": "Hayate",
    "voice": 1778,
    "jp": "す……すみません……",
-   "en": ""
+   "en": "S-Sorry..."
   },
   {
    "id": "0086.019",
@@ -158,7 +158,7 @@
    "speaker": "Ayumu",
    "voice": 1768,
    "jp": "………くすっ。許してあげる！",
-   "en": ""
+   "en": "...Hehe. I forgive you!"
   },
   {
    "id": "0086.020",
@@ -166,7 +166,7 @@
    "speaker": "Ayumu",
    "voice": 1769,
    "jp": "あ！　焼き芋冷めちゃうから\n早くナギちゃんたちに届けないと！！",
-   "en": ""
+   "en": "Ah! The sweet potatoes will get\ncold, so we've gotta get them to\nNagi-chan and the others, quick!!"
   },
   {
    "id": "0086.021",
@@ -174,7 +174,7 @@
    "speaker": "Hayate",
    "voice": 1779,
    "jp": "あ、西沢さん！\n待って下さーい！！",
-   "en": ""
+   "en": "Ah, Nishizawa-san! Please waaait!!"
   },
   {
    "id": "0086.022",
@@ -182,7 +182,7 @@
    "speaker": "Ayumu",
    "voice": 1770,
    "jp": "（大事な話は、また今度……\n今度はちゃんと聞いてね、ハヤテ君）",
-   "en": ""
+   "en": "(I'll save the important talk for\nanother time... And next time,\nreally listen, okay, Hayate-kun?)"
   }
  ]
 }

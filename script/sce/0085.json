@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 1736,
    "jp": "………………。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0085.001",
@@ -15,7 +15,7 @@
    "speaker": "Isumi",
    "voice": 1747,
    "jp": "………………。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0085.002",
@@ -23,7 +23,7 @@
    "speaker": "Isumi",
    "voice": 1748,
    "jp": "……なるほど。",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "0085.003",
@@ -31,7 +31,7 @@
    "speaker": "Hayate",
    "voice": 1737,
    "jp": "あの、伊澄さん……？",
-   "en": ""
+   "en": "Um, Isumi-san...?"
   },
   {
    "id": "0085.004",
@@ -39,7 +39,7 @@
    "speaker": "Isumi",
    "voice": 1749,
    "jp": "どうかしましたか？　ハヤテさま。",
-   "en": ""
+   "en": "Is something the matter, Hayate-sama?"
   },
   {
    "id": "0085.005",
@@ -47,7 +47,7 @@
    "speaker": "Hayate",
    "voice": 1738,
    "jp": "僕たち、\nどうして、森の中を\n調べているんでしょう？",
-   "en": ""
+   "en": "Why exactly are we\ninvestigating the forest?"
   },
   {
    "id": "0085.006",
@@ -55,7 +55,7 @@
    "speaker": "Isumi",
    "voice": 1750,
    "jp": "もちろん、気配を感じたからです。",
-   "en": ""
+   "en": "Because I sensed a presence, of course."
   },
   {
    "id": "0085.007",
@@ -63,7 +63,7 @@
    "speaker": "Hayate",
    "voice": 1739,
    "jp": "気配……ですか……。\nあと、もう一つ\n気になっているんですけど……",
-   "en": ""
+   "en": "A presence... I see... And there's one\nmore thing that's been bothering me..."
   },
   {
    "id": "0085.008",
@@ -71,7 +71,7 @@
    "speaker": "Hayate",
    "voice": 1740,
    "jp": "伊澄さん、その格好は\nどうしたんですか？",
-   "en": ""
+   "en": "Isumi-san, what's with that outfit?"
   },
   {
    "id": "0085.009",
@@ -79,7 +79,7 @@
    "speaker": "Isumi",
    "voice": 1751,
    "jp": "もちろん決まってます。",
-   "en": ""
+   "en": "Surely that is obvious."
   },
   {
    "id": "0085.010",
@@ -87,7 +87,7 @@
    "speaker": "Isumi",
    "voice": 1752,
    "jp": "私は名探偵で、\nハヤテさまは私の助手……",
-   "en": ""
+   "en": "I am a great detective, and\nHayate-sama is my assistant..."
   },
   {
    "id": "0085.011",
@@ -95,7 +95,7 @@
    "speaker": "Isumi",
    "voice": 1753,
    "jp": "……あれ？",
-   "en": ""
+   "en": "...Hm?"
   },
   {
    "id": "0085.012",
@@ -103,14 +103,14 @@
    "speaker": "Isumi",
    "voice": 1754,
    "jp": "なぜでしょう……\n私、すごく名探偵だった様な\n気がするのですが。",
-   "en": ""
+   "en": "Why is that... I have a feeling I\nwas very much a great detective."
   },
   {
    "id": "0085.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……実は、僕も\nすごく助手だった様な\n気がしたりするんですが……）",
-   "en": ""
+   "en": "(...Actually, I have a feeling I was\nvery much an assistant, too...)"
   },
   {
    "id": "0085.014",
@@ -118,7 +118,7 @@
    "speaker": "Hayate",
    "voice": 1741,
    "jp": "なぜなんでしょう……。",
-   "en": ""
+   "en": "Why would that be..."
   },
   {
    "id": "0085.015",
@@ -126,7 +126,7 @@
    "speaker": "Hayate",
    "voice": 1742,
    "jp": "って……え！？\nあ、あの！　伊澄さん！？",
-   "en": ""
+   "en": "Wait... huh?! U-Um! Isumi-san?!"
   },
   {
    "id": "0085.016",
@@ -134,7 +134,7 @@
    "speaker": "Hayate",
    "voice": 1743,
    "jp": "気が付いたらそこら中に\n悪霊がいるんですが！？",
-   "en": ""
+   "en": "Since when are there evil\nspirits all over the place?!"
   },
   {
    "id": "0085.017",
@@ -142,7 +142,7 @@
    "speaker": "Isumi",
    "voice": 1755,
    "jp": "……向こうから出てきてくれましたか。\nそれではハヤテさま……",
-   "en": ""
+   "en": "...So they have come out to meet\nus. Well then, Hayate-sama..."
   },
   {
    "id": "0085.018",
@@ -150,7 +150,7 @@
    "speaker": "Isumi",
    "voice": 1756,
    "jp": "名探偵とその助手の力を、\n見せつけてやりましょう。",
-   "en": ""
+   "en": "Let us show them the power of a\ngreat detective and her assistant."
   },
   {
    "id": "0085.019",
@@ -158,7 +158,7 @@
    "speaker": "Hayate",
    "voice": 1744,
    "jp": "えーっと……伊澄さん……？",
-   "en": ""
+   "en": "Uhh... Isumi-san...?"
   },
   {
    "id": "0085.020",
@@ -166,7 +166,7 @@
    "speaker": "Hayate",
    "voice": 1745,
    "jp": "名探偵とその助手には\nそんな力はないと思いますけど……",
-   "en": ""
+   "en": "I don't think great detectives and their\nassistants have that kind of power..."
   },
   {
    "id": "0085.021",
@@ -174,7 +174,7 @@
    "speaker": "Hayate",
    "voice": 1746,
    "jp": "ま、伊澄さんなら\n悪霊相手でも大丈夫ですよね！！",
-   "en": ""
+   "en": "W-Well, evil spirits are no\nproblem for you, Isumi-san!!"
   },
   {
    "id": "0085.022",
@@ -182,7 +182,7 @@
    "speaker": "Isumi",
    "voice": 1757,
    "jp": "いきますよ、ハヤテ様",
-   "en": ""
+   "en": "Here we go, Hayate-sama."
   },
   {
    "id": "0085.023",

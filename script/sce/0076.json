@@ -58,7 +58,7 @@
    "speaker": "Sakuya",
    "voice": 1277,
    "jp": "ハヤテ？　ハヤテか？",
-   "en": ""
+   "en": "Hayate? That you, Hayate?"
   },
   {
    "id": "0076.008",
@@ -66,7 +66,7 @@
    "speaker": "Isumi",
    "voice": 1260,
    "jp": "どうしました、咲夜？",
-   "en": ""
+   "en": "What is the matter, Sakuya?"
   },
   {
    "id": "0076.009",
@@ -74,7 +74,7 @@
    "speaker": "Sakuya",
    "voice": 1278,
    "jp": "いまな、\nハヤテの声が聞こえたような\n気がしたんや……",
-   "en": ""
+   "en": "Just now... I coulda sworn\nI heard Hayate's voice..."
   },
   {
    "id": "0076.010",
@@ -82,7 +82,7 @@
    "speaker": "Isumi",
    "voice": 1261,
    "jp": "私には聞こえませんでしたけど……",
-   "en": ""
+   "en": "I did not hear anything..."
   },
   {
    "id": "0076.011",
@@ -90,14 +90,14 @@
    "speaker": "Sakuya",
    "voice": 1279,
    "jp": "そ、そうか……\n空耳やろか……",
-   "en": ""
+   "en": "R-Really... Guess I was\njust hearin' things..."
   },
   {
    "id": "0076.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（咲夜さん……）",
-   "en": ""
+   "en": "(Sakuya-san...)"
   },
   {
    "id": "0076.013",
@@ -105,7 +105,7 @@
    "speaker": "Sakuya",
    "voice": 1280,
    "jp": "ハヤテか！　ハヤテなんやろ！\nさっきからハヤテがウチを呼んどる！\n聞こえるやろ、伊澄さんも？",
-   "en": ""
+   "en": "It's you, Hayate! It's you, ain't it! Hayate's\nbeen callin' for me this whole time! You can\nhear it too, right, Isumi-san?"
   },
   {
    "id": "0076.014",
@@ -113,7 +113,7 @@
    "speaker": "Isumi",
    "voice": 1262,
    "jp": "残念ながら私には……",
-   "en": ""
+   "en": "I am afraid I cannot..."
   },
   {
    "id": "0076.015",
@@ -121,7 +121,7 @@
    "speaker": "Sakuya",
    "voice": 1281,
    "jp": "ハヤテの声が聞こえるんや。\nこの本の中から……",
-   "en": ""
+   "en": "I can hear Hayate's voice.\nFrom inside this book..."
   },
   {
    "id": "0076.016",
@@ -129,7 +129,7 @@
    "speaker": "Isumi",
    "voice": 1263,
    "jp": "咲夜、ハヤテさまに\n呼ばれているのはあなたです。",
-   "en": ""
+   "en": "Sakuya, you are the one\nHayate-sama is calling."
   },
   {
    "id": "0076.017",
@@ -137,7 +137,7 @@
    "speaker": "Isumi",
    "voice": 1264,
    "jp": "早くハヤテさまの\nそばに行ってあげて下さい。",
-   "en": ""
+   "en": "Please, hurry to Hayate-sama's side."
   },
   {
    "id": "0076.018",
@@ -145,7 +145,7 @@
    "speaker": "Sakuya",
    "voice": 1282,
    "jp": "ハヤテ……\nせやな！　今すぐ行くさかいな！\n待ってるんやで！　ハヤテ！",
-   "en": ""
+   "en": "Hayate... Right! I'm comin' this\nsecond! Wait for me, ya hear?! Hayate!"
   },
   {
    "id": "0076.019",
@@ -153,7 +153,7 @@
    "speaker": "Hayate",
    "voice": 1244,
    "jp": "……咲夜さん。",
-   "en": ""
+   "en": "...Sakuya-san."
   },
   {
    "id": "0076.020",
@@ -169,7 +169,7 @@
    "speaker": "Hayate",
    "voice": 1245,
    "jp": "咲夜さん……！",
-   "en": ""
+   "en": "Sakuya-san...!"
   },
   {
    "id": "0076.022",
@@ -177,7 +177,7 @@
    "speaker": "Sakuya",
    "voice": 1283,
    "jp": "呼んだか？",
-   "en": ""
+   "en": "Ya called?"
   },
   {
    "id": "0076.023",
@@ -201,7 +201,7 @@
    "speaker": "Sakuya",
    "voice": 1284,
    "jp": "ハヤテ、来てやったで！",
-   "en": ""
+   "en": "Hayate, I came for ya!"
   },
   {
    "id": "0076.026",
@@ -217,7 +217,7 @@
    "speaker": "Hayate",
    "voice": 1246,
    "jp": "さ、咲夜さん、どうして……",
-   "en": ""
+   "en": "S-Sakuya-san, how did you..."
   },
   {
    "id": "0076.028",
@@ -233,7 +233,7 @@
    "speaker": "Sakuya",
    "voice": 1285,
    "jp": "ハヤテが呼んでくれたからや。",
-   "en": ""
+   "en": "'Cause Hayate called me, that's how."
   },
   {
    "id": "0076.030",
@@ -249,7 +249,7 @@
    "speaker": "Sakuya",
    "voice": 1286,
    "jp": "そうや。\nハヤテの想いがウチに\n届いたっちゅうことやな。",
-   "en": ""
+   "en": "Yup. Means Hayate's feelings\ngot through to me, see?"
   },
   {
    "id": "0076.032",
@@ -265,7 +265,7 @@
    "speaker": "Sakuya",
    "voice": 1287,
    "jp": "そりゃ難儀やな……\nハヤテも困るやろ。\n閉じ込められたままじゃ。",
-   "en": ""
+   "en": "Well, that's a real headache... Hayate'd\nbe in a bind too, stuck in here for good."
   },
   {
    "id": "0076.034",
@@ -289,7 +289,7 @@
    "speaker": "Sakuya",
    "voice": 1288,
    "jp": "そりゃ、見たい気もするな〜。\nええ気分やったから！",
-   "en": ""
+   "en": "Well, I kinda do wanna see\nit~. I was havin' a great time!"
   },
   {
    "id": "0076.037",
@@ -297,7 +297,7 @@
    "speaker": "Hayate",
    "voice": 1247,
    "jp": "さ、咲夜さ〜ん。",
-   "en": ""
+   "en": "S-Sakuya-saaan..."
   },
   {
    "id": "0076.038",
@@ -313,7 +313,7 @@
    "speaker": "Sakuya",
    "voice": 1289,
    "jp": "でも、戻るで！",
-   "en": ""
+   "en": "But I'm goin' back!"
   },
   {
    "id": "0076.040",
@@ -329,7 +329,7 @@
    "speaker": "Sakuya",
    "voice": 1290,
    "jp": "夢はどう転んでも夢や。\n現実とはちゃう。",
-   "en": ""
+   "en": "A dream's a dream, no matter\nhow ya slice it. It ain't reality."
   },
   {
    "id": "0076.042",
@@ -345,7 +345,7 @@
    "speaker": "Sakuya",
    "voice": 1291,
    "jp": "あのな\n一つだけ聞かせてや？",
-   "en": ""
+   "en": "Listen, lemme ask ya just one thing."
   },
   {
    "id": "0076.044",
@@ -353,7 +353,7 @@
    "speaker": "Sakuya",
    "voice": 1292,
    "jp": "あんたはなんで\n物語を作ろうと思ったんや？",
-   "en": ""
+   "en": "Why'd you wanna make\nstories in the first place?"
   },
   {
    "id": "0076.045",
@@ -369,7 +369,7 @@
    "speaker": "Sakuya",
    "voice": 1293,
    "jp": "……ほんまか？",
-   "en": ""
+   "en": "...Seriously?"
   },
   {
    "id": "0076.047",
@@ -385,7 +385,7 @@
    "speaker": "Sakuya",
    "voice": 1294,
    "jp": "ほんまは現実に戻りたいから\n物語を作ったんやないん？",
-   "en": ""
+   "en": "Didn't ya really make 'em 'cause you\nwanted to go back to the real world?"
   },
   {
    "id": "0076.049",
@@ -401,7 +401,7 @@
    "speaker": "Sakuya",
    "voice": 1295,
    "jp": "六人の怪盗の活躍は、\nここから抜け出してドキドキやワクワクを\n体験したいというあんたの願いと違うか？",
-   "en": ""
+   "en": "Six phantom thieves pullin' off big\njobs... ain't that your own wish to bust\noutta here and feel some real thrills?"
   },
   {
    "id": "0076.051",
@@ -449,7 +449,7 @@
    "speaker": "Hayate",
    "voice": 1248,
    "jp": "じゃあ、どうして咲夜さんたちを\n夢の中に招いたんですか？",
-   "en": ""
+   "en": "Then why did you invite Sakuya-san\nand the others into the dreams?"
   },
   {
    "id": "0076.057",
@@ -465,7 +465,7 @@
    "speaker": "Sakuya",
    "voice": 1296,
    "jp": "寂しかったんやな。\n本の中で一人で……。",
-   "en": ""
+   "en": "You were lonely, huh. All\nby yourself in that book..."
   },
   {
    "id": "0076.059",
@@ -521,7 +521,7 @@
    "speaker": "Sakuya",
    "voice": 1297,
    "jp": "本になってしもうた！",
-   "en": ""
+   "en": "She went and turned into a book!"
   },
   {
    "id": "0076.066",
@@ -561,7 +561,7 @@
    "speaker": "Sakuya",
    "voice": 1298,
    "jp": "きまっとるやろ、\nあの子を探すんや！",
-   "en": ""
+   "en": "Ain't it obvious? We find that girl!"
   },
   {
    "id": "0076.071",
@@ -609,7 +609,7 @@
    "speaker": "Sakuya",
    "voice": 1299,
    "jp": "なに言ってんのや！\nこんなもんお宝盗むのにくらべたら\nちょろいもんや。",
-   "en": ""
+   "en": "What're ya talkin' about! Next to\nstealin' treasure, this is a piece of cake."
   },
   {
    "id": "0076.077",
@@ -617,7 +617,7 @@
    "speaker": "Hayate",
    "voice": 1250,
    "jp": "どこにいるのか、わかるんですか？",
-   "en": ""
+   "en": "You know where she is?"
   },
   {
    "id": "0076.078",
@@ -625,7 +625,7 @@
    "speaker": "Sakuya",
    "voice": 1300,
    "jp": "まかせとき！\n行くで！　ハヤテ！\nウチについてきいや！！",
-   "en": ""
+   "en": "Leave it to me! Let's\ngo, Hayate! Follow me!!"
   },
   {
    "id": "0076.079",
@@ -865,7 +865,7 @@
    "speaker": "Sakuya",
    "voice": 1301,
    "jp": "それは幻や、ハヤテ！",
-   "en": ""
+   "en": "That's an illusion, Hayate!"
   },
   {
    "id": "0076.109",
@@ -1009,7 +1009,7 @@
    "speaker": "Sakuya",
    "voice": 1302,
    "jp": "それはあかんやろ。",
-   "en": ""
+   "en": "Nope, can't have that."
   },
   {
    "id": "0076.127",
@@ -1017,7 +1017,7 @@
    "speaker": "Hayate",
    "voice": 1251,
    "jp": "咲夜さん！？",
-   "en": ""
+   "en": "Sakuya-san?!"
   },
   {
    "id": "0076.128",
@@ -1025,7 +1025,7 @@
    "speaker": "Sakuya",
    "voice": 1304,
    "jp": "ハヤテが本の中にいると\n心配する人がたくさんおるからな。",
-   "en": ""
+   "en": "With Hayate stuck in a book, there's\na whole lotta people who'd worry."
   },
   {
    "id": "0076.129",
@@ -1033,7 +1033,7 @@
    "speaker": "Sakuya",
    "voice": 1305,
    "jp": "ナギたちも心配してるし、\nもちろんウチも心配や！",
-   "en": ""
+   "en": "Nagi and the others are worried,\nand of course I'm worried too!"
   },
   {
    "id": "0076.130",
@@ -1041,7 +1041,7 @@
    "speaker": "Sakuya",
    "voice": 1306,
    "jp": "だからハヤテを\nこの世界に閉じ込めておくんはあかん！",
-   "en": ""
+   "en": "So keepin' Hayate locked\nup in this world is a no-go!"
   },
   {
    "id": "0076.131",
@@ -1049,7 +1049,7 @@
    "speaker": "Sakuya",
    "voice": 1307,
    "jp": "それに、あんたにもいるはずや。\n心配してくれる人が",
-   "en": ""
+   "en": "Besides, you oughta have someone\ntoo. Someone who worries about ya."
   },
   {
    "id": "0076.132",
@@ -1097,7 +1097,7 @@
    "speaker": "Sakuya",
    "voice": 1308,
    "jp": "そうや！　ハヤテの言う通りや！",
-   "en": ""
+   "en": "Yeah! Hayate's right!"
   },
   {
    "id": "0076.138",
@@ -1129,7 +1129,7 @@
    "speaker": "Sakuya",
    "voice": 1309,
    "jp": "足元が凍っとる！",
-   "en": ""
+   "en": "The floor's freezin' over!"
   },
   {
    "id": "0076.142",
@@ -1161,7 +1161,7 @@
    "speaker": "Sakuya",
    "voice": 1310,
    "jp": "おわっ……！",
-   "en": ""
+   "en": "Whoa...!"
   },
   {
    "id": "0076.146",
@@ -1201,7 +1201,7 @@
    "speaker": "Hayate",
    "voice": 1253,
    "jp": "とても……寂しいです……",
-   "en": ""
+   "en": "It's so... lonely..."
   },
   {
    "id": "0076.151",
@@ -1209,7 +1209,7 @@
    "speaker": "Sakuya",
    "voice": 1311,
    "jp": "あの子の心の中、なんやろか……",
-   "en": ""
+   "en": "Is this... what's inside that girl's heart?"
   },
   {
    "id": "0076.152",
@@ -1305,7 +1305,7 @@
    "speaker": "Mikage?",
    "voice": 1267,
    "jp": "『そして、咲夜の物語は……\n友達を大切にしたい……\n友情……。』",
-   "en": ""
+   "en": "\"And Sakuya's story is... wanting to\ntreasure my friends... friendship...\""
   },
   {
    "id": "0076.164",
@@ -1329,7 +1329,7 @@
    "speaker": "Sakuya",
    "voice": 1312,
    "jp": "気づいたか、ハヤテ？\nさっきから、花魁言葉じゃなくなってるんや。",
-   "en": ""
+   "en": "Ya notice, Hayate? She dropped the\nold courtesan talk a while back."
   },
   {
    "id": "0076.167",
@@ -1585,7 +1585,7 @@
    "speaker": "Mikage?",
    "voice": 1271,
    "jp": "泥棒でも、怪盗でも、\nおぬしの望むまんまの役で、\nええんじゃから……。",
-   "en": ""
+   "en": "A burglar, a phantom thief... whatever\nrole ye wish for, I'll gladly give..."
   },
   {
    "id": "0076.199",
@@ -1601,7 +1601,7 @@
    "speaker": "Sakuya",
    "voice": 1313,
    "jp": "……あのな……",
-   "en": ""
+   "en": "...Listen here..."
   },
   {
    "id": "0076.201",
@@ -1617,7 +1617,7 @@
    "speaker": "Sakuya",
    "voice": 1314,
    "jp": "どう思うかはあんたの勝手や。\nけどな、人に迷惑かけたらあかん！\nハヤテの気持ちはどうなんや！",
-   "en": ""
+   "en": "What ya think is your business. But ya\ncan't go causin' trouble for other\npeople! What about how Hayate feels?!"
   },
   {
    "id": "0076.203",
@@ -1665,7 +1665,7 @@
    "speaker": "Sakuya",
    "voice": 1315,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0076.209",
@@ -1673,7 +1673,7 @@
    "speaker": "Sakuya",
    "voice": 1315,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0076.210",
@@ -1681,7 +1681,7 @@
    "speaker": "Sakuya",
    "voice": 1316,
    "jp": "ええかげんにせえ！！！！！",
-   "en": ""
+   "en": "Cut it out already!!!!!"
   },
   {
    "id": "0076.211",
@@ -1705,7 +1705,7 @@
    "speaker": "Sakuya",
    "voice": 1317,
    "jp": "あんたの気持ちは\nようわかる……でもな……",
-   "en": ""
+   "en": "I get how ya feel... but listen..."
   },
   {
    "id": "0076.214",
@@ -1713,7 +1713,7 @@
    "speaker": "Sakuya",
    "voice": 1318,
    "jp": "ハヤテとウチはな……",
-   "en": ""
+   "en": "Hayate and me..."
   },
   {
    "id": "0076.215",
@@ -1729,7 +1729,7 @@
    "speaker": "Sakuya",
    "voice": 1319,
    "jp": "夢の世界ではあかんのや……",
-   "en": ""
+   "en": "...we can't live in a dream world..."
   },
   {
    "id": "0076.217",
@@ -1745,7 +1745,7 @@
    "speaker": "Sakuya",
    "voice": 1320,
    "jp": "ナギたちがいる現実の世界で……",
-   "en": ""
+   "en": "It's in the real world,\nwith Nagi and everyone..."
   },
   {
    "id": "0076.219",
@@ -1761,7 +1761,7 @@
    "speaker": "Sakuya",
    "voice": 1321,
    "jp": "楽しく、笑って過ごすのがええんや！　",
-   "en": ""
+   "en": "...havin' fun and laughin'\ntogether. That's what's good! "
   },
   {
    "id": "0076.221",
@@ -1785,7 +1785,7 @@
    "speaker": "Sakuya",
    "voice": 1322,
    "jp": "ウチから言えるのはここまでや。\nあとは頼むで、自分。",
-   "en": ""
+   "en": "That's all I got to say.\nThe rest is up to you."
   },
   {
    "id": "0076.224",
@@ -1793,7 +1793,7 @@
    "speaker": "Hayate",
    "voice": 1255,
    "jp": "あの……ミカゲさんの気持ちは分かります。",
-   "en": ""
+   "en": "Um... I understand how\nyou feel, Mikage-san."
   },
   {
    "id": "0076.225",
@@ -1801,7 +1801,7 @@
    "speaker": "Hayate",
    "voice": 1256,
    "jp": "僕にもつらい事はありました。\nでも、今は……この現実が好きなんです。",
-   "en": ""
+   "en": "I've been through hard times too. But\nnow... I love the real world I live in."
   },
   {
    "id": "0076.226",
@@ -1825,7 +1825,7 @@
    "speaker": "Hayate",
    "voice": 1257,
    "jp": "咲夜さんが、僕を心配してくれるから。",
-   "en": ""
+   "en": "Because Sakuya-san worries about me."
   },
   {
    "id": "0076.229",
@@ -1993,7 +1993,7 @@
    "speaker": "Sakuya",
    "voice": 1323,
    "jp": "……夢の物語、面白かったで。\nあんたの想いがあふれとって……",
-   "en": ""
+   "en": "...Your dream stories were a blast. They\nwere overflowin' with your feelings..."
   },
   {
    "id": "0076.250",
@@ -2001,7 +2001,7 @@
    "speaker": "Sakuya",
    "voice": 1324,
    "jp": "その想いがあれば、大丈夫や！",
-   "en": ""
+   "en": "With feelings like that, you'll be just fine!"
   },
   {
    "id": "0076.251",
@@ -2017,7 +2017,7 @@
    "speaker": "Mikage?",
    "voice": 1272,
    "jp": "大好きだったじいやも、\nそう言ってくれてた……",
-   "en": ""
+   "en": "My dear old butler, who I loved so\nmuch, used to tell me that too..."
   },
   {
    "id": "0076.253",
@@ -2033,7 +2033,7 @@
    "speaker": "Sakuya",
    "voice": 1325,
    "jp": "目を覚ましいや……",
-   "en": ""
+   "en": "Time to wake up now..."
   },
   {
    "id": "0076.255",
@@ -2097,7 +2097,7 @@
    "speaker": "Sakuya",
    "voice": 1326,
    "jp": "余計なお世話かもしれんけど……\n花魁言葉はどないしたんや？",
-   "en": ""
+   "en": "Might be none of my business, but...\nwhat happened to the courtesan talk?"
   },
   {
    "id": "0076.263",
@@ -2129,7 +2129,7 @@
    "speaker": "Sakuya",
    "voice": 1327,
    "jp": "言っておくで！\n自分の中に閉じこもってても、\n誰も助けにきいひんで。",
-   "en": ""
+   "en": "Lemme tell ya somethin'! Shut\nyourself up inside your own head,\nand nobody's gonna come save ya."
   },
   {
    "id": "0076.267",
@@ -2137,7 +2137,7 @@
    "speaker": "Sakuya",
    "voice": 1328,
    "jp": "主やろうが、執事やろうがな。",
-   "en": ""
+   "en": "Not the hero, not a butler, nobody."
   },
   {
    "id": "0076.268",
@@ -2145,7 +2145,7 @@
    "speaker": "Hayate",
    "voice": 1258,
    "jp": "咲夜さん……。",
-   "en": ""
+   "en": "Sakuya-san..."
   },
   {
    "id": "0076.269",
@@ -2177,7 +2177,7 @@
    "speaker": "Mikage?",
    "voice": 1274,
    "jp": "それに咲夜……ありがとう。",
-   "en": ""
+   "en": "And Sakuya... thank you."
   },
   {
    "id": "0076.273",
@@ -2185,7 +2185,7 @@
    "speaker": "Sakuya",
    "voice": 1329,
    "jp": "ウチも、楽しかったで。",
-   "en": ""
+   "en": "I had fun too, ya know."
   },
   {
    "id": "0076.274",
@@ -2225,7 +2225,7 @@
    "speaker": "Mikage?",
    "voice": 1275,
    "jp": "だから、みんなにお礼も、\n謝る事もできない……",
-   "en": ""
+   "en": "So I can't thank everyone, or say I'm sorry..."
   },
   {
    "id": "0076.279",
@@ -2257,7 +2257,7 @@
    "speaker": "Sakuya",
    "voice": 1330,
    "jp": "せや、大丈夫や。",
-   "en": ""
+   "en": "Yup, it'll be fine."
   },
   {
    "id": "0076.283",
@@ -2273,7 +2273,7 @@
    "speaker": "Sakuya",
    "voice": 1331,
    "jp": "信じてるで……\n心のどこかで、覚えとるって。",
-   "en": ""
+   "en": "I believe it... somewhere in\nyour heart, you'll remember."
   },
   {
    "id": "0076.285",
@@ -2281,7 +2281,7 @@
    "speaker": "Mikage?",
    "voice": 1276,
    "jp": "ハヤテ、咲夜……",
-   "en": ""
+   "en": "Hayate, Sakuya..."
   },
   {
    "id": "0076.286",
@@ -2289,7 +2289,7 @@
    "speaker": "Hayate",
    "voice": 1259,
    "jp": "だから、また……",
-   "en": ""
+   "en": "So, until next time..."
   },
   {
    "id": "0076.287",
@@ -2321,7 +2321,7 @@
    "speaker": "Sakuya",
    "voice": 1332,
    "jp": "……ハヤテ。",
-   "en": ""
+   "en": "...Hayate."
   },
   {
    "id": "0076.291",
@@ -2329,7 +2329,7 @@
    "speaker": "Sakuya",
    "voice": 1333,
    "jp": "ウチも忘れへんで。",
-   "en": ""
+   "en": "I ain't gonna forget either."
   },
   {
    "id": "0076.292",
@@ -2337,7 +2337,7 @@
    "speaker": "Sakuya",
    "voice": 1334,
    "jp": "夢の中でハヤテに追いかけられたこと……\n誰かにそっくりの女の子を救った、\n怪盗咲夜の物語。",
-   "en": ""
+   "en": "Hayate chasin' me in the dream... The\ntale of Phantom Thief Sakuya, who saved\na girl who looked just like someone."
   },
   {
    "id": "0076.293",
@@ -2345,7 +2345,7 @@
    "speaker": "Sakuya",
    "voice": 1335,
    "jp": "絶対に忘れへん。",
-   "en": ""
+   "en": "I'll never forget it. Not ever."
   }
  ]
 }

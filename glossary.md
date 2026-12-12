@@ -117,6 +117,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 万博 | World's Fair | | Isumi's dream (Paris); 万博会場 = the fairgrounds | Expo |
 | コードネーム００１７ | Code Name 0017 / code name like 0017 | | Maria's sniper alias (Ayumu's dream) | Codename 0017 |
 | 三千院ファミリー | Sanzenin Family | | the mafia family in Ayumu's dream | |
+| 花魁 | courtesan | | Mikage's わちき/ありんす speech is 花魁言葉 = "courtesan talk" (the finale's reveal depends on it) | |
 | ロマンチックストーン | Romantic Stone | | Ayumu's dream treasure (also a 3D prop); 甲 = A, 乙 = B | |
 | ナギお嬢様 | Lady Nagi | | how Saki and Tama say it | |
 | 宝玉 | Orb | | 宝玉（小）Small Orb, 宝玉（大）Large Orb | |

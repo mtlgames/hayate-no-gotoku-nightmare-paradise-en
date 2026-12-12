@@ -58,7 +58,7 @@
    "speaker": "Ayumu",
    "voice": 1453,
    "jp": "……ハヤテ君！？",
-   "en": ""
+   "en": "...Hayate-kun?!"
   },
   {
    "id": "0078.008",
@@ -66,7 +66,7 @@
    "speaker": "Hinagiku",
    "voice": 1530,
    "jp": "歩、どうしたの？",
-   "en": ""
+   "en": "Ayumu, what's wrong?"
   },
   {
    "id": "0078.009",
@@ -74,7 +74,7 @@
    "speaker": "Ayumu",
    "voice": 1454,
    "jp": "今、ハヤテ君の声が聞こえたような……",
-   "en": ""
+   "en": "I thought I heard\nHayate-kun's voice just now..."
   },
   {
    "id": "0078.010",
@@ -82,7 +82,7 @@
    "speaker": "Hinagiku",
    "voice": 1531,
    "jp": "私には何も聞こえなかったけど……",
-   "en": ""
+   "en": "I didn't hear anything..."
   },
   {
    "id": "0078.011",
@@ -90,14 +90,14 @@
    "speaker": "Ayumu",
    "voice": 1455,
    "jp": "……そうかな……",
-   "en": ""
+   "en": "...Maybe I imagined it, I guess..."
   },
   {
    "id": "0078.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さん……）",
-   "en": ""
+   "en": "(Nishizawa-san...)"
   },
   {
    "id": "0078.013",
@@ -105,7 +105,7 @@
    "speaker": "Ayumu",
    "voice": 1456,
    "jp": "ハヤテ君！　ハヤテ君なの？",
-   "en": ""
+   "en": "Hayate-kun! Hayate-kun, is that you?"
   },
   {
    "id": "0078.014",
@@ -113,7 +113,7 @@
    "speaker": "Hinagiku",
    "voice": 1532,
    "jp": "聞こえるの、ハヤテ君の声が？",
-   "en": ""
+   "en": "You can hear him? Hayate-kun's voice?"
   },
   {
    "id": "0078.015",
@@ -121,7 +121,7 @@
    "speaker": "Ayumu",
    "voice": 1457,
    "jp": "うん。聞こえる！\nはっきり聞こえるよ！\n本の中から……ハヤテ君の声が！",
-   "en": ""
+   "en": "Yeah. I can hear him! I can hear him clearly!\nFrom inside the book... Hayate-kun's voice!"
   },
   {
    "id": "0078.016",
@@ -129,7 +129,7 @@
    "speaker": "Hinagiku",
    "voice": 1533,
    "jp": "私には聞こえないけど……\n歩！　ハヤテ君が歩を呼んでいるなら\nすぐに行ってあげないと！",
-   "en": ""
+   "en": "I can't hear it, but... Ayumu! If\nHayate-kun is calling you, you\nhave to go to him right now!"
   },
   {
    "id": "0078.017",
@@ -137,7 +137,7 @@
    "speaker": "Ayumu",
    "voice": 1458,
    "jp": "そうだね…\nヒナさん行ってくる！\nハヤテ君！　待っててね！",
-   "en": ""
+   "en": "You're right... Hina-san, I'm\ngoing! Hayate-kun! Wait for me!"
   },
   {
    "id": "0078.018",
@@ -145,7 +145,7 @@
    "speaker": "Hayate",
    "voice": 1518,
    "jp": "……西沢さん。",
-   "en": ""
+   "en": "...Nishizawa-san."
   },
   {
    "id": "0078.019",
@@ -161,7 +161,7 @@
    "speaker": "Hayate",
    "voice": 1519,
    "jp": "西沢さん……！",
-   "en": ""
+   "en": "Nishizawa-san...!"
   },
   {
    "id": "0078.021",
@@ -169,7 +169,7 @@
    "speaker": "Ayumu",
    "voice": 1459,
    "jp": "ハヤテ君！　呼んだかな？",
-   "en": ""
+   "en": "Hayate-kun! You called, maybe?"
   },
   {
    "id": "0078.022",
@@ -193,7 +193,7 @@
    "speaker": "Ayumu",
    "voice": 1460,
    "jp": "お待たせ、ハヤテ君！",
-   "en": ""
+   "en": "Sorry I kept you waiting, Hayate-kun!"
   },
   {
    "id": "0078.025",
@@ -201,7 +201,7 @@
    "speaker": "(misc)",
    "voice": 1361,
    "jp": "ええっ！",
-   "en": ""
+   "en": "Whaaat?!"
   },
   {
    "id": "0078.026",
@@ -209,7 +209,7 @@
    "speaker": "Hayate",
    "voice": 1520,
    "jp": "に、西沢さん、どうして……",
-   "en": ""
+   "en": "N-Nishizawa-san, how did you..."
   },
   {
    "id": "0078.027",
@@ -225,7 +225,7 @@
    "speaker": "Ayumu",
    "voice": 1461,
    "jp": "ハヤテ君が呼んでくれたから！",
-   "en": ""
+   "en": "Because you called me, Hayate-kun!"
   },
   {
    "id": "0078.029",
@@ -241,7 +241,7 @@
    "speaker": "Ayumu",
    "voice": 1462,
    "jp": "うん。そうだよ。\nハヤテ君の声、\nちゃんと私に届いたから。",
-   "en": ""
+   "en": "Yep. That's right. Your voice reached\nme loud and clear, Hayate-kun."
   },
   {
    "id": "0078.031",
@@ -249,7 +249,7 @@
    "speaker": "Hayate",
    "voice": 1521,
    "jp": "な、なんだか分からないけど、\nそういう事らしいです。",
-   "en": ""
+   "en": "I-I don't really get it either, but\napparently that's how it works."
   },
   {
    "id": "0078.032",
@@ -265,7 +265,7 @@
    "speaker": "Ayumu",
    "voice": 1463,
    "jp": "そ、それは……ちょっと困るかな……",
-   "en": ""
+   "en": "Th-That would be... kind\nof a problem, I guess..."
   },
   {
    "id": "0078.034",
@@ -289,7 +289,7 @@
    "speaker": "Ayumu",
    "voice": 1464,
    "jp": "夢の続きは\nもちろん見たいけど……。",
-   "en": ""
+   "en": "Of course I'd like to see the\nrest of my dream, but..."
   },
   {
    "id": "0078.037",
@@ -297,7 +297,7 @@
    "speaker": "Hayate",
    "voice": 1522,
    "jp": "に、西沢さ〜ん。",
-   "en": ""
+   "en": "N-Nishizawa-saaan..."
   },
   {
    "id": "0078.038",
@@ -305,7 +305,7 @@
    "speaker": "Ayumu",
    "voice": 1465,
    "jp": "だって、面白かったから。\n私、とってもドキドキしちゃった！",
-   "en": ""
+   "en": "I mean, it was fun. My heart\nwas pounding the whole time!"
   },
   {
    "id": "0078.039",
@@ -321,7 +321,7 @@
    "speaker": "Ayumu",
    "voice": 1466,
    "jp": "でも、だめ！",
-   "en": ""
+   "en": "But no!"
   },
   {
    "id": "0078.041",
@@ -337,7 +337,7 @@
    "speaker": "Ayumu",
    "voice": 1467,
    "jp": "だって、夢は夢。\n現実とはちがうもの。",
-   "en": ""
+   "en": "Because a dream is a dream.\nIt's not the same as reality."
   },
   {
    "id": "0078.043",
@@ -353,7 +353,7 @@
    "speaker": "Ayumu",
    "voice": 1468,
    "jp": "あの……\n一つ、聞いてもいいかな？",
-   "en": ""
+   "en": "Um... Can I ask you just one thing, maybe?"
   },
   {
    "id": "0078.045",
@@ -361,7 +361,7 @@
    "speaker": "Ayumu",
    "voice": 1469,
    "jp": "あなたはどうして\n物語を作ろうと思ったの？",
-   "en": ""
+   "en": "Why did you start making stories?"
   },
   {
    "id": "0078.046",
@@ -377,7 +377,7 @@
    "speaker": "Ayumu",
    "voice": 1470,
    "jp": "……それだけ？",
-   "en": ""
+   "en": "...That's all?"
   },
   {
    "id": "0078.048",
@@ -393,7 +393,7 @@
    "speaker": "Ayumu",
    "voice": 1471,
    "jp": "本当はさ、\nとても現実に戻りたくて\nその想いが物語になったんじゃないのかなって。",
-   "en": ""
+   "en": "I mean, really... maybe you wanted\nto go back to reality so badly that\nthe feeling turned into stories?"
   },
   {
    "id": "0078.050",
@@ -409,7 +409,7 @@
    "speaker": "Ayumu",
    "voice": 1472,
    "jp": "ほら、ジャングルも遺跡も、\nあなたがこの場所から抜け出したいって\n願いが表れてる場所だと思ったんだ。",
-   "en": ""
+   "en": "See, the jungle and the ruins... I\nthought they were places that showed\nyour wish to escape from here."
   },
   {
    "id": "0078.052",
@@ -457,7 +457,7 @@
    "speaker": "Hayate",
    "voice": 1523,
    "jp": "じゃあ、どうして西沢さんたちを\n夢の中に招いたんですか？",
-   "en": ""
+   "en": "Then why did you invite Nishizawa-san\nand the others into the dreams?"
   },
   {
    "id": "0078.058",
@@ -473,7 +473,7 @@
    "speaker": "Ayumu",
    "voice": 1473,
    "jp": "もしかしてだけど、\n寂しかったのかな……\n本の中に一人でいたから。",
-   "en": ""
+   "en": "This is just a guess, but... maybe you\nwere lonely? Being all alone in the book."
   },
   {
    "id": "0078.060",
@@ -529,7 +529,7 @@
    "speaker": "Ayumu",
    "voice": 1474,
    "jp": "本になっちゃった！",
-   "en": ""
+   "en": "She turned into a book!"
   },
   {
    "id": "0078.067",
@@ -569,7 +569,7 @@
    "speaker": "Ayumu",
    "voice": 1475,
    "jp": "探そうよ、あの子を！",
-   "en": ""
+   "en": "Let's find her!"
   },
   {
    "id": "0078.072",
@@ -617,7 +617,7 @@
    "speaker": "Ayumu",
    "voice": 1476,
    "jp": "きっと探せるよ、ハヤテ君！\n秘宝だって探せたんだから、\n女の子だって探せるよ！",
-   "en": ""
+   "en": "I'm sure we can find her,\nHayate-kun! We found a secret\ntreasure, so we can find one girl too!"
   },
   {
    "id": "0078.078",
@@ -625,7 +625,7 @@
    "speaker": "Ayumu",
    "voice": 1477,
    "jp": "ハヤテ君！　こっち！\n早く！",
-   "en": ""
+   "en": "Hayate-kun! Over here! Hurry!"
   },
   {
    "id": "0078.079",
@@ -761,7 +761,7 @@
    "speaker": "Hayate",
    "voice": 1344,
    "jp": "書庫の向こうに、また書庫ですか……？",
-   "en": ""
+   "en": "Past the library... there's\nanother library...?"
   },
   {
    "id": "0078.096",
@@ -769,7 +769,7 @@
    "speaker": "Ayumu",
    "voice": 1478,
    "jp": "でも、さっきまでの書庫とは\nちょっと違うみたい。",
-   "en": ""
+   "en": "But it seems a little different\nfrom the library we were just in."
   },
   {
    "id": "0078.097",
@@ -777,7 +777,7 @@
    "speaker": "Hayate",
    "voice": 1524,
    "jp": "別の書庫というより……\n何だか全く違うお屋敷の書斎みたいな……。",
-   "en": ""
+   "en": "It's less like another library...\nmore like the study of some\ncompletely different mansion..."
   },
   {
    "id": "0078.098",
@@ -785,7 +785,7 @@
    "speaker": "Ayumu",
    "voice": 1479,
    "jp": "あ、わかる……\nあの子のこころがわかるよ。",
-   "en": ""
+   "en": "Oh, I get it... I can feel what's in her heart."
   },
   {
    "id": "0078.099",
@@ -897,7 +897,7 @@
    "speaker": "Ayumu",
    "voice": 1480,
    "jp": "それは幻だよ、ハヤテ君！",
-   "en": ""
+   "en": "That's an illusion, Hayate-kun!"
   },
   {
    "id": "0078.113",
@@ -1041,7 +1041,7 @@
    "speaker": "Ayumu",
    "voice": 1481,
    "jp": "ロマンチックなお話だね。\n私も読んでみたいかも。",
-   "en": ""
+   "en": "What a romantic story. I kind\nof want to read it too, maybe."
   },
   {
    "id": "0078.131",
@@ -1049,7 +1049,7 @@
    "speaker": "Hayate",
    "voice": 1525,
    "jp": "西沢さん！？",
-   "en": ""
+   "en": "Nishizawa-san?!"
   },
   {
    "id": "0078.132",
@@ -1057,7 +1057,7 @@
    "speaker": "Ayumu",
    "voice": 1482,
    "jp": "でも、ダメだよ。",
-   "en": ""
+   "en": "But no, you can't."
   },
   {
    "id": "0078.133",
@@ -1065,7 +1065,7 @@
    "speaker": "Ayumu",
    "voice": 1483,
    "jp": "ハヤテ君が本の中にいると\n心配する人がたくさんいるから。",
-   "en": ""
+   "en": "If Hayate-kun stays in the book,\nlots of people will worry about him."
   },
   {
    "id": "0078.134",
@@ -1073,7 +1073,7 @@
    "speaker": "Ayumu",
    "voice": 1484,
    "jp": "ナギちゃんたちもそうだし、\nもちろん、私だって心配だし……。",
-   "en": ""
+   "en": "Nagi-chan and the others will,\nand of course I'd be worried too..."
   },
   {
    "id": "0078.135",
@@ -1081,7 +1081,7 @@
    "speaker": "Ayumu",
    "voice": 1485,
    "jp": "だから、ハヤテ君を\nこの世界に閉じ込めておくのはダメ！",
-   "en": ""
+   "en": "So you can't keep Hayate-kun\nlocked up in this world!"
   },
   {
    "id": "0078.136",
@@ -1089,7 +1089,7 @@
    "speaker": "Ayumu",
    "voice": 1486,
    "jp": "それに、あなたにもいるはずだよ。\n心配してくれる人が。",
-   "en": ""
+   "en": "Besides, there must be someone for you\ntoo. Someone who worries about you."
   },
   {
    "id": "0078.137",
@@ -1137,7 +1137,7 @@
    "speaker": "Ayumu",
    "voice": 1487,
    "jp": "ハヤテ君の言うとおりだよ！",
-   "en": ""
+   "en": "Hayate-kun's right!"
   },
   {
    "id": "0078.143",
@@ -1169,7 +1169,7 @@
    "speaker": "Ayumu",
    "voice": 1488,
    "jp": "足元が凍ってるよ！",
-   "en": ""
+   "en": "The floor's frozen!"
   },
   {
    "id": "0078.147",
@@ -1201,7 +1201,7 @@
    "speaker": "Ayumu",
    "voice": 1489,
    "jp": "あっ……！",
-   "en": ""
+   "en": "Ah...!"
   },
   {
    "id": "0078.151",
@@ -1249,7 +1249,7 @@
    "speaker": "Ayumu",
    "voice": 1490,
    "jp": "寂しい……\nこれ、あの子の心の中みたい……",
-   "en": ""
+   "en": "So lonely... This feels like\nwhat's inside her heart..."
   },
   {
    "id": "0078.157",
@@ -1257,7 +1257,7 @@
    "speaker": "Hayate",
    "voice": 1526,
    "jp": "西沢さん、あの子のこと、\nよくわかるんですね。",
-   "en": ""
+   "en": "Nishizawa-san, you really\nunderstand her, don't you?"
   },
   {
    "id": "0078.158",
@@ -1265,7 +1265,7 @@
    "speaker": "Ayumu",
    "voice": 1491,
    "jp": "なんとなくだけど……",
-   "en": ""
+   "en": "Sort of, I guess..."
   },
   {
    "id": "0078.159",
@@ -1353,7 +1353,7 @@
    "speaker": "Mikage?",
    "voice": 1534,
    "jp": "『伊澄の想いは……\nいろんな物を見たい……\n好奇心……。』",
-   "en": ""
+   "en": "\"Isumi's feelings are... wanting to\nsee all sorts of things... curiosity...\""
   },
   {
    "id": "0078.170",
@@ -1361,7 +1361,7 @@
    "speaker": "Mikage?",
    "voice": 1536,
    "jp": "『そして歩の物語は……\nロマンティックな冒険がしたい……\n探究心……。』",
-   "en": ""
+   "en": "\"And Ayumu's story is... wanting a romantic\nadventure... a thirst for discovery...\""
   },
   {
    "id": "0078.171",
@@ -1385,7 +1385,7 @@
    "speaker": "Ayumu",
    "voice": 1492,
    "jp": "気づいてた、ハヤテ君？\nあの子の言葉遣いがかわってる。",
-   "en": ""
+   "en": "Did you notice, Hayate-kun?\nThe way she talks has changed."
   },
   {
    "id": "0078.174",
@@ -1585,7 +1585,7 @@
    "speaker": "Hayate",
    "voice": 1354,
    "jp": "うわぁぁっ！？",
-   "en": ""
+   "en": "Waaah?!"
   },
   {
    "id": "0078.199",
@@ -1641,7 +1641,7 @@
    "speaker": "Mikage?",
    "voice": 1539,
    "jp": "冒険家でも、探検家でも、\nおぬしの望むまんまの役で、\nええんじゃから……。",
-   "en": ""
+   "en": "An adventurer, an explorer... whatever\nrole ye wish for, I'll gladly give..."
   },
   {
    "id": "0078.206",
@@ -1657,7 +1657,7 @@
    "speaker": "Ayumu",
    "voice": 1493,
    "jp": "……あの！",
-   "en": ""
+   "en": "...Um, excuse me!"
   },
   {
    "id": "0078.208",
@@ -1673,7 +1673,7 @@
    "speaker": "Ayumu",
    "voice": 1494,
    "jp": "ハヤテ君の気持ちも考えてよ。\nハヤテ君ってとっても優しいから\n本当のこと言わないけど……",
-   "en": ""
+   "en": "Think about how Hayate-kun\nfeels too. He's really kind, so he\nwon't tell you the truth, but..."
   },
   {
    "id": "0078.210",
@@ -1681,7 +1681,7 @@
    "speaker": "Ayumu",
    "voice": 1495,
    "jp": "ハヤテ君はね、ナギちゃんたちと\n一緒に過ごしたいと思うんだ。",
-   "en": ""
+   "en": "Hayate-kun wants to spend his time with\nNagi-chan and everyone, I just know it."
   },
   {
    "id": "0078.211",
@@ -1729,7 +1729,7 @@
    "speaker": "Ayumu",
    "voice": 4475,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0078.217",
@@ -1737,7 +1737,7 @@
    "speaker": "Ayumu",
    "voice": 4475,
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0078.218",
@@ -1745,7 +1745,7 @@
    "speaker": "Ayumu",
    "voice": 1496,
    "jp": "いい加減にしろーーー！",
-   "en": ""
+   "en": "Enough is enouuugh!"
   },
   {
    "id": "0078.219",
@@ -1769,7 +1769,7 @@
    "speaker": "Ayumu",
    "voice": 1497,
    "jp": "あなたの気持ちは\nよくわかるけど……でも……",
-   "en": ""
+   "en": "I really do get how you feel... but..."
   },
   {
    "id": "0078.222",
@@ -1777,7 +1777,7 @@
    "speaker": "Ayumu",
    "voice": 1498,
    "jp": "ハヤテ君と私は……",
-   "en": ""
+   "en": "Hayate-kun and I..."
   },
   {
    "id": "0078.223",
@@ -1793,7 +1793,7 @@
    "speaker": "Ayumu",
    "voice": 1499,
    "jp": "これからも……",
-   "en": ""
+   "en": "...from now on too..."
   },
   {
    "id": "0078.225",
@@ -1809,7 +1809,7 @@
    "speaker": "Ayumu",
    "voice": 1500,
    "jp": "みんなも一緒に……",
-   "en": ""
+   "en": "...with everyone else too..."
   },
   {
    "id": "0078.227",
@@ -1817,7 +1817,7 @@
    "speaker": "Ayumu",
    "voice": 1501,
    "jp": "だからハヤテ君を\n独り占めしないで！",
-   "en": ""
+   "en": "So don't keep Hayate-kun all to yourself!"
   },
   {
    "id": "0078.228",
@@ -1825,7 +1825,7 @@
    "speaker": "Mikage?",
    "voice": 1540,
    "jp": "そんなん、いやじゃ……。\n楽しい時間を過ごすのじゃ！！",
-   "en": ""
+   "en": "I'll not have it... He shall have\nhis happy times here with me!!"
   },
   {
    "id": "0078.229",
@@ -1849,7 +1849,7 @@
    "speaker": "Ayumu",
    "voice": 1502,
    "jp": "ハヤテ君\n本当の気持ちを教えてあげて……",
-   "en": ""
+   "en": "Hayate-kun, tell her how you really feel..."
   },
   {
    "id": "0078.232",
@@ -1857,7 +1857,7 @@
    "speaker": "Ayumu",
    "voice": 1503,
    "jp": "ハヤテ君が直接言ってあげることが\nあの子にとって一番いいんだよ。",
-   "en": ""
+   "en": "Hearing it straight from you is the\nbest thing for her, Hayate-kun."
   },
   {
    "id": "0078.233",
@@ -1865,7 +1865,7 @@
    "speaker": "Hayate",
    "voice": 1527,
    "jp": "わかりました、西沢さん。\nあの……ミカゲさんの気持ち、分かります。",
-   "en": ""
+   "en": "Understood, Nishizawa-san. Um... I\nunderstand how you feel, Mikage-san."
   },
   {
    "id": "0078.234",
@@ -1873,7 +1873,7 @@
    "speaker": "Hayate",
    "voice": 1256,
    "jp": "僕にもつらい事はありました。\nでも、今は……この現実が好きなんです。",
-   "en": ""
+   "en": "I've been through hard times too. But\nnow... I love the real world I live in."
   },
   {
    "id": "0078.235",
@@ -1897,7 +1897,7 @@
    "speaker": "Hayate",
    "voice": 1528,
    "jp": "西沢さんが迎えに来てくれたから。",
-   "en": ""
+   "en": "Because you came to\nget me, Nishizawa-san."
   },
   {
    "id": "0078.238",
@@ -2065,7 +2065,7 @@
    "speaker": "Ayumu",
    "voice": 1504,
    "jp": "……夢の物語、面白かったよ。\nあなたの想いがあふれてて……",
-   "en": ""
+   "en": "...Your dream stories were fun. They\nwere overflowing with your feelings..."
   },
   {
    "id": "0078.259",
@@ -2073,7 +2073,7 @@
    "speaker": "Ayumu",
    "voice": 1505,
    "jp": "その想いがあれば、きっと大丈夫だよ。",
-   "en": ""
+   "en": "With feelings like those,\nI'm sure you'll be okay."
   },
   {
    "id": "0078.260",
@@ -2081,7 +2081,7 @@
    "speaker": "Mikage?",
    "voice": 1542,
    "jp": "そう……そうかな……",
-   "en": ""
+   "en": "Really... You think so..."
   },
   {
    "id": "0078.261",
@@ -2089,7 +2089,7 @@
    "speaker": "Mikage?",
    "voice": 1272,
    "jp": "大好きだったじいやも、\nそう言ってくれてた……",
-   "en": ""
+   "en": "My dear old butler, who I loved so\nmuch, used to tell me that too..."
   },
   {
    "id": "0078.262",
@@ -2105,7 +2105,7 @@
    "speaker": "Ayumu",
    "voice": 1506,
    "jp": "目を覚まして……。",
-   "en": ""
+   "en": "Wake up now..."
   },
   {
    "id": "0078.264",
@@ -2169,7 +2169,7 @@
    "speaker": "Ayumu",
    "voice": 1507,
    "jp": "ところで……\n花魁言葉はどうしたのかな？",
-   "en": ""
+   "en": "By the way... what happened to\nyour courtesan talk, I wonder?"
   },
   {
    "id": "0078.272",
@@ -2193,7 +2193,7 @@
    "speaker": "Ayumu",
    "voice": 1508,
    "jp": "多分、あれがあなたの夢だったんだよね？\n誰かの助けを待つ、花魁の少女のお話。",
-   "en": ""
+   "en": "I bet that was your dream, right?\nThe story of a courtesan girl\nwaiting for someone to rescue her."
   },
   {
    "id": "0078.275",
@@ -2209,7 +2209,7 @@
    "speaker": "Ayumu",
    "voice": 1509,
    "jp": "私、思うんだ。\n自分の中に閉じこもってても、\n誰も助けに来てくれないって。",
-   "en": ""
+   "en": "You know what I think? If you\nshut yourself away inside, no\none's going to come and help you."
   },
   {
    "id": "0078.277",
@@ -2217,7 +2217,7 @@
    "speaker": "Ayumu",
    "voice": 1510,
    "jp": "主だって、執事だって。",
-   "en": ""
+   "en": "Not the hero, not a butler."
   },
   {
    "id": "0078.278",
@@ -2225,7 +2225,7 @@
    "speaker": "Hayate",
    "voice": 1529,
    "jp": "西沢さん……。",
-   "en": ""
+   "en": "Nishizawa-san..."
   },
   {
    "id": "0078.279",
@@ -2257,7 +2257,7 @@
    "speaker": "Mikage?",
    "voice": 1543,
    "jp": "それに歩……ありがとう。",
-   "en": ""
+   "en": "And Ayumu... thank you."
   },
   {
    "id": "0078.283",
@@ -2265,7 +2265,7 @@
    "speaker": "Ayumu",
    "voice": 1511,
    "jp": "私も、楽しかったから。",
-   "en": ""
+   "en": "I had fun too."
   },
   {
    "id": "0078.284",
@@ -2337,7 +2337,7 @@
    "speaker": "Ayumu",
    "voice": 1512,
    "jp": "うん、大丈夫！",
-   "en": ""
+   "en": "Yeah, it'll be okay!"
   },
   {
    "id": "0078.293",
@@ -2353,7 +2353,7 @@
    "speaker": "Ayumu",
    "voice": 1513,
    "jp": "信じてるから……\n心のどこかで、覚えてるって。",
-   "en": ""
+   "en": "Because I believe... that somewhere\nin your heart, you'll remember."
   },
   {
    "id": "0078.295",
@@ -2361,7 +2361,7 @@
    "speaker": "Mikage?",
    "voice": 1544,
    "jp": "ハヤテ、歩……",
-   "en": ""
+   "en": "Hayate, Ayumu..."
   },
   {
    "id": "0078.296",
@@ -2369,7 +2369,7 @@
    "speaker": "Hayate",
    "voice": 1259,
    "jp": "だから、また……",
-   "en": ""
+   "en": "So, until next time..."
   },
   {
    "id": "0078.297",
@@ -2401,7 +2401,7 @@
    "speaker": "Ayumu",
    "voice": 1514,
    "jp": "……ハヤテ君。",
-   "en": ""
+   "en": "...Hayate-kun."
   },
   {
    "id": "0078.301",
@@ -2409,7 +2409,7 @@
    "speaker": "Ayumu",
    "voice": 1515,
    "jp": "私も忘れない。",
-   "en": ""
+   "en": "I won't forget either."
   },
   {
    "id": "0078.302",
@@ -2417,7 +2417,7 @@
    "speaker": "Ayumu",
    "voice": 1516,
    "jp": "夢の中でハヤテ君と過ごしたこと……\n寂しがりやの女の子を救った、\n冒険家歩の物語。",
-   "en": ""
+   "en": "The time I spent with you in the dream,\nHayate-kun... The story of Ayumu the\nAdventurer, who saved a lonely little girl."
   },
   {
    "id": "0078.303",
@@ -2425,7 +2425,7 @@
    "speaker": "Ayumu",
    "voice": 1517,
    "jp": "絶対に絶対に忘れないよ。",
-   "en": ""
+   "en": "I'll never, ever, ever forget it."
   }
  ]
 }
