@@ -2,9 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Width gate nearly done: R1 capacities raised, script arena raised, torture line passes, docs/boxes.tsv
-  has every group; two groups (notice, room) still measured by guess. Last build: `build/marker.iso` (factor 1);
-  `build/stress.iso` (`--marker 2.5`), `build/torture.iso`.
+- **Phase:** 6. Translate (phase 5 width gate done: every group in docs/boxes.tsv measured in game with a shot,
+  `boxes.py work/text.tsv docs/boxes.tsv` exits 0, `fit.py check` 0 problems). Last builds: `build/hayate_np_en.iso`
+  (smoke ok), `build/marker.iso` (factor 1), `build/stress.iso` (`--marker 2.5`), `build/wrap.iso` (FA panel test).
 - **Done:**
   - Step 0: template wired, hooks (`core.hooksPath tools/hooks`), `tools/check.py`, PPSSPP v2.0 + xdelta3 in `tools/`,
     selfcheck passes (`--mash-key circle`), `tools/routes/boot.txt` reaches the title menu, smoke passes, guard canary blocked.
@@ -85,15 +85,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`work/qa/torture/`). Dream windows 1-6 put text at the same x0; JP lines reach the same edge: 360 px holds.
     - warp.py `pclate:OFF` (pc jump at the route's `|`); new scenes place_116, pause_items_desc, pause_keywords,
       dpause_bN / ditems_bN / dkw_bN (dream-book pause frames; the item list there still shows book 0's items).
-- **Next (phase 5 finish):**
-  - Measure the two GUESS rows in docs/boxes.tsv: `notice` (item/keyword obtained popup, cmn5 005-009; sce op 0x0808
-    gives an item: 0087 @0x6128 `0808 0 b`; a pc jump mid-dialogue didn't take, try from a dungeon click or
-    pc at load into a script whose room is already up) and `room` (cmn5 016-023, real-world room names; capacity
-    site guessed 0x0887CFA0, 7 glyphs: find the screen, maybe the library's room prompt in 0090). Their caps in
-    eboot.py CAPS are guesses (marked). Probe with textprobe + capmap to confirm the sites.
-  - Copy each measured shot into a kept place (work/qa/boxes/<group>.png) and point docs/boxes.tsv at it, then
-    `python -X utf8 "$(python tools/skill.py)/scripts/boxes.py" work/text.tsv docs/boxes.tsv` (after
-    `tools/fit.py export`) exit 0 = phase 5 done.
+  - Phase 5 finish (this session; docs/re/vwf.md "Where cmn5 strings are drawn", "FA answer panel", "Word wrap"):
+    - Room names (cmn5 016-023): the real-world room select (square in the free roam), label bottom left, 160 px.
+      Warped states crash on square (original ISO too): scene `room_select` plays the real story path
+      (`sce:89,premash:15600`, ~25 min). Proof shot work/qa/boxes/room.png (ruler poked into RAM).
+    - Obtained banner: title cmn5 005/006 + the item / keyword **name** (not cmn5 007, which no code draws), 250 px
+      each; caps 0x088986C8 24, 0x088986D8 32 (built in every scene). Real getItem is op 0x0807 (0x0808 is
+      another op). Scenes notice_item / notice_kw (`jumplate:116:N`, manager jump from the dungeon look mode).
+    - cmn5 008/009 (no items / keywords) in the empty pause item list, 200 px (scene pause_items_none).
+    - FA answer panel (triangle in an FA battle, scenes fa_input / fa_input_kw): item / keyword name 250 px, and the
+      description in a box that wraps by itself at 160 px, 4 lines. New R1 word-wrap hook (tools/eboot.py, 0x08850D7C)
+      so English breaks at word ends; fit.py `wordwrap` groups lint the line count with the same layout
+      (tests/test_fit.py). Caps 0x08895AB0 32, 0x08895AC4 96.
+    - fit.py: a string shown in several boxes is exported/linted once per box (`ALSO`: item/kw names -> fa_name,
+      get_name; descriptions -> fa_desc), id#2 rows for boxes.py.
+- **Next (phase 6):**
   - Button bars: the build must pad each English label to its JP label width (VWF moves labels off their icons):
     implement in phase 7 insertion (fit.bar_labels gives the slots); `opt_value` budgets differ per row (45 px is the
     smallest).
@@ -101,12 +107,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     proof. Mash circle before Start in scenes.tsv when QA needs them on English builds.
   - Phase 6 notes: punctuation-only lines (~300, ………, ！？) need English punctuation (batches.py `needs_english`
     skips them); copy `assets/batches.py` into tools/ and fit its ADAPTER (NEWLINE is a real "\n"; TOKEN `[XXXX]`);
-    translators get px budgets from docs/boxes.tsv and `fit.py check` as the fit lint; the item-get notice is
-    "<item name>" + cmn5.007 (を取得しました): English must read as "<name> obtained." (suffix only).
+    translators get px budgets from docs/boxes.tsv and `fit.py check` as the fit lint (item/keyword names must fit
+    the item list, 180 px; descriptions 4 word-wrapped lines of 160 px for the FA panel, and also scroll in the
+    pause ticker, 128 glyphs). cmn5 007 (を取得しました) is drawn nowhere found: translate it plainly ("obtained").
 - **Open bugs:** none.
 - **Debug-tool limits:** a bare sNNNN warp keeps book 0, so dream scripts draw the real-world text window; each
   dream has its own window style (see dreamN_intro, items_bookN): add `book:N` to the setup when QA needs the real
-  window width/style for a dream's text (phase 5 width gate). Script entries other than 0 only via `pc:` (one sceJump in the game uses entry 1: file 220);
+  window width/style for a dream's text (phase 5 width gate). Script entries other than 0: `pc:` at load, or
+  `jumplate:F:E` from a dungeon's look mode (not the real-world free roam); the real-world room select only through
+  `premash` (warped states crash on square), docs/re/debug.md;
   PSP system save/load/message dialogs are drawn by PPSSPP (English buttons), not game text; the script map in
   `docs/re/debug.md` (which file is which ending) is from op positions and shots, still to confirm against the
   extracted text (script/sce/0081-0086.json).

@@ -51,5 +51,13 @@ viewer `omake book` / `storymap task`, animation `omakeAnime task`, sound `omake
 items `sce item`, book select `book sel`, staff roll `staff`. `warp.py` proofs: `sce` (the script thread runs the
 target, checked on load), `label:NAME`, `book:N`; the final frame must not be blank.
 
-Not covered yet: script entries other than 0 except by `pc:` (sceJump (220, 1) is the only non-zero entry used by a
-jump); the PSP system save/load dialogs are the emulator's own (English in PPSSPP), not game text.
+Script entries other than 0 (phase 5): sceJump is 0x088A1608(mgr, file, entry): needs state 1, starts the wipe
+(0x088817C4), sets state 2 and the jump. In a dungeon's look mode (the pointer that clicks hotspots, what each click
+does is a jump to an entry), poking the manager the same way works (`jumplate:F:E`, scenes notice_item / notice_kw).
+`pc:` / `pclate:` don't take in look mode or free roam (the thread waits in an op). In the real-world free roam
+neither works (state goes back to 1; calling 0x088A1608 from a hook started the wipe and stalled on it), and warped
+states crash on square (room select: 0x0884FE7C called with a garbage object, original ISO too): the room select
+needs the real story path, `sce:89,premash:15600` (New Game, prologue, 0087, ~25 min).
+
+The PSP system save/load dialogs are the emulator's own (English in PPSSPP), not game text. The save's
+SAVEDATA_DETAIL is "プレイ時間 HH：MM　N" (UTF-8 in the EBOOT, phase 7); it has no room name.

@@ -2,12 +2,13 @@
 # tools/fit.py check owns the widths. line_max = px from the text's x0 to the first thing it must not touch, read off
 # the shot (screen x = 240 + object x0). Notes: lines=N per box, glyphs=N sprites per string (R1 object capacity,
 # tools/eboot.py CAPS; a space is a glyph), bar = button bar (each label fits its JP label, fit.bar_problems),
-# ticker = scrolls sideways when longer than the screen (no px limit; glyphs is the limit). Measured on
+# ticker = scrolls sideways when longer than the screen (no px limit; glyphs is the limit), wordwrap = the box breaks
+# lines by itself at word ends (fit.word_wrap = the R1 hook in tools/eboot.py; line_max = its wrap width). Measured on
 # build/marker.iso (factor 1) and build/stress.iso (factor 2.5), probe output in work/qa/probe2 and work/qa/stress.
 #group	wrap	line_max	shot	note
 msg	px	360	work/qa/probe/prologue/final.png	lines=3 glyphs=160 dialogue window R3, x0 75, moon decoration from x 435; no auto-wrap (pre-wrap); pool tools/eboot.py POOL
 place	px	220	work/qa/probe2/place_116/final.png	lines=1 glyphs=32 dungeon place banner top left, x0 30, banner fades out at ~x 255 (one-glyph drawer 0x088516AC, VWF hook)
-room	px	220	work/qa/probe2/place_116/final.png	lines=1 glyphs=32 GUESS: cmn5 016-023 real-world room names, assumed the place banner; not seen yet
+room	px	160	work/qa/boxes/room.png	lines=1 glyphs=32 room select (square in the real-world free roam, natural New Game state): current room name on the purple ribbon bottom left, x 22, ribbon solid to x 185 (site 0x0887CFA0); ruler poked into RAM
 item_name	px	180	work/qa/probe2/ditems_b1/final.png	lines=1 glyphs=32 item list rows x0 60, scrollbar at x 250 (both frames)
 kw_name	px	180	work/qa/probe2/ditems_b1/final.png	lines=1 glyphs=32 keyword list = the item list's code and frame (sites 0x08898198)
 item_desc	px	9999	work/qa/probe2/pause_items_desc/final.png	lines=1 glyphs=128 ticker: description in the help bar (generic object 0x08896810)
@@ -17,7 +18,11 @@ pause_list	px	135	work/qa/probe2/dpause_b1/final.png	lines=1 glyphs=24 pause men
 opt_label	px	165	work/qa/stress/title_options/final.png	lines=1 glyphs=32 option labels x0 65, values start at x 240
 opt_value	px	45	work/qa/stress/title_options/final.png	lines=1 glyphs=10 values at fixed x: 小 240 (stars from 285), 大 430, speed 270/325/380, 既読/全文 and ON/OFF 290/360
 bar	px	9999	work/qa/stress/extras_sound_bgm/final.png	lines=1 glyphs=40 bar: icons at fixed x, labels padded with 　 (16 px)
-notice	px	300	work/qa/probe2/ditems_b1/final.png	lines=1 GUESS: item/keyword obtained popup (cmn5 005-009), not seen yet
+notice	px	250	work/qa/boxes/notice.png	lines=1 glyphs=24 item / keyword obtained banner title (cmn5 005/006; 007 not drawn there), x 114, wrap 256 then the rest is hidden (site 0x088986C8); scene notice_item, ruler at 0x0889888C
+get_name	px	250	work/qa/boxes/notice.png	lines=1 glyphs=32 item / keyword name, second line of the obtained banner (site 0x088986D8), as notice
+empty_list	px	200	work/qa/boxes/empty_list.png	lines=1 glyphs=24 no items / no keywords (cmn5 008/009) in the pause item list, x 40, scrollbar at x 250 (site 0x08897F28)
+fa_name	px	250	work/qa/boxes/fa_panel.png	lines=1 glyphs=32 FA answer panel (triangle in an FA battle): item / keyword name, x 26, panel edge x 287 (site 0x08895AB0)
+fa_desc	px	160	work/qa/boxes/fa_panel.png	lines=4 glyphs=96 wordwrap: FA answer panel description, the box wraps at 160 px (tools/eboot.py word-wrap hook), 4 lines show (site 0x08895AC4); stress shot work/qa/boxes/fa_panel_stress.png
 book_list	px	280	work/qa/probe2/booksel/final.png	lines=1 glyphs=32 book select rows x0 175, centred list, no frame
 sound_list	px	140	work/qa/stress/extras_sound_voice/final.png	lines=1 glyphs=32 voice / BGM rows x0 70, scrollbar at x 212
 anime_list	px	135	work/qa/probe2/extras_anime/final.png	lines=1 glyphs=24 anime rows x0 75, scrollbar at x 212

@@ -33,7 +33,8 @@ class ScenesTsv(unittest.TestCase):
             for t in f[1].split(','):
                 ok = (t in ('title', 'extras', 'items', 'booksel')
                       or re.fullmatch(r'sce:\d+', t) and 72 <= int(t[4:]) <= 420
-                      or re.fullmatch(r'pc:[0-9a-f]+', t) or re.fullmatch(r'book:[0-6]', t)
+                      or re.fullmatch(r'(pc|pclate):[0-9a-f]+', t) or re.fullmatch(r'book:[0-6]', t)
+                      or re.fullmatch(r'jumplate:\d+:\d+', t) or re.fullmatch(r'premash:\d+', t)
                       or re.fullmatch(r'books:[0-9a-f]{1,6}', t))
                 self.assertTrue(ok, f'line {n}: setup token {t!r}')
 

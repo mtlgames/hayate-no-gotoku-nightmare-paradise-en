@@ -2,7 +2,9 @@
 
 Every script/ entry belongs to one group; docs/boxes.tsv has one row per group (format: the skill's boxes.py). For
 `px` rows the budget is: line_max = px per line, note `lines=N` (lines per box) and `glyphs=N` (sprites per message:
-the dialogue window's glyph pool, tools/eboot.py POOL; a space is a glyph too). Widths: tools/engfont.py.
+the dialogue window's glyph pool, tools/eboot.py POOL; a space is a glyph too); note `wordwrap`: the box breaks lines
+at word ends by itself (word_wrap), line_max is its wrap width. A string drawn in more than one box is checked and
+exported once per box (ALSO). Widths: tools/engfont.py.
 
     python -X utf8 tools/fit.py export [OUT.tsv] [--marker]  # id, group, jp, en (default work/text.tsv) for boxes.py
     python -X utf8 tools/fit.py check                        # every non-empty en against its group's px budget
@@ -25,7 +27,7 @@ ITEM_PARTS = [(0, "item_name"), (31, "item_desc"), (62, "kw_name"), (108, "kw_de
 SPLIT = {
     "d0022-8": [(0, "pause_list"), (9, "help")],                                  # pause menu rows, help ticker
     "d0043-3": [(0, "opt_label"), (7, "help"), (16, "opt_value")],                # options screen
-    "cmn5": [(0, "unused"), (1, "bar"), (5, "notice"), (10, "book_list"), (16, "room")],
+    "cmn5": [(0, "unused"), (1, "bar"), (5, "notice"), (8, "empty_list"), (10, "book_list"), (16, "room")],
     **{f"d0061-{n}": [(0, "char_label"), (1, "anime_list")] for n in range(2, 9)},    # name on the banner, rows
 }
 # whole tables that share a box with others (same object, same budget)
@@ -36,6 +38,19 @@ SAME = {
     **{f"d0058-{n}": "sound_list" for n in range(3, 11)},
     "d0058-11": "char_label", "d0059-5": "story_title",
 }
+
+
+# groups drawn in more boxes than their own: the string is exported and linted once more per extra box (id#2, ..)
+ALSO = {
+    "item_name": ["fa_name", "get_name"], "kw_name": ["fa_name", "get_name"],   # FA answer panel, obtained banner
+    "item_desc": ["fa_desc"], "kw_desc": ["fa_desc"],                         # FA answer panel (word wrap)
+}
+
+
+def groups(rel, i, e):
+    """-> every group (box) the entry is drawn in, its own first."""
+    g = group(rel, i, e)
+    return [g] + ALSO.get(g, [])
 
 
 def group(rel, i, e):
@@ -82,6 +97,30 @@ def measure(text, widths):
     return [sum(widths.get(c, 18) for c in ln) for ln in lines], sum(len(ln) for ln in lines)
 
 
+def word_wrap(text, widths, wrap):
+    """-> (px of each line, glyph count) as the R1 word-wrap hook (tools/eboot.py) lays TEXT out in a WRAP px box:
+    a word moves to the next line when (pen - line start) + its width passes WRAP; the space before it stays on the
+    line it ends (invisible). A word wider than the box breaks inside, glyph by glyph."""
+    for k, v in engfont.SUBST.items():
+        text = text.replace(k, v)
+    out = []
+    for para in text.split("\n"):
+        pen = 0
+        for k, word in enumerate(para.split(" ")):
+            if k:
+                pen += widths.get(" ", 18)
+            if pen and pen + sum(widths.get(c, 18) for c in word) > wrap:
+                out.append(pen)
+                pen = 0
+            for c in word:
+                if pen and pen + widths.get(c, 18) > wrap:
+                    out.append(pen)
+                    pen = 0
+                pen += widths.get(c, 18)
+        out.append(pen)
+    return out, len(text.replace("\n", ""))
+
+
 def bar_labels(s):
     """Button-bar string -> [(full-width spaces before, label)]: the bar pads with 　 (16 px, the icon slots)."""
     return [(len(pad), lab) for pad, lab in re.findall(r"(　*)([^　]+)", s)]
@@ -107,27 +146,34 @@ def problems(boxes=None):
     out = []
     for rel, i, e in entries():
         en = e.get("en") or ""
-        if not en:
-            continue
-        g = group(rel, i, e)
-        b = boxes.get(g)
-        if b is None:
-            out.append(f"{e['id']}: group {g} has no row in {BOXES.name}")
-            continue
-        if b["wrap"] != "px":
-            continue
-        if "bar" in b["note"].split():
-            out += bar_problems(e, g, widths)
-            continue
+        if en:
+            for g in groups(rel, i, e):
+                out += box_problems(e, en, g, boxes.get(g), widths)
+    return out
+
+
+def box_problems(e, en, g, b, widths):
+    out = []
+    if b is None:
+        return [f"{e['id']}: group {g} has no row in {BOXES.name}"]
+    if b["wrap"] != "px":
+        return []
+    if "bar" in b["note"].split():
+        return bar_problems(e, g, widths)
+    lim = int(b["line_max"])
+    if "wordwrap" in b["note"].split():         # the box breaks lines by itself, at word ends (tools/eboot.py)
+        px, n = word_wrap(en.rstrip("\n"), widths, lim)
+        out += [f"{e['id']} ({g}): word {w!r} is wider than the box ({lim} px)" for w in en.split()
+                if measure(w, widths)[0][0] > lim]
+    else:
         px, n = measure(en.rstrip("\n"), widths)
-        lim = int(b["line_max"])
         for k, w in enumerate(px):
             if w > lim:
                 out.append(f"{e['id']} ({g}): line {k + 1} is {w} px, box {lim}")
-        if b["lines"] and len(px) > b["lines"]:
-            out.append(f"{e['id']} ({g}): {len(px)} lines, box {b['lines']}")
-        if b["glyphs"] and n > b["glyphs"]:
-            out.append(f"{e['id']} ({g}): {n} glyphs, window pool {b['glyphs']}")
+    if b["lines"] and len(px) > b["lines"]:
+        out.append(f"{e['id']} ({g}): {len(px)} lines, box {b['lines']}")
+    if b["glyphs"] and n > b["glyphs"]:
+        out.append(f"{e['id']} ({g}): {n} glyphs, window pool {b['glyphs']}")
     return out
 
 
@@ -142,15 +188,17 @@ def export(out, marker=False):
         if not e["jp"].strip("\n　") or group(rel, i, e) == "unused":    # cmn5.000: a debug test string
             continue
         en = (pick(e) if pick else e.get("en")) or ""
-        rows.append([e["id"], group(rel, i, e), e["jp"].replace("\n", "\\n"), en.replace("\n", "\\n")])
+        for k, g in enumerate(groups(rel, i, e)):     # one row per box (boxes.py: id#2 for the second box)
+            rows.append([e["id"] + (f"#{k + 1}" if k else ""), g, e["jp"].replace("\n", "\\n"),
+                         en.replace("\n", "\\n")])
     out.parent.mkdir(parents=True, exist_ok=True)
     with open(out, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t", quoting=csv.QUOTE_NONE, escapechar=None, lineterminator="\n")
         for r in rows:
             assert all("\t" not in x for x in r)
             w.writerow(r)
-    groups = sorted({r[1] for r in rows})
-    print(f"{out}: {len(rows)} strings, {len(groups)} groups: {' '.join(groups)}")
+    names = sorted({r[1] for r in rows})
+    print(f"{out}: {len(rows)} strings, {len(names)} groups: {' '.join(names)}")
 
 
 def main(argv):

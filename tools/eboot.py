@@ -27,6 +27,7 @@ ELF = ROOT / "work" / "elf" / "eboot.elf"
 BASE = 0x08804000
 SEG0_OFF = 0xC0          # file offset of segment 0 (vaddr 0)
 NCELLS = 3 * 784
+SPACE = 1797             # the English space cell: tools/engfont.py FIRST (its CHARS start at ' ')
 CAVE_SIZE = 0x1000
 POOL = int(os.environ.get("HNP_POOL", 160))   # dialogue window glyph sprites (JP: 96; a 3-line English page ~130)
 REL_TYPE = 0x700000A0
@@ -66,10 +67,15 @@ CAPS = {
     0x088723F4: 96,   # story extras title (d0059-5): 64
     0x0889E898: 32,   # place-name banner (sce place entries; one-glyph drawer 0x088516AC): 11
     0x088C2EA4: 32,   # the other 0x088516AC object (11): to identify
-    # GUESSES, not seen in game yet (counts match the strings): item / keyword obtained popups (cmn5 005-009: title
-    # <= 15, "<name>を取得しました" <= 40) and the real-world room names (cmn5 016-023, <= 7)
-    0x088957D0: 32, 0x088957E4: 64, 0x08895AB0: 32, 0x08895AC4: 64,   # 15, 40, 15, 40
-    0x0887CFA0: 32,   # 7
+    # FA answer panel (cSceFAInput, triangle in an FA battle): item / keyword name, and its description in a box that
+    # wraps by itself at 160 px (word wrap hook below), 4 lines. 0x088957D0/E4: the same pair in 0x08895630, which
+    # nothing calls (dead code).
+    0x08895AB0: 32, 0x08895AC4: 96,   # 15, 40
+    0x088957D0: 32, 0x088957E4: 96,   # 15, 40
+    # item / keyword obtained banner (0x088987E8; built in every scene, so these stay on the heap): title cmn5 005/006
+    # and the item / keyword name (the item tables; cmn5 007 is not used there)
+    0x088986C8: 24, 0x088986D8: 32,   # 9, 17
+    0x0887CFA0: 32,   # room select (square in the real world): current room name, cmn5 016-023: 7
 }
 
 
@@ -191,6 +197,62 @@ def patch(elf, widths):
         blob += code
         elf[so:so + 4] = asm(f"j {code_at:#x}", site)
         code_at += len(code)
+    # R1 word wrap (docs/re/vwf.md): an object with a wrap width (+0x60 > 0; the FA answer panel's description) breaks
+    # the line at 0x08850D7C when (pen - line start) + pitch x scale passes it, glyph by glyph, mid-word in English.
+    # The hook puts the English width there instead: a word's first glyph (after a space) adds the whole word, any
+    # other English glyph its own width, a space 0 (it may hang past the edge: invisible, and the next word breaks
+    # instead of starting its line with the space); JP cells keep the pitch. The j's delay slot (the original add.s at D80) runs
+    # first; its result is recomputed here.
+    th, tl = hi_lo(TABLE_ADDR)
+    so = SEG0_OFF + 0x08850D7C - BASE
+    assert bytes(elf[so:so + 4]) == asm("sub.s $f0, $f4, $f2", 0x08850D7C), elf[so:so + 4].hex()
+    code = asm(f"""
+        sub.s $f0, $f4, $f2
+        lw $t0, 0x68($s0)
+        lhu $t1, 0($t0)
+        andi $t1, $t1, 0x7fff
+        lui $t3, {th:#x}
+        addiu $t3, $t3, {tl}
+        sltiu $t2, $t1, {NCELLS}
+        beq $t2, $zero, jp
+        addu $t5, $t3, $t1
+        lbu $t2, 0($t5)
+        beq $t2, $zero, jp
+        addiu $t4, $zero, {SPACE}
+        beq $t1, $t4, own
+        move $t6, $zero
+        move $t6, $t2
+        lhu $t5, -2($t0)
+        andi $t5, $t5, 0x7fff
+        bne $t5, $t4, own
+        nop
+        move $t6, $zero
+    loop:
+        lhu $t1, 0($t0)
+        andi $t1, $t1, 0x7fff
+        beq $t1, $t4, own
+        sltiu $t2, $t1, {NCELLS}
+        beq $t2, $zero, own
+        addu $t5, $t3, $t1
+        lbu $t2, 0($t5)
+        beq $t2, $zero, own
+        addu $t6, $t6, $t2
+        b loop
+        addiu $t0, $t0, 2
+    own:
+        mtc1 $t6, $f6
+        cvt.s.w $f6, $f6
+        lwc1 $f7, 0x6c($s0)
+        mul.s $f6, $f6, $f7
+        j 0x08850D84
+        add.s $f0, $f0, $f6
+    jp:
+        j 0x08850D84
+        add.s $f0, $f20, $f0
+    """, code_at)
+    elf[so:so + 4] = asm(f"j {code_at:#x}", 0x08850D7C)
+    blob += code
+    code_at += len(code)
     # dialogue window glyph pool (constructor 0x088C43xx): POOL sprites of 0x2A0 bytes instead of 0x60
     words = [(0x088C448C, "addiu $v0, $zero, 0x60", f"addiu $v0, $zero, {POOL:#x}"),       # pool count
              (0x088C4508, "addiu $a2, $zero, 0xc", f"addiu $a2, $zero, {(POOL + 31) // 32 * 4:#x}"),  # bitmap

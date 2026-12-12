@@ -17,8 +17,9 @@ so the free page-2 cells 1797-2351 work as new glyphs: `tools/engfont.py` draws 
   0x08850CC0. **When the list runs out the rest of the string is silently dropped**: each R1 object has a glyph
   capacity.
 - 0x08850CC0 draws one glyph at pen (+0x50, +0x54) and advances x by pitch (+0x44, 16.0 in every menu seen) x scale
-  (+0x6C). Auto-wrap when +0x60 > 0 (pixel width, kinsoku checks 0x08850AE4); every object seen has +0x60 = -1:
-  no wrap. VWF hook at 0x08850E94.
+  (+0x6C). Auto-wrap when +0x60 > 0 (pixel width, kinsoku checks 0x08850AE4); every object seen has +0x60 = -1
+  (no wrap) except the FA answer panel's description (160) and the obtained banner (256): word wrap below. VWF hook
+  at 0x08850E94.
 - **Capacity:** `0x08852690(obj, count, ?)` builds the object's pool: count x 0x2A0 bytes from the game heap. 41 call
   sites pass constants: 0x40 x7, 0xC x6, 0x1E x4, 0xF x3, 3 x3, 0xA x2, 7 x2, 0x28 x2, 0x18 x2, 0xB x2, 0x10, 0x14,
   9, 0x11, 0x48, and three from registers. Marker build shows the cut: list rows stop at 10 glyphs ("d0061-2.00"),
@@ -40,6 +41,34 @@ so the free page-2 cells 1797-2351 work as new glyphs: `tools/engfont.py` draws 
   0x0889E6BC and 0x088C2304; objects built at 0x0889E898 and 0x088C2EA4 (11 glyphs each). One of them is the dungeon
   place-name banner (top left, sce `place` entries).
 - Number fields: 0x08851530 draws a value digit by digit with cells 1-10 (full-width ０-９), same pitch: not hooked.
+- **Word wrap (verified, phase 5):** the one object family with a wrap width is the FA answer panel's description
+  (+0x60 = 160; obj+0x30 & 0x8000 set). 0x08850CF8.. checks kinsoku (0x08850AE4) and at 0x08850D7C breaks the line
+  (0x08850A6C) when (pen - line start) + pitch x scale > wrap: glyph by glyph, so English broke mid-word ("The q|uick").
+  `tools/eboot.py` hooks 0x08850D7C: an English glyph after a space adds its whole word's width, other English
+  glyphs their own, a space 0 (it hangs at the line end), JP cells the pitch. The banner's objects (wrap 256) go
+  through it too. `tools/fit.py word_wrap` is the same layout for the lint (test_fit pins one in-game layout).
+
+## Where cmn5 (cmn.bin sub 5) strings are drawn (verified, phase 5)
+
+The table loads at boot (0x08D81F20 in JP RAM; an sce-format string file). 0x0880B190(cmn, k) returns sub k of cmn.bin
+(cmn = *(*0x089FBDE8)+0x40); 0x0880B1F0(table, i) returns string i. Callers by index:
+- 001-004 button bars: 0x0889F7D4(obj, i) and others (marker build shows them).
+- 005/006 the obtained banner title, 0x088987E8(banner, kind 0/1, item index) at (-126, -44); its second line is the
+  item / keyword **name** from the item tables (kw: index + 0x3E) at (-126, -28). Both wrap at 256 px. 007
+  (を取得しました) is not drawn there: no caller found (dead?). Objects built at boot in every scene: 0x088986C8 (9),
+  0x088986D8 (17). Getting a real item: op 0x0807 \getItem(kind, id) (handler 0x088B2C80; 0x0808 is another op).
+- 008/009 "no items / keywords" in the pause item list: index 8 + list kind (+0x3C8), site 0x08897F28 (24), x 40.
+- 010-015 book select rows (0x0888952C: 0xA + book).
+- 016-023 room select (cRealRoom, square in the real-world free roam): 0x088799C4 sets the label from index
+  0x10 + room (+0xD00), site 0x0887CFA0 (7), bottom-left ribbon at x 22, ribbon solid to x 185. Its state init
+  0x0887CE08 is reached from the free-roam update when the pad has 0x8000 (square).
+
+## FA answer panel (cSceFAInput, verified, phase 5)
+
+Triangle while the light bulb shows in an FA battle opens a panel top left: the item / keyword picture, its name
+(site 0x08895AB0, 15, x 26 to the panel edge at 287) and its description (site 0x08895AC4, 40, x0 -120, wrap 160,
+4 lines show; a 5th is hidden). JP descriptions are <= 43 glyphs, 10 per line. Constructor 0x08895910 (called from
+0x0889196C, heap label cSceFAInput); 0x08895630 is a twin nothing calls.
 
 ## Renderer R3: the dialogue window (verified)
 

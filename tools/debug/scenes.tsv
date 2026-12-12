@@ -63,6 +63,12 @@ fa_block4	sce:309	-	600	0		FA battle
 fa_block5	sce:357	-	600	0		FA battle
 fa_block6	sce:408	-	600	0		FA battle
 fa_lost	sce:152	-	1500	30		FA battle mashed to its failure screen
+pause_items_none	sce:87	200 -;10 start;120 -;10 circle;180 -	60	0	label:system menu	pause > items with no item owned (cmn5 008)
+room_select	sce:89,premash:15600	20 -;10 square;100 -	30	0	label:cRealRoom	real-world room select (square in the free roam after 0087): current room name bottom left (cmn5 016-023)
+notice_kw	sce:116,book:1,jumplate:116:8	500 -|	640	25		keyword obtained banner (cmn5 006 + name + 007): 0116 entry 8 (\getItem 1 40) queued from the dungeon look mode
+notice_item	sce:116,book:1,jumplate:116:10	500 -|	900	25		item obtained banner (cmn5 005 + name + 007): 0116 entry 10 (\getItem 0 40)
+fa_input	sce:152,items	650 -;10 triangle;100 -;10 down;50 -	30	0	label:cSceFAInput	FA answer panel (triangle at the light bulb): item name + self-wrapping description
+fa_input_kw	sce:152,items	650 -;10 triangle;100 -;10 ltrigger;60 -;10 down;50 -	30	0	label:cSceFAInput	FA answer panel, keyword tab (L)
 ending_dispatch	sce:80	-	600	0		ending selector (\ending, then sceJump 0081-0086)
 ending_81	sce:81	-	360	0		ending event scene
 ending_82	sce:82	-	360	0		ending event scene

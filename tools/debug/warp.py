@@ -15,6 +15,12 @@ A scene (tools/debug/scenes.tsv row) is: setup, route, frames, proof.
            items      every item of every book owned (pause menu > アイテム lists them all)
            pc:OFF     continue the script at file offset OFF (hex, an instruction start) right after the load
            pclate:OFF the same at the route's '|' (after its first part: the room has loaded by then)
+           jumplate:F:E  at the route's '|', queue a script jump to file F entry E (manager +0x1538/+0x1534, state
+                      2, what sceJump 0x088A1608 does): takes in a dungeon's look mode (pointer), not in the
+                      real-world free roam
+           premash:N  before the route, N frames pressing circle every 8: plays a story stretch for real (sce:89
+                      premash:15600 = prologue + 0087 to the real-world free roam; warped states crash on its
+                      room select)
   route  emu.py route syntax (';' between steps), played after the setup
   frames frames to run after the route (default 60); --mash presses circle every N of them
   proof  comma list, all must hold: sce (the script thread runs file N; implied by sce:N, checked on load),
@@ -122,6 +128,10 @@ def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='
                 s.w32(s.r32(SYS_DATA) + 0x1BCC, int(x[6:], 16))
         if 'items' in setup:
             s.write(g + 0x1338, b'\xff' * 0x70)
+        for x in setup:
+            if x.startswith('premash:'):   # play a story stretch: circle every 8 frames
+                for _ in range(int(x[8:]) // 8):
+                    s.press('circle', 4); s.wait(4)
         t0 = s.f
         before, _, after = route.partition('|')
 
@@ -138,6 +148,10 @@ def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='
             if x.startswith('pclate:'):   # pc: after the route's first part (the room is loaded by then)
                 th = s.r32(s.r32(SCE_MGR) + 0x10)
                 s.w32(th + 0x28, s.r32(th + 0x18) + int(x[7:], 16))
+            if x.startswith('jumplate:'):   # FILE:ENTRY: queue a script jump (manager state 2) at the route's '|'
+                f_, e_ = (int(v) for v in x[9:].split(':'))
+                m = s.r32(SCE_MGR)
+                s.w32(m + 0x1538, f_); s.w32(m + 0x1534, e_); s.w8(m + 5, 0); s.w8(m + 4, 2)
         play(after)
         t = 0
         while t < frames:
