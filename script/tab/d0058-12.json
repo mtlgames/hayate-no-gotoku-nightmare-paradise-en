@@ -6,31 +6,31 @@
    "id": "d0058-12.000",
    "form": "str",
    "jp": "ボイスを再生します",
-   "en": ""
+   "en": "Play voices."
   },
   {
    "id": "d0058-12.001",
    "form": "str",
    "jp": "ＢＧＭを再生します",
-   "en": ""
+   "en": "Play the BGM."
   },
   {
    "id": "d0058-12.002",
    "form": "str",
    "jp": "再生したいボイスを選択できます",
-   "en": ""
+   "en": "Choose the voice you want to play."
   },
   {
    "id": "d0058-12.003",
    "form": "str",
    "jp": "再生したいＢＧＭを選択できます",
-   "en": ""
+   "en": "Choose the BGM track you want to play."
   },
   {
    "id": "d0058-12.004",
    "form": "str",
    "jp": "ＢＧＭの連続再生をします",
-   "en": ""
+   "en": "Play the BGM tracks continuously."
   }
  ]
 }

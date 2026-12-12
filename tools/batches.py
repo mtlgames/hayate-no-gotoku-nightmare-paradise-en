@@ -147,7 +147,7 @@ def limit_label(entry):
     for g in entry.get("_groups") or []:
         b = _boxes().get(g)
         if b:
-            note = b["note"].split()
+            note = pxfit.tags(b)
             if "bar" in note:
                 what = "button bar (keep the 　 runs; each label fits its JP label)"
             elif b["line_max"] == "9999":

@@ -6,37 +6,37 @@
    "id": "d0061-8.000",
    "form": "str",
    "jp": "ミカゲ",
-   "en": ""
+   "en": "Mikage"
   },
   {
    "id": "d0061-8.001",
    "form": "str",
    "jp": "喜び",
-   "en": ""
+   "en": "Happy"
   },
   {
    "id": "d0061-8.002",
    "form": "str",
    "jp": "困惑",
-   "en": ""
+   "en": "Confused"
   },
   {
    "id": "d0061-8.003",
    "form": "str",
    "jp": "悲しみ",
-   "en": ""
+   "en": "Sad"
   },
   {
    "id": "d0061-8.004",
    "form": "str",
    "jp": "怒る",
-   "en": ""
+   "en": "Angry"
   },
   {
    "id": "d0061-8.005",
    "form": "str",
    "jp": "照れ",
-   "en": ""
+   "en": "Shy"
   }
  ]
 }

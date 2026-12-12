@@ -12,73 +12,73 @@
    "id": "d0050-0.001",
    "form": "str",
    "jp": "ナギの夢の本",
-   "en": ""
+   "en": "Dream Book: Nagi"
   },
   {
    "id": "d0050-0.002",
    "form": "str",
    "jp": "マリアの夢の本",
-   "en": ""
+   "en": "Dream Book: Maria"
   },
   {
    "id": "d0050-0.003",
    "form": "str",
    "jp": "ヒナギクの夢の本",
-   "en": ""
+   "en": "Dream Book: Hinagiku"
   },
   {
    "id": "d0050-0.004",
    "form": "str",
    "jp": "咲夜の夢の本",
-   "en": ""
+   "en": "Dream Book: Sakuya"
   },
   {
    "id": "d0050-0.005",
    "form": "str",
    "jp": "伊澄の夢の本",
-   "en": ""
+   "en": "Dream Book: Isumi"
   },
   {
    "id": "d0050-0.006",
    "form": "str",
    "jp": "歩の夢の本",
-   "en": ""
+   "en": "Dream Book: Ayumu"
   },
   {
    "id": "d0050-0.007",
    "form": "str",
    "jp": "宝玉（小）",
-   "en": ""
+   "en": "Small Orb"
   },
   {
    "id": "d0050-0.008",
    "form": "str",
    "jp": "宝玉（小）",
-   "en": ""
+   "en": "Small Orb"
   },
   {
    "id": "d0050-0.009",
    "form": "str",
    "jp": "宝玉（大）",
-   "en": ""
+   "en": "Large Orb"
   },
   {
    "id": "d0050-0.010",
    "form": "str",
    "jp": "宝玉（大）",
-   "en": ""
+   "en": "Large Orb"
   },
   {
    "id": "d0050-0.011",
    "form": "str",
    "jp": "赤い本",
-   "en": ""
+   "en": "Red Book"
   },
   {
    "id": "d0050-0.012",
    "form": "str",
    "jp": "青い本",
-   "en": ""
+   "en": "Blue Book"
   },
   {
    "id": "d0050-0.013",
@@ -126,37 +126,37 @@
    "id": "d0050-0.020",
    "form": "str",
    "jp": "ビキニアーマー",
-   "en": ""
+   "en": "Bikini Armor"
   },
   {
    "id": "d0050-0.021",
    "form": "str",
    "jp": "中世欧州で流行ったドレス",
-   "en": ""
+   "en": "Medieval Ball Gown"
   },
   {
    "id": "d0050-0.022",
    "form": "str",
    "jp": "超萌え萌えテニスウェア",
-   "en": ""
+   "en": "Moe Moe Tennis Wear"
   },
   {
    "id": "d0050-0.023",
    "form": "str",
    "jp": "お笑い芸人メイド服",
-   "en": ""
+   "en": "Comedy Maid Outfit"
   },
   {
    "id": "d0050-0.024",
    "form": "str",
    "jp": "呪いの十二単",
-   "en": ""
+   "en": "Cursed Junihitoe"
   },
   {
    "id": "d0050-0.025",
    "form": "str",
    "jp": "虎縞ビキニ",
-   "en": ""
+   "en": "Tiger-Stripe Bikini"
   },
   {
    "id": "d0050-0.026",
@@ -198,73 +198,73 @@
    "id": "d0050-0.032",
    "form": "str",
    "jp": "ナギの夢を描いた本。どんな物語なんだろう？",
-   "en": ""
+   "en": "A book telling Nagi's dream. What could the story be?"
   },
   {
    "id": "d0050-0.033",
    "form": "str",
    "jp": "マリアの夢を描いた本。どんな物語なんだろう？",
-   "en": ""
+   "en": "A book telling Maria's dream. What could the story be?"
   },
   {
    "id": "d0050-0.034",
    "form": "str",
    "jp": "ヒナギクの夢を描いた本。どんな物語なんだろう？",
-   "en": ""
+   "en": "A book telling Hinagiku's dream. What could the story be?"
   },
   {
    "id": "d0050-0.035",
    "form": "str",
    "jp": "咲夜の夢を描いた本。どんな物語なんだろう？",
-   "en": ""
+   "en": "A book telling Sakuya's dream. What could the story be?"
   },
   {
    "id": "d0050-0.036",
    "form": "str",
    "jp": "伊澄の夢を描いた本。どんな物語なんだろう？",
-   "en": ""
+   "en": "A book telling Isumi's dream. What could the story be?"
   },
   {
    "id": "d0050-0.037",
    "form": "str",
    "jp": "歩の夢を描いた本。どんな物語なんだろう？",
-   "en": ""
+   "en": "A book telling Ayumu's dream. What could the story be?"
   },
   {
    "id": "d0050-0.038",
    "form": "str",
    "jp": "緑色の珠。書庫の仕掛けを解く事が出来る",
-   "en": ""
+   "en": "A green orb. It can unlock a mechanism in the library."
   },
   {
    "id": "d0050-0.039",
    "form": "str",
    "jp": "緑色の珠。書庫の仕掛けを解く事が出来る",
-   "en": ""
+   "en": "A green orb. It can unlock a mechanism in the library."
   },
   {
    "id": "d0050-0.040",
    "form": "str",
    "jp": "赤色の珠。書庫の仕掛けを解く事が出来る",
-   "en": ""
+   "en": "A red orb. It can unlock a mechanism in the library."
   },
   {
    "id": "d0050-0.041",
    "form": "str",
    "jp": "赤色の珠。書庫の仕掛けを解く事が出来る",
-   "en": ""
+   "en": "A red orb. It can unlock a mechanism in the library."
   },
   {
    "id": "d0050-0.042",
    "form": "str",
    "jp": "何も書かれていない表紙の赤い本",
-   "en": ""
+   "en": "A red book with nothing written on its cover."
   },
   {
    "id": "d0050-0.043",
    "form": "str",
    "jp": "何も書かれていない表紙の青い本",
-   "en": ""
+   "en": "A blue book with nothing written on its cover."
   },
   {
    "id": "d0050-0.044",
@@ -312,37 +312,37 @@
    "id": "d0050-0.051",
    "form": "str",
    "jp": "ビキニと鎧を組み合わせた衣装。実用性より見た目を重要視している。",
-   "en": ""
+   "en": "Bikini meets armor. Built for looks rather than for protection."
   },
   {
    "id": "d0050-0.052",
    "form": "str",
    "jp": "中世欧州で流行ったと言われたドレス。舞踏会などで使われていたらしい。",
-   "en": ""
+   "en": "A dress once all the rage in medieval Europe. Worn to balls, it seems."
   },
   {
    "id": "d0050-0.053",
    "form": "str",
    "jp": "スコートが非常に短くて、着た本人が頬を染めるところに萌えを感じるテニスウェアらしい……",
-   "en": ""
+   "en": "Tennis wear with a tiny skirt. The moe is in the wearer's blush, they say..."
   },
   {
    "id": "d0050-0.054",
    "form": "str",
    "jp": "メイド服と漫才衣装を組み合わせた服。ツッコミもお掃除も完璧にこなす",
-   "en": ""
+   "en": "Maid outfit meets comedy gear. Aces both tsukkomi and cleaning."
   },
   {
    "id": "d0050-0.055",
    "form": "str",
    "jp": "呪われているかもしれない十二単。肩の辺りがずっしりと重くなる",
-   "en": ""
+   "en": "A junihitoe, maybe cursed. Your shoulders feel so heavy..."
   },
   {
    "id": "d0050-0.056",
    "form": "str",
    "jp": "ジャングルの原住民のステイタス、虎縞をあしらった女性用の服",
-   "en": ""
+   "en": "Tiger-stripe wear for women: a status symbol in the jungle."
   },
   {
    "id": "d0050-0.057",

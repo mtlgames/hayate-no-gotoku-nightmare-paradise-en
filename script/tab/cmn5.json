@@ -6,145 +6,145 @@
    "id": "cmn5.000",
    "form": "str",
    "jp": "てすとめせーじ\nてすとめせーじ\n",
-   "en": ""
+   "en": "Test message\nTest message\n"
   },
   {
    "id": "cmn5.001",
    "form": "str",
    "jp": "　　選択　　決定　　戻る",
-   "en": ""
+   "en": "　　Pick　　OK　　Back"
   },
   {
    "id": "cmn5.002",
    "form": "str",
    "jp": "　　　　　　選択　　戻る",
-   "en": ""
+   "en": "　　　　　　Pick　　Back"
   },
   {
    "id": "cmn5.003",
    "form": "str",
    "jp": "　　　　　　　　　　戻る",
-   "en": ""
+   "en": "　　　　　　　　　　Back"
   },
   {
    "id": "cmn5.004",
    "form": "str",
    "jp": "　　選択　　再生　　戻る",
-   "en": ""
+   "en": "　　Pick　　Play　　Back"
   },
   {
    "id": "cmn5.005",
    "form": "str",
    "jp": "アイテム取得",
-   "en": ""
+   "en": "Item Obtained"
   },
   {
    "id": "cmn5.006",
    "form": "str",
    "jp": "キーワード取得",
-   "en": ""
+   "en": "Keyword Obtained"
   },
   {
    "id": "cmn5.007",
    "form": "str",
    "jp": "を取得しました",
-   "en": ""
+   "en": "obtained."
   },
   {
    "id": "cmn5.008",
    "form": "str",
    "jp": "アイテムを持っていません",
-   "en": ""
+   "en": "You have no items."
   },
   {
    "id": "cmn5.009",
    "form": "str",
    "jp": "キーワードを持っていません",
-   "en": ""
+   "en": "You have no keywords."
   },
   {
    "id": "cmn5.010",
    "form": "str",
    "jp": "ナギの夢に入る",
-   "en": ""
+   "en": "Enter Nagi's Dream"
   },
   {
    "id": "cmn5.011",
    "form": "str",
    "jp": "マリアの夢に入る",
-   "en": ""
+   "en": "Enter Maria's Dream"
   },
   {
    "id": "cmn5.012",
    "form": "str",
    "jp": "ヒナギクの夢に入る",
-   "en": ""
+   "en": "Enter Hinagiku's Dream"
   },
   {
    "id": "cmn5.013",
    "form": "str",
    "jp": "咲夜の夢に入る",
-   "en": ""
+   "en": "Enter Sakuya's Dream"
   },
   {
    "id": "cmn5.014",
    "form": "str",
    "jp": "伊澄の夢に入る",
-   "en": ""
+   "en": "Enter Isumi's Dream"
   },
   {
    "id": "cmn5.015",
    "form": "str",
    "jp": "歩の夢に入る",
-   "en": ""
+   "en": "Enter Ayumu's Dream"
   },
   {
    "id": "cmn5.016",
    "form": "str",
    "jp": "ナギの部屋",
-   "en": ""
+   "en": "Nagi's Room"
   },
   {
    "id": "cmn5.017",
    "form": "str",
    "jp": "マリアの部屋",
-   "en": ""
+   "en": "Maria's Room"
   },
   {
    "id": "cmn5.018",
    "form": "str",
    "jp": "ヒナギクの部屋",
-   "en": ""
+   "en": "Hinagiku's Room"
   },
   {
    "id": "cmn5.019",
    "form": "str",
    "jp": "咲夜の部屋",
-   "en": ""
+   "en": "Sakuya's Room"
   },
   {
    "id": "cmn5.020",
    "form": "str",
    "jp": "伊澄の部屋",
-   "en": ""
+   "en": "Isumi's Room"
   },
   {
    "id": "cmn5.021",
    "form": "str",
    "jp": "歩の部屋",
-   "en": ""
+   "en": "Ayumu's Room"
   },
   {
    "id": "cmn5.022",
    "form": "str",
    "jp": "第一書庫",
-   "en": ""
+   "en": "First Library"
   },
   {
    "id": "cmn5.023",
    "form": "str",
    "jp": "第二書庫",
-   "en": ""
+   "en": "Second Library"
   }
  ]
 }

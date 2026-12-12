@@ -83,12 +83,39 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 夢の本 | Dream Book | | ナギの夢の本 = Nagi's Dream Book | |
-| 夢物語 | Dream Tale | | story extras: ナギの夢物語 = Nagi's Dream Tale | |
+| 夢の本 | Dream Book | | item names: ナギの夢の本 = "Dream Book: Nagi" (the 180 px list); in dialogue "Nagi's Dream Book" | |
+| 夢物語 | Tale | | story extras banner (130 px): ナギの夢物語 = "Nagi's Tale" | |
 | キーワード | keyword | | the second kind of collectible (pause menu) | |
 | 執事 | butler | | | |
 | 生徒会長 | student council president | | Hinagiku | |
 | 魔王 | Demon Lord | | Nagi's dream (fantasy RPG) | Maou |
 | 勇者 | hero | | | |
+| お嬢様勇者 | Lady Hero | | Nagi's title in her RPG dream | |
+| 武装神姫 | Busou Shinki / Shinki | | real figure line (Konami) Nagi parodies when she transforms; "Shinki" alone only in the 135 px anime list | |
+| ジーク・ナギン | Sieg Nagin | | parody of "Sieg Zeon" | |
+| 借金執事 | Debt Butler | | Hayate's nickname (his huge debt) | |
+| 執事騎士 | Butler Knight | | | |
+| エイト | Eight | | the robot from the series | |
+| 怪盗義賊団 | Phantom Thieves | | Sakuya's dream: her gang of Robin Hood-style thieves ("noble" where the line stresses it) | |
+| 怪盗 | phantom thief | | | |
+| 名探偵 | great detective | | Isumi's dream | |
+| 万博 | World's Fair | | Isumi's dream (Paris); 万博会場 = the fairgrounds | Expo |
+| ロマンチックストーン | Romantic Stone | | Ayumu's dream treasure (also a 3D prop); 甲 = A, 乙 = B | |
+| ナギお嬢様 | Lady Nagi | | how Saki and Tama say it | |
+| 宝玉 | Orb | | 宝玉（小）Small Orb, 宝玉（大）Large Orb | |
+| ビキニアーマー | Bikini Armor | | costume item | |
+| 十二単 | junihitoe | | 呪いの十二単 = Cursed Junihitoe | |
+| 虎縞 | tiger-stripe | | 虎縞ビキニ = Tiger-Stripe Bikini | |
+| バラバラスパナ | Breakdown Wrench | | | |
+| ロト５の剣 | Sword of Lotto | | parody of the Sword of Loto | |
+| ゆきだおれ一郎 | Yukidaore Ichiro / Yukidaore | | "Yukidaore" alone in the 180 px item name; parody of Kuidaore Taro; his glasses are an item | |
+| ハリセン | harisen | | the paper fan for comic smacks | |
+| オーバーテクノロジー | over-technology | | | |
+| 巻田 | Makita | | | |
+| 国枝 | Kunieda | | | |
+
+Item and keyword names: the wave-0 English is in script/tab/d0050-0..d0056-0.json (ids .000-.030 item names,
+.031-.061 item descriptions, .062-.107 keyword names, .108- keyword descriptions). When dialogue names an item or
+keyword, use the same English: Grep those files for the Japanese.
 
 ## Decisions from earlier batches

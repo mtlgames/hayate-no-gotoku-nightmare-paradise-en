@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (phase 5 width gate done: every group in docs/boxes.tsv measured in game with a shot,
+- **Phase:** 6. Translate in progress (phase 5 width gate done: every group in docs/boxes.tsv measured in game with a shot,
   `boxes.py work/text.tsv docs/boxes.tsv` exits 0, `fit.py check` 0 problems). Last builds: `build/hayate_np_en.iso`
   (smoke ok), `build/marker.iso` (factor 1), `build/stress.iso` (`--marker 2.5`), `build/wrap.iso` (FA panel test).
 - **Done:**
@@ -99,6 +99,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (tests/test_fit.py). Caps 0x08895AB0 32, 0x08895AC4 96.
     - fit.py: a string shown in several boxes is exported/linted once per box (`ALSO`: item/kw names -> fa_name,
       get_name; descriptions -> fa_desc), id#2 rows for boxes.py.
+- **Phase 6 progress** (work/ is gitignored: batch files live only on this machine; merged English is in script/):
+  - `tools/batches.py` fitted: script/ JSON real "\n" <-> `\n` in batches; box = fit.py group, width = fit.box_problems
+    (px), eboot/sfo = UTF-8 bytes; `autowrap` pre-wraps msg to 360 px, balanced; dup_key: a msg/place line repeated by
+    the same speaker is batched once and merge copies it (5,487 copies); `split [GLOB..]` limits to script paths.
+  - glossary.md (rulings, voice table, names), docs/synopsis.md (17 chapters, `chapters` covers every entry),
+    translator/reviewer/story briefs filled, docs/style-reference.md from the pilot; D8 Milady, D9 Mikage/Sakuya voice.
+  - b001-b002: prologue 0089 pilot (controller), merged, checked in game (work/qa/pilot/sheet_2.png).
+  - b003-b009: wave 0 (tab/*, eboot, sfo) with one translator agent.
+  - Then: merge, NEW TERMs into glossary, `batches.py terms`, split dialogue in story order, translator agents
+    (3-5 batches each, ~4 at a time), per-batch review via review_agent.py (claude), fixes, story pass per chapter.
 - **Next (phase 6):**
   - Button bars: the build must pad each English label to its JP label width (VWF moves labels off their icons):
     implement in phase 7 insertion (fit.bar_labels gives the slots); `opt_value` budgets differ per row (45 px is the

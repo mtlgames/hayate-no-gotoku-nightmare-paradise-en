@@ -6,31 +6,31 @@
    "id": "d0057-3.000",
    "form": "str",
    "jp": "ＣＧを鑑賞します",
-   "en": ""
+   "en": "View the CG gallery."
   },
   {
    "id": "d0057-3.001",
    "form": "str",
    "jp": "ストーリーを鑑賞します",
-   "en": ""
+   "en": "View the story."
   },
   {
    "id": "d0057-3.002",
    "form": "str",
    "jp": "アニメーションを鑑賞します",
-   "en": ""
+   "en": "View the animations."
   },
   {
    "id": "d0057-3.003",
    "form": "str",
    "jp": "サウンドを鑑賞します",
-   "en": ""
+   "en": "Listen to the sounds."
   },
   {
    "id": "d0057-3.004",
    "form": "str",
    "jp": "サウンドを鑑賞します",
-   "en": ""
+   "en": "Listen to the sounds."
   }
  ]
 }

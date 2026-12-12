@@ -6,43 +6,43 @@
    "id": "d0061-9.000",
    "form": "str",
    "jp": "ナギのアニメーションを鑑賞できます。",
-   "en": ""
+   "en": "View Nagi's animations."
   },
   {
    "id": "d0061-9.001",
    "form": "str",
    "jp": "マリアのアニメーションを鑑賞できます。",
-   "en": ""
+   "en": "View Maria's animations."
   },
   {
    "id": "d0061-9.002",
    "form": "str",
    "jp": "ヒナギクのアニメーションを鑑賞できます。",
-   "en": ""
+   "en": "View Hinagiku's animations."
   },
   {
    "id": "d0061-9.003",
    "form": "str",
    "jp": "咲夜のアニメーションを鑑賞できます。",
-   "en": ""
+   "en": "View Sakuya's animations."
   },
   {
    "id": "d0061-9.004",
    "form": "str",
    "jp": "伊澄のアニメーションを鑑賞できます。",
-   "en": ""
+   "en": "View Isumi's animations."
   },
   {
    "id": "d0061-9.005",
    "form": "str",
    "jp": "歩のアニメーションを鑑賞できます。",
-   "en": ""
+   "en": "View Ayumu's animations."
   },
   {
    "id": "d0061-9.006",
    "form": "str",
    "jp": "ミカゲのアニメーションを鑑賞できます。",
-   "en": ""
+   "en": "View Mikage's animations."
   }
  ]
 }

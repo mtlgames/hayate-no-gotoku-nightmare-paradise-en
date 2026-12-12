@@ -6,25 +6,25 @@
    "id": "d0058-13.000",
    "form": "str",
    "jp": "　停止　　　　キャラ変更　　選択　　決定　　戻る",
-   "en": ""
+   "en": "　Stop　　　　Change　　Pick　　OK　　Back"
   },
   {
    "id": "d0058-13.001",
    "form": "str",
    "jp": "　　　　　　　キャラ変更　　選択　　決定　　戻る",
-   "en": ""
+   "en": "　　　　　　　Change　　Pick　　OK　　Back"
   },
   {
    "id": "d0058-13.002",
    "form": "str",
    "jp": "連続再生　　　　キャラ変更　　選択　　決定　　戻る",
-   "en": ""
+   "en": "Play All　　　　Change　　Sel.　　OK　　Back"
   },
   {
    "id": "d0058-13.003",
    "form": "str",
    "jp": "次の曲　　連続再生解除",
-   "en": ""
+   "en": "Next　　Stop Play All"
   }
  ]
 }

@@ -8,25 +8,25 @@
    "id": "d0003-8.000",
    "form": "str",
    "jp": "初めから遊びます",
-   "en": ""
+   "en": "Start a new game."
   },
   {
    "id": "d0003-8.001",
    "form": "str",
    "jp": "データをロードして、続きから遊びます",
-   "en": ""
+   "en": "Load your data and continue where you left off."
   },
   {
    "id": "d0003-8.002",
    "form": "str",
    "jp": "各種設定を変更できます",
-   "en": ""
+   "en": "Change various settings."
   },
   {
    "id": "d0003-8.003",
    "form": "str",
    "jp": "最後まで遊んでくれてありがとう",
-   "en": ""
+   "en": "Thank you for playing all the way to the end!"
   }
  ]
 }

@@ -6,43 +6,43 @@
    "id": "d0053-0.000",
    "form": "str",
    "jp": "一般的なラケット",
-   "en": ""
+   "en": "Ordinary Racket"
   },
   {
    "id": "d0053-0.001",
    "form": "str",
    "jp": "救急箱",
-   "en": ""
+   "en": "First-Aid Kit"
   },
   {
    "id": "d0053-0.002",
    "form": "str",
    "jp": "和風ラケット",
-   "en": ""
+   "en": "Japanese Racket"
   },
   {
    "id": "d0053-0.003",
    "form": "str",
    "jp": "おそろいのお守り",
-   "en": ""
+   "en": "Matching Charms"
   },
   {
    "id": "d0053-0.004",
    "form": "str",
    "jp": "大会のポスター",
-   "en": ""
+   "en": "Tournament Poster"
   },
   {
    "id": "d0053-0.005",
    "form": "str",
    "jp": "テニスボール",
-   "en": ""
+   "en": "Tennis Balls"
   },
   {
    "id": "d0053-0.006",
    "form": "str",
    "jp": "ダンボール箱",
-   "en": ""
+   "en": "Cardboard Box"
   },
   {
    "id": "d0053-0.007",
@@ -192,43 +192,43 @@
    "id": "d0053-0.031",
    "form": "str",
    "jp": "マリアがハヤテのために準備した広く流通している一般的なラケット",
-   "en": ""
+   "en": "A common, widely sold racket Maria got ready for Hayate."
   },
   {
    "id": "d0053-0.032",
    "form": "str",
    "jp": "薬品や包帯テーピングなどが詰まった箱",
-   "en": ""
+   "en": "A box packed with medicine, bandages and tape."
   },
   {
    "id": "d0053-0.033",
    "form": "str",
    "jp": "咲夜が巻田と国枝に命じて作らせた、無駄に豪華な装飾が施されたラケット",
-   "en": ""
+   "en": "Made by Makita and Kunieda on Sakuya's orders. Pointlessly lavish."
   },
   {
    "id": "d0053-0.034",
    "form": "str",
    "jp": "西沢さんがハヤテのために用意した、想いのこもったお守り",
-   "en": ""
+   "en": "A heartfelt charm Nishizawa-san made for Hayate."
   },
   {
    "id": "d0053-0.035",
    "form": "str",
    "jp": "テニス大会に関する告知がされているポスター",
-   "en": ""
+   "en": "A poster announcing the tennis tournament."
   },
   {
    "id": "d0053-0.036",
    "form": "str",
    "jp": "コートに置かれていたかごいっぱいのテニスボール。練習で使うかもしれない",
-   "en": ""
+   "en": "A basket full of tennis balls on the court. Good for practice, maybe."
   },
   {
    "id": "d0053-0.037",
    "form": "str",
    "jp": "控え室前にあったダンボール箱。とりあえず、現段階で使い道はわからない",
-   "en": ""
+   "en": "A cardboard box outside the waiting room. No use for it yet."
   },
   {
    "id": "d0053-0.038",
@@ -378,37 +378,37 @@
    "id": "d0053-0.062",
    "form": "str",
    "jp": "二人で優勝したい",
-   "en": ""
+   "en": "Win It Together"
   },
   {
    "id": "d0053-0.063",
    "form": "str",
    "jp": "アニメでその気にさせる",
-   "en": ""
+   "en": "Fire Up with Anime"
   },
   {
    "id": "d0053-0.064",
    "form": "str",
    "jp": "マリアさんにケガを隠す",
-   "en": ""
+   "en": "Hide It: Maria-san"
   },
   {
    "id": "d0053-0.065",
    "form": "str",
    "jp": "ヒナギクさんにケガを隠す",
-   "en": ""
+   "en": "Hide It: Hinagiku-san"
   },
   {
    "id": "d0053-0.066",
    "form": "str",
    "jp": "準決勝の相手は……",
-   "en": ""
+   "en": "Semifinal Foes..."
   },
   {
    "id": "d0053-0.067",
    "form": "str",
    "jp": "ヒナギクさんが一人で練習",
-   "en": ""
+   "en": "Hinagiku-san, Solo"
   },
   {
    "id": "d0053-0.068",
@@ -654,37 +654,37 @@
    "id": "d0053-0.108",
    "form": "str",
    "jp": "ヒナギクさんと一緒にこの大会で優勝したい",
-   "en": ""
+   "en": "I want to win this tournament together with Hinagiku-san."
   },
   {
    "id": "d0053-0.109",
    "form": "str",
    "jp": "『スポ根物のアニメを見せるのはどうや？』と咲夜さんが話していたな",
-   "en": ""
+   "en": "Sakuya-san said, \"How 'bout showing her a sports anime?\""
   },
   {
    "id": "d0053-0.110",
    "form": "str",
    "jp": "ケガをしていることはなるべく隠しておかないと……",
-   "en": ""
+   "en": "I have to hide my injury as best I can..."
   },
   {
    "id": "d0053-0.111",
    "form": "str",
    "jp": "ケガをしていることはなるべく隠しておかないと……",
-   "en": ""
+   "en": "I have to hide my injury as best I can..."
   },
   {
    "id": "d0053-0.112",
    "form": "str",
    "jp": "準決勝で桂先生のところに当たりそうかな？",
-   "en": ""
+   "en": "Looks like we might face Ms. Katsura's pair in the semifinals?"
   },
   {
    "id": "d0053-0.113",
    "form": "str",
    "jp": "自分から休憩と言いだしたのに一人で練習をしている",
-   "en": ""
+   "en": "She called for a break herself, yet she's practicing alone."
   },
   {
    "id": "d0053-0.114",

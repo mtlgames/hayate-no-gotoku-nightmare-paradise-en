@@ -126,6 +126,11 @@ def bar_labels(s):
     return [(len(pad), lab) for pad, lab in re.findall(r"(　*)([^　]+)", s)]
 
 
+# a bar icon (~14 px) sits at the right end of its 32 px 　　 pad, just before its label: a label may run into the
+# empty start of the next pad (work/qa/barzoom.png, from work/qa/stress/extras_sound_bgm/final.png)
+BAR_SLACK = 12
+
+
 def bar_problems(e, g, widths):
     """Button bars (note `bar`): icons are drawn at fixed x, the labels between them by 　 padding. English keeps the
     JP structure (same 　 runs) and each label fits its JP label's width (16 px a JP cell); the build pads it."""
@@ -137,7 +142,7 @@ def bar_problems(e, g, widths):
         px = measure(t, widths)[0][0]
         if k == len(jp) - 1 and px <= 120:     # the last label has no icon after it: free to the right
             continue
-        if px > 16 * len(j):
+        if px > 16 * len(j) + BAR_SLACK:
             out.append(f"{e['id']} ({g}): label {t!r} is {px} px, slot {16 * len(j)} ({j})")
     return out
 
@@ -154,16 +159,21 @@ def problems(boxes=None):
     return out
 
 
+def tags(b):
+    """The words of a boxes.tsv note, punctuation stripped ("wordwrap:" is the tag wordwrap)."""
+    return set(re.findall(r"[A-Za-z_]+", b["note"]))
+
+
 def box_problems(e, en, g, b, widths):
     out = []
     if b is None:
         return [f"{e['id']}: group {g} has no row in {BOXES.name}"]
     if b["wrap"] != "px":
         return []
-    if "bar" in b["note"].split():
+    if "bar" in tags(b):
         return bar_problems(e, g, widths)
     lim = int(b["line_max"])
-    if "wordwrap" in b["note"].split():         # the box breaks lines by itself, at word ends (tools/eboot.py)
+    if "wordwrap" in tags(b):       # the box breaks lines by itself, at word ends (tools/eboot.py)
         px, n = word_wrap(en.rstrip("\n"), widths, lim)
         out += [f"{e['id']} ({g}): word {w!r} is wider than the box ({lim} px)" for w in en.split()
                 if measure(w, widths)[0][0] > lim]

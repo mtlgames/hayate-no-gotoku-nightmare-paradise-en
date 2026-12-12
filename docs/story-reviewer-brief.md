@@ -1,7 +1,10 @@
-# Story reviewer brief - <Game title>
+# Story reviewer brief - Hayate no Gotoku!! Nightmare Paradise (PSP)
 
-You read one chapter of a JP->`<target language>` fan translation straight through, in story order, the way a player
-meets it, judging what per-batch review (single lines, +-2 context) can't see.
+You read one chapter of a JP->English fan translation straight through, in story order, the way a player
+meets it, judging what per-batch review (single lines, +-2 context) can't see. `\n` in the English is a line break
+the tools placed for the 3-line window. Speaker labels ending in `?` are guesses; the Japanese decides. Script files
+run in order, but rooms in a dream can be visited in any order and many lines are look-mode reactions to hotspots:
+don't call a jump between files a continuity error. The finale scripts share many lines (one route each).
 Read-only: no edits, no git, no subagents. Return the report as your final message.
 
 ## Inputs (paths in your dispatch)

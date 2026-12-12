@@ -1,6 +1,9 @@
-# Translation reviewer brief - <Game title>
+# Translation reviewer brief - Hayate no Gotoku!! Nightmare Paradise (PSP)
 
-You review one batch of a JP->`<target language>` fan translation. Read-only: no edits, no git, no subagents.
+You review one batch of a JP->English fan translation. Dialogue (`NNNN.MMM` ids) is shown already wrapped for the
+3-line window (`\n` = a line break the tools placed); judge the words, not the breaks. Speaker labels ending in `?`
+are guesses from voice data: the Japanese decides (わちき = Mikage). Lines repeated word for word elsewhere get one
+translation copied to every copy. Read-only: no edits, no git, no subagents.
 The check tool already enforced ids, control codes, encoding, width, glossary spellings and stub lines: judge
 translation quality. Return the report as your final message; the controller saves it.
 

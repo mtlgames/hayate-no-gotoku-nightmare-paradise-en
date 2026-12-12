@@ -27,4 +27,5 @@ book_list	px	280	work/qa/probe2/booksel/final.png	lines=1 glyphs=32 book select 
 sound_list	px	140	work/qa/stress/extras_sound_voice/final.png	lines=1 glyphs=32 voice / BGM rows x0 70, scrollbar at x 212
 anime_list	px	135	work/qa/probe2/extras_anime/final.png	lines=1 glyphs=24 anime rows x0 75, scrollbar at x 212
 char_label	px	115	work/qa/stress/extras_sound_voice/final.png	lines=1 glyphs=24 character name on the banner, x0 340-350, banner end ~x 465
+unused	px	9999	-	lines=2 cmn5.000 debug test string (てすとめせーじ): no code draws it
 story_title	px	130	work/qa/stress/extras_story/final.png	lines=1 glyphs=96 story extras: book title on the banner, x0 20, banner end ~x 150

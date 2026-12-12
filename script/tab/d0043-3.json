@@ -13,67 +13,67 @@
    "id": "d0043-3.000",
    "form": "str",
    "jp": "ＢＧＭ音量",
-   "en": ""
+   "en": "BGM Volume"
   },
   {
    "id": "d0043-3.001",
    "form": "str",
    "jp": "ＶＯＩＣＥ音量",
-   "en": ""
+   "en": "Voice Volume"
   },
   {
    "id": "d0043-3.002",
    "form": "str",
    "jp": "ＳＥ音量",
-   "en": ""
+   "en": "SE Volume"
   },
   {
    "id": "d0043-3.003",
    "form": "str",
    "jp": "メッセージスピード",
-   "en": ""
+   "en": "Text Speed"
   },
   {
    "id": "d0043-3.004",
    "form": "str",
    "jp": "スキップ機能",
-   "en": ""
+   "en": "Skip Mode"
   },
   {
    "id": "d0043-3.005",
    "form": "str",
    "jp": "オートセーブ",
-   "en": ""
+   "en": "Autosave"
   },
   {
    "id": "d0043-3.006",
    "form": "str",
    "jp": "デフォルトに戻す",
-   "en": ""
+   "en": "Restore Defaults"
   },
   {
    "id": "d0043-3.007",
    "form": "str",
    "jp": "ＢＧＭの音量を変更します。",
-   "en": ""
+   "en": "Change the BGM volume."
   },
   {
    "id": "d0043-3.008",
    "form": "str",
    "jp": "ＶＯＩＣＥの音量を変更します。",
-   "en": ""
+   "en": "Change the voice volume."
   },
   {
    "id": "d0043-3.009",
    "form": "str",
    "jp": "ＳＥの音量を変更します。",
-   "en": ""
+   "en": "Change the sound effect volume."
   },
   {
    "id": "d0043-3.010",
    "form": "str",
    "jp": "メッセージ表示速度を変更します。",
-   "en": ""
+   "en": "Change the text display speed."
   },
   {
    "id": "d0043-3.011",
@@ -85,79 +85,79 @@
    "id": "d0043-3.012",
    "form": "str",
    "jp": "システムデータのオートセーブ機能を変更します。",
-   "en": ""
+   "en": "Change the system data autosave setting."
   },
   {
    "id": "d0043-3.013",
    "form": "str",
    "jp": "全ての設定を初期状態に戻します。",
-   "en": ""
+   "en": "Restore all settings to their defaults."
   },
   {
    "id": "d0043-3.014",
    "form": "str",
    "jp": "スキップ時、既読のメッセージのみスキップします。",
-   "en": ""
+   "en": "When skipping, skip only messages you have already read."
   },
   {
    "id": "d0043-3.015",
    "form": "str",
    "jp": "スキップ時、全てのメッセージをスキップします。",
-   "en": ""
+   "en": "When skipping, skip all messages."
   },
   {
    "id": "d0043-3.016",
    "form": "str",
    "jp": "小",
-   "en": ""
+   "en": "Low"
   },
   {
    "id": "d0043-3.017",
    "form": "str",
    "jp": "大",
-   "en": ""
+   "en": "High"
   },
   {
    "id": "d0043-3.018",
    "form": "str",
    "jp": "遅い",
-   "en": ""
+   "en": "Slow"
   },
   {
    "id": "d0043-3.019",
    "form": "str",
    "jp": "普通",
-   "en": ""
+   "en": "Mid"
   },
   {
    "id": "d0043-3.020",
    "form": "str",
    "jp": "早い",
-   "en": ""
+   "en": "Fast"
   },
   {
    "id": "d0043-3.021",
    "form": "str",
    "jp": "既読",
-   "en": ""
+   "en": "Read"
   },
   {
    "id": "d0043-3.022",
    "form": "str",
    "jp": "全文",
-   "en": ""
+   "en": "All"
   },
   {
    "id": "d0043-3.023",
    "form": "str",
    "jp": "ＯＮ",
-   "en": ""
+   "en": "ON"
   },
   {
    "id": "d0043-3.024",
    "form": "str",
    "jp": "ＯＦＦ",
-   "en": ""
+   "en": "OFF"
   }
  ]
 }
