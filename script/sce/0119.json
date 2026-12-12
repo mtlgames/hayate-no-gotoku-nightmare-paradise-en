@@ -5,32 +5,32 @@
    "id": "0119.n00",
    "form": "place",
    "jp": "怪しげな洞窟\n",
-   "en": ""
+   "en": "Suspicious Cave"
   },
   {
    "id": "0119.n01",
    "form": "place",
    "jp": "ダンジョン入り口\n",
-   "en": ""
+   "en": "Dungeon Entrance"
   },
   {
    "id": "0119.n02",
    "form": "place",
    "jp": "分岐路\n",
-   "en": ""
+   "en": "Fork in the Path"
   },
   {
    "id": "0119.n03",
    "form": "place",
    "jp": "じめじめした洞窟\n",
-   "en": ""
+   "en": "Damp Cave"
   },
   {
    "id": "0119.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様。\n景色が変わりましたよ。",
-   "en": ""
+   "en": "Milady, the scenery has changed."
   },
   {
    "id": "0119.001",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 2352,
    "jp": "うむ、ハヤテよ。\n気をつけるのだぞ！",
-   "en": ""
+   "en": "Mm, Hayate. Be on your guard!"
   },
   {
    "id": "0119.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "気をつけるとは……？",
-   "en": ""
+   "en": "On my guard...?"
   },
   {
    "id": "0119.003",
@@ -53,7 +53,7 @@
    "speaker": "Nagi",
    "voice": 2353,
    "jp": "ハヤテよ……わからぬか？\n魔王のダンジョンといえばな……",
-   "en": ""
+   "en": "Hayate... Don't you get it? When it\ncomes to a Demon Lord's dungeon..."
   },
   {
    "id": "0119.004",
@@ -61,21 +61,21 @@
    "speaker": "Nagi",
    "voice": 2354,
    "jp": "壁の色が変わると\n敵が強くなるものなのだ。",
-   "en": ""
+   "en": "When the walls change color,\nthe enemies get stronger."
   },
   {
    "id": "0119.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ、そういうものですか……",
-   "en": ""
+   "en": "Um, is that how it works...?"
   },
   {
    "id": "0119.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様の夢をかなえるためにも\nあまり強い敵が出てこられても……）",
-   "en": ""
+   "en": "(For Milady's dream to come\ntrue, I'd rather not have enemies\nthat are too strong show up...)"
   },
   {
    "id": "0119.007",
@@ -83,19 +83,19 @@
    "speaker": "Nagi",
    "voice": 2355,
    "jp": "さぁ、先を急ぐぞ！",
-   "en": ""
+   "en": "Now, let's press on!"
   },
   {
    "id": "0119.008",
    "form": "msg",
    "jp": "（ココから落ちたらと思うと\nゾッとしますね……）",
-   "en": ""
+   "en": "(Just thinking about falling\nfrom here gives me chills...)"
   },
   {
    "id": "0119.009",
    "form": "msg",
    "jp": "（うわぁ、見るからに\n刺さりそうな岩がならんでいる……）",
-   "en": ""
+   "en": "(Whoa, a row of rocks that\nlook like they'd skewer you...)"
   }
  ]
 }

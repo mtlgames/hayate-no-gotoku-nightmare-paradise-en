@@ -5,7 +5,7 @@
    "id": "0157.000",
    "form": "msg",
    "jp": "（困ったなあ。\nなんとか戦わずに済まないかな？）",
-   "en": ""
+   "en": "(What a problem. Isn't there some way\nto get through this without fighting?)"
   },
   {
    "id": "0157.001",
@@ -13,7 +13,7 @@
    "speaker": "Yukiji?",
    "voice": 2845,
    "jp": "ちょ、ちょっと待ってよ。\n私、戦う気ないって！",
-   "en": ""
+   "en": "H-Hold on a sec. I told\nyou, I don't want to fight!"
   },
   {
    "id": "0157.002",
@@ -21,7 +21,7 @@
    "speaker": "Nagi",
    "voice": 2829,
    "jp": "ええい！\n往生際の悪い。\n中ボスのくせに！",
-   "en": ""
+   "en": "Bah! Don't be a sore\nloser! You're a mid-boss!"
   },
   {
    "id": "0157.003",
@@ -29,7 +29,7 @@
    "speaker": "Yukiji?",
    "voice": 2846,
    "jp": "中ボスはバイトなのよー。\nちょっと収入増やしたかっただけなの！",
-   "en": ""
+   "en": "Being a mid-boss is just a part-time\ngig! I only wanted a little extra income!"
   },
   {
    "id": "0157.004",
@@ -37,7 +37,7 @@
    "speaker": "Yukiji?",
    "voice": 2847,
    "jp": "そうだ。キミらも一緒に手下やらない？\n３人だから、えーと……\n世界の１と２分の１手に入るよ！",
-   "en": ""
+   "en": "Oh, I know. Why don't you join me as\nminions? There's three of you, so,\num... you'd get one and a half worlds!"
   },
   {
    "id": "0157.005",
@@ -45,7 +45,7 @@
    "speaker": "Nagi",
    "voice": 2830,
    "jp": "そんな訳あるか！",
-   "en": ""
+   "en": "That's not how it works!"
   },
   {
    "id": "0157.006",
@@ -53,7 +53,7 @@
    "speaker": "Yukiji?",
    "voice": 2848,
    "jp": "誰にでも出来る、\n安全で清潔なお仕事なんだって！",
-   "en": ""
+   "en": "It's safe, clean work that\nanybody can do, they said!"
   },
   {
    "id": "0157.007",
@@ -61,7 +61,7 @@
    "speaker": "Nagi",
    "voice": 2831,
    "jp": "魔王の手下が、か？",
-   "en": ""
+   "en": "Being the Demon Lord's minion?"
   },
   {
    "id": "0157.008",
@@ -69,7 +69,7 @@
    "speaker": "Yukiji?",
    "voice": 2849,
    "jp": "ええーい！\n今なら洗剤とお米もつけたげるわ！\nこれならいいでしょ！",
-   "en": ""
+   "en": "Oh, fine! Sign up now and I'll throw in\nfree detergent and rice! How's that?!"
   },
   {
    "id": "0157.009",
@@ -77,7 +77,7 @@
    "speaker": "Hayate",
    "voice": 2810,
    "jp": "はあ……。\nそんな勧誘じゃあ、\n新聞の契約だって取れませんよ。",
-   "en": ""
+   "en": "Sigh... With a pitch like that, you couldn't\neven sell a newspaper subscription."
   },
   {
    "id": "0157.010",
@@ -85,7 +85,7 @@
    "speaker": "Yukiji?",
    "voice": 2850,
    "jp": "えええ！\n魅力的な提案だと思うんだけどなー。\n時給もけっこういいんだよ",
-   "en": ""
+   "en": "Whaaat?! I thought it was a\npretty attractive offer. The\nhourly pay's pretty good, too."
   },
   {
    "id": "0157.011",
@@ -93,7 +93,7 @@
    "speaker": "Hayate",
    "voice": 2811,
    "jp": "時給制ですか。",
-   "en": ""
+   "en": "It's paid by the hour?"
   },
   {
    "id": "0157.012",
@@ -101,7 +101,7 @@
    "speaker": "Nagi",
    "voice": 2832,
    "jp": "フ……\n流石は我が騎士ハヤテ。\nよくぞ悪の誘惑に打ち勝った！",
-   "en": ""
+   "en": "Heh... As expected of my knight\nHayate. You've triumphed over\nthe temptations of evil!"
   },
   {
    "id": "0157.013",
@@ -109,7 +109,7 @@
    "speaker": "Hayate",
    "voice": 2812,
    "jp": "悪って言うほどの物でも、\nありませんでしたけどね。",
-   "en": ""
+   "en": "Not that it was evil enough\nto call it that, really."
   },
   {
    "id": "0157.014",
@@ -117,7 +117,7 @@
    "speaker": "Nagi",
    "voice": 2833,
    "jp": "だが、我々の勝利だ！",
-   "en": ""
+   "en": "But the victory is ours!"
   },
   {
    "id": "0157.015",
@@ -125,7 +125,7 @@
    "speaker": "Yukiji?",
    "voice": 2851,
    "jp": "わーい、私の負けー。\nという訳で、戦闘はご勘弁。\nこれからは心入れ替えて働くんで……。",
-   "en": ""
+   "en": "Yaaay, I lose. So, please spare me\nthe battle. I'll turn over a new\nleaf and work hard from now on..."
   },
   {
    "id": "0157.016",
@@ -133,7 +133,7 @@
    "speaker": "Nagi",
    "voice": 2834,
    "jp": "本当だろうなあ？",
-   "en": ""
+   "en": "You'd better mean it."
   },
   {
    "id": "0157.017",
@@ -141,7 +141,7 @@
    "speaker": "Yukiji?",
    "voice": 2852,
    "jp": "ハハ！　\nこの通り。\n魔王一味からは足抜けします。",
-   "en": ""
+   "en": "Ha-ah! There, see? I'm quitting\nthe Demon Lord's gang."
   },
   {
    "id": "0157.018",
@@ -149,7 +149,7 @@
    "speaker": "Hayate",
    "voice": 2813,
    "jp": "お嬢様。\n一応改心してるみたいだし、\nここは見逃しましょう。",
-   "en": ""
+   "en": "Milady, she seems to have reformed,\nmore or less, so let's let her go."
   },
   {
    "id": "0157.019",
@@ -157,7 +157,7 @@
    "speaker": "Nagi",
    "voice": 2835,
    "jp": "ウム！\nハヤテがそう言うなら、\n仕方なかろう。",
-   "en": ""
+   "en": "Mm! If you say so, Hayate,\nI suppose I have no choice."
   },
   {
    "id": "0157.020",
@@ -165,7 +165,7 @@
    "speaker": "Yukiji?",
    "voice": 2853,
    "jp": "ありがたき、幸せー！\nあ、奥に続く階段なら、\nこの先です。",
-   "en": ""
+   "en": "I'm most grateful, my liege! Oh, and\nthe stairs further in are just up ahead."
   },
   {
    "id": "0157.021",
@@ -173,7 +173,7 @@
    "speaker": "Nagi",
    "voice": 2836,
    "jp": "よし！\nハヤテ、\n次に進むぞ！",
-   "en": ""
+   "en": "All right! Hayate, onward!"
   },
   {
    "id": "0157.022",
@@ -189,7 +189,7 @@
    "speaker": "Yukiji?",
    "voice": 2854,
    "jp": "行ってらっしゃーい！",
-   "en": ""
+   "en": "Have a nice triiip!"
   },
   {
    "id": "0157.024",
@@ -197,7 +197,7 @@
    "speaker": "Hayate",
    "voice": 2815,
    "jp": "あの、お嬢様？",
-   "en": ""
+   "en": "Um, Milady?"
   },
   {
    "id": "0157.025",
@@ -205,7 +205,7 @@
    "speaker": "Nagi",
    "voice": 2837,
    "jp": "なんだ、\nハヤテ？",
-   "en": ""
+   "en": "What is it, Hayate?"
   },
   {
    "id": "0157.026",
@@ -213,7 +213,7 @@
    "speaker": "Hayate",
    "voice": 2816,
    "jp": "今更ですけど、\n本当によかったんですか？",
-   "en": ""
+   "en": "It's a bit late to ask, but\nwas that really okay?"
   },
   {
    "id": "0157.027",
@@ -221,7 +221,7 @@
    "speaker": "Nagi",
    "voice": 2838,
    "jp": "何がなのだ？",
-   "en": ""
+   "en": "Was what okay?"
   },
   {
    "id": "0157.028",
@@ -229,7 +229,7 @@
    "speaker": "Hayate",
    "voice": 2817,
    "jp": "いえ、結局今回も、\nぜんぜん活躍できなかったなと、\n思いまして……。",
-   "en": ""
+   "en": "Well, I was just thinking that once\nagain, you didn't get to shine at all..."
   },
   {
    "id": "0157.029",
@@ -237,13 +237,13 @@
    "speaker": "Nagi",
    "voice": 2839,
    "jp": "フム……そうだな、\n活躍が見られなかったのは残念だが、\nたまにはこういうのもいいだろう。",
-   "en": ""
+   "en": "Hmm... You're right. It's a shame I\ndidn't get to see you shine, but this\nsort of thing is nice once in a while."
   },
   {
    "id": "0157.030",
    "form": "msg",
    "jp": "（あれ？\n活躍が……見られなかった？\nお嬢様が、活躍するんじゃなくて？）",
-   "en": ""
+   "en": "(Huh? She didn't get to see... me shine?\nNot that she didn't get to shine herself?)"
   },
   {
    "id": "0157.031",
@@ -251,7 +251,7 @@
    "speaker": "Nagi",
    "voice": 2840,
    "jp": "何、気にするな。\n次に活躍すればいいのだ。",
-   "en": ""
+   "en": "Don't worry about it. You\ncan just shine next time."
   },
   {
    "id": "0157.032",
@@ -275,7 +275,7 @@
    "speaker": "Nagi",
    "voice": 2841,
    "jp": "うおーい！\nハヤテ！\n何をあっさり『はい』って答えてるのだ！",
-   "en": ""
+   "en": "Whoa, hey! Hayate! Why did you\njust answer \"Yes\" like that?!"
   },
   {
    "id": "0157.035",
@@ -283,7 +283,7 @@
    "speaker": "Hayate",
    "voice": 2821,
    "jp": "いえ、勢いで、\nつい……\n決して○ボタンを連打してた訳では……。",
-   "en": ""
+   "en": "Well, I got carried away... It's not like I was\nmashing the Circle button or anything..."
   },
   {
    "id": "0157.036",
@@ -291,7 +291,7 @@
    "speaker": "Yukiji?",
    "voice": 2855,
    "jp": "言ったよね。\n今、『はい』って言ったよね。\nキャンセルとかナシだよ！",
-   "en": ""
+   "en": "You said it. You just said \"Yes,\"\ndidn't you? No take-backs!"
   },
   {
    "id": "0157.037",
@@ -299,7 +299,7 @@
    "speaker": "Hayate",
    "voice": 2822,
    "jp": "そんなあー！",
-   "en": ""
+   "en": "No waaay!"
   },
   {
    "id": "0157.038",
@@ -307,7 +307,7 @@
    "speaker": "Nagi",
    "voice": 2842,
    "jp": "フム！\nハヤテが世界を手に入れたいのなら、\n仕方ない。",
-   "en": ""
+   "en": "Hmm! If you want to get your hands on\nthe world, Hayate, it can't be helped."
   },
   {
    "id": "0157.039",
@@ -315,7 +315,7 @@
    "speaker": "Hayate",
    "voice": 2823,
    "jp": "いえ別に、\nそういう訳じゃ……。",
-   "en": ""
+   "en": "No, that's not really what I..."
   },
   {
    "id": "0157.040",
@@ -323,7 +323,7 @@
    "speaker": "Nagi",
    "voice": 2843,
    "jp": "しかーし！\n『魔王から世界の半分もらいました』、\nでは勇者の名が廃る！",
-   "en": ""
+   "en": "Buuut! \"Got half the world\nfrom the Demon Lord\" would be\na disgrace to the name of hero!"
   },
   {
    "id": "0157.041",
@@ -331,7 +331,7 @@
    "speaker": "Hayate",
    "voice": 2824,
    "jp": "あのー、\nもしもし……。",
-   "en": ""
+   "en": "Um, hello...?"
   },
   {
    "id": "0157.042",
@@ -339,7 +339,7 @@
    "speaker": "Nagi",
    "voice": 2844,
    "jp": "世界征服だ！\nハヤテ！\n魔王の世界を侵略するぞ！",
-   "en": ""
+   "en": "World conquest, Hayate! We're\ninvading the Demon Lord's world!"
   },
   {
    "id": "0157.043",
@@ -347,7 +347,7 @@
    "speaker": "Hayate",
    "voice": 2825,
    "jp": "ええええええー！",
-   "en": ""
+   "en": "Whaaaaaaat?!"
   },
   {
    "id": "0157.044",
@@ -355,13 +355,13 @@
    "speaker": "Yukiji?",
    "voice": 2856,
    "jp": "あー、言ってることが\nよくわからないんだけど……",
-   "en": ""
+   "en": "Uh, I don't really get what you're saying..."
   },
   {
    "id": "0157.045",
    "form": "msg",
    "jp": "（なんか、だるそうだなぁ……）",
-   "en": ""
+   "en": "(She seems kind of listless...)"
   },
   {
    "id": "0157.046",
@@ -369,13 +369,13 @@
    "speaker": "Yukiji?",
    "voice": 2857,
    "jp": "な、何々？　それくれるの？",
-   "en": ""
+   "en": "Wh-What's that? Are you giving it to me?"
   },
   {
    "id": "0157.047",
    "form": "msg",
    "jp": "（べ、別の意味で反応してるぞ……）",
-   "en": ""
+   "en": "(Sh-She's reacting, but\nnot the way I wanted...)"
   },
   {
    "id": "0157.048",
@@ -383,13 +383,13 @@
    "speaker": "Yukiji?",
    "voice": 2858,
    "jp": "そ、そんなこと言わないでよ\nねっ……ねっ？",
-   "en": ""
+   "en": "Aw, d-don't say that, okay...? Okay?"
   },
   {
    "id": "0157.049",
    "form": "msg",
    "jp": "（お、焦っているみたいだ……）",
-   "en": ""
+   "en": "(Oh, she seems flustered...)"
   }
  ]
 }

@@ -5,32 +5,32 @@
    "id": "0400.n00",
    "form": "place",
    "jp": "遺跡・分かれ道\n",
-   "en": ""
+   "en": "Ruins: Branching Path"
   },
   {
    "id": "0400.n01",
    "form": "place",
    "jp": "左の道\n",
-   "en": ""
+   "en": "Left Path"
   },
   {
    "id": "0400.n02",
    "form": "place",
    "jp": "右の道\n",
-   "en": ""
+   "en": "Right Path"
   },
   {
    "id": "0400.n03",
    "form": "place",
    "jp": "中央の道\n",
-   "en": ""
+   "en": "Center Path"
   },
   {
    "id": "0400.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ！\nま、また分かれ道……っ？",
-   "en": ""
+   "en": "What?! A-Another fork in the road...?"
   },
   {
    "id": "0400.001",
@@ -38,7 +38,7 @@
    "speaker": "Ayumu",
    "voice": 6828,
    "jp": "うわぁ……\nこれじゃ、声がどっちから聞こえたのか\nわからないよ〜っ！",
-   "en": ""
+   "en": "Waaah... Now I can't tell which\nway the voices came from!"
   },
   {
    "id": "0400.002",
@@ -46,7 +46,7 @@
    "speaker": "Hinagiku",
    "voice": 6851,
    "jp": "……困ったわね。\nこうなったら、三人で\n手分けして探しましょう。",
-   "en": ""
+   "en": "...What a pain. In that case, let's\nsplit up, the three of us, and search."
   },
   {
    "id": "0400.003",
@@ -54,7 +54,7 @@
    "speaker": "Hinagiku",
    "voice": 6852,
    "jp": "私はこの右の道を。\nハヤテ君は真ん中ね。\n歩は左の道をお願い。",
-   "en": ""
+   "en": "I'll take the right path. Hayate-kun,\nyou take the middle. Ayumu, you\ntake the left path, please."
   },
   {
    "id": "0400.004",
@@ -62,14 +62,14 @@
    "speaker": "Ayumu",
    "voice": 6885,
    "jp": "うぅ……一人は怖いけど\n仕方ないかな……",
-   "en": ""
+   "en": "Uuu... Being alone is scary, but\nI guess it can't be helped..."
   },
   {
    "id": "0400.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "二人とも気をつけてください。\n何かあったら、\n大声で呼んでくださいね。",
-   "en": ""
+   "en": "Both of you, please be careful. If\nanything happens, call out loudly, okay?"
   },
   {
    "id": "0400.006",
@@ -77,7 +77,7 @@
    "speaker": "Ayumu",
    "voice": 6830,
    "jp": "わ、わかったよ。",
-   "en": ""
+   "en": "O-Okay."
   },
   {
    "id": "0400.007",
@@ -85,25 +85,25 @@
    "speaker": "Hinagiku",
    "voice": 6889,
    "jp": "ええ、じゃあ行きましょう。",
-   "en": ""
+   "en": "Sure. Well, let's go."
   },
   {
    "id": "0400.008",
    "form": "msg",
    "jp": "（すごいなぁ、こんなところにも大木が……）",
-   "en": ""
+   "en": "(Amazing... There are huge\ntrees even in a place like this...)"
   },
   {
    "id": "0400.009",
    "form": "msg",
    "jp": "（う〜ん……\nどっちに進んだらいいんでしょう……）",
-   "en": ""
+   "en": "(Hmm... Which way should I go...?)"
   },
   {
    "id": "0400.010",
    "form": "msg",
    "jp": "（遺跡全体を植物が\n侵食しているみたいですね……）",
-   "en": ""
+   "en": "(It looks like plants have\noverrun the whole ruins...)"
   }
  ]
 }

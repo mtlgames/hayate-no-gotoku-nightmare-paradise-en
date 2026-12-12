@@ -5,32 +5,32 @@
    "id": "0120.n00",
    "form": "place",
    "jp": "魔物の通り道\n",
-   "en": ""
+   "en": "Monster Path"
   },
   {
    "id": "0120.n01",
    "form": "place",
    "jp": "小部屋\n",
-   "en": ""
+   "en": "Small Room"
   },
   {
    "id": "0120.n02",
    "form": "place",
    "jp": "明るい洞窟\n",
-   "en": ""
+   "en": "Bright Cave"
   },
   {
    "id": "0120.n03",
    "form": "place",
    "jp": "古い通路\n",
-   "en": ""
+   "en": "Old Passage"
   },
   {
    "id": "0120.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわあ！\nだんだんダンジョンっぽく、\nなりましたね。",
-   "en": ""
+   "en": "Wow! It's really starting to\nlook like a dungeon, isn't it?"
   },
   {
    "id": "0120.001",
@@ -38,32 +38,32 @@
    "speaker": "Nagi",
    "voice": 2363,
    "jp": "のん気だな、ハヤテは。\nいつモンスターが襲ってくるのか、\nわからないんだぞ。",
-   "en": ""
+   "en": "You're so carefree, Hayate. There's no\ntelling when a monster might attack."
   },
   {
    "id": "0120.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、気をつけます。",
-   "en": ""
+   "en": "Yes, I'll be careful."
   },
   {
    "id": "0120.003",
    "form": "msg",
    "jp": "この穴はなんだろう……。",
-   "en": ""
+   "en": "I wonder what this hole is..."
   },
   {
    "id": "0120.004",
    "form": "msg",
    "jp": "うーん、通路の奥は\n暗くてよくみえないなぁ……。",
-   "en": ""
+   "en": "Hmm, it's too dark to see\nthe end of the passage..."
   },
   {
    "id": "0120.005",
    "form": "msg",
    "jp": "通路が入り組んでいるけど\n一体、どこへ繋がっているんだろう……。",
-   "en": ""
+   "en": "The passages are all tangled up...\nWhere on earth do they lead?"
   }
  ]
 }

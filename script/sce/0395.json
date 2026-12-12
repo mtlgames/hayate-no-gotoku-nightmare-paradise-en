@@ -5,26 +5,26 @@
    "id": "0395.n00",
    "form": "place",
    "jp": "遺跡・分岐路\n",
-   "en": ""
+   "en": "Ruins: Fork in the Path"
   },
   {
    "id": "0395.n01",
    "form": "place",
    "jp": "遺跡周辺\n",
-   "en": ""
+   "en": "Around the Ruins"
   },
   {
    "id": "0395.n02",
    "form": "place",
    "jp": "遺跡・内部\n",
-   "en": ""
+   "en": "Ruins: Interior"
   },
   {
    "id": "0395.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……西沢さん、僕の歩いたところを\n正確に踏んでくださいね。\nそこは罠がないところですから。",
-   "en": ""
+   "en": "...Nishizawa-san, please step\nexactly where I've stepped.\nThose spots have no traps."
   },
   {
    "id": "0395.001",
@@ -32,7 +32,7 @@
    "speaker": "Ayumu",
    "voice": 6746,
    "jp": "ハヤテ君……頼りにしてるね。",
-   "en": ""
+   "en": "Hayate-kun... I'm counting on you."
   },
   {
    "id": "0395.002",
@@ -40,7 +40,7 @@
    "speaker": "Nagi",
    "voice": 6785,
    "jp": "だから、ここはさっきも\n通った道ではないか！",
-   "en": ""
+   "en": "I'm telling you, we already\ncame down this path before!"
   },
   {
    "id": "0395.003",
@@ -48,14 +48,14 @@
    "speaker": "Ayumu",
    "voice": 6747,
    "jp": "……あ、あれっ？\n今、誰かの話し声が\n聞こえなかったかなっ？",
-   "en": ""
+   "en": "...Wh-Huh? Didn't you just\nhear someone talking?"
   },
   {
    "id": "0395.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……聞こえました。\nしかも、とっても耳になじみの\nある声が……。",
-   "en": ""
+   "en": "...I did. And it was a voice\nI know very, very well..."
   },
   {
    "id": "0395.005",
@@ -63,7 +63,7 @@
    "speaker": "Maria",
    "voice": 6772,
    "jp": "ナギ、自分が道に迷ったからって\n八つ当たりは良くありませんよ。",
-   "en": ""
+   "en": "Nagi, just because you got lost doesn't\nmean you can take it out on others."
   },
   {
    "id": "0395.006",
@@ -71,7 +71,7 @@
    "speaker": "Nagi",
    "voice": 6786,
    "jp": "う、うるさいっ！\nマリアが余計なことを言うから\n迷ったのではないかっ！",
-   "en": ""
+   "en": "Sh-Shut up! We got lost because you\nsaid something unnecessary, Maria!"
   },
   {
    "id": "0395.007",
@@ -79,14 +79,14 @@
    "speaker": "Hinagiku",
    "voice": 6808,
    "jp": "ちょっと、こんなところで\n言い争うのはやめてよ……\nしょうがないな、もう。",
-   "en": ""
+   "en": "Come on, stop arguing in a place\nlike this... Honestly, you two."
   },
   {
    "id": "0395.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ああ、やっぱり……。",
-   "en": ""
+   "en": "Ah, I knew it..."
   },
   {
    "id": "0395.009",
@@ -94,14 +94,14 @@
    "speaker": "Ayumu",
    "voice": 6748,
    "jp": "先を越されちゃってたんだね〜。",
-   "en": ""
+   "en": "Looks like they beat us here, huh?"
   },
   {
    "id": "0395.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、あの様子ですと\nまだ秘宝を手に入れては\nいないようですね。",
-   "en": ""
+   "en": "But from the looks of it, they\nhaven't gotten the treasure yet."
   },
   {
    "id": "0395.011",
@@ -109,14 +109,14 @@
    "speaker": "Nagi",
    "voice": 6787,
    "jp": "むむっ！？\nそこにいるのは\nハヤテではないかっ！",
-   "en": ""
+   "en": "Hmm?! Is that you there, Hayate?!"
   },
   {
    "id": "0395.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、お元気そうですね。",
-   "en": ""
+   "en": "Milady, you look well."
   },
   {
    "id": "0395.013",
@@ -124,21 +124,21 @@
    "speaker": "Nagi",
    "voice": 6788,
    "jp": "……ちっ、違うぞっ！\n私たちは道に迷ってなど\nいないからなっ！",
-   "en": ""
+   "en": "...Th-That's not it! We\nare absolutely not lost!"
   },
   {
    "id": "0395.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……なにも聞いてませんけど。",
-   "en": ""
+   "en": "...I didn't ask, though."
   },
   {
    "id": "0395.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（迷ってたのはバレバレなのに\n……お嬢様、相変わらず\n意地っ張りだな〜。）",
-   "en": ""
+   "en": "(It's painfully obvious they were\nlost... Milady is as stubborn as ever.)"
   },
   {
    "id": "0395.016",
@@ -146,7 +146,7 @@
    "speaker": "Maria",
    "voice": 6773,
    "jp": "ナギ、ここは正直に話して\nハヤテ君にも協力して\nもらいましょう。",
-   "en": ""
+   "en": "Nagi, let's be honest about this\nand ask Hayate-kun to help us too."
   },
   {
    "id": "0395.017",
@@ -154,7 +154,7 @@
    "speaker": "Maria",
    "voice": 6774,
    "jp": "ハヤテ君、見ての通り、\nこの先で道が三つに\n分かれているんです。",
-   "en": ""
+   "en": "Hayate-kun, as you can see, the\npath ahead splits three ways."
   },
   {
    "id": "0395.018",
@@ -162,7 +162,7 @@
    "speaker": "Maria",
    "voice": 6819,
    "jp": "一応、調べてはみたんですけど、\nどの道も途中で妙な仕掛けがあって\n先へは進めなくて……。",
-   "en": ""
+   "en": "We did look into it, but every path\nhas some strange mechanism partway\nalong, and we can't get any further..."
   },
   {
    "id": "0395.019",
@@ -170,14 +170,14 @@
    "speaker": "Hinagiku",
    "voice": 6809,
    "jp": "すっかり\n行き詰まっちゃってるんだけど……。\nハヤテ君、なにかいい案はない？",
-   "en": ""
+   "en": "We're completely stuck... Hayate-kun,\ndo you have any good ideas?"
   },
   {
    "id": "0395.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "仕掛け、ですか……。\nあれ、ということは\nもしかして……。",
-   "en": ""
+   "en": "A mechanism, huh... Wait,\nthen does that mean..."
   },
   {
    "id": "0395.021",
@@ -185,7 +185,7 @@
    "speaker": "Ayumu",
    "voice": 6749,
    "jp": "こ、これかなっ？\nこの魔除けを使えば\nいいんじゃないかなっ？",
-   "en": ""
+   "en": "I-Is it this, maybe? Couldn't\nwe use this amulet, maybe?"
   },
   {
    "id": "0395.022",
@@ -193,7 +193,7 @@
    "speaker": "Nagi",
    "voice": 6789,
    "jp": "な、なんだとっ！？\nおい庶民、それをどこで\n手に入れたのだっ！？",
-   "en": ""
+   "en": "Wh-What?! Hey, commoner,\nwhere did you get that?!"
   },
   {
    "id": "0395.023",
@@ -201,7 +201,7 @@
    "speaker": "Ayumu",
    "voice": 6750,
    "jp": "ふ、ふーんだ！\n教えてあげないもんねっ！",
-   "en": ""
+   "en": "Hmph, n-not telling! So there!"
   },
   {
    "id": "0395.024",
@@ -209,7 +209,7 @@
    "speaker": "Nagi",
    "voice": 6790,
    "jp": "むむむー！！\nハムスターのくせに生意気なっ！",
-   "en": ""
+   "en": "Grrrr!! Awfully cheeky for a mere Hamster!"
   },
   {
    "id": "0395.025",
@@ -217,14 +217,14 @@
    "speaker": "Maria",
    "voice": 6776,
    "jp": "まあまあ、二人とも。\nこんなトラップだらけの場所で\nケンカはやめて下さい。",
-   "en": ""
+   "en": "Now, now, you two. Please don't fight\nin a place full of traps like this."
   },
   {
    "id": "0395.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……さすがマリアさん、\nこんな時にも冷静だな〜。）",
-   "en": ""
+   "en": "(...That's Maria-san for you.\nCalm even at a time like this.)"
   },
   {
    "id": "0395.027",
@@ -232,7 +232,7 @@
    "speaker": "Hinagiku",
    "voice": 6760,
    "jp": "そうね、罠は怖いし……\nここはみんなで協力して\n切り抜けたほうが良さそうね。",
-   "en": ""
+   "en": "Right, the traps are scary... I\nthink we'd better all work\ntogether to get through this."
   },
   {
    "id": "0395.028",
@@ -240,7 +240,7 @@
    "speaker": "Nagi",
    "voice": 6791,
    "jp": "ヒナギク、このハムスターの\n味方をするというのか！？\nこの裏切り者っ！！",
-   "en": ""
+   "en": "Hinagiku, you'd take this\nHamster's side?! You traitor!!"
   },
   {
    "id": "0395.029",
@@ -248,32 +248,32 @@
    "speaker": "Hinagiku",
    "voice": 6810,
    "jp": "なっ……何よ、裏切り者って！\nだったら他に\nどうすればいいっていうのよ？",
-   "en": ""
+   "en": "Wh... What do you mean, traitor?!\nThen what else was I supposed to do?"
   },
   {
    "id": "0395.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ああ……どんどん収拾が\nつかなくなってゆく……。",
-   "en": ""
+   "en": "Ah... This is spiraling further\nand further out of control..."
   },
   {
    "id": "0395.031",
    "form": "msg",
    "jp": "（すごいなぁ、こんなところにも大木が……）",
-   "en": ""
+   "en": "(Amazing... There are huge\ntrees even in a place like this...)"
   },
   {
    "id": "0395.032",
    "form": "msg",
    "jp": "（う〜ん……\nどっちに進んだらいいんでしょう……）",
-   "en": ""
+   "en": "(Hmm... Which way should I go...?)"
   },
   {
    "id": "0395.033",
    "form": "msg",
    "jp": "（遺跡全体を植物が\n侵食しているみたいですね……）",
-   "en": ""
+   "en": "(It looks like plants have\noverrun the whole ruins...)"
   }
  ]
 }

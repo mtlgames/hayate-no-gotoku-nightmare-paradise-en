@@ -5,32 +5,32 @@
    "id": "0136.n00",
    "form": "place",
    "jp": "薄暗い通路\n",
-   "en": ""
+   "en": "Dim Passage"
   },
   {
    "id": "0136.n01",
    "form": "place",
    "jp": "質素な部屋\n",
-   "en": ""
+   "en": "Plain Room"
   },
   {
    "id": "0136.n02",
    "form": "place",
    "jp": "毒の沼地\n",
-   "en": ""
+   "en": "Poison Swamp"
   },
   {
    "id": "0136.n03",
    "form": "place",
    "jp": "凍える洞窟\n",
-   "en": ""
+   "en": "Freezing Cave"
   },
   {
    "id": "0136.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おや？\nこのフロアは少し広いですね。",
-   "en": ""
+   "en": "Oh? This floor is a little bigger."
   },
   {
    "id": "0136.001",
@@ -38,7 +38,7 @@
    "speaker": "Nagi",
    "voice": 2423,
    "jp": "うむ。気をつけろ、ハヤテ。\nどんなイベントが起こるか、分からんぞ。",
-   "en": ""
+   "en": "Mm. Be careful, Hayate. There's no\ntelling what event might happen."
   },
   {
    "id": "0136.002",
@@ -92,14 +92,14 @@
    "speaker": "Hinagiku",
    "voice": 2383,
    "jp": "あなたが勇者ナギなのね。\n風の噂で聞いているわ。",
-   "en": ""
+   "en": "So you're Nagi the hero.\nI've heard the rumors."
   },
   {
    "id": "0136.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（どんな噂を聞いているんだろう……）",
-   "en": ""
+   "en": "(I wonder what kind of\nrumors she's heard...)"
   },
   {
    "id": "0136.010",
@@ -107,7 +107,7 @@
    "speaker": "Nagi",
    "voice": 2397,
    "jp": "フム……ところで、\nヒナギクとやら、こんなところで\n一体、何をしているのだ？",
-   "en": ""
+   "en": "Hmm... By the way, Hinagiku, was it? What\non earth are you doing in a place like this?"
   },
   {
    "id": "0136.011",
@@ -115,7 +115,7 @@
    "speaker": "Hinagiku",
    "voice": 2432,
    "jp": "私のお姉ちゃんを探しているのよ。",
-   "en": ""
+   "en": "I'm looking for my big sister."
   },
   {
    "id": "0136.012",
@@ -130,21 +130,21 @@
    "speaker": "Nagi",
    "voice": 2398,
    "jp": "どうした、ハヤテ？\n何を驚いているのだ？",
-   "en": ""
+   "en": "What's wrong, Hayate? What\nare you so surprised about?"
   },
   {
    "id": "0136.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（マリアさんが言っていた\n女性剣士って、ヒナギクさん！？）",
-   "en": ""
+   "en": "(The swordswoman Maria-san\nmentioned is Hinagiku-san?!)"
   },
   {
    "id": "0136.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ということは……、\n桂先生が相手なのか……。\n変なことにならなければいいけど……。）",
-   "en": ""
+   "en": "(Which means... we'll be up against Ms.\nKatsura... I hope nothing weird happens...)"
   },
   {
    "id": "0136.016",
@@ -152,14 +152,14 @@
    "speaker": "Hinagiku",
    "voice": 2433,
    "jp": "まったく、お姉ちゃんたら、\n『タダ酒が飲める』って言って、\n変な人に付いていくんだから。",
-   "en": ""
+   "en": "Honestly, my sister... She hears \"free\ndrinks\" and goes off with some weirdo."
   },
   {
    "id": "0136.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（往々にして納得できる……）",
-   "en": ""
+   "en": "(That sounds all too believable...)"
   },
   {
    "id": "0136.018",
@@ -167,7 +167,7 @@
    "speaker": "Hinagiku",
    "voice": 2434,
    "jp": "もし、お姉ちゃんをみかけたら\n戻ってくるように説得してもらえる？",
-   "en": ""
+   "en": "If you see my sister, could you\ntalk her into coming back?"
   },
   {
    "id": "0136.019",
@@ -175,7 +175,7 @@
    "speaker": "Nagi",
    "voice": 2440,
    "jp": "うむ……考えておく。",
-   "en": ""
+   "en": "Mm... I'll think about it."
   },
   {
    "id": "0136.020",
@@ -183,25 +183,25 @@
    "speaker": "Hinagiku",
    "voice": 2434,
    "jp": "もし、お姉ちゃんをみかけたら\n戻ってくるように説得してもらえる？",
-   "en": ""
+   "en": "If you see my sister, could you\ntalk her into coming back?"
   },
   {
    "id": "0136.021",
    "form": "msg",
    "jp": "この穴はなんだろう……。",
-   "en": ""
+   "en": "I wonder what this hole is..."
   },
   {
    "id": "0136.022",
    "form": "msg",
    "jp": "うーん、通路の奥は\n暗くてよくみえないなぁ……。",
-   "en": ""
+   "en": "Hmm, it's too dark to see\nthe end of the passage..."
   },
   {
    "id": "0136.023",
    "form": "msg",
    "jp": "通路が入り組んでいるけど\n一体、どこへ繋がっているんだろう……。",
-   "en": ""
+   "en": "The passages are all tangled up...\nWhere on earth do they lead?"
   }
  ]
 }

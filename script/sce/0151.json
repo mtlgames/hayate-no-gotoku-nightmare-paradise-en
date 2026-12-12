@@ -5,32 +5,32 @@
    "id": "0151.n00",
    "form": "place",
    "jp": "魔王の城・広間\n",
-   "en": ""
+   "en": "Demon Lord's Castle: Hall"
   },
   {
    "id": "0151.n01",
    "form": "place",
    "jp": "禍々しい洞窟\n",
-   "en": ""
+   "en": "Ominous Cave"
   },
   {
    "id": "0151.n02",
    "form": "place",
    "jp": "魔王の城・地下通路\n",
-   "en": ""
+   "en": "Demon Lord's Underpass"
   },
   {
    "id": "0151.n03",
    "form": "place",
    "jp": "魔王の城・扉前\n",
-   "en": ""
+   "en": "Demon Lord's Castle: Gate"
   },
   {
    "id": "0151.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、これは……。",
-   "en": ""
+   "en": "Th-This is..."
   },
   {
    "id": "0151.001",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 2464,
    "jp": "おお、\nようやく魔王の居城にたどり着いたな、\nハヤテ。",
-   "en": ""
+   "en": "Ooh, we've finally made it to the\nDemon Lord's castle, Hayate."
   },
   {
    "id": "0151.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これが、魔王の居城……。",
-   "en": ""
+   "en": "So this is the Demon Lord's castle..."
   },
   {
    "id": "0151.003",
@@ -53,14 +53,14 @@
    "speaker": "Nagi",
    "voice": 2469,
    "jp": "とりあえず、\nそこの入り口を調べるのだ、\nハヤテ！",
-   "en": ""
+   "en": "First, examine that entrance\nover there, Hayate!"
   },
   {
    "id": "0151.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様……\nアレを見てください！",
-   "en": ""
+   "en": "M-Milady... Look at that!"
   },
   {
    "id": "0151.005",
@@ -68,14 +68,14 @@
    "speaker": "Nagi",
    "voice": 2470,
    "jp": "どうやら入り口のようだな……。",
-   "en": ""
+   "en": "It looks like the entrance..."
   },
   {
    "id": "0151.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "調べてみましょう、お嬢様！",
-   "en": ""
+   "en": "Let's examine it, Milady!"
   },
   {
    "id": "0151.007",
@@ -83,14 +83,14 @@
    "speaker": "Nagi",
    "voice": 2471,
    "jp": "うむ。\n頼むぞ、ハヤテ！",
-   "en": ""
+   "en": "Mm. I'm counting on you, Hayate!"
   },
   {
    "id": "0151.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ダメです……\nビクともしません……。",
-   "en": ""
+   "en": "It's no use... It won't budge..."
   },
   {
    "id": "0151.009",
@@ -98,14 +98,14 @@
    "speaker": "Nagi",
    "voice": 2472,
    "jp": "どうやら、\nカギがかかっているようだな。",
-   "en": ""
+   "en": "It seems to be locked."
   },
   {
    "id": "0151.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうしましょう、お嬢様。",
-   "en": ""
+   "en": "What should we do, Milady?"
   },
   {
    "id": "0151.011",
@@ -113,21 +113,21 @@
    "speaker": "Nagi",
    "voice": 2473,
    "jp": "ううむ……、シーフでもいれば\n何とかなるかもしれんが……。",
-   "en": ""
+   "en": "Mmm... If we had a thief,\nmaybe we could do something..."
   },
   {
    "id": "0151.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれは……。",
-   "en": ""
+   "en": "Th-That's..."
   },
   {
    "id": "0151.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（咲夜さんだ……\n何をしているんだろう……）",
-   "en": ""
+   "en": "(It's Sakuya-san... What is she doing...?)"
   },
   {
    "id": "0151.014",
@@ -135,7 +135,7 @@
    "speaker": "Nagi",
    "voice": 2484,
    "jp": "おい、お前……。\n一体、何をしているのだ！",
-   "en": ""
+   "en": "Hey, you... What on earth are you doing?!"
   },
   {
    "id": "0151.015",
@@ -143,14 +143,14 @@
    "speaker": "Sakuya",
    "voice": 2488,
    "jp": "おおっと！？",
-   "en": ""
+   "en": "Whoopsie?!"
   },
   {
    "id": "0151.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、逃げた……。",
-   "en": ""
+   "en": "Ah, she ran away..."
   },
   {
    "id": "0151.017",
@@ -158,7 +158,7 @@
    "speaker": "Nagi",
    "voice": 2485,
    "jp": "ううむ……\nおそらくシーフだろう……。",
-   "en": ""
+   "en": "Mmm... Probably a thief..."
   },
   {
    "id": "0151.018",
@@ -166,14 +166,14 @@
    "speaker": "Nagi",
    "voice": 2486,
    "jp": "おおかた、\n魔王の財宝が目当てで、\n忍び込んだに違いない……。",
-   "en": ""
+   "en": "She must have snuck in after the\nDemon Lord's treasure, no doubt..."
   },
   {
    "id": "0151.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "扉も通れるように、\nなりましたしね……。",
-   "en": ""
+   "en": "And now the door's open for us too..."
   },
   {
    "id": "0151.020",
@@ -181,19 +181,19 @@
    "speaker": "Nagi",
    "voice": 2487,
    "jp": "よし、我々も先に進むぞ。",
-   "en": ""
+   "en": "All right, we're pressing on too."
   },
   {
    "id": "0151.021",
    "form": "msg",
    "jp": "（見るからにあやしい彫像ですね……。）",
-   "en": ""
+   "en": "(That statue looks suspicious\njust from looking at it...)"
   },
   {
    "id": "0151.022",
    "form": "msg",
    "jp": "（この台座は……\n何かの儀式用のものですかね……）",
-   "en": ""
+   "en": "(This pedestal... Is it for\nsome kind of ritual...?)"
   }
  ]
 }

@@ -13,7 +13,7 @@
    "id": "0153.001",
    "form": "msg",
    "jp": "（さて、どうしようか？）",
-   "en": ""
+   "en": "(Now, what should I do?)"
   },
   {
    "id": "0153.002",
@@ -29,7 +29,7 @@
    "speaker": "Hayate",
    "voice": 2569,
    "jp": "西沢さん、\n愉快な格好をしてますが、\nとりあえず日本語は通じますね？",
-   "en": ""
+   "en": "Nishizawa-san, you're dressed\nrather amusingly, but you can\nstill understand me, right?"
   },
   {
    "id": "0153.004",
@@ -37,7 +37,7 @@
    "speaker": "Ayumu",
    "voice": 2551,
    "jp": "好きで愉快な格好している訳じゃ、\nないよー。",
-   "en": ""
+   "en": "It's not like I'm dressed\nfunny because I want to be!"
   },
   {
    "id": "0153.005",
@@ -45,7 +45,7 @@
    "speaker": "Hayate",
    "voice": 2570,
    "jp": "とにかく、\nこの場はなんとかごまかしますので、\n僕に合わせてください。",
-   "en": ""
+   "en": "Anyway, I'll find some way to fake our\nway through this, so play along with me."
   },
   {
    "id": "0153.006",
@@ -53,7 +53,7 @@
    "speaker": "Ayumu",
    "voice": 2552,
    "jp": "うん、わかった",
-   "en": ""
+   "en": "Okay, got it."
   },
   {
    "id": "0153.007",
@@ -61,13 +61,13 @@
    "speaker": "Nagi",
    "voice": 2594,
    "jp": "こらー！\n何をしている、ハヤテ！\n攻撃だ！敵はボーっとしているぞ！",
-   "en": ""
+   "en": "Hey! What are you doing, Hayate?!\nAttack! The enemy's spacing out!"
   },
   {
    "id": "0153.008",
    "form": "msg",
    "jp": "（なんとかお嬢様に、\n西沢さんが敵ではないと、\nわかってもらわないと！）",
-   "en": ""
+   "en": "(I have to make Milady understand that\nNishizawa-san isn't an enemy somehow!)"
   },
   {
    "id": "0153.009",
@@ -75,7 +75,7 @@
    "speaker": "Nagi",
    "voice": 2595,
    "jp": "見ていろ！\nハムスター幻人、全滅だ！",
-   "en": ""
+   "en": "Watch this! Hamster-Man,\ntotal annihilation!"
   },
   {
    "id": "0153.010",
@@ -83,13 +83,13 @@
    "speaker": "Ayumu",
    "voice": 2553,
    "jp": "ひええ……。",
-   "en": ""
+   "en": "Eeek..."
   },
   {
    "id": "0153.011",
    "form": "msg",
    "jp": "（しかし、どうすれば？）",
-   "en": ""
+   "en": "(But how?)"
   },
   {
    "id": "0153.012",
@@ -97,13 +97,13 @@
    "speaker": "Ayumu",
    "voice": 2554,
    "jp": "私、敵じゃないよー。",
-   "en": ""
+   "en": "I'm not an enemy!"
   },
   {
    "id": "0153.013",
    "form": "msg",
    "jp": "（何か、いい手は？）",
-   "en": ""
+   "en": "(Isn't there a good way out of this?)"
   },
   {
    "id": "0153.014",
@@ -111,7 +111,7 @@
    "speaker": "Nagi",
    "voice": 2596,
    "jp": "ええい！\n何をしておる、ハヤテ！",
-   "en": ""
+   "en": "Gah! What are you doing, Hayate?!"
   },
   {
    "id": "0153.015",
@@ -119,7 +119,7 @@
    "speaker": "Ayumu",
    "voice": 2555,
    "jp": "ビクゥ！",
-   "en": ""
+   "en": "*flinch*!"
   },
   {
    "id": "0153.016",
@@ -127,7 +127,7 @@
    "speaker": "Hayate",
    "voice": 2574,
    "jp": "そうだ！\n今です、西沢さん。\n逃げて！",
-   "en": ""
+   "en": "That's it! Now, Nishizawa-san! Run!"
   },
   {
    "id": "0153.017",
@@ -143,7 +143,7 @@
    "speaker": "(narrator/system)",
    "voice": 2474,
    "jp": "ハムスター歩は逃げ出した。",
-   "en": ""
+   "en": "Ayumu the Hamster ran away."
   },
   {
    "id": "0153.019",
@@ -151,7 +151,7 @@
    "speaker": "Nagi",
    "voice": 2597,
    "jp": "ああ！\n逃げてしまったではないか。",
-   "en": ""
+   "en": "Ah! She got away!"
   },
   {
    "id": "0153.020",
@@ -159,7 +159,7 @@
    "speaker": "Hayate",
    "voice": 2575,
    "jp": "ははは……。\nお嬢様が『おどかす』コマンドを、\n使ったからじゃないですか。",
-   "en": ""
+   "en": "Hahaha... Isn't that because you\nused the \"Scare\" command, Milady?"
   },
   {
    "id": "0153.021",
@@ -167,7 +167,7 @@
    "speaker": "Nagi",
    "voice": 2598,
    "jp": "ム、そうか。\nそれなら逃げても仕方ないか。",
-   "en": ""
+   "en": "Hm, I see. Then I suppose\nthere's no helping that she ran."
   },
   {
    "id": "0153.022",
@@ -175,7 +175,7 @@
    "speaker": "Nagi",
    "voice": 2599,
    "jp": "しかし、惜しかったな。\nあの逃げ足の速さだ。\n倒せばきっと経験値ガッポリだったぞ。",
-   "en": ""
+   "en": "Still, what a waste. As fast as\nshe ran away, beating her\nwould've earned us a ton of EXP."
   },
   {
    "id": "0153.023",
@@ -183,7 +183,7 @@
    "speaker": "Hayate",
    "voice": 2576,
    "jp": "はあ……。\nそんなものですか？",
-   "en": ""
+   "en": "Um... Is that how it works?"
   },
   {
    "id": "0153.024",
@@ -191,7 +191,7 @@
    "speaker": "Nagi",
    "voice": 2600,
    "jp": "まあ、悔やんでも仕方ない。\n先に進むぞ、ハヤテ！",
-   "en": ""
+   "en": "Well, no use crying over it. Onward, Hayate!"
   },
   {
    "id": "0153.025",
@@ -207,7 +207,7 @@
    "speaker": "Hayate",
    "voice": 2578,
    "jp": "よし！\nこれだ！",
-   "en": ""
+   "en": "All right! This is it!"
   },
   {
    "id": "0153.027",
@@ -215,7 +215,7 @@
    "speaker": "(narrator/system)",
    "voice": 2611,
    "jp": "ハヤテは、\n魔物のエサ（コンソメ味）を使った。",
-   "en": ""
+   "en": "Hayate used the Monster\nChow (consommé flavor)."
   },
   {
    "id": "0153.028",
@@ -223,7 +223,7 @@
    "speaker": "Ayumu",
    "voice": 2557,
    "jp": "流石に食べ物じゃつられないよ。\nハグハグ……あ、でも美味しい。",
-   "en": ""
+   "en": "Come on, I'm not gonna be lured in by\nfood. *munch munch*... Oh, but it's tasty."
   },
   {
    "id": "0153.029",
@@ -231,7 +231,7 @@
    "speaker": "Hayate",
    "voice": 2579,
    "jp": "よし、寄って来た。\n西沢さん、この場をごまかしますので、\n上手く合わせて下さい",
-   "en": ""
+   "en": "Good, she came closer.\nNishizawa-san, I'll fake our way\nthrough this, so play along nicely."
   },
   {
    "id": "0153.030",
@@ -239,7 +239,7 @@
    "speaker": "Ayumu",
    "voice": 2558,
    "jp": "うん。",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "0153.031",
@@ -247,7 +247,7 @@
    "speaker": "Hayate",
    "voice": 2580,
    "jp": "（棒読み）やあ！\nこれで倒れろー！",
-   "en": ""
+   "en": "(In a monotone) Hyah!\nFall before this blow!"
   },
   {
    "id": "0153.032",
@@ -255,7 +255,7 @@
    "speaker": "Ayumu",
    "voice": 2559,
    "jp": "きゅうう……",
-   "en": ""
+   "en": "Squeeeak..."
   },
   {
    "id": "0153.033",
@@ -263,7 +263,7 @@
    "speaker": "Nagi",
    "voice": 2601,
    "jp": "やったぞ、ハヤテ！\nさあ、とどめの一撃！\n頭だ！！",
-   "en": ""
+   "en": "You did it, Hayate! Now, the\nfinishing blow! Go for the head!!"
   },
   {
    "id": "0153.034",
@@ -271,7 +271,7 @@
    "speaker": "(narrator/system)",
    "voice": 2612,
    "jp": "ミラーナイフが宙を切る。",
-   "en": ""
+   "en": "The Mirror Knife slices through thin air."
   },
   {
    "id": "0153.035",
@@ -279,7 +279,7 @@
    "speaker": "Hayate",
    "voice": 2581,
    "jp": "いやいや……\nちょっと待ってください、お嬢様。\nあ、立ち上がりますよ。",
-   "en": ""
+   "en": "No, no... Please wait a moment,\nMilady. Oh, look, she's getting up."
   },
   {
    "id": "0153.036",
@@ -287,7 +287,7 @@
    "speaker": "Ayumu",
    "voice": 2560,
    "jp": "え、立ち上がるの？",
-   "en": ""
+   "en": "Huh, I'm getting up?"
   },
   {
    "id": "0153.037",
@@ -295,7 +295,7 @@
    "speaker": "Ayumu",
    "voice": 2561,
    "jp": "よいしょ！",
-   "en": ""
+   "en": "Hup!"
   },
   {
    "id": "0153.038",
@@ -303,7 +303,7 @@
    "speaker": "Nagi",
    "voice": 2602,
    "jp": "なにっ！",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "0153.039",
@@ -311,7 +311,7 @@
    "speaker": "Hayate",
    "voice": 2582,
    "jp": "あ、ほら仲間になりたそうにしてます。",
-   "en": ""
+   "en": "Oh, look, she seems to\nwant to join the party."
   },
   {
    "id": "0153.040",
@@ -319,7 +319,7 @@
    "speaker": "Nagi",
    "voice": 2603,
    "jp": "そうかー？\nただのアホ面にしか見えんぞ。",
-   "en": ""
+   "en": "Does she? She just looks like a dope to me."
   },
   {
    "id": "0153.041",
@@ -327,7 +327,7 @@
    "speaker": "Ayumu",
    "voice": 2562,
    "jp": "な！　失礼な！",
-   "en": ""
+   "en": "Hey! How rude!"
   },
   {
    "id": "0153.042",
@@ -335,7 +335,7 @@
    "speaker": "Nagi",
    "voice": 2604,
    "jp": "何かいきりたって襲ってきそうだぞ。\nぜんぜん、\n仲間とかそんな雰囲気ではないぞ。",
-   "en": ""
+   "en": "She looks all worked up and ready to\nattack. That's not the vibe of\nsomeone who wants to join us at all."
   },
   {
    "id": "0153.043",
@@ -343,7 +343,7 @@
    "speaker": "Hayate",
    "voice": 2583,
    "jp": "いえ、そんなはずないですよ。\nよく見てください。\n仲間になりたそうな目ですよ。",
-   "en": ""
+   "en": "No, that can't be. Look closely.\nThose are the eyes of a monster\nthat wants to join the party."
   },
   {
    "id": "0153.044",
@@ -351,7 +351,7 @@
    "speaker": "Ayumu",
    "voice": 2563,
    "jp": "じー。",
-   "en": ""
+   "en": "*staaare*"
   },
   {
    "id": "0153.045",
@@ -359,7 +359,7 @@
    "speaker": "Hayate",
    "voice": 2584,
    "jp": "ほら。お嬢様。\nじっとこちらを見つめています。",
-   "en": ""
+   "en": "See, Milady? She's staring right at us."
   },
   {
    "id": "0153.046",
@@ -367,7 +367,7 @@
    "speaker": "Nagi",
    "voice": 2605,
    "jp": "よし。\nわかった。\nやっつけよう！",
-   "en": ""
+   "en": "All right. I get it. Let's beat her up!"
   },
   {
    "id": "0153.047",
@@ -383,7 +383,7 @@
    "speaker": "Nagi",
    "voice": 2606,
    "jp": "こんなハムスターでは戦力にならん。\n私とハヤテの２人パーティで充分だ。",
-   "en": ""
+   "en": "A Hamster like this won't add any\nfighting power. A two-person\nparty of me and Hayate is plenty."
   },
   {
    "id": "0153.049",
@@ -391,7 +391,7 @@
    "speaker": "Hayate",
    "voice": 2585,
    "jp": "お嬢様、\nそんなこと言わずに、\n仲間にしてあげましょうよ。",
-   "en": ""
+   "en": "Milady, don't say that. Let's let her join."
   },
   {
    "id": "0153.050",
@@ -399,7 +399,7 @@
    "speaker": "Nagi",
    "voice": 2607,
    "jp": "むう！　ハヤテがそこまで言うなら……\nよし！　中を取って、\nハムスターじいさんに預かってもらおう。",
-   "en": ""
+   "en": "Mmm! If you insist that much,\nHayate... All right! As a compromise,\nwe'll leave her with Old Man Hamster."
   },
   {
    "id": "0153.051",
@@ -407,7 +407,7 @@
    "speaker": "Hayate",
    "voice": 2586,
    "jp": "は、ハムスターじいさん？",
-   "en": ""
+   "en": "O-Old Man Hamster?"
   },
   {
    "id": "0153.052",
@@ -415,7 +415,7 @@
    "speaker": "Nagi",
    "voice": 2608,
    "jp": "ウム！　仲間にしたハムスターを、\n預かってもらえるのだ。",
-   "en": ""
+   "en": "Mm! He looks after the\nHamsters you recruit."
   },
   {
    "id": "0153.053",
@@ -423,7 +423,7 @@
    "speaker": "Hayate",
    "voice": 2587,
    "jp": "まあ、それなら……。",
-   "en": ""
+   "en": "Well, in that case..."
   },
   {
    "id": "0153.054",
@@ -431,7 +431,7 @@
    "speaker": "Nagi",
    "voice": 2609,
    "jp": "わかったな、そこのハムスター！\nハムスターじいさんのところまで、\nダッシュだ、ダッシュ！",
-   "en": ""
+   "en": "Got that, Hamster? Off to Old\nMan Hamster's place! Run, run!"
   },
   {
    "id": "0153.055",
@@ -439,7 +439,7 @@
    "speaker": "Hayate",
    "voice": 2588,
    "jp": "チャンスです、西沢さん。\nこのまま走り去ってください。",
-   "en": ""
+   "en": "Here's your chance,\nNishizawa-san. Just keep running."
   },
   {
    "id": "0153.056",
@@ -447,13 +447,13 @@
    "speaker": "Ayumu",
    "voice": 2564,
    "jp": "はいいーー。",
-   "en": ""
+   "en": "Yesss!"
   },
   {
    "id": "0153.057",
    "form": "msg",
    "jp": "（ふう、一件落着）",
-   "en": ""
+   "en": "(Phew, problem solved.)"
   },
   {
    "id": "0153.058",
@@ -461,7 +461,7 @@
    "speaker": "Nagi",
    "voice": 2610,
    "jp": "よし、ハヤテ！\n先に進むぞ！",
-   "en": ""
+   "en": "All right, Hayate! Onward!"
   },
   {
    "id": "0153.059",
@@ -477,13 +477,13 @@
    "speaker": "Ayumu",
    "voice": 2565,
    "jp": "わかんないよー。",
-   "en": ""
+   "en": "I don't get it!"
   },
   {
    "id": "0153.061",
    "form": "msg",
    "jp": "（なんか、反応がわるいなぁ……）",
-   "en": ""
+   "en": "(She's not really reacting...)"
   },
   {
    "id": "0153.062",
@@ -491,13 +491,13 @@
    "speaker": "Ayumu",
    "voice": 2566,
    "jp": "それ、何かな？　食べ物？",
-   "en": ""
+   "en": "What's that, I wonder? Food?"
   },
   {
    "id": "0153.063",
    "form": "msg",
    "jp": "（興味はありそうだけど……）",
-   "en": ""
+   "en": "(She seems interested, but...)"
   },
   {
    "id": "0153.064",
@@ -505,13 +505,13 @@
    "speaker": "Ayumu",
    "voice": 2567,
    "jp": "う、美味しそーう！",
-   "en": ""
+   "en": "L-Looks yummy!"
   },
   {
    "id": "0153.065",
    "form": "msg",
    "jp": "（お、これはいい反応だぞ……）",
-   "en": ""
+   "en": "(Oh, now that's a good reaction...)"
   }
  ]
 }

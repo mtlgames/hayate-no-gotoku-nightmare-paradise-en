@@ -5,32 +5,32 @@
    "id": "0403.n00",
    "form": "place",
    "jp": "中央の道\n",
-   "en": ""
+   "en": "Center Path"
   },
   {
    "id": "0403.n01",
    "form": "place",
    "jp": "遺跡・分かれ道\n",
-   "en": ""
+   "en": "Ruins: Branching Path"
   },
   {
    "id": "0403.n02",
    "form": "place",
    "jp": "左の道\n",
-   "en": ""
+   "en": "Left Path"
   },
   {
    "id": "0403.n03",
    "form": "place",
    "jp": "右の道\n",
-   "en": ""
+   "en": "Right Path"
   },
   {
    "id": "0403.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……マリアさん、\n無事だったんですね！",
-   "en": ""
+   "en": "...Maria-san, you're safe!"
   },
   {
    "id": "0403.001",
@@ -38,14 +38,14 @@
    "speaker": "Maria",
    "voice": 6894,
    "jp": "ハヤテ君！\nええ、私は無事ですけれど、\nナギが……。",
-   "en": ""
+   "en": "Hayate-kun! Yes, I'm fine, but Nagi is..."
   },
   {
    "id": "0403.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様が！？\nいったい何があったんですか！？",
-   "en": ""
+   "en": "Milady?! What on earth happened?!"
   },
   {
    "id": "0403.003",
@@ -53,14 +53,14 @@
    "speaker": "Maria",
    "voice": 6895,
    "jp": "わかりません。\nこっちの方から悲嗚が聞こえたのは\n確かなんですけど……。",
-   "en": ""
+   "en": "I don't know. I'm sure I heard a\nscream from this direction, though..."
   },
   {
    "id": "0403.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも……ここは行き止まりですね。",
-   "en": ""
+   "en": "But... this is a dead end."
   },
   {
    "id": "0403.005",
@@ -68,7 +68,7 @@
    "speaker": "Maria",
    "voice": 6896,
    "jp": "ええ……。\nでもハヤテ君、見てください。",
-   "en": ""
+   "en": "Yes... But Hayate-kun, please look at this."
   },
   {
    "id": "0403.006",
@@ -76,14 +76,14 @@
    "speaker": "Maria",
    "voice": 6897,
    "jp": "この、いかにも怪しげな台座に\nいかにも怪しげな凹みが\nありますわ。",
-   "en": ""
+   "en": "This terribly suspicious pedestal has\na terribly suspicious hollow in it."
   },
   {
    "id": "0403.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "本当ですね。\nいかにも何かをはめ込んで下さいと\n言いたげな凹みです。",
-   "en": ""
+   "en": "So it does. It's a hollow that's practically\nsaying, \"Please fit something in here.\""
   },
   {
    "id": "0403.008",
@@ -91,14 +91,14 @@
    "speaker": "Maria",
    "voice": 6898,
    "jp": "ここに何かをはめ込めば……\nこの通路の先に行けるのでは\nないでしょうか？",
-   "en": ""
+   "en": "If we fit something in here... perhaps\nwe could go further down this passage?"
   },
   {
    "id": "0403.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何かって……もしかして\nさっきの魔除けのことですか？",
-   "en": ""
+   "en": "Something... Do you mean\nthe amulet from earlier?"
   },
   {
    "id": "0403.010",
@@ -106,7 +106,7 @@
    "speaker": "Maria",
    "voice": 6899,
    "jp": "ええ……でも、うかつに触れると\n仕掛けられた罠が作動して\nしまうかもしれません。",
-   "en": ""
+   "en": "Yes... But if we touch it carelessly,\nwe might set off a hidden trap."
   },
   {
    "id": "0403.011",
@@ -114,7 +114,7 @@
    "speaker": "Maria",
    "voice": 6900,
    "jp": "ナギも、恐らく罠のせいで……。",
-   "en": ""
+   "en": "I suspect that's what\nhappened to Nagi too..."
   },
   {
    "id": "0403.012",
@@ -122,14 +122,14 @@
    "speaker": "Maria",
    "voice": 6901,
    "jp": "……咲夜さんが、何か\nご存じじゃないでしょうか？",
-   "en": ""
+   "en": "...I wonder if Sakuya-san\nmight know something?"
   },
   {
    "id": "0403.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さあ、どうでしょう……でも\nなぜ突然、咲夜さんのことを？",
-   "en": ""
+   "en": "Hmm, who knows... But why bring\nup Sakuya-san all of a sudden?"
   },
   {
    "id": "0403.014",
@@ -137,14 +137,14 @@
    "speaker": "Maria",
    "voice": 6902,
    "jp": "先ほど、この通路の手前で\nすれ違ったんですが、\n何かを探しているようでしたわ。",
-   "en": ""
+   "en": "I passed her just before this\npassage a little while ago. She\nseemed to be looking for something."
   },
   {
    "id": "0403.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まさか……咲夜さんも秘宝を？",
-   "en": ""
+   "en": "Don't tell me... Sakuya-san\nis after the treasure too?"
   },
   {
    "id": "0403.016",
@@ -152,14 +152,14 @@
    "speaker": "Maria",
    "voice": 6903,
    "jp": "そこまではわかりませんけど……。",
-   "en": ""
+   "en": "That much I can't say..."
   },
   {
    "id": "0403.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん……何か知っているのなら\n詳しく話を聞きたいけど……\nここにいてくれたらなぁ〜。",
-   "en": ""
+   "en": "Sakuya-san... If she knows something, I'd\nlike to hear about it... I wish she were here."
   },
   {
    "id": "0403.018",
@@ -167,21 +167,21 @@
    "speaker": "Maria",
    "voice": 6904,
    "jp": "咲夜さんのことですから、\nハヤテ君がボケたら\nツッコミに来てくださるのでは？",
-   "en": ""
+   "en": "Knowing Sakuya-san, if you play\nthe fool, Hayate-kun, she'll surely\ncome running to set you straight?"
   },
   {
    "id": "0403.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いや、\n急にボケろと言われても……。",
-   "en": ""
+   "en": "N-No, I can't just play\nthe fool on command..."
   },
   {
    "id": "0403.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも……あの岩をも砕くツッコミで\nこの壁を破壊してくれると\nありがたいんですけどね〜。",
-   "en": ""
+   "en": "But... it'd be nice if she'd smash this wall\nwith that rock-busting retort of hers."
   },
   {
    "id": "0403.021",
@@ -197,14 +197,14 @@
    "speaker": "Hinagiku",
    "voice": 6891,
    "jp": "マリアさん……良かった、\n無事だったんですね。",
-   "en": ""
+   "en": "Maria-san... Thank goodness, you're safe."
   },
   {
    "id": "0403.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、ヒナギクさんも！",
-   "en": ""
+   "en": "Nishizawa-san, and Hinagiku-san too!"
   },
   {
    "id": "0403.024",
@@ -212,7 +212,7 @@
    "speaker": "Ayumu",
    "voice": 6886,
    "jp": "声が聞こえたから\n来てみたんだよ。\nマリアさん……良かった〜！",
-   "en": ""
+   "en": "We heard voices, so we came to\nlook. Maria-san... I'm so glad!"
   },
   {
    "id": "0403.025",
@@ -220,7 +220,7 @@
    "speaker": "Hinagiku",
    "voice": 6892,
    "jp": "でも……ナギは見つかってないのね。",
-   "en": ""
+   "en": "But... you still haven't found Nagi."
   },
   {
    "id": "0403.026",
@@ -228,14 +228,14 @@
    "speaker": "Maria",
    "voice": 6905,
    "jp": "ええ……。\n恐らく、この壁の向こうに。",
-   "en": ""
+   "en": "No... I believe she's on the\nother side of this wall."
   },
   {
    "id": "0403.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん。\nさっき手に入れた魔除けを\n貸してもらえませんか？",
-   "en": ""
+   "en": "Nishizawa-san. Could you lend\nme the amulet you got earlier?"
   },
   {
    "id": "0403.028",
@@ -243,14 +243,14 @@
    "speaker": "Ayumu",
    "voice": 6836,
    "jp": "あ、う、うん。\nこれのことかな？",
-   "en": ""
+   "en": "Oh, u-um, sure. You mean this, right?"
   },
   {
    "id": "0403.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これを、この台座にはめ込めば\n恐らく秘宝の在り処が……。",
-   "en": ""
+   "en": "If I fit this into the pedestal, it'll\nprobably reveal where the treasure is..."
   },
   {
    "id": "0403.030",
@@ -258,21 +258,21 @@
    "speaker": "Ayumu",
    "voice": 6837,
    "jp": "えっ、そ、そうなのっ？\nハヤテ君、それってちょっと\nものすごくないかなっ！？",
-   "en": ""
+   "en": "Huh, r-really? Hayate-kun, isn't\nthat kind of super amazing?!"
   },
   {
    "id": "0403.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……きっと、お嬢様も\nその近くにいるはずです。",
-   "en": ""
+   "en": "...I'm sure Milady must\nbe somewhere close by."
   },
   {
    "id": "0403.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "危険かもしれませんので、皆さんは\n下がっていてください！\nでは、いきますよ……！！",
-   "en": ""
+   "en": "It might be dangerous, so please\nstand back, everyone! Here goes...!!"
   },
   {
    "id": "0403.033",
@@ -287,7 +287,7 @@
    "speaker": "Maria",
    "voice": 6906,
    "jp": "……何も起こりませんわね。",
-   "en": ""
+   "en": "...Nothing's happening, it seems."
   },
   {
    "id": "0403.035",
@@ -295,14 +295,14 @@
    "speaker": "Ayumu",
    "voice": 6887,
    "jp": "……ねえ、\n何か聞こえないかな……？",
-   "en": ""
+   "en": "...Hey, don't you hear something...?"
   },
   {
    "id": "0403.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "う、うわあっ！？\n地面が揺れてる……！！",
-   "en": ""
+   "en": "Wh-Whoa?! The ground is shaking...!!"
   },
   {
    "id": "0403.037",
@@ -310,14 +310,14 @@
    "speaker": "Ayumu",
    "voice": 6839,
    "jp": "あっ……ハヤテ君、見て！\n壁が……！！",
-   "en": ""
+   "en": "Ah... Hayate-kun, look! The wall...!!"
   },
   {
    "id": "0403.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "通路を塞いでいた壁が崩れて\nその先に通路が！",
-   "en": ""
+   "en": "The wall blocking the passage crumbled,\nand there's a corridor beyond it!"
   },
   {
    "id": "0403.039",
@@ -325,14 +325,14 @@
    "speaker": "Nagi",
    "voice": 6909,
    "jp": "……ハヤテ〜、\nマリアぁ〜〜……。",
-   "en": ""
+   "en": "...Hayateee... Mariaaa..."
   },
   {
    "id": "0403.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、今の消え入りそうな声は……\nお嬢様！？",
-   "en": ""
+   "en": "Th-That faint little voice\njust now... Milady?!"
   },
   {
    "id": "0403.041",
@@ -340,14 +340,14 @@
    "speaker": "Maria",
    "voice": 6907,
    "jp": "この先みたいですわね。\n急ぎましょう、ハヤテ君！",
-   "en": ""
+   "en": "It seems to be up ahead.\nLet's hurry, Hayate-kun!"
   },
   {
    "id": "0403.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様……！？",
-   "en": ""
+   "en": "M-Milady...?!"
   },
   {
    "id": "0403.043",
@@ -355,14 +355,14 @@
    "speaker": "Nagi",
    "voice": 6910,
    "jp": "うぅ、ぐすっ……！\nは、ハヤテ！？",
-   "en": ""
+   "en": "Uuu, *sniff*...! H-Hayate?!"
   },
   {
    "id": "0403.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、もう安心ですよ！\n泣かないで下さい！",
-   "en": ""
+   "en": "Milady, you're safe now! Please don't cry!"
   },
   {
    "id": "0403.045",
@@ -370,7 +370,7 @@
    "speaker": "Nagi",
    "voice": 6911,
    "jp": "な、泣いてなどいない！\nそれより……は、早く\nこいつらを何とかしてくれ！",
-   "en": ""
+   "en": "I-I am not crying! More\nimportantly... h-hurry up and do\nsomething about these people!"
   },
   {
    "id": "0403.046",
@@ -378,7 +378,7 @@
    "speaker": "Ayumu",
    "voice": 6888,
    "jp": "えーっと…ナギちゃん……\nこの人たちは…どなたかな？",
-   "en": ""
+   "en": "Um... Nagi-chan... Who might\nthese people be, I wonder?"
   },
   {
    "id": "0403.047",
@@ -386,7 +386,7 @@
    "speaker": "Maria",
    "voice": 6908,
    "jp": "こ、これはいったい\nどういうことですの……？",
-   "en": ""
+   "en": "Wh-What on earth is going on here...?"
   },
   {
    "id": "0403.048",
@@ -394,7 +394,7 @@
    "speaker": "Nagi",
    "voice": 6912,
    "jp": "そ、それが…\n行き止まりの通路で台座に触れたら\nいきなりこいつらに囲まれて……。",
-   "en": ""
+   "en": "W-Well... I touched a pedestal in\na dead-end passage, and suddenly\nthese people surrounded me..."
   },
   {
    "id": "0403.049",
@@ -402,14 +402,14 @@
    "speaker": "Hinagiku",
    "voice": 6893,
    "jp": "……この人たち、少佐がどうとかって\n言ってるみたいだけど、\n一体何のことかしら？",
-   "en": ""
+   "en": "...They keep saying something about \"the\nMajor,\" but what on earth do they mean?"
   },
   {
    "id": "0403.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……たぶんそれは、後に大佐になる\n赤い人のことじゃないかと……。",
-   "en": ""
+   "en": "...I think they probably mean the red\nguy who later becomes a Colonel..."
   },
   {
    "id": "0403.051",
@@ -417,19 +417,19 @@
    "speaker": "Nagi",
    "voice": 6913,
    "jp": "そ、そんな解説はいいから\n早く私を助けるのだっ！！",
-   "en": ""
+   "en": "N-Never mind the commentary,\njust hurry up and save me!!"
   },
   {
    "id": "0403.052",
    "form": "msg",
    "jp": "（この先に秘宝が眠って\nいるんだろうか……。）",
-   "en": ""
+   "en": "(Is the treasure sleeping\nsomewhere up ahead...?)"
   },
   {
    "id": "0403.053",
    "form": "msg",
    "jp": "（ぱっと見、壁に仕掛けは無さそうだな……。）",
-   "en": ""
+   "en": "(At a glance, there don't seem\nto be any tricks in the walls...)"
   }
  ]
 }

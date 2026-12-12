@@ -5,26 +5,26 @@
    "id": "0390.n00",
    "form": "place",
    "jp": "遺跡周辺\n",
-   "en": ""
+   "en": "Around the Ruins"
   },
   {
    "id": "0390.n01",
    "form": "place",
    "jp": "遺跡・内部\n",
-   "en": ""
+   "en": "Ruins: Interior"
   },
   {
    "id": "0390.n02",
    "form": "place",
    "jp": "遺跡・分岐路\n",
-   "en": ""
+   "en": "Ruins: Fork in the Path"
   },
   {
    "id": "0390.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、\n地図にはどう行けばいいって\n書いてあるんですか？",
-   "en": ""
+   "en": "Nishizawa-san, how does\nthe map say we should go?"
   },
   {
    "id": "0390.001",
@@ -32,14 +32,14 @@
    "speaker": "Ayumu",
    "voice": 6735,
    "jp": "そ、それがその……\nその部分だけ地図が破れてて\n読めないんだよね……。",
-   "en": ""
+   "en": "W-Well, about that... The map's torn\nright at that part, so I can't read it..."
   },
   {
    "id": "0390.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですか……。\n注意しながら、勘で進むしか\nありませんね。",
-   "en": ""
+   "en": "I see... Then we'll just have to go\ncarefully and trust our instincts."
   },
   {
    "id": "0390.003",
@@ -47,28 +47,28 @@
    "speaker": "Hinagiku",
    "voice": 6751,
    "jp": "でも、ナギ達も同じ地図を\n見てるんだから、条件は同じよ。",
-   "en": ""
+   "en": "But Nagi and the others are looking at\nthe same map, so we're on equal terms."
   },
   {
    "id": "0390.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なるほど……\nお嬢様たちも遺跡の中で迷ってる\nかもしれませんね。",
-   "en": ""
+   "en": "I see... Milady and the others\nmight be lost inside the ruins too."
   },
   {
    "id": "0390.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ここでお嬢様と鉢合わせしたら\nヒナギクさん、気まずいんじゃ\nないかな……。）",
-   "en": ""
+   "en": "(If we run into Milady here, things\nmight get awkward for Hinagiku-san...)"
   },
   {
    "id": "0390.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの、僕、先に行って\n様子を見てきます。",
-   "en": ""
+   "en": "Um, I'll go on ahead and check things out."
   },
   {
    "id": "0390.007",
@@ -76,14 +76,14 @@
    "speaker": "Ayumu",
    "voice": 6736,
    "jp": "ええっ！？\nそんなのダメだよ！\n一人じゃ危ないよっ？",
-   "en": ""
+   "en": "What?! No way! It's\ndangerous alone, isn't it?"
   },
   {
    "id": "0390.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫です。\nちょっと見てくるだけですから。\nすぐに戻りますよ。",
-   "en": ""
+   "en": "It's fine. I'm just taking a\nquick look. I'll be right back."
   },
   {
    "id": "0390.009",
@@ -91,7 +91,7 @@
    "speaker": "Hinagiku",
    "voice": 6752,
    "jp": "ハヤテ君……気をつけてね。",
-   "en": ""
+   "en": "Hayate-kun... Be careful."
   },
   {
    "id": "0390.010",
@@ -105,7 +105,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……西沢さん、\nなに食べてるんですか？",
-   "en": ""
+   "en": "...Nishizawa-san, what are you eating?"
   },
   {
    "id": "0390.012",
@@ -113,14 +113,14 @@
    "speaker": "Ayumu",
    "voice": 6737,
    "jp": "カンパンだよ。\n携帯食と言えばこれだよね〜！\nハヤテ君も食べる？",
-   "en": ""
+   "en": "Hardtack! When it comes to field rations,\nthis is it, right? Want some, Hayate-kun?"
   },
   {
    "id": "0390.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、はい、\nいただきます。",
-   "en": ""
+   "en": "Ah, yes, thank you."
   },
   {
    "id": "0390.014",
@@ -128,14 +128,14 @@
    "speaker": "(narrator/system)",
    "voice": 6800,
    "jp": "ハヤテの体力は回復した！",
-   "en": ""
+   "en": "Hayate's HP was restored!"
   },
   {
    "id": "0390.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……体力ゲージ、\nありませんけどね。",
-   "en": ""
+   "en": "...Not that there's an HP gauge."
   },
   {
    "id": "0390.016",
@@ -143,21 +143,21 @@
    "speaker": "Hinagiku",
    "voice": 6753,
    "jp": "ハヤテ君、\nなにか見つかった？",
-   "en": ""
+   "en": "Hayate-kun, find anything?"
   },
   {
    "id": "0390.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、それがまだ……。\nすみません、\nもう少し待っててください。",
-   "en": ""
+   "en": "No, not yet... Sorry,\nplease wait a little longer."
   },
   {
    "id": "0390.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん！\nなにがあったんですか！？",
-   "en": ""
+   "en": "Nishizawa-san! What happened?!"
   },
   {
    "id": "0390.019",
@@ -165,7 +165,7 @@
    "speaker": "Ayumu",
    "voice": 6739,
    "jp": "は、ハヤテ君〜！\n助けて〜！！",
-   "en": ""
+   "en": "H-Hayate-kun! Help meee!!"
   },
   {
    "id": "0390.020",
@@ -173,7 +173,7 @@
    "speaker": "Hinagiku",
    "voice": 6754,
    "jp": "こ、こらっ、ちょっと……\nは、離しなさいってば！",
-   "en": ""
+   "en": "H-Hey, wait a... L-Let go of me already!"
   },
   {
    "id": "0390.021",
@@ -181,7 +181,7 @@
    "speaker": "Izumi?",
    "voice": 6762,
    "jp": "にはははは〜。\nそう簡単には逃がさないよ〜。",
-   "en": ""
+   "en": "Nyahahaha~ We won't let\nyou get away that easily~"
   },
   {
    "id": "0390.022",
@@ -189,7 +189,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6777,
    "jp": "君たち二人は、我らが神に\n生け贄として捧げられるのだよ。",
-   "en": ""
+   "en": "You two are to be offered\nas sacrifices to our god."
   },
   {
    "id": "0390.023",
@@ -197,14 +197,14 @@
    "speaker": "Miki or Risa?",
    "voice": 6792,
    "jp": "うむ、光栄に思うがいい。",
-   "en": ""
+   "en": "Mm-hm. You should feel honored."
   },
   {
    "id": "0390.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "た、大変だ！\n西沢さんとヒナギクさんが\n原住民に捕まってる！！",
-   "en": ""
+   "en": "Th-This is bad! Nishizawa-san\nand Hinagiku-san have been\ncaptured by the natives!!"
   },
   {
    "id": "0390.025",
@@ -212,7 +212,7 @@
    "speaker": "Hinagiku",
    "voice": 6755,
    "jp": "ちょっと……あなたたち！\nこんな乱暴は許さないわよ！",
-   "en": ""
+   "en": "Hey... you people! I won't stand\nfor this kind of rough treatment!"
   },
   {
    "id": "0390.026",
@@ -220,7 +220,7 @@
    "speaker": "Ayumu",
    "voice": 6740,
    "jp": "せっかく遺跡の前まで来たのに\n……一歩も中に入れないなんて\nひどすぎないかな〜っ！？",
-   "en": ""
+   "en": "We came all the way to the ruins...\nand we can't even set one foot\ninside? Isn't that way too mean?!"
   },
   {
    "id": "0390.027",
@@ -228,14 +228,14 @@
    "speaker": "Izumi?",
    "voice": 6763,
    "jp": "……え？\nねーねー、もしかして、きみたち\n遺跡の中に入りたいの？",
-   "en": ""
+   "en": "...Huh? Hey, hey, could it be you\nguys want to go inside the ruins?"
   },
   {
    "id": "0390.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ええ、\nそうですけど……。",
-   "en": ""
+   "en": "Y-Yes, we do, but..."
   },
   {
    "id": "0390.029",
@@ -243,7 +243,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6778,
    "jp": "なんだ。\nそれを早く言いなさいよ。",
-   "en": ""
+   "en": "Oh, is that all? You\nshould've said so sooner."
   },
   {
    "id": "0390.030",
@@ -251,14 +251,14 @@
    "speaker": "Miki or Risa?",
    "voice": 6793,
    "jp": "だったら、\n勝手に入ってくれちゃって\nかまわないよ。",
-   "en": ""
+   "en": "In that case, feel free to just go on in."
   },
   {
    "id": "0390.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、これは予想外の展開……！？",
-   "en": ""
+   "en": "Wh-What an unexpected turn of events...?!"
   },
   {
    "id": "0390.032",
@@ -266,7 +266,7 @@
    "speaker": "Ayumu",
    "voice": 6741,
    "jp": "い、いいのかなっ？\nここって神聖な場所じゃないのかな\n……？",
-   "en": ""
+   "en": "I-Is that really okay? Isn't this\nplace sacred or something, maybe...?"
   },
   {
    "id": "0390.033",
@@ -274,7 +274,7 @@
    "speaker": "Izumi?",
    "voice": 6764,
    "jp": "うん、とっても神聖な場所だよ。",
-   "en": ""
+   "en": "Yup, it's a super sacred place."
   },
   {
    "id": "0390.034",
@@ -282,7 +282,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6779,
    "jp": "だからこそ、君たちに\n入ってもらいたいのだよ。",
-   "en": ""
+   "en": "That's exactly why we want you to go in."
   },
   {
    "id": "0390.035",
@@ -290,7 +290,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6794,
    "jp": "ささ、遠慮せずに。",
-   "en": ""
+   "en": "Go on, don't be shy."
   },
   {
    "id": "0390.036",
@@ -298,7 +298,7 @@
    "speaker": "Ayumu",
    "voice": 6742,
    "jp": "よ、よくわからないけど……\nこれって、とってもラッキーじゃ\nないのかなっ？",
-   "en": ""
+   "en": "I-I don't really get it, but...\nisn't this super lucky, maybe?"
   },
   {
    "id": "0390.037",
@@ -306,14 +306,14 @@
    "speaker": "Hinagiku",
    "voice": 6756,
    "jp": "とりあえず、無事に通して\nくれそうね。",
-   "en": ""
+   "en": "Well, it looks like they'll let\nus through safely, at least."
   },
   {
    "id": "0390.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "皆さん、ありがとうございます！",
-   "en": ""
+   "en": "Thank you very much, everyone!"
   },
   {
    "id": "0390.039",
@@ -321,14 +321,14 @@
    "speaker": "Izumi?",
    "voice": 6765,
    "jp": "……あ、待って、ハヤ太くん！",
-   "en": ""
+   "en": "...Ah, wait, Hayata-kun!"
   },
   {
    "id": "0390.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……はい？\nまだなにか……？",
-   "en": ""
+   "en": "...Yes? Is there something else...?"
   },
   {
    "id": "0390.041",
@@ -336,14 +336,14 @@
    "speaker": "Izumi?",
    "voice": 6766,
    "jp": "にはは。\nハヤ太くん、いいものあげるよ。",
-   "en": ""
+   "en": "Nihaha. Hayata-kun, I've\ngot something nice for you."
   },
   {
    "id": "0390.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、なんですかこれは……\n虎柄のパンツ！？",
-   "en": ""
+   "en": "Wh-What is this...? Tiger-Print Briefs?!"
   },
   {
    "id": "0390.043",
@@ -351,7 +351,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6780,
    "jp": "この遺跡に足を踏み入れる\n勇気ある者への贈り物だ。",
-   "en": ""
+   "en": "A gift for the brave soul who\nsets foot in these ruins."
   },
   {
    "id": "0390.044",
@@ -359,14 +359,14 @@
    "speaker": "Miki or Risa?",
    "voice": 6795,
    "jp": "なんなら、今ここで着替えて\nもらってもかまわないぞ。",
-   "en": ""
+   "en": "If you like, you can even\nchange into them right here."
   },
   {
    "id": "0390.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "着替えるのは遠慮しておきますが……\n……ま、まあ、せっかくですから\nいただいておきます……。",
-   "en": ""
+   "en": "I'll pass on changing... but, w-well, since\nyou went to the trouble, I'll take them..."
   },
   {
    "id": "0390.046",
@@ -374,7 +374,7 @@
    "speaker": "Izumi?",
    "voice": 6767,
    "jp": "それから、これもどーぞ♪",
-   "en": ""
+   "en": "And here, have this too~"
   },
   {
    "id": "0390.047",
@@ -382,7 +382,7 @@
    "speaker": "Ayumu",
    "voice": 6743,
    "jp": "えっ？\nこ、これは何なのかな？",
-   "en": ""
+   "en": "Huh? Wh-What is this, I wonder?"
   },
   {
    "id": "0390.048",
@@ -390,7 +390,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6781,
    "jp": "遺跡の奥へ進むなら、\nこの魔除けが必要になる。",
-   "en": ""
+   "en": "If you go deep into the ruins,\nyou'll need this amulet."
   },
   {
    "id": "0390.049",
@@ -398,7 +398,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6796,
    "jp": "きっと、\n私たちに感謝することになるぞ。",
-   "en": ""
+   "en": "You'll be thanking us, I'm sure."
   },
   {
    "id": "0390.050",
@@ -406,7 +406,7 @@
    "speaker": "Ayumu",
    "voice": 6744,
    "jp": "あ……ありがとう！",
-   "en": ""
+   "en": "Oh... Thank you!"
   },
   {
    "id": "0390.051",
@@ -414,7 +414,7 @@
    "speaker": "Izumi?",
    "voice": 6768,
    "jp": "いやぁ〜、お礼を言いたいのは\nこっちなんだけどね〜。",
-   "en": ""
+   "en": "Ahaha~ We're the ones who\nshould be thanking you, though~"
   },
   {
    "id": "0390.052",
@@ -422,7 +422,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6782,
    "jp": "あ、こらっ！\n余計なことを言うな！",
-   "en": ""
+   "en": "Hey, you! Don't say anything unnecessary!"
   },
   {
    "id": "0390.053",
@@ -430,7 +430,7 @@
    "speaker": "Hinagiku",
    "voice": 6757,
    "jp": "……いま、何か言った？",
-   "en": ""
+   "en": "...Did you just say something?"
   },
   {
    "id": "0390.054",
@@ -438,14 +438,14 @@
    "speaker": "Miki or Risa?",
    "voice": 6797,
    "jp": "いやいや、何でもない。\nこっちの話だよ。",
-   "en": ""
+   "en": "No, no, nothing. Just talking to ourselves."
   },
   {
    "id": "0390.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "一時はどうなることかと\n思いましたけど、これで遺跡の中を\n調べられますね！",
-   "en": ""
+   "en": "For a moment I didn't know what would\nhappen, but now we can explore the ruins!"
   },
   {
    "id": "0390.056",
@@ -461,7 +461,7 @@
    "speaker": "Hinagiku",
    "voice": 6758,
    "jp": "三人とも、ありがとう。",
-   "en": ""
+   "en": "Thank you, all three of you."
   },
   {
    "id": "0390.058",
@@ -469,14 +469,14 @@
    "speaker": "Risa or Miki?",
    "voice": 6783,
    "jp": "いや〜、なんのなんの。",
-   "en": ""
+   "en": "Oh, think nothing of it."
   },
   {
    "id": "0390.059",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃ、出発しましょう！",
-   "en": ""
+   "en": "Well then, let's get going!"
   },
   {
    "id": "0390.060",
@@ -484,7 +484,7 @@
    "speaker": "Izumi?",
    "voice": 6769,
    "jp": "行ってらっしゃ〜い！",
-   "en": ""
+   "en": "Have a good trip~!"
   },
   {
    "id": "0390.061",
@@ -492,7 +492,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6798,
    "jp": "気をつけてなー！",
-   "en": ""
+   "en": "Take care now!"
   },
   {
    "id": "0390.062",
@@ -500,7 +500,7 @@
    "speaker": "Izumi?",
    "voice": 6770,
    "jp": "……………………\n行っちゃったね。",
-   "en": ""
+   "en": ".................. They're gone."
   },
   {
    "id": "0390.063",
@@ -508,7 +508,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6784,
    "jp": "まさか、自分から神殿に入って\n生け贄になってくれるなんて\n思わなかったな。",
-   "en": ""
+   "en": "Who'd have thought they'd walk\nright into the temple and\nbecome sacrifices on their own?"
   },
   {
    "id": "0390.064",
@@ -516,7 +516,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6799,
    "jp": "しかも、生け贄用の衣装まで\n喜んで受け取ってくれるとはな。",
-   "en": ""
+   "en": "And they even took the\nsacrificial outfit happily."
   },
   {
    "id": "0390.065",
@@ -524,19 +524,19 @@
    "speaker": "Izumi?",
    "voice": 6771,
    "jp": "世の中、親切な人がいるんだね〜♪",
-   "en": ""
+   "en": "There sure are some nice\npeople in the world~"
   },
   {
    "id": "0390.066",
    "form": "msg",
    "jp": "（いかにも、遺跡って感じですね。\nここに秘宝があるのかな……。）",
-   "en": ""
+   "en": "(These really look like proper\nruins. Is the treasure here...?)"
   },
   {
    "id": "0390.067",
    "form": "msg",
    "jp": "（随分と昔の遺跡なんでしょうか？\n壁が風化してボロボロですね……。）",
-   "en": ""
+   "en": "(I wonder how old these ruins are. The\nwalls are all weathered and crumbling...)"
   }
  ]
 }

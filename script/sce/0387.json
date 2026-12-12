@@ -85,7 +85,7 @@
    "speaker": "Ayumu",
    "voice": 6683,
    "jp": "ガイドの人に導かれて、\nようやく秘宝をゲットするも、\n裏切られて横取りされて……",
-   "en": ""
+   "en": "The guide leads us to the treasure\nand we finally get it, but then he\nbetrays us and snatches it away..."
   },
   {
    "id": "0387.009",
@@ -93,14 +93,14 @@
    "speaker": "Ayumu",
    "voice": 6684,
    "jp": "でも、結局ガイドも墓穴を掘って\n脱出の一歩手前で息絶える……\nとかなっちゃうんじゃないかなっ？",
-   "en": ""
+   "en": "But then the guide digs his own grave\nand dies one step from the exit... That's\nhow it'll go, I bet, don't you think?"
   },
   {
    "id": "0387.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さん……\n一作目のイメージにこだわるなぁ……。）",
-   "en": ""
+   "en": "(Nishizawa-san... You're really\nhung up on the first movie, huh...)"
   },
   {
    "id": "0387.011",
@@ -108,28 +108,28 @@
    "speaker": "Ayumu",
    "voice": 6685,
    "jp": "ということで、\nガイド選びは慎重にしないと\nいけないと思うんだよ。",
-   "en": ""
+   "en": "So anyway, I think we need to be\nreally careful about picking a guide."
   },
   {
    "id": "0387.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ、それもそうですね。",
-   "en": ""
+   "en": "Well, I suppose that's true."
   },
   {
    "id": "0387.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "では、\nガイドになってくれそうな人を\n探してみます。",
-   "en": ""
+   "en": "Then I'll go look for someone\nwho might be our guide."
   },
   {
    "id": "0387.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さんは、ここで\n休んでいてください。",
-   "en": ""
+   "en": "Nishizawa-san, please rest here."
   },
   {
    "id": "0387.015",
@@ -137,14 +137,14 @@
    "speaker": "Ayumu",
    "voice": 6686,
    "jp": "うん。\n任せたよ、ハヤテ君！",
-   "en": ""
+   "en": "Okay. I'm counting on you, Hayate-kun!"
   },
   {
    "id": "0387.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……西沢さん、\nそれ、なんですか？",
-   "en": ""
+   "en": "...Nishizawa-san, what's that?"
   },
   {
    "id": "0387.017",
@@ -152,21 +152,21 @@
    "speaker": "Ayumu",
    "voice": 6687,
    "jp": "もぐもぐ……。\nふぉふぁーえ、ふぐほほぇ\nんむ〜ほほはんふぇ……。",
-   "en": ""
+   "en": "*munch munch*... Fwo-fa-eh,\nfmmf-hoho-eh, nnm~ hoho-hamf-eh..."
   },
   {
    "id": "0387.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ……すみません。\n食べ終わってからでいいんで、\nあとで説明してください……。",
-   "en": ""
+   "en": "Ah... Sorry. You can explain later,\nafter you've finished eating..."
   },
   {
    "id": "0387.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、お待たせしました。",
-   "en": ""
+   "en": "Nishizawa-san, sorry to keep you waiting."
   },
   {
    "id": "0387.020",
@@ -174,14 +174,14 @@
    "speaker": "Ayumu",
    "voice": 6688,
    "jp": "あ、ハヤテ君！\nおかえり〜っ！",
-   "en": ""
+   "en": "Ah, Hayate-kun! Welcome baaack!"
   },
   {
    "id": "0387.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あの……西沢さん、\nこの大量の包み紙は\nいったい……？",
-   "en": ""
+   "en": "U-Um... Nishizawa-san, what\nare all these wrappers...?"
   },
   {
    "id": "0387.022",
@@ -189,14 +189,14 @@
    "speaker": "Ayumu",
    "voice": 6727,
    "jp": "あ、これ？　あのね、\n向こうに『ｍ』のマークが見えたから\n試しに行ってみたんだよ〜！",
-   "en": ""
+   "en": "Ah, these? Well, I saw an \"m\" sign\nover there, so I went to check it out!"
   },
   {
    "id": "0387.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、こんなジャングルの奥地にまで\nあのハンバーガーショップが……？",
-   "en": ""
+   "en": "Th-That hamburger chain made it\nall the way out into the jungle...?"
   },
   {
    "id": "0387.024",
@@ -204,7 +204,7 @@
    "speaker": "Ayumu",
    "voice": 6728,
    "jp": "いやぁ〜、世界中どこでも\n同じ味のハンバーガーが食べられるって\n本当なんだね〜っ！",
-   "en": ""
+   "en": "Wow, so it's true you can eat burgers that\ntaste the same anywhere in the world!"
   },
   {
    "id": "0387.025",
@@ -212,38 +212,38 @@
    "speaker": "Ayumu",
    "voice": 6729,
    "jp": "あ、ハヤテ君の分も買ってあるよ。\nはい、どーぞ。",
-   "en": ""
+   "en": "Oh, I bought one for you too,\nHayate-kun. Here you go."
   },
   {
    "id": "0387.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、ありがとうございます……。",
-   "en": ""
+   "en": "Th-Thank you very much..."
   },
   {
    "id": "0387.027",
    "form": "msg",
    "jp": "（いかにも、ジャングルの木って\n感じですね。）",
-   "en": ""
+   "en": "(These look like proper jungle trees.)"
   },
   {
    "id": "0387.028",
    "form": "msg",
    "jp": "（見たことも無い植物がこんなに……。）",
-   "en": ""
+   "en": "(So many plants I've never seen before...)"
   },
   {
    "id": "0387.029",
    "form": "msg",
    "jp": "（このツタ……\nロープ代わりに使えそうですね……）",
-   "en": ""
+   "en": "(This vine... I could\nprobably use it as a rope...)"
   },
   {
    "id": "0387.030",
    "form": "msg",
    "jp": "（冒険をする夢ですから\nこの先、何があるかわかりませんし\n念の為に持っていきましょうか。）",
-   "en": ""
+   "en": "(It's an adventure dream, so\nwho knows what lies ahead.\nI'll take it along just in case.)"
   }
  ]
 }

@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 7211,
    "jp": "おめでとうございます、\n西沢さんっ！",
-   "en": ""
+   "en": "Congratulations, Nishizawa-san!"
   },
   {
    "id": "0413.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 7212,
    "jp": "ついに、念願の秘宝を\n手に入れましたね！！",
-   "en": ""
+   "en": "You finally got the treasure\nyou've been longing for!!"
   },
   {
    "id": "0413.002",
@@ -23,7 +23,7 @@
    "speaker": "Ayumu",
    "voice": 7184,
    "jp": "う、うん……。\nハヤテ君のおかげだよ。\nでも……。",
-   "en": ""
+   "en": "Y-Yeah... It's all thanks\nto you, Hayate-kun. But..."
   },
   {
    "id": "0413.003",
@@ -31,7 +31,7 @@
    "speaker": "Hayate",
    "voice": 7213,
    "jp": "……西沢さん？",
-   "en": ""
+   "en": "...Nishizawa-san?"
   },
   {
    "id": "0413.004",
@@ -39,7 +39,7 @@
    "speaker": "Ayumu",
    "voice": 7185,
    "jp": "……ごめんね、ハヤテ君。\n私、素直に喜べないよ。",
-   "en": ""
+   "en": "...I'm sorry, Hayate-kun. I\njust can't be happy about it."
   },
   {
    "id": "0413.005",
@@ -47,7 +47,7 @@
    "speaker": "Hayate",
    "voice": 7214,
    "jp": "……ヒナギクさんのことですか？",
-   "en": ""
+   "en": "...Is this about Hinagiku-san?"
   },
   {
    "id": "0413.006",
@@ -55,7 +55,7 @@
    "speaker": "Ayumu",
    "voice": 7186,
    "jp": "私がここまで来れたのは、もちろん\nハヤテ君のおかげだけど……\nヒナさんにも助けられたから。",
-   "en": ""
+   "en": "Of course I made it this far thanks to you,\nHayate-kun... but Hina-san helped me too."
   },
   {
    "id": "0413.007",
@@ -63,7 +63,7 @@
    "speaker": "Hayate",
    "voice": 7215,
    "jp": "そうですね……。\nヒナギクさんがいなかったら、\n僕たち、ここまで来られたかどうか……。",
-   "en": ""
+   "en": "That's true... Without Hinagiku-san, I\ndon't know if we'd have made it this far..."
   },
   {
    "id": "0413.008",
@@ -71,7 +71,7 @@
    "speaker": "Ayumu",
    "voice": 7187,
    "jp": "私……喜ぶんだったら、\nヒナさんと一緒に喜びたいって\n思うんだ……。",
-   "en": ""
+   "en": "If I'm going to celebrate... I want to\ncelebrate together with Hina-san..."
   },
   {
    "id": "0413.009",
@@ -79,7 +79,7 @@
    "speaker": "Hayate",
    "voice": 7216,
    "jp": "……西沢さん……。",
-   "en": ""
+   "en": "...Nishizawa-san..."
   },
   {
    "id": "0413.010",
@@ -87,7 +87,7 @@
    "speaker": "Ayumu",
    "voice": 7188,
    "jp": "私、ヒナさんが来るまで\nもう少し待ってみる！",
-   "en": ""
+   "en": "I'm going to wait a little\nlonger for Hina-san to come!"
   },
   {
    "id": "0413.011",
@@ -95,7 +95,7 @@
    "speaker": "Ayumu",
    "voice": 7189,
    "jp": "ヒナさん、すぐに追いつくって\n言ってたよね？",
-   "en": ""
+   "en": "Hina-san said she'd catch up soon, right?"
   },
   {
    "id": "0413.012",
@@ -103,13 +103,13 @@
    "speaker": "Hayate",
    "voice": 7217,
    "jp": "はい。でも……。",
-   "en": ""
+   "en": "Yes. But..."
   },
   {
    "id": "0413.013",
    "form": "msg",
    "jp": "（ヒナギクさんが、あの落とし穴を\n渡ってこちらへ来られるとは\n思えないな……。）",
-   "en": ""
+   "en": "(I don't see how Hinagiku-san could\nget across that pit to come here...)"
   },
   {
    "id": "0413.014",
@@ -117,7 +117,7 @@
    "speaker": "Hinagiku",
    "voice": 7244,
    "jp": "なにを浮かない顔してるのよ、\n歩。",
-   "en": ""
+   "en": "Why the long face, Ayumu?"
   },
   {
    "id": "0413.015",
@@ -125,7 +125,7 @@
    "speaker": "Ayumu",
    "voice": 7190,
    "jp": "わわっ！\nひ……ヒナさん！！",
-   "en": ""
+   "en": "Whoa! H... Hina-san!!"
   },
   {
    "id": "0413.016",
@@ -133,7 +133,7 @@
    "speaker": "Hayate",
    "voice": 7218,
    "jp": "ヒナギクさん！\nいったいどうやってここまで！？",
-   "en": ""
+   "en": "Hinagiku-san! How on\nearth did you get here?!"
   },
   {
    "id": "0413.017",
@@ -141,7 +141,7 @@
    "speaker": "Hinagiku",
    "voice": 7245,
    "jp": "通りすがりの密猟者監視員さんに\n助けてもらったわ。",
-   "en": ""
+   "en": "A passing anti-poaching\ninspector helped me out."
   },
   {
    "id": "0413.018",
@@ -149,7 +149,7 @@
    "speaker": "Hayate",
    "voice": 7219,
    "jp": "そ、そうだったんですか……。\n（クラウスさん、神出鬼没だな〜。）",
-   "en": ""
+   "en": "O-Oh, I see... (Klaus-san sure\ndoes pop up everywhere.)"
   },
   {
    "id": "0413.019",
@@ -157,7 +157,7 @@
    "speaker": "Hinagiku",
    "voice": 7246,
    "jp": "ついに秘宝を見つけたのね。\n歩、おめでとう。",
-   "en": ""
+   "en": "So you finally found the treasure.\nCongratulations, Ayumu."
   },
   {
    "id": "0413.020",
@@ -165,7 +165,7 @@
    "speaker": "Ayumu",
    "voice": 7191,
    "jp": "う、うん、ありがとう。\nヒナさんのおかげだよ……。",
-   "en": ""
+   "en": "Y-Yeah, thank you. It's all\nthanks to you, Hina-san..."
   },
   {
    "id": "0413.021",
@@ -173,7 +173,7 @@
    "speaker": "Hinagiku",
    "voice": 7247,
    "jp": "私の役目はここまでね。\nあとは二人で頑張って。\n私は一足先に戻ってるわ。",
-   "en": ""
+   "en": "My part ends here. You two take it\nfrom here. I'll head back ahead of you."
   },
   {
    "id": "0413.022",
@@ -181,7 +181,7 @@
    "speaker": "Hayate",
    "voice": 7220,
    "jp": "ええっ！？\nヒナギクさん、\nもう行っちゃうんですか？",
-   "en": ""
+   "en": "What?! Hinagiku-san,\nyou're leaving already?"
   },
   {
    "id": "0413.023",
@@ -189,7 +189,7 @@
    "speaker": "Hinagiku",
    "voice": 7248,
    "jp": "……私がここに残ってると\nいろいろ不都合じゃない？",
-   "en": ""
+   "en": "...Wouldn't it be awkward in all\nsorts of ways if I stuck around?"
   },
   {
    "id": "0413.024",
@@ -197,7 +197,7 @@
    "speaker": "Hayate",
    "voice": 7221,
    "jp": "はい？\nどういう意味ですか？",
-   "en": ""
+   "en": "Pardon? What do you mean?"
   },
   {
    "id": "0413.025",
@@ -205,7 +205,7 @@
    "speaker": "Ayumu",
    "voice": 7192,
    "jp": "……ヒナさん。",
-   "en": ""
+   "en": "...Hina-san."
   },
   {
    "id": "0413.026",
@@ -213,7 +213,7 @@
    "speaker": "Hinagiku",
    "voice": 7249,
    "jp": "それじゃ、私は行くわ。\nしっかりね、歩。",
-   "en": ""
+   "en": "Well then, I'm off. Hang in there, Ayumu."
   },
   {
    "id": "0413.027",
@@ -221,7 +221,7 @@
    "speaker": "Ayumu",
    "voice": 7193,
    "jp": "……ごめんね、ヒナさん。",
-   "en": ""
+   "en": "...I'm sorry, Hina-san."
   },
   {
    "id": "0413.028",
@@ -229,7 +229,7 @@
    "speaker": "Hayate",
    "voice": 7222,
    "jp": "……ヒナギクさん、\n何を気にしてたんでしょうか？",
-   "en": ""
+   "en": "...I wonder what Hinagiku-san\nwas worried about?"
   },
   {
    "id": "0413.029",
@@ -237,7 +237,7 @@
    "speaker": "Ayumu",
    "voice": 7194,
    "jp": "そっ、そんなことより秘宝だよ\nハヤテ君っ！",
-   "en": ""
+   "en": "N-Never mind that,\nHayate-kun, the treasure!"
   },
   {
    "id": "0413.030",
@@ -245,7 +245,7 @@
    "speaker": "Hayate",
    "voice": 7223,
    "jp": "あ、そうでしたね。",
-   "en": ""
+   "en": "Ah, that's right."
   },
   {
    "id": "0413.031",
@@ -253,7 +253,7 @@
    "speaker": "Ayumu",
    "voice": 7195,
    "jp": "ついにロマンチックストーンを\n手に入れたわ！\nこれで私の恋が成就……！",
-   "en": ""
+   "en": "I finally got the Romantic Stone!\nNow my love will come true...!"
   },
   {
    "id": "0413.032",
@@ -261,7 +261,7 @@
    "speaker": "Ayumu",
    "voice": 7196,
    "jp": "……って、\nこれ、どうやって使うのかな？",
-   "en": ""
+   "en": "...Wait, how do you use\nthis thing, I wonder?"
   },
   {
    "id": "0413.033",
@@ -269,7 +269,7 @@
    "speaker": "Ayumu",
    "voice": 7197,
    "jp": "地図にもなにも書いてなかったし\n説明書は……さすがについてないよね。",
-   "en": ""
+   "en": "The map didn't say anything, and there's no\ninstruction manual... of course not, huh."
   },
   {
    "id": "0413.034",
@@ -277,7 +277,7 @@
    "speaker": "Hayate",
    "voice": 7224,
    "jp": "あ、待ってください！\nここの壁になにか書いてありますよ。",
-   "en": ""
+   "en": "Ah, hold on! There's something\nwritten on this wall."
   },
   {
    "id": "0413.035",
@@ -285,7 +285,7 @@
    "speaker": "Hayate",
    "voice": 7225,
    "jp": "え〜っと……\n『この度は当商品をお買い上げ頂き\n誠にありがとうございます。』",
-   "en": ""
+   "en": "Let's see... \"Thank you very much\nfor purchasing this product.\""
   },
   {
    "id": "0413.036",
@@ -293,7 +293,7 @@
    "speaker": "Ayumu",
    "voice": 7198,
    "jp": "か、買った覚えはないんだけど……。",
-   "en": ""
+   "en": "I-I don't remember buying it, though..."
   },
   {
    "id": "0413.037",
@@ -301,7 +301,7 @@
    "speaker": "Hayate",
    "voice": 7226,
    "jp": "『使用方法：\n当商品・ロマンチックストーン甲を\n右手にかざし――。』",
-   "en": ""
+   "en": "\"Directions: Hold this product, Romantic\nStone A, up in your right hand—\""
   },
   {
    "id": "0413.038",
@@ -309,7 +309,7 @@
    "speaker": "Ayumu",
    "voice": 7199,
    "jp": "こ、甲……？\n甲ってなんなのかな……？",
-   "en": ""
+   "en": "A-A...? What does \"A\" mean, I wonder...?"
   },
   {
    "id": "0413.039",
@@ -317,7 +317,7 @@
    "speaker": "Hayate",
    "voice": 7227,
    "jp": "『左手で、ロマンチックストーン乙\n（別売り）を額に押しつけて――』",
-   "en": ""
+   "en": "\"—press Romantic Stone B (sold separately)\nto your forehead with your left hand—\""
   },
   {
    "id": "0413.040",
@@ -325,7 +325,7 @@
    "speaker": "Ayumu",
    "voice": 7200,
    "jp": "え……ええ〜〜っ！？\nロマンチックストーン……乙！？",
-   "en": ""
+   "en": "Wh... Whaaat?! Romantic Stone... B?!"
   },
   {
    "id": "0413.041",
@@ -333,7 +333,7 @@
    "speaker": "Hayate",
    "voice": 7228,
    "jp": "『臨兵闘者皆陣裂在前、と\n三回唱えれば、片思いのあなたも\n彼とステキにフォーリンラブ♪』",
-   "en": ""
+   "en": "\"—and chant 'Rin Pyo Toh Sha Kai Jin\nRetsu Zai Zen' three times, and even\nunrequited you will fall in love with him~\""
   },
   {
    "id": "0413.042",
@@ -341,7 +341,7 @@
    "speaker": "Ayumu",
    "voice": 4475,
    "jp": "……。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0413.043",
@@ -349,7 +349,7 @@
    "speaker": "Hayate",
    "voice": 7229,
    "jp": "『開封後はお早めにご使用下さい。\n保存は日の当たらない涼しい場所で』\n……。",
-   "en": ""
+   "en": "\"Use promptly after opening. Store\nin a cool place away from sunlight\"..."
   },
   {
    "id": "0413.044",
@@ -357,7 +357,7 @@
    "speaker": "Ayumu",
    "voice": 4475,
    "jp": "……。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0413.045",
@@ -365,7 +365,7 @@
    "speaker": "Hayate",
    "voice": 7230,
    "jp": "……どうやら、この秘宝だけでは\n機能しないみたいですね……。",
-   "en": ""
+   "en": "...It seems this treasure\ndoesn't work on its own..."
   },
   {
    "id": "0413.046",
@@ -373,7 +373,7 @@
    "speaker": "Ayumu",
    "voice": 7201,
    "jp": "……そっか、そうなんだ……。",
-   "en": ""
+   "en": "...I see. So that's how it is..."
   },
   {
    "id": "0413.047",
@@ -381,7 +381,7 @@
    "speaker": "Hayate",
    "voice": 7213,
    "jp": "……西沢さん？",
-   "en": ""
+   "en": "...Nishizawa-san?"
   },
   {
    "id": "0413.048",
@@ -389,7 +389,7 @@
    "speaker": "Ayumu",
    "voice": 7202,
    "jp": "うまく行きすぎると思ってたら、\n最後にちゃんとオチが\nあったんだね……。",
-   "en": ""
+   "en": "I figured things were going too\nwell. So there was a punchline\nwaiting at the end after all..."
   },
   {
    "id": "0413.049",
@@ -397,7 +397,7 @@
    "speaker": "Hayate",
    "voice": 7231,
    "jp": "お、オチって……\nま、まあそんな感じですけど……。",
-   "en": ""
+   "en": "A-A punchline... W-Well, I guess\nthat's about the size of it..."
   },
   {
    "id": "0413.050",
@@ -405,7 +405,7 @@
    "speaker": "Ayumu",
    "voice": 7203,
    "jp": "おかしいと思ったんだよ。\n私が大冒険のヒロインで\nハッピーエンドだなんて……。",
-   "en": ""
+   "en": "I knew it was weird. Me, the heroine of\na big adventure, with a happy ending..."
   },
   {
    "id": "0413.051",
@@ -413,7 +413,7 @@
    "speaker": "Ayumu",
    "voice": 7204,
    "jp": "いくら夢だからって、\nできすぎじゃないかな……？",
-   "en": ""
+   "en": "Even if it's a dream, that's a little too\ngood to be true, don't you think...?"
   },
   {
    "id": "0413.052",
@@ -421,7 +421,7 @@
    "speaker": "Hayate",
    "voice": 7232,
    "jp": "え……西沢さんっ？",
-   "en": ""
+   "en": "Huh... Nishizawa-san?"
   },
   {
    "id": "0413.053",
@@ -429,7 +429,7 @@
    "speaker": "Ayumu",
    "voice": 7205,
    "jp": "ハヤテ君……\n私、わかっちゃったよ。",
-   "en": ""
+   "en": "Hayate-kun... I've figured it out."
   },
   {
    "id": "0413.054",
@@ -437,7 +437,7 @@
    "speaker": "Hayate",
    "voice": 7233,
    "jp": "……そういえば、ヒナギクさんも\n秘宝のことが気になってる\nみたいでした。",
-   "en": ""
+   "en": "...Come to think of it, Hinagiku-san\nseemed curious about the treasure too."
   },
   {
    "id": "0413.055",
@@ -445,7 +445,7 @@
    "speaker": "Ayumu",
    "voice": 7206,
    "jp": "それはそうだよ！\n女の子だったら、誰だって\n気になるんじゃないかな？",
-   "en": ""
+   "en": "Well, of course! Any girl would be\ncurious about it, don't you think?"
   },
   {
    "id": "0413.056",
@@ -453,7 +453,7 @@
    "speaker": "Hayate",
    "voice": 7234,
    "jp": "……わかりました、西沢さん。\n僕、ヒナギクさんを迎えに\n行ってきます！",
-   "en": ""
+   "en": "...Understood, Nishizawa-san.\nI'll go get Hinagiku-san!"
   },
   {
    "id": "0413.057",
@@ -469,7 +469,7 @@
    "speaker": "Hayate",
    "voice": 7235,
    "jp": "西沢さんに、心の底から\n喜んでもらえるように\n僕、頑張ります！",
-   "en": ""
+   "en": "I'll do my best, so you can be happy from\nthe bottom of your heart, Nishizawa-san!"
   },
   {
    "id": "0413.059",
@@ -477,25 +477,25 @@
    "speaker": "Ayumu",
    "voice": 7207,
    "jp": "……うん！\nハヤテ君、ありがとう！",
-   "en": ""
+   "en": "...Okay! Thank you, Hayate-kun!"
   },
   {
    "id": "0413.060",
    "form": "msg",
    "jp": "（……あ、あれ、\n通路の床が元に戻ってる？）",
-   "en": ""
+   "en": "(...Huh? The floor of the\npassage is back to normal?)"
   },
   {
    "id": "0413.061",
    "form": "msg",
    "jp": "（……時間がたつと、\nトラップが\nリセットされる…とか？）",
-   "en": ""
+   "en": "(...Maybe the traps reset after a while...?)"
   },
   {
    "id": "0413.062",
    "form": "msg",
    "jp": "（これならヒナギクさんを\n……。）",
-   "en": ""
+   "en": "(Then I can get Hinagiku-san...)"
   },
   {
    "id": "0413.063",
@@ -503,7 +503,7 @@
    "speaker": "Hinagiku",
    "voice": 7250,
    "jp": "あ……ハヤテ君！",
-   "en": ""
+   "en": "Ah... Hayate-kun!"
   },
   {
    "id": "0413.064",
@@ -511,7 +511,7 @@
    "speaker": "Hayate",
    "voice": 7236,
    "jp": "ヒナギクさん！\nよかった、無事だったんですね！",
-   "en": ""
+   "en": "Hinagiku-san! Thank\ngoodness, you're safe!"
   },
   {
    "id": "0413.065",
@@ -519,7 +519,7 @@
    "speaker": "Hinagiku",
    "voice": 7251,
    "jp": "ええ、何とかね。\nしばらくしたら穴がふさがってくれて\n助かったわ。",
-   "en": ""
+   "en": "Yes, more or less. After a while\nthe hole closed up, so I was saved."
   },
   {
    "id": "0413.066",
@@ -527,7 +527,7 @@
    "speaker": "Hinagiku",
    "voice": 7252,
    "jp": "……あれ、歩は？",
-   "en": ""
+   "en": "...Huh, where's Ayumu?"
   },
   {
    "id": "0413.067",
@@ -535,7 +535,7 @@
    "speaker": "Hayate",
    "voice": 7237,
    "jp": "ヒナギクさん、やりましたよ！\nついに秘宝を見つけました！",
-   "en": ""
+   "en": "Hinagiku-san, we did it! We\nfinally found the treasure!"
   },
   {
    "id": "0413.068",
@@ -543,7 +543,7 @@
    "speaker": "Hinagiku",
    "voice": 7253,
    "jp": "えっ？\nそ、そうなの！？",
-   "en": ""
+   "en": "Huh? R-Really?!"
   },
   {
    "id": "0413.069",
@@ -551,7 +551,7 @@
    "speaker": "Hayate",
    "voice": 7238,
    "jp": "秘宝の間に戻りましょう。\n西沢さんが待ってます！",
-   "en": ""
+   "en": "Let's go back to the treasure\nchamber. Nishizawa-san is waiting!"
   },
   {
    "id": "0413.070",
@@ -559,7 +559,7 @@
    "speaker": "Hayate",
    "voice": 7239,
    "jp": "西沢さん！\nヒナギクさんは無事でしたよ、\nって……あれっ？",
-   "en": ""
+   "en": "Nishizawa-san!\nHinagiku-san is safe... Huh?"
   },
   {
    "id": "0413.071",
@@ -567,7 +567,7 @@
    "speaker": "Hinagiku",
    "voice": 7254,
    "jp": "……誰もいないわよ？",
-   "en": ""
+   "en": "...There's nobody here."
   },
   {
    "id": "0413.072",
@@ -575,7 +575,7 @@
    "speaker": "Hayate",
    "voice": 7240,
    "jp": "そ、そんなっ？\nさっきまでここにいたのに……\n西沢さん、西沢さんっ！！",
-   "en": ""
+   "en": "B-But that can't be! She was\nright here a minute ago...\nNishizawa-san! Nishizawa-san!!"
   },
   {
    "id": "0413.073",
@@ -583,7 +583,7 @@
    "speaker": "Ayumu",
    "voice": 7208,
    "jp": "あれ？\nハヤテ君、それは何なのかな？",
-   "en": ""
+   "en": "Huh? Hayate-kun, what's that, I wonder?"
   },
   {
    "id": "0413.074",
@@ -591,7 +591,7 @@
    "speaker": "Hayate",
    "voice": 7241,
    "jp": "さ、さあ、\n僕にもさっぱりです……。",
-   "en": ""
+   "en": "W-Well, I have no idea either..."
   },
   {
    "id": "0413.075",
@@ -599,7 +599,7 @@
    "speaker": "Ayumu",
    "voice": 7209,
    "jp": "……あれ？\nハヤテ君、今なにか言ったかな？",
-   "en": ""
+   "en": "...Huh? Hayate-kun, did\nyou just say something?"
   },
   {
    "id": "0413.076",
@@ -607,7 +607,7 @@
    "speaker": "Hayate",
    "voice": 7242,
    "jp": "さ、さあ、\n空耳じゃないでしょうか……？",
-   "en": ""
+   "en": "W-Well, maybe you're\njust hearing things...?"
   },
   {
    "id": "0413.077",
@@ -615,7 +615,7 @@
    "speaker": "Ayumu",
    "voice": 7210,
    "jp": "す、ストップ！\nハヤテ君、それを言うのは\n早すぎるんじゃないかなっ！？",
-   "en": ""
+   "en": "S-Stop! Hayate-kun, isn't it way\ntoo early to be saying that?!"
   },
   {
    "id": "0413.078",
@@ -623,7 +623,7 @@
    "speaker": "Hayate",
    "voice": 7243,
    "jp": "そ、そうだったんですか。\nすみません……。",
-   "en": ""
+   "en": "O-Oh, is it? I'm sorry..."
   }
  ]
 }

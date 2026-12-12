@@ -5,32 +5,32 @@
    "id": "0150.n00",
    "form": "place",
    "jp": "魔王の城・扉前\n",
-   "en": ""
+   "en": "Demon Lord's Castle: Gate"
   },
   {
    "id": "0150.n01",
    "form": "place",
    "jp": "禍々しい洞窟\n",
-   "en": ""
+   "en": "Ominous Cave"
   },
   {
    "id": "0150.n02",
    "form": "place",
    "jp": "魔王の城・地下通路\n",
-   "en": ""
+   "en": "Demon Lord's Underpass"
   },
   {
    "id": "0150.n03",
    "form": "place",
    "jp": "魔王の城・広間\n",
-   "en": ""
+   "en": "Demon Lord's Castle: Hall"
   },
   {
    "id": "0150.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、これは……",
-   "en": ""
+   "en": "Th-This is..."
   },
   {
    "id": "0150.001",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 2464,
    "jp": "おお、ようやく魔王の居城に\nたどり着いたな、ハヤテ。",
-   "en": ""
+   "en": "Ooh, we've finally made it to the\nDemon Lord's castle, Hayate."
   },
   {
    "id": "0150.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これが、魔王の居城……",
-   "en": ""
+   "en": "So this is the Demon Lord's castle..."
   },
   {
    "id": "0150.003",
@@ -53,21 +53,21 @@
    "speaker": "Nagi",
    "voice": 2465,
    "jp": "どこかに入り口があるはずだ！\n探すぞ、ハヤテ！",
-   "en": ""
+   "en": "There must be an entrance\nsomewhere! Let's find it, Hayate!"
   },
   {
    "id": "0150.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様！\nあそこに誰かいます！",
-   "en": ""
+   "en": "Milady! There's someone over there!"
   },
   {
    "id": "0150.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さんと西沢さんだ……\n一体なにを……）",
-   "en": ""
+   "en": "(It's Isumi-san and Nishizawa-san...\nWhat on earth are they...)"
   },
   {
    "id": "0150.006",
@@ -75,7 +75,7 @@
    "speaker": "Isumi",
    "voice": 2445,
    "jp": "こーいこい。",
-   "en": ""
+   "en": "Here, girl, here, girl."
   },
   {
    "id": "0150.007",
@@ -83,14 +83,14 @@
    "speaker": "Ayumu",
    "voice": 2441,
    "jp": "え、なになに？\n何か食べ物くれるのカナ？",
-   "en": ""
+   "en": "Huh, what, what? Are you gonna\ngive me some food, maybe?"
   },
   {
    "id": "0150.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さん……。\n身も心もハムスターに……。）",
-   "en": ""
+   "en": "(Nishizawa-san... has become\na hamster, body and soul...)"
   },
   {
    "id": "0150.009",
@@ -98,7 +98,7 @@
    "speaker": "Isumi",
    "voice": 2446,
    "jp": "食べ物、持っていません……。",
-   "en": ""
+   "en": "I do not have any food..."
   },
   {
    "id": "0150.010",
@@ -106,7 +106,7 @@
    "speaker": "Isumi",
    "voice": 2447,
    "jp": "の、のぴょっぴょーん！",
-   "en": ""
+   "en": "N-Nopyo-pyoon!"
   },
   {
    "id": "0150.011",
@@ -114,7 +114,7 @@
    "speaker": "Ayumu",
    "voice": 2442,
    "jp": "キャアアアアア―！！",
-   "en": ""
+   "en": "Eeeeeeek!!"
   },
   {
    "id": "0150.012",
@@ -122,14 +122,14 @@
    "speaker": "(narrator/system)",
    "voice": 2474,
    "jp": "ハムスター歩は逃げ出した。",
-   "en": ""
+   "en": "Ayumu the Hamster ran away."
   },
   {
    "id": "0150.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……。\n一体何が……。",
-   "en": ""
+   "en": "Um... What on earth just..."
   },
   {
    "id": "0150.014",
@@ -137,7 +137,7 @@
    "speaker": "Nagi",
    "voice": 2467,
    "jp": "大方、一発ギャグで\nコミュニケーションとろうとして\n盛大にスベったのだろう。",
-   "en": ""
+   "en": "She probably tried to make friends with a\none-liner gag and bombed spectacularly."
   },
   {
    "id": "0150.015",
@@ -151,7 +151,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あれは伊澄さんと西沢さん……\nまた、やってるのか？）",
-   "en": ""
+   "en": "(That's Isumi-san and\nNishizawa-san... Are they at it again?)"
   },
   {
    "id": "0150.017",
@@ -159,7 +159,7 @@
    "speaker": "Isumi",
    "voice": 2448,
    "jp": "こーい、こい……\n",
-   "en": ""
+   "en": "Here, girl, here..."
   },
   {
    "id": "0150.018",
@@ -167,14 +167,14 @@
    "speaker": "Ayumu",
    "voice": 2443,
    "jp": "ううう……。",
-   "en": ""
+   "en": "Uuugh..."
   },
   {
    "id": "0150.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さん……\n警戒してる……。）",
-   "en": ""
+   "en": "(Nishizawa-san... is on her guard...)"
   },
   {
    "id": "0150.020",
@@ -182,7 +182,7 @@
    "speaker": "Isumi",
    "voice": 2449,
    "jp": "ふ、布団が吹っ飛んだ！",
-   "en": ""
+   "en": "F-Futon? Fu-gone!"
   },
   {
    "id": "0150.021",
@@ -190,7 +190,7 @@
    "speaker": "Ayumu",
    "voice": 2444,
    "jp": "ふえええーん。",
-   "en": ""
+   "en": "Waaaaah."
   },
   {
    "id": "0150.022",
@@ -198,7 +198,7 @@
    "speaker": "(narrator/system)",
    "voice": 2474,
    "jp": "ハムスター歩は逃げ出した。",
-   "en": ""
+   "en": "Ayumu the Hamster ran away."
   },
   {
    "id": "0150.023",
@@ -206,20 +206,20 @@
    "speaker": "Isumi",
    "voice": 2450,
    "jp": "いったい、どこが\nいけないのでしょうか……？",
-   "en": ""
+   "en": "What on earth am I doing wrong...?"
   },
   {
    "id": "0150.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（い……伊澄さん……）",
-   "en": ""
+   "en": "(I-Isumi-san...)"
   },
   {
    "id": "0150.025",
    "form": "msg",
    "jp": "（間近で見ると、すごい頑丈そうですね……。）",
-   "en": ""
+   "en": "(Up close, it looks really sturdy...)"
   }
  ]
 }

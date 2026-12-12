@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 7101,
    "jp": "──それで皆さん、\nどの道が秘宝へたどり着く\n正しい道だと思いますか？",
-   "en": ""
+   "en": "—So, everyone, which path do you think\nis the right one to reach the treasure?"
   },
   {
    "id": "0412.001",
@@ -15,7 +15,7 @@
    "speaker": "Ayumu",
    "voice": 7157,
    "jp": "えっと、秘宝があるのはきっと\n……左の道じゃないかなっ？",
-   "en": ""
+   "en": "Um, the treasure is probably... down\nthe left path, don't you think?"
   },
   {
    "id": "0412.002",
@@ -23,7 +23,7 @@
    "speaker": "Nagi",
    "voice": 7173,
    "jp": "ふん、これだから庶民は困る。\nこういう時は、\n真ん中に決まってるだろ？",
-   "en": ""
+   "en": "Hmph, this is the trouble with\ncommoners. At a time like this, it's\nobviously the middle one, isn't it?"
   },
   {
    "id": "0412.003",
@@ -31,7 +31,7 @@
    "speaker": "Ayumu",
    "voice": 7158,
    "jp": "う……庶民かどうかは\n関係ないんじゃないかな？",
-   "en": ""
+   "en": "Ugh... Whether I'm a commoner or not\nhas nothing to do with it, does it?"
   },
   {
    "id": "0412.004",
@@ -39,7 +39,7 @@
    "speaker": "Hinagiku",
    "voice": 7164,
    "jp": "ナギ。\n私も左だと思うんだけど。",
-   "en": ""
+   "en": "Nagi. I think it's the left one too."
   },
   {
    "id": "0412.005",
@@ -47,7 +47,7 @@
    "speaker": "Hinagiku",
    "voice": 7165,
    "jp": "左の道だけ、若干薄暗いもの。\n怪しいわ。",
-   "en": ""
+   "en": "The left path is the only one that's\na little dim. That's suspicious."
   },
   {
    "id": "0412.006",
@@ -55,7 +55,7 @@
    "speaker": "Nagi",
    "voice": 7174,
    "jp": "な！！　なんでわざわざ\n暗いほうに行かねばならんのだ！",
-   "en": ""
+   "en": "Wha!! Why should we go out of\nour way to take the dark one?!"
   },
   {
    "id": "0412.007",
@@ -63,7 +63,7 @@
    "speaker": "Maria",
    "voice": 7128,
    "jp": "皆さん、落ち着いてください。\nあまり大声を出すと\n罠が作動するかも知れませんよ。",
-   "en": ""
+   "en": "Everyone, please calm down. If you shout\ntoo much, you might set off a trap."
   },
   {
    "id": "0412.008",
@@ -71,7 +71,7 @@
    "speaker": "Nagi",
    "voice": 7175,
    "jp": "お、脅かすな、マリア！\n頼むから黙っててくれ！",
-   "en": ""
+   "en": "D-Don't scare me, Maria!\nPlease, just keep quiet!"
   },
   {
    "id": "0412.009",
@@ -87,7 +87,7 @@
    "speaker": "Nagi",
    "voice": 7176,
    "jp": "ま、真ん中の道が明るいから\n私はこっちを行きたいのだ！",
-   "en": ""
+   "en": "Th-The middle path is bright, so\nthat's the one I want to take!"
   },
   {
    "id": "0412.011",
@@ -95,7 +95,7 @@
    "speaker": "Ayumu",
    "voice": 7159,
    "jp": "でも、多数決で選ぶんだったら\n左になるんじゃないのかな？",
-   "en": ""
+   "en": "But if we go by majority vote,\nit'd be the left one, wouldn't it?"
   },
   {
    "id": "0412.012",
@@ -103,7 +103,7 @@
    "speaker": "Nagi",
    "voice": 7177,
    "jp": "ま、まだわからんぞっ！\nマリア、おまえは私の味方だよな？",
-   "en": ""
+   "en": "Th-That's not decided yet!\nMaria, you're on my side, right?"
   },
   {
    "id": "0412.013",
@@ -119,7 +119,7 @@
    "speaker": "Nagi",
    "voice": 7178,
    "jp": "……？\nマ、マリアっ、\nなんとか言ったらどうなんだっ？",
-   "en": ""
+   "en": "...? M-Maria, say something, won't you?"
   },
   {
    "id": "0412.015",
@@ -127,7 +127,7 @@
    "speaker": "Maria",
    "voice": 7169,
    "jp": "あら、ついさっき\n『黙っててくれ』と\n言ったじゃありませんか。",
-   "en": ""
+   "en": "Oh my, didn't you just\ntell me to \"keep quiet\"?"
   },
   {
    "id": "0412.016",
@@ -135,7 +135,7 @@
    "speaker": "Nagi",
    "voice": 7179,
    "jp": "そ、それはその……っ。",
-   "en": ""
+   "en": "W-Well, that's... um..."
   },
   {
    "id": "0412.017",
@@ -143,7 +143,7 @@
    "speaker": "Nagi",
    "voice": 7180,
    "jp": "もういい！\n私は一人でこの道を行くっ！",
-   "en": ""
+   "en": "Fine! I'll take this path by myself!"
   },
   {
    "id": "0412.018",
@@ -151,7 +151,7 @@
    "speaker": "Nagi",
    "voice": 7181,
    "jp": "左の道に行きたければ、\n好きにすればいいじゃないか！",
-   "en": ""
+   "en": "If you want to go down the left path,\nthen go ahead and do what you like!"
   },
   {
    "id": "0412.019",
@@ -159,7 +159,7 @@
    "speaker": "Hayate",
    "voice": 7160,
    "jp": "そ、そんな……お嬢様、\n一人でなんて危険ですよっ！",
-   "en": ""
+   "en": "B-But Milady, going alone is dangerous!"
   },
   {
    "id": "0412.020",
@@ -167,7 +167,7 @@
    "speaker": "Nagi",
    "voice": 7182,
    "jp": "うるさい！\nハヤテのバーカバーカ！！",
-   "en": ""
+   "en": "Shut up! Hayate, you dummy, dummy!!"
   },
   {
    "id": "0412.021",
@@ -175,7 +175,7 @@
    "speaker": "Hayate",
    "voice": 7161,
    "jp": "そ、そんなあ！\n僕、なにも言ってませんよっ！？",
-   "en": ""
+   "en": "Wh-What?! I didn't say anything?!"
   },
   {
    "id": "0412.022",
@@ -183,7 +183,7 @@
    "speaker": "Nagi",
    "voice": 7183,
    "jp": "おまえなんか、罠にはまって\n石の中にテレポートしちゃえっ！",
-   "en": ""
+   "en": "I hope you fall into a trap\nand teleport into solid rock!"
   },
   {
    "id": "0412.023",
@@ -191,7 +191,7 @@
    "speaker": "Hayate",
    "voice": 7162,
    "jp": "あ、お嬢様……！\n待ってください！",
-   "en": ""
+   "en": "Ah, Milady...! Please wait!"
   },
   {
    "id": "0412.024",
@@ -199,7 +199,7 @@
    "speaker": "Hayate",
    "voice": 7111,
    "jp": "あの、マリアさん。\nこの中で冷静なのはマリアさん\n一人だけみたいですね……。",
-   "en": ""
+   "en": "Um, Maria-san. It looks like you're the\nonly one here who's keeping a cool head..."
   },
   {
    "id": "0412.025",
@@ -207,7 +207,7 @@
    "speaker": "Maria",
    "voice": 7131,
    "jp": "……あら、そうでしょうか？",
-   "en": ""
+   "en": "...Oh my, do you think so?"
   },
   {
    "id": "0412.026",
@@ -215,7 +215,7 @@
    "speaker": "Hayate",
    "voice": 7112,
    "jp": "こうなったら、冷静なマリアさんが\nどの道へ進めばいいかを\n判断してもらえませんか？",
-   "en": ""
+   "en": "In that case, Maria-san, since\nyou're the calm one, could you\ndecide which path we should take?"
   },
   {
    "id": "0412.027",
@@ -223,7 +223,7 @@
    "speaker": "Maria",
    "voice": 7132,
    "jp": "えっ、私がですか？",
-   "en": ""
+   "en": "What, me?"
   },
   {
    "id": "0412.028",
@@ -231,7 +231,7 @@
    "speaker": "Nagi",
    "voice": 7153,
    "jp": "うむ、そうだな。\nマリアに決めてもらおう。\n年の功とかいうやつだ！",
-   "en": ""
+   "en": "Mm, right. Let's have Maria decide.\nIt's that \"wisdom of age\" thing!"
   },
   {
    "id": "0412.029",
@@ -239,7 +239,7 @@
    "speaker": "Maria",
    "voice": 7133,
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "0412.030",
@@ -247,7 +247,7 @@
    "speaker": "Hinagiku",
    "voice": 7127,
    "jp": "そうね。\nここはやはり、\n年上のマリアさんに任せましょう。",
-   "en": ""
+   "en": "Right. We should leave this to\nMaria-san, since she's the oldest."
   },
   {
    "id": "0412.031",
@@ -255,7 +255,7 @@
    "speaker": "Maria",
    "voice": 7134,
    "jp": "……な！",
-   "en": ""
+   "en": "...Wha!"
   },
   {
    "id": "0412.032",
@@ -263,7 +263,7 @@
    "speaker": "Ayumu",
    "voice": 7099,
    "jp": "そうだね！\nコードネーム００１７の人なら\nなんか信頼できるよ！",
-   "en": ""
+   "en": "Yeah! Somebody with a code name like\n0017 just feels trustworthy somehow!"
   },
   {
    "id": "0412.033",
@@ -271,7 +271,7 @@
    "speaker": "Maria",
    "voice": 7135,
    "jp": "……はう！",
-   "en": ""
+   "en": "...Hauh!"
   },
   {
    "id": "0412.034",
@@ -279,7 +279,7 @@
    "speaker": "Hayate",
    "voice": 7113,
    "jp": "ではマリアさん、\n僕たちに指示を与えてください。\nマリアさんの判断に従います！",
-   "en": ""
+   "en": "Then, Maria-san, please give us your\norders. We'll follow your judgment!"
   },
   {
    "id": "0412.035",
@@ -287,7 +287,7 @@
    "speaker": "Maria",
    "voice": 7170,
    "jp": "……………………\nわ、わかりました。",
-   "en": ""
+   "en": ".................. V-Very well."
   },
   {
    "id": "0412.036",
@@ -295,7 +295,7 @@
    "speaker": "Maria",
    "voice": 7171,
    "jp": "皆さん、どうぞ左の道へ。\n私は一人だけで\n中央の通路を進みます。",
-   "en": ""
+   "en": "All of you, please take the left path. I'll\ngo down the center passage all by myself."
   },
   {
    "id": "0412.037",
@@ -303,7 +303,7 @@
    "speaker": "Hayate",
    "voice": 7114,
    "jp": "えええっ！？",
-   "en": ""
+   "en": "Whaaat?!"
   },
   {
    "id": "0412.038",
@@ -311,7 +311,7 @@
    "speaker": "Hayate",
    "voice": 7115,
    "jp": "一人で遺跡をうろつくなんて\n危険すぎますよ！\nどうしてそんなことを……。",
-   "en": ""
+   "en": "Wandering around the ruins alone is way\ntoo dangerous! Why would you do that...?"
   },
   {
    "id": "0412.039",
@@ -319,7 +319,7 @@
    "speaker": "Maria",
    "voice": 7138,
    "jp": "……私の判断に従うって\nおっしゃいましたわよね？",
-   "en": ""
+   "en": "...You did say you'd follow\nmy judgment, didn't you?"
   },
   {
    "id": "0412.040",
@@ -327,7 +327,7 @@
    "speaker": "Maria",
    "voice": 7139,
    "jp": "だったら……\n私のことは放っておいてください！",
-   "en": ""
+   "en": "Then... please just leave me alone!"
   },
   {
    "id": "0412.041",
@@ -335,7 +335,7 @@
    "speaker": "Hayate",
    "voice": 7116,
    "jp": "ま、マリアさん！？\n……行っちゃった……。",
-   "en": ""
+   "en": "M-Maria-san?! ...She's gone..."
   },
   {
    "id": "0412.042",
@@ -343,7 +343,7 @@
    "speaker": "Nagi",
    "voice": 7154,
    "jp": "マリアの奴、急に怒り出して\n一体どうしたのだ？",
-   "en": ""
+   "en": "What's gotten into Maria,\ngetting mad all of a sudden?"
   },
   {
    "id": "0412.043",
@@ -351,7 +351,7 @@
    "speaker": "Hayate",
    "voice": 7117,
    "jp": "触れてはいけないことに\n触れてしまったのでしょうか？",
-   "en": ""
+   "en": "Maybe we touched on\nsomething we shouldn't have?"
   },
   {
    "id": "0412.044",
@@ -359,7 +359,7 @@
    "speaker": "Hinagiku",
    "voice": 7166,
    "jp": "仕方ないわね。\n一人にするのも心配だし、\n後を追いかけましょうか。",
-   "en": ""
+   "en": "Oh, well. I'm worried about leaving\nher alone, so shall we go after her?"
   },
   {
    "id": "0412.045",
@@ -367,7 +367,7 @@
    "speaker": "Nagi",
    "voice": 3223,
    "jp": "うむ！",
-   "en": ""
+   "en": "Mm!"
   },
   {
    "id": "0412.046",
@@ -375,7 +375,7 @@
    "speaker": "Hayate",
    "voice": 7163,
    "jp": "……もう、\n完全に姿が見えなくなって\nしまってますが……。",
-   "en": ""
+   "en": "...She's already completely\nout of sight, though..."
   },
   {
    "id": "0412.047",
@@ -383,7 +383,7 @@
    "speaker": "Nagi",
    "voice": 7156,
    "jp": "……ハヤテ、\nいきなりそんなものを取り出して\nなにをしようというのだ？",
-   "en": ""
+   "en": "...Hayate, what are you planning to\ndo, pulling that out all of a sudden?"
   },
   {
    "id": "0412.048",
@@ -391,7 +391,7 @@
    "speaker": "Hayate",
    "voice": 7119,
    "jp": "あ、あれ？\n僕、なんでこんなものを\n持ってるんでしょうか……？",
-   "en": ""
+   "en": "H-Huh? Why do I even have this...?"
   },
   {
    "id": "0412.049",
@@ -399,7 +399,7 @@
    "speaker": "Ayumu",
    "voice": 7100,
    "jp": "ハヤテ君……\n急にどうしちゃったのかな？",
-   "en": ""
+   "en": "Hayate-kun... What's gotten into\nyou all of a sudden, I wonder?"
   },
   {
    "id": "0412.050",
@@ -407,7 +407,7 @@
    "speaker": "Hayate",
    "voice": 7120,
    "jp": "い、いえ、なんでもありませんっ。\nただの独り言ですよ……あはははっ。",
-   "en": ""
+   "en": "N-No, it's nothing. I'm just\ntalking to myself... Ahahaha."
   },
   {
    "id": "0412.051",
@@ -415,7 +415,7 @@
    "speaker": "Maria",
    "voice": 7172,
    "jp": "ハヤテ君、何事も急ぎすぎると\n失敗しちゃいますよ。",
-   "en": ""
+   "en": "Hayate-kun, if you rush into\nanything, it'll go wrong."
   },
   {
    "id": "0412.052",
@@ -423,7 +423,7 @@
    "speaker": "Hayate",
    "voice": 7121,
    "jp": "そ、そうですね。\n僕ももう少し落ち着かないと。",
-   "en": ""
+   "en": "R-Right. I need to calm down a little too."
   }
  ]
 }

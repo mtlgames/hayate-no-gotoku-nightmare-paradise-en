@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 2988,
    "jp": "そんな！\nお嬢様と戦うなんて……。",
-   "en": ""
+   "en": "No! I can't fight you, Milady..."
   },
   {
    "id": "0160.001",
@@ -15,7 +15,7 @@
    "speaker": "Nagi",
    "voice": 3007,
    "jp": "悲しいが、\nこれが運命なのだ！",
-   "en": ""
+   "en": "It's sad, but this is our destiny!"
   },
   {
    "id": "0160.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 2989,
    "jp": "僕には出来ません。\nお嬢様。",
-   "en": ""
+   "en": "I can't do it, Milady."
   },
   {
    "id": "0160.003",
@@ -31,7 +31,7 @@
    "speaker": "Nagi",
    "voice": 3008,
    "jp": "うるさいうるさいうるさーい！\n来ないなら、こっちから行くぞ！",
-   "en": ""
+   "en": "Shut up, shut up, shut uuup! If you\nwon't come at me, I'll come at you!"
   },
   {
    "id": "0160.004",
@@ -39,7 +39,7 @@
    "speaker": "(narrator/system)",
    "voice": 3022,
    "jp": "暴走ナギの攻撃。",
-   "en": ""
+   "en": "Berserk Nagi attacks."
   },
   {
    "id": "0160.005",
@@ -47,7 +47,7 @@
    "speaker": "Hayate",
    "voice": 2990,
    "jp": "ぐはあ！",
-   "en": ""
+   "en": "Gwaaah!"
   },
   {
    "id": "0160.006",
@@ -55,13 +55,13 @@
    "speaker": "(narrator/system)",
    "voice": 3023,
    "jp": "ハヤテは５５６のダメージ。",
-   "en": ""
+   "en": "Hayate takes 556 damage."
   },
   {
    "id": "0160.007",
    "form": "msg",
    "jp": "（お嬢様は本気だ！\nどうする？）",
-   "en": ""
+   "en": "(Milady is serious! What do I do?)"
   },
   {
    "id": "0160.008",
@@ -69,7 +69,7 @@
    "speaker": "Nagi",
    "voice": 3009,
    "jp": "愛し合う者同士が戦わねばならんとは！\n鳴呼、\n天はなんと過酷な運命を与えるのか？",
-   "en": ""
+   "en": "That two people in love must\nfight each other! Alas, what a\ncruel fate heaven has dealt us!"
   },
   {
    "id": "0160.009",
@@ -77,7 +77,7 @@
    "speaker": "(narrator/system)",
    "voice": 3024,
    "jp": "いや、あなたの願望です。",
-   "en": ""
+   "en": "No, that's just your wish."
   },
   {
    "id": "0160.010",
@@ -85,7 +85,7 @@
    "speaker": "Nagi",
    "voice": 3010,
    "jp": "次は必殺技が行くぞ、ハヤテ！",
-   "en": ""
+   "en": "Next comes my special move, Hayate!"
   },
   {
    "id": "0160.011",
@@ -93,7 +93,7 @@
    "speaker": "(narrator/system)",
    "voice": 3022,
    "jp": "暴走ナギの攻撃。",
-   "en": ""
+   "en": "Berserk Nagi attacks."
   },
   {
    "id": "0160.012",
@@ -101,7 +101,7 @@
    "speaker": "Hayate",
    "voice": 2992,
    "jp": "おわあー！",
-   "en": ""
+   "en": "Whoaaa!"
   },
   {
    "id": "0160.013",
@@ -109,13 +109,13 @@
    "speaker": "(narrator/system)",
    "voice": 3025,
    "jp": "ハヤテは素早く身をかわした。",
-   "en": ""
+   "en": "Hayate nimbly dodged."
   },
   {
    "id": "0160.014",
    "form": "msg",
    "jp": "（どうしても、\n戦わなきゃいけないのか？）",
-   "en": ""
+   "en": "(Do we really have to\nfight, no matter what?)"
   },
   {
    "id": "0160.015",
@@ -123,13 +123,13 @@
    "speaker": "Nagi",
    "voice": 3011,
    "jp": "さあ、どうした？\nハヤテ。\n今度は最終奥義をお見舞いするぞ！",
-   "en": ""
+   "en": "Well, what's wrong, Hayate? Next I'll hit\nyou with my ultimate secret technique!"
   },
   {
    "id": "0160.016",
    "form": "msg",
    "jp": "（いや、違う！）",
-   "en": ""
+   "en": "(No, that's not it!)"
   },
   {
    "id": "0160.017",
@@ -137,25 +137,25 @@
    "speaker": "Nagi",
    "voice": 3012,
    "jp": "どうした、ハヤテ？\n反撃せんのか？\nこのままでは永遠に私のターンだぞ！",
-   "en": ""
+   "en": "What's wrong, Hayate? Aren't\nyou going to fight back? At this\nrate, it'll be my turn forever!"
   },
   {
    "id": "0160.018",
    "form": "msg",
    "jp": "（そうだ。\nお嬢様が望んでいる活躍は、\nお嬢様と戦って倒すことじゃない）",
-   "en": ""
+   "en": "(That's right. The way Milady\nwants me to shine isn't by\nfighting her and defeating her.)"
   },
   {
    "id": "0160.019",
    "form": "msg",
    "jp": "（お嬢様が、いつも僕に望むのは、\nお嬢様をお救いすることだ！）",
-   "en": ""
+   "en": "(What Milady always wants\nfrom me is to save her!)"
   },
   {
    "id": "0160.020",
    "form": "msg",
    "jp": "（お嬢様を傷つけず、\n暴走も止める！）",
-   "en": ""
+   "en": "(I'll stop her rampage without hurting her!)"
   },
   {
    "id": "0160.021",
@@ -163,7 +163,7 @@
    "speaker": "Hayate",
    "voice": 2998,
    "jp": "お嬢様。\nかかってきてください！",
-   "en": ""
+   "en": "Milady. Come at me!"
   },
   {
    "id": "0160.022",
@@ -171,7 +171,7 @@
    "speaker": "Nagi",
    "voice": 3013,
    "jp": "やっとやる気になったか。\nいくぞ！\nハヤテ！",
-   "en": ""
+   "en": "So you're finally fired\nup. Here I come, Hayate!"
   },
   {
    "id": "0160.023",
@@ -179,7 +179,7 @@
    "speaker": "Hayate",
    "voice": 2999,
    "jp": "はい！\nお嬢様！",
-   "en": ""
+   "en": "Yes, Milady!"
   },
   {
    "id": "0160.024",
@@ -187,7 +187,7 @@
    "speaker": "Hayate",
    "voice": 3000,
    "jp": "やったか？",
-   "en": ""
+   "en": "Did I get it?"
   },
   {
    "id": "0160.025",
@@ -195,7 +195,7 @@
    "speaker": "Nagi",
    "voice": 3014,
    "jp": "なんと！\n暴走状態の武装神姫パーツだけを、\n打ち抜くとは！？",
-   "en": ""
+   "en": "What?! You struck only the\nberserk Busou Shinki parts?!"
   },
   {
    "id": "0160.026",
@@ -203,7 +203,7 @@
    "speaker": "Nagi",
    "voice": 3015,
    "jp": "すごいぞ、ハヤテ！\n予想以上の大活躍だ！！",
-   "en": ""
+   "en": "Amazing, Hayate! You shone\neven brighter than I expected!!"
   },
   {
    "id": "0160.027",
@@ -211,7 +211,7 @@
    "speaker": "Hayate",
    "voice": 3001,
    "jp": "わあ、お嬢様！\nあまり動かないで下さい！",
-   "en": ""
+   "en": "Whoa, Milady! Please don't\nmove around too much!"
   },
   {
    "id": "0160.028",
@@ -219,7 +219,7 @@
    "speaker": "Nagi",
    "voice": 3016,
    "jp": "なんでだ？",
-   "en": ""
+   "en": "Why not?"
   },
   {
    "id": "0160.029",
@@ -227,7 +227,7 @@
    "speaker": "Hayate",
    "voice": 3002,
    "jp": "とりあえず、僕の上着を……！",
-   "en": ""
+   "en": "For now, take my jacket...!"
   },
   {
    "id": "0160.030",
@@ -235,13 +235,13 @@
    "speaker": "Nagi",
    "voice": 3017,
    "jp": "な！？\nどこを見ているのだ！\nハヤテのバカーーーー！！",
-   "en": ""
+   "en": "Wha?! Where do you think you're\nlooking?! Hayate, you idiooot!!"
   },
   {
    "id": "0160.031",
    "form": "msg",
    "jp": "（これがお嬢様の望みなら、\nやるしかない！）",
-   "en": ""
+   "en": "(If this is what Milady\nwants, I have no choice!)"
   },
   {
    "id": "0160.032",
@@ -249,7 +249,7 @@
    "speaker": "Hayate",
    "voice": 3004,
    "jp": "お嬢様……。\nお嬢様は僕が倒します！",
-   "en": ""
+   "en": "Milady... I'll be the one\nto defeat you, Milady!"
   },
   {
    "id": "0160.033",
@@ -257,7 +257,7 @@
    "speaker": "Nagi",
    "voice": 3018,
    "jp": "フ……。\nよくぞ言った、ハヤテ。\nだが、手加減はしないぞ！",
-   "en": ""
+   "en": "Heh... Well said, Hayate.\nBut I won't hold back!"
   },
   {
    "id": "0160.034",
@@ -265,7 +265,7 @@
    "speaker": "Hayate",
    "voice": 3005,
    "jp": "望むところです。",
-   "en": ""
+   "en": "Bring it on."
   },
   {
    "id": "0160.035",
@@ -273,7 +273,7 @@
    "speaker": "Nagi",
    "voice": 3019,
    "jp": "行くぞ！\nハヤテェェェーーー！！",
-   "en": ""
+   "en": "Here I come! Hayateeeee!!"
   },
   {
    "id": "0160.036",
@@ -281,7 +281,7 @@
    "speaker": "Hayate",
    "voice": 3006,
    "jp": "お嬢様ぁぁぁーー！！",
-   "en": ""
+   "en": "Miladyyyyy!!"
   },
   {
    "id": "0160.037",
@@ -289,7 +289,7 @@
    "speaker": "Nagi",
    "voice": 3020,
    "jp": "効かぬ効かぬ効かーぬ！\nそんなモノで私を倒せると思うな！",
-   "en": ""
+   "en": "Doesn't work, doesn't work, doesn't\nwooork! Don't think you can defeat\nme with something like that!"
   },
   {
    "id": "0160.038",
@@ -297,7 +297,7 @@
    "speaker": "Nagi",
    "voice": 3021,
    "jp": "フ……。\n虚しいぞ、ハヤテ。\nそんな言葉で、私の心は揺るがぬぞ！",
-   "en": ""
+   "en": "Heh... How empty, Hayate. Words\nlike that won't sway my heart!"
   }
  ]
 }

@@ -7,7 +7,7 @@
    "speaker": "Tama?",
    "voice": 2647,
    "jp": "よもや、\nお前を堂々と葬れる時が来るとはな。",
-   "en": ""
+   "en": "Never thought the day would come\nwhen I could bury you fair and square."
   },
   {
    "id": "0154.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 2613,
    "jp": "タマ、本気で戦うつもりか？",
-   "en": ""
+   "en": "Tama, are you seriously going to fight me?"
   },
   {
    "id": "0154.002",
@@ -23,7 +23,7 @@
    "speaker": "Tama?",
    "voice": 2648,
    "jp": "おう！\nどちらがお嬢にとってのナンバーワンか、\nここで白黒つけてやる！",
-   "en": ""
+   "en": "You bet! We're settling right here\nwhich of us is number one to Missy!"
   },
   {
    "id": "0154.003",
@@ -31,7 +31,7 @@
    "speaker": "Hayate",
    "voice": 2614,
    "jp": "いや、僕を倒しても、\n他に上位ランカーがごろごろいるぞ。",
-   "en": ""
+   "en": "Look, even if you beat me, there\nare plenty of higher-ranked rivals."
   },
   {
    "id": "0154.004",
@@ -39,13 +39,13 @@
    "speaker": "Tama?",
    "voice": 2649,
    "jp": "う、うるさいうるさいうるさい！\nとにかく、お前は地獄行き決定だ！",
-   "en": ""
+   "en": "Sh-Shut up, shut up, shut up! Either\nway, you're going straight to hell!"
   },
   {
    "id": "0154.005",
    "form": "msg",
    "jp": "（さて、どうしよう。\n普通に戦ってもいいけど、\n絵的に動物虐待だな。）",
-   "en": ""
+   "en": "(Now, what to do? I could just fight him\nnormally, but it'd look like animal abuse.)"
   },
   {
    "id": "0154.006",
@@ -53,7 +53,7 @@
    "speaker": "Tama?",
    "voice": 2650,
    "jp": "オラオラオラオラオラオラオラァ！",
-   "en": ""
+   "en": "Ora ora ora ora ora ora oraaa!"
   },
   {
    "id": "0154.007",
@@ -61,7 +61,7 @@
    "speaker": "(narrator/system)",
    "voice": 2659,
    "jp": "タマの攻撃。",
-   "en": ""
+   "en": "Tama attacks."
   },
   {
    "id": "0154.008",
@@ -77,13 +77,13 @@
    "speaker": "(narrator/system)",
    "voice": 2660,
    "jp": "ハヤテは、すばやくかわした。",
-   "en": ""
+   "en": "Hayate nimbly dodged."
   },
   {
    "id": "0154.010",
    "form": "msg",
    "jp": "（あんまり余裕はないぞ。\nどうする？）",
-   "en": ""
+   "en": "(I don't have much breathing\nroom. What do I do?)"
   },
   {
    "id": "0154.011",
@@ -91,7 +91,7 @@
    "speaker": "Nagi",
    "voice": 2635,
    "jp": "ハヤテ、これを使え！",
-   "en": ""
+   "en": "Hayate, use this!"
   },
   {
    "id": "0154.012",
@@ -99,7 +99,7 @@
    "speaker": "(narrator/system)",
    "voice": 2661,
    "jp": "ナギは『ゴム製のオーブ』を使った。",
-   "en": ""
+   "en": "Nagi used the \"Rubber Orb.\""
   },
   {
    "id": "0154.013",
@@ -107,7 +107,7 @@
    "speaker": "Tama?",
    "voice": 2651,
    "jp": "ゴロニャーン。",
-   "en": ""
+   "en": "Purr-meowww."
   },
   {
    "id": "0154.014",
@@ -115,7 +115,7 @@
    "speaker": "(narrator/system)",
    "voice": 2662,
    "jp": "タマはオーブと戯れている。",
-   "en": ""
+   "en": "Tama is playing with the orb."
   },
   {
    "id": "0154.015",
@@ -123,7 +123,7 @@
    "speaker": "Hayate",
    "voice": 2618,
    "jp": "助かりました、お嬢様。",
-   "en": ""
+   "en": "You saved me, Milady."
   },
   {
    "id": "0154.016",
@@ -131,7 +131,7 @@
    "speaker": "Nagi",
    "voice": 2636,
    "jp": "まったく、\nハヤテは私がいないとダメダメだな。",
-   "en": ""
+   "en": "Honestly, Hayate, you're\nutterly hopeless without me."
   },
   {
    "id": "0154.017",
@@ -139,7 +139,7 @@
    "speaker": "Hayate",
    "voice": 2619,
    "jp": "あはは……。",
-   "en": ""
+   "en": "Ahaha..."
   },
   {
    "id": "0154.018",
@@ -147,13 +147,13 @@
    "speaker": "Nagi",
    "voice": 2637,
    "jp": "こんなことでは、\n先が思いやられるぞ。\nしっかりするのだ！",
-   "en": ""
+   "en": "At this rate, I worry about what\nlies ahead. Pull yourself together!"
   },
   {
    "id": "0154.019",
    "form": "msg",
    "jp": "（僕のピンチをお嬢様の機転が救う。\nこれで、いいはずだよな？\nでも、お嬢様、楽しんでないような……。）",
-   "en": ""
+   "en": "(Milady's quick wits save me in a pinch.\nThat should be right, shouldn't it? But\nshe doesn't seem to be enjoying it...)"
   },
   {
    "id": "0154.020",
@@ -161,7 +161,7 @@
    "speaker": "Hayate",
    "voice": 2621,
    "jp": "これならどうだ！",
-   "en": ""
+   "en": "How about this?!"
   },
   {
    "id": "0154.021",
@@ -169,7 +169,7 @@
    "speaker": "(narrator/system)",
    "voice": 2663,
    "jp": "ハヤテは『ゴム製のオーブ』を使った。",
-   "en": ""
+   "en": "Hayate used the \"Rubber Orb.\""
   },
   {
    "id": "0154.022",
@@ -177,7 +177,7 @@
    "speaker": "Tama?",
    "voice": 2652,
    "jp": "ゴロニャーン！",
-   "en": ""
+   "en": "Purr-meowww!"
   },
   {
    "id": "0154.023",
@@ -185,7 +185,7 @@
    "speaker": "(narrator/system)",
    "voice": 2662,
    "jp": "タマはオーブと戯れている。",
-   "en": ""
+   "en": "Tama is playing with the orb."
   },
   {
    "id": "0154.024",
@@ -193,7 +193,7 @@
    "speaker": "Nagi",
    "voice": 2638,
    "jp": "おお、所詮は猫。\n本能には抗えなかったか。",
-   "en": ""
+   "en": "Ooh, a cat is a cat in the end.\nHe couldn't resist his instincts."
   },
   {
    "id": "0154.025",
@@ -201,7 +201,7 @@
    "speaker": "(narrator/system)",
    "voice": 2664,
    "jp": "だから、虎だって。",
-   "en": ""
+   "en": "Like I said, he's a tiger."
   },
   {
    "id": "0154.026",
@@ -209,7 +209,7 @@
    "speaker": "Tama?",
    "voice": 2653,
    "jp": "くそ！\n卑怯な！",
-   "en": ""
+   "en": "Damn it! That's dirty!"
   },
   {
    "id": "0154.027",
@@ -217,7 +217,7 @@
    "speaker": "Hayate",
    "voice": 2622,
    "jp": "ほら、そっちに行ったぞー！",
-   "en": ""
+   "en": "Here, fetch!"
   },
   {
    "id": "0154.028",
@@ -225,7 +225,7 @@
    "speaker": "Tama?",
    "voice": 2654,
    "jp": "ゴロゴロゴロ……。",
-   "en": ""
+   "en": "Purrr, purrr, purrr..."
   },
   {
    "id": "0154.029",
@@ -233,7 +233,7 @@
    "speaker": "Hayate",
    "voice": 2623,
    "jp": "他愛もない。",
-   "en": ""
+   "en": "Too easy."
   },
   {
    "id": "0154.030",
@@ -241,7 +241,7 @@
    "speaker": "(narrator/system)",
    "voice": 2665,
    "jp": "モンスターを倒した。",
-   "en": ""
+   "en": "Defeated the monster."
   },
   {
    "id": "0154.031",
@@ -249,7 +249,7 @@
    "speaker": "Nagi",
    "voice": 2639,
    "jp": "やったな、ハヤテ！\nすごかったぞ！",
-   "en": ""
+   "en": "You did it, Hayate! That was amazing!"
   },
   {
    "id": "0154.032",
@@ -257,7 +257,7 @@
    "speaker": "Hayate",
    "voice": 2624,
    "jp": "いやあ、\nそれほどでも……。",
-   "en": ""
+   "en": "Oh, it was nothing..."
   },
   {
    "id": "0154.033",
@@ -265,7 +265,7 @@
    "speaker": "Nagi",
    "voice": 2640,
    "jp": "いやいや、謙遜するな。\nこの分だと、魔王クラスすら、\n楽勝かもしれんな。",
-   "en": ""
+   "en": "No, no, don't be modest. At this\nrate, even a Demon Lord-class\nfoe might be a cakewalk."
   },
   {
    "id": "0154.034",
@@ -273,13 +273,13 @@
    "speaker": "Hayate",
    "voice": 2625,
    "jp": "いや、ちょっと待ってください。",
-   "en": ""
+   "en": "Um, please wait a moment."
   },
   {
    "id": "0154.035",
    "form": "msg",
    "jp": "（そういえば、ここはお嬢様の夢だった。\nある程度、お嬢様の思い通りになるはず）",
-   "en": ""
+   "en": "(Come to think of it, this is\nMilady's dream. Things should go\nmore or less the way she wants.)"
   },
   {
    "id": "0154.036",
@@ -287,7 +287,7 @@
    "speaker": "Nagi",
    "voice": 2641,
    "jp": "まあでも、\n最近は裏ボスとか当たり前だしな。",
-   "en": ""
+   "en": "Well, then again, these days\na secret boss is a given."
   },
   {
    "id": "0154.037",
@@ -295,7 +295,7 @@
    "speaker": "Hayate",
    "voice": 2626,
    "jp": "あの……、\nお嬢様、\nこれ以上の強敵は……。",
-   "en": ""
+   "en": "Um... Milady, any enemies\nstronger than this..."
   },
   {
    "id": "0154.038",
@@ -303,7 +303,7 @@
    "speaker": "Nagi",
    "voice": 2642,
    "jp": "おお、やっぱりハヤテも男の子だな！\nこれ以上の強敵がいないと、\n張り合いがないか。そうだろう、そうだろう。",
-   "en": ""
+   "en": "Ooh, you're a boy after all, Hayate!\nWithout even stronger enemies, there's\nno challenge, right? Of course, of course."
   },
   {
    "id": "0154.039",
@@ -311,7 +311,7 @@
    "speaker": "Hayate",
    "voice": 2627,
    "jp": "そうじゃなくて、\nですねー。",
-   "en": ""
+   "en": "That's not what I meant, though..."
   },
   {
    "id": "0154.040",
@@ -319,7 +319,7 @@
    "speaker": "Nagi",
    "voice": 2643,
    "jp": "安心しろ、ハヤテ！\nどうせ、この先、大魔王とか神様とかが、\nデカスゴなボスが待ち構えているはずだ！",
-   "en": ""
+   "en": "Don't worry, Hayate! Further on there's\nsure to be some huge, awesome boss\nwaiting, like a Great Demon Lord or a god!"
   },
   {
    "id": "0154.041",
@@ -327,7 +327,7 @@
    "speaker": "Hayate",
    "voice": 2628,
    "jp": "ああ……、\nどんどんハードルが……。",
-   "en": ""
+   "en": "Ahh... The bar just keeps getting higher..."
   },
   {
    "id": "0154.042",
@@ -335,7 +335,7 @@
    "speaker": "Nagi",
    "voice": 2644,
    "jp": "なんだ、ハヤテ？\n泣くほど嬉しいのか？",
-   "en": ""
+   "en": "What is it, Hayate? Are you\nso happy you're crying?"
   },
   {
    "id": "0154.043",
@@ -343,7 +343,7 @@
    "speaker": "Hayate",
    "voice": 2629,
    "jp": "ええ、まあ……\nこの先の自分の運命を考えたら、\n涙が……。",
-   "en": ""
+   "en": "Yes, well... When I think about what\nfate awaits me, the tears just..."
   },
   {
    "id": "0154.044",
@@ -351,7 +351,7 @@
    "speaker": "Nagi",
    "voice": 2645,
    "jp": "心配せずとも、\nこの先男泣きできる熱いバトルが、\nいくらでも待っているぞ！",
-   "en": ""
+   "en": "No need to worry! Plenty of hot-blooded\nbattles worthy of manly tears await you!"
   },
   {
    "id": "0154.045",
@@ -359,7 +359,7 @@
    "speaker": "Tama?",
    "voice": 2655,
    "jp": "そうだぞ。\n神様と互角に戦って、\n立ったまま、逝ってよし！",
-   "en": ""
+   "en": "That's right. Fight a god to a standstill\nand die on your feet like a man!"
   },
   {
    "id": "0154.046",
@@ -367,7 +367,7 @@
    "speaker": "Hayate",
    "voice": 2630,
    "jp": "お前は倒されたんだから、\n大人しくしてろ！",
-   "en": ""
+   "en": "You've been beaten, so\nstay down and keep quiet!"
   },
   {
    "id": "0154.047",
@@ -375,7 +375,7 @@
    "speaker": "Nagi",
    "voice": 2646,
    "jp": "さあ、行くぞ、ハヤテ。\n次のフロアだ！",
-   "en": ""
+   "en": "Now, let's go, Hayate. On to the next floor!"
   },
   {
    "id": "0154.048",
@@ -391,13 +391,13 @@
    "speaker": "Tama?",
    "voice": 2656,
    "jp": "はあ？\n何、言ってんだ、\nお前？",
-   "en": ""
+   "en": "Huh? What are you even talking about?"
   },
   {
    "id": "0154.050",
    "form": "msg",
    "jp": "（むうぅ、反応がわるいなぁ……）",
-   "en": ""
+   "en": "(Mmm, he's not really reacting...)"
   },
   {
    "id": "0154.051",
@@ -405,13 +405,13 @@
    "speaker": "Tama?",
    "voice": 2657,
    "jp": "無駄無駄無駄ァ！！",
-   "en": ""
+   "en": "Useless, useless, uselesss!!"
   },
   {
    "id": "0154.052",
    "form": "msg",
    "jp": "（くっ、まるで効かない……）",
-   "en": ""
+   "en": "(Ngh, it's not working at all...)"
   },
   {
    "id": "0154.053",
@@ -419,13 +419,13 @@
    "speaker": "Tama?",
    "voice": 2658,
    "jp": "そ、それは……",
-   "en": ""
+   "en": "Th-That's..."
   },
   {
    "id": "0154.054",
    "form": "msg",
    "jp": "（お、食いついた……\n後はタイミングか……）",
-   "en": ""
+   "en": "(Oh, he took the bait... Now\nit's all about timing...)"
   }
  ]
 }

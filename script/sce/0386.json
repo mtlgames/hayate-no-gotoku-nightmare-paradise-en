@@ -25,7 +25,7 @@
    "speaker": "Isumi",
    "voice": 6696,
    "jp": "咲夜の言うとおり歩いていたら……\n迷子になってしまいました。",
-   "en": ""
+   "en": "I walked the way Sakuya told\nme to... and now we are lost."
   },
   {
    "id": "0386.001",
@@ -33,7 +33,7 @@
    "speaker": "Sakuya",
    "voice": 6703,
    "jp": "いやいや！！\n右、ゆーたのに伊澄さん、\n左に曲ったやんか！",
-   "en": ""
+   "en": "No, no, no!! I said right,\nIsumi-san, and you turned left!"
   },
   {
    "id": "0386.002",
@@ -41,7 +41,7 @@
    "speaker": "Isumi",
    "voice": 6697,
    "jp": "言い訳はみっともないですよ。",
-   "en": ""
+   "en": "Making excuses is unbecoming."
   },
   {
    "id": "0386.003",
@@ -49,21 +49,21 @@
    "speaker": "Sakuya",
    "voice": 6704,
    "jp": "どっちがやねーん！",
-   "en": ""
+   "en": "Who's the one makin' excuses here?!"
   },
   {
    "id": "0386.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（やっぱり、伊澄さん……。\n咲夜さんも一緒なのか。）",
-   "en": ""
+   "en": "(Isumi-san, just as I thought...\nAnd Sakuya-san is with her.)"
   },
   {
    "id": "0386.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの〜、すみません。\nレンタルガイド・タチバナの\nガイドさんですよね？",
-   "en": ""
+   "en": "Um, excuse me. You're the guides from\nTachibana Rental Guides, aren't you?"
   },
   {
    "id": "0386.006",
@@ -71,7 +71,7 @@
    "speaker": "Sakuya",
    "voice": 6705,
    "jp": "おおうっ！？\n伊澄さん、人がおるで！\n",
-   "en": ""
+   "en": "Whoa?! Isumi-san, there's a person here!"
   },
   {
    "id": "0386.007",
@@ -79,7 +79,7 @@
    "speaker": "Isumi",
    "voice": 6698,
    "jp": "まあ……。",
-   "en": ""
+   "en": "Oh my..."
   },
   {
    "id": "0386.008",
@@ -87,14 +87,14 @@
    "speaker": "Sakuya",
    "voice": 6706,
    "jp": "助かった〜っ。\n道に迷いまくって\n困っとったんや！",
-   "en": ""
+   "en": "Thank goodness! We've been lost like\ncrazy and had no idea what to do!"
   },
   {
    "id": "0386.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（迷子になるガイドって……。\n大丈夫なのかな〜？）",
-   "en": ""
+   "en": "(Guides who get lost...\nWill this really be okay?)"
   },
   {
    "id": "0386.010",
@@ -102,14 +102,14 @@
    "speaker": "Sakuya",
    "voice": 6707,
    "jp": "な〜自分、教えてんか？\nレンタルガイドの店って、どっちや？",
-   "en": ""
+   "en": "Hey, pal, can ya tell us? Which\nway's the rental guide shop?"
   },
   {
    "id": "0386.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、はい、それでしたら\n今からご案内しましょう。",
-   "en": ""
+   "en": "Ah, yes, in that case I'll take you there now."
   },
   {
    "id": "0386.012",
@@ -117,7 +117,7 @@
    "speaker": "Sakuya",
    "voice": 6708,
    "jp": "いや〜っ、自分頼りになるなぁ！\n気に入ったわっ！",
-   "en": ""
+   "en": "Whoa, you're a real lifesaver, pal! I like ya!"
   },
   {
    "id": "0386.013",
@@ -125,7 +125,7 @@
    "speaker": "Isumi",
    "voice": 6699,
    "jp": "……ありがとうございます。",
-   "en": ""
+   "en": "...Thank you very much."
   },
   {
    "id": "0386.014",
@@ -133,26 +133,26 @@
    "speaker": "Sakuya",
    "voice": 6709,
    "jp": "ほな、連れてってもらおか。\nよろしゅう頼むわっ！",
-   "en": ""
+   "en": "Okay then, lead the way.\nWe're countin' on ya!"
   },
   {
    "id": "0386.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……。\n（どうして、僕が現地のガイドを\n案内することに……。）",
-   "en": ""
+   "en": "W-Well... (How did I end up\nguiding the local guides...?)"
   },
   {
    "id": "0386.016",
    "form": "msg",
    "jp": "（いかにも、ジャングルの木って\n感じですね。）",
-   "en": ""
+   "en": "(These look like proper jungle trees.)"
   },
   {
    "id": "0386.017",
    "form": "msg",
    "jp": "（見たことも無い植物がこんなに……。）",
-   "en": ""
+   "en": "(So many plants I've never seen before...)"
   }
  ]
 }

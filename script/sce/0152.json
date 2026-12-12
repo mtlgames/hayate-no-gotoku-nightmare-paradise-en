@@ -7,13 +7,13 @@
    "speaker": "(enemy)",
    "voice": 2490,
    "jp": "フッフッフ……。",
-   "en": ""
+   "en": "Hehehe..."
   },
   {
    "id": "0152.001",
    "form": "msg",
    "jp": "（さて、どう戦ったものかな？）",
-   "en": ""
+   "en": "(Now, how should I fight this?)"
   },
   {
    "id": "0152.002",
@@ -21,7 +21,7 @@
    "speaker": "(enemy)",
    "voice": 2491,
    "jp": "足手まといをかばいながらでは、\n満足に戦えまい。",
-   "en": ""
+   "en": "You can't fight properly while\nyou're protecting dead weight."
   },
   {
    "id": "0152.003",
@@ -37,7 +37,7 @@
    "speaker": "(enemy)",
    "voice": 2492,
    "jp": "それ、アームパンチだ！",
-   "en": ""
+   "en": "Take this! Arm Punch!"
   },
   {
    "id": "0152.005",
@@ -45,7 +45,7 @@
    "speaker": "(narrator/system)",
    "voice": 2542,
    "jp": "エイトの攻撃。",
-   "en": ""
+   "en": "Eight attacks."
   },
   {
    "id": "0152.006",
@@ -53,7 +53,7 @@
    "speaker": "Hayate",
    "voice": 2503,
    "jp": "危ない、お嬢様！",
-   "en": ""
+   "en": "Look out, Milady!"
   },
   {
    "id": "0152.007",
@@ -61,7 +61,7 @@
    "speaker": "(narrator/system)",
    "voice": 2543,
    "jp": "ハヤテはナギをかばった。\n３２のダメージ。",
-   "en": ""
+   "en": "Hayate shields Nagi. 32 damage."
   },
   {
    "id": "0152.008",
@@ -69,7 +69,7 @@
    "speaker": "Hayate",
    "voice": 2504,
    "jp": "クッ！",
-   "en": ""
+   "en": "Ngh!"
   },
   {
    "id": "0152.009",
@@ -85,7 +85,7 @@
    "speaker": "Hayate",
    "voice": 2505,
    "jp": "だ、大丈夫です……。",
-   "en": ""
+   "en": "I-I'm all right..."
   },
   {
    "id": "0152.011",
@@ -93,7 +93,7 @@
    "speaker": "(enemy)",
    "voice": 2493,
    "jp": "まだまだいくぞ！",
-   "en": ""
+   "en": "I'm not done yet!"
   },
   {
    "id": "0152.012",
@@ -101,7 +101,7 @@
    "speaker": "(narrator/system)",
    "voice": 2544,
    "jp": "エイトの連続攻撃。",
-   "en": ""
+   "en": "Eight attacks again and again."
   },
   {
    "id": "0152.013",
@@ -109,7 +109,7 @@
    "speaker": "Hayate",
    "voice": 2506,
    "jp": "お嬢様は僕が守る！",
-   "en": ""
+   "en": "I'll protect Milady!"
   },
   {
    "id": "0152.014",
@@ -117,7 +117,7 @@
    "speaker": "(narrator/system)",
    "voice": 2545,
    "jp": "執事スキル発動。\nハヤテはナギを守る壁になった。",
-   "en": ""
+   "en": "Butler skill activated. Hayate\nbecame a wall to protect Nagi."
   },
   {
    "id": "0152.015",
@@ -125,7 +125,7 @@
    "speaker": "(enemy)",
    "voice": 2494,
    "jp": "そらそらそら！\nサンドバッグにしてやる！",
-   "en": ""
+   "en": "Take that, and that, and that! I'll\nmake a punching bag out of you!"
   },
   {
    "id": "0152.016",
@@ -133,13 +133,13 @@
    "speaker": "Nagi",
    "voice": 2525,
    "jp": "何をしている、ハヤテ！\n私に構わず、攻撃するのだ！",
-   "en": ""
+   "en": "What are you doing, Hayate?!\nNever mind me, attack!"
   },
   {
    "id": "0152.017",
    "form": "msg",
    "jp": "（そ、そんな訳には……）",
-   "en": ""
+   "en": "(I-I can't do that...)"
   },
   {
    "id": "0152.018",
@@ -147,7 +147,7 @@
    "speaker": "(enemy)",
    "voice": 2495,
    "jp": "いいザマだ。\nこのまま一気に決めてやる！",
-   "en": ""
+   "en": "Serves you right. Now I'll\nfinish you off in one go!"
   },
   {
    "id": "0152.019",
@@ -155,7 +155,7 @@
    "speaker": "Hayate",
    "voice": 2508,
    "jp": "このままじゃ、やられる！",
-   "en": ""
+   "en": "At this rate, I'm done for!"
   },
   {
    "id": "0152.020",
@@ -163,7 +163,7 @@
    "speaker": "Nagi",
    "voice": 2526,
    "jp": "ハヤテ！？",
-   "en": ""
+   "en": "Hayate?!"
   },
   {
    "id": "0152.021",
@@ -171,7 +171,7 @@
    "speaker": "Nagi",
    "voice": 2527,
    "jp": "ええい！\nこれでもくらえ！",
-   "en": ""
+   "en": "Hmph! Then eat this!"
   },
   {
    "id": "0152.022",
@@ -179,7 +179,7 @@
    "speaker": "(narrator/system)",
    "voice": 2546,
    "jp": "ナギはバラバラスパナを使った。",
-   "en": ""
+   "en": "Nagi used the Breakdown Wrench."
   },
   {
    "id": "0152.023",
@@ -187,7 +187,7 @@
    "speaker": "(enemy)",
    "voice": 2496,
    "jp": "そ、それは！\nギャアアアアア！！",
-   "en": ""
+   "en": "Th-That's...! Gyaaaaaah!!"
   },
   {
    "id": "0152.024",
@@ -195,7 +195,7 @@
    "speaker": "(narrator/system)",
    "voice": 2547,
    "jp": "鉄のハートも恐怖に凍る。\nエイトはバラバラに分解された。",
-   "en": ""
+   "en": "Even a heart of steel freezes in terror.\nEight was broken down into pieces."
   },
   {
    "id": "0152.025",
@@ -203,7 +203,7 @@
    "speaker": "Nagi",
    "voice": 2528,
    "jp": "どうだ！",
-   "en": ""
+   "en": "How's that?!"
   },
   {
    "id": "0152.026",
@@ -211,7 +211,7 @@
    "speaker": "(narrator/system)",
    "voice": 2548,
    "jp": "エイトＶｅｒ８．２を倒した。",
-   "en": ""
+   "en": "Defeated Eight Ver. 8.2."
   },
   {
    "id": "0152.027",
@@ -219,7 +219,7 @@
    "speaker": "Hayate",
    "voice": 2509,
    "jp": "あ、危なかった。",
-   "en": ""
+   "en": "Th-That was close."
   },
   {
    "id": "0152.028",
@@ -227,7 +227,7 @@
    "speaker": "Nagi",
    "voice": 2529,
    "jp": "流石、\n赤い夕陽のバラバラスパナだな。\n見事、バラバラだぞ！",
-   "en": ""
+   "en": "As expected of the Breakdown\nWrench of the Crimson Sunset.\nIt broke him down beautifully!"
   },
   {
    "id": "0152.029",
@@ -235,7 +235,7 @@
    "speaker": "(enemy)",
    "voice": 2497,
    "jp": "くそー。\n覚えてろー！",
-   "en": ""
+   "en": "Curses! You'll pay for this!"
   },
   {
    "id": "0152.030",
@@ -243,7 +243,7 @@
    "speaker": "Nagi",
    "voice": 2530,
    "jp": "しかし、不甲斐ないぞ！\nハヤテ！",
-   "en": ""
+   "en": "But that was pathetic, Hayate!"
   },
   {
    "id": "0152.031",
@@ -251,7 +251,7 @@
    "speaker": "Hayate",
    "voice": 2510,
    "jp": "すいません、お嬢様。\nでも、お嬢様の活躍で助かりました。",
-   "en": ""
+   "en": "I'm sorry, Milady. But you\nsaved me with your heroics."
   },
   {
    "id": "0152.032",
@@ -259,13 +259,13 @@
    "speaker": "Nagi",
    "voice": 2531,
    "jp": "フン！\nまあ勇者ナギだからな、当然だ！",
-   "en": ""
+   "en": "Hmph! Well, I am Nagi the\nhero, after all. Of course I did!"
   },
   {
    "id": "0152.033",
    "form": "msg",
    "jp": "（あれ？\nせっかく、お嬢様が活躍したのに、\nあんまり嬉しそうじゃないな。）",
-   "en": ""
+   "en": "(Huh? Milady finally got to shine, but\nshe doesn't seem very happy about it.)"
   },
   {
    "id": "0152.034",
@@ -273,7 +273,7 @@
    "speaker": "Nagi",
    "voice": 2532,
    "jp": "さあ、次に進むぞ。\nハヤテ！\n次のフロアも勇者ナギにお任せなのだ！",
-   "en": ""
+   "en": "Now, onward, Hayate! Leave the\nnext floor to Nagi the hero too!"
   },
   {
    "id": "0152.035",
@@ -281,13 +281,13 @@
    "speaker": "Hayate",
    "voice": 2515,
    "jp": "はい、お嬢様！\n",
-   "en": ""
+   "en": "Yes, Milady!"
   },
   {
    "id": "0152.036",
    "form": "msg",
    "jp": "（そんなはずないか。）",
-   "en": ""
+   "en": "(I must be imagining it.)"
   },
   {
    "id": "0152.037",
@@ -295,7 +295,7 @@
    "speaker": "Hayate",
    "voice": 2513,
    "jp": "そうだ！\nこれなら！",
-   "en": ""
+   "en": "That's it! This should work!"
   },
   {
    "id": "0152.038",
@@ -303,7 +303,7 @@
    "speaker": "(narrator/system)",
    "voice": 2549,
    "jp": "ハヤテはバラバラスパナを使った。",
-   "en": ""
+   "en": "Hayate used the Breakdown Wrench."
   },
   {
    "id": "0152.039",
@@ -311,7 +311,7 @@
    "speaker": "(enemy)",
    "voice": 2498,
    "jp": "そ、そのスパナは！？\nギャアアアアアア！！",
-   "en": ""
+   "en": "Th-That wrench?! Gyaaaaaaah!!"
   },
   {
    "id": "0152.040",
@@ -319,7 +319,7 @@
    "speaker": "(narrator/system)",
    "voice": 2550,
    "jp": "ロボットなんぞに情けは無用。\nエイトはバラバラになった。",
-   "en": ""
+   "en": "No mercy for robots. Eight fell to pieces."
   },
   {
    "id": "0152.041",
@@ -327,7 +327,7 @@
    "speaker": "Nagi",
    "voice": 2533,
    "jp": "やったぞ！\nハヤテ！",
-   "en": ""
+   "en": "You did it, Hayate!"
   },
   {
    "id": "0152.042",
@@ -335,7 +335,7 @@
    "speaker": "(narrator/system)",
    "voice": 2548,
    "jp": "エイトＶｅｒ８．２を倒した。",
-   "en": ""
+   "en": "Defeated Eight Ver. 8.2."
   },
   {
    "id": "0152.043",
@@ -343,7 +343,7 @@
    "speaker": "Hayate",
    "voice": 2514,
    "jp": "た、倒した……。",
-   "en": ""
+   "en": "I-I beat him..."
   },
   {
    "id": "0152.044",
@@ -351,7 +351,7 @@
    "speaker": "Nagi",
    "voice": 2534,
    "jp": "流石、\n赤い夕陽のバラバラスパナだな。\n見事、バラバラだぞ！",
-   "en": ""
+   "en": "As expected of the Breakdown\nWrench of the Crimson Sunset.\nIt broke him down beautifully!"
   },
   {
    "id": "0152.045",
@@ -359,7 +359,7 @@
    "speaker": "(enemy)",
    "voice": 2497,
    "jp": "くそー。\n覚えてろー！",
-   "en": ""
+   "en": "Curses! You'll pay for this!"
   },
   {
    "id": "0152.046",
@@ -367,7 +367,7 @@
    "speaker": "Nagi",
    "voice": 2535,
    "jp": "よくやったぞ！\nハヤテ！",
-   "en": ""
+   "en": "Well done, Hayate!"
   },
   {
    "id": "0152.047",
@@ -383,7 +383,7 @@
    "speaker": "Nagi",
    "voice": 2536,
    "jp": "この調子で、\nどんどん敵をやっつけるのだ！",
-   "en": ""
+   "en": "Keep it up and beat enemy after enemy!"
   },
   {
    "id": "0152.049",
@@ -391,7 +391,7 @@
    "speaker": "Hayate",
    "voice": 2516,
    "jp": "あの……\nところで、お嬢様。\n変身はしない方が……",
-   "en": ""
+   "en": "Um... By the way, Milady. Maybe\nyou shouldn't transform..."
   },
   {
    "id": "0152.050",
@@ -399,7 +399,7 @@
    "speaker": "Nagi",
    "voice": 2537,
    "jp": "なんだ、ハヤテ？\nサービスカットに不満があるのか？",
-   "en": ""
+   "en": "What is it, Hayate? Are you\nunhappy with the fan-service shot?"
   },
   {
    "id": "0152.051",
@@ -407,7 +407,7 @@
    "speaker": "Hayate",
    "voice": 2517,
    "jp": "いえ、そうじゃなくて、\n変身して身動きできないんじゃ、\n余計、危険なのでは……。",
-   "en": ""
+   "en": "No, that's not it. If transforming\nleaves you unable to move, isn't\nthat even more dangerous...?"
   },
   {
    "id": "0152.052",
@@ -415,7 +415,7 @@
    "speaker": "Nagi",
    "voice": 2538,
    "jp": "フム……\nお前の言い分ももっともだが、\n変身はヒロインの義務なのだ！",
-   "en": ""
+   "en": "Hmm... You make a fair point, but\ntransforming is a heroine's duty!"
   },
   {
    "id": "0152.053",
@@ -431,7 +431,7 @@
    "speaker": "Nagi",
    "voice": 2539,
    "jp": "大丈夫だ。\n私にはハヤテがいる！",
-   "en": ""
+   "en": "It's fine. I have you, Hayate!"
   },
   {
    "id": "0152.055",
@@ -439,19 +439,19 @@
    "speaker": "Hayate",
    "voice": 892,
    "jp": "……お嬢様。\n",
-   "en": ""
+   "en": "...Milady."
   },
   {
    "id": "0152.056",
    "form": "msg",
    "jp": "（やっぱり僕が闘うしかないか）",
-   "en": ""
+   "en": "(I guess I'm the only one\nwho can fight after all.)"
   },
   {
    "id": "0152.057",
    "form": "msg",
    "jp": "（でも、いいのかな？\nせっかく、\nお嬢様が得意なＲＰＧの世界なのに）",
-   "en": ""
+   "en": "(But is that really okay? This is an RPG\nworld, the kind Milady is best at...)"
   },
   {
    "id": "0152.058",
@@ -459,13 +459,13 @@
    "speaker": "Nagi",
    "voice": 2540,
    "jp": "さあ、次に進むぞ。\nハヤテ！\n次のフロアも勇者ナギにお任せなのだ！",
-   "en": ""
+   "en": "Now, onward, Hayate! Leave the\nnext floor to Nagi the hero too!"
   },
   {
    "id": "0152.059",
    "form": "msg",
    "jp": "（どうしよう？\nこのままじゃ、\nお嬢様がぜんぜん活躍できないぞ）",
-   "en": ""
+   "en": "(What should I do? At this rate,\nMilady won't get to shine at all.)"
   },
   {
    "id": "0152.060",
@@ -473,7 +473,7 @@
    "speaker": "Nagi",
    "voice": 2541,
    "jp": "おーい！\nハヤテー！\n聞いてるのかー！",
-   "en": ""
+   "en": "Heeey! Hayateee! Are you listening?!"
   },
   {
    "id": "0152.061",
@@ -481,7 +481,7 @@
    "speaker": "Hayate",
    "voice": 2522,
    "jp": "あ、はーい。\n今、行きまーす！",
-   "en": ""
+   "en": "Ah, cominnng! I'll be right there!"
   },
   {
    "id": "0152.062",
@@ -489,7 +489,7 @@
    "speaker": "(enemy)",
    "voice": 2499,
    "jp": "それがどうした？",
-   "en": ""
+   "en": "So what?"
   },
   {
    "id": "0152.063",
@@ -497,7 +497,7 @@
    "speaker": "(enemy)",
    "voice": 2500,
    "jp": "人の話はもう少し聞いておけよ。",
-   "en": ""
+   "en": "You should listen a little\nmore when people talk."
   },
   {
    "id": "0152.064",
@@ -505,7 +505,7 @@
    "speaker": "(enemy)",
    "voice": 2499,
    "jp": "それがどうした？",
-   "en": ""
+   "en": "So what?"
   },
   {
    "id": "0152.065",
@@ -513,14 +513,14 @@
    "speaker": "(enemy)",
    "voice": 2501,
    "jp": "そんなモノ、何の役に立つ？",
-   "en": ""
+   "en": "What good is that thing supposed to do?"
   },
   {
    "id": "0152.066",
    "form": "msg",
    "speaker": "(enemy)",
    "jp": "………",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0152.067",
@@ -528,7 +528,7 @@
    "speaker": "(enemy)",
    "voice": 2501,
    "jp": "そんなモノ、何の役に立つ？",
-   "en": ""
+   "en": "What good is that thing supposed to do?"
   }
  ]
 }

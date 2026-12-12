@@ -7,7 +7,7 @@
    "speaker": "Hinagiku",
    "voice": 2775,
    "jp": "さあ、お姉ちゃん。\n覚悟はいいわね？",
-   "en": ""
+   "en": "Now then, Sis. Are you ready?"
   },
   {
    "id": "0156.001",
@@ -15,25 +15,25 @@
    "speaker": "Yukiji?",
    "voice": 2796,
    "jp": "うわあー。\nヒナが怖いー。",
-   "en": ""
+   "en": "Waaah. Hina's scaaary."
   },
   {
    "id": "0156.002",
    "form": "msg",
    "jp": "（このままでは、\n桂先生がヒナギクさんに、\nコテンパンにされてしまう。）",
-   "en": ""
+   "en": "(At this rate, Ms. Katsura is going\nto get thrashed by Hinagiku-san.)"
   },
   {
    "id": "0156.003",
    "form": "msg",
    "jp": "（それは別にいいとして）",
-   "en": ""
+   "en": "(Not that that's a problem in itself.)"
   },
   {
    "id": "0156.004",
    "form": "msg",
    "jp": "（いくらファンタジーの世界でも、\n実の姉を木刀でせっかんは、\n規制にひっかかるのでは？）",
-   "en": ""
+   "en": "(But even in a fantasy world, wouldn't\nbeating your own sister with a wooden\nsword run afoul of the censors?)"
   },
   {
    "id": "0156.005",
@@ -41,13 +41,13 @@
    "speaker": "(narrator/system)",
    "voice": 2794,
    "jp": "ある意味、最大のピーンチ！",
-   "en": ""
+   "en": "In a way, the biggest crisis yet!"
   },
   {
    "id": "0156.006",
    "form": "msg",
    "jp": "（何より、\nヒナギクさんのイメージに関わる！）",
-   "en": ""
+   "en": "(More than anything, it would\nhurt Hinagiku-san's image!)"
   },
   {
    "id": "0156.007",
@@ -55,7 +55,7 @@
    "speaker": "Yukiji?",
    "voice": 2797,
    "jp": "あのー、\nモノローグにツッコんで悪いんだけど、\n私の心配は？",
-   "en": ""
+   "en": "Um, sorry to butt in on your monologue,\nbut what about worrying about me?"
   },
   {
    "id": "0156.008",
@@ -63,7 +63,7 @@
    "speaker": "Hayate",
    "voice": 2763,
    "jp": "ヒナギクさん、\n落ち着いて！",
-   "en": ""
+   "en": "Hinagiku-san, calm down!"
   },
   {
    "id": "0156.009",
@@ -71,7 +71,7 @@
    "speaker": "Yukiji?",
    "voice": 2798,
    "jp": "無視かい！",
-   "en": ""
+   "en": "You're ignoring me?!"
   },
   {
    "id": "0156.010",
@@ -79,7 +79,7 @@
    "speaker": "Hinagiku",
    "voice": 2776,
    "jp": "どきなさい、ハヤテ君！\nお姉ちゃんを殺して、私も死ぬの！",
-   "en": ""
+   "en": "Out of the way, Hayate-kun! I'll\nkill my sister, and then myself!"
   },
   {
    "id": "0156.011",
@@ -87,7 +87,7 @@
    "speaker": "Hayate",
    "voice": 2764,
    "jp": "うわあ、\n何か思い詰めちゃってませんか！",
-   "en": ""
+   "en": "Whoa, haven't you gone a\nlittle off the deep end?!"
   },
   {
    "id": "0156.012",
@@ -95,7 +95,7 @@
    "speaker": "Yukiji?",
    "voice": 2799,
    "jp": "ちょっと、ヒナ―！",
-   "en": ""
+   "en": "Hey, Hinaaa!"
   },
   {
    "id": "0156.013",
@@ -103,7 +103,7 @@
    "speaker": "Hayate",
    "voice": 2765,
    "jp": "ヒナギクさん、気を確かに。",
-   "en": ""
+   "en": "Hinagiku-san, get a grip."
   },
   {
    "id": "0156.014",
@@ -111,7 +111,7 @@
    "speaker": "Hinagiku",
    "voice": 2777,
    "jp": "大丈夫。\n私は冷静よ。\nさっきは言い過ぎたわ。",
-   "en": ""
+   "en": "It's fine. I'm calm. I went too far just now."
   },
   {
    "id": "0156.015",
@@ -119,7 +119,7 @@
    "speaker": "Yukiji?",
    "voice": 2800,
    "jp": "ホッ。",
-   "en": ""
+   "en": "Phew."
   },
   {
    "id": "0156.016",
@@ -127,7 +127,7 @@
    "speaker": "Hinagiku",
    "voice": 2778,
    "jp": "やっぱり生きて罪を償わせるには、\n半殺しが一番よね。",
-   "en": ""
+   "en": "If she's going to live and atone for her sins,\nbeating her half to death is best, after all."
   },
   {
    "id": "0156.017",
@@ -135,7 +135,7 @@
    "speaker": "Hayate",
    "voice": 2766,
    "jp": "ヒナギクさん、\n正気に戻ってください！",
-   "en": ""
+   "en": "Hinagiku-san, please come to your senses!"
   },
   {
    "id": "0156.018",
@@ -143,7 +143,7 @@
    "speaker": "Hinagiku",
    "voice": 2779,
    "jp": "ハヤテ君。\nこれは私とお姉ちゃんの問題よ。\n口を出さないでくれる。",
-   "en": ""
+   "en": "Hayate-kun. This is between me and\nmy sister. Could you stay out of it?"
   },
   {
    "id": "0156.019",
@@ -151,7 +151,7 @@
    "speaker": "Hayate",
    "voice": 2767,
    "jp": "……はい。",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "0156.020",
@@ -159,7 +159,7 @@
    "speaker": "Yukiji?",
    "voice": 2801,
    "jp": "えー！\nあきらめるのー！",
-   "en": ""
+   "en": "Whaaat?! You're giving up?!"
   },
   {
    "id": "0156.021",
@@ -167,7 +167,7 @@
    "speaker": "Hayate",
    "voice": 2768,
    "jp": "行きましょう、お嬢様。\nここで出来ることは、\n何もありません。",
-   "en": ""
+   "en": "Let's go, Milady. There's\nnothing we can do here."
   },
   {
    "id": "0156.022",
@@ -175,7 +175,7 @@
    "speaker": "Nagi",
    "voice": 2789,
    "jp": "ああ、そうだな。",
-   "en": ""
+   "en": "Yes, you're right."
   },
   {
    "id": "0156.023",
@@ -183,7 +183,7 @@
    "speaker": "Yukiji?",
    "voice": 2802,
    "jp": "ちょっとおー！",
-   "en": ""
+   "en": "Hey, come ooon!"
   },
   {
    "id": "0156.024",
@@ -191,7 +191,7 @@
    "speaker": "Hinagiku",
    "voice": 2780,
    "jp": "さあ、お姉ちゃん。\nお仕置きよ！",
-   "en": ""
+   "en": "Now then, Sis. Punishment time!"
   },
   {
    "id": "0156.025",
@@ -199,7 +199,7 @@
    "speaker": "Yukiji?",
    "voice": 2803,
    "jp": "ごめんなさーい！",
-   "en": ""
+   "en": "I'm sorryyy!"
   },
   {
    "id": "0156.026",
@@ -207,7 +207,7 @@
    "speaker": "Nagi",
    "voice": 2790,
    "jp": "フ……。\n虚しいものだな。\n肉親同士の争いとは。",
-   "en": ""
+   "en": "Heh... How empty it is,\nwhen family fights family."
   },
   {
    "id": "0156.027",
@@ -215,7 +215,7 @@
    "speaker": "Hayate",
    "voice": 2769,
    "jp": "そうですね。\nさあ、次のフロアに行きましょう。",
-   "en": ""
+   "en": "It is. Now, let's go on to the next floor."
   },
   {
    "id": "0156.028",
@@ -223,7 +223,7 @@
    "speaker": "Hayate",
    "voice": 2770,
    "jp": "やめてください、ヒナギクさん！\n実の姉妹じゃないですか。\nその２人が戦うなんて……。",
-   "en": ""
+   "en": "Please stop, Hinagiku-san! You're sisters,\naren't you? For the two of you to fight..."
   },
   {
    "id": "0156.029",
@@ -231,7 +231,7 @@
    "speaker": "Hinagiku",
    "voice": 2781,
    "jp": "う……。\nそうね。\nそんなことしちゃいけないわよね。",
-   "en": ""
+   "en": "Ugh... You're right. I shouldn't\ndo something like that."
   },
   {
    "id": "0156.030",
@@ -239,7 +239,7 @@
    "speaker": "Yukiji?",
    "voice": 2804,
    "jp": "という訳で、\nここはひとつ示談ということで、\n穏便に、ねっ、ねっ！",
-   "en": ""
+   "en": "And so, let's just settle this out of\ncourt, nice and peaceful, okay? Okay?"
   },
   {
    "id": "0156.031",
@@ -247,7 +247,7 @@
    "speaker": "Nagi",
    "voice": 2791,
    "jp": "あまり反省の色がなさそうだがな。\nやっぱり１回くらい戦っておくか？",
-   "en": ""
+   "en": "She doesn't seem very sorry. Maybe we\nshould fight her at least once after all?"
   },
   {
    "id": "0156.032",
@@ -255,7 +255,7 @@
    "speaker": "Yukiji?",
    "voice": 2805,
    "jp": "反省してるから、\n許してよー！",
-   "en": ""
+   "en": "I'm sorry, I really am, so forgive meee!"
   },
   {
    "id": "0156.033",
@@ -263,7 +263,7 @@
    "speaker": "Hinagiku",
    "voice": 2782,
    "jp": "私からもお願い。\nお姉ちゃんを許してあげて。",
-   "en": ""
+   "en": "I'm asking too. Please forgive my sister."
   },
   {
    "id": "0156.034",
@@ -271,7 +271,7 @@
    "speaker": "Nagi",
    "voice": 2792,
    "jp": "ウム。\nそこまで言われては仕方がない。",
-   "en": ""
+   "en": "Mm. If you put it that way, I have no choice."
   },
   {
    "id": "0156.035",
@@ -279,7 +279,7 @@
    "speaker": "(narrator/system)",
    "voice": 2795,
    "jp": "そもそも実害なかったけどな。",
-   "en": ""
+   "en": "Not that she did any actual\nharm in the first place."
   },
   {
    "id": "0156.036",
@@ -287,7 +287,7 @@
    "speaker": "Yukiji?",
    "voice": 2806,
    "jp": "わー！\n流石、ヒナ！\nやっさしい！",
-   "en": ""
+   "en": "Yaaay! That's my Hina! So sweeeet!"
   },
   {
    "id": "0156.037",
@@ -295,7 +295,7 @@
    "speaker": "Hinagiku",
    "voice": 2783,
    "jp": "そ・の・か・わ・り。\n戻ったら、たっぷりお説教だからね。\nお姉ちゃん。",
-   "en": ""
+   "en": "But. In. Exchange. When we get back,\nyou're getting a nice, long lecture, Sis."
   },
   {
    "id": "0156.038",
@@ -303,7 +303,7 @@
    "speaker": "Yukiji?",
    "voice": 2807,
    "jp": "わー……、\n流石、ヒナ……、\nやさしいー……。",
-   "en": ""
+   "en": "Yaaay... That's my Hina... So sweeet..."
   },
   {
    "id": "0156.039",
@@ -311,7 +311,7 @@
    "speaker": "Hinagiku",
    "voice": 2784,
    "jp": "と、言うわけで、\nお姉ちゃんの方は私に任せて、\nあなたたちは先に進んで。",
-   "en": ""
+   "en": "And so, leave my sister to\nme, and you two go on ahead."
   },
   {
    "id": "0156.040",
@@ -319,7 +319,7 @@
    "speaker": "Hayate",
    "voice": 2771,
    "jp": "はい、よろしくお願いします。",
-   "en": ""
+   "en": "Okay, we'll leave her in your hands."
   },
   {
    "id": "0156.041",
@@ -327,7 +327,7 @@
    "speaker": "Nagi",
    "voice": 2793,
    "jp": "ウム、任せたぞ！",
-   "en": ""
+   "en": "Mm, I'm counting on you!"
   },
   {
    "id": "0156.042",
@@ -335,7 +335,7 @@
    "speaker": "Hinagiku",
    "voice": 2785,
    "jp": "２人とも、ありがとう。\n気をつけてね。",
-   "en": ""
+   "en": "Thank you, both of you. Be careful."
   },
   {
    "id": "0156.043",
@@ -343,7 +343,7 @@
    "speaker": "Yukiji?",
    "voice": 2808,
    "jp": "気をつけるんだぞー。",
-   "en": ""
+   "en": "Be careful out there, kiddos."
   },
   {
    "id": "0156.044",
@@ -351,13 +351,13 @@
    "speaker": "Hinagiku",
    "voice": 2786,
    "jp": "うーん、ハヤテ君\nよくわからないんだけど……",
-   "en": ""
+   "en": "Hmm, Hayate-kun, I don't\nreally get what you mean..."
   },
   {
    "id": "0156.045",
    "form": "msg",
    "jp": "（空振り……かなぁ）",
-   "en": ""
+   "en": "(That missed... I guess.)"
   },
   {
    "id": "0156.046",
@@ -365,13 +365,13 @@
    "speaker": "Hinagiku",
    "voice": 2787,
    "jp": "うーん、ハヤテ君\nそれがどうかしたの？……",
-   "en": ""
+   "en": "Hmm, Hayate-kun, so what about it...?"
   },
   {
    "id": "0156.047",
    "form": "msg",
    "jp": "（反応が悪いぞ……）",
-   "en": ""
+   "en": "(She's not really reacting...)"
   },
   {
    "id": "0156.048",
@@ -379,13 +379,13 @@
    "speaker": "Hinagiku",
    "voice": 2788,
    "jp": "そ、それは……その……",
-   "en": ""
+   "en": "Th-That's... um..."
   },
   {
    "id": "0156.049",
    "form": "msg",
    "jp": "（お、心が揺れているみたいだ……）",
-   "en": ""
+   "en": "(Oh, it looks like she's wavering...)"
   }
  ]
 }

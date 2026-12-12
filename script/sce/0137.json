@@ -5,25 +5,25 @@
    "id": "0137.n00",
    "form": "place",
    "jp": "質素な部屋\n",
-   "en": ""
+   "en": "Plain Room"
   },
   {
    "id": "0137.n01",
    "form": "place",
    "jp": "薄暗い通路\n",
-   "en": ""
+   "en": "Dim Passage"
   },
   {
    "id": "0137.n02",
    "form": "place",
    "jp": "毒の沼地\n",
-   "en": ""
+   "en": "Poison Swamp"
   },
   {
    "id": "0137.n03",
    "form": "place",
    "jp": "凍える洞窟\n",
-   "en": ""
+   "en": "Freezing Cave"
   },
   {
    "id": "0137.000",
@@ -31,14 +31,14 @@
    "speaker": "Nagi",
    "voice": 2394,
    "jp": "おい、ハヤテ。\nだれかいるぞ……",
-   "en": ""
+   "en": "Hey, Hayate. Someone's there..."
   },
   {
    "id": "0137.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは……マリアさん？",
-   "en": ""
+   "en": "Is that... Maria-san?"
   },
   {
    "id": "0137.002",
@@ -46,7 +46,7 @@
    "speaker": "Maria",
    "voice": 2435,
    "jp": "あの……。\nあなたたちは？",
-   "en": ""
+   "en": "Um... And who might you be?"
   },
   {
    "id": "0137.003",
@@ -62,7 +62,7 @@
    "speaker": "Maria",
    "voice": 2413,
    "jp": "これは……申し遅れました。\n私はメイド僧侶のマリア。",
-   "en": ""
+   "en": "Oh... Forgive me for not introducing\nmyself. I am Maria, a Maid Priest."
   },
   {
    "id": "0137.005",
@@ -70,14 +70,14 @@
    "speaker": "Maria",
    "voice": 2414,
    "jp": "クラウス司祭の命を受けて、\n諜報活動をしておりました。",
-   "en": ""
+   "en": "I have been gathering intelligence\non the orders of Father Klaus."
   },
   {
    "id": "0137.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（それで、クラウスさんは\n魔物の情報を持っていたのか……）",
-   "en": ""
+   "en": "(So that's how Klaus-san had\ninformation on the monsters...)"
   },
   {
    "id": "0137.007",
@@ -85,7 +85,7 @@
    "speaker": "Nagi",
    "voice": 2428,
    "jp": "フム……ところで、\n魔王に繋がる情報などはないのか？",
-   "en": ""
+   "en": "Hmm... By the way, don't you have any\ninformation that leads to the Demon Lord?"
   },
   {
    "id": "0137.008",
@@ -93,7 +93,7 @@
    "speaker": "Maria",
    "voice": 2436,
    "jp": "はい……直接的に、\n魔王に繋がるかどうかは\n分からないのですが……",
-   "en": ""
+   "en": "Well... I can't say whether it leads\nstraight to the Demon Lord..."
   },
   {
    "id": "0137.009",
@@ -101,7 +101,7 @@
    "speaker": "Maria",
    "voice": 2416,
    "jp": "さきほど、実の姉を探しているという、\n女性剣士さんとお会いしました。",
-   "en": ""
+   "en": "A little while ago, I met a\nswordswoman who said she was\nlooking for her own big sister."
   },
   {
    "id": "0137.010",
@@ -109,7 +109,7 @@
    "speaker": "Nagi",
    "voice": 2429,
    "jp": "フム……。",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "0137.011",
@@ -117,7 +117,7 @@
    "speaker": "Maria",
    "voice": 2437,
    "jp": "でも、私の諜報活動の結果、\nどうも、お探しの女性は……。",
-   "en": ""
+   "en": "But according to my intelligence,\nthe woman she's looking for..."
   },
   {
    "id": "0137.012",
@@ -125,14 +125,14 @@
    "speaker": "Maria",
    "voice": 2438,
    "jp": "魔王に魂を売り渡し、\nこの洞窟で中ボスをやっている\nそうなのです……。",
-   "en": ""
+   "en": "...has sold her soul to the Demon\nLord and is working as a mid-boss\nin these caves, it seems..."
   },
   {
    "id": "0137.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ちゅ、中ボス！？",
-   "en": ""
+   "en": "A-A mid-boss?!"
   },
   {
    "id": "0137.014",
@@ -140,7 +140,7 @@
    "speaker": "Nagi",
    "voice": 2430,
    "jp": "それは、なんとも\nありきたりな展開だな……。",
-   "en": ""
+   "en": "Well, that's a pretty stock plot twist..."
   },
   {
    "id": "0137.015",
@@ -148,7 +148,7 @@
    "speaker": "Maria",
    "voice": 2420,
    "jp": "何を言うんです！\n実の姉と妹が戦うなんて……。",
-   "en": ""
+   "en": "How can you say that?! Sister\nagainst sister, fighting each other..."
   },
   {
    "id": "0137.016",
@@ -156,7 +156,7 @@
    "speaker": "Maria",
    "voice": 2421,
    "jp": "何とかしてあげられませんか？",
-   "en": ""
+   "en": "Isn't there something we can do for them?"
   },
   {
    "id": "0137.017",
@@ -164,7 +164,7 @@
    "speaker": "Nagi",
    "voice": 2431,
    "jp": "う、うむ……ハヤテ！\nまずは、その女性剣士とやらを探すぞ！",
-   "en": ""
+   "en": "M-Mm... Hayate! First, we\nfind this swordswoman!"
   },
   {
    "id": "0137.018",
@@ -172,7 +172,7 @@
    "speaker": "Maria",
    "voice": 2439,
    "jp": "実の姉と妹が戦うなんて……。",
-   "en": ""
+   "en": "Sister against sister,\nfighting each other..."
   },
   {
    "id": "0137.019",
@@ -180,25 +180,25 @@
    "speaker": "Maria",
    "voice": 2421,
    "jp": "何とかしてあげられませんか？",
-   "en": ""
+   "en": "Isn't there something we can do for them?"
   },
   {
    "id": "0137.020",
    "form": "msg",
    "jp": "それにしても、ダンジョンの中なのに\n妙に生活感があるなぁ……。",
-   "en": ""
+   "en": "Still, for a dungeon, this place\nfeels strangely lived-in..."
   },
   {
    "id": "0137.021",
    "form": "msg",
    "jp": "明かりがついている……\nということは誰かいるのか？",
-   "en": ""
+   "en": "The light's on... Does that\nmean someone's here?"
   },
   {
    "id": "0137.022",
    "form": "msg",
    "jp": "普通の人物画みたいだ。",
-   "en": ""
+   "en": "It looks like an ordinary portrait."
   }
  ]
 }

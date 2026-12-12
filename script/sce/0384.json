@@ -85,7 +85,7 @@
    "speaker": "Ayumu",
    "voice": 6683,
    "jp": "ガイドの人に導かれて、\nようやく秘宝をゲットするも、\n裏切られて横取りされて……。",
-   "en": ""
+   "en": "The guide leads us to the treasure\nand we finally get it, but then he\nbetrays us and snatches it away..."
   },
   {
    "id": "0384.009",
@@ -93,14 +93,14 @@
    "speaker": "Ayumu",
    "voice": 6684,
    "jp": "でも、結局ガイドも墓穴を掘って\n脱出の一歩手前で息絶える……\nとかなっちゃうんじゃないかなっ？",
-   "en": ""
+   "en": "But then the guide digs his own grave\nand dies one step from the exit... That's\nhow it'll go, I bet, don't you think?"
   },
   {
    "id": "0384.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さん……\n一作目のイメージにこだわるなぁ……。）",
-   "en": ""
+   "en": "(Nishizawa-san... You're really\nhung up on the first movie, huh...)"
   },
   {
    "id": "0384.011",
@@ -108,28 +108,28 @@
    "speaker": "Ayumu",
    "voice": 6685,
    "jp": "ということで、\nガイド選びは慎重にしないと\nいけないと思うんだよ。",
-   "en": ""
+   "en": "So anyway, I think we need to be\nreally careful about picking a guide."
   },
   {
    "id": "0384.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ、それもそうですね。",
-   "en": ""
+   "en": "Well, I suppose that's true."
   },
   {
    "id": "0384.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "では、\nガイドになってくれそうな人を\n探してみます。",
-   "en": ""
+   "en": "Then I'll go look for someone\nwho might be our guide."
   },
   {
    "id": "0384.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さんは、ここで\n休んでいてください。",
-   "en": ""
+   "en": "Nishizawa-san, please rest here."
   },
   {
    "id": "0384.015",
@@ -137,14 +137,14 @@
    "speaker": "Ayumu",
    "voice": 6686,
    "jp": "うん。\n任せたよ、ハヤテ君！",
-   "en": ""
+   "en": "Okay. I'm counting on you, Hayate-kun!"
   },
   {
    "id": "0384.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……西沢さん、\nそれ、なんですか？",
-   "en": ""
+   "en": "...Nishizawa-san, what's that?"
   },
   {
    "id": "0384.017",
@@ -152,21 +152,21 @@
    "speaker": "Ayumu",
    "voice": 6687,
    "jp": "もぐもぐ……。\nふぉふぁーえ、ふぐほほぇ\nんむ〜ほほはんふぇ……。",
-   "en": ""
+   "en": "*munch munch*... Fwo-fa-eh,\nfmmf-hoho-eh, nnm~ hoho-hamf-eh..."
   },
   {
    "id": "0384.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ……すみません。\n食べ終わってからでいいんで、\nあとで説明してください……。",
-   "en": ""
+   "en": "Ah... Sorry. You can explain later,\nafter you've finished eating..."
   },
   {
    "id": "0384.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、お待たせしました\n……って、あれっ！？",
-   "en": ""
+   "en": "Nishizawa-san, sorry to\nkeep you wait— Huh?!"
   },
   {
    "id": "0384.020",
@@ -174,7 +174,7 @@
    "speaker": "Hinagiku",
    "voice": 6692,
    "jp": "久しぶりね、\nハヤテ君。",
-   "en": ""
+   "en": "Long time no see, Hayate-kun."
   },
   {
    "id": "0384.021",
@@ -182,14 +182,14 @@
    "speaker": "Ayumu",
    "voice": 6688,
    "jp": "あ、ハヤテ君！\nおかえり〜っ！",
-   "en": ""
+   "en": "Ah, Hayate-kun! Welcome baaack!"
   },
   {
    "id": "0384.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あの……西沢さん、\nどうしてヒナギクさんが\nここにいるんですか……？",
-   "en": ""
+   "en": "U-Um... Nishizawa-san, why\nis Hinagiku-san here...?"
   },
   {
    "id": "0384.023",
@@ -197,7 +197,7 @@
    "speaker": "Ayumu",
    "voice": 6689,
    "jp": "うん、それがね、\n私たちに手を貸したのが\nバレちゃったらしくって……。",
-   "en": ""
+   "en": "Yeah, well, it looks like they\nfound out she lent us a hand..."
   },
   {
    "id": "0384.024",
@@ -205,14 +205,14 @@
    "speaker": "Hinagiku",
    "voice": 6693,
    "jp": "それでナギが怒って、\n私をファミリーから追い出した、\nってわけ。",
-   "en": ""
+   "en": "So Nagi got mad and threw me out\nof the Family. That's the story."
   },
   {
    "id": "0384.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうだったんですか……。\nすみません、僕たちのために\n……。",
-   "en": ""
+   "en": "I see... I'm sorry. It was for our sake..."
   },
   {
    "id": "0384.026",
@@ -220,14 +220,14 @@
    "speaker": "Hinagiku",
    "voice": 6694,
    "jp": "いいのよ、自業自得だしね。\n……まさか、あのコピーの領収書が\n命取りになるとは思わなかったわ。",
-   "en": ""
+   "en": "It's fine, I brought it on myself.\n...I never dreamed that receipt for\nthe copy would be the death of me."
   },
   {
    "id": "0384.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ、やっぱり\n領収書でバレたんだ……。）",
-   "en": ""
+   "en": "(Ah, so the receipt did give her away...)"
   },
   {
    "id": "0384.028",
@@ -235,7 +235,7 @@
    "speaker": "Ayumu",
    "voice": 6690,
    "jp": "それよりハヤテ君！\nヒナさん、すごいんだよっ！",
-   "en": ""
+   "en": "More importantly, Hayate-kun!\nHina-san is amazing!"
   },
   {
    "id": "0384.029",
@@ -243,14 +243,14 @@
    "speaker": "Ayumu",
    "voice": 6691,
    "jp": "ちょこっと地図見ただけで、\n遺跡のだいたいの場所が\nわかっちゃったんだって！",
-   "en": ""
+   "en": "She just glanced at the map\nfor a second and figured out\nroughly where the ruins are!"
   },
   {
    "id": "0384.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ほ、本当ですか、\nヒナギクさん！？",
-   "en": ""
+   "en": "R-Really, Hinagiku-san?!"
   },
   {
    "id": "0384.031",
@@ -258,38 +258,38 @@
    "speaker": "Hinagiku",
    "voice": 6695,
    "jp": "う〜ん、確かなことは言えないけど、\n大まかな方向と距離は\nつかめた気がするわ。",
-   "en": ""
+   "en": "Hmm, I can't say for sure, but\nI think I've got a rough idea\nof the direction and distance."
   },
   {
    "id": "0384.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……さすがヒナギクさん、\n頼りになるな〜。）",
-   "en": ""
+   "en": "(...That's Hinagiku-san\nfor you. So reliable.)"
   },
   {
    "id": "0384.033",
    "form": "msg",
    "jp": "（いかにも、ジャングルの木って\n感じですね。）",
-   "en": ""
+   "en": "(These look like proper jungle trees.)"
   },
   {
    "id": "0384.034",
    "form": "msg",
    "jp": "（見たことも無い植物がこんなに……。）",
-   "en": ""
+   "en": "(So many plants I've never seen before...)"
   },
   {
    "id": "0384.035",
    "form": "msg",
    "jp": "（このツタ……\nロープ代わりに使えそうですね……）",
-   "en": ""
+   "en": "(This vine... I could\nprobably use it as a rope...)"
   },
   {
    "id": "0384.036",
    "form": "msg",
    "jp": "（冒険をする夢ですから\nこの先、何があるかわかりませんし\n念の為に持っていきましょうか。）",
-   "en": ""
+   "en": "(It's an adventure dream, so\nwho knows what lies ahead.\nI'll take it along just in case.)"
   }
  ]
 }

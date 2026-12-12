@@ -5,25 +5,25 @@
    "id": "0404.n00",
    "form": "place",
    "jp": "遺跡・分かれ道\n",
-   "en": ""
+   "en": "Ruins: Branching Path"
   },
   {
    "id": "0404.n01",
    "form": "place",
    "jp": "左の道\n",
-   "en": ""
+   "en": "Left Path"
   },
   {
    "id": "0404.n02",
    "form": "place",
    "jp": "右の道\n",
-   "en": ""
+   "en": "Right Path"
   },
   {
    "id": "0404.n03",
    "form": "place",
    "jp": "中央の道\n",
-   "en": ""
+   "en": "Center Path"
   },
   {
    "id": "0404.000",
@@ -31,14 +31,14 @@
    "speaker": "Maria",
    "voice": 6934,
    "jp": "……伊澄さんの声が\nこちらから聞こえた\nようですけど……。",
-   "en": ""
+   "en": "...I thought I heard Isumi-san's\nvoice coming from over here..."
   },
   {
    "id": "0404.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ！\nま、また分かれ道……っ？",
-   "en": ""
+   "en": "What?! A-Another fork in the road...?"
   },
   {
    "id": "0404.002",
@@ -46,7 +46,7 @@
    "speaker": "Ayumu",
    "voice": 6920,
    "jp": "うわぁ……\nこれじゃ、声がどっちから聞こえたのか\nわからないよ？",
-   "en": ""
+   "en": "Waaah... Now I can't tell which\nway the voice came from!"
   },
   {
    "id": "0404.003",
@@ -54,7 +54,7 @@
    "speaker": "Hinagiku",
    "voice": 6922,
    "jp": "……困ったわね。\nこうなったら、四人で\n手分けして探しましょう。",
-   "en": ""
+   "en": "...What a pain. In that case, let's\nsplit up, the four of us, and search."
   },
   {
    "id": "0404.004",
@@ -62,7 +62,7 @@
    "speaker": "Hinagiku",
    "voice": 6923,
    "jp": "私はこの右の道を探すわ。\nハヤテ君は歩と一緒に\n中央の道をお願い。",
-   "en": ""
+   "en": "I'll search the right path. Hayate-kun,\nplease take the center path with Ayumu."
   },
   {
    "id": "0404.005",
@@ -70,7 +70,7 @@
    "speaker": "Maria",
    "voice": 6935,
    "jp": "では、私は左の道を探します。",
-   "en": ""
+   "en": "Then I'll search the left path."
   },
   {
    "id": "0404.006",
@@ -78,14 +78,14 @@
    "speaker": "Ayumu",
    "voice": 6921,
    "jp": "……二人とも、\n気をつけてね……。",
-   "en": ""
+   "en": "...You two, be careful, okay...?"
   },
   {
    "id": "0404.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何かあったら、\n大声で呼んでくださいね。",
-   "en": ""
+   "en": "If anything happens, call out loudly, okay?"
   },
   {
    "id": "0404.008",
@@ -93,7 +93,7 @@
    "speaker": "Hinagiku",
    "voice": 6853,
    "jp": "ええ。",
-   "en": ""
+   "en": "Sure."
   },
   {
    "id": "0404.009",
@@ -101,25 +101,25 @@
    "speaker": "Maria",
    "voice": 6936,
    "jp": "ハヤテ君たちも\n気をつけて。",
-   "en": ""
+   "en": "You be careful too, Hayate-kun."
   },
   {
    "id": "0404.010",
    "form": "msg",
    "jp": "（すごいなぁ、こんなところにも大木が……）",
-   "en": ""
+   "en": "(Amazing... There are huge\ntrees even in a place like this...)"
   },
   {
    "id": "0404.011",
    "form": "msg",
    "jp": "（う〜ん……\nどっちに進んだらいいんでしょう……）",
-   "en": ""
+   "en": "(Hmm... Which way should I go...?)"
   },
   {
    "id": "0404.012",
    "form": "msg",
    "jp": "（遺跡全体を植物が\n侵食しているみたいですね……）",
-   "en": ""
+   "en": "(It looks like plants have\noverrun the whole ruins...)"
   }
  ]
 }

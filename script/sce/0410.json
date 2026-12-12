@@ -7,7 +7,7 @@
    "speaker": "Ayumu",
    "voice": 7006,
    "jp": "ところでハヤテ君、\nガイドさんはどうだったのかな？",
-   "en": ""
+   "en": "By the way, Hayate-kun, how did\nit go with the guide, I wonder?"
   },
   {
    "id": "0410.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 7021,
    "jp": "あ、はい、それが……\n見つかることは見つかったんですけど\nちょっと頼りない感じで……。",
-   "en": ""
+   "en": "Ah, yes, about that... I did find them,\nbut they seemed a little unreliable..."
   },
   {
    "id": "0410.002",
@@ -23,7 +23,7 @@
    "speaker": "Ayumu",
    "voice": 7063,
    "jp": "そうなんだ……困ったね〜。\nどうすればいいのかな？",
-   "en": ""
+   "en": "I see... That's a problem.\nWhat should we do, I wonder?"
   },
   {
    "id": "0410.003",
@@ -31,7 +31,7 @@
    "speaker": "Ayumu",
    "voice": 7064,
    "jp": "私たちだけだと、きっと\n迷子になっちゃうよね……。",
-   "en": ""
+   "en": "If it's just us, we'll definitely\nget lost, won't we..."
   },
   {
    "id": "0410.004",
@@ -39,7 +39,7 @@
    "speaker": "Ayumu",
    "voice": 7065,
    "jp": "迷ったあげくに、私たちは\n謎の少年マハラジャが支配する\n王宮にたどり着いて……。",
-   "en": ""
+   "en": "And after wandering around lost,\nwe'd end up at a palace ruled by a\nmysterious boy Maharaja..."
   },
   {
    "id": "0410.005",
@@ -47,7 +47,7 @@
    "speaker": "Ayumu",
    "voice": 7066,
    "jp": "そこで、秘宝を掘り出すために\nひたすら岩を掘らされたり……",
-   "en": ""
+   "en": "Where we'd be forced to dig and dig\nthrough rock to unearth the treasure..."
   },
   {
    "id": "0410.006",
@@ -55,7 +55,7 @@
    "speaker": "Ayumu",
    "voice": 7067,
    "jp": "怖い神さまの生け贄として、\n溶岩に突き落とされそうになったり\n……",
-   "en": ""
+   "en": "And almost get thrown into the lava\nas a sacrifice to some scary god..."
   },
   {
    "id": "0410.007",
@@ -63,13 +63,13 @@
    "speaker": "Ayumu",
    "voice": 7068,
    "jp": "最後には、トロッコに乗って\n地下の線路を大爆走しちゃったり\nするんじゃないのかなっ？",
-   "en": ""
+   "en": "And in the end, we'd go racing\ndown underground tracks in a\nmine cart, I bet, don't you think?"
   },
   {
    "id": "0410.008",
    "form": "msg",
    "jp": "（あ、西沢さん……\n二作目も見てるんだ。）",
-   "en": ""
+   "en": "(Ah, Nishizawa-san... You've\nseen the second movie too.)"
   },
   {
    "id": "0410.009",
@@ -77,7 +77,7 @@
    "speaker": "Ayumu",
    "voice": 7069,
    "jp": "冒険はしてみたいけど……\nさすがにそこまでいっちゃうと、\n少し怖いような気もするよね……。",
-   "en": ""
+   "en": "I do want to go on an adventure...\nbut if it goes that far, it's kind\nof a little scary, right...?"
   },
   {
    "id": "0410.010",
@@ -85,7 +85,7 @@
    "speaker": "Hayate",
    "voice": 7078,
    "jp": "……そうですね。\nやっぱり、ガイドを雇いましょう！",
-   "en": ""
+   "en": "...You're right. Let's hire a guide after all!"
   },
   {
    "id": "0410.011",
@@ -93,7 +93,7 @@
    "speaker": "Hayate",
    "voice": 7079,
    "jp": "僕たちだけで冒険するのは\nやっぱり危険です。",
-   "en": ""
+   "en": "Going on an adventure with just\nthe two of us really is dangerous."
   },
   {
    "id": "0410.012",
@@ -101,7 +101,7 @@
    "speaker": "Hayate",
    "voice": 7080,
    "jp": "西沢さんを、危険な目に\n遭わせるわけにはいきませんからね！",
-   "en": ""
+   "en": "I can't let you get into any\ndanger, Nishizawa-san!"
   },
   {
    "id": "0410.013",
@@ -109,7 +109,7 @@
    "speaker": "Ayumu",
    "voice": 7070,
    "jp": "は、ハヤテ君……。",
-   "en": ""
+   "en": "H-Hayate-kun..."
   },
   {
    "id": "0410.014",
@@ -117,7 +117,7 @@
    "speaker": "Ayumu",
    "voice": 7071,
    "jp": "……うん、ハヤテ君がそう言うなら\nガイドさんを雇うのも\nいいんじゃないかなっ？",
-   "en": ""
+   "en": "...Okay, if you say so, Hayate-kun, then\nhiring a guide sounds good, I guess?"
   },
   {
    "id": "0410.015",
@@ -125,7 +125,7 @@
    "speaker": "Hayate",
    "voice": 7081,
    "jp": "ええ、いくら頼りないガイドさんでも\nいないよりはマシなはずです！！",
-   "en": ""
+   "en": "Yes, no matter how unreliable the guides\nare, they have to be better than nothing!!"
   },
   {
    "id": "0410.016",
@@ -133,7 +133,7 @@
    "speaker": "Hayate",
    "voice": 7082,
    "jp": "と、いうことで……\nよろしくお願いします、\n咲夜さん、伊澄さん！",
-   "en": ""
+   "en": "And so... we're in your hands,\nSakuya-san, Isumi-san!"
   },
   {
    "id": "0410.017",
@@ -141,7 +141,7 @@
    "speaker": "Sakuya",
    "voice": 7090,
    "jp": "なんや若干引っかかるけど……。\nま、ええわ。ウチらに任しとき！",
-   "en": ""
+   "en": "Somethin' about that rubs me the wrong\nway... Eh, whatever. Leave it to us!"
   },
   {
    "id": "0410.018",
@@ -149,7 +149,7 @@
    "speaker": "Isumi",
    "voice": 7088,
    "jp": "よろしくお願いいたします。",
-   "en": ""
+   "en": "We look forward to working with you."
   },
   {
    "id": "0410.019",
@@ -157,7 +157,7 @@
    "speaker": "Wataru?",
    "voice": 7092,
    "jp": "……伊澄、\n今度は迷子にならないように、\nき、気をつけてね。",
-   "en": ""
+   "en": "...Isumi, th-this time, be\ncareful not to get lost, okay?"
   },
   {
    "id": "0410.020",
@@ -165,7 +165,7 @@
    "speaker": "Isumi",
    "voice": 7089,
    "jp": "……はい、ワタル君。",
-   "en": ""
+   "en": "...Yes, Wataru-kun."
   },
   {
    "id": "0410.021",
@@ -173,7 +173,7 @@
    "speaker": "Sakuya",
    "voice": 7091,
    "jp": "ウチの心配もしたらんかいっ。",
-   "en": ""
+   "en": "Worry about me too, why don'tcha!"
   },
   {
    "id": "0410.022",
@@ -181,7 +181,7 @@
    "speaker": "Hayate",
    "voice": 7083,
    "jp": "……西沢さん、\nいっそのこと、僕たちだけで\n遺跡を探しませんか？",
-   "en": ""
+   "en": "...Nishizawa-san, why don't we just\nsearch for the ruins on our own?"
   },
   {
    "id": "0410.023",
@@ -189,7 +189,7 @@
    "speaker": "Ayumu",
    "voice": 7072,
    "jp": "え……ええっ！？\nそれって、大丈夫なのかなっ？\n危険なんじゃないのかなっ！？",
-   "en": ""
+   "en": "Wh... What?! Is that really okay, I\nwonder? Isn't it dangerous, maybe?!"
   },
   {
    "id": "0410.024",
@@ -197,13 +197,13 @@
    "speaker": "Hayate",
    "voice": 7084,
    "jp": "……大丈夫です。\nどんなことがあっても、西沢さんは\n僕が守ってみせますっ！",
-   "en": ""
+   "en": "...It's okay. No matter what happens,\nI'll protect you, Nishizawa-san!"
   },
   {
    "id": "0410.025",
    "form": "msg",
    "jp": "（それに……ガイドさんが一緒だと\nかえって危険が増えるような気が\nするんですよね……。）",
-   "en": ""
+   "en": "(Besides... I get the feeling\nthat bringing the guides along\nwould only add to the danger...)"
   },
   {
    "id": "0410.026",
@@ -211,7 +211,7 @@
    "speaker": "Ayumu",
    "voice": 7073,
    "jp": "……は、ハヤテ君……っ",
-   "en": ""
+   "en": "...H-Hayate-kun..."
   },
   {
    "id": "0410.027",
@@ -219,7 +219,7 @@
    "speaker": "Ayumu",
    "voice": 7074,
    "jp": "その方がちょっと\nうれしかったりするかな……？",
-   "en": ""
+   "en": "I'm kind of a little happy\nabout that, I guess...?"
   },
   {
    "id": "0410.028",
@@ -235,7 +235,7 @@
    "speaker": "Ayumu",
    "voice": 7020,
    "jp": "う、ううんっ、\nなんでもないよっ。",
-   "en": ""
+   "en": "N-No, no, it's nothing!"
   },
   {
    "id": "0410.030",
@@ -243,7 +243,7 @@
    "speaker": "Ayumu",
    "voice": 7075,
    "jp": "あれっ？\nハヤテ君、それって何なのかな？",
-   "en": ""
+   "en": "Huh? Hayate-kun, what's that, I wonder?"
   },
   {
    "id": "0410.031",
@@ -251,7 +251,7 @@
    "speaker": "Hayate",
    "voice": 7085,
    "jp": "あ、あれっ？\n僕はどうしてこんなものを\n持ってるんでしょうか……？",
-   "en": ""
+   "en": "H-Huh? Why do I even have this...?"
   },
   {
    "id": "0410.032",
@@ -259,7 +259,7 @@
    "speaker": "Ayumu",
    "voice": 7076,
    "jp": "……ハヤテ君、それ、\n今は関係ないんじゃないかな？",
-   "en": ""
+   "en": "...Hayate-kun, that doesn't\nreally matter right now, does it?"
   },
   {
    "id": "0410.033",
@@ -267,7 +267,7 @@
    "speaker": "Hayate",
    "voice": 7086,
    "jp": "す、すみません。\n僕、ちょっとぼーっと\nしちゃって……。",
-   "en": ""
+   "en": "S-Sorry. I just spaced out for a second..."
   },
   {
    "id": "0410.034",
@@ -275,7 +275,7 @@
    "speaker": "Ayumu",
    "voice": 7077,
    "jp": "は、ハヤテ君……\n気持ちはうれしいんだけど、それって\nちょっと早すぎないかな……？",
-   "en": ""
+   "en": "H-Hayate-kun... I'm happy you\nfeel that way, but isn't that a\nlittle too soon, maybe...?"
   },
   {
    "id": "0410.035",
@@ -283,7 +283,7 @@
    "speaker": "Hayate",
    "voice": 7087,
    "jp": "そ、そうなんですか。\n失礼しました……。",
-   "en": ""
+   "en": "O-Oh, is it? Excuse me..."
   }
  ]
 }

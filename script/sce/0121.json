@@ -5,32 +5,32 @@
    "id": "0121.n00",
    "form": "place",
    "jp": "小部屋\n",
-   "en": ""
+   "en": "Small Room"
   },
   {
    "id": "0121.n01",
    "form": "place",
    "jp": "魔物の通り道\n",
-   "en": ""
+   "en": "Monster Path"
   },
   {
    "id": "0121.n02",
    "form": "place",
    "jp": "明るい洞窟\n",
-   "en": ""
+   "en": "Bright Cave"
   },
   {
    "id": "0121.n03",
    "form": "place",
    "jp": "古い通路\n",
-   "en": ""
+   "en": "Old Passage"
   },
   {
    "id": "0121.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは、さっきエイトと\n戦った部屋だな……。",
-   "en": ""
+   "en": "This is the room where we\nfought Eight earlier..."
   },
   {
    "id": "0121.001",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 2364,
    "jp": "は、ハヤテ……\nな、なにかいるぞ……。",
-   "en": ""
+   "en": "H-Hayate... Th-There's something there..."
   },
   {
    "id": "0121.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん、お嬢様。\nただのネズミですよ。",
-   "en": ""
+   "en": "Hm? Milady, it's just a mouse."
   },
   {
    "id": "0121.003",
@@ -53,7 +53,7 @@
    "speaker": "Nagi",
    "voice": 2365,
    "jp": "そ、そうか……。",
-   "en": ""
+   "en": "I-I see..."
   },
   {
    "id": "0121.004",
@@ -61,28 +61,28 @@
    "speaker": "Nagi",
    "voice": 2366,
    "jp": "はっ、ハヤテ勘違いするなよ\nべ、別に怖かったわけではないぞ……。",
-   "en": ""
+   "en": "D-Don't get the wrong idea, Hayate!\nI-It's not like I was scared or anything..."
   },
   {
    "id": "0121.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、わかってます。\nお嬢様。",
-   "en": ""
+   "en": "Yes, I understand, Milady."
   },
   {
    "id": "0121.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（それにしても……\n何か食べ物でもあるのかな？）",
-   "en": ""
+   "en": "(Still... I wonder if there's\nsome food around here?)"
   },
   {
    "id": "0121.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さっきネズミが\nこの壷のあたりにいましたね……。",
-   "en": ""
+   "en": "The mouse was near this\npot a moment ago..."
   },
   {
    "id": "0121.008",
@@ -90,14 +90,14 @@
    "speaker": "Nagi",
    "voice": 2367,
    "jp": "ふふふ……ハヤテよ。\n壷とは壊すためにあるのだぞ！",
-   "en": ""
+   "en": "Hehehe... Hayate. Pots\nexist to be smashed!"
   },
   {
    "id": "0121.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（それは、ゲームの中だけですから！）",
-   "en": ""
+   "en": "(That's only in video games!)"
   },
   {
    "id": "0121.010",
@@ -105,7 +105,7 @@
    "speaker": "(narrator/system)",
    "voice": 2376,
    "jp": "少年よ、世界とはそういうものだ……。",
-   "en": ""
+   "en": "Such is the way of the world, boy..."
   },
   {
    "id": "0121.011",
@@ -113,21 +113,21 @@
    "speaker": "Nagi",
    "voice": 2368,
    "jp": "壊すぞ！　ハヤテ！",
-   "en": ""
+   "en": "I'm smashing it, Hayate!"
   },
   {
    "id": "0121.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様！　何も壊さなくても\n上から……。",
-   "en": ""
+   "en": "M-Milady! You don't need to\nbreak it, just look from the top..."
   },
   {
    "id": "0121.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あああ……ん？\n何かでてきましたね。",
-   "en": ""
+   "en": "Ahhh... Hm? Something came out."
   },
   {
    "id": "0121.014",
@@ -135,64 +135,64 @@
    "speaker": "Nagi",
    "voice": 2369,
    "jp": "こ、これは\n『魔物のエサ（コンソメ味）』\nではないか！",
-   "en": ""
+   "en": "Wh-Why, this is \"Monster\nChow\"... consommé flavor!"
   },
   {
    "id": "0121.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "『魔物のエサ（コンソメ味）』\nって……。",
-   "en": ""
+   "en": "\"Monster Chow\"... consommé flavor...?"
   },
   {
    "id": "0121.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ど、どこから見ても、\nポテトチップスなんですけど）",
-   "en": ""
+   "en": "(N-No matter how you look\nat it, it's potato chips.)"
   },
   {
    "id": "0121.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ポテトチップスが好きな魔物って……\n今度は何が出てくるんだ……）",
-   "en": ""
+   "en": "(A monster that likes potato chips...\nWhat's going to show up this time...?)"
   },
   {
    "id": "0121.018",
    "form": "msg",
    "jp": "それにしても、ダンジョンの中なのに\n妙に生活感があるなぁ……。",
-   "en": ""
+   "en": "Still, for a dungeon, this place\nfeels strangely lived-in..."
   },
   {
    "id": "0121.019",
    "form": "msg",
    "jp": "明かりがついている……\nということは誰かいるのか？",
-   "en": ""
+   "en": "The light's on... Does that\nmean someone's here?"
   },
   {
    "id": "0121.020",
    "form": "msg",
    "jp": "これは……。",
-   "en": ""
+   "en": "This is..."
   },
   {
    "id": "0121.021",
    "form": "msg",
    "jp": "（どうやら、このダンジョンの\n見取り図みたいですね。）",
-   "en": ""
+   "en": "(It looks like a map of this dungeon.)"
   },
   {
    "id": "0121.022",
    "form": "msg",
    "jp": "（役に立つかもしれませんし\n持っていきますか。）",
-   "en": ""
+   "en": "(It might come in handy. I'll take it along.)"
   },
   {
    "id": "0121.023",
    "form": "msg",
    "jp": "普通の人物画みたいだ。",
-   "en": ""
+   "en": "It looks like an ordinary portrait."
   }
  ]
 }

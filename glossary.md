@@ -115,6 +115,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | マジカルデストロイ | Magical Destroy | | Nagi's manga title | |
 | 名探偵 | great detective | | Isumi's dream | |
 | 万博 | World's Fair | | Isumi's dream (Paris); 万博会場 = the fairgrounds | Expo |
+| コードネーム００１７ | Code Name 0017 / code name like 0017 | | Maria's sniper alias (Ayumu's dream) | Codename 0017 |
+| 三千院ファミリー | Sanzenin Family | | the mafia family in Ayumu's dream | |
 | ロマンチックストーン | Romantic Stone | | Ayumu's dream treasure (also a 3D prop); 甲 = A, 乙 = B | |
 | ナギお嬢様 | Lady Nagi | | how Saki and Tama say it | |
 | 宝玉 | Orb | | 宝玉（小）Small Orb, 宝玉（大）Large Orb | |

@@ -5,32 +5,32 @@
    "id": "0118.n00",
    "form": "place",
    "jp": "じめじめした洞窟\n",
-   "en": ""
+   "en": "Damp Cave"
   },
   {
    "id": "0118.n01",
    "form": "place",
    "jp": "ダンジョン入り口\n",
-   "en": ""
+   "en": "Dungeon Entrance"
   },
   {
    "id": "0118.n02",
    "form": "place",
    "jp": "分岐路\n",
-   "en": ""
+   "en": "Fork in the Path"
   },
   {
    "id": "0118.n03",
    "form": "place",
    "jp": "怪しげな洞窟\n",
-   "en": ""
+   "en": "Suspicious Cave"
   },
   {
    "id": "0118.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様。\n開けた場所に出ましたよ。",
-   "en": ""
+   "en": "Milady, we've come out into an open area."
   },
   {
    "id": "0118.001",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 2348,
    "jp": "うむ、だが、ハヤテよ。\n何か足りないとはおもわぬか？",
-   "en": ""
+   "en": "Mm. But tell me, Hayate. Don't\nyou feel something is missing?"
   },
   {
    "id": "0118.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……お嬢様。\nその、何かとは、何でしょう？",
-   "en": ""
+   "en": "Um... Milady, what would\nthat \"something\" be?"
   },
   {
    "id": "0118.003",
@@ -53,7 +53,7 @@
    "speaker": "Nagi",
    "voice": 2349,
    "jp": "フフフ……良くぞ聞いてくれた。\n魔王のダンジョンといえば……。",
-   "en": ""
+   "en": "Hehehe... I'm glad you asked. When it\ncomes to a Demon Lord's dungeon..."
   },
   {
    "id": "0118.004",
@@ -61,21 +61,21 @@
    "speaker": "Nagi",
    "voice": 2350,
    "jp": "弓矢を構えたとてつもなく強い機械\nなどが徘徊しているモノではないのか？",
-   "en": ""
+   "en": "Shouldn't there be some\nridiculously strong machine with a\nbow and arrow wandering around?"
   },
   {
    "id": "0118.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういうものですか……",
-   "en": ""
+   "en": "Is that how it works...?"
   },
   {
    "id": "0118.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ホントにそんなのが出てきたら\nひとたまりもないぞ……）",
-   "en": ""
+   "en": "(If something like that really showed\nup, we wouldn't stand a chance...)"
   },
   {
    "id": "0118.007",
@@ -83,21 +83,21 @@
    "speaker": "Nagi",
    "voice": 2351,
    "jp": "さぁ、早く伝説の装備を\n試そうではないか！",
-   "en": ""
+   "en": "Now, let's hurry and try out\nour legendary equipment!"
   },
   {
    "id": "0118.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なになに……",
-   "en": ""
+   "en": "Let's see..."
   },
   {
    "id": "0118.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "『このあたりは俺のナワバリだ、\n近づくヤツは破壊、破壊、破壊……』",
-   "en": ""
+   "en": "\"This here's my turf. Anyone\nwho comes near gets destroyed,\ndestroyed, destroyed...\""
   },
   {
    "id": "0118.010",
@@ -111,13 +111,13 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いかにも、危険そうなんですけど。）",
-   "en": ""
+   "en": "(That sounds plenty\ndangerous, if you ask me.)"
   },
   {
    "id": "0118.012",
    "form": "msg",
    "jp": "（人の手は入っていない\n自然の洞窟って感じですね。）",
-   "en": ""
+   "en": "(It feels like a natural cave\nno one's ever touched.)"
   }
  ]
 }

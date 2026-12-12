@@ -5,32 +5,32 @@
    "id": "0129.n00",
    "form": "place",
    "jp": "質素な部屋\n",
-   "en": ""
+   "en": "Plain Room"
   },
   {
    "id": "0129.n01",
    "form": "place",
    "jp": "薄暗い通路\n",
-   "en": ""
+   "en": "Dim Passage"
   },
   {
    "id": "0129.n02",
    "form": "place",
    "jp": "毒の沼地\n",
-   "en": ""
+   "en": "Poison Swamp"
   },
   {
    "id": "0129.n03",
    "form": "place",
    "jp": "凍える洞窟\n",
-   "en": ""
+   "en": "Freezing Cave"
   },
   {
    "id": "0129.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "また、小部屋に出ましたね……。",
-   "en": ""
+   "en": "We've come out into another small room..."
   },
   {
    "id": "0129.001",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 2394,
    "jp": "おい、ハヤテ。\nだれかいるぞ……。",
-   "en": ""
+   "en": "Hey, Hayate. Someone's there..."
   },
   {
    "id": "0129.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あれは……ヒナギクさん？）",
-   "en": ""
+   "en": "(Is that... Hinagiku-san?)"
   },
   {
    "id": "0129.003",
@@ -99,14 +99,14 @@
    "speaker": "Hinagiku",
    "voice": 2383,
    "jp": "あなたが勇者ナギなのね。\n風の噂で聞いているわ。",
-   "en": ""
+   "en": "So you're Nagi the hero.\nI've heard the rumors."
   },
   {
    "id": "0129.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（どんな噂を聞いているんだろう……）",
-   "en": ""
+   "en": "(I wonder what kind of\nrumors she's heard...)"
   },
   {
    "id": "0129.011",
@@ -114,7 +114,7 @@
    "speaker": "Nagi",
    "voice": 2397,
    "jp": "フム……ところで、\nヒナギクとやら、こんなところで\n一体、何をしているのだ？",
-   "en": ""
+   "en": "Hmm... By the way, Hinagiku, was it? What\non earth are you doing in a place like this?"
   },
   {
    "id": "0129.012",
@@ -122,7 +122,7 @@
    "speaker": "Hinagiku",
    "voice": 2384,
    "jp": "実は……、\n私のお姉ちゃんを探しているの……。",
-   "en": ""
+   "en": "Actually... I'm looking for my big sister..."
   },
   {
    "id": "0129.013",
@@ -137,21 +137,21 @@
    "speaker": "Nagi",
    "voice": 2398,
    "jp": "どうした、ハヤテ？\n何を驚いているのだ？",
-   "en": ""
+   "en": "What's wrong, Hayate? What\nare you so surprised about?"
   },
   {
    "id": "0129.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ、何でもありません。",
-   "en": ""
+   "en": "N-No, it's nothing."
   },
   {
    "id": "0129.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（か、桂先生もいるのか……\n変なことにならなければいいけど……）",
-   "en": ""
+   "en": "(S-So Ms. Katsura is here too...\nI hope nothing weird happens...)"
   },
   {
    "id": "0129.017",
@@ -159,7 +159,7 @@
    "speaker": "Hinagiku",
    "voice": 2385,
    "jp": "もし、お姉ちゃんを見かけたら、\n教えて頂裁ね。",
-   "en": ""
+   "en": "If you see my sister, let me know, okay?"
   },
   {
    "id": "0129.018",
@@ -167,7 +167,7 @@
    "speaker": "Hinagiku",
    "voice": 2385,
    "jp": "もし、お姉ちゃんを見かけたら、\n教えて頂裁ね。",
-   "en": ""
+   "en": "If you see my sister, let me know, okay?"
   },
   {
    "id": "0129.019",
@@ -175,14 +175,14 @@
    "speaker": "Hinagiku",
    "voice": 2386,
    "jp": "どう？\nお姉ちゃんはみつかった？",
-   "en": ""
+   "en": "Well? Did you find my sister?"
   },
   {
    "id": "0129.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いちおう……。",
-   "en": ""
+   "en": "Sort of..."
   },
   {
    "id": "0129.021",
@@ -190,14 +190,14 @@
    "speaker": "Hinagiku",
    "voice": 2387,
    "jp": "ホントに！！　で\nどこにいるの？",
-   "en": ""
+   "en": "Really?! So where is she?"
   },
   {
    "id": "0129.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それが……。",
-   "en": ""
+   "en": "W-Well, about that..."
   },
   {
    "id": "0129.023",
@@ -205,7 +205,7 @@
    "speaker": "Nagi",
    "voice": 2399,
    "jp": "声をかけたら、小動物のように\n逃げてしまったのだ……。",
-   "en": ""
+   "en": "When we called out to her, she ran\noff like a little woodland critter..."
   },
   {
    "id": "0129.024",
@@ -213,7 +213,7 @@
    "speaker": "Hinagiku",
    "voice": 2388,
    "jp": "まったく、もう！\nお姉ちゃんったら、世話が焼けるんだから！",
-   "en": ""
+   "en": "Oh, honestly! My sister is such a handful!"
   },
   {
    "id": "0129.025",
@@ -221,7 +221,7 @@
    "speaker": "Hinagiku",
    "voice": 2389,
    "jp": "とりあえず、お姉ちゃんを追って\nガンガン突き進む事にするわ！",
-   "en": ""
+   "en": "For now, I'll go after her\nand charge ahead full blast!"
   },
   {
    "id": "0129.026",
@@ -229,7 +229,7 @@
    "speaker": "Hinagiku",
    "voice": 2390,
    "jp": "ありがとね、勇者ナギ♪\nあ、そういえば……。",
-   "en": ""
+   "en": "Thanks, Nagi the hero~!\nOh, that reminds me..."
   },
   {
    "id": "0129.027",
@@ -237,7 +237,7 @@
    "speaker": "Hinagiku",
    "voice": 2391,
    "jp": "さっき、毒の沼地の前に\n僧侶らしき人がいたわよ。",
-   "en": ""
+   "en": "A little while ago, there was\nsomeone who looked like a priest\nin front of the poison swamp."
   },
   {
    "id": "0129.028",
@@ -245,14 +245,14 @@
    "speaker": "Hinagiku",
    "voice": 2392,
    "jp": "それじゃ、私はいくわね。",
-   "en": ""
+   "en": "Well then, I'll be going."
   },
   {
    "id": "0129.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、ヒナギクさんも\nお元気で〜！",
-   "en": ""
+   "en": "Okay, take care, Hinagiku-san~!"
   },
   {
    "id": "0129.030",
@@ -260,25 +260,25 @@
    "speaker": "Nagi",
    "voice": 2400,
    "jp": "よし、ハヤテ！\n毒の沼地に戻るぞ！",
-   "en": ""
+   "en": "All right, Hayate! Back\nto the poison swamp!"
   },
   {
    "id": "0129.031",
    "form": "msg",
    "jp": "それにしても、ダンジョンの中なのに\n妙に生活感があるなぁ……。",
-   "en": ""
+   "en": "Still, for a dungeon, this place\nfeels strangely lived-in..."
   },
   {
    "id": "0129.032",
    "form": "msg",
    "jp": "明かりがついている……\nということは誰かいるのか？",
-   "en": ""
+   "en": "The light's on... Does that\nmean someone's here?"
   },
   {
    "id": "0129.033",
    "form": "msg",
    "jp": "普通の人物画みたいだ。",
-   "en": ""
+   "en": "It looks like an ordinary portrait."
   }
  ]
 }

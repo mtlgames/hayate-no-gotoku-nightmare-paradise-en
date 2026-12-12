@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 2859,
    "jp": "咲夜さん。\nトラップの解除、お願いできませんか？",
-   "en": ""
+   "en": "Sakuya-san, could you please\ndisarm the traps for us?"
   },
   {
    "id": "0158.001",
@@ -15,7 +15,7 @@
    "speaker": "Sakuya",
    "voice": 2912,
    "jp": "なんでや？\n解除してしもたら、オモロないやろ？",
-   "en": ""
+   "en": "Why should I? If I disarm 'em,\nit won't be any fun, will it?"
   },
   {
    "id": "0158.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 2860,
    "jp": "いやー、\nでもスゴ腕シーフの実力がみたいなー、\nなんて。",
-   "en": ""
+   "en": "Oh, but I'd love to see the skills of\na crack thief in action, you know."
   },
   {
    "id": "0158.003",
@@ -31,7 +31,7 @@
    "speaker": "Sakuya",
    "voice": 2913,
    "jp": "おだてたかて無駄やで。\nうちに頼みごとしたかったら、\nそれ相応のオモロいことやってもらわんと。",
-   "en": ""
+   "en": "Flattery won't get ya anywhere. If ya\nwant a favor from me, you gotta do\nsomethin' funny enough to earn it."
   },
   {
    "id": "0158.004",
@@ -39,7 +39,7 @@
    "speaker": "Hayate",
    "voice": 2861,
    "jp": "お、オモロいこと……。",
-   "en": ""
+   "en": "S-Something funny..."
   },
   {
    "id": "0158.005",
@@ -47,7 +47,7 @@
    "speaker": "Sakuya",
    "voice": 2914,
    "jp": "並の一発ギャグじゃアカン。\n上方お笑い級のヤツやないとな。",
-   "en": ""
+   "en": "Your average one-liner ain't\ngonna cut it. It's gotta be\nbig-league comedy stage material."
   },
   {
    "id": "0158.006",
@@ -55,7 +55,7 @@
    "speaker": "Hayate",
    "voice": 2862,
    "jp": "ハードル高すぎませんか？",
-   "en": ""
+   "en": "Isn't that setting the bar way too high?"
   },
   {
    "id": "0158.007",
@@ -63,7 +63,7 @@
    "speaker": "Sakuya",
    "voice": 2915,
    "jp": "アホ！\nそんな志で、レッドカーペットも、\n山田君の座布団も狙えるかい！",
-   "en": ""
+   "en": "Dummy! With ambition like that,\nhow're ya ever gonna make the big\ntime or win a single comedy award?!"
   },
   {
    "id": "0158.008",
@@ -71,7 +71,7 @@
    "speaker": "Hayate",
    "voice": 2863,
    "jp": "いえ、\nトラップの解除を、\nお願いしたいだけなんですが……。",
-   "en": ""
+   "en": "No, I just want you to disarm the traps..."
   },
   {
    "id": "0158.009",
@@ -79,7 +79,7 @@
    "speaker": "Sakuya",
    "voice": 2916,
    "jp": "ウチの依頼料は、\nそれだけ高いちゅーことや。",
-   "en": ""
+   "en": "That's how high my fee is, see."
   },
   {
    "id": "0158.010",
@@ -87,7 +87,7 @@
    "speaker": "Hayate",
    "voice": 2864,
    "jp": "そこをなんとか、\nお願いしますよー。\n咲夜さん。",
-   "en": ""
+   "en": "Please, I'm begging you, Sakuya-san."
   },
   {
    "id": "0158.011",
@@ -95,7 +95,7 @@
    "speaker": "Sakuya",
    "voice": 2917,
    "jp": "ふう……しゃーないなー。\n借金執事がそこまで言うなら、\nひと肌脱いだるか、ニヤリ。",
-   "en": ""
+   "en": "Sigh... Fine, fine. If the Debt\nButler's gonna beg like that,\nguess I'll do ya a solid. *smirk*"
   },
   {
    "id": "0158.012",
@@ -103,7 +103,7 @@
    "speaker": "Hayate",
    "voice": 2865,
    "jp": "よ、よろしくお願いします。",
-   "en": ""
+   "en": "Th-Thank you very much."
   },
   {
    "id": "0158.013",
@@ -111,7 +111,7 @@
    "speaker": "Nagi",
    "voice": 2889,
    "jp": "ウム！\n任せたぞ！",
-   "en": ""
+   "en": "Mm! We're counting on you!"
   },
   {
    "id": "0158.014",
@@ -119,7 +119,7 @@
    "speaker": "Sakuya",
    "voice": 2918,
    "jp": "じゃ、\nちょっと待っとき",
-   "en": ""
+   "en": "Okay, hang on a sec."
   },
   {
    "id": "0158.015",
@@ -127,7 +127,7 @@
    "speaker": "Nagi",
    "voice": 2890,
    "jp": "やれやれ、\n困ったヤツだな。",
-   "en": ""
+   "en": "Good grief, she's a troublesome one."
   },
   {
    "id": "0158.016",
@@ -135,7 +135,7 @@
    "speaker": "Hayate",
    "voice": 2866,
    "jp": "まあ、\n最後には助けてくれるんだから、\nいいじゃないですか。",
-   "en": ""
+   "en": "Well, she always helps us in\nthe end, so it's fine, isn't it?"
   },
   {
    "id": "0158.017",
@@ -143,7 +143,7 @@
    "speaker": "Sakuya",
    "voice": 2919,
    "jp": "ほい、\n終わったでー。",
-   "en": ""
+   "en": "There, all done."
   },
   {
    "id": "0158.018",
@@ -151,7 +151,7 @@
    "speaker": "Nagi",
    "voice": 2891,
    "jp": "早ッ！",
-   "en": ""
+   "en": "That was fast!"
   },
   {
    "id": "0158.019",
@@ -159,7 +159,7 @@
    "speaker": "Sakuya",
    "voice": 2920,
    "jp": "うちにかかれば、\nざっとこんなもんや。",
-   "en": ""
+   "en": "For me, that's nothin'."
   },
   {
    "id": "0158.020",
@@ -167,7 +167,7 @@
    "speaker": "Nagi",
    "voice": 2892,
    "jp": "本当に大丈夫なんだろうな？",
-   "en": ""
+   "en": "Are you sure it's really safe?"
   },
   {
    "id": "0158.021",
@@ -175,7 +175,7 @@
    "speaker": "Sakuya",
    "voice": 2921,
    "jp": "なんや、\nうちの仕事が信用できんのか？\n傷つくなあ。",
-   "en": ""
+   "en": "What, ya don't trust my work? That hurts."
   },
   {
    "id": "0158.022",
@@ -183,7 +183,7 @@
    "speaker": "Nagi",
    "voice": 2893,
    "jp": "まあな、\n何せ、咲のすることだからな。",
-   "en": ""
+   "en": "Well, it is you we're talking about, Saku."
   },
   {
    "id": "0158.023",
@@ -191,7 +191,7 @@
    "speaker": "Hayate",
    "voice": 2867,
    "jp": "まあまあ、お嬢様。\nここは信用してあげましょうよ。",
-   "en": ""
+   "en": "Now, now, Milady. Let's trust her this time."
   },
   {
    "id": "0158.024",
@@ -199,7 +199,7 @@
    "speaker": "Sakuya",
    "voice": 2922,
    "jp": "ほな、借金執事。\nその辺、歩いてみてくれるか？",
-   "en": ""
+   "en": "Okay, Debt Butler. Mind takin'\na little walk around over there?"
   },
   {
    "id": "0158.025",
@@ -207,7 +207,7 @@
    "speaker": "Hayate",
    "voice": 2868,
    "jp": "え？\n僕ですか？",
-   "en": ""
+   "en": "Huh? Me?"
   },
   {
    "id": "0158.026",
@@ -215,7 +215,7 @@
    "speaker": "Sakuya",
    "voice": 2923,
    "jp": "うちのこと、信用してくれるんやろ？\nやったら、やってくれるよな？",
-   "en": ""
+   "en": "You trust me, don'tcha?\nThen you'll do it, right?"
   },
   {
    "id": "0158.027",
@@ -223,7 +223,7 @@
    "speaker": "Nagi",
    "voice": 2894,
    "jp": "よせ、ハヤテ！\n地雷原で、\nタップダンスを踊るようなもんだぞ！",
-   "en": ""
+   "en": "Don't, Hayate! It's like\ntap dancing in a minefield!"
   },
   {
    "id": "0158.028",
@@ -231,7 +231,7 @@
    "speaker": "Hayate",
    "voice": 2869,
    "jp": "いえ！\n咲夜さんの名誉のために、\n地雷原でタップダンスを踊ってきます！",
-   "en": ""
+   "en": "No! For Sakuya-san's honor, I'll\ngo tap dance in the minefield!"
   },
   {
    "id": "0158.029",
@@ -239,7 +239,7 @@
    "speaker": "Nagi",
    "voice": 2895,
    "jp": "ハヤテーーーーーー！",
-   "en": ""
+   "en": "Hayateeeeeee!"
   },
   {
    "id": "0158.030",
@@ -247,7 +247,7 @@
    "speaker": "Sakuya",
    "voice": 2924,
    "jp": "心配あらへん。\nただのアフロ化爆弾や。",
-   "en": ""
+   "en": "Don't worry. It's just an afro bomb."
   },
   {
    "id": "0158.031",
@@ -255,7 +255,7 @@
    "speaker": "Nagi",
    "voice": 2896,
    "jp": "なんだ、それは！？",
-   "en": ""
+   "en": "What on earth is that?!"
   },
   {
    "id": "0158.032",
@@ -263,7 +263,7 @@
    "speaker": "Sakuya",
    "voice": 2925,
    "jp": "知らんのか？\n爆発した後、\nなぜかアフロヘアーになってしまうアレや。",
-   "en": ""
+   "en": "Ya don't know? The thing where\nafter it blows up, for some reason\nyour hair turns into an afro."
   },
   {
    "id": "0158.033",
@@ -271,7 +271,7 @@
    "speaker": "Hayate",
    "voice": 2870,
    "jp": "あたたたたた……\nいったい、何が……。",
-   "en": ""
+   "en": "Ow ow ow ow... What on earth just..."
   },
   {
    "id": "0158.034",
@@ -279,7 +279,7 @@
    "speaker": "Nagi",
    "voice": 2897,
    "jp": "うわぁー！\nハヤテ、今画面の中に入るなー！",
-   "en": ""
+   "en": "Waaah! Hayate, don't\ncome on screen right now!"
   },
   {
    "id": "0158.035",
@@ -287,7 +287,7 @@
    "speaker": "Hayate",
    "voice": 2871,
    "jp": "どうしたんですか、お嬢様？",
-   "en": ""
+   "en": "What's wrong, Milady?"
   },
   {
    "id": "0158.036",
@@ -295,7 +295,7 @@
    "speaker": "Nagi",
    "voice": 2898,
    "jp": "こんなのハヤテじゃない！\n私の中で今、ハヤテが死んだ！\nゲームオーバーだぁー！",
-   "en": ""
+   "en": "This isn't Hayate! The Hayate in\nmy heart just died! Game over!"
   },
   {
    "id": "0158.037",
@@ -303,7 +303,7 @@
    "speaker": "(narrator/system)",
    "voice": 2945,
    "jp": "ＧＡＭＥ　ＯＶＥＲ！",
-   "en": ""
+   "en": "GAME OVER!"
   },
   {
    "id": "0158.038",
@@ -311,7 +311,7 @@
    "speaker": "Sakuya",
    "voice": 2926,
    "jp": "ウソウソ。\n少したったら、\nちゃんと元に戻るて。",
-   "en": ""
+   "en": "Kiddin', kiddin'. It'll go back\nto normal in a little while."
   },
   {
    "id": "0158.039",
@@ -319,7 +319,7 @@
    "speaker": "Hayate",
    "voice": 2872,
    "jp": "あ、ホントだ。",
-   "en": ""
+   "en": "Oh, you're right."
   },
   {
    "id": "0158.040",
@@ -327,7 +327,7 @@
    "speaker": "Nagi",
    "voice": 2899,
    "jp": "ホッ！",
-   "en": ""
+   "en": "Phew!"
   },
   {
    "id": "0158.041",
@@ -335,7 +335,7 @@
    "speaker": "Sakuya",
    "voice": 2927,
    "jp": "トラップはもうないから、\n安心して進み。",
-   "en": ""
+   "en": "There ain't any more traps,\nso go on ahead, no worries."
   },
   {
    "id": "0158.042",
@@ -343,7 +343,7 @@
    "speaker": "Nagi",
    "voice": 2900,
    "jp": "本当だろうな？",
-   "en": ""
+   "en": "You'd better be telling the truth."
   },
   {
    "id": "0158.043",
@@ -351,7 +351,7 @@
    "speaker": "Sakuya",
    "voice": 2928,
    "jp": "充分堪能させてもろたから、\nもう平気やて。",
-   "en": ""
+   "en": "I've had my fill of fun, so it's fine now."
   },
   {
    "id": "0158.044",
@@ -359,7 +359,7 @@
    "speaker": "Nagi",
    "voice": 2901,
    "jp": "フム。\nそれもそうか。",
-   "en": ""
+   "en": "Hmm. I suppose that makes sense."
   },
   {
    "id": "0158.045",
@@ -367,7 +367,7 @@
    "speaker": "Sakuya",
    "voice": 2929,
    "jp": "ほな、気ぃつけやー。",
-   "en": ""
+   "en": "See ya. Watch yourselves."
   },
   {
    "id": "0158.046",
@@ -375,7 +375,7 @@
    "speaker": "Hayate",
    "voice": 2873,
    "jp": "はい、ありがとうございます。",
-   "en": ""
+   "en": "Yes, thank you very much."
   },
   {
    "id": "0158.047",
@@ -383,7 +383,7 @@
    "speaker": "Sakuya",
    "voice": 2930,
    "jp": "なんやそれ？",
-   "en": ""
+   "en": "What's that supposed to be?"
   },
   {
    "id": "0158.048",
@@ -391,7 +391,7 @@
    "speaker": "Hayate",
    "voice": 2874,
    "jp": "いえ、\n昔のサンデーにあった一発ギャグです。",
-   "en": ""
+   "en": "Um, it's a one-liner gag\nfrom an old issue of Sunday."
   },
   {
    "id": "0158.049",
@@ -399,7 +399,7 @@
    "speaker": "Sakuya",
    "voice": 2931,
    "jp": "フゥ……。\nしゃーないな。\n椎名高志先生に免じて許したるか。",
-   "en": ""
+   "en": "Sigh... Fine, fine. Guess I'll let ya off,\nout of respect for Takashi Shiina-sensei."
   },
   {
    "id": "0158.050",
@@ -407,7 +407,7 @@
    "speaker": "Hayate",
    "voice": 2875,
    "jp": "ありがとうございます。",
-   "en": ""
+   "en": "Thank you very much."
   },
   {
    "id": "0158.051",
@@ -415,7 +415,7 @@
    "speaker": "Nagi",
    "voice": 2902,
    "jp": "では！\n任せたぞ！",
-   "en": ""
+   "en": "Well then! We're counting on you!"
   },
   {
    "id": "0158.052",
@@ -423,7 +423,7 @@
    "speaker": "Sakuya",
    "voice": 2932,
    "jp": "じゃ、\nちょっと待っとき。",
-   "en": ""
+   "en": "Okay, hang on a sec."
   },
   {
    "id": "0158.053",
@@ -431,7 +431,7 @@
    "speaker": "Nagi",
    "voice": 2903,
    "jp": "やれやれ、\n困ったヤツだな。",
-   "en": ""
+   "en": "Good grief, she's a troublesome one."
   },
   {
    "id": "0158.054",
@@ -439,7 +439,7 @@
    "speaker": "Hayate",
    "voice": 2876,
    "jp": "まあ、\n最後には助けてくれるんだから、\nいいじゃないですか。",
-   "en": ""
+   "en": "Well, she always helps us in\nthe end, so it's fine, isn't it?"
   },
   {
    "id": "0158.055",
@@ -447,7 +447,7 @@
    "speaker": "Sakuya",
    "voice": 2919,
    "jp": "ほい、\n終わったでー。",
-   "en": ""
+   "en": "There, all done."
   },
   {
    "id": "0158.056",
@@ -455,7 +455,7 @@
    "speaker": "Nagi",
    "voice": 2904,
    "jp": "早ッ！",
-   "en": ""
+   "en": "That was fast!"
   },
   {
    "id": "0158.057",
@@ -463,7 +463,7 @@
    "speaker": "Sakuya",
    "voice": 2920,
    "jp": "うちにかかれば、\nざっとこんなもんや。",
-   "en": ""
+   "en": "For me, that's nothin'."
   },
   {
    "id": "0158.058",
@@ -471,7 +471,7 @@
    "speaker": "Nagi",
    "voice": 2905,
    "jp": "本当に大丈夫なんだろうな？",
-   "en": ""
+   "en": "Are you sure it's really safe?"
   },
   {
    "id": "0158.059",
@@ -479,7 +479,7 @@
    "speaker": "Sakuya",
    "voice": 2921,
    "jp": "なんや、\nうちの仕事が信用できんのか？\n傷つくなあ。",
-   "en": ""
+   "en": "What, ya don't trust my work? That hurts."
   },
   {
    "id": "0158.060",
@@ -487,7 +487,7 @@
    "speaker": "Nagi",
    "voice": 2906,
    "jp": "まあな、\n何せ、咲のすることだからな。",
-   "en": ""
+   "en": "Well, it is you we're talking about, Saku."
   },
   {
    "id": "0158.061",
@@ -495,7 +495,7 @@
    "speaker": "Hayate",
    "voice": 2877,
    "jp": "まあまあ、お嬢様。\nここは信用してあげましょうよ。",
-   "en": ""
+   "en": "Now, now, Milady. Let's trust her this time."
   },
   {
    "id": "0158.062",
@@ -503,7 +503,7 @@
    "speaker": "Sakuya",
    "voice": 2922,
    "jp": "ほな、借金執事。\nその辺、歩いてみてくれるか？",
-   "en": ""
+   "en": "Okay, Debt Butler. Mind takin'\na little walk around over there?"
   },
   {
    "id": "0158.063",
@@ -511,7 +511,7 @@
    "speaker": "Hayate",
    "voice": 2878,
    "jp": "え？\n僕ですか？",
-   "en": ""
+   "en": "Huh? Me?"
   },
   {
    "id": "0158.064",
@@ -519,7 +519,7 @@
    "speaker": "Sakuya",
    "voice": 2923,
    "jp": "うちのこと、信用してくれるんやろ？\nやったら、やってくれるよな？",
-   "en": ""
+   "en": "You trust me, don'tcha?\nThen you'll do it, right?"
   },
   {
    "id": "0158.065",
@@ -527,7 +527,7 @@
    "speaker": "Nagi",
    "voice": 2907,
    "jp": "よせ、ハヤテ！\n地雷原で、\nタップダンスを踊るようなもんだぞ！",
-   "en": ""
+   "en": "Don't, Hayate! It's like\ntap dancing in a minefield!"
   },
   {
    "id": "0158.066",
@@ -535,7 +535,7 @@
    "speaker": "Hayate",
    "voice": 2879,
    "jp": "やっぱり、やめておきます。\nなんだかイヤな予感が……",
-   "en": ""
+   "en": "On second thought, I'll pass. I've\ngot a bad feeling about this..."
   },
   {
    "id": "0158.067",
@@ -543,7 +543,7 @@
    "speaker": "Sakuya",
    "voice": 2933,
    "jp": "チッ！",
-   "en": ""
+   "en": "Tch!"
   },
   {
    "id": "0158.068",
@@ -551,7 +551,7 @@
    "speaker": "(narrator/system)",
    "voice": 2946,
    "jp": "チッ！",
-   "en": ""
+   "en": "Tch!"
   },
   {
    "id": "0158.069",
@@ -567,7 +567,7 @@
    "speaker": "Nagi",
    "voice": 2908,
    "jp": "やはりな。咲のことだ。\nどうせ１個くらいトラップを、\n残しておいたんだろう。",
-   "en": ""
+   "en": "I knew it. This is Saku we're talking about.\nShe probably left at least one trap behind."
   },
   {
    "id": "0158.071",
@@ -575,7 +575,7 @@
    "speaker": "Sakuya",
    "voice": 2934,
    "jp": "あ、ばれてた？",
-   "en": ""
+   "en": "Oh, ya caught on?"
   },
   {
    "id": "0158.072",
@@ -583,7 +583,7 @@
    "speaker": "Hayate",
    "voice": 2881,
    "jp": "咲夜さーん。",
-   "en": ""
+   "en": "Sakuya-saaan."
   },
   {
    "id": "0158.073",
@@ -591,7 +591,7 @@
    "speaker": "Sakuya",
    "voice": 2935,
    "jp": "アハハハハハ……\n借金執事がトラップにかかるとこ、\nオモロそうやったんやけどなあ。",
-   "en": ""
+   "en": "Ahahahaha... Watchin' the Debt\nButler fall for a trap sounded\nlike a real laugh, though."
   },
   {
    "id": "0158.074",
@@ -599,7 +599,7 @@
    "speaker": "Nagi",
    "voice": 2909,
    "jp": "オモロそうで、\nトラップにかかってたまるか！",
-   "en": ""
+   "en": "Like we'd fall for a trap\njust because it'd be a laugh!"
   },
   {
    "id": "0158.075",
@@ -607,7 +607,7 @@
    "speaker": "Sakuya",
    "voice": 2936,
    "jp": "大丈夫やって！\n一応、命に別状なさそうなの、\n選んどいたから。",
-   "en": ""
+   "en": "It's fine! I picked one that\nprobably won't kill ya, at least."
   },
   {
    "id": "0158.076",
@@ -615,7 +615,7 @@
    "speaker": "Hayate",
    "voice": 2882,
    "jp": "大丈夫じゃありませんよ！",
-   "en": ""
+   "en": "That is NOT fine!"
   },
   {
    "id": "0158.077",
@@ -623,7 +623,7 @@
    "speaker": "Sakuya",
    "voice": 2937,
    "jp": "わかったわかった。\nそこの岩のくぼみさえ、\n踏まんかったら大丈夫やから……。",
-   "en": ""
+   "en": "Okay, okay. As long as ya don't step in\nthat dent in the rock there, you'll be fine..."
   },
   {
    "id": "0158.078",
@@ -631,7 +631,7 @@
    "speaker": "Hayate",
    "voice": 2883,
    "jp": "今度こそ、本当でしょうねえ？",
-   "en": ""
+   "en": "And this time you're\ntelling the truth, right?"
   },
   {
    "id": "0158.079",
@@ -639,7 +639,7 @@
    "speaker": "Sakuya",
    "voice": 2938,
    "jp": "２度も３度も同じネタ使うかい！",
-   "en": ""
+   "en": "Like I'd use the same gag\ntwice, let alone three times!"
   },
   {
    "id": "0158.080",
@@ -647,7 +647,7 @@
    "speaker": "Nagi",
    "voice": 2910,
    "jp": "ウム、それもそうか。\n今度は信用しても大丈夫だな。",
-   "en": ""
+   "en": "Mm, I suppose that makes sense.\nWe can trust her this time."
   },
   {
    "id": "0158.081",
@@ -655,7 +655,7 @@
    "speaker": "Hayate",
    "voice": 2884,
    "jp": "はあ、そうなんですか……。",
-   "en": ""
+   "en": "Um, if you say so..."
   },
   {
    "id": "0158.082",
@@ -663,7 +663,7 @@
    "speaker": "Sakuya",
    "voice": 2939,
    "jp": "魔王の部屋は、その先やで。\n気ぃつけやー。",
-   "en": ""
+   "en": "The Demon Lord's chamber is\njust up ahead. Watch yourselves."
   },
   {
    "id": "0158.083",
@@ -671,7 +671,7 @@
    "speaker": "Hayate",
    "voice": 2885,
    "jp": "はい、\nありがとうございます。",
-   "en": ""
+   "en": "Yes, thank you very much."
   },
   {
    "id": "0158.084",
@@ -679,7 +679,7 @@
    "speaker": "Nagi",
    "voice": 2911,
    "jp": "ウム！\nそれではな。",
-   "en": ""
+   "en": "Mm! Farewell, then."
   },
   {
    "id": "0158.085",
@@ -687,7 +687,7 @@
    "speaker": "Sakuya",
    "voice": 2940,
    "jp": "アホ！\nそんなんで笑いが取れるかい！",
-   "en": ""
+   "en": "Dummy! Like that's gonna get a laugh!"
   },
   {
    "id": "0158.086",
@@ -695,7 +695,7 @@
    "speaker": "Hayate",
    "voice": 2886,
    "jp": "す、すみません……。",
-   "en": ""
+   "en": "I-I'm sorry..."
   },
   {
    "id": "0158.087",
@@ -703,7 +703,7 @@
    "speaker": "Sakuya",
    "voice": 2941,
    "jp": "なんやそれ？\nくれるんか？",
-   "en": ""
+   "en": "What's that? You givin' it to me?"
   },
   {
    "id": "0158.088",
@@ -711,7 +711,7 @@
    "speaker": "Hayate",
    "voice": 2887,
    "jp": "い、いやぁ\nいい仕事してますねぇ……ははは",
-   "en": ""
+   "en": "W-Well, my, my... What fine\ncraftsmanship... Hahaha."
   },
   {
    "id": "0158.089",
@@ -719,7 +719,7 @@
    "speaker": "Sakuya",
    "voice": 2942,
    "jp": "自分、変やで？",
-   "en": ""
+   "en": "You're actin' weird, y'know?"
   },
   {
    "id": "0158.090",
@@ -727,13 +727,13 @@
    "speaker": "Sakuya",
    "voice": 2943,
    "jp": "！？",
-   "en": ""
+   "en": "?!"
   },
   {
    "id": "0158.091",
    "form": "msg",
    "jp": "（お、コレは……。）",
-   "en": ""
+   "en": "(Oh, this is...)"
   }
  ]
 }

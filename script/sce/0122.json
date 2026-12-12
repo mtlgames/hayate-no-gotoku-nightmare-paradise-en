@@ -5,32 +5,32 @@
    "id": "0122.n00",
    "form": "place",
    "jp": "明るい洞窟\n",
-   "en": ""
+   "en": "Bright Cave"
   },
   {
    "id": "0122.n01",
    "form": "place",
    "jp": "小部屋\n",
-   "en": ""
+   "en": "Small Room"
   },
   {
    "id": "0122.n02",
    "form": "place",
    "jp": "魔物の通り道\n",
-   "en": ""
+   "en": "Monster Path"
   },
   {
    "id": "0122.n03",
    "form": "place",
    "jp": "古い通路\n",
-   "en": ""
+   "en": "Old Passage"
   },
   {
    "id": "0122.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様。　今度は、\n開けた場所に出ましたよ。",
-   "en": ""
+   "en": "Milady, this time we've\ncome out into an open area."
   },
   {
    "id": "0122.001",
@@ -38,7 +38,7 @@
    "speaker": "Nagi",
    "voice": 2370,
    "jp": "うむ、だが、ハヤテよ。\n気を抜くではないぞ。",
-   "en": ""
+   "en": "Mm. But don't let your guard down, Hayate."
   },
   {
    "id": "0122.002",
@@ -46,21 +46,21 @@
    "speaker": "Nagi",
    "voice": 2371,
    "jp": "こういう場所ではだな、\nコウモリの群れが勇者一行に\n襲いかかるものなのだ！",
-   "en": ""
+   "en": "In places like this, you see, a swarm of bats\nalways swoops down on the hero's party!"
   },
   {
    "id": "0122.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そ、そういうものなのか……\nと、とにかく……）",
-   "en": ""
+   "en": "(I-Is that how it works...?\nW-Well, anyway...)"
   },
   {
    "id": "0122.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫です！　僕が\nしっかりとお嬢様をお守りいたします。",
-   "en": ""
+   "en": "Don't worry! I'll protect\nyou properly, Milady."
   },
   {
    "id": "0122.005",
@@ -68,7 +68,7 @@
    "speaker": "Nagi",
    "voice": 2372,
    "jp": "……！？",
-   "en": ""
+   "en": "...?!"
   },
   {
    "id": "0122.006",
@@ -76,14 +76,14 @@
    "speaker": "Nagi",
    "voice": 2373,
    "jp": "う、うむ……\nその時は、よろしく頼むぞ……",
-   "en": ""
+   "en": "M-Mm... When that time\ncomes, I'm counting on you..."
   },
   {
    "id": "0122.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "クラウス司祭……。\n入り口にいたはずじゃ……！",
-   "en": ""
+   "en": "Father Klaus... Weren't\nyou at the entrance...?!"
   },
   {
    "id": "0122.008",
@@ -91,14 +91,14 @@
    "speaker": "Klaus?",
    "voice": 2358,
    "jp": "ハッハッハ……。気にするな、綾崎。\nこの世界ではよくあることだ。",
-   "en": ""
+   "en": "Hah hah hah... Think nothing\nof it, Ayasaki. It happens all\nthe time in this world."
   },
   {
    "id": "0122.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……。\nそうなんですか。",
-   "en": ""
+   "en": "Um... I see."
   },
   {
    "id": "0122.010",
@@ -106,14 +106,14 @@
    "speaker": "Klaus?",
    "voice": 2359,
    "jp": "そ、それは、そうとお嬢様。\nこのあたりには、\nネズミの魔物が住むといいます。",
-   "en": ""
+   "en": "B-Be that as it may, Milady. They say\nmouse monsters dwell in these parts."
   },
   {
    "id": "0122.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ネズミの魔物……\nうーん、思い当たる人がいないぞ……）",
-   "en": ""
+   "en": "(Mouse monsters... Hmm, I can't\nthink of anyone who fits...)"
   },
   {
    "id": "0122.012",
@@ -121,7 +121,7 @@
    "speaker": "Klaus?",
    "voice": 2360,
    "jp": "ただ、魔物といえど、所詮はネズミ……。\nなにか食べ物があれば……。",
-   "en": ""
+   "en": "Still, monster or not, a mouse is only\na mouse... If there were some food..."
   },
   {
    "id": "0122.013",
@@ -129,7 +129,7 @@
    "speaker": "Klaus?",
    "voice": 2361,
    "jp": "ちなみに、これ以降話し掛けても、\n同じことしか言いませんぞ。\nメッセージキャラですからな。",
-   "en": ""
+   "en": "Incidentally, should you speak to\nme again, I shall only repeat myself.\nI am merely a message NPC, you see."
   },
   {
    "id": "0122.014",
@@ -137,7 +137,7 @@
    "speaker": "(narrator/system)",
    "voice": 2377,
    "jp": "お疲れ様。",
-   "en": ""
+   "en": "Thank you for your service."
   },
   {
    "id": "0122.015",
@@ -145,13 +145,13 @@
    "speaker": "Klaus?",
    "voice": 2362,
    "jp": "ただ、魔物といえど、所詮はネズミ……\nなにか食べ物があれば……",
-   "en": ""
+   "en": "Still, monster or not, a mouse is only\na mouse... If there were some food..."
   },
   {
    "id": "0122.016",
    "form": "msg",
    "jp": "（人の手は入っていない\n自然の洞窟って感じですね。）",
-   "en": ""
+   "en": "(It feels like a natural cave\nno one's ever touched.)"
   }
  ]
 }

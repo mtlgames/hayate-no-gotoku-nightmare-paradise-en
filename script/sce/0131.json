@@ -5,25 +5,25 @@
    "id": "0131.n00",
    "form": "place",
    "jp": "凍える洞窟\n",
-   "en": ""
+   "en": "Freezing Cave"
   },
   {
    "id": "0131.n01",
    "form": "place",
    "jp": "薄暗い通路\n",
-   "en": ""
+   "en": "Dim Passage"
   },
   {
    "id": "0131.n02",
    "form": "place",
    "jp": "質素な部屋\n",
-   "en": ""
+   "en": "Plain Room"
   },
   {
    "id": "0131.n03",
    "form": "place",
    "jp": "毒の沼地\n",
-   "en": ""
+   "en": "Poison Swamp"
   },
   {
    "id": "0131.000",
@@ -38,21 +38,21 @@
    "speaker": "Nagi",
    "voice": 2405,
    "jp": "どうしたのだ？　ハヤテ。",
-   "en": ""
+   "en": "What's wrong, Hayate?"
   },
   {
    "id": "0131.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "魔王はどこにいるんでしょうか？",
-   "en": ""
+   "en": "Where do you suppose the Demon Lord is?"
   },
   {
    "id": "0131.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さっきから、洞窟を\n行ったり来たりしているのですが\n本当に魔王には近づいているんですか？",
-   "en": ""
+   "en": "We've been going back and forth through\nthese caves for a while now... Are we\nreally getting closer to the Demon Lord?"
   },
   {
    "id": "0131.004",
@@ -60,21 +60,21 @@
    "speaker": "Nagi",
    "voice": 2406,
    "jp": "何をいっておるのだ。\n着実に魔王の下に近づいている！\n……と思う。",
-   "en": ""
+   "en": "What are you talking about? We're steadily\nclosing in on the Demon Lord! ...I think."
   },
   {
    "id": "0131.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（自信があるのか、ないのか……）",
-   "en": ""
+   "en": "(Is she confident or not...?)"
   },
   {
    "id": "0131.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれは……。",
-   "en": ""
+   "en": "Th-That's..."
   },
   {
    "id": "0131.007",
@@ -82,14 +82,14 @@
    "speaker": "Nagi",
    "voice": 2407,
    "jp": "どうしたのだ？　ハヤテ。",
-   "en": ""
+   "en": "What's wrong, Hayate?"
   },
   {
    "id": "0131.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー！",
-   "en": ""
+   "en": "Excuse me!"
   },
   {
    "id": "0131.009",
@@ -97,14 +97,14 @@
    "speaker": "Yukiji?",
    "voice": 2410,
    "jp": "！？",
-   "en": ""
+   "en": "?!"
   },
   {
    "id": "0131.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "に、逃げた……！",
-   "en": ""
+   "en": "Sh-She ran away...!"
   },
   {
    "id": "0131.011",
@@ -112,14 +112,14 @@
    "speaker": "Nagi",
    "voice": 2408,
    "jp": "なんなのだ、アイツは……\nまるで小動物のように逃げおって……。",
-   "en": ""
+   "en": "What's with her...? Running off\nlike a little woodland critter..."
   },
   {
    "id": "0131.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "魔王のダンジョンですから……\n命を大事にしている……\nということではないでしょうか？",
-   "en": ""
+   "en": "Well, it is the Demon Lord's\ndungeon... Maybe she's just playing\nit safe, putting safety first?"
   },
   {
    "id": "0131.013",
@@ -127,26 +127,26 @@
    "speaker": "Nagi",
    "voice": 2409,
    "jp": "うむぅ……",
-   "en": ""
+   "en": "Mmmh..."
   },
   {
    "id": "0131.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とにかく\nヒナギクさんの所へ行きましょう。",
-   "en": ""
+   "en": "Anyway, let's go see Hinagiku-san."
   },
   {
    "id": "0131.015",
    "form": "msg",
    "jp": "（ココから落ちたらと思うと\nゾッとしますね……）",
-   "en": ""
+   "en": "(Just thinking about falling\nfrom here gives me chills...)"
   },
   {
    "id": "0131.016",
    "form": "msg",
    "jp": "（うわぁ、見るからに\n刺さりそうな岩がならんでいる……）",
-   "en": ""
+   "en": "(Whoa, a row of rocks that\nlook like they'd skewer you...)"
   }
  ]
 }

@@ -7,19 +7,19 @@
    "speaker": "Nagi",
    "voice": 7277,
    "jp": "は、ハヤテ〜〜……。",
-   "en": ""
+   "en": "H-Hayateee..."
   },
   {
    "id": "0414.001",
    "form": "msg",
    "jp": "（い、いけない。\nお嬢様の心が折れかかっている！）",
-   "en": ""
+   "en": "(Th-This is bad. Milady's\nspirit is about to break!)"
   },
   {
    "id": "0414.002",
    "form": "msg",
    "jp": "（けど、亡霊の怨念が強すぎて\n近づくことも……\nいったいどうすれば…！？）",
-   "en": ""
+   "en": "(But the ghosts' grudge is too\nstrong for me to even get close...\nWhat on earth do I do...?!)"
   },
   {
    "id": "0414.003",
@@ -27,7 +27,7 @@
    "speaker": "Hayate",
    "voice": 7261,
    "jp": "こんな時に伊澄さんが\nいてくれたら……。",
-   "en": ""
+   "en": "If only Isumi-san were\nhere at a time like this..."
   },
   {
    "id": "0414.004",
@@ -35,7 +35,7 @@
    "speaker": "Hinagiku",
    "voice": 7270,
    "jp": "とにかく、なんでもいいから\n思いつくことをやってみましょう。",
-   "en": ""
+   "en": "Anyway, let's just try\nanything we can think of."
   },
   {
    "id": "0414.005",
@@ -43,7 +43,7 @@
    "speaker": "Ayumu",
    "voice": 7255,
    "jp": "えっと、えっと……じゃあ、\nさっきの魔除けを使ったらどうかな？\n……えいっ！",
-   "en": ""
+   "en": "Um, um... Then how about using\nthat amulet from earlier? ...Hyah!"
   },
   {
    "id": "0414.006",
@@ -58,7 +58,7 @@
    "speaker": "Ayumu",
    "voice": 7256,
    "jp": "ぜ、ぜんぜん効いてない……\nっていうか、気づいてすらもらえて\nないんじゃないかな！？",
-   "en": ""
+   "en": "I-It's not working at all... Actually,\nisn't it like they didn't even notice?!"
   },
   {
    "id": "0414.008",
@@ -66,7 +66,7 @@
    "speaker": "Nagi",
    "voice": 7278,
    "jp": "おい！　ハムスター！\nなにを遊んでいるのだ！",
-   "en": ""
+   "en": "Hey! Hamster! What are\nyou playing around for?!"
   },
   {
    "id": "0414.009",
@@ -74,7 +74,7 @@
    "speaker": "Ayumu",
    "voice": 7257,
    "jp": "せ、せっかく助けようとしてるのに\nそれはないんじゃないかなっ？",
-   "en": ""
+   "en": "I-I'm trying to help you here, so\nisn't that a bit uncalled for?"
   },
   {
    "id": "0414.010",
@@ -82,7 +82,7 @@
    "speaker": "Hayate",
    "voice": 7262,
    "jp": "困りましたね。\nいったいどうすれば……。",
-   "en": ""
+   "en": "This is a problem. What\non earth should we do..."
   },
   {
    "id": "0414.011",
@@ -90,7 +90,7 @@
    "speaker": "Hayate",
    "voice": 7263,
    "jp": "…しかたがないので、\nお経でも唱えてみますか。\n南無妙法蓮華経……。",
-   "en": ""
+   "en": "...It can't be helped. Maybe I'll try\nchanting a sutra. Namu Myoho Renge Kyo..."
   },
   {
    "id": "0414.012",
@@ -98,7 +98,7 @@
    "speaker": "Hayate",
    "voice": 7264,
    "jp": "って、ああっ！？\n亡霊が……消えた？",
-   "en": ""
+   "en": "Wait, huh?! The ghosts... vanished?"
   },
   {
    "id": "0414.013",
@@ -106,7 +106,7 @@
    "speaker": "Maria",
    "voice": 7274,
    "jp": "……ハヤテ君のお経が\n効いたみたいですわね。",
-   "en": ""
+   "en": "...It seems your sutra worked, Hayate-kun."
   },
   {
    "id": "0414.014",
@@ -114,7 +114,7 @@
    "speaker": "Hayate",
    "voice": 7265,
    "jp": "と、とにかく……お嬢様！\nご無事でなによりです。",
-   "en": ""
+   "en": "A-Anyway... Milady! I'm so glad you're safe."
   },
   {
    "id": "0414.015",
@@ -122,7 +122,7 @@
    "speaker": "Nagi",
    "voice": 7279,
    "jp": "……こ、このバカハヤテ！\nなぜもっと早く助けに\n来ないのだっ！",
-   "en": ""
+   "en": "...Y-You idiot Hayate! Why\ndidn't you come save me sooner?!"
   },
   {
    "id": "0414.016",
@@ -130,7 +130,7 @@
    "speaker": "Nagi",
    "voice": 7280,
    "jp": "この真っ暗な部屋の中で……\nたった一人で……\n超ぉ〜〜〜怖かったじゃないかっ！！",
-   "en": ""
+   "en": "In this pitch-dark room... all by myself...\nIt was suuuper scary, you know!!"
   },
   {
    "id": "0414.017",
@@ -138,7 +138,7 @@
    "speaker": "Hayate",
    "voice": 7266,
    "jp": "ははは。\nすみませんでした、お嬢様。",
-   "en": ""
+   "en": "Hahaha. I'm sorry, Milady."
   },
   {
    "id": "0414.018",
@@ -146,7 +146,7 @@
    "speaker": "Ayumu",
    "voice": 7258,
    "jp": "……って、あれ？\nこの部屋って……行き止まり？\nもう先へは行けないのかな？",
-   "en": ""
+   "en": "...Wait, huh? Is this room... a dead end?\nCan't we go any further, I wonder?"
   },
   {
    "id": "0414.019",
@@ -154,13 +154,13 @@
    "speaker": "Hinagiku",
    "voice": 7271,
    "jp": "入ってきた通路の他には\n扉も見あたらないし、\n行き止まりのようね。",
-   "en": ""
+   "en": "There's no door except the passage we\ncame in through. Looks like a dead end."
   },
   {
    "id": "0414.020",
    "form": "msg",
    "jp": "（……そうだ！\nこんな時こそ、咲夜さんの\n岩をも砕くツッコミで……。）",
-   "en": ""
+   "en": "(...That's it! At a time like this,\nSakuya-san's rock-busting retort could...)"
   },
   {
    "id": "0414.021",
@@ -168,7 +168,7 @@
    "speaker": "Hayate",
    "voice": 7267,
    "jp": "こ、ここは亡霊だけに\nバレエでも踊ってみましょうか\n……なんちゃって。",
-   "en": ""
+   "en": "S-Since there are ghosts here,\nmaybe we should all just...\nboo-gie on down? ...Just kidding."
   },
   {
    "id": "0414.022",
@@ -176,7 +176,7 @@
    "speaker": "Ayumu",
    "voice": 7259,
    "jp": "……は？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "0414.023",
@@ -184,7 +184,7 @@
    "speaker": "Hinagiku",
    "voice": 7272,
    "jp": "ハヤテ君……この非常時に\nなにを言ってるの？",
-   "en": ""
+   "en": "Hayate-kun... what are you going\non about in an emergency like this?"
   },
   {
    "id": "0414.024",
@@ -192,7 +192,7 @@
    "speaker": "Hayate",
    "voice": 7268,
    "jp": "えっと…\nこれは、亡霊とバレエが\nかかっていてですね……。",
-   "en": ""
+   "en": "Um... You see, it's \"boo,\"\nlike ghosts, and \"boogie\"..."
   },
   {
    "id": "0414.025",
@@ -200,13 +200,13 @@
    "speaker": "Maria",
    "voice": 7275,
    "jp": "そんなことは\n聞いてません……。",
-   "en": ""
+   "en": "Nobody asked..."
   },
   {
    "id": "0414.026",
    "form": "msg",
    "jp": "（うぅ、みんなの視線が痛い……\n咲夜さん！！　まだですか！？）",
-   "en": ""
+   "en": "(Ugh, everyone's stares are killing me...\nSakuya-san!! Aren't you here yet?!)"
   },
   {
    "id": "0414.027",
@@ -214,7 +214,7 @@
    "speaker": "Sakuya",
    "voice": 7282,
    "jp": "だーーれが腐女子やねん！",
-   "en": ""
+   "en": "Who're ya callin' a fujoshiii?!"
   },
   {
    "id": "0414.028",
@@ -222,7 +222,7 @@
    "speaker": "Hayate",
    "voice": 7269,
    "jp": "咲夜さん、きてくれたんですね！！\nそんなボケはしてませんけど\nそこはもういいです！！",
-   "en": ""
+   "en": "Sakuya-san, you came!! I didn't make a\njoke like that, but never mind that part!!"
   },
   {
    "id": "0414.029",
@@ -230,7 +230,7 @@
    "speaker": "Sakuya",
    "voice": 7283,
    "jp": "なげっぱなしかーーい！！",
-   "en": ""
+   "en": "You're just gonna leave me hangin'?!"
   },
   {
    "id": "0414.030",
@@ -238,7 +238,7 @@
    "speaker": "Ayumu",
    "voice": 7260,
    "jp": "ああっ、見て！\nツッコミの衝撃で\n亡霊が消えていく！",
-   "en": ""
+   "en": "Ah, look! The shock of the retort\nis making the ghosts disappear!"
   },
   {
    "id": "0414.031",
@@ -246,7 +246,7 @@
    "speaker": "Nagi",
    "voice": 7281,
    "jp": "なんだかわからんが、\nた、助かった……。",
-   "en": ""
+   "en": "I don't know what just happened,\nbut... th-that was close..."
   },
   {
    "id": "0414.032",
@@ -254,7 +254,7 @@
    "speaker": "Hinagiku",
    "voice": 7273,
    "jp": "愛沢さん、お手柄ね。",
-   "en": ""
+   "en": "Aizawa-san, nice work."
   },
   {
    "id": "0414.033",
@@ -278,7 +278,7 @@
    "speaker": "Ayumu",
    "voice": 7208,
    "jp": "あれ？\nハヤテ君、それは何なのかな？",
-   "en": ""
+   "en": "Huh? Hayate-kun, what's that, I wonder?"
   },
   {
    "id": "0414.036",
@@ -286,7 +286,7 @@
    "speaker": "Hayate",
    "voice": 7241,
    "jp": "さ、さあ、\n僕にもさっぱりです……。",
-   "en": ""
+   "en": "W-Well, I have no idea either..."
   },
   {
    "id": "0414.037",
@@ -294,7 +294,7 @@
    "speaker": "Ayumu",
    "voice": 7209,
    "jp": "……あれ？\nハヤテ君、今なにか言ったかな？",
-   "en": ""
+   "en": "...Huh? Hayate-kun, did\nyou just say something?"
   },
   {
    "id": "0414.038",
@@ -302,7 +302,7 @@
    "speaker": "Hayate",
    "voice": 7242,
    "jp": "さ、さあ、\n空耳じゃないでしょうか……？",
-   "en": ""
+   "en": "W-Well, maybe you're\njust hearing things...?"
   },
   {
    "id": "0414.039",
@@ -310,7 +310,7 @@
    "speaker": "Ayumu",
    "voice": 7210,
    "jp": "す、ストップ！\nハヤテ君、それを言うのは\n早すぎるんじゃないかなっ！？",
-   "en": ""
+   "en": "S-Stop! Hayate-kun, isn't it way\ntoo early to be saying that?!"
   },
   {
    "id": "0414.040",
@@ -318,7 +318,7 @@
    "speaker": "Hayate",
    "voice": 7243,
    "jp": "そ、そうだったんですか。\nすみません……。",
-   "en": ""
+   "en": "O-Oh, is it? I'm sorry..."
   }
  ]
 }

@@ -5,32 +5,32 @@
    "id": "0397.n00",
    "form": "place",
    "jp": "左の道\n",
-   "en": ""
+   "en": "Left Path"
   },
   {
    "id": "0397.n01",
    "form": "place",
    "jp": "遺跡・分かれ道\n",
-   "en": ""
+   "en": "Ruins: Branching Path"
   },
   {
    "id": "0397.n02",
    "form": "place",
    "jp": "右の道\n",
-   "en": ""
+   "en": "Right Path"
   },
   {
    "id": "0397.n03",
    "form": "place",
    "jp": "中央の道\n",
-   "en": ""
+   "en": "Center Path"
   },
   {
    "id": "0397.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、\nなにかわかりましたか？",
-   "en": ""
+   "en": "Nishizawa-san, did you find anything?"
   },
   {
    "id": "0397.001",
@@ -38,7 +38,7 @@
    "speaker": "Ayumu",
    "voice": 6831,
    "jp": "あ、ハヤテ君！\nううん、こっちの道は\n行き止まりみたいだよ。",
-   "en": ""
+   "en": "Ah, Hayate-kun! Nope, looks\nlike this path is a dead end."
   },
   {
    "id": "0397.002",
@@ -46,19 +46,19 @@
    "speaker": "Ayumu",
    "voice": 6832,
    "jp": "二人の足跡とかないか、\nもうちょっと探してみるね。",
-   "en": ""
+   "en": "I'll look around a little more for\ntheir footprints or something."
   },
   {
    "id": "0397.003",
    "form": "msg",
    "jp": "（この先に秘宝が眠って\nいるんだろうか……。）",
-   "en": ""
+   "en": "(Is the treasure sleeping\nsomewhere up ahead...?)"
   },
   {
    "id": "0397.004",
    "form": "msg",
    "jp": "（ぱっと見、壁に仕掛けは無さそうだな……。）",
-   "en": ""
+   "en": "(At a glance, there don't seem\nto be any tricks in the walls...)"
   }
  ]
 }

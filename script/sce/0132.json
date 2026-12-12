@@ -5,32 +5,32 @@
    "id": "0132.n00",
    "form": "place",
    "jp": "薄暗い通路\n",
-   "en": ""
+   "en": "Dim Passage"
   },
   {
    "id": "0132.n01",
    "form": "place",
    "jp": "質素な部屋\n",
-   "en": ""
+   "en": "Plain Room"
   },
   {
    "id": "0132.n02",
    "form": "place",
    "jp": "毒の沼地\n",
-   "en": ""
+   "en": "Poison Swamp"
   },
   {
    "id": "0132.n03",
    "form": "place",
    "jp": "凍える洞窟\n",
-   "en": ""
+   "en": "Freezing Cave"
   },
   {
    "id": "0132.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おや？\nこのフロアは少し広いですね。",
-   "en": ""
+   "en": "Oh? This floor is a little bigger."
   },
   {
    "id": "0132.001",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 2423,
    "jp": "うむ。気をつけろ、ハヤテ。\nどんなイベントが起こるか、分からんぞ。",
-   "en": ""
+   "en": "Mm. Be careful, Hayate. There's no\ntelling what event might happen."
   },
   {
    "id": "0132.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれは……。",
-   "en": ""
+   "en": "Th-That's..."
   },
   {
    "id": "0132.003",
@@ -53,14 +53,14 @@
    "speaker": "Nagi",
    "voice": 2424,
    "jp": "どうしたのだ？　ハヤテ。",
-   "en": ""
+   "en": "What's wrong, Hayate?"
   },
   {
    "id": "0132.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさんが話していた\n女性剣士では……？",
-   "en": ""
+   "en": "Isn't she the swordswoman\nMaria-san was talking about...?"
   },
   {
    "id": "0132.005",
@@ -75,7 +75,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ……行ってしまいましたね。",
-   "en": ""
+   "en": "Ah... She's gone."
   },
   {
    "id": "0132.007",
@@ -83,25 +83,25 @@
    "speaker": "Nagi",
    "voice": 2425,
    "jp": "仕方がない……ハヤテ！\n後を追うぞ！",
-   "en": ""
+   "en": "It can't be helped... Hayate! After her!"
   },
   {
    "id": "0132.008",
    "form": "msg",
    "jp": "この穴はなんだろう……。",
-   "en": ""
+   "en": "I wonder what this hole is..."
   },
   {
    "id": "0132.009",
    "form": "msg",
    "jp": "うーん、通路の奥は\n暗くてよくみえないなぁ……。",
-   "en": ""
+   "en": "Hmm, it's too dark to see\nthe end of the passage..."
   },
   {
    "id": "0132.010",
    "form": "msg",
    "jp": "通路が入り組んでいるけど\n一体、どこへ繋がっているんだろう……。",
-   "en": ""
+   "en": "The passages are all tangled up...\nWhere on earth do they lead?"
   }
  ]
 }

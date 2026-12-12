@@ -5,32 +5,32 @@
    "id": "0117.n00",
    "form": "place",
    "jp": "分岐路\n",
-   "en": ""
+   "en": "Fork in the Path"
   },
   {
    "id": "0117.n01",
    "form": "place",
    "jp": "ダンジョン入り口\n",
-   "en": ""
+   "en": "Dungeon Entrance"
   },
   {
    "id": "0117.n02",
    "form": "place",
    "jp": "じめじめした洞窟\n",
-   "en": ""
+   "en": "Damp Cave"
   },
   {
    "id": "0117.n03",
    "form": "place",
    "jp": "怪しげな洞窟\n",
-   "en": ""
+   "en": "Suspicious Cave"
   },
   {
    "id": "0117.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様。\n分かれ道がありますよ。",
-   "en": ""
+   "en": "Milady, the path splits here."
   },
   {
    "id": "0117.001",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 2345,
    "jp": "フフフ……ハヤテよ。\n魔王のダンジョンらしく\nなってきたではないか？",
-   "en": ""
+   "en": "Hehehe... Hayate. It's starting to feel\nlike a real Demon Lord's dungeon, isn't it?"
   },
   {
    "id": "0117.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……お嬢様。\n楽しんでません？",
-   "en": ""
+   "en": "Sigh... Milady, you're\nenjoying this, aren't you?"
   },
   {
    "id": "0117.003",
@@ -53,7 +53,7 @@
    "speaker": "Nagi",
    "voice": 2346,
    "jp": "私には\n勇者としての使命があるのだ！",
-   "en": ""
+   "en": "I have a mission as the hero!"
   },
   {
    "id": "0117.004",
@@ -61,7 +61,7 @@
    "speaker": "Nagi",
    "voice": 2347,
    "jp": "さぁ、早くこのあたりを\n調べようではないか！",
-   "en": ""
+   "en": "Now, let's hurry and search this area!"
   },
   {
    "id": "0117.005",
@@ -69,39 +69,39 @@
    "speaker": "(enemy)",
    "voice": 2328,
    "jp": "ターゲット、ロックオン！\n破壊、破壊、破壊……。",
-   "en": ""
+   "en": "Target locked on! Destroy,\ndestroy, destroy..."
   },
   {
    "id": "0117.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "危ないお嬢様っ！",
-   "en": ""
+   "en": "Milady, look out!"
   },
   {
    "id": "0117.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ぐっ……",
-   "en": ""
+   "en": "Ngh..."
   },
   {
    "id": "0117.008",
    "form": "msg",
    "jp": "この穴はなんだろう……。",
-   "en": ""
+   "en": "I wonder what this hole is..."
   },
   {
    "id": "0117.009",
    "form": "msg",
    "jp": "うーん、通路の奥は\n暗くてよくみえないなぁ……。",
-   "en": ""
+   "en": "Hmm, it's too dark to see\nthe end of the passage..."
   },
   {
    "id": "0117.010",
    "form": "msg",
    "jp": "通路が入り組んでいるけど\n一体、どこへ繋がっているんだろう……。",
-   "en": ""
+   "en": "The passages are all tangled up...\nWhere on earth do they lead?"
   }
  ]
 }

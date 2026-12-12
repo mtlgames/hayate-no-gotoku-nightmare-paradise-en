@@ -5,32 +5,32 @@
    "id": "0130.n00",
    "form": "place",
    "jp": "毒の沼地\n",
-   "en": ""
+   "en": "Poison Swamp"
   },
   {
    "id": "0130.n01",
    "form": "place",
    "jp": "薄暗い通路\n",
-   "en": ""
+   "en": "Dim Passage"
   },
   {
    "id": "0130.n02",
    "form": "place",
    "jp": "質素な部屋\n",
-   "en": ""
+   "en": "Plain Room"
   },
   {
    "id": "0130.n03",
    "form": "place",
    "jp": "凍える洞窟\n",
-   "en": ""
+   "en": "Freezing Cave"
   },
   {
    "id": "0130.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おや？\nどうやら、吹き抜けみたいですね……。",
-   "en": ""
+   "en": "Oh? It looks like an open shaft..."
   },
   {
    "id": "0130.001",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 2401,
    "jp": "気をつけろ、ハヤテ。",
-   "en": ""
+   "en": "Be careful, Hayate."
   },
   {
    "id": "0130.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "う、うわわ……\nなんですかコレは？",
-   "en": ""
+   "en": "Wh-Whoa... What is this?"
   },
   {
    "id": "0130.003",
@@ -53,14 +53,14 @@
    "speaker": "Nagi",
    "voice": 2402,
    "jp": "いわゆる、『毒の沼地』というヤツだ。",
-   "en": ""
+   "en": "This is what they call a \"poison swamp.\""
   },
   {
    "id": "0130.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "毒の……沼地？",
-   "en": ""
+   "en": "A poison... swamp?"
   },
   {
    "id": "0130.005",
@@ -68,14 +68,14 @@
    "speaker": "Nagi",
    "voice": 2403,
    "jp": "うむ、勇者ご一行が足を踏み入れると\n画面が赤く明滅するアレだ。",
-   "en": ""
+   "en": "Mm. You know, the thing that\nmakes the screen flash red when\nthe hero's party sets foot in it."
   },
   {
    "id": "0130.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（要するに\n危険なところってことだな……）",
-   "en": ""
+   "en": "(In other words, it's a dangerous place...)"
   },
   {
    "id": "0130.007",
@@ -83,32 +83,32 @@
    "speaker": "Nagi",
    "voice": 2404,
    "jp": "回復魔法なしでは危険だな。",
-   "en": ""
+   "en": "It's dangerous without healing magic."
   },
   {
    "id": "0130.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（回復魔法かぁ……）",
-   "en": ""
+   "en": "(Healing magic, huh...)"
   },
   {
    "id": "0130.009",
    "form": "msg",
    "jp": "（そ、それにしても\nいかにも毒々しい色だ……。）",
-   "en": ""
+   "en": "(S-Still, that's one seriously\ntoxic-looking color...)"
   },
   {
    "id": "0130.010",
    "form": "msg",
    "jp": "（落ちたら確実にヤバい感じですね……。）",
-   "en": ""
+   "en": "(Falling in there would\ndefinitely be bad news...)"
   },
   {
    "id": "0130.011",
    "form": "msg",
    "jp": "（うーん、普通の木のはずなんだけど\n場所が場所だけに不気味に見える……。）",
-   "en": ""
+   "en": "(Hmm, it should be an ordinary tree, but\nin a place like this it looks creepy...)"
   }
  ]
 }

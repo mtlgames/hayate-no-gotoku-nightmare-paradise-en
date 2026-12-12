@@ -7,7 +7,7 @@
    "speaker": "Isumi",
    "voice": 2965,
    "jp": "それでは、\nお互い手をつないで、\n円になってください",
-   "en": ""
+   "en": "Now, please join hands and form a circle."
   },
   {
    "id": "0159.001",
@@ -15,7 +15,7 @@
    "speaker": "Nagi",
    "voice": 2977,
    "jp": "よし、\nいいぞ！",
-   "en": ""
+   "en": "All right, ready!"
   },
   {
    "id": "0159.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 2947,
    "jp": "準備できました。",
-   "en": ""
+   "en": "I'm ready."
   },
   {
    "id": "0159.003",
@@ -31,7 +31,7 @@
    "speaker": "Isumi",
    "voice": 2966,
    "jp": "それでは魔王のイメージを、\n思い浮かべてください。",
-   "en": ""
+   "en": "Now, please picture the\nDemon Lord in your minds."
   },
   {
    "id": "0159.004",
@@ -39,7 +39,7 @@
    "speaker": "Hayate",
    "voice": 2948,
    "jp": "お嬢様、\n魔王って、どんなヤツでしょうか？",
-   "en": ""
+   "en": "Milady, what kind of guy do you\nsuppose the Demon Lord is?"
   },
   {
    "id": "0159.005",
@@ -47,13 +47,13 @@
    "speaker": "Nagi",
    "voice": 2978,
    "jp": "ウム！\nさっぱり思い浮かばんな。",
-   "en": ""
+   "en": "Mm! I can't picture him at all."
   },
   {
    "id": "0159.006",
    "form": "msg",
    "jp": "（え！　ひょっとして、お嬢様。\nまだ魔王の設定考えてないんじゃ……。\nあてが外れたかな？）",
-   "en": ""
+   "en": "(What?! Milady, don't tell me you\nhaven't even made up the Demon\nLord yet... Did I bet wrong?)"
   },
   {
    "id": "0159.007",
@@ -61,7 +61,7 @@
    "speaker": "Hayate",
    "voice": 2950,
    "jp": "で、でも。\n何か心当たりとか……。",
-   "en": ""
+   "en": "B-But surely you have some idea..."
   },
   {
    "id": "0159.008",
@@ -69,7 +69,7 @@
    "speaker": "Nagi",
    "voice": 2979,
    "jp": "いや、まったく。",
-   "en": ""
+   "en": "No, none at all."
   },
   {
    "id": "0159.009",
@@ -77,7 +77,7 @@
    "speaker": "Hayate",
    "voice": 2951,
    "jp": "ひょっとしたら、\n知ってる人かもしれませんよ。\n今までだって、そうだったじゃないですか。",
-   "en": ""
+   "en": "It might be someone you know. It's\nbeen that way so far, hasn't it?"
   },
   {
    "id": "0159.010",
@@ -85,7 +85,7 @@
    "speaker": "Nagi",
    "voice": 2980,
    "jp": "バカだなあ、ハヤテ。\n身内に魔王がいたら、\n近所で噂になるだろう。",
-   "en": ""
+   "en": "You're such a fool, Hayate. If we had a\nDemon Lord in the family, the whole\nneighborhood would be gossiping about it."
   },
   {
    "id": "0159.011",
@@ -93,7 +93,7 @@
    "speaker": "Hayate",
    "voice": 2952,
    "jp": "それもそうですが、\nせめて何か、\nアイディアだけでも思いつきませんか？",
-   "en": ""
+   "en": "That's true, but can't you come up\nwith at least some kind of idea?"
   },
   {
    "id": "0159.012",
@@ -101,7 +101,7 @@
    "speaker": "Nagi",
    "voice": 2981,
    "jp": "さっぱり思いつかんな。",
-   "en": ""
+   "en": "I can't think of anything at all."
   },
   {
    "id": "0159.013",
@@ -109,7 +109,7 @@
    "speaker": "Isumi",
    "voice": 2967,
    "jp": "仕方ありません。\nやはり運を天に任せて、\nロシアンテレポートを……。",
-   "en": ""
+   "en": "It cannot be helped. We shall leave it to\nfate after all, with \"Russian Teleport\"..."
   },
   {
    "id": "0159.014",
@@ -117,7 +117,7 @@
    "speaker": "Hayate",
    "voice": 2953,
    "jp": "だ、大丈夫ですかね？",
-   "en": ""
+   "en": "W-Will we be okay?"
   },
   {
    "id": "0159.015",
@@ -125,7 +125,7 @@
    "speaker": "Hayate",
    "voice": 2954,
    "jp": "ほら、お嬢様。\n魔王はきっと、アノ人ですよ",
-   "en": ""
+   "en": "Come on, Milady. The Demon\nLord must be THAT person."
   },
   {
    "id": "0159.016",
@@ -133,7 +133,7 @@
    "speaker": "Nagi",
    "voice": 2982,
    "jp": "ん、ん、ん？\nアノ人？",
-   "en": ""
+   "en": "Hm, hm, hm? That person?"
   },
   {
    "id": "0159.017",
@@ -141,7 +141,7 @@
    "speaker": "Hayate",
    "voice": 2955,
    "jp": "わかりませんか？\nほら、アノ人です、アノ人。\nお嬢様なら、わかりますよね？",
-   "en": ""
+   "en": "Don't you see? You know, THAT person.\nYou know who I mean, don't you, Milady?"
   },
   {
    "id": "0159.018",
@@ -149,7 +149,7 @@
    "speaker": "Nagi",
    "voice": 2983,
    "jp": "わ、わからいでか！\nえと……えと……えと……。\nおお、アイツか！",
-   "en": ""
+   "en": "O-Of course I know! Um...\num... um... Ooh, that one!"
   },
   {
    "id": "0159.019",
@@ -157,7 +157,7 @@
    "speaker": "Hayate",
    "voice": 2956,
    "jp": "でしょう？",
-   "en": ""
+   "en": "Right?"
   },
   {
    "id": "0159.020",
@@ -165,7 +165,7 @@
    "speaker": "Nagi",
    "voice": 2984,
    "jp": "ウム！\n私もヤツが怪しいと思っていたのだ！\n魔王はヤツに違いない！！",
-   "en": ""
+   "en": "Mm! I had my suspicions about that one\ntoo! The Demon Lord can be no one else!!"
   },
   {
    "id": "0159.021",
@@ -173,7 +173,7 @@
    "speaker": "Isumi",
    "voice": 2968,
    "jp": "今です！\n『マッハエンドロ－ル』！",
-   "en": ""
+   "en": "Now! \"Mach End Roll\"!"
   },
   {
    "id": "0159.022",
@@ -181,7 +181,7 @@
    "speaker": "Hayate",
    "voice": 2957,
    "jp": "こ、ここは？",
-   "en": ""
+   "en": "Wh-Where are we?"
   },
   {
    "id": "0159.023",
@@ -189,7 +189,7 @@
    "speaker": "Nagi",
    "voice": 2985,
    "jp": "どうやら、魔王の部屋らしいな。",
-   "en": ""
+   "en": "It seems to be the Demon Lord's chamber."
   },
   {
    "id": "0159.024",
@@ -197,7 +197,7 @@
    "speaker": "Isumi",
    "voice": 2969,
    "jp": "成功したみたいです。",
-   "en": ""
+   "en": "It seems it worked."
   },
   {
    "id": "0159.025",
@@ -205,7 +205,7 @@
    "speaker": "Hayate",
    "voice": 2958,
    "jp": "やりましたね！\n伊澄さん。",
-   "en": ""
+   "en": "We did it, Isumi-san!"
   },
   {
    "id": "0159.026",
@@ -213,7 +213,7 @@
    "speaker": "Isumi",
    "voice": 2970,
    "jp": "いえ、\nお２人のお力があってこそです。",
-   "en": ""
+   "en": "No, it was only thanks to\nthe strength of you both."
   },
   {
    "id": "0159.027",
@@ -221,7 +221,7 @@
    "speaker": "Nagi",
    "voice": 2986,
    "jp": "謙遜するな！\n助かったぞ、伊澄。",
-   "en": ""
+   "en": "Don't be modest! You\nwere a great help, Isumi."
   },
   {
    "id": "0159.028",
@@ -229,7 +229,7 @@
    "speaker": "Isumi",
    "voice": 2971,
    "jp": "ニコッ！\nそれでは、私はここで……。",
-   "en": ""
+   "en": "*smile* Well then, I shall\ntake my leave here..."
   },
   {
    "id": "0159.029",
@@ -237,7 +237,7 @@
    "speaker": "Hayate",
    "voice": 2959,
    "jp": "一緒に戦ってくれないんですか？",
-   "en": ""
+   "en": "You won't fight alongside us?"
   },
   {
    "id": "0159.030",
@@ -245,7 +245,7 @@
    "speaker": "Isumi",
    "voice": 2972,
    "jp": "はい。\nどうやら魔王との戦いは、\n私の役割ではないようなので……。",
-   "en": ""
+   "en": "No. It seems the battle with\nthe Demon Lord is not my role..."
   },
   {
    "id": "0159.031",
@@ -259,7 +259,7 @@
    "speaker": "Isumi",
    "voice": 2973,
    "jp": "それでは、\nお２人とも、気をつけて……。",
-   "en": ""
+   "en": "Well then, please take care, both of you..."
   },
   {
    "id": "0159.033",
@@ -267,7 +267,7 @@
    "speaker": "Hayate",
    "voice": 2961,
    "jp": "ありがとうございました。\n伊澄さん。",
-   "en": ""
+   "en": "Thank you so much, Isumi-san."
   },
   {
    "id": "0159.034",
@@ -275,7 +275,7 @@
    "speaker": "Nagi",
    "voice": 2987,
    "jp": "帰りに、\n道に迷うなよー。",
-   "en": ""
+   "en": "Don't get lost on the way home!"
   },
   {
    "id": "0159.035",
@@ -283,13 +283,13 @@
    "speaker": "Isumi",
    "voice": 2974,
    "jp": "あの……。\nどういう意味でしょうか？",
-   "en": ""
+   "en": "Um... What do you mean by that?"
   },
   {
    "id": "0159.036",
    "form": "msg",
    "jp": "（どうやら、見当違いかもしれない……）",
-   "en": ""
+   "en": "(It seems I might be way off the mark...)"
   },
   {
    "id": "0159.037",
@@ -297,13 +297,13 @@
    "speaker": "Isumi",
    "voice": 2975,
    "jp": "そのようなものを出されても……。",
-   "en": ""
+   "en": "Even if you show me something like that..."
   },
   {
    "id": "0159.038",
    "form": "msg",
    "jp": "（うーん、いまいち……かな）",
-   "en": ""
+   "en": "(Hmm, not quite... I guess.)"
   },
   {
    "id": "0159.039",
@@ -311,13 +311,13 @@
    "speaker": "Isumi",
    "voice": 2976,
    "jp": "そうかもしれませんねぇ……",
-   "en": ""
+   "en": "That may well be so..."
   },
   {
    "id": "0159.040",
    "form": "msg",
    "jp": "（もしかして……魔王って……）",
-   "en": ""
+   "en": "(Could it be... the Demon Lord is...)"
   }
  ]
 }

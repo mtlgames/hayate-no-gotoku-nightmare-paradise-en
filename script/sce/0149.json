@@ -5,32 +5,32 @@
    "id": "0149.n00",
    "form": "place",
    "jp": "魔王の城・地下通路\n",
-   "en": ""
+   "en": "Demon Lord's Underpass"
   },
   {
    "id": "0149.n01",
    "form": "place",
    "jp": "禍々しい洞窟\n",
-   "en": ""
+   "en": "Ominous Cave"
   },
   {
    "id": "0149.n02",
    "form": "place",
    "jp": "魔王の城・扉前\n",
-   "en": ""
+   "en": "Demon Lord's Castle: Gate"
   },
   {
    "id": "0149.n03",
    "form": "place",
    "jp": "魔王の城・広間\n",
-   "en": ""
+   "en": "Demon Lord's Castle: Hall"
   },
   {
    "id": "0149.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ずいぶん、\nダンジョンの奥深くまできましたね。",
-   "en": ""
+   "en": "We've come awfully deep into the dungeon."
   },
   {
    "id": "0149.001",
@@ -38,28 +38,28 @@
    "speaker": "Nagi",
    "voice": 2453,
    "jp": "うむ、魔王も目前\nいよいよ、物語もクライマックスだな。",
-   "en": ""
+   "en": "Mm, the Demon Lord is close at hand.\nThe story is finally reaching its climax."
   },
   {
    "id": "0149.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね……。",
-   "en": ""
+   "en": "I suppose so..."
   },
   {
    "id": "0149.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも、ここまで、\n魔王のヒントが皆無だぞ……。\n一体、だれが魔王なんだ……。）",
-   "en": ""
+   "en": "(But so far, we don't have a\nsingle hint about the Demon\nLord... Who on earth is it...?)"
   },
   {
    "id": "0149.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ふぅ……疲れた。\n顔でも洗うかな？）",
-   "en": ""
+   "en": "(Phew... I'm tired. Maybe I'll wash my face.)"
   },
   {
    "id": "0149.005",
@@ -67,14 +67,14 @@
    "speaker": "Nagi",
    "voice": 2454,
    "jp": "疲れたのか、ハヤテ？",
-   "en": ""
+   "en": "Are you tired, Hayate?"
   },
   {
    "id": "0149.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、いえ……。",
-   "en": ""
+   "en": "Ah, no..."
   },
   {
    "id": "0149.007",
@@ -82,14 +82,14 @@
    "speaker": "Nagi",
    "voice": 2455,
    "jp": "魔王はもう目の前だ。\nあと少しだぞ。",
-   "en": ""
+   "en": "The Demon Lord is right in front\nof us. Just a little further."
   },
   {
    "id": "0149.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "魔王か……。\n一体どんなヤツなんでしょうね？",
-   "en": ""
+   "en": "The Demon Lord, huh... I\nwonder what kind of guy he is?"
   },
   {
    "id": "0149.009",
@@ -97,28 +97,28 @@
    "speaker": "Nagi",
    "voice": 2456,
    "jp": "さあな？\n最近の主流からすると、\n序盤から出てて、意外な人物じゃないか？",
-   "en": ""
+   "en": "Who knows? These days, isn't it\nusually someone who's been around\nsince the start? A surprise twist?"
   },
   {
    "id": "0149.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（序盤から出てて、意外な人物……？\nひょっとして、僕！？）",
-   "en": ""
+   "en": "(Someone who's been around since the\nstart, and a surprise...? Could it be... me?!)"
   },
   {
    "id": "0149.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とりあえず、顔でも洗うか……。）",
-   "en": ""
+   "en": "(For now, I'll just wash my face...)"
   },
   {
    "id": "0149.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（序盤から出てて、意外な人物……か）",
-   "en": ""
+   "en": "(Someone who's been around since\nthe start, and a surprise... huh.)"
   },
   {
    "id": "0149.013",
@@ -126,14 +126,14 @@
    "speaker": "Nagi",
    "voice": 2457,
    "jp": "ハクション！",
-   "en": ""
+   "en": "Achoo!"
   },
   {
    "id": "0149.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ビクゥ！",
-   "en": ""
+   "en": "*flinch*!"
   },
   {
    "id": "0149.015",
@@ -141,14 +141,14 @@
    "speaker": "Nagi",
    "voice": 2458,
    "jp": "どうした、ハヤテ？\nくしゃみぐらいで何を慌てておる？",
-   "en": ""
+   "en": "What's wrong, Hayate? Why are\nyou so jumpy over a little sneeze?"
   },
   {
    "id": "0149.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、終盤も近づいてきましたので、\n一瞬、さっきのくしゃみが、\n魔王の正体の伏線かと……。",
-   "en": ""
+   "en": "No, it's just that we're nearing the end, so\nfor a second I thought that sneeze\nforeshadowed the Demon Lord's identity..."
   },
   {
    "id": "0149.017",
@@ -156,14 +156,14 @@
    "speaker": "Nagi",
    "voice": 2459,
    "jp": "何をバカな事を言っておる！\nそんなこと、天が許しても、\n大人の事情が許さんではないか！",
-   "en": ""
+   "en": "Don't be stupid! Even if heaven\nallowed such a thing, grown-up\nreasons never would!"
   },
   {
    "id": "0149.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ははは……そうですよね。\nアノ大魔王が出てくるわけ……、\nないですよね？",
-   "en": ""
+   "en": "Hahaha... Of course. There's\nno way the Great Demon Lord\nAchoo would show up... right?"
   },
   {
    "id": "0149.019",
@@ -171,7 +171,7 @@
    "speaker": "Nagi",
    "voice": 2460,
    "jp": "なあ、ハヤテ……。",
-   "en": ""
+   "en": "Hey, Hayate..."
   },
   {
    "id": "0149.020",
@@ -179,21 +179,21 @@
    "speaker": "Nagi",
    "voice": 2461,
    "jp": "この冒険が終わったら、\n次はお前と対戦プレイができる\nゲームをやらないか？",
-   "en": ""
+   "en": "When this adventure is over,\nwhy don't we play a game next\nwhere we can go head-to-head?"
   },
   {
    "id": "0149.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "た、対戦プレイですか？",
-   "en": ""
+   "en": "H-Head-to-head?"
   },
   {
    "id": "0149.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（も、もしかして……\nお嬢様の夢って……。）",
-   "en": ""
+   "en": "(C-Could it be... Milady's dream is...)"
   },
   {
    "id": "0149.023",
@@ -201,14 +201,14 @@
    "speaker": "Nagi",
    "voice": 2462,
    "jp": "なんだ、イヤなのか？",
-   "en": ""
+   "en": "What, you don't want to?"
   },
   {
    "id": "0149.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえっ！\n滅相もございません！",
-   "en": ""
+   "en": "N-No! Not at all!"
   },
   {
    "id": "0149.025",
@@ -216,14 +216,14 @@
    "speaker": "Nagi",
    "voice": 2481,
    "jp": "そうだ！\n人生ゲームっぽいＲＰＧに参戦するのだ！",
-   "en": ""
+   "en": "That's it! We'll jump into an RPG\nthat plays like The Game of Life!"
   },
   {
    "id": "0149.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええ！　よ、よろこんで！",
-   "en": ""
+   "en": "Oh! W-With pleasure!"
   },
   {
    "id": "0149.027",
@@ -231,14 +231,14 @@
    "speaker": "Nagi",
    "voice": 2482,
    "jp": "私の得意分野だからな。\nハヤテなどケチョンケチョンだぞ！",
-   "en": ""
+   "en": "It's my specialty, you know.\nI'll beat you to a pulp, Hayate!"
   },
   {
    "id": "0149.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、負けませんよ。\nお嬢様は僕が倒しますよ！",
-   "en": ""
+   "en": "I-I won't lose. I'll be the\none to defeat you, Milady!"
   },
   {
    "id": "0149.029",
@@ -246,25 +246,25 @@
    "speaker": "Nagi",
    "voice": 2483,
    "jp": "ふふふ……\nその言葉、忘れるなよ！",
-   "en": ""
+   "en": "Hehehe... Don't forget those words!"
   },
   {
    "id": "0149.030",
    "form": "msg",
    "jp": "この穴はなんだろう……。",
-   "en": ""
+   "en": "I wonder what this hole is..."
   },
   {
    "id": "0149.031",
    "form": "msg",
    "jp": "うーん、通路の奥は\n暗くてよくみえないなぁ……。",
-   "en": ""
+   "en": "Hmm, it's too dark to see\nthe end of the passage..."
   },
   {
    "id": "0149.032",
    "form": "msg",
    "jp": "通路が入り組んでいるけど\n一体、どこへ繋がっているんだろう……。",
-   "en": ""
+   "en": "The passages are all tangled up...\nWhere on earth do they lead?"
   }
  ]
 }

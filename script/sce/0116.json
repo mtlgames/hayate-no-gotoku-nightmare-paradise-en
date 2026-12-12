@@ -5,32 +5,32 @@
    "id": "0116.n00",
    "form": "place",
    "jp": "ダンジョン入り口\n",
-   "en": ""
+   "en": "Dungeon Entrance"
   },
   {
    "id": "0116.n01",
    "form": "place",
    "jp": "分岐路\n",
-   "en": ""
+   "en": "Fork in the Path"
   },
   {
    "id": "0116.n02",
    "form": "place",
    "jp": "じめじめした洞窟\n",
-   "en": ""
+   "en": "Damp Cave"
   },
   {
    "id": "0116.n03",
    "form": "place",
    "jp": "怪しげな洞窟\n",
-   "en": ""
+   "en": "Suspicious Cave"
   },
   {
    "id": "0116.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さて、お嬢様。\nとりあえずどうしましょうか？",
-   "en": ""
+   "en": "Well then, Milady. What shall we do first?"
   },
   {
    "id": "0116.001",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 2335,
    "jp": "フフフ……\nハヤテもまだまだだな。\n決まっておろう！",
-   "en": ""
+   "en": "Hehehe... You've still got a lot to\nlearn, Hayate. Isn't it obvious?"
   },
   {
    "id": "0116.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "と、言うと？",
-   "en": ""
+   "en": "Meaning...?"
   },
   {
    "id": "0116.003",
@@ -53,14 +53,14 @@
    "speaker": "Nagi",
    "voice": 2336,
    "jp": "まずはアイテムと情報集めだ！\nダンジョンを探索し、\n使えそうな物を片っ端から拾うのだ。",
-   "en": ""
+   "en": "First, we gather items and information! We\nexplore the dungeon and pick up anything\nthat looks useful, every last thing."
   },
   {
    "id": "0116.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わかりました。",
-   "en": ""
+   "en": "Understood."
   },
   {
    "id": "0116.005",
@@ -68,14 +68,14 @@
    "speaker": "Nagi",
    "voice": 2337,
    "jp": "然る後に、レベル上げだ！\nモンスターを倒して、\nお金と経験値にするのだ！",
-   "en": ""
+   "en": "After that, we level up! We beat monsters\nand turn them into gold and EXP!"
   },
   {
    "id": "0116.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……\nやっぱり戦うんですか？",
-   "en": ""
+   "en": "Um... So we really are fighting?"
   },
   {
    "id": "0116.007",
@@ -83,7 +83,7 @@
    "speaker": "Nagi",
    "voice": 2338,
    "jp": "当たり前だ！\nバトルはＲＰＧの華だぞ！",
-   "en": ""
+   "en": "Of course! Battles are\nthe highlight of any RPG!"
   },
   {
    "id": "0116.008",
@@ -91,14 +91,14 @@
    "speaker": "(narrator/system)",
    "voice": 2356,
    "jp": "戦うのは、この執事だけどな。",
-   "en": ""
+   "en": "Though the one doing the\nfighting is this butler."
   },
   {
    "id": "0116.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わかりました。\nそういうことなら……。",
-   "en": ""
+   "en": "Understood. If that's how it is..."
   },
   {
    "id": "0116.010",
@@ -106,7 +106,7 @@
    "speaker": "Nagi",
    "voice": 2339,
    "jp": "さあ、\n探索開始だ！",
-   "en": ""
+   "en": "Now, let the exploration begin!"
   },
   {
    "id": "0116.011",
@@ -114,14 +114,14 @@
    "speaker": "Nagi",
    "voice": 2340,
    "jp": "く、クラウス司祭。\nいったい、ここで何をしておるのだ！",
-   "en": ""
+   "en": "F-Father Klaus! What on\nearth are you doing here?!"
   },
   {
    "id": "0116.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（司祭って………）",
-   "en": ""
+   "en": "(Father...?)"
   },
   {
    "id": "0116.013",
@@ -129,7 +129,7 @@
    "speaker": "Klaus?",
    "voice": 2329,
    "jp": "お、お嬢様……\nお嬢様が心配でして……",
-   "en": ""
+   "en": "M-Milady... I was worried\nabout you, Milady..."
   },
   {
    "id": "0116.014",
@@ -137,7 +137,7 @@
    "speaker": "Klaus?",
    "voice": 2330,
    "jp": "すぐに後をおいかけたのですが、\n入り口で持病の癖が……",
-   "en": ""
+   "en": "I followed right after you, but at the\nentrance my chronic ailment flared up..."
   },
   {
    "id": "0116.015",
@@ -145,7 +145,7 @@
    "speaker": "Nagi",
    "voice": 2341,
    "jp": "お前に持病などあったか？",
-   "en": ""
+   "en": "Since when do you have a chronic ailment?"
   },
   {
    "id": "0116.016",
@@ -153,7 +153,7 @@
    "speaker": "Klaus?",
    "voice": 2331,
    "jp": "え、いや、\nハハハ……。",
-   "en": ""
+   "en": "Ah, well, er... Hahaha..."
   },
   {
    "id": "0116.017",
@@ -161,7 +161,7 @@
    "speaker": "(narrator/system)",
    "voice": 2357,
    "jp": "これが、大人の事情というものだ。",
-   "en": ""
+   "en": "This is what's known\nas \"grown-up reasons.\""
   },
   {
    "id": "0116.018",
@@ -169,7 +169,7 @@
    "speaker": "Klaus?",
    "voice": 2332,
    "jp": "そ、それは、そうとお嬢様……\nこのあたりには機械の魔物が住むといいます。",
-   "en": ""
+   "en": "B-Be that as it may, Milady... They say\nmachine monsters dwell in these parts."
   },
   {
    "id": "0116.019",
@@ -177,7 +177,7 @@
    "speaker": "Klaus?",
    "voice": 2333,
    "jp": "そこの工具箱に、機械の魔物に対抗できる\n『バラバラスパナ』がございます。",
-   "en": ""
+   "en": "In that toolbox there is a\n\"Breakdown Wrench,\" which can\nstand up to the machine monsters."
   },
   {
    "id": "0116.020",
@@ -185,7 +185,7 @@
    "speaker": "Klaus?",
    "voice": 2334,
    "jp": "ぜひ、お持ちください、お嬢様……。",
-   "en": ""
+   "en": "Please, do take it with you, Milady..."
   },
   {
    "id": "0116.021",
@@ -193,7 +193,7 @@
    "speaker": "Nagi",
    "voice": 2342,
    "jp": "おお、早速アイテムゲットだぞ！\nハヤテ！",
-   "en": ""
+   "en": "Ooh, an item already! Hayate!"
   },
   {
    "id": "0116.022",
@@ -201,7 +201,7 @@
    "speaker": "Klaus?",
    "voice": 2333,
    "jp": "そこの工具箱に、機械の魔物に対抗できる\n『バラバラスパナ』がございます。",
-   "en": ""
+   "en": "In that toolbox there is a\n\"Breakdown Wrench,\" which can\nstand up to the machine monsters."
   },
   {
    "id": "0116.023",
@@ -209,7 +209,7 @@
    "speaker": "Klaus?",
    "voice": 2334,
    "jp": "ぜひ、お持ちください、お嬢様……。",
-   "en": ""
+   "en": "Please, do take it with you, Milady..."
   },
   {
    "id": "0116.024",
@@ -217,21 +217,21 @@
    "speaker": "Nagi",
    "voice": 2343,
    "jp": "おお、早速アイテムゲットだぞ！\nハヤテ！",
-   "en": ""
+   "en": "Ooh, an item already! Hayate!"
   },
   {
    "id": "0116.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これが、『バラバラスパナ』か……。",
-   "en": ""
+   "en": "So this is the \"Breakdown Wrench\"..."
   },
   {
    "id": "0116.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（どこからどう見ても、\nただのスパナだな。）",
-   "en": ""
+   "en": "(Any way you look at it, it's just a wrench.)"
   },
   {
    "id": "0116.027",
@@ -239,67 +239,67 @@
    "speaker": "Nagi",
    "voice": 2344,
    "jp": "どうした？　ハヤテ。\n機械の魔物とやらと戦おうではないか！",
-   "en": ""
+   "en": "What's the matter, Hayate? Let's go\nfight these so-called machine monsters!"
   },
   {
    "id": "0116.028",
    "form": "msg",
    "jp": "こんな所に剣が……。",
-   "en": ""
+   "en": "A sword, in a place like this..."
   },
   {
    "id": "0116.029",
    "form": "msg",
    "jp": "（物騒なダンジョンですから\n武器は持っていたほうがいいですよね。）",
-   "en": ""
+   "en": "(It's a dangerous dungeon, so\nI'd better carry a weapon.)"
   },
   {
    "id": "0116.030",
    "form": "msg",
    "jp": "よし、抜いてみよう……\n……よいしょっと。",
-   "en": ""
+   "en": "All right, let's pull it out... Hup!"
   },
   {
    "id": "0116.031",
    "form": "msg",
    "jp": "って、えぇぇ！？\nお、折れた……。",
-   "en": ""
+   "en": "Wait, whaaat?! I-It broke..."
   },
   {
    "id": "0116.032",
    "form": "msg",
    "jp": "ま、まぁ、折れた剣でも\n何もないよりはマシですよね！",
-   "en": ""
+   "en": "W-Well, even a broken sword\nis better than nothing!"
   },
   {
    "id": "0116.033",
    "form": "msg",
    "jp": "折れた剣先が刺さったままだ……。",
-   "en": ""
+   "en": "The broken tip of the sword\nis still stuck in there..."
   },
   {
    "id": "0116.034",
    "form": "msg",
    "jp": "辺りはがれきの山だし\nこの壁も今にも崩れそうだぞ……。",
-   "en": ""
+   "en": "There's rubble everywhere, and this wall\nlooks like it could come down any second..."
   },
   {
    "id": "0116.035",
    "form": "msg",
    "jp": "うーん、通路の奥までは\nまだ、だいぶ距離がありそうだ……。",
-   "en": ""
+   "en": "Hmm, it looks like there's still quite a\nway to go to the end of this passage..."
   },
   {
    "id": "0116.036",
    "form": "msg",
    "jp": "こ、これは……。",
-   "en": ""
+   "en": "Th-This is..."
   },
   {
    "id": "0116.037",
    "form": "msg",
    "jp": "（こうならないように\n僕がお嬢様を守ってみせます！）",
-   "en": ""
+   "en": "(I'll protect Milady so that\nthis never happens to her!)"
   }
  ]
 }

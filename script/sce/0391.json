@@ -5,47 +5,47 @@
    "id": "0391.n00",
    "form": "place",
    "jp": "遺跡・内部\n",
-   "en": ""
+   "en": "Ruins: Interior"
   },
   {
    "id": "0391.n01",
    "form": "place",
    "jp": "遺跡周辺\n",
-   "en": ""
+   "en": "Around the Ruins"
   },
   {
    "id": "0391.n02",
    "form": "place",
    "jp": "遺跡・分岐路\n",
-   "en": ""
+   "en": "Ruins: Fork in the Path"
   },
   {
    "id": "0391.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……うわ〜、\nいかにも遺跡って感じだな〜。",
-   "en": ""
+   "en": "...Wow, this really feels like ruins."
   },
   {
    "id": "0391.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "一見すると何もないけど……\n通路のどこかを踏むと、矢が\n飛んできたりして！",
-   "en": ""
+   "en": "It looks like there's nothing here\nat first... but step on the wrong\nspot and arrows come flying out!"
   },
   {
    "id": "0391.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、僕まであの映画に\n影響されちゃってるな。\n実際にはそんな罠なんて……。",
-   "en": ""
+   "en": "Wait, now even I'm getting influenced\nby that movie. In reality, there's no\nway there'd be traps like..."
   },
   {
    "id": "0391.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……うわっ！？\nい、いま何か飛んできたぞ！？",
-   "en": ""
+   "en": "...Whoa?! S-Something just flew past me?!"
   },
   {
    "id": "0391.004",
@@ -53,14 +53,14 @@
    "speaker": "(narrator/system)",
    "voice": 6802,
    "jp": "リクエストにお答えして、\n矢を飛ばしてみました。",
-   "en": ""
+   "en": "By popular request, we\ntried firing some arrows."
   },
   {
    "id": "0391.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そんなリクエストに\nお答えしてくれなくっても\nいいですよっ！",
-   "en": ""
+   "en": "Y-You really didn't have to\nanswer that kind of request!"
   },
   {
    "id": "0391.006",
@@ -68,14 +68,14 @@
    "speaker": "(narrator/system)",
    "voice": 6803,
    "jp": "サービス、サービスぅ♪",
-   "en": ""
+   "en": "Service, service~!"
   },
   {
    "id": "0391.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは……やっぱり危険だ。\n西沢さんとヒナギクさんには\n外で待っててもらう方が──",
-   "en": ""
+   "en": "This is... dangerous after all. It'd\nbe better to have Nishizawa-san\nand Hinagiku-san wait outside—"
   },
   {
    "id": "0391.008",
@@ -83,21 +83,21 @@
    "speaker": "Ayumu",
    "voice": 6738,
    "jp": "……きゃあああ〜〜っ！\nは、ハヤテ君〜〜〜！！",
-   "en": ""
+   "en": "...Kyaaaaah! H-Hayate-kun!!"
   },
   {
    "id": "0391.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "今のは……西沢さんの悲嗚！？",
-   "en": ""
+   "en": "Was that... Nishizawa-san screaming?!"
   },
   {
    "id": "0391.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あれっ？\n何かが邪魔して先へ進めない\n……？",
-   "en": ""
+   "en": "...Huh? Something's\nblocking my way forward...?"
   },
   {
    "id": "0391.011",
@@ -105,14 +105,14 @@
    "speaker": "(narrator/system)",
    "voice": 6804,
    "jp": "おいこら。\nさっきの悲嗚を無視して\n先へ進んじまうのかよ？",
-   "en": ""
+   "en": "Hey, you. You're just gonna ignore\nthat scream and keep going?"
   },
   {
    "id": "0391.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうでしたね。\n遊んでる場合じゃない、\n入り口に戻らないと……！",
-   "en": ""
+   "en": "Y-You're right. This is no\ntime to fool around. I have to\nget back to the entrance...!"
   },
   {
    "id": "0391.013",
@@ -120,19 +120,19 @@
    "speaker": "(narrator/system)",
    "voice": 6805,
    "jp": "ったく、\n世話の焼ける主人公だな。",
-   "en": ""
+   "en": "Geez, what a high-maintenance hero."
   },
   {
    "id": "0391.014",
    "form": "msg",
    "jp": "（この先に秘宝が眠って\nいるんだろうか……。）",
-   "en": ""
+   "en": "(Is the treasure sleeping\nsomewhere up ahead...?)"
   },
   {
    "id": "0391.015",
    "form": "msg",
    "jp": "（ぱっと見、壁に仕掛けは無さそうだな……。）",
-   "en": ""
+   "en": "(At a glance, there don't seem\nto be any tricks in the walls...)"
   }
  ]
 }

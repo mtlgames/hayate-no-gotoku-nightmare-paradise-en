@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それでは、マリアさん……\nマリアさんの夢の中へ……",
-   "en": ""
+   "en": "And now, Maria-san...\ninto Maria-san's dream..."
   },
   {
    "id": "0093.001",
@@ -34,14 +34,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……ふぅ。",
-   "en": ""
+   "en": "...Phew."
   },
   {
    "id": "0093.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん満足してくれたかな？",
-   "en": ""
+   "en": "I wonder if Maria-san was satisfied?"
   },
   {
    "id": "0093.006",
@@ -49,7 +49,7 @@
    "speaker": "Maria",
    "voice": 554,
    "jp": "……すぅ……だめよナギ、\n学校にはちゃんと行かないと……。",
-   "en": ""
+   "en": "...Zzz... No, Nagi, you have\nto go to school properly..."
   },
   {
    "id": "0093.007",
@@ -57,14 +57,14 @@
    "speaker": "Maria",
    "voice": 555,
    "jp": "ん？　ハヤテ君？",
-   "en": ""
+   "en": "Hm? Hayate-kun?"
   },
   {
    "id": "0093.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん、目が覚めました？",
-   "en": ""
+   "en": "Maria-san, are you awake?"
   },
   {
    "id": "0093.009",
@@ -72,14 +72,14 @@
    "speaker": "Maria",
    "voice": 556,
    "jp": "ダメですよ、ハヤテ君……。\n女性の寝顔を見つめたりしちゃ……。",
-   "en": ""
+   "en": "You mustn't, Hayate-kun... Staring\nat a woman's sleeping face..."
   },
   {
    "id": "0093.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "すいません。",
-   "en": ""
+   "en": "I'm sorry."
   },
   {
    "id": "0093.011",
@@ -87,14 +87,14 @@
    "speaker": "Maria",
    "voice": 557,
    "jp": "でも\n何かいいことがあった気がするので\n今日は特別に許してあげま……すぅ。",
-   "en": ""
+   "en": "But I feel like something nice happened,\nso just this once, I'll forgive... you... Zzz."
   },
   {
    "id": "0093.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これで、大丈夫なのかな？",
-   "en": ""
+   "en": "Is this going to be all right?"
   },
   {
    "id": "0093.013",
@@ -102,14 +102,14 @@
    "speaker": "Mikage?",
    "voice": 562,
    "jp": "心配無用じゃ！",
-   "en": ""
+   "en": "Ye need not worry!"
   },
   {
    "id": "0093.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だから、急に出てこないで\n下さいって！",
-   "en": ""
+   "en": "Like I said, please stop\npopping up out of nowhere!"
   },
   {
    "id": "0093.015",
@@ -117,7 +117,7 @@
    "speaker": "Mikage?",
    "voice": 563,
    "jp": "この物語も\nなかなかじゃったな。",
-   "en": ""
+   "en": "This tale was rather splendid as well."
   },
   {
    "id": "0093.016",
@@ -125,7 +125,7 @@
    "speaker": "Mikage?",
    "voice": 564,
    "jp": "しかと楽しませてもらったぞ。",
-   "en": ""
+   "en": "I was most thoroughly entertained."
   },
   {
    "id": "0093.017",
@@ -133,7 +133,7 @@
    "speaker": "Mikage?",
    "voice": 565,
    "jp": "それじゃあ、おぬし！\n次の物語もしっかり\n私を楽しませておくれや。",
-   "en": ""
+   "en": "Well then, boy! See that ye entertain\nme just as well in the next tale."
   },
   {
    "id": "0093.018",
@@ -148,7 +148,7 @@
    "speaker": "Maria",
    "voice": 1788,
    "jp": "あ、ちょ、ちょっと待ってください！\nまだ入らないで……！",
-   "en": ""
+   "en": "Ah, w-wait, please wait!\nDon't come in yet...!"
   },
   {
    "id": "0093.020",
@@ -162,7 +162,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ……！？",
-   "en": ""
+   "en": "Huh...?!"
   },
   {
    "id": "0093.022",
@@ -170,7 +170,7 @@
    "speaker": "Maria",
    "voice": 1789,
    "jp": "きゃっ！？",
-   "en": ""
+   "en": "Eek?!"
   },
   {
    "id": "0093.023",
@@ -178,14 +178,14 @@
    "speaker": "Maria",
    "voice": 1790,
    "jp": "まだ入ってこないでって\n言ったじゃないですか……。",
-   "en": ""
+   "en": "I told you not to come in yet, didn't I...?"
   },
   {
    "id": "0093.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "す、すみません……。\nでも、その格好は一体……？",
-   "en": ""
+   "en": "I-I'm sorry... But what is that outfit...?"
   },
   {
    "id": "0093.025",
@@ -193,14 +193,14 @@
    "speaker": "Maria",
    "voice": 1791,
    "jp": "こ、これは……。",
-   "en": ""
+   "en": "Th-This is..."
   },
   {
    "id": "0093.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それは……？",
-   "en": ""
+   "en": "That is...?"
   },
   {
    "id": "0093.027",
@@ -208,7 +208,7 @@
    "speaker": "Maria",
    "voice": 1792,
    "jp": "起きたらベッドの側に\nこの服が置いてあったので……",
-   "en": ""
+   "en": "When I woke up, this outfit\nhad been left by my bed, so..."
   },
   {
    "id": "0093.028",
@@ -216,14 +216,14 @@
    "speaker": "Maria",
    "voice": 1793,
    "jp": "ちょっと、着てみようかと……。",
-   "en": ""
+   "en": "I thought I might try it on..."
   },
   {
    "id": "0093.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（それにしても、これは……\nいささかダイタンな……）",
-   "en": ""
+   "en": "(Still, this is... rather daring...)"
   },
   {
    "id": "0093.030",
@@ -231,21 +231,21 @@
    "speaker": "Maria",
    "voice": 1794,
    "jp": "実際着てみたら\nこんな感じになってて……\nどうしましょう……。",
-   "en": ""
+   "en": "When I actually put it on, it turned\nout like this... What should I do...?"
   },
   {
    "id": "0093.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ど、どうしましょうって\n言われましても……。",
-   "en": ""
+   "en": "Wh-What should you do, you ask..."
   },
   {
    "id": "0093.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "普通の服とは違いますから\n着る前にある程度\n予想はついたかと思うんですが……。",
-   "en": ""
+   "en": "It's not like normal clothes, so I'd\nthink you could have guessed how it\nwould look before putting it on..."
   },
   {
    "id": "0093.033",
@@ -253,14 +253,14 @@
    "speaker": "Maria",
    "voice": 1795,
    "jp": "そ、そんなこと言っても\n着てみないと分からないことも\nあるじゃないですかっ！",
-   "en": ""
+   "en": "Wh-What are you saying? Some things you\njust can't know until you try them on!"
   },
   {
    "id": "0093.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも……。",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "0093.035",
@@ -268,14 +268,14 @@
    "speaker": "Maria",
    "voice": 1796,
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "0093.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん、\nそういう格好も意外と\n似合うんですね。",
-   "en": ""
+   "en": "Maria-san, an outfit like that\nsuits you surprisingly well."
   },
   {
    "id": "0093.037",
@@ -283,7 +283,7 @@
    "speaker": "Maria",
    "voice": 1797,
    "jp": "あ……う……。",
-   "en": ""
+   "en": "Ah... um..."
   },
   {
    "id": "0093.038",
@@ -291,14 +291,14 @@
    "speaker": "Maria",
    "voice": 1798,
    "jp": "と、とにかく着替えますから\n外に出ていてもらえますか？",
-   "en": ""
+   "en": "A-Anyway, I'm going to change,\nso could you please step outside?"
   },
   {
    "id": "0093.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　着替えちゃうんですか？",
-   "en": ""
+   "en": "Huh? You're changing out of it?"
   },
   {
    "id": "0093.040",
@@ -313,7 +313,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いや、何でもないです。\nそれじゃ！",
-   "en": ""
+   "en": "N-No, it's nothing. Excuse me!"
   },
   {
    "id": "0093.042",
@@ -335,14 +335,14 @@
    "speaker": "Maria",
    "voice": 7351,
    "jp": "ん、ハヤテ君……。",
-   "en": ""
+   "en": "Mm, Hayate-kun..."
   },
   {
    "id": "0093.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん？",
-   "en": ""
+   "en": "Maria-san?"
   },
   {
    "id": "0093.046",
@@ -350,7 +350,7 @@
    "speaker": "Maria",
    "voice": 7352,
    "jp": "すぅ……。",
-   "en": ""
+   "en": "Zzz..."
   },
   {
    "id": "0093.047",
@@ -364,7 +364,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（マリアさん、必ず\n夢から救い出してみせます……）",
-   "en": ""
+   "en": "(Maria-san, I swear I'll rescue\nyou from that dream...)"
   },
   {
    "id": "0093.049",
@@ -379,7 +379,7 @@
    "speaker": "Maria",
    "voice": 7353,
    "jp": "は、ハヤテ君っ！",
-   "en": ""
+   "en": "H-Hayate-kun!"
   },
   {
    "id": "0093.051",
@@ -394,14 +394,14 @@
    "speaker": "Maria",
    "voice": 7354,
    "jp": "……私を怒らせるとどうなるか\n……すぅ……。",
-   "en": ""
+   "en": "...You'll find out what happens\nwhen you make me angry... Zzz..."
   },
   {
    "id": "0093.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ね、寝言か……ビックリした\n僕は、マリアさんの夢の中で\n何をしているんだ？",
-   "en": ""
+   "en": "S-Sleep talk... That startled me. What\nam I doing in Maria-san's dream?"
   },
   {
    "id": "0093.054",
@@ -416,7 +416,7 @@
    "speaker": "Maria",
    "voice": 7355,
    "jp": "……うっ……！",
-   "en": ""
+   "en": "...Ngh...!"
   },
   {
    "id": "0093.056",
@@ -431,14 +431,14 @@
    "speaker": "Maria",
    "voice": 7356,
    "jp": "……ここもお手入れしないと\n……すぅ……。",
-   "en": ""
+   "en": "...I need to take care of\nthis spot too... Zzz..."
   },
   {
    "id": "0093.058",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……マリアさんは夢の中で\n何をしているんだ？",
-   "en": ""
+   "en": "...What is Maria-san doing in her dream?"
   },
   {
    "id": "0093.059",
@@ -452,7 +452,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん。",
-   "en": ""
+   "en": "Maria-san."
   },
   {
    "id": "0093.061",

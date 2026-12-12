@@ -5,32 +5,32 @@
    "id": "0402.n00",
    "form": "place",
    "jp": "右の道\n",
-   "en": ""
+   "en": "Right Path"
   },
   {
    "id": "0402.n01",
    "form": "place",
    "jp": "遺跡・分かれ道\n",
-   "en": ""
+   "en": "Ruins: Branching Path"
   },
   {
    "id": "0402.n02",
    "form": "place",
    "jp": "左の道\n",
-   "en": ""
+   "en": "Left Path"
   },
   {
    "id": "0402.n03",
    "form": "place",
    "jp": "中央の道\n",
-   "en": ""
+   "en": "Center Path"
   },
   {
    "id": "0402.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん、\nなにか見つかりましたか？",
-   "en": ""
+   "en": "Hinagiku-san, did you find anything?"
   },
   {
    "id": "0402.001",
@@ -38,19 +38,19 @@
    "speaker": "Hinagiku",
    "voice": 6890,
    "jp": "いいえ、まだ何も。\n見落としがないか、\nもう少し探してみるわね。",
-   "en": ""
+   "en": "No, nothing yet. I'll search a bit\nmore in case I missed anything."
   },
   {
    "id": "0402.002",
    "form": "msg",
    "jp": "（この先に秘宝が眠って\nいるんだろうか……。）",
-   "en": ""
+   "en": "(Is the treasure sleeping\nsomewhere up ahead...?)"
   },
   {
    "id": "0402.003",
    "form": "msg",
    "jp": "（ぱっと見、壁に仕掛けは無さそうだな……。）",
-   "en": ""
+   "en": "(At a glance, there don't seem\nto be any tricks in the walls...)"
   }
  ]
 }

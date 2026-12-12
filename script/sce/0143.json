@@ -5,32 +5,32 @@
    "id": "0143.n00",
    "form": "place",
    "jp": "魔王の城・広間\n",
-   "en": ""
+   "en": "Demon Lord's Castle: Hall"
   },
   {
    "id": "0143.n01",
    "form": "place",
    "jp": "禍々しい洞窟\n",
-   "en": ""
+   "en": "Ominous Cave"
   },
   {
    "id": "0143.n02",
    "form": "place",
    "jp": "魔王の城・地下通路\n",
-   "en": ""
+   "en": "Demon Lord's Underpass"
   },
   {
    "id": "0143.n03",
    "form": "place",
    "jp": "魔王の城・扉前\n",
-   "en": ""
+   "en": "Demon Lord's Castle: Gate"
   },
   {
    "id": "0143.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、これは……。",
-   "en": ""
+   "en": "Th-This is..."
   },
   {
    "id": "0143.001",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 2468,
    "jp": "おお、\nようやく魔王の部屋にたどり着いたな、\nハヤテ。",
-   "en": ""
+   "en": "Ooh, we've finally made it to the\nDemon Lord's chamber, Hayate."
   },
   {
    "id": "0143.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これが、魔王の部屋……。",
-   "en": ""
+   "en": "So this is the Demon Lord's chamber..."
   },
   {
    "id": "0143.003",
@@ -53,14 +53,14 @@
    "speaker": "Nagi",
    "voice": 2469,
    "jp": "とりあえず、そこの入り口を\n調べるのだ、ハヤテ！",
-   "en": ""
+   "en": "First, examine that entrance, Hayate!"
   },
   {
    "id": "0143.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様……\nアレを見てください！",
-   "en": ""
+   "en": "M-Milady... Look at that!"
   },
   {
    "id": "0143.005",
@@ -68,14 +68,14 @@
    "speaker": "Nagi",
    "voice": 2470,
    "jp": "どうやら入り口のようだな……",
-   "en": ""
+   "en": "It looks like the entrance..."
   },
   {
    "id": "0143.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "調べてみましょう、お嬢様！",
-   "en": ""
+   "en": "Let's examine it, Milady!"
   },
   {
    "id": "0143.007",
@@ -83,14 +83,14 @@
    "speaker": "Nagi",
    "voice": 2471,
    "jp": "うむ。\n頼むぞ、ハヤテ！",
-   "en": ""
+   "en": "Mm. I'm counting on you, Hayate!"
   },
   {
    "id": "0143.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ダメです……\nビクともしません……。",
-   "en": ""
+   "en": "It's no use... It won't budge..."
   },
   {
    "id": "0143.009",
@@ -98,14 +98,14 @@
    "speaker": "Nagi",
    "voice": 2472,
    "jp": "どうやら、\nカギがかかっているようだな。",
-   "en": ""
+   "en": "It seems to be locked."
   },
   {
    "id": "0143.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうしましょう、お嬢様！",
-   "en": ""
+   "en": "What should we do, Milady?!"
   },
   {
    "id": "0143.011",
@@ -113,19 +113,19 @@
    "speaker": "Nagi",
    "voice": 2473,
    "jp": "ううむ……、シーフでもいれば\n何とかなるかもしれんが……。",
-   "en": ""
+   "en": "Mmm... If we had a thief,\nmaybe we could do something..."
   },
   {
    "id": "0143.012",
    "form": "msg",
    "jp": "（見るからにあやしい彫像ですね……。）",
-   "en": ""
+   "en": "(That statue looks suspicious\njust from looking at it...)"
   },
   {
    "id": "0143.013",
    "form": "msg",
    "jp": "（この台座は……\n何かの儀式用のものですかね……）",
-   "en": ""
+   "en": "(This pedestal... Is it for\nsome kind of ritual...?)"
   }
  ]
 }

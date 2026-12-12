@@ -5,32 +5,32 @@
    "id": "0148.n00",
    "form": "place",
    "jp": "禍々しい洞窟\n",
-   "en": ""
+   "en": "Ominous Cave"
   },
   {
    "id": "0148.n01",
    "form": "place",
    "jp": "魔王の城・地下通路\n",
-   "en": ""
+   "en": "Demon Lord's Underpass"
   },
   {
    "id": "0148.n02",
    "form": "place",
    "jp": "魔王の城・扉前\n",
-   "en": ""
+   "en": "Demon Lord's Castle: Gate"
   },
   {
    "id": "0148.n03",
    "form": "place",
    "jp": "魔王の城・広間\n",
-   "en": ""
+   "en": "Demon Lord's Castle: Hall"
   },
   {
    "id": "0148.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ずいぶん、\nおどろおどろしくなってきましたね。\nお嬢様。",
-   "en": ""
+   "en": "It's gotten awfully\ncreepy, hasn't it, Milady?"
   },
   {
    "id": "0148.001",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 2451,
    "jp": "だ、大丈夫だからな、ハヤテ。\n勇者ナギがついてるからな。\nわ、私のそばを離れるなよ。",
-   "en": ""
+   "en": "Y-You'll be fine, Hayate. You have Nagi\nthe hero with you. D-Don't leave my side."
   },
   {
    "id": "0148.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "クス……\nはい、お嬢様。\n頼りにしています。",
-   "en": ""
+   "en": "*giggle*... Yes, Milady. I'm counting on you."
   },
   {
    "id": "0148.003",
@@ -53,21 +53,21 @@
    "speaker": "Nagi",
    "voice": 2452,
    "jp": "ウム！\n魔王は、もうすぐそこだ！\n気を抜くなよ、ハヤテ！",
-   "en": ""
+   "en": "Mm! The Demon Lord is right around the\ncorner! Don't let your guard down, Hayate!"
   },
   {
    "id": "0148.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わかりました、お嬢様。",
-   "en": ""
+   "en": "Understood, Milady."
   },
   {
    "id": "0148.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれは、いつぞやの……。",
-   "en": ""
+   "en": "Ah, those two are from before..."
   },
   {
    "id": "0148.006",
@@ -75,7 +75,7 @@
    "speaker": "Nagi",
    "voice": 2478,
    "jp": "うむ……\n魔獣と殺人マシ－ンだな。",
-   "en": ""
+   "en": "Mm... The beast and the killing machine."
   },
   {
    "id": "0148.007",
@@ -83,7 +83,7 @@
    "speaker": "Tama?",
    "voice": 2489,
    "jp": "俺の方が、\n主人公と親しいんだ！",
-   "en": ""
+   "en": "I'm closer to the main\ncharacter than you are!"
   },
   {
    "id": "0148.008",
@@ -91,14 +91,14 @@
    "speaker": "(enemy)",
    "voice": 2477,
    "jp": "俺なんか、何回も\nバージョンアップしてるもんね！",
-   "en": ""
+   "en": "Oh yeah? Well, I've had a whole\nbunch of version upgrades!"
   },
   {
    "id": "0148.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何ですか？\nアレ。",
-   "en": ""
+   "en": "What's that all about?"
   },
   {
    "id": "0148.010",
@@ -106,7 +106,7 @@
    "speaker": "Nagi",
    "voice": 2479,
    "jp": "放っておけ。\n所詮サブキャラ同士の見栄の張り合いだ。",
-   "en": ""
+   "en": "Leave them be. It's just two side\ncharacters trying to one-up each other."
   },
   {
    "id": "0148.011",
@@ -121,14 +121,14 @@
    "speaker": "Nagi",
    "voice": 2480,
    "jp": "虚しい……。\n世界中の人間が見栄など張らねば、\n戦争など起きないだろうな。",
-   "en": ""
+   "en": "How empty... If no one in the\nworld ever tried to show off,\nthere'd probably be no wars."
   },
   {
    "id": "0148.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いえ、ふたキャラ共、\n人間じゃありませんけど……）",
-   "en": ""
+   "en": "(Well, neither of those\ntwo is human, though...)"
   },
   {
    "id": "0148.014",
@@ -136,7 +136,7 @@
    "speaker": "Tama?",
    "voice": 2489,
    "jp": "俺の方が、\n主人公と親しいんだ！",
-   "en": ""
+   "en": "I'm closer to the main\ncharacter than you are!"
   },
   {
    "id": "0148.015",
@@ -144,20 +144,20 @@
    "speaker": "(enemy)",
    "voice": 2477,
    "jp": "俺なんか、何回も\nバージョンアップしてるもんね！",
-   "en": ""
+   "en": "Oh yeah? Well, I've had a whole\nbunch of version upgrades!"
   },
   {
    "id": "0148.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……\nしばらく、放っておこう……。",
-   "en": ""
+   "en": "Sigh... I'll leave them alone for a while..."
   },
   {
    "id": "0148.017",
    "form": "msg",
    "jp": "（人の手は入っていない\n自然の洞窟って感じですね。）",
-   "en": ""
+   "en": "(It feels like a natural cave\nno one's ever touched.)"
   }
  ]
 }

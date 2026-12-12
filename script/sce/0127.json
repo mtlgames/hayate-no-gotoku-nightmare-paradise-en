@@ -5,32 +5,32 @@
    "id": "0127.n00",
    "form": "place",
    "jp": "古い通路\n",
-   "en": ""
+   "en": "Old Passage"
   },
   {
    "id": "0127.n01",
    "form": "place",
    "jp": "小部屋\n",
-   "en": ""
+   "en": "Small Room"
   },
   {
    "id": "0127.n02",
    "form": "place",
    "jp": "明るい洞窟\n",
-   "en": ""
+   "en": "Bright Cave"
   },
   {
    "id": "0127.n03",
    "form": "place",
    "jp": "魔物の通り道\n",
-   "en": ""
+   "en": "Monster Path"
   },
   {
    "id": "0127.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様。\n景色が変わりましたよ。",
-   "en": ""
+   "en": "Milady, the scenery has changed."
   },
   {
    "id": "0127.001",
@@ -38,21 +38,21 @@
    "speaker": "Nagi",
    "voice": 2374,
    "jp": "うむ、ハヤテよ……\nコレで、また敵が強くなったわけだな。",
-   "en": ""
+   "en": "Mm, Hayate... So that means the\nenemies just got stronger again."
   },
   {
    "id": "0127.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうですね……。",
-   "en": ""
+   "en": "Y-Yes, I suppose so..."
   },
   {
    "id": "0127.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（強敵か。\nお嬢様の知っている人で、\n強敵になりそうな人物って……。）",
-   "en": ""
+   "en": "(A strong enemy, huh. Who does Milady\nknow who'd make a strong enemy...?)"
   },
   {
    "id": "0127.004",
@@ -60,31 +60,31 @@
    "speaker": "Nagi",
    "voice": 2375,
    "jp": "さぁ、先を急ぐぞ！\nハヤテ！",
-   "en": ""
+   "en": "Now, let's press on, Hayate!"
   },
   {
    "id": "0127.005",
    "form": "msg",
    "jp": "辺りはがれきの山だし\nこの壁も今にも崩れそうだぞ……。",
-   "en": ""
+   "en": "There's rubble everywhere, and this wall\nlooks like it could come down any second..."
   },
   {
    "id": "0127.006",
    "form": "msg",
    "jp": "うーん、通路の奥までは\nまだ、だいぶ距離がありそうだ……。",
-   "en": ""
+   "en": "Hmm, it looks like there's still quite a\nway to go to the end of this passage..."
   },
   {
    "id": "0127.007",
    "form": "msg",
    "jp": "こ、これは……。",
-   "en": ""
+   "en": "Th-This is..."
   },
   {
    "id": "0127.008",
    "form": "msg",
    "jp": "（こうならないように\n僕がお嬢様を守ってみせます！）",
-   "en": ""
+   "en": "(I'll protect Milady so that\nthis never happens to her!)"
   }
  ]
 }

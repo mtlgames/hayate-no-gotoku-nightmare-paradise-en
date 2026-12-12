@@ -5,32 +5,32 @@
    "id": "0398.n00",
    "form": "place",
    "jp": "右の道\n",
-   "en": ""
+   "en": "Right Path"
   },
   {
    "id": "0398.n01",
    "form": "place",
    "jp": "遺跡・分かれ道\n",
-   "en": ""
+   "en": "Ruins: Branching Path"
   },
   {
    "id": "0398.n02",
    "form": "place",
    "jp": "左の道\n",
-   "en": ""
+   "en": "Left Path"
   },
   {
    "id": "0398.n03",
    "form": "place",
    "jp": "中央の道\n",
-   "en": ""
+   "en": "Center Path"
   },
   {
    "id": "0398.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん、\nなにか見つかりましたか？",
-   "en": ""
+   "en": "Hinagiku-san, did you find anything?"
   },
   {
    "id": "0398.001",
@@ -38,7 +38,7 @@
    "speaker": "Hinagiku",
    "voice": 6854,
    "jp": "ううん、特に何も。\n足跡も残ってないし、\nこの道じゃないのかしら……。",
-   "en": ""
+   "en": "No, nothing really. There\naren't any footprints either.\nMaybe it's not this path..."
   },
   {
    "id": "0398.002",
@@ -46,14 +46,14 @@
    "speaker": "Hinagiku",
    "voice": 6855,
    "jp": "ここは暗くて入り組んでるから、\nもう少し詳しく探してみるわ。",
-   "en": ""
+   "en": "It's dark and twisty in here, so\nI'll search a bit more carefully."
   },
   {
    "id": "0398.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わかりました。\nお願いします！",
-   "en": ""
+   "en": "Understood. I'm counting on you!"
   },
   {
    "id": "0398.004",
@@ -61,14 +61,14 @@
    "speaker": "Hinagiku",
    "voice": 6856,
    "jp": "……あ、ハヤテ君！\nちょっと待って。",
-   "en": ""
+   "en": "...Ah, Hayate-kun! Wait a second."
   },
   {
    "id": "0398.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい？\nなんでしょうか？",
-   "en": ""
+   "en": "Yes? What is it?"
   },
   {
    "id": "0398.006",
@@ -76,14 +76,14 @@
    "speaker": "Hinagiku",
    "voice": 6857,
    "jp": "……歩がいないから訊くんだけど、\nもし、秘宝を見つけ出したら\n歩のものになるの？",
-   "en": ""
+   "en": "...I'm asking since Ayumu isn't here, but...\nif we find the treasure, will it be hers?"
   },
   {
    "id": "0398.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、そうですね。\n西沢さんのために\n探してるんですから。",
-   "en": ""
+   "en": "Yes, it will. We're searching for it\nfor Nishizawa-san's sake, after all."
   },
   {
    "id": "0398.008",
@@ -91,14 +91,14 @@
    "speaker": "Hinagiku",
    "voice": 6858,
    "jp": "つまり、秘宝の効用は\n歩が使うってことよね……？",
-   "en": ""
+   "en": "So that means Ayumu will be the\none using the treasure's power...?"
   },
   {
    "id": "0398.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まあ、そうなりますね。\nでも、それがなにか？",
-   "en": ""
+   "en": "Well, I suppose so. But what about it?"
   },
   {
    "id": "0398.010",
@@ -106,28 +106,28 @@
    "speaker": "Hinagiku",
    "voice": 6859,
    "jp": "う、ううん、なんでもないわ。\nちょっと気になっただけ。",
-   "en": ""
+   "en": "N-No, nothing. I was just a little curious."
   },
   {
    "id": "0398.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ……？",
-   "en": ""
+   "en": "Uh, okay...?"
   },
   {
    "id": "0398.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……ヒナギクさんも、本当は\n秘宝が気になってるのかな……？）",
-   "en": ""
+   "en": "(...Could it be that Hinagiku-san\nactually wants the treasure too...?)"
   },
   {
    "id": "0398.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん、\nなにか見つかりましたか？",
-   "en": ""
+   "en": "Hinagiku-san, did you find anything?"
   },
   {
    "id": "0398.014",
@@ -135,19 +135,19 @@
    "speaker": "Hinagiku",
    "voice": 6860,
    "jp": "いいえ、まだ何も。\n見落としがないかどうか、\nもう少し探してみるわね。",
-   "en": ""
+   "en": "No, nothing yet. I'll search a bit\nmore in case I missed something."
   },
   {
    "id": "0398.015",
    "form": "msg",
    "jp": "（この先に秘宝が眠って\nいるんだろうか……。）",
-   "en": ""
+   "en": "(Is the treasure sleeping\nsomewhere up ahead...?)"
   },
   {
    "id": "0398.016",
    "form": "msg",
    "jp": "（ぱっと見、壁に仕掛けは無さそうだな……。）",
-   "en": ""
+   "en": "(At a glance, there don't seem\nto be any tricks in the walls...)"
   }
  ]
 }

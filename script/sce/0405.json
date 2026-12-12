@@ -5,32 +5,32 @@
    "id": "0405.n00",
    "form": "place",
    "jp": "左の道\n",
-   "en": ""
+   "en": "Left Path"
   },
   {
    "id": "0405.n01",
    "form": "place",
    "jp": "遺跡・分かれ道\n",
-   "en": ""
+   "en": "Ruins: Branching Path"
   },
   {
    "id": "0405.n02",
    "form": "place",
    "jp": "右の道\n",
-   "en": ""
+   "en": "Right Path"
   },
   {
    "id": "0405.n03",
    "form": "place",
    "jp": "中央の道\n",
-   "en": ""
+   "en": "Center Path"
   },
   {
    "id": "0405.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん、\nなにかわかりましたか？",
-   "en": ""
+   "en": "Maria-san, did you find anything?"
   },
   {
    "id": "0405.001",
@@ -38,7 +38,7 @@
    "speaker": "Maria",
    "voice": 6937,
    "jp": "いいえ、まだなにも……。\n伊澄さんの姿も見えませんし、\nナギも見あたりませんわ。",
-   "en": ""
+   "en": "No, nothing yet... There's no sign of\nIsumi-san, and I can't find Nagi either."
   },
   {
    "id": "0405.002",
@@ -46,19 +46,19 @@
    "speaker": "Maria",
    "voice": 6938,
    "jp": "見落としがあるといけませんから\n私はもう少しこちらを\n探してみますね。",
-   "en": ""
+   "en": "I don't want to miss anything, so\nI'll search over here a little longer."
   },
   {
    "id": "0405.003",
    "form": "msg",
    "jp": "（この先に秘宝が眠って\nいるんだろうか……。）",
-   "en": ""
+   "en": "(Is the treasure sleeping\nsomewhere up ahead...?)"
   },
   {
    "id": "0405.004",
    "form": "msg",
    "jp": "（ぱっと見、壁に仕掛けは無さそうだな……。）",
-   "en": ""
+   "en": "(At a glance, there don't seem\nto be any tricks in the walls...)"
   }
  ]
 }
