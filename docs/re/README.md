@@ -12,4 +12,9 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| files.md | ISO, cmn.bin PAC, HED tables, .lba archives, TTH textures | verified (swizzle flag unknown) |
+| text.md | glyph-code encoding, font, cell table (`tbl/cells.txt`), `sce` bytecode, other text sites | encoding/font verified; bytecode jumps guessed |
+| graphics.md | graphics-text survey | in progress |
+
+Tools: `tools/lba.py` (archives), `tools/tth.py` (textures), `tools/font.py` (font cells, render), `tools/cells.py`
+(table), `tools/cellsheet.py` (check sheets), `tools/glyphmatch.py` (first-guess OCR), `tools/texdump.py` (survey).

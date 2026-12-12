@@ -47,6 +47,13 @@ def unswizzle(raw, w, h, bpp):
     return bytes(out)
 
 
+def roughness(raw, w, h, bpp):
+    """Bytes differing from the byte one row below: lower = more image-like (swizzle guess)."""
+    stride = w * bpp // 8
+    n = min(len(raw) - stride, stride * 64)
+    return sum(1 for i in range(0, n, 3) if raw[i] != raw[i + stride])
+
+
 def swizzle(lin, w, h, bpp):
     stride = w * bpp // 8
     out = bytearray(len(lin))
@@ -70,7 +77,10 @@ def decode(d, swizzled=None):
         p = base + off
         pal = [tuple(d[p + 4 * i:p + 4 * i + 4]) for i in range(pal_len // 4)]
         raw = d[p + pal_len:p + pal_len + pix_len]
-        if swizzled:
+        if swizzled is None:
+            un = unswizzle(raw, w, h, BPP[fmt])
+            raw = un if roughness(un, w, h, BPP[fmt]) < roughness(raw, w, h, BPP[fmt]) else raw
+        elif swizzled:
             raw = unswizzle(raw, w, h, BPP[fmt])
         if BPP[fmt] == 4:
             idx = bytearray(w * h)
@@ -91,8 +101,8 @@ def to_png(img, path):
 
 
 def main(argv):
-    sw = "--swizzled" in argv
-    argv = [a for a in argv if a != "--swizzled"]
+    sw = True if "--swizzled" in argv else False if "--linear" in argv else None
+    argv = [a for a in argv if a not in ("--swizzled", "--linear")]
     if argv[:1] == ["png"] and len(argv) == 3:
         d = Path(argv[1]).read_bytes()
         out = Path(argv[2])
