@@ -1,0 +1,8 @@
+# Cold boot to the title menu (はじめから / つづきから / オプション).
+900 -          # autosave notice (system-style dialog)
+10 circle      # OK
+590 -          # copyright, logo
+10 start       # skip logo animation
+290 -
+10 start       # PRESS START BUTTON
+600 -          # title menu settles
