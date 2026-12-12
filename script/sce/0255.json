@@ -1,0 +1,209 @@
+{
+ "source": "data/0255",
+ "entries": [
+  {
+   "id": "0255.000",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4571,
+   "jp": "ハヤテ君……\nひとつだけお願いがあるの。",
+   "en": ""
+  },
+  {
+   "id": "0255.001",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4572,
+   "jp": "せっかくのペアなんだから\nハヤテ君がつらい分は私ががんばる！",
+   "en": ""
+  },
+  {
+   "id": "0255.002",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4573,
+   "jp": "だから、本当に痛かったら\n隠さずに言うこと！\nいいわね？",
+   "en": ""
+  },
+  {
+   "id": "0255.003",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4564,
+   "jp": "ヒナギクさん……",
+   "en": ""
+  },
+  {
+   "id": "0255.004",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4574,
+   "jp": "必ず勝つわよ、ハヤテ君！",
+   "en": ""
+  },
+  {
+   "id": "0255.005",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4565,
+   "jp": "はい！",
+   "en": ""
+  },
+  {
+   "id": "0255.006",
+   "form": "msg",
+   "speaker": "Maria",
+   "voice": 4580,
+   "jp": "これは、強力なライバルですね。",
+   "en": ""
+  },
+  {
+   "id": "0255.007",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 719,
+   "jp": "はい。",
+   "en": ""
+  },
+  {
+   "id": "0255.008",
+   "form": "msg",
+   "jp": "（ヒナギクさん、二人で頑張って……\n優勝しましょう。）",
+   "en": ""
+  },
+  {
+   "id": "0255.009",
+   "form": "msg",
+   "jp": "（できるだけ足を引っ張らないよう\nがんばります……！）",
+   "en": ""
+  },
+  {
+   "id": "0255.010",
+   "form": "msg",
+   "speaker": "Maria",
+   "voice": 4581,
+   "jp": "それじゃ、伊澄さん\nコートに向かいましょうか。",
+   "en": ""
+  },
+  {
+   "id": "0255.011",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 719,
+   "jp": "はい。",
+   "en": ""
+  },
+  {
+   "id": "0255.012",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4575,
+   "jp": "ありがとう……、ハヤテくん……",
+   "en": ""
+  },
+  {
+   "id": "0255.013",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4566,
+   "jp": "え？　なんですか。",
+   "en": ""
+  },
+  {
+   "id": "0255.014",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4576,
+   "jp": "なんでもないわ。さあ、行きましょ！",
+   "en": ""
+  },
+  {
+   "id": "0255.015",
+   "form": "msg",
+   "speaker": "Maria",
+   "voice": 4581,
+   "jp": "それじゃ、伊澄さん\nコートに向かいましょうか。",
+   "en": ""
+  },
+  {
+   "id": "0255.016",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 719,
+   "jp": "はい。",
+   "en": ""
+  },
+  {
+   "id": "0255.017",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4567,
+   "jp": "待って下さい、マリアさん。",
+   "en": ""
+  },
+  {
+   "id": "0255.018",
+   "form": "msg",
+   "speaker": "Maria",
+   "voice": 4582,
+   "jp": "なんですか？",
+   "en": ""
+  },
+  {
+   "id": "0255.019",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4568,
+   "jp": "マリアさんからもらった\nこのラケットで執事の底力を\nお見せしますね。",
+   "en": ""
+  },
+  {
+   "id": "0255.020",
+   "form": "msg",
+   "speaker": "Maria",
+   "voice": 4583,
+   "jp": "ふふふ……\n楽しみにしてますね。",
+   "en": ""
+  },
+  {
+   "id": "0255.021",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4577,
+   "jp": "それ、いまは関係ないんじゃ……？",
+   "en": ""
+  },
+  {
+   "id": "0255.022",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4569,
+   "jp": "そ、それもそうですね……。",
+   "en": ""
+  },
+  {
+   "id": "0255.023",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4578,
+   "jp": "それがどうかしたの？",
+   "en": ""
+  },
+  {
+   "id": "0255.024",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4570,
+   "jp": "い、いえ、何でもありません……",
+   "en": ""
+  },
+  {
+   "id": "0255.025",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4579,
+   "jp": "それは……",
+   "en": ""
+  }
+ ]
+}

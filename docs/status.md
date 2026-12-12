@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract next (phase 3 identity build done). Last build: identity (no edits), SHA-1 = dump.
+- **Phase:** 5. Engine spike and marker build next (phase 4 extract done). Last build: identity (no `en` yet), SHA-1 = dump.
 - **Done:**
   - Step 0: template wired, hooks (`core.hooksPath tools/hooks`), `tools/check.py`, PPSSPP v2.0 + xdelta3 in `tools/`,
     selfcheck passes (`--mash-key circle`), `tools/routes/boot.txt` reaches the title menu, smoke passes, guard canary blocked.
@@ -38,17 +38,33 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (empty), repacks changed archives (`lba.pack`: files padded to 0x800, HED tables rebuilt, cmn.bin PAC rejoined),
     `tools/iso9660.py` patch -> `build/hayate_np_en.iso`. `tests/test_identity.py` (runs in check, ~2 s): `--repack-all`
     image SHA-1 == `rom.sha1`, cmn.bin/data/data3 repack exact, a grown data file reparses.
-- **Next (phase 4, extract; `references/pipeline.md` §Extract):** sce message extractor + table codec over `tbl/cells.txt`
-  with a roundtrip test (`encode(decode(b)) == b`) for every string of every range in `docs/re/text.md` (349 sce,
-  cmn.bin sub 5, data.lba string tables 0003/0004, 0022-0062), EBOOT UTF-8 strings; coverage test on the original;
-  mark non-text as `data`; script JSON in `script/`. Edits that change a PAC inside an .lba need a data-PAC join
-  (check its header/entry alignment first, then an identity test like cmn.bin's).
+  - Phase 4 extract (`tools/text.py`, formats in `docs/re/text.md`): `script/` = sce/NNNN.json (349), tab/*.json
+    (36 unique string tables, `copies` for the 7x/2x duplicates), eboot.json (67 UTF-8 slots with `max`), sfo.json
+    (XMB title). 17,223 entries: 14,845 messages (speaker + voice from the F3 op; speaker names 0-6 sure, 7+ `?`
+    guesses), 665 place names, 1,645 table strings, 67 EBOOT, 1 SFO. 0x0000 inside text is only an alignment pad;
+    no other control codes, no `[XXXX]` escapes. `tests/test_text.py` (in check, ~2 s): byte-exact roundtrip of
+    every sce file and table, coverage (every 2+ code run in sce, data.lba PAC subs/files, cmn.bin is in a slot),
+    message counts = headers, data-PAC rejoin identity, grown table reparses, apply(JP) = identity, script/ JP =
+    dump, EBOOT slot roundtrip. `build.py apply_edits` now inserts every non-empty `en` (sce, tables incl. copies,
+    cmn.bin sub 5; EBOOT/SFO wait for phase 7). In-game proof: a grown 0089 line and a grown title help string
+    display in full (`work/qa/instest/`).
+- **Next (phase 5, engine spike + marker build; `references/pipeline.md` §Marker):**
+  - English glyphs: the font is 7 TTH styles of 1797 fixed 18x18 cells, encoded only by the cell table. Options:
+    add Latin glyphs in free/reused cells (fullwidth Ａ-ｚ cells 72-116 exist but are 18 px wide), or VWF in the
+    renderer (find the draw loop in `work/elf/eboot.elf`, MIPS). Measure the dialogue box (chars per line, lines)
+    and every table's box first. `Codec` needs an English table (target language as a parameter).
+  - Marker build: every entry's `en` = `[id]`-style marker through `build.py` (a pick function, not by writing
+    script/), boot, warp scenes, `boxes.py` width gate per text group (msg, place, each table).
+  - Punctuation-only lines (~300, e.g. ………, ！？) have no Japanese, so `batches.py needs_english` skips them: phase 6
+    must give them English punctuation (a rule in the adapter, or translate them as normal entries).
+  - Copy `assets/batches.py` into tools/ and fit its ADAPTER (NEWLINE is a real "\n" in this JSON; TOKEN `[XXXX]`).
 - **Open bugs:** none.
 - **Debug-tool limits:** a bare sNNNN warp keeps book 0, so dream scripts draw the real-world text window; each
   dream has its own window style (see dreamN_intro, items_bookN): add `book:N` to the setup when QA needs the real
   window width/style for a dream's text (phase 5 width gate). Script entries other than 0 only via `pc:` (one sceJump in the game uses entry 1: file 220);
   PSP system save/load/message dialogs are drawn by PPSSPP (English buttons), not game text; the script map in
-  `docs/re/debug.md` (which file is which ending) is from op positions and shots, to confirm in phase 4.
+  `docs/re/debug.md` (which file is which ending) is from op positions and shots, still to confirm against the
+  extracted text (script/sce/0081-0086.json).
 - **Waiting on the user:** none blocking (owner answers are in docs/decisions.md D1-D7). Non-blocking, defaults taken:
   - Background signage painted into 3D rooms and scenery (おでん lantern, 消火栓, talismans, grave, unreadable notices;
     graphics.md last row) stays Japanese by default (diegetic, mostly unreadable at game resolution); item pictures,

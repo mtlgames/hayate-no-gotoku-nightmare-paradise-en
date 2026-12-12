@@ -1,0 +1,196 @@
+{
+ "source": "data/0114",
+ "entries": [
+  {
+   "id": "0114.000",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "あれ？\nここは？\nなんだか暖かいような……。",
+   "en": ""
+  },
+  {
+   "id": "0114.001",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2312,
+   "jp": "み、見るな！\nハヤテ！",
+   "en": ""
+  },
+  {
+   "id": "0114.002",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "わあ、お嬢様！\nなんで、目隠しするんですか！？",
+   "en": ""
+  },
+  {
+   "id": "0114.003",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 2304,
+   "jp": "女湯だから……ですね。",
+   "en": ""
+  },
+  {
+   "id": "0114.004",
+   "form": "msg",
+   "speaker": "(narrator/system)",
+   "voice": 2317,
+   "jp": "お見せできないのが残念です。",
+   "en": ""
+  },
+  {
+   "id": "0114.005",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2313,
+   "jp": "伊澄！\n次の場所だ！",
+   "en": ""
+  },
+  {
+   "id": "0114.006",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 2305,
+   "jp": "それでは……\n『マッハエンドロール』！",
+   "en": ""
+  },
+  {
+   "id": "0114.007",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "あれ？\nここ、ひょっとして現代ですか？",
+   "en": ""
+  },
+  {
+   "id": "0114.008",
+   "form": "msg",
+   "speaker": "Maria",
+   "voice": 2310,
+   "jp": "見つけたわよ。ハヤテくん。",
+   "en": ""
+  },
+  {
+   "id": "0114.009",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "マリアさん？",
+   "en": ""
+  },
+  {
+   "id": "0114.010",
+   "form": "msg",
+   "speaker": "Maria",
+   "voice": 2311,
+   "jp": "私はスイーパー。\nアナタは逃さないわよ！",
+   "en": ""
+  },
+  {
+   "id": "0114.011",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "ええ！",
+   "en": ""
+  },
+  {
+   "id": "0114.012",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2314,
+   "jp": "ん？\n一体、どういうことだ？",
+   "en": ""
+  },
+  {
+   "id": "0114.013",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 2306,
+   "jp": "どうやら、別の世界へ\nきてしまったようです……。",
+   "en": ""
+  },
+  {
+   "id": "0114.014",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "えええ！",
+   "en": ""
+  },
+  {
+   "id": "0114.015",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 2307,
+   "jp": "ど、どうしましょう……",
+   "en": ""
+  },
+  {
+   "id": "0114.016",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 2308,
+   "jp": "も、もう一回……。\n『マッハエンドロール』！",
+   "en": ""
+  },
+  {
+   "id": "0114.017",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "また、真っ暗だ。\nしかも、今度は動けませんよ！",
+   "en": ""
+  },
+  {
+   "id": "0114.018",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2315,
+   "jp": "私もだ。\nいったい、ここはどこだ！？",
+   "en": ""
+  },
+  {
+   "id": "0114.019",
+   "form": "msg",
+   "speaker": "(narrator/system)",
+   "voice": 2318,
+   "jp": "いしのなかにいる。",
+   "en": ""
+  },
+  {
+   "id": "0114.020",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "それじゃ、\nゲームオーバーじゃないですか！",
+   "en": ""
+  },
+  {
+   "id": "0114.021",
+   "form": "msg",
+   "speaker": "(narrator/system)",
+   "voice": 2319,
+   "jp": "ま、ＢＡＤ　ＥＮＤですから",
+   "en": ""
+  },
+  {
+   "id": "0114.022",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2316,
+   "jp": "なんとかならんのか？\n伊澄！",
+   "en": ""
+  },
+  {
+   "id": "0114.023",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 2309,
+   "jp": "体が動かせませんので……\n困りました……",
+   "en": ""
+  },
+  {
+   "id": "0114.024",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "そんなー！",
+   "en": ""
+  }
+ ]
+}

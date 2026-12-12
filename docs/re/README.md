@@ -13,11 +13,12 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | files.md | ISO, cmn.bin PAC, HED tables, .lba archives, free space, TTH textures | verified (growth by boot test) |
-| text.md | glyph-code encoding, font, cell table (`tbl/cells.txt`), `sce` bytecode, text ranges | verified (no offsets in scripts: static scan + growth boot test); header list values guessed as ids |
+| text.md | glyph-code encoding and pads, font, cell table (`tbl/cells.txt`), `sce` bytecode, messages, place names, string tables, EBOOT/SFO strings, speaker ids | verified (roundtrip + coverage tests `tests/test_text.py`; growth boot tests); header list values and speakers 7-255 guessed |
 | debug.md | debug tool: script loader warp, script manager, system/game data flags, items, book select, screen proofs | verified (regen of every scene from a cold boot) |
 | graphics.md (+ graphics_survey.tsv) | graphics-text survey: every texture, the tour, XMB, movies | done |
 
 Tools: `tools/lba.py` (archives), `tools/tth.py` (textures), `tools/font.py` (font cells, render), `tools/cells.py`
 (table), `tools/cellsheet.py` (check sheets), `tools/glyphmatch.py` (first-guess OCR), `tools/texdump.py` (survey),
 `tools/survey_prompts.py` (review prompts from sheets), `tools/sce.py` (script ops, jump scan, dump),
-`tools/pactext.py` (text runs and their addressing in non-script files).
+`tools/pactext.py` (text runs and their addressing in non-script files), `tools/text.py` (codec, every text slot,
+`script/` dump, insert, roundtrip/coverage check, speakers).

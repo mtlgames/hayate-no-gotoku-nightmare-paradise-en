@@ -1,0 +1,340 @@
+{
+ "source": "data/0223",
+ "entries": [
+  {
+   "id": "0223.000",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（さて、今日も\nヒナギクさんとの練習\nがんばろう。）",
+   "en": ""
+  },
+  {
+   "id": "0223.001",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "あっ、ヒナギクさん！",
+   "en": ""
+  },
+  {
+   "id": "0223.002",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4169,
+   "jp": "遅いわよ、ハヤテ君！",
+   "en": ""
+  },
+  {
+   "id": "0223.003",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "す、すみません……",
+   "en": ""
+  },
+  {
+   "id": "0223.004",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4170,
+   "jp": "ふふふ……なんてね\nさ、今日も一緒に練習しましょ。",
+   "en": ""
+  },
+  {
+   "id": "0223.005",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4171,
+   "jp": "大会まで、あと１週間しかないし\nそれまで、やれるだけのことは\nやらなくちゃね。",
+   "en": ""
+  },
+  {
+   "id": "0223.006",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "は……はい！",
+   "en": ""
+  },
+  {
+   "id": "0223.007",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（よかった……。\nヒナギクさん、怒っていたわけじゃ\nないみたいだ。）",
+   "en": ""
+  },
+  {
+   "id": "0223.008",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4172,
+   "jp": "さ、今日は\nコンビネーション周りを\n練習しましょう。",
+   "en": ""
+  },
+  {
+   "id": "0223.009",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "はい。",
+   "en": ""
+  },
+  {
+   "id": "0223.010",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4150,
+   "jp": "それじゃ、着替えてくるわね。",
+   "en": ""
+  },
+  {
+   "id": "0223.011",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "………。",
+   "en": ""
+  },
+  {
+   "id": "0223.012",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（なんだろう……\n何かふっきれたというか……）",
+   "en": ""
+  },
+  {
+   "id": "0223.013",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（さっきのヒナギクさん\nいつもとちょっと違ってた\nなんだろう、この違和感……）",
+   "en": ""
+  },
+  {
+   "id": "0223.014",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4151,
+   "jp": "ハヤテ君、行くわよ！",
+   "en": ""
+  },
+  {
+   "id": "0223.015",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "はいっ！",
+   "en": ""
+  },
+  {
+   "id": "0223.016",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4152,
+   "jp": "そうそう、良い感じよ\nそこは、前に出てボレーよ！",
+   "en": ""
+  },
+  {
+   "id": "0223.017",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "は、はい！\nこうですか？",
+   "en": ""
+  },
+  {
+   "id": "0223.018",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4153,
+   "jp": "うん、それじゃ、次は……\nそれっ！",
+   "en": ""
+  },
+  {
+   "id": "0223.019",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "あっ！",
+   "en": ""
+  },
+  {
+   "id": "0223.020",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4173,
+   "jp": "は、ハヤテ君！\n大丈夫！？",
+   "en": ""
+  },
+  {
+   "id": "0223.021",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（いたたた……転んだときに\n手首をひねってしまったみたいだ……）",
+   "en": ""
+  },
+  {
+   "id": "0223.022",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（でも、これは夢なんだし…\n僕さえガマンすれば……）",
+   "en": ""
+  },
+  {
+   "id": "0223.023",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（ヒナギクさんには迷惑\nかけられないしな。）",
+   "en": ""
+  },
+  {
+   "id": "0223.024",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "だ、大丈夫です\nちょっと、つまづいただけですから。",
+   "en": ""
+  },
+  {
+   "id": "0223.025",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4174,
+   "jp": "そ、そう？\nじゃあ、もう一度行くわよ？\nそれっ！",
+   "en": ""
+  },
+  {
+   "id": "0223.026",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "……ふぅ……はぁ……。",
+   "en": ""
+  },
+  {
+   "id": "0223.027",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4154,
+   "jp": "もう一本行くわよ、それっ！",
+   "en": ""
+  },
+  {
+   "id": "0223.028",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "たぁっ！",
+   "en": ""
+  },
+  {
+   "id": "0223.029",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4155,
+   "jp": "ハヤテ君、なんだか動きが\n鈍くなってきたわね。",
+   "en": ""
+  },
+  {
+   "id": "0223.030",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4175,
+   "jp": "少し、休憩しましょうか。",
+   "en": ""
+  },
+  {
+   "id": "0223.031",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "あ、はい。",
+   "en": ""
+  },
+  {
+   "id": "0223.032",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4157,
+   "jp": "はい、ハヤテ君。ジュース。",
+   "en": ""
+  },
+  {
+   "id": "0223.033",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "あっ、すみません、\nありがとうございます。",
+   "en": ""
+  },
+  {
+   "id": "0223.034",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4158,
+   "jp": "でも、どうしたの？\nそのテーピング……",
+   "en": ""
+  },
+  {
+   "id": "0223.035",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "えーと…こ、これは\n昨日、ヒナギクさんが言っていた\nケガの予防のためですよ、ははは。",
+   "en": ""
+  },
+  {
+   "id": "0223.036",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4159,
+   "jp": "ふーん……",
+   "en": ""
+  },
+  {
+   "id": "0223.037",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（本当は、少しでも\n痛みを軽減するためですけど……）",
+   "en": ""
+  },
+  {
+   "id": "0223.038",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4160,
+   "jp": "それじゃ\n練習を再開しましょうか？",
+   "en": ""
+  },
+  {
+   "id": "0223.039",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "はい",
+   "en": ""
+  },
+  {
+   "id": "0223.040",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4176,
+   "jp": "何とか私たちのダブルスも\n形にはなってきたかな？",
+   "en": ""
+  },
+  {
+   "id": "0223.041",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "ええ、練習の成果ですね。\nまあ、実際に試合をやってみないと\nわからないこともありますけど。",
+   "en": ""
+  },
+  {
+   "id": "0223.042",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4177,
+   "jp": "でも、私たち\n結構いいペアだと思わない？",
+   "en": ""
+  },
+  {
+   "id": "0223.043",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "はい！　僕もそう思います！",
+   "en": ""
+  },
+  {
+   "id": "0223.044",
+   "form": "msg",
+   "speaker": "(narrator/system)",
+   "voice": 4168,
+   "jp": "こうして、練習に明け暮れる\n毎日が過ぎ去り……\n大会当日の朝がやってきた。",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "source": "data/0231",
+ "entries": [
+  {
+   "id": "0231.000",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "いやー、ビックリしましたね。\nまさかあんな結末になるとは……。",
+   "en": ""
+  },
+  {
+   "id": "0231.001",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4287,
+   "jp": "まったく、お姉ちゃんたら……",
+   "en": ""
+  },
+  {
+   "id": "0231.002",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "……あ、そうだ！\n気になってたことがひとつ\nあるんですけど……。",
+   "en": ""
+  },
+  {
+   "id": "0231.003",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4288,
+   "jp": "なに？",
+   "en": ""
+  },
+  {
+   "id": "0231.004",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "豪華優勝賞品って\n何だったんですか？",
+   "en": ""
+  },
+  {
+   "id": "0231.005",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4289,
+   "jp": "豪華賞品なんて無いわよ。",
+   "en": ""
+  },
+  {
+   "id": "0231.006",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "え！？",
+   "en": ""
+  },
+  {
+   "id": "0231.007",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4290,
+   "jp": "あれは、お姉ちゃんの勘違い。",
+   "en": ""
+  },
+  {
+   "id": "0231.008",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4291,
+   "jp": "だいたい、賞品のために\nスポーツをするなんて不純じゃない。",
+   "en": ""
+  },
+  {
+   "id": "0231.009",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "それじゃ、僕らの優勝賞品は……",
+   "en": ""
+  },
+  {
+   "id": "0231.010",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4306,
+   "jp": "もちろん、無いけど……",
+   "en": ""
+  },
+  {
+   "id": "0231.011",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "ははは……。",
+   "en": ""
+  },
+  {
+   "id": "0231.012",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4307,
+   "jp": "でも、ハヤテくん\n何か欲しいものある？",
+   "en": ""
+  },
+  {
+   "id": "0231.013",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "んー……。",
+   "en": ""
+  },
+  {
+   "id": "0231.014",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "改まってそう言われると、\n……思いつきませんね。\nヒナギクさんは？",
+   "en": ""
+  },
+  {
+   "id": "0231.015",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4308,
+   "jp": "私？　うーん……。\n私もいらないわ。",
+   "en": ""
+  },
+  {
+   "id": "0231.016",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "どうしてですか？",
+   "en": ""
+  },
+  {
+   "id": "0231.017",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4309,
+   "jp": "だって……ハヤテ君と二人で優勝できて、\n今、とってもいい気持ちだから。",
+   "en": ""
+  },
+  {
+   "id": "0231.018",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4310,
+   "jp": "この気持ちだけで、\n十分かな。",
+   "en": ""
+  },
+  {
+   "id": "0231.019",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "ヒナギクさん……。",
+   "en": ""
+  },
+  {
+   "id": "0231.020",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "それは僕も同じ気持ちです",
+   "en": ""
+  },
+  {
+   "id": "0231.021",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4311,
+   "jp": "……え？",
+   "en": ""
+  },
+  {
+   "id": "0231.022",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "僕もヒナギクさんと\n一緒に過ごした一週間は\nとっても楽しかったです。",
+   "en": ""
+  },
+  {
+   "id": "0231.023",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "最後はあんなでしたけど…\nでも二人で優勝までできて、\n本当にありがとうございました",
+   "en": ""
+  },
+  {
+   "id": "0231.024",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4312,
+   "jp": "も、もう……\n改めて言われると\n照れるじゃない！",
+   "en": ""
+  },
+  {
+   "id": "0231.025",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "ははは……。",
+   "en": ""
+  },
+  {
+   "id": "0231.026",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4313,
+   "jp": "でも……、ハヤテ君。\n本当に、ありがとう。",
+   "en": ""
+  }
+ ]
+}

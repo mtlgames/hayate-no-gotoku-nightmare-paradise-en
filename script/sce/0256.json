@@ -1,0 +1,187 @@
+{
+ "source": "data/0256",
+ "entries": [
+  {
+   "id": "0256.000",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4584,
+   "jp": "咲夜さん。",
+   "en": ""
+  },
+  {
+   "id": "0256.001",
+   "form": "msg",
+   "speaker": "Sakuya",
+   "voice": 4597,
+   "jp": "なんや、どないしたん？",
+   "en": ""
+  },
+  {
+   "id": "0256.002",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4585,
+   "jp": "ありがとうございます。",
+   "en": ""
+  },
+  {
+   "id": "0256.003",
+   "form": "msg",
+   "speaker": "Sakuya",
+   "voice": 4598,
+   "jp": "あ、あほ！\nなんや照れるやないか！",
+   "en": ""
+  },
+  {
+   "id": "0256.004",
+   "form": "msg",
+   "speaker": "Sakuya",
+   "voice": 4599,
+   "jp": "さ、さっきもいうたやろ？\n豪華賞品のためやて！",
+   "en": ""
+  },
+  {
+   "id": "0256.005",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 4593,
+   "jp": "ハヤテさま\n試合再開の時間です。",
+   "en": ""
+  },
+  {
+   "id": "0256.006",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4586,
+   "jp": "あ、はい\nそれじゃ、咲夜さん\n僕、頑張ってきます！",
+   "en": ""
+  },
+  {
+   "id": "0256.007",
+   "form": "msg",
+   "speaker": "Sakuya",
+   "voice": 4600,
+   "jp": "期待して、待っとるで！",
+   "en": ""
+  },
+  {
+   "id": "0256.008",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4587,
+   "jp": "この咲夜さんがくれた\nラケットに誓って僕は頑張ります！",
+   "en": ""
+  },
+  {
+   "id": "0256.009",
+   "form": "msg",
+   "speaker": "Sakuya",
+   "voice": 4601,
+   "jp": "あ、アホ！　い、いきなり\n何をいいだすんや！",
+   "en": ""
+  },
+  {
+   "id": "0256.010",
+   "form": "msg",
+   "speaker": "Sakuya",
+   "voice": 4602,
+   "jp": "う、ウチは、豪華賞品に\n興味があるだけや！",
+   "en": ""
+  },
+  {
+   "id": "0256.011",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4588,
+   "jp": "ふふふ、そうですね。",
+   "en": ""
+  },
+  {
+   "id": "0256.012",
+   "form": "msg",
+   "speaker": "Sakuya",
+   "voice": 4603,
+   "jp": "がんばってな、ハヤテ。",
+   "en": ""
+  },
+  {
+   "id": "0256.013",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4589,
+   "jp": "え？",
+   "en": ""
+  },
+  {
+   "id": "0256.014",
+   "form": "msg",
+   "speaker": "Sakuya",
+   "voice": 4604,
+   "jp": "ほな、ウチは行くで！",
+   "en": ""
+  },
+  {
+   "id": "0256.015",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4590,
+   "jp": "あ、はい、咲夜さん\n僕、頑張ってきます！",
+   "en": ""
+  },
+  {
+   "id": "0256.016",
+   "form": "msg",
+   "speaker": "Sakuya",
+   "voice": 4600,
+   "jp": "期待して、待っとるで！",
+   "en": ""
+  },
+  {
+   "id": "0256.017",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 4594,
+   "jp": "えっと、それが何か……？",
+   "en": ""
+  },
+  {
+   "id": "0256.018",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4591,
+   "jp": "な、何でもないです……。",
+   "en": ""
+  },
+  {
+   "id": "0256.019",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 4595,
+   "jp": "えっと、それは\nいま、話すことなのでしょうか？。",
+   "en": ""
+  },
+  {
+   "id": "0256.020",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 4592,
+   "jp": "い、いえ……。",
+   "en": ""
+  },
+  {
+   "id": "0256.021",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 4596,
+   "jp": "そうですねぇ……。",
+   "en": ""
+  },
+  {
+   "id": "0256.022",
+   "form": "msg",
+   "jp": "（これのことだよな……きっと……）",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "source": "data/0106",
+ "entries": [
+  {
+   "id": "0106.000",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "ついにたどり着きましたね、\nお嬢様。",
+   "en": ""
+  },
+  {
+   "id": "0106.001",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2160,
+   "jp": "ああ、最後の戦いだ！",
+   "en": ""
+  },
+  {
+   "id": "0106.002",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2161,
+   "jp": "武装ーーーーーーー！",
+   "en": ""
+  },
+  {
+   "id": "0106.003",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2162,
+   "jp": "神姫ーーーーーー！！",
+   "en": ""
+  },
+  {
+   "id": "0106.004",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "お嬢様？",
+   "en": ""
+  },
+  {
+   "id": "0106.005",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2163,
+   "jp": "キミは宇宙を感じたことがあるか！？\n武装神姫ナギ！",
+   "en": ""
+  },
+  {
+   "id": "0106.006",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2164,
+   "jp": "最初っから、パワー全開で行くぞ！",
+   "en": ""
+  },
+  {
+   "id": "0106.007",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "はい、お嬢様！",
+   "en": ""
+  },
+  {
+   "id": "0106.008",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（とはいえ、\nやっぱり戦うのは僕なんだろうな。\nお嬢様は僕が守らないと！）",
+   "en": ""
+  },
+  {
+   "id": "0106.009",
+   "form": "msg",
+   "speaker": "(narrator/system)",
+   "voice": 2155,
+   "jp": "フッフッフ……。\nよくぞ、ここまで来た。\n勇者ナギ、そして騎士ハヤテ。",
+   "en": ""
+  },
+  {
+   "id": "0106.010",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2165,
+   "jp": "何ぃ！",
+   "en": ""
+  },
+  {
+   "id": "0106.011",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "まさか！",
+   "en": ""
+  },
+  {
+   "id": "0106.012",
+   "form": "msg",
+   "speaker": "(narrator/system)",
+   "voice": 2156,
+   "jp": "天の声とは世を忍ぶ仮の姿、\n我こそ、この世界を統べる魔王その人よ。\nさあ見せてやろう、我が姿を！",
+   "en": ""
+  },
+  {
+   "id": "0106.013",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2166,
+   "jp": "獅子座流星ぐーん！",
+   "en": ""
+  },
+  {
+   "id": "0106.014",
+   "form": "msg",
+   "speaker": "(narrator/system)",
+   "voice": 2157,
+   "jp": "ぶらああああぉう！",
+   "en": ""
+  },
+  {
+   "id": "0106.015",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "魔王を一撃で！？\nお、お嬢様！？",
+   "en": ""
+  },
+  {
+   "id": "0106.016",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2167,
+   "jp": "ひとつ言い忘れていたが。",
+   "en": ""
+  },
+  {
+   "id": "0106.017",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2168,
+   "jp": "変身一回につきポイントが入り、\nポイントカードが満タンになると、\n敵を一撃で倒す必殺技が手に入るのだ。",
+   "en": ""
+  },
+  {
+   "id": "0106.018",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "無駄に変身してた訳じゃないんですね。",
+   "en": ""
+  },
+  {
+   "id": "0106.019",
+   "form": "msg",
+   "speaker": "(narrator/system)",
+   "voice": 2171,
+   "jp": "何だよ、その後付け設定。",
+   "en": ""
+  },
+  {
+   "id": "0106.020",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2169,
+   "jp": "もう復活したのか。\nでは、もう一発。\n獅子座……。",
+   "en": ""
+  },
+  {
+   "id": "0106.021",
+   "form": "msg",
+   "speaker": "(narrator/system)",
+   "voice": 2172,
+   "jp": "いやいやいや、\n魔王はもうヤメ。\n今は普通の天の声です。",
+   "en": ""
+  },
+  {
+   "id": "0106.022",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "と、いうことは？",
+   "en": ""
+  },
+  {
+   "id": "0106.023",
+   "form": "msg",
+   "speaker": "Nagi",
+   "voice": 2170,
+   "jp": "ウム！\nエンディングだ！",
+   "en": ""
+  }
+ ]
+}

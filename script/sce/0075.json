@@ -1,0 +1,2399 @@
+{
+ "source": "data/0075",
+ "entries": [
+  {
+   "id": "0075.000",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 636,
+   "jp": "ここがあの子の夢の中？\nでも、とくに何も変わらないような……。",
+   "en": ""
+  },
+  {
+   "id": "0075.001",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 891,
+   "jp": "どうしたらいいんでしょうか\n僕は……？",
+   "en": ""
+  },
+  {
+   "id": "0075.002",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（でも……思い出します……こんな時……）",
+   "en": ""
+  },
+  {
+   "id": "0075.003",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（お嬢さまたちの、六つの夢物語……\n今までその中で、いろんな冒険を\n繰り広げましたけど）",
+   "en": ""
+  },
+  {
+   "id": "0075.004",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（お嬢さまやみなさんが\n夢の中で僕を助けてくれた。\nその中で一番、僕を助けてくれた人……）",
+   "en": ""
+  },
+  {
+   "id": "0075.005",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（そして今、一番ここにいて欲しい人を……）",
+   "en": ""
+  },
+  {
+   "id": "0075.006",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（その人は……！）",
+   "en": ""
+  },
+  {
+   "id": "0075.007",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1170,
+   "jp": "……ハヤテ君？",
+   "en": ""
+  },
+  {
+   "id": "0075.008",
+   "form": "msg",
+   "speaker": "Ayumu",
+   "voice": 1154,
+   "jp": "どうしたの？",
+   "en": ""
+  },
+  {
+   "id": "0075.009",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1171,
+   "jp": "今、ハヤテ君の声が聞こえたの。",
+   "en": ""
+  },
+  {
+   "id": "0075.010",
+   "form": "msg",
+   "speaker": "Ayumu",
+   "voice": 1155,
+   "jp": "本当に？\n私には何も聞こえなかったけど……。",
+   "en": ""
+  },
+  {
+   "id": "0075.011",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1172,
+   "jp": "ううん、\nあれは絶対にハヤテくんの声よ。\n聞き間違えるわけがないもの。",
+   "en": ""
+  },
+  {
+   "id": "0075.012",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（ヒナギクさん……）",
+   "en": ""
+  },
+  {
+   "id": "0075.013",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1173,
+   "jp": "ハヤテくん、どこにいるの！？",
+   "en": ""
+  },
+  {
+   "id": "0075.014",
+   "form": "msg",
+   "speaker": "Ayumu",
+   "voice": 1156,
+   "jp": "私には聞こえないけど、\nヒナさんには聞こえるんだね！？",
+   "en": ""
+  },
+  {
+   "id": "0075.015",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1174,
+   "jp": "うん！\n声はどこから……\nあっ、本の中！",
+   "en": ""
+  },
+  {
+   "id": "0075.016",
+   "form": "msg",
+   "speaker": "Ayumu",
+   "voice": 1157,
+   "jp": "ヒナさん行ってあげて、早く！",
+   "en": ""
+  },
+  {
+   "id": "0075.017",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1175,
+   "jp": "え？",
+   "en": ""
+  },
+  {
+   "id": "0075.018",
+   "form": "msg",
+   "speaker": "Ayumu",
+   "voice": 1158,
+   "jp": "ハヤテ君が呼んでるんでしょ！？\nだったら…急がないと！",
+   "en": ""
+  },
+  {
+   "id": "0075.019",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1176,
+   "jp": "ありがとう、歩……\n必ず戻ってくるから！",
+   "en": ""
+  },
+  {
+   "id": "0075.020",
+   "form": "msg",
+   "speaker": "Ayumu",
+   "voice": 1159,
+   "jp": "うん！",
+   "en": ""
+  },
+  {
+   "id": "0075.021",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1177,
+   "jp": "待ってて、ハヤテ君！",
+   "en": ""
+  },
+  {
+   "id": "0075.022",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1160,
+   "jp": "……ヒナギクさん。",
+   "en": ""
+  },
+  {
+   "id": "0075.023",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 929,
+   "jp": "何をしてもだめじゃ。\nおぬしを助けてくれる人なぞおらん。\n一緒にいられるのはわちきだけじゃ……。",
+   "en": ""
+  },
+  {
+   "id": "0075.024",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1161,
+   "jp": "そんな……\nヒナギクさん……！",
+   "en": ""
+  },
+  {
+   "id": "0075.025",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1178,
+   "jp": "ハヤテ君ーっ！",
+   "en": ""
+  },
+  {
+   "id": "0075.026",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 893,
+   "jp": "……え？",
+   "en": ""
+  },
+  {
+   "id": "0075.027",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 930,
+   "jp": "何……？",
+   "en": ""
+  },
+  {
+   "id": "0075.028",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1179,
+   "jp": "お待たせ、ハヤテ君！",
+   "en": ""
+  },
+  {
+   "id": "0075.029",
+   "form": "msg",
+   "speaker": "(misc)",
+   "voice": 924,
+   "jp": "えっ！",
+   "en": ""
+  },
+  {
+   "id": "0075.030",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1162,
+   "jp": "ヒナギクさん、どうして……",
+   "en": ""
+  },
+  {
+   "id": "0075.031",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 932,
+   "jp": "なんでじゃ！？\nここはわちきの夢、なんで貴様が\nこられるのじゃ！？",
+   "en": ""
+  },
+  {
+   "id": "0075.032",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1180,
+   "jp": "なんでって……\nハヤテ君に呼ばれたから。",
+   "en": ""
+  },
+  {
+   "id": "0075.033",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 933,
+   "jp": "そ……それだけかえ！？",
+   "en": ""
+  },
+  {
+   "id": "0075.034",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1181,
+   "jp": "それ以上の理由、\nいらないと思うんだけど？",
+   "en": ""
+  },
+  {
+   "id": "0075.035",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 896,
+   "jp": "だ、そうですよ。",
+   "en": ""
+  },
+  {
+   "id": "0075.036",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 934,
+   "jp": "だ、誰が来たって一緒じゃ！\nハヤテは絶対に夢から出さん！\nハヤテはわちきのもんじゃ！",
+   "en": ""
+  },
+  {
+   "id": "0075.037",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1182,
+   "jp": "ハヤテ君があなたのもの？\n何を言ってるの、\nハヤテ君はあなたの所有物じゃないのよ！",
+   "en": ""
+  },
+  {
+   "id": "0075.038",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 935,
+   "jp": "フン、まあよい。どうせ、\nぬしもわちきの夢から出られんのじゃ、\nわちきの夢の脇役を務めるがよい！",
+   "en": ""
+  },
+  {
+   "id": "0075.039",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 936,
+   "jp": "それとも、ここに引きこもって、\n自分の夢の続きを見るかえ？",
+   "en": ""
+  },
+  {
+   "id": "0075.040",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1183,
+   "jp": "夢の続き……？\nんー、それはお断りね",
+   "en": ""
+  },
+  {
+   "id": "0075.041",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1184,
+   "jp": "いくら楽しくっても、あの夢は\nしょせんあなたの作った\n夢だもの。",
+   "en": ""
+  },
+  {
+   "id": "0075.042",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1185,
+   "jp": "夢は自分で見るもの。\nそれがわかってない\nあなたの夢なんて",
+   "en": ""
+  },
+  {
+   "id": "0075.043",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1186,
+   "jp": "もう２度と見たくないわね。",
+   "en": ""
+  },
+  {
+   "id": "0075.044",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 1236,
+   "jp": "なんじゃとー！",
+   "en": ""
+  },
+  {
+   "id": "0075.045",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1187,
+   "jp": "じゃあ聞くけど、\nあなたはどうして\n物語を作っているの？",
+   "en": ""
+  },
+  {
+   "id": "0075.046",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 1237,
+   "jp": "わちきだって、物語が好きじゃからに\n決まっておろう！",
+   "en": ""
+  },
+  {
+   "id": "0075.047",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1188,
+   "jp": "……本当にそうかしら？",
+   "en": ""
+  },
+  {
+   "id": "0075.048",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 939,
+   "jp": "どういう意味じゃ？",
+   "en": ""
+  },
+  {
+   "id": "0075.049",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1189,
+   "jp": "あなたの物語は、\nいつも現実に戻りたがってた\nような気がするんだけど。",
+   "en": ""
+  },
+  {
+   "id": "0075.050",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 940,
+   "jp": "……何！？",
+   "en": ""
+  },
+  {
+   "id": "0075.051",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1190,
+   "jp": "私の夢は、ハッピーエンドだった。\nハヤテ君と二人で頑張って\nまわりのみんなにも助けられて、",
+   "en": ""
+  },
+  {
+   "id": "0075.052",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1191,
+   "jp": "テニス大会で\n見事、優勝できたんだから。",
+   "en": ""
+  },
+  {
+   "id": "0075.053",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1192,
+   "jp": "あなたも、幸せな物語を\nどこかで望んでいたんじゃないの？",
+   "en": ""
+  },
+  {
+   "id": "0075.054",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 897,
+   "jp": "僕もそう思います。\nあなたの物語を\nいくつも見てきましたけど……。",
+   "en": ""
+  },
+  {
+   "id": "0075.055",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 898,
+   "jp": "本の外に出て、いろんな事を見て、\n楽しんで……",
+   "en": ""
+  },
+  {
+   "id": "0075.056",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 899,
+   "jp": "それってあなたの望み、\nそのものだと思いますけど。",
+   "en": ""
+  },
+  {
+   "id": "0075.057",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 743,
+   "jp": "……違う！",
+   "en": ""
+  },
+  {
+   "id": "0075.058",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 744,
+   "jp": "物語は物語じゃ、\nわちきのことなぞ、関係ありんせん！",
+   "en": ""
+  },
+  {
+   "id": "0075.059",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 657,
+   "jp": "じゃあ、どうしてお嬢様たちを\n夢の中に招いたんですか？",
+   "en": ""
+  },
+  {
+   "id": "0075.060",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 745,
+   "jp": "そ、それはぁ……。",
+   "en": ""
+  },
+  {
+   "id": "0075.061",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1193,
+   "jp": "寂しかったのね？",
+   "en": ""
+  },
+  {
+   "id": "0075.062",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 1238,
+   "jp": "ちがう！　\nわちきは寂しくなんぞありんせん！",
+   "en": ""
+  },
+  {
+   "id": "0075.063",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 747,
+   "jp": "わちきは一人でいいんじゃ！\n夢の中だけでいいんじゃ！",
+   "en": ""
+  },
+  {
+   "id": "0075.064",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 748,
+   "jp": "だって……だって……\n出られないんじゃから……",
+   "en": ""
+  },
+  {
+   "id": "0075.065",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 749,
+   "jp": "わちきは出られないんじゃーーーー！",
+   "en": ""
+  },
+  {
+   "id": "0075.066",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 942,
+   "jp": "ぬしらは、ずーっとそこにいたらええ！",
+   "en": ""
+  },
+  {
+   "id": "0075.067",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 659,
+   "jp": "あの子が……！",
+   "en": ""
+  },
+  {
+   "id": "0075.068",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1194,
+   "jp": "本になった！",
+   "en": ""
+  },
+  {
+   "id": "0075.069",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 752,
+   "jp": "絶交じゃーーーー！",
+   "en": ""
+  },
+  {
+   "id": "0075.070",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1249,
+   "jp": "待ってくださーーーい！！！",
+   "en": ""
+  },
+  {
+   "id": "0075.071",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 661,
+   "jp": "本が飛んでいってしまいました。",
+   "en": ""
+  },
+  {
+   "id": "0075.072",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1163,
+   "jp": "どうしましょう、ヒナギクさん……？",
+   "en": ""
+  },
+  {
+   "id": "0075.073",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1195,
+   "jp": "探しましょう！",
+   "en": ""
+  },
+  {
+   "id": "0075.074",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 901,
+   "jp": "そうですけど、でも……。",
+   "en": ""
+  },
+  {
+   "id": "0075.075",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 943,
+   "jp": "…………ん……",
+   "en": ""
+  },
+  {
+   "id": "0075.076",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 944,
+   "jp": "……好かん……",
+   "en": ""
+  },
+  {
+   "id": "0075.077",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 944,
+   "jp": "……好かん……",
+   "en": ""
+  },
+  {
+   "id": "0075.078",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 902,
+   "jp": "だめです、\n書庫のあちこちから声が聞こえて……\nどこにいるかぜんぜん分かりません！",
+   "en": ""
+  },
+  {
+   "id": "0075.079",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1196,
+   "jp": "こういうときは\n二人のコンビネーションを\n活かせばいいんじゃないの？",
+   "en": ""
+  },
+  {
+   "id": "0075.080",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 903,
+   "jp": "え？",
+   "en": ""
+  },
+  {
+   "id": "0075.081",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1197,
+   "jp": "私たち、\n夢のなかでいくつも困難を\n乗り越えたコンビじゃない。",
+   "en": ""
+  },
+  {
+   "id": "0075.082",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1198,
+   "jp": "きっとここでも\n二人で協力すれば……！",
+   "en": ""
+  },
+  {
+   "id": "0075.083",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1164,
+   "jp": "……そうですね、\nわかりました！",
+   "en": ""
+  },
+  {
+   "id": "0075.084",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1199,
+   "jp": "耳を澄まして……",
+   "en": ""
+  },
+  {
+   "id": "0075.085",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1165,
+   "jp": "声の場所を……",
+   "en": ""
+  },
+  {
+   "id": "0075.086",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1200,
+   "jp": "……",
+   "en": ""
+  },
+  {
+   "id": "0075.087",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1166,
+   "jp": "……",
+   "en": ""
+  },
+  {
+   "id": "0075.088",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1201,
+   "jp": "こっちよ、ハヤテ君！",
+   "en": ""
+  },
+  {
+   "id": "0075.089",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 753,
+   "jp": "『どうして……？』",
+   "en": ""
+  },
+  {
+   "id": "0075.090",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 754,
+   "jp": "『どうしてお外に出ちゃ、\nいけないの……？』",
+   "en": ""
+  },
+  {
+   "id": "0075.091",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 755,
+   "jp": "『みんな、私の体が弱いからって……\nかわいそうだって……！』",
+   "en": ""
+  },
+  {
+   "id": "0075.092",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 756,
+   "jp": "『私、何ともないよ？』",
+   "en": ""
+  },
+  {
+   "id": "0075.093",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 757,
+   "jp": "『お父様やお母様は\nわかってくれないけど……』",
+   "en": ""
+  },
+  {
+   "id": "0075.094",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 758,
+   "jp": "『私、元気になれるんだから……！』",
+   "en": ""
+  },
+  {
+   "id": "0075.095",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 759,
+   "jp": "『なのに……』",
+   "en": ""
+  },
+  {
+   "id": "0075.096",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 760,
+   "jp": "『どうして……！』",
+   "en": ""
+  },
+  {
+   "id": "0075.097",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 761,
+   "jp": "『ここっていろんなご本があるんだよ？』",
+   "en": ""
+  },
+  {
+   "id": "0075.098",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 762,
+   "jp": "『体が弱いからって、\nお外には出してもらえないけど……\nでも、平気だよ？』",
+   "en": ""
+  },
+  {
+   "id": "0075.099",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 763,
+   "jp": "『だって、本にはお外の\nいろんな事が描いてあって、\n何でも勉強する事ができて……』",
+   "en": ""
+  },
+  {
+   "id": "0075.100",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 764,
+   "jp": "『寂しくないもの。』",
+   "en": ""
+  },
+  {
+   "id": "0075.101",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 765,
+   "jp": "『………………』",
+   "en": ""
+  },
+  {
+   "id": "0075.102",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 766,
+   "jp": "『本当に……寂しくないから……』",
+   "en": ""
+  },
+  {
+   "id": "0075.103",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 767,
+   "jp": "『本当に……』",
+   "en": ""
+  },
+  {
+   "id": "0075.104",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 663,
+   "jp": "あ……本、あった……！",
+   "en": ""
+  },
+  {
+   "id": "0075.105",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 768,
+   "jp": "『誰……？』",
+   "en": ""
+  },
+  {
+   "id": "0075.106",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 769,
+   "jp": "『何だ、じいやか……。』",
+   "en": ""
+  },
+  {
+   "id": "0075.107",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 664,
+   "jp": "え……！？",
+   "en": ""
+  },
+  {
+   "id": "0075.108",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 907,
+   "jp": "あなたは……ミカゲさん？\nでも、言葉遣いが……？",
+   "en": ""
+  },
+  {
+   "id": "0075.109",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 770,
+   "jp": "『これは私の作った、物語……』",
+   "en": ""
+  },
+  {
+   "id": "0075.110",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 771,
+   "jp": "『新しい、物語……』",
+   "en": ""
+  },
+  {
+   "id": "0075.111",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 772,
+   "jp": "『物語の中なら……私は外に出られる……』",
+   "en": ""
+  },
+  {
+   "id": "0075.112",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 773,
+   "jp": "『ううん、外より楽しい世界で、\nいろいろな事ができる……』",
+   "en": ""
+  },
+  {
+   "id": "0075.113",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 774,
+   "jp": "『だから、私は物語を作るの……』",
+   "en": ""
+  },
+  {
+   "id": "0075.114",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 946,
+   "jp": "『この世界にいた……証に……\n私の世界を……作るの……』",
+   "en": ""
+  },
+  {
+   "id": "0075.115",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 776,
+   "jp": "『……作る……の……』",
+   "en": ""
+  },
+  {
+   "id": "0075.116",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 666,
+   "jp": "ど、どうしたんですか！\nしっかり……！？",
+   "en": ""
+  },
+  {
+   "id": "0075.117",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1202,
+   "jp": "ハヤテ君、気をつけて！\nそれは幻よ！",
+   "en": ""
+  },
+  {
+   "id": "0075.118",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 908,
+   "jp": "幻……？",
+   "en": ""
+  },
+  {
+   "id": "0075.119",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 947,
+   "jp": "それが、わちき……",
+   "en": ""
+  },
+  {
+   "id": "0075.120",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 667,
+   "jp": "……！？",
+   "en": ""
+  },
+  {
+   "id": "0075.121",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 948,
+   "jp": "六つのころから体が弱くての、\nずっと家の中に閉じ込められておった……\nじゃから……",
+   "en": ""
+  },
+  {
+   "id": "0075.122",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 949,
+   "jp": "わちきは屋敷の中で\nたくさんの物語を読んで……\n夢を見るしかなかったんじゃ……",
+   "en": ""
+  },
+  {
+   "id": "0075.123",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 781,
+   "jp": "そんで、わちきは自分の物語を書き始めた……。",
+   "en": ""
+  },
+  {
+   "id": "0075.124",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 782,
+   "jp": "いくつも、いくつも書いて……\n楽しかったの……",
+   "en": ""
+  },
+  {
+   "id": "0075.125",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 783,
+   "jp": "物語の中なら、わちきは何でもできる……\n何でも作れるんじゃ……",
+   "en": ""
+  },
+  {
+   "id": "0075.126",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 668,
+   "jp": "だから……物語の中に\n入ってしまったんですか？",
+   "en": ""
+  },
+  {
+   "id": "0075.127",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 784,
+   "jp": "そうじゃ……わちきは物語の中に入って、\nえらく楽しゅうて、じゃから……\n入ったまま、外のことを忘れてしもうた。",
+   "en": ""
+  },
+  {
+   "id": "0075.128",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 785,
+   "jp": "そんで、わちきはずっと、遊び続けた……。",
+   "en": ""
+  },
+  {
+   "id": "0075.129",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 786,
+   "jp": "ずっと、ずっとこの本の中で……。",
+   "en": ""
+  },
+  {
+   "id": "0075.130",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 787,
+   "jp": "そして、ハヤテよ……。",
+   "en": ""
+  },
+  {
+   "id": "0075.131",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 950,
+   "jp": "ぬしは、わちきが認めたんじゃ、\nわちきの物語の主として。",
+   "en": ""
+  },
+  {
+   "id": "0075.132",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 789,
+   "jp": "じゃから、一緒におってくりゃれ。\nずっと一緒に……。",
+   "en": ""
+  },
+  {
+   "id": "0075.133",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 790,
+   "jp": "一緒に物語を作って、\n一緒にそん中で遊んで……。",
+   "en": ""
+  },
+  {
+   "id": "0075.134",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 791,
+   "jp": "ずっと、わちきのハヤテでおってくりゃれ。",
+   "en": ""
+  },
+  {
+   "id": "0075.135",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1203,
+   "jp": "それはあなたのわがままよ。",
+   "en": ""
+  },
+  {
+   "id": "0075.136",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1167,
+   "jp": "ヒナギクさん……。",
+   "en": ""
+  },
+  {
+   "id": "0075.137",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1204,
+   "jp": "誰かに側にいてほしいなら、\nまずはそこから出てきなさい。",
+   "en": ""
+  },
+  {
+   "id": "0075.138",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1205,
+   "jp": "それに……\nこんなに息のあったパートナーを",
+   "en": ""
+  },
+  {
+   "id": "0075.139",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1206,
+   "jp": "そう簡単に、渡す訳にはいかないわ。",
+   "en": ""
+  },
+  {
+   "id": "0075.140",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1167,
+   "jp": "ヒナギクさん……。",
+   "en": ""
+  },
+  {
+   "id": "0075.141",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1207,
+   "jp": "それに、あなたにだって\n心配してくれる人がいるでしょう？",
+   "en": ""
+  },
+  {
+   "id": "0075.142",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 792,
+   "jp": "おらん！",
+   "en": ""
+  },
+  {
+   "id": "0075.143",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 793,
+   "jp": "わちきには……そんなん……おらんのじゃ。",
+   "en": ""
+  },
+  {
+   "id": "0075.144",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 794,
+   "jp": "そんなん……おらん……。",
+   "en": ""
+  },
+  {
+   "id": "0075.145",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 795,
+   "jp": "わちきは、一人じゃ……\nわちきのこと、想うてくれる者なんぞ……！",
+   "en": ""
+  },
+  {
+   "id": "0075.146",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 639,
+   "jp": "そんなことありません！",
+   "en": ""
+  },
+  {
+   "id": "0075.147",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 796,
+   "jp": "おらんのじゃ！",
+   "en": ""
+  },
+  {
+   "id": "0075.148",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 671,
+   "jp": "あ、あれ！？",
+   "en": ""
+  },
+  {
+   "id": "0075.149",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 910,
+   "jp": "足が動きません……っていうか！",
+   "en": ""
+  },
+  {
+   "id": "0075.150",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1208,
+   "jp": "足元が……凍ってる！？",
+   "en": ""
+  },
+  {
+   "id": "0075.151",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 797,
+   "jp": "誰も……誰も……",
+   "en": ""
+  },
+  {
+   "id": "0075.152",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 673,
+   "jp": "ま、待ってください、ちょっとぉ！？",
+   "en": ""
+  },
+  {
+   "id": "0075.153",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 798,
+   "jp": "おらんのじゃーーーー！",
+   "en": ""
+  },
+  {
+   "id": "0075.154",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1209,
+   "jp": "きゃああああ！",
+   "en": ""
+  },
+  {
+   "id": "0075.155",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1252,
+   "jp": "わぁぁぁーーー！",
+   "en": ""
+  },
+  {
+   "id": "0075.156",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 675,
+   "jp": "か……体が……動かない……",
+   "en": ""
+  },
+  {
+   "id": "0075.157",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 676,
+   "jp": "それに……すごく、寒く……て……！",
+   "en": ""
+  },
+  {
+   "id": "0075.158",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 677,
+   "jp": "………………",
+   "en": ""
+  },
+  {
+   "id": "0075.159",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 678,
+   "jp": "とても……寂しいです……。",
+   "en": ""
+  },
+  {
+   "id": "0075.160",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1210,
+   "jp": "これは……\nあの子の心……？",
+   "en": ""
+  },
+  {
+   "id": "0075.161",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 800,
+   "jp": "『わかってた……。』",
+   "en": ""
+  },
+  {
+   "id": "0075.162",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 679,
+   "jp": "えっ……",
+   "en": ""
+  },
+  {
+   "id": "0075.163",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 801,
+   "jp": "『わかってた……そんなの……。』",
+   "en": ""
+  },
+  {
+   "id": "0075.164",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 802,
+   "jp": "『思い出してたもの……』",
+   "en": ""
+  },
+  {
+   "id": "0075.165",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 803,
+   "jp": "『全部……あの物語は私の想い。』",
+   "en": ""
+  },
+  {
+   "id": "0075.166",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 804,
+   "jp": "『全部……外に出たいって……もっと、\nもっと……いろんな事がしてみたいって……\n私の想い……』",
+   "en": ""
+  },
+  {
+   "id": "0075.167",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 1134,
+   "jp": "『ナギの物語は……\n外に出て、思いきり遊びたいという\n私の願望……。』",
+   "en": ""
+  },
+  {
+   "id": "0075.168",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 953,
+   "jp": "『マリアの物語は……私の家族……\nお父様、お母様への愛情……。』",
+   "en": ""
+  },
+  {
+   "id": "0075.169",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 955,
+   "jp": "『咲夜の物語は……\n友達を大切にしたい……\n友情……。』",
+   "en": ""
+  },
+  {
+   "id": "0075.170",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 956,
+   "jp": "『伊澄の物語は……\nいろんな物を見たい……\n好奇心……。』",
+   "en": ""
+  },
+  {
+   "id": "0075.171",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 957,
+   "jp": "『歩の物語は……\nロマンティックな冒険がしたい……\n探究心……。』",
+   "en": ""
+  },
+  {
+   "id": "0075.172",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 1240,
+   "jp": "『そして、ヒナギクの物語は……\n思いっきり体を動かして\n競い合いたいという競争心……。』",
+   "en": ""
+  },
+  {
+   "id": "0075.173",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 811,
+   "jp": "『そう、全部私の想いを託した……\nそんな物語たちだったわ……』",
+   "en": ""
+  },
+  {
+   "id": "0075.174",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 680,
+   "jp": "……やっぱり、そうだったんですね……",
+   "en": ""
+  },
+  {
+   "id": "0075.175",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1211,
+   "jp": "あの子の話し方が……\n変わった……。",
+   "en": ""
+  },
+  {
+   "id": "0075.176",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 813,
+   "jp": "『でも……、\n思い出したくなかった……！』",
+   "en": ""
+  },
+  {
+   "id": "0075.177",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 682,
+   "jp": "どうして！？",
+   "en": ""
+  },
+  {
+   "id": "0075.178",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 814,
+   "jp": "『……物語は物語……本当じゃないもの。』",
+   "en": ""
+  },
+  {
+   "id": "0075.179",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 815,
+   "jp": "『どんなに想いを込めても、\n物語を書いても……\nそれが本当にかなうわけ、ないもの……！』",
+   "en": ""
+  },
+  {
+   "id": "0075.180",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 683,
+   "jp": "こ、氷が、厚く……！",
+   "en": ""
+  },
+  {
+   "id": "0075.181",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 816,
+   "jp": "わちきには……\nどこにも居場所などありはせぬ……。",
+   "en": ""
+  },
+  {
+   "id": "0075.182",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 817,
+   "jp": "目が覚めても、一人で屋敷の中……\n外になんぞ出してもらえんかった……",
+   "en": ""
+  },
+  {
+   "id": "0075.183",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 818,
+   "jp": "夢の中は、最初はよかった……",
+   "en": ""
+  },
+  {
+   "id": "0075.184",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 819,
+   "jp": "けど、\nそこにおるんはわちきだけ……",
+   "en": ""
+  },
+  {
+   "id": "0075.185",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 820,
+   "jp": "どんなに他の子を呼んでも、\nそいで仲良うなれるはずもない……\nわちきは物語を見とる、そんだけじゃ……",
+   "en": ""
+  },
+  {
+   "id": "0075.186",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 821,
+   "jp": "だから、忘れとった……、\nわちきが一人なんを。\n覚えとると、辛うて辛うて……",
+   "en": ""
+  },
+  {
+   "id": "0075.187",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 822,
+   "jp": "自分で忘れとうて……忘れとったんじゃ……！",
+   "en": ""
+  },
+  {
+   "id": "0075.188",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 684,
+   "jp": "ちょっと……それじゃ……！",
+   "en": ""
+  },
+  {
+   "id": "0075.189",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 685,
+   "jp": "どうして、僕を閉じ込めようと\nするんですか！？",
+   "en": ""
+  },
+  {
+   "id": "0075.190",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 686,
+   "jp": "僕だって、あなたにとっては\n他の人でしょう！？\n一緒にいてもどうしようもないですよ！",
+   "en": ""
+  },
+  {
+   "id": "0075.191",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 823,
+   "jp": "……おぬしは違う！",
+   "en": ""
+  },
+  {
+   "id": "0075.192",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 824,
+   "jp": "おぬしの心、見たんじゃ……",
+   "en": ""
+  },
+  {
+   "id": "0075.193",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 825,
+   "jp": "心の奥にしまっとった辛さ、\n悲しさ、いろいろあった……\nわちきと一緒じゃ……。",
+   "en": ""
+  },
+  {
+   "id": "0075.194",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 826,
+   "jp": "わちきのこと、\nわかってくれるんじゃないかって。",
+   "en": ""
+  },
+  {
+   "id": "0075.195",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 827,
+   "jp": "だから、一緒におってくりゃれ……。\nずっと、ずっと……",
+   "en": ""
+  },
+  {
+   "id": "0075.196",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 687,
+   "jp": "あなたの気持ち、わかります……\nっていうか、\nわかりたいとは思います……けどっ……",
+   "en": ""
+  },
+  {
+   "id": "0075.197",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 688,
+   "jp": "夢の中に閉じ込めるのは\nやっぱりいけない事なんじゃないかと、\nそうでしょ、ね！",
+   "en": ""
+  },
+  {
+   "id": "0075.198",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 828,
+   "jp": "うるさーい！",
+   "en": ""
+  },
+  {
+   "id": "0075.199",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 689,
+   "jp": "わぁぁっ！？",
+   "en": ""
+  },
+  {
+   "id": "0075.200",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 690,
+   "jp": "ま……ますます氷が\n厚くなっちゃいました……。",
+   "en": ""
+  },
+  {
+   "id": "0075.201",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 691,
+   "jp": "……このままじゃ……\n本当に、閉じ込められたまま……！",
+   "en": ""
+  },
+  {
+   "id": "0075.202",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 692,
+   "jp": "というか……寒くて\n凍えそうなんですけど……！",
+   "en": ""
+  },
+  {
+   "id": "0075.203",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 829,
+   "jp": "お願いじゃ……。",
+   "en": ""
+  },
+  {
+   "id": "0075.204",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 667,
+   "jp": "……！？",
+   "en": ""
+  },
+  {
+   "id": "0075.205",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 960,
+   "jp": "わちきとおってくりゃれ……\n夢の中なら、いい子でおるから……\nおぬしの望むまんまの物語を書くから！",
+   "en": ""
+  },
+  {
+   "id": "0075.206",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 961,
+   "jp": "金持ちでも、勇者でも、\nおぬしの望むまんまの役で、\nええんじゃから……。",
+   "en": ""
+  },
+  {
+   "id": "0075.207",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 831,
+   "jp": "じゃから、一人にせんでくれ……！",
+   "en": ""
+  },
+  {
+   "id": "0075.208",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1212,
+   "jp": "さっきから黙って\n聞いてたら……",
+   "en": ""
+  },
+  {
+   "id": "0075.209",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 962,
+   "jp": "……何じゃ。",
+   "en": ""
+  },
+  {
+   "id": "0075.210",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1213,
+   "jp": "全部、あなたの都合じゃない！",
+   "en": ""
+  },
+  {
+   "id": "0075.211",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1214,
+   "jp": "ハヤテ君や他のみんなの気持ちは\nどうなるの！",
+   "en": ""
+  },
+  {
+   "id": "0075.212",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 694,
+   "jp": "うわぁぁぁ！",
+   "en": ""
+  },
+  {
+   "id": "0075.213",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 832,
+   "jp": "認めん、\nそんなん……絶対……絶対に！",
+   "en": ""
+  },
+  {
+   "id": "0075.214",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 912,
+   "jp": "あの、冷たい、ていうか苦しいです……\n早く、出して………！",
+   "en": ""
+  },
+  {
+   "id": "0075.215",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 913,
+   "jp": "だから寒いですぅーーーーー……！！",
+   "en": ""
+  },
+  {
+   "id": "0075.216",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 1241,
+   "jp": "うるさい、うるさい、うるさぁーい！",
+   "en": ""
+  },
+  {
+   "id": "0075.217",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1215,
+   "jp": "………………",
+   "en": ""
+  },
+  {
+   "id": "0075.218",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1215,
+   "jp": "………………",
+   "en": ""
+  },
+  {
+   "id": "0075.219",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1216,
+   "jp": "もうやめなさいっ！！！！！",
+   "en": ""
+  },
+  {
+   "id": "0075.220",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 964,
+   "jp": "ええっ！？",
+   "en": ""
+  },
+  {
+   "id": "0075.221",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 914,
+   "jp": "こ、氷に、ヒビが！？",
+   "en": ""
+  },
+  {
+   "id": "0075.222",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1217,
+   "jp": "あなたの気持ち、\nわからなくはないわ。\n……でも！",
+   "en": ""
+  },
+  {
+   "id": "0075.223",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1218,
+   "jp": "ハヤテ君は……",
+   "en": ""
+  },
+  {
+   "id": "0075.224",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 965,
+   "jp": "そんな……",
+   "en": ""
+  },
+  {
+   "id": "0075.225",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1219,
+   "jp": "夢でも現実でも……",
+   "en": ""
+  },
+  {
+   "id": "0075.226",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 966,
+   "jp": "いや……",
+   "en": ""
+  },
+  {
+   "id": "0075.227",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1220,
+   "jp": "私にとって……いえ",
+   "en": ""
+  },
+  {
+   "id": "0075.228",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 1140,
+   "jp": "そんなん、いやじゃ……。",
+   "en": ""
+  },
+  {
+   "id": "0075.229",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1221,
+   "jp": "私たちにとって\n最高のパートナーなんだから！！",
+   "en": ""
+  },
+  {
+   "id": "0075.230",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 737,
+   "jp": "…………",
+   "en": ""
+  },
+  {
+   "id": "0075.231",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 967,
+   "jp": "いや……いやじゃ……わちき……\nまた……一人ぼっち……",
+   "en": ""
+  },
+  {
+   "id": "0075.232",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1222,
+   "jp": "ハヤテ君、\n私に言えるのはここまで。",
+   "en": ""
+  },
+  {
+   "id": "0075.233",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1223,
+   "jp": "あとは、ハヤテ君が\nあの子に言ってあげて。",
+   "en": ""
+  },
+  {
+   "id": "0075.234",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1168,
+   "jp": "わかりました、ヒナギクさん。\nあの……ミカゲさんの気持ち、分かります。",
+   "en": ""
+  },
+  {
+   "id": "0075.235",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 917,
+   "jp": "でも、今は……\n好きになれそうなんです。",
+   "en": ""
+  },
+  {
+   "id": "0075.236",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 918,
+   "jp": "僕の周りには大切に思える人が\nたくさんいますから……。",
+   "en": ""
+  },
+  {
+   "id": "0075.237",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1043,
+   "jp": "それに……",
+   "en": ""
+  },
+  {
+   "id": "0075.238",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1169,
+   "jp": "ヒナギクさんが、僕を必要としてくれるから！",
+   "en": ""
+  },
+  {
+   "id": "0075.239",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1045,
+   "jp": "僕たちを現実に帰して下さい！！！",
+   "en": ""
+  },
+  {
+   "id": "0075.240",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 968,
+   "jp": "……………",
+   "en": ""
+  },
+  {
+   "id": "0075.241",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 969,
+   "jp": "……暖かい……",
+   "en": ""
+  },
+  {
+   "id": "0075.242",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 839,
+   "jp": "……暖かかった……",
+   "en": ""
+  },
+  {
+   "id": "0075.243",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 840,
+   "jp": "何だか、すごく……暖かかった……",
+   "en": ""
+  },
+  {
+   "id": "0075.244",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 841,
+   "jp": "そうだ……",
+   "en": ""
+  },
+  {
+   "id": "0075.245",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 842,
+   "jp": "いつも感じてた……こんな想い……",
+   "en": ""
+  },
+  {
+   "id": "0075.246",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 741,
+   "jp": "………………",
+   "en": ""
+  },
+  {
+   "id": "0075.247",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 845,
+   "jp": "ああ……そっか……",
+   "en": ""
+  },
+  {
+   "id": "0075.248",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 846,
+   "jp": "想ってくれる人……いたんだ……。",
+   "en": ""
+  },
+  {
+   "id": "0075.249",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 847,
+   "jp": "『寂しくて泣いていた私を\nいつも心配してくれてた、執事のじいや……』",
+   "en": ""
+  },
+  {
+   "id": "0075.250",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 848,
+   "jp": "お父様とお母様も……ずっと忙しくて、\n一緒にいられなかったけど……私を\n想ってくれてないわけじゃなかった……",
+   "en": ""
+  },
+  {
+   "id": "0075.251",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 849,
+   "jp": "それなのに……私は……",
+   "en": ""
+  },
+  {
+   "id": "0075.252",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 850,
+   "jp": "……ごめんなさい……",
+   "en": ""
+  },
+  {
+   "id": "0075.253",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 851,
+   "jp": "戻りたい……大切な人の所に……",
+   "en": ""
+  },
+  {
+   "id": "0075.254",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 737,
+   "jp": "…………",
+   "en": ""
+  },
+  {
+   "id": "0075.255",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 852,
+   "jp": "だめ……戻っても……私……",
+   "en": ""
+  },
+  {
+   "id": "0075.256",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 700,
+   "jp": "大丈夫、\nあなたは自分で外に出られますから……",
+   "en": ""
+  },
+  {
+   "id": "0075.257",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 853,
+   "jp": "本当に……？",
+   "en": ""
+  },
+  {
+   "id": "0075.258",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1224,
+   "jp": "そうね。あなたの物語\nなかなか面白かったもの。",
+   "en": ""
+  },
+  {
+   "id": "0075.259",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 854,
+   "jp": "そう……そうかな……。",
+   "en": ""
+  },
+  {
+   "id": "0075.260",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 855,
+   "jp": "大好きだったじいやも、\nそう言ってくれてた……。",
+   "en": ""
+  },
+  {
+   "id": "0075.261",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 702,
+   "jp": "だから……あなたの世界で……\n本当にあなたが大切にしている\n人たちの所で……。",
+   "en": ""
+  },
+  {
+   "id": "0075.262",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1225,
+   "jp": "さあ、目を覚まして……。",
+   "en": ""
+  },
+  {
+   "id": "0075.263",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 856,
+   "jp": "……！",
+   "en": ""
+  },
+  {
+   "id": "0075.264",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 857,
+   "jp": "そうだ……思い出した……",
+   "en": ""
+  },
+  {
+   "id": "0075.265",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 1273,
+   "jp": "『……その名前……』",
+   "en": ""
+  },
+  {
+   "id": "0075.266",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 859,
+   "jp": "『私の、本当の………』",
+   "en": ""
+  },
+  {
+   "id": "0075.267",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 970,
+   "jp": "目覚める時間……？",
+   "en": ""
+  },
+  {
+   "id": "0075.268",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 704,
+   "jp": "ええ、そうですよ。",
+   "en": ""
+  },
+  {
+   "id": "0075.269",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 971,
+   "jp": "……やっぱり……。\n本当は、戻りたかった……。",
+   "en": ""
+  },
+  {
+   "id": "0075.270",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1226,
+   "jp": "ところで……。\nこんなことツッコむのも何だけど、\nしゃべり方、変わってるわよ？",
+   "en": ""
+  },
+  {
+   "id": "0075.271",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 862,
+   "jp": "あ、あ、あ！\nほ、本当は戻りたかったんじゃ！",
+   "en": ""
+  },
+  {
+   "id": "0075.272",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 706,
+   "jp": "別に言い直さなくても。",
+   "en": ""
+  },
+  {
+   "id": "0075.273",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 972,
+   "jp": "だってだってだって！\nそういう役がやりたかったんだもん！",
+   "en": ""
+  },
+  {
+   "id": "0075.274",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1227,
+   "jp": "やりたいと思うのは勝手だけど、\n人に迷惑かけちゃ\nダメでしょ？",
+   "en": ""
+  },
+  {
+   "id": "0075.275",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1228,
+   "jp": "そんな人のところに\n本当のハッピーエンドなんて\n訪れるわけないんだもの。",
+   "en": ""
+  },
+  {
+   "id": "0075.276",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 973,
+   "jp": "これからは、素直な自分にならなきゃ。",
+   "en": ""
+  },
+  {
+   "id": "0075.277",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 708,
+   "jp": "はい、元のあなたに戻らないと。",
+   "en": ""
+  },
+  {
+   "id": "0075.278",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 1146,
+   "jp": "……じいやみたいだね、ハヤテ。",
+   "en": ""
+  },
+  {
+   "id": "0075.279",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 1242,
+   "jp": "それにヒナギク……ありがとう。",
+   "en": ""
+  },
+  {
+   "id": "0075.280",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1229,
+   "jp": "いえいえ、どういたしまして。\n何だかんだいっても、\n楽しませてもらっちゃったし。",
+   "en": ""
+  },
+  {
+   "id": "0075.281",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 865,
+   "jp": "みんなに言っといてね、ごめんねって……。",
+   "en": ""
+  },
+  {
+   "id": "0075.282",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 866,
+   "jp": "あ……",
+   "en": ""
+  },
+  {
+   "id": "0075.283",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 976,
+   "jp": "もう一つ、ごめんね、二人とも。",
+   "en": ""
+  },
+  {
+   "id": "0075.284",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 868,
+   "jp": "起きたら、みんな忘れちゃうんだ……\nこれは夢だもの。",
+   "en": ""
+  },
+  {
+   "id": "0075.285",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 869,
+   "jp": "だから、みんなにお礼も、\n謝る事もできない……。",
+   "en": ""
+  },
+  {
+   "id": "0075.286",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 870,
+   "jp": "私も、もう会えないかもしれないし……\nううん、会ったとしても、もう分からないし。",
+   "en": ""
+  },
+  {
+   "id": "0075.287",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 871,
+   "jp": "私も、忘れちゃうから……。",
+   "en": ""
+  },
+  {
+   "id": "0075.288",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 709,
+   "jp": "大丈夫ですよ。",
+   "en": ""
+  },
+  {
+   "id": "0075.289",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1230,
+   "jp": "うん。",
+   "en": ""
+  },
+  {
+   "id": "0075.290",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 872,
+   "jp": "えっ？",
+   "en": ""
+  },
+  {
+   "id": "0075.291",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1231,
+   "jp": "私、何だかあなたのこと、\nずっと覚えていられるような\n気がするのよね。",
+   "en": ""
+  },
+  {
+   "id": "0075.292",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 1243,
+   "jp": "ヒナギク、ハヤテ……。",
+   "en": ""
+  },
+  {
+   "id": "0075.293",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1050,
+   "jp": "だから、きっとまた会えます……。",
+   "en": ""
+  },
+  {
+   "id": "0075.294",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 874,
+   "jp": "うん……！",
+   "en": ""
+  },
+  {
+   "id": "0075.295",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 875,
+   "jp": "私も……忘れない……忘れないから……！",
+   "en": ""
+  },
+  {
+   "id": "0075.296",
+   "form": "msg",
+   "speaker": "Mikage?",
+   "voice": 1149,
+   "jp": "大好きだよ……二人とも……！",
+   "en": ""
+  },
+  {
+   "id": "0075.297",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1232,
+   "jp": "私、忘れないわ……。",
+   "en": ""
+  },
+  {
+   "id": "0075.298",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1233,
+   "jp": "一生懸命にボールを追いかけた日々を\nそして、私のために頑張ってくれる人が\nいること……。",
+   "en": ""
+  },
+  {
+   "id": "0075.299",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1234,
+   "jp": "絶対に忘れない……。",
+   "en": ""
+  }
+ ]
+}

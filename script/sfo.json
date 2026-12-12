@@ -1,0 +1,13 @@
+{
+ "source": "PSP_GAME/PARAM.SFO",
+ "entries": [
+  {
+   "id": "sfo.TITLE",
+   "form": "utf8",
+   "max": 127,
+   "jp": "ハヤテのごとく！！ナイトメアパラダイス",
+   "en": "",
+   "notes": "XMB game title (firmware font)"
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "source": "data/0228",
+ "entries": [
+  {
+   "id": "0228.000",
+   "form": "msg",
+   "speaker": "Izumi?",
+   "voice": 4271,
+   "jp": "それでは、ハヤ太君の\n治療が終わったから\n試合再開だよ〜！",
+   "en": ""
+  },
+  {
+   "id": "0228.001",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "それじゃ、行きますよ\nマリアさん！",
+   "en": ""
+  },
+  {
+   "id": "0228.002",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（ぐっ……手首が\n悲嗚を上げている……）",
+   "en": ""
+  },
+  {
+   "id": "0228.003",
+   "form": "msg",
+   "speaker": "Maria",
+   "voice": 4277,
+   "jp": "手首、痛そうですね、ハヤテ君。\nでも……",
+   "en": ""
+  },
+  {
+   "id": "0228.004",
+   "form": "msg",
+   "speaker": "Maria",
+   "voice": 4278,
+   "jp": "神聖な勝負で、手を抜くわけには\nいきません！",
+   "en": ""
+  },
+  {
+   "id": "0228.005",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4262,
+   "jp": "（ハヤテ君のためにも……\nここで、決めるっ！）",
+   "en": ""
+  },
+  {
+   "id": "0228.006",
+   "form": "msg",
+   "speaker": "Izumi?",
+   "voice": 4272,
+   "jp": "おおーっと♪\nヒナちゃんの強烈な\nスマッシュ〜〜〜！",
+   "en": ""
+  },
+  {
+   "id": "0228.007",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4263,
+   "jp": "やったわ、ハヤテ君\nこれで、マッチポイントよ！",
+   "en": ""
+  },
+  {
+   "id": "0228.008",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "はい！",
+   "en": ""
+  },
+  {
+   "id": "0228.009",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "しかし、そろそろ僕の手首も\n限界のようです……",
+   "en": ""
+  },
+  {
+   "id": "0228.010",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "おそらく……次の一球しか\n持ちそうにありません。",
+   "en": ""
+  },
+  {
+   "id": "0228.011",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "だから、次のサーブに\n僕は……！\n僕のすべてを賭けます！",
+   "en": ""
+  },
+  {
+   "id": "0228.012",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4253,
+   "jp": "ハヤテ君……",
+   "en": ""
+  },
+  {
+   "id": "0228.013",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4264,
+   "jp": "私、ハヤテ君を信じる……\nだから、次の一球で試合を決めて！",
+   "en": ""
+  },
+  {
+   "id": "0228.014",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "はい、まかせてください！",
+   "en": ""
+  },
+  {
+   "id": "0228.015",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "この一球に、すべてを込めて……\nはぁあああっ！！",
+   "en": ""
+  },
+  {
+   "id": "0228.016",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "唸れ、決死の執事サァーーーーブ！",
+   "en": ""
+  },
+  {
+   "id": "0228.017",
+   "form": "msg",
+   "speaker": "Izumi?",
+   "voice": 4273,
+   "jp": "フォルトー♪",
+   "en": ""
+  },
+  {
+   "id": "0228.018",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "え！？",
+   "en": ""
+  },
+  {
+   "id": "0228.019",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4265,
+   "jp": "あ………。",
+   "en": ""
+  },
+  {
+   "id": "0228.020",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "……………は、ははは",
+   "en": ""
+  },
+  {
+   "id": "0228.021",
+   "form": "msg",
+   "speaker": "(narrator/system)",
+   "voice": 4280,
+   "jp": "フォルトとは要するに\nサーブを失敗したから、もう一度\n打たなきゃいけないってことなのだ",
+   "en": ""
+  },
+  {
+   "id": "0228.022",
+   "form": "msg",
+   "speaker": "Izumi?",
+   "voice": 4274,
+   "jp": "どーしたのハヤ太くん？\nセカンドサーブをどーぞ♪",
+   "en": ""
+  },
+  {
+   "id": "0228.023",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "……は、はい。",
+   "en": ""
+  },
+  {
+   "id": "0228.024",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4266,
+   "jp": "落ち着いてハヤテ君！\n軽いボールでも良いから…\nとにかく打って！",
+   "en": ""
+  },
+  {
+   "id": "0228.025",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4267,
+   "jp": "相手のコートに入れてくれたら\n後は…私に任せて！",
+   "en": ""
+  },
+  {
+   "id": "0228.026",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "わ、分かりました！\nヒナギクさんを信じます！",
+   "en": ""
+  },
+  {
+   "id": "0228.027",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "行きます！",
+   "en": ""
+  },
+  {
+   "id": "0228.028",
+   "form": "msg",
+   "speaker": "Yukiji?",
+   "voice": 4281,
+   "jp": "てりゃああああああ！",
+   "en": ""
+  },
+  {
+   "id": "0228.029",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "へ？",
+   "en": ""
+  },
+  {
+   "id": "0228.030",
+   "form": "msg",
+   "speaker": "Yukiji?",
+   "voice": 4282,
+   "jp": "こんなヘナチョコサーブ、\n私が打ち返してあげるわよーっ！",
+   "en": ""
+  },
+  {
+   "id": "0228.031",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "か、桂先生っ！？",
+   "en": ""
+  },
+  {
+   "id": "0228.032",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4268,
+   "jp": "お、お姉ちゃんっ！？",
+   "en": ""
+  },
+  {
+   "id": "0228.033",
+   "form": "msg",
+   "speaker": "Yukiji?",
+   "voice": 4283,
+   "jp": "優勝するのはぁぁ！！\nこの私だぁああああああ！！",
+   "en": ""
+  },
+  {
+   "id": "0228.034",
+   "form": "msg",
+   "speaker": "Yukiji?",
+   "voice": 4284,
+   "jp": "きまったぁああああああ！！",
+   "en": ""
+  },
+  {
+   "id": "0228.035",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "……",
+   "en": ""
+  },
+  {
+   "id": "0228.036",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 4269,
+   "jp": "……",
+   "en": ""
+  },
+  {
+   "id": "0228.037",
+   "form": "msg",
+   "speaker": "Maria",
+   "voice": 4279,
+   "jp": "……",
+   "en": ""
+  },
+  {
+   "id": "0228.038",
+   "form": "msg",
+   "speaker": "Isumi",
+   "voice": 4270,
+   "jp": "……",
+   "en": ""
+  },
+  {
+   "id": "0228.039",
+   "form": "msg",
+   "speaker": "Yukiji?",
+   "voice": 4285,
+   "jp": "あれ？　どうしたの？",
+   "en": ""
+  },
+  {
+   "id": "0228.040",
+   "form": "msg",
+   "speaker": "Izumi?",
+   "voice": 4275,
+   "jp": "え、えーっと……。\n第三者がボールに触れちゃったから……",
+   "en": ""
+  },
+  {
+   "id": "0228.041",
+   "form": "msg",
+   "speaker": "Izumi?",
+   "voice": 4276,
+   "jp": "ハヤ太くん、ヒナちゃんペアの\nポイント！　ゲームセットで\n二人が優勝ーーーーー♪",
+   "en": ""
+  },
+  {
+   "id": "0228.042",
+   "form": "msg",
+   "speaker": "Yukiji?",
+   "voice": 4286,
+   "jp": "えええええーっ！？",
+   "en": ""
+  }
+ ]
+}

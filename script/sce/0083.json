@@ -1,0 +1,259 @@
+{
+ "source": "data/0083",
+ "entries": [
+  {
+   "id": "0083.000",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1686,
+   "jp": "ハヤテくん、行くわよー！",
+   "en": ""
+  },
+  {
+   "id": "0083.001",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1687,
+   "jp": "それっ！",
+   "en": ""
+  },
+  {
+   "id": "0083.002",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1675,
+   "jp": "はいっ！",
+   "en": ""
+  },
+  {
+   "id": "0083.003",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1688,
+   "jp": "相変わらずテニス上手よね、\nハヤテ君。",
+   "en": ""
+  },
+  {
+   "id": "0083.004",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1676,
+   "jp": "いえいえ、\nヒナギクさんほどでは…",
+   "en": ""
+  },
+  {
+   "id": "0083.005",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1689,
+   "jp": "ん？　なんか\n余裕の発言ね……。",
+   "en": ""
+  },
+  {
+   "id": "0083.006",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1690,
+   "jp": "ハヤテ君。次は本気で行くから\n気をつけてね。",
+   "en": ""
+  },
+  {
+   "id": "0083.007",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1677,
+   "jp": "え？　いや！\nそんなつもりじゃ…！",
+   "en": ""
+  },
+  {
+   "id": "0083.008",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1691,
+   "jp": "ふふふ。冗談よ。\n今日は気楽に\nテニスを楽しみましょう。",
+   "en": ""
+  },
+  {
+   "id": "0083.009",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1678,
+   "jp": "はい。僕も本気で勝負するより\nヒナギクさんと\nラリーを楽しみたい気分です。",
+   "en": ""
+  },
+  {
+   "id": "0083.010",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1692,
+   "jp": "たまにはいいわね。こういうのも。\n私、いっつも本気で\n勝負しちゃうから……",
+   "en": ""
+  },
+  {
+   "id": "0083.011",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1693,
+   "jp": "ラリーを楽しむっていうのは、\nあまり考えたことなかったかも。",
+   "en": ""
+  },
+  {
+   "id": "0083.012",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1679,
+   "jp": "ヒナギクさんは\nすごく真面目な方で\n僕も尊敬してますけど、",
+   "en": ""
+  },
+  {
+   "id": "0083.013",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1680,
+   "jp": "いつも、全力で\n何かにぶつかっていますから。",
+   "en": ""
+  },
+  {
+   "id": "0083.014",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1681,
+   "jp": "時には、肩の力を抜くことがあっても\nいいんじゃないかなって思います。",
+   "en": ""
+  },
+  {
+   "id": "0083.015",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1694,
+   "jp": "うーん……。\n肩の力を抜く……かぁ。",
+   "en": ""
+  },
+  {
+   "id": "0083.016",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1695,
+   "jp": "む…難しそうね……。",
+   "en": ""
+  },
+  {
+   "id": "0083.017",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1682,
+   "jp": "……いや、\nそんなに難しいとは思えませんけど……",
+   "en": ""
+  },
+  {
+   "id": "0083.018",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1683,
+   "jp": "ま、まあでも、無理に\nっていうわけじゃありませんから。",
+   "en": ""
+  },
+  {
+   "id": "0083.019",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1696,
+   "jp": "ううん、\nせっかくハヤテ君が\n言ってくれたんだから、",
+   "en": ""
+  },
+  {
+   "id": "0083.020",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1697,
+   "jp": "力抜いてやってみるわ。",
+   "en": ""
+  },
+  {
+   "id": "0083.021",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1684,
+   "jp": "ははは……",
+   "en": ""
+  },
+  {
+   "id": "0083.022",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1698,
+   "jp": "それじゃ行くわよー。",
+   "en": ""
+  },
+  {
+   "id": "0083.023",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1687,
+   "jp": "それっ！",
+   "en": ""
+  },
+  {
+   "id": "0083.024",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1699,
+   "jp": "あ、あれ？",
+   "en": ""
+  },
+  {
+   "id": "0083.025",
+   "form": "msg",
+   "speaker": "Hayate",
+   "voice": 1685,
+   "jp": "あ、あの、ヒナギクさん、\nそれはあまりにも力を\n抜きすぎではないかと……。",
+   "en": ""
+  },
+  {
+   "id": "0083.026",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1700,
+   "jp": "う……、\nわ、わかってるわよー。",
+   "en": ""
+  },
+  {
+   "id": "0083.027",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1701,
+   "jp": "肩の力を抜くって\nやっぱり難しいわね……。",
+   "en": ""
+  },
+  {
+   "id": "0083.028",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1702,
+   "jp": "こうなったら\n肩の力が抜けるまで\n頑張るんだから！",
+   "en": ""
+  },
+  {
+   "id": "0083.029",
+   "form": "msg",
+   "speaker": "Hinagiku",
+   "voice": 1703,
+   "jp": "いくわよーっ！",
+   "en": ""
+  },
+  {
+   "id": "0083.030",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（いつも全力で頑張る\nヒナギクさんだから、\n逆に難しいんだろうな）",
+   "en": ""
+  },
+  {
+   "id": "0083.031",
+   "form": "msg",
+   "speaker": "Hayate",
+   "jp": "（でも、何だか、\nこういうのも楽しいですね。）",
+   "en": ""
+  }
+ ]
+}

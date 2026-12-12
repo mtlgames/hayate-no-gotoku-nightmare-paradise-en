@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import check_rom  # noqa: E402
 import iso9660  # noqa: E402
 import lba  # noqa: E402
+import text  # noqa: E402
 
 ORIG = ROOT / "rom" / "hayate_np.iso"
 OUT = ROOT / "build" / "hayate_np_en.iso"
@@ -37,16 +38,19 @@ def reader(iso):
 
 
 def apply_edits(cmn, archives):
-    """Edit the unpacked files in place; return the names of the archives changed. No edits yet (phase 3)."""
-    return set()
+    """Edit the unpacked files in place; return (cmn bytes, names of the archives changed).
+    Text: every script/ entry with a non-empty `en` (tools/text.py apply). The EBOOT strings need the re-signed
+    EBOOT (phase 7); English glyphs need the phase 5 font."""
+    cmn, changed, _ = text.apply(cmn, archives, text.load_docs(), lambda e: e.get("en") or None)
+    return cmn, changed
 
 
 def build(out=OUT, repack_all=False, iso=ORIG):
     read = reader(iso)
     cmn = read("cmn.bin")
     archives = lba.files(read=read)
-    changed = apply_edits(cmn, archives)
-    names = set(lba.ARCHIVES) if repack_all else changed
+    cmn, changed = apply_edits(cmn, archives)
+    names = set(lba.ARCHIVES) if repack_all else changed - {"cmn"}  # "cmn": only cmn.bin's own text changed
     repl = lba.pack(cmn, {n: archives[n] for n in names})
     if not repack_all and not changed:
         repl.pop(lba.ISO_DATA + "cmn.bin")
