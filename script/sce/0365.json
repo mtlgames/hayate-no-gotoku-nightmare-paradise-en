@@ -7,7 +7,7 @@
    "speaker": "Nagi",
    "voice": 6196,
    "jp": "お、落ちてしまうではないか！\n気をつけるのだ！",
-   "en": ""
+   "en": "I-I'm going to fall, you know! Be careful!"
   },
   {
    "id": "0365.001",
@@ -15,7 +15,7 @@
    "speaker": "Maria",
    "voice": 6193,
    "jp": "ハヤテ君、助けてください！",
-   "en": ""
+   "en": "Hayate-kun, please help us!"
   },
   {
    "id": "0365.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 6189,
    "jp": "お嬢様とマリアさんを\n助けなきゃいけないのに……\nこれじゃ防戦一方だ……",
-   "en": ""
+   "en": "I have to save Milady and Maria-san,\nbut... all I can do is defend like this..."
   },
   {
    "id": "0365.003",
@@ -31,7 +31,7 @@
    "speaker": "Hayate",
    "voice": 6156,
    "jp": "だけど……\n相手は巨大ロボット……",
-   "en": ""
+   "en": "But... my opponent is a giant robot..."
   },
   {
    "id": "0365.004",
@@ -39,7 +39,7 @@
    "speaker": "Hayate",
    "voice": 6157,
    "jp": "どうすれば……！？",
-   "en": ""
+   "en": "What should I do...?!"
   },
   {
    "id": "0365.005",
@@ -55,19 +55,19 @@
    "speaker": "Nagi",
    "voice": 6197,
    "jp": "は、ハヤテなんとかするのだ！",
-   "en": ""
+   "en": "H-Hayate, do something!"
   },
   {
    "id": "0365.007",
    "form": "msg",
    "jp": "（まずは、どちらかを\n助け出すところからだ……）",
-   "en": ""
+   "en": "(First, I have to rescue one of them...)"
   },
   {
    "id": "0365.008",
    "form": "msg",
    "jp": "（問題は、どっちから\n助け出すか……）",
-   "en": ""
+   "en": "(The question is, which\none to rescue first...)"
   },
   {
    "id": "0365.009",
@@ -75,7 +75,7 @@
    "speaker": "Hayate",
    "voice": 4512,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0365.010",
@@ -83,7 +83,7 @@
    "speaker": "Hayate",
    "voice": 6190,
    "jp": "よしっ！\nここは、お嬢様の執事として\nお嬢様から助けます！！",
-   "en": ""
+   "en": "All right! As Milady's butler,\nI'll save Milady first!!"
   },
   {
    "id": "0365.011",
@@ -91,7 +91,7 @@
    "speaker": "Hayate",
    "voice": 6161,
    "jp": "でやあああーーーーー！！！",
-   "en": ""
+   "en": "Hyaaaaaah!!!"
   },
   {
    "id": "0365.012",
@@ -99,7 +99,7 @@
    "speaker": "Isumi",
    "voice": 6172,
    "jp": "まぁ……！",
-   "en": ""
+   "en": "My...!"
   },
   {
    "id": "0365.013",
@@ -107,7 +107,7 @@
    "speaker": "Nagi",
    "voice": 6198,
    "jp": "おお！　と、飛んだ……！",
-   "en": ""
+   "en": "Ohh! H-He jumped...!"
   },
   {
    "id": "0365.014",
@@ -115,7 +115,7 @@
    "speaker": "Hayate",
    "voice": 6162,
    "jp": "必殺……シャイニングストライク\n執事キーーーック！",
-   "en": ""
+   "en": "Special move... Shining\nStrike Butler Kiiiick!"
   },
   {
    "id": "0365.015",
@@ -123,7 +123,7 @@
    "speaker": "Hayate",
    "voice": 6163,
    "jp": "…………くっ！？",
-   "en": ""
+   "en": "......Kh?!"
   },
   {
    "id": "0365.016",
@@ -131,7 +131,7 @@
    "speaker": "(enemy)",
    "voice": 6151,
    "jp": "フフフフ……",
-   "en": ""
+   "en": "Heh heh heh heh..."
   },
   {
    "id": "0365.017",
@@ -139,7 +139,7 @@
    "speaker": "Hayate",
    "voice": 6164,
    "jp": "くっ……だめ、なのか！？",
-   "en": ""
+   "en": "Kh... It's no good?!"
   },
   {
    "id": "0365.018",
@@ -147,7 +147,7 @@
    "speaker": "(enemy)",
    "voice": 6152,
    "jp": "そんなキック\nこの鋼鉄製のボディに効果……",
-   "en": ""
+   "en": "A kick like that won't\nwork on this steel body..."
   },
   {
    "id": "0365.019",
@@ -155,7 +155,7 @@
    "speaker": "(enemy)",
    "voice": 6153,
    "jp": "あれ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0365.020",
@@ -163,7 +163,7 @@
    "speaker": "(enemy)",
    "voice": 6154,
    "jp": "か、胴体が折れたぁぁぁーー！",
-   "en": ""
+   "en": "M-My torso snappeeed!"
   },
   {
    "id": "0365.021",
@@ -171,7 +171,7 @@
    "speaker": "Maria",
    "voice": 6195,
    "jp": "あ…………！",
-   "en": ""
+   "en": "Ah......!"
   },
   {
    "id": "0365.022",
@@ -179,7 +179,7 @@
    "speaker": "Nagi",
    "voice": 6199,
    "jp": "な、何がおこったのだ！",
-   "en": ""
+   "en": "Wh-What just happened?!"
   },
   {
    "id": "0365.023",
@@ -187,7 +187,7 @@
    "speaker": "Hayate",
    "voice": 6165,
    "jp": "いけないっ！　このままだと\n二人とも落ちてしまう！！",
-   "en": ""
+   "en": "Oh no! At this rate, they'll both fall!!"
   },
   {
    "id": "0365.024",
@@ -195,7 +195,7 @@
    "speaker": "Hayate",
    "voice": 6166,
    "jp": "二人を助けないと！",
-   "en": ""
+   "en": "I have to save them both!"
   },
   {
    "id": "0365.025",
@@ -203,7 +203,7 @@
    "speaker": "Hayate",
    "voice": 6191,
    "jp": "よしっ！\nここは、名探偵の助手として\nマリアさんから助けます！！",
-   "en": ""
+   "en": "All right! As the great detective's\nassistant, I'll save Maria-san first!!"
   },
   {
    "id": "0365.026",
@@ -211,7 +211,7 @@
    "speaker": "Hayate",
    "voice": 6161,
    "jp": "でやあああーーーーー！！！",
-   "en": ""
+   "en": "Hyaaaaaah!!!"
   },
   {
    "id": "0365.027",
@@ -219,7 +219,7 @@
    "speaker": "Isumi",
    "voice": 6172,
    "jp": "まぁ……！",
-   "en": ""
+   "en": "My...!"
   },
   {
    "id": "0365.028",
@@ -227,7 +227,7 @@
    "speaker": "Nagi",
    "voice": 6198,
    "jp": "おお！　と、飛んだ……！",
-   "en": ""
+   "en": "Ohh! H-He jumped...!"
   },
   {
    "id": "0365.029",
@@ -235,7 +235,7 @@
    "speaker": "Hayate",
    "voice": 6162,
    "jp": "必殺……シャイニングストライク\n執事キーーーック！",
-   "en": ""
+   "en": "Special move... Shining\nStrike Butler Kiiiick!"
   },
   {
    "id": "0365.030",
@@ -243,7 +243,7 @@
    "speaker": "Hayate",
    "voice": 6163,
    "jp": "…………くっ！？",
-   "en": ""
+   "en": "......Kh?!"
   },
   {
    "id": "0365.031",
@@ -251,7 +251,7 @@
    "speaker": "(enemy)",
    "voice": 6151,
    "jp": "フフフフ……",
-   "en": ""
+   "en": "Heh heh heh heh..."
   },
   {
    "id": "0365.032",
@@ -259,7 +259,7 @@
    "speaker": "Hayate",
    "voice": 6164,
    "jp": "くっ……だめ、なのか！？",
-   "en": ""
+   "en": "Kh... It's no good?!"
   },
   {
    "id": "0365.033",
@@ -267,7 +267,7 @@
    "speaker": "(enemy)",
    "voice": 6152,
    "jp": "そんなキック\nこの鋼鉄製のボディに効果……",
-   "en": ""
+   "en": "A kick like that won't\nwork on this steel body..."
   },
   {
    "id": "0365.034",
@@ -275,7 +275,7 @@
    "speaker": "(enemy)",
    "voice": 6153,
    "jp": "あれ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0365.035",
@@ -283,7 +283,7 @@
    "speaker": "(enemy)",
    "voice": 6154,
    "jp": "か、胴体が折れたぁぁぁーー！",
-   "en": ""
+   "en": "M-My torso snappeeed!"
   },
   {
    "id": "0365.036",
@@ -291,7 +291,7 @@
    "speaker": "Maria",
    "voice": 6195,
    "jp": "あ…………！",
-   "en": ""
+   "en": "Ah......!"
   },
   {
    "id": "0365.037",
@@ -299,7 +299,7 @@
    "speaker": "Nagi",
    "voice": 6199,
    "jp": "な、何がおこったのだ！",
-   "en": ""
+   "en": "Wh-What just happened?!"
   },
   {
    "id": "0365.038",
@@ -307,7 +307,7 @@
    "speaker": "Hayate",
    "voice": 6165,
    "jp": "いけないっ！　このままだと\n二人とも落ちてしまう！！",
-   "en": ""
+   "en": "Oh no! At this rate, they'll both fall!!"
   },
   {
    "id": "0365.039",
@@ -315,19 +315,19 @@
    "speaker": "Hayate",
    "voice": 6166,
    "jp": "二人を助けないと！",
-   "en": ""
+   "en": "I have to save them both!"
   },
   {
    "id": "0365.040",
    "form": "msg",
    "jp": "（お嬢様か……マリアさんか\n　もう少し考えよう……。）",
-   "en": ""
+   "en": "(Milady... or Maria-san...\nLet me think a little more...)"
   },
   {
    "id": "0365.041",
    "form": "msg",
    "jp": "（落ち着け、今は\n　どちらを助けるかを考えるんだ……）",
-   "en": ""
+   "en": "(Calm down. Right now, I need\nto decide which one to save...)"
   }
  ]
 }

@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここが、教育パビリオンですか……",
-   "en": ""
+   "en": "So this is the Education Pavilion..."
   },
   {
    "id": "0343.001",
@@ -67,7 +67,7 @@
    "speaker": "Hinagiku",
    "voice": 5785,
    "jp": "は、ハヤテ君！？\nど、どうしてここへ？",
-   "en": ""
+   "en": "H-Hayate-kun?! Wh-What\nare you doing here?"
   },
   {
    "id": "0343.006",
@@ -82,7 +82,7 @@
    "speaker": "Hinagiku",
    "voice": 5786,
    "jp": "あ、あれほど、来ちゃだめって\n言ったのに……",
-   "en": ""
+   "en": "A-And after I told you\nso firmly not to come..."
   },
   {
    "id": "0343.008",
@@ -96,7 +96,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー、ここって……\nパビリオン……ですよね？",
-   "en": ""
+   "en": "Um... this is a... pavilion... right?"
   },
   {
    "id": "0343.010",
@@ -104,21 +104,21 @@
    "speaker": "Hinagiku",
    "voice": 5787,
    "jp": "そ、そうだけど……\nそれがなにか？",
-   "en": ""
+   "en": "Y-Yes, it is... What about it?"
   },
   {
    "id": "0343.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（どこからどう見ても\n白皇学院がモチーフとしか思えない……）",
-   "en": ""
+   "en": "(No matter how you look at it, it's\nobviously modeled on Hakuo Academy...)"
   },
   {
    "id": "0343.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、その……これって\n学校の展示……ですよね？",
-   "en": ""
+   "en": "No, it's just... this is a\nschool exhibit... isn't it?"
   },
   {
    "id": "0343.013",
@@ -126,7 +126,7 @@
    "speaker": "Hinagiku",
    "voice": 5788,
    "jp": "そ、そうよ……\nいい、ここはね、『学校』を\nテーマにしたパビリオンなの。",
-   "en": ""
+   "en": "Y-Yes, it is... Listen, this\npavilion's theme is \"school.\""
   },
   {
    "id": "0343.014",
@@ -134,21 +134,21 @@
    "speaker": "Hinagiku",
    "voice": 5789,
    "jp": "ここに来れば\n未来のよりよい学校の姿を\n見られるパビリオンなんだから。",
-   "en": ""
+   "en": "Come here, and you can see what a better\nschool of the future will look like."
   },
   {
    "id": "0343.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まあ、確かに未来の学校の姿\nといえばそうかもしれませんが……",
-   "en": ""
+   "en": "Well, I suppose you could call it a\nvision of the school of the future..."
   },
   {
    "id": "0343.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、さすが、って言うか……\n真面目な生徒会長のヒナギクさん\nらしいです……。",
-   "en": ""
+   "en": "Th-That's just like you... or rather,\nit's so like a serious student council\npresident like you, Hinagiku-san..."
   },
   {
    "id": "0343.017",
@@ -156,14 +156,14 @@
    "speaker": "Hinagiku",
    "voice": 5790,
    "jp": "生徒会長？　私は\nこのパビリオンの現場主任だけど？",
-   "en": ""
+   "en": "Student council president? I'm the site\nsupervisor of this pavilion, you know?"
   },
   {
    "id": "0343.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうでしたね……ははは",
-   "en": ""
+   "en": "R-Right, of course... Hahaha."
   },
   {
    "id": "0343.019",
@@ -171,7 +171,7 @@
    "speaker": "Hinagiku",
    "voice": 5791,
    "jp": "なんかヘンね、ハヤテ君。",
-   "en": ""
+   "en": "You're acting kind of weird, Hayate-kun."
   },
   {
    "id": "0343.020",
@@ -179,7 +179,7 @@
    "speaker": "Ayumu",
    "voice": 5777,
    "jp": "でも、ヒナさんが真面目っていう\nところには私も同感かな。",
-   "en": ""
+   "en": "But I kind of agree that Hina-san\nis the serious type, I guess."
   },
   {
    "id": "0343.021",
@@ -194,14 +194,14 @@
    "speaker": "Hinagiku",
    "voice": 5792,
    "jp": "歩！？　何でここに……？",
-   "en": ""
+   "en": "Ayumu?! What are you doing here...?"
   },
   {
    "id": "0343.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ヒナギクさん、驚いているぞ……）",
-   "en": ""
+   "en": "(Hinagiku-san looks surprised...)"
   },
   {
    "id": "0343.024",
@@ -209,7 +209,7 @@
    "speaker": "Hinagiku",
    "voice": 5793,
    "jp": "歩！？　何でここにいるの？\n部外者は立ち入り禁止なのよ？",
-   "en": ""
+   "en": "Ayumu?! Why are you here? Outsiders\naren't allowed in, you know!"
   },
   {
    "id": "0343.025",
@@ -217,7 +217,7 @@
    "speaker": "Ayumu",
    "voice": 5778,
    "jp": "もちろん、取材ですよ。\nほら、報道の自由ってやつかな。",
-   "en": ""
+   "en": "Covering a story, of course. You know,\nfreedom of the press and all that, I guess?"
   },
   {
    "id": "0343.026",
@@ -225,7 +225,7 @@
    "speaker": "Ayumu",
    "voice": 5779,
    "jp": "まあ、それはともかく……\nやっぱり、事件の手がかりについて\n話してたのかな？",
-   "en": ""
+   "en": "Well, anyway... You two were talking about\nclues to the case, weren't you? Maybe?"
   },
   {
    "id": "0343.027",
@@ -257,7 +257,7 @@
    "speaker": "Ayumu",
    "voice": 5780,
    "jp": "ね、ハヤテくんからも\n何か言ってくれないかな。",
-   "en": ""
+   "en": "Hey, Hayate-kun, could you\nmaybe put in a word for me too?"
   },
   {
    "id": "0343.031",
@@ -295,7 +295,7 @@
    "speaker": "Ayumu",
    "voice": 5781,
    "jp": "……ヒナさん……\n私の事、心配してくれてるんだね……",
-   "en": ""
+   "en": "...Hina-san... You're\nworried about me, huh..."
   },
   {
    "id": "0343.036",
@@ -303,14 +303,14 @@
    "speaker": "Ayumu",
    "voice": 5782,
    "jp": "わかった、もう少し\nこのパビリオンを見たら帰るよ。",
-   "en": ""
+   "en": "Okay. I'll go home after I look\naround this pavilion a little more."
   },
   {
    "id": "0343.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、そうだ、何か変わった点は\nありませんか？",
-   "en": ""
+   "en": "Oh, right. Have you\nnoticed anything unusual?"
   },
   {
    "id": "0343.038",
@@ -318,14 +318,14 @@
    "speaker": "Hinagiku",
    "voice": 5831,
    "jp": "うーん、いまのところは\n特にないわね……",
-   "en": ""
+   "en": "Hmm, nothing in particular so far..."
   },
   {
    "id": "0343.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうなんですかぁ……",
-   "en": ""
+   "en": "I seeee..."
   },
   {
    "id": "0343.040",
@@ -333,14 +333,14 @@
    "speaker": "Ayumu",
    "voice": 5829,
    "jp": "あ、そういえば……\nさっき、こんなものを拾ったんだけど\nいったいなんなのかな？",
-   "en": ""
+   "en": "Oh, that reminds me... I picked\nthis up a while ago, but what\non earth is it, I wonder?"
   },
   {
    "id": "0343.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは……\n『ヒーローの変身ベルト』\nみたいですね。",
-   "en": ""
+   "en": "This is... it looks like a\n\"Hero Transform Belt.\""
   },
   {
    "id": "0343.042",
@@ -348,14 +348,14 @@
    "speaker": "Hinagiku",
    "voice": 5832,
    "jp": "……なんか思いきり\nナギの好きそうなベルトね……。",
-   "en": ""
+   "en": "...That belt looks exactly like\nsomething Nagi would love..."
   },
   {
    "id": "0343.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "けど、これって事件と\n関係あるんでしょうか……",
-   "en": ""
+   "en": "But does this have anything\nto do with the case...?"
   },
   {
    "id": "0343.044",
@@ -363,7 +363,7 @@
    "speaker": "Ayumu",
    "voice": 5830,
    "jp": "もう少し、みて回ろうかな……",
-   "en": ""
+   "en": "Maybe I'll look around a little more..."
   },
   {
    "id": "0343.045",
@@ -371,21 +371,21 @@
    "speaker": "Hinagiku",
    "voice": 5833,
    "jp": "もう、誰かに見つかったら\nまずいんだから……",
-   "en": ""
+   "en": "Honestly, you'll be in trouble\nif someone finds you..."
   },
   {
    "id": "0343.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ヒナギクさんも、大変そうだな……）",
-   "en": ""
+   "en": "(Hinagiku-san sure has it rough too...)"
   },
   {
    "id": "0343.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、伊澄さん！？",
-   "en": ""
+   "en": "Ah, Isumi-san?!"
   },
   {
    "id": "0343.048",
@@ -393,21 +393,21 @@
    "speaker": "Isumi",
    "voice": 5835,
    "jp": "あら、ハヤテさま？\nどうしました？",
-   "en": ""
+   "en": "Oh my, Hayate-sama? What is the matter?"
   },
   {
    "id": "0343.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（い、伊澄さんを\n探していたんですけど……）",
-   "en": ""
+   "en": "(I-I was looking for you, Isumi-san...)"
   },
   {
    "id": "0343.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それはそうと\nこちらに誰かきませんでしたか？",
-   "en": ""
+   "en": "A-Anyway, has anyone come this way?"
   },
   {
    "id": "0343.051",
@@ -415,7 +415,7 @@
    "speaker": "Isumi",
    "voice": 5836,
    "jp": "どなたも見かけていませんが。",
-   "en": ""
+   "en": "I have not seen anyone."
   },
   {
    "id": "0343.052",
@@ -423,14 +423,14 @@
    "speaker": "Isumi",
    "voice": 5802,
    "jp": "それより……ハヤテさま\nナギスポ、とても楽しいですね……",
-   "en": ""
+   "en": "More importantly... Hayate-sama,\nthe Nagi Fair is a great deal of fun..."
   },
   {
    "id": "0343.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ……はい\nあの、ところで事件のことは……",
-   "en": ""
+   "en": "Huh... Y-Yes. Um, but about the case..."
   },
   {
    "id": "0343.054",
@@ -438,14 +438,14 @@
    "speaker": "Isumi",
    "voice": 5803,
    "jp": "芸術パビリオンも素敵でした……",
-   "en": ""
+   "en": "The Art Pavilion was lovely as well..."
   },
   {
    "id": "0343.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええと、それはいいんですが",
-   "en": ""
+   "en": "Um, that's nice, but..."
   },
   {
    "id": "0343.056",
@@ -453,14 +453,14 @@
    "speaker": "Isumi",
    "voice": 5804,
    "jp": "歴史パビリオンも……",
-   "en": ""
+   "en": "And the History Pavilion..."
   },
   {
    "id": "0343.057",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あの",
-   "en": ""
+   "en": "...Um."
   },
   {
    "id": "0343.058",
@@ -468,7 +468,7 @@
    "speaker": "Isumi",
    "voice": 5839,
    "jp": "……大丈夫ですよ",
-   "en": ""
+   "en": "...It will be all right."
   },
   {
    "id": "0343.059",
@@ -483,14 +483,14 @@
    "speaker": "Isumi",
    "voice": 5840,
    "jp": "私、探偵ですもの",
-   "en": ""
+   "en": "I am a detective, after all."
   },
   {
    "id": "0343.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、いや、それはそうですけど……",
-   "en": ""
+   "en": "Huh? W-Well, sure, that's true, but..."
   },
   {
    "id": "0343.062",
@@ -498,7 +498,7 @@
    "speaker": "Isumi",
    "voice": 5841,
    "jp": "だから、この事件\n解決してみせます……",
-   "en": ""
+   "en": "So I will solve this case. You will see..."
   },
   {
    "id": "0343.063",
@@ -512,7 +512,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（って、それはいいんですけど……\n結局、手がかりとか推理とかは……）",
-   "en": ""
+   "en": "(That's all well and good... but\nwhat about clues, or deductions...?)"
   },
   {
    "id": "0343.065",
@@ -520,21 +520,21 @@
    "speaker": "Isumi",
    "voice": 5808,
    "jp": "……あら\nこれは……何でしょうか？",
-   "en": ""
+   "en": "...Oh my, what is this...?"
   },
   {
    "id": "0343.066",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なにやら、工具箱みたいですね……",
-   "en": ""
+   "en": "Looks like some kind of toolbox..."
   },
   {
    "id": "0343.067",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ず、ずいぶん重いです……\n本当に工具箱なんでしょうか？",
-   "en": ""
+   "en": "I-It's awfully heavy...\nIs it really a toolbox?"
   },
   {
    "id": "0343.068",
@@ -542,14 +542,14 @@
    "speaker": "Sakuya",
    "voice": 5847,
    "jp": "それは、ロボット制作用の\n専用工具箱やな。",
-   "en": ""
+   "en": "That's a special toolbox\nfor building robots."
   },
   {
    "id": "0343.069",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、咲夜さん！",
-   "en": ""
+   "en": "S-Sakuya-san!"
   },
   {
    "id": "0343.070",
@@ -557,26 +557,26 @@
    "speaker": "Sakuya",
    "voice": 5848,
    "jp": "このパビリオン会場とは\n関係の無いものや……怪しいで……",
-   "en": ""
+   "en": "It's got nothing to do with\nthis pavilion... Smells fishy..."
   },
   {
    "id": "0343.071",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まだ、何か有るかもしれませんね……\n周りを探してみましょう！！",
-   "en": ""
+   "en": "There may be something else,\ntoo... Let's search the area!!"
   },
   {
    "id": "0343.072",
    "form": "msg",
    "jp": "（何かすごい大がかりな部品だな……）",
-   "en": ""
+   "en": "(What a huge, elaborate part...)"
   },
   {
    "id": "0343.073",
    "form": "msg",
    "jp": "（これは、何かのミニチュア模型を\n展示しているみたいですね。）",
-   "en": ""
+   "en": "(Looks like this displays some\nkind of miniature model.)"
   }
  ]
 }

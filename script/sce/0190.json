@@ -5,19 +5,19 @@
    "id": "0190.n00",
    "form": "place",
    "jp": "南棟・大部屋\n",
-   "en": ""
+   "en": "South Wing: Large Room"
   },
   {
    "id": "0190.n01",
    "form": "place",
    "jp": "南廊下\n",
-   "en": ""
+   "en": "South Corridor"
   },
   {
    "id": "0190.n02",
    "form": "place",
    "jp": "南棟・小部屋\n",
-   "en": ""
+   "en": "South Wing: Small Room"
   },
   {
    "id": "0190.n03",
@@ -38,14 +38,14 @@
    "speaker": "Saki?",
    "voice": 3639,
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0190.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ、サキさん？",
-   "en": ""
+   "en": "Huh, Saki-san?"
   },
   {
    "id": "0190.003",
@@ -53,21 +53,21 @@
    "speaker": "Saki?",
    "voice": 3639,
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0190.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "気づいてない……？",
-   "en": ""
+   "en": "She hasn't noticed...?"
   },
   {
    "id": "0190.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "サキさん？",
-   "en": ""
+   "en": "Saki-san?"
   },
   {
    "id": "0190.006",
@@ -75,14 +75,14 @@
    "speaker": "Saki?",
    "voice": 3640,
    "jp": "……ハッ！\nす、すみません、若！\nボーっとしてまし……あら？",
-   "en": ""
+   "en": "...Ah! I-I'm sorry, Young Master!\nI was spacing out... Oh?"
   },
   {
    "id": "0190.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "しっかりしてください。\nワタル君じゃありませんよ。",
-   "en": ""
+   "en": "Pull yourself together. I'm not Wataru-kun."
   },
   {
    "id": "0190.008",
@@ -90,14 +90,14 @@
    "speaker": "Saki?",
    "voice": 3641,
    "jp": "す、すみません……。\nちょっと、考え事をしてて……。",
-   "en": ""
+   "en": "I-I'm sorry... I was just\nthinking about something..."
   },
   {
    "id": "0190.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それにしても、\nワタル君と一緒じゃないなんて、\n珍しいですね。",
-   "en": ""
+   "en": "Still, it's rare to see you\nwithout Wataru-kun."
   },
   {
    "id": "0190.010",
@@ -105,14 +105,14 @@
    "speaker": "Saki?",
    "voice": 3642,
    "jp": "え？　そ、そんな、\nいつも一緒というわけでは……！\n別々の仕事がありますし……。",
-   "en": ""
+   "en": "Huh? N-No, it's not like we're always\ntogether...! We each have our own work..."
   },
   {
    "id": "0190.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ、サキさんもやっぱり\n使用人なんですね。）",
-   "en": ""
+   "en": "(Ah, so Saki-san is a servant here too.)"
   },
   {
    "id": "0190.012",
@@ -120,14 +120,14 @@
    "speaker": "Saki?",
    "voice": 3643,
    "jp": "は、ハヤテさんこそ、\nお一人で何をして\nらっしゃるんですか？",
-   "en": ""
+   "en": "A-And what are you doing\nall by yourself, Hayate-san?"
   },
   {
    "id": "0190.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いや、実はですね……。",
-   "en": ""
+   "en": "Well, actually..."
   },
   {
    "id": "0190.014",
@@ -135,14 +135,14 @@
    "speaker": "Saki?",
    "voice": 3644,
    "jp": "失踪事件？！",
-   "en": ""
+   "en": "A disappearance?!"
   },
   {
    "id": "0190.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ご存じなかったんですか？",
-   "en": ""
+   "en": "You didn't know?"
   },
   {
    "id": "0190.016",
@@ -150,21 +150,21 @@
    "speaker": "Saki?",
    "voice": 3645,
    "jp": "え、えぇ。\nずっとこの部屋に居ましたし……。",
-   "en": ""
+   "en": "N-No. I've been in this\nroom the whole time..."
   },
   {
    "id": "0190.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（本当に知らないのかな？\nまさか、サキさんがあの人影の正体で\nシラを切っている……とか？）",
-   "en": ""
+   "en": "(Does she really not know? Could\nSaki-san be that shadowy figure,\nand she's just playing dumb...?)"
   },
   {
    "id": "0190.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……な、わけないな。\nサキさんが、あんな速さで\n走れるわけがないし……。）",
-   "en": ""
+   "en": "(...No way. There's no way\nSaki-san could run that fast...)"
   },
   {
    "id": "0190.019",
@@ -172,7 +172,7 @@
    "speaker": "Saki?",
    "voice": 3646,
    "jp": "ダメですよ、ハヤテさん。",
-   "en": ""
+   "en": "That won't do, Hayate-san."
   },
   {
    "id": "0190.020",
@@ -187,14 +187,14 @@
    "speaker": "Saki?",
    "voice": 3647,
    "jp": "そんな事件が起きてるのに、\nナギお嬢様を一人ぼっちにするなんて。",
-   "en": ""
+   "en": "Leaving Lady Nagi all alone when\nsomething like that is going on."
   },
   {
    "id": "0190.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そう言われましても……。\n安全確認の間、待っていただいてる\nだけですし……。",
-   "en": ""
+   "en": "E-Even if you say that... She's only\nwaiting while we make sure it's safe..."
   },
   {
    "id": "0190.023",
@@ -202,7 +202,7 @@
    "speaker": "Saki?",
    "voice": 3648,
    "jp": "南棟には、私か若しか\n居ないはずですから、\n危険はありませんよ。",
-   "en": ""
+   "en": "There should be no one in the\nSouth Wing but me and the Young\nMaster, so there's no danger."
   },
   {
    "id": "0190.024",
@@ -210,7 +210,7 @@
    "speaker": "Saki?",
    "voice": 3649,
    "jp": "だから、\n早く戻ってあげてください。",
-   "en": ""
+   "en": "So please hurry back to her."
   },
   {
    "id": "0190.025",
@@ -224,44 +224,44 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（確かに、\nお嬢様を一人にするなんて、\n軽率だったかも……。）",
-   "en": ""
+   "en": "(It's true, leaving Milady alone\nmight have been careless...)"
   },
   {
    "id": "0190.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あれ？　でもリビングの話って、\nご自分で決められたような……。）",
-   "en": ""
+   "en": "(Huh? But didn't she decide on\nthe living room plan herself...?)"
   },
   {
    "id": "0190.028",
    "form": "msg",
    "jp": "鎧から槍から何でも\nある城だな……。",
-   "en": ""
+   "en": "This castle has everything,\nfrom armor to spears..."
   },
   {
    "id": "0190.029",
    "form": "msg",
    "jp": "重そうだけどいろいろと\n使えそうだから一本借りていこう。",
-   "en": ""
+   "en": "It looks heavy, but it seems useful for\nall sorts of things, so I'll borrow one."
   },
   {
    "id": "0190.030",
    "form": "msg",
    "jp": "ん？\nとりゃっ……このっ！",
-   "en": ""
+   "en": "Hm? Hyah... Come on!"
   },
   {
    "id": "0190.031",
    "form": "msg",
    "jp": "壁に張り付いてて\n取れそうにないな。諦めよう……。",
-   "en": ""
+   "en": "It's fixed to the wall. Looks like\nit won't come off. I'll give up..."
   },
   {
    "id": "0190.032",
    "form": "msg",
    "jp": "このお城のご婦人の\nかな……。",
-   "en": ""
+   "en": "I wonder if it belongs to\nthe lady of this castle..."
   }
  ]
 }

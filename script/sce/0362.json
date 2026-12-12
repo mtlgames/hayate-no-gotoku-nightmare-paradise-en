@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 6119,
    "jp": "結局、手に入れたのは\n変な名前のモーターだけ……",
-   "en": ""
+   "en": "In the end, all I got was a\nmotor with a weird name..."
   },
   {
    "id": "0362.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 6091,
    "jp": "コレでいったい、僕にどうしろと……",
-   "en": ""
+   "en": "What on earth am I supposed\nto do with these...?"
   },
   {
    "id": "0362.002",
@@ -23,7 +23,7 @@
    "speaker": "(narrator/system)",
    "voice": 6117,
    "jp": "神は時に残酷な運命を\n少年に課すものだ。",
-   "en": ""
+   "en": "At times, the gods impose a\ncruel fate upon a young man."
   },
   {
    "id": "0362.003",
@@ -31,25 +31,25 @@
    "speaker": "Hayate",
    "voice": 6092,
    "jp": "残酷な運命なんか\nいらないんですけど……ん？",
-   "en": ""
+   "en": "I could do without the\ncruel fate, thanks... Hm?"
   },
   {
    "id": "0362.004",
    "form": "msg",
    "jp": "（あれは、クラウスさんだ……\n　いったい何をしようとしているんだろう）",
-   "en": ""
+   "en": "(That's Klaus-san... What\non earth is he trying to do?)"
   },
   {
    "id": "0362.005",
    "form": "msg",
    "jp": "（ま、まさか、犯人は\n　あのクラウスさんなのか？）",
-   "en": ""
+   "en": "(D-Don't tell me the culprit is Klaus-san?)"
   },
   {
    "id": "0362.006",
    "form": "msg",
    "jp": "（何かいい手は……）",
-   "en": ""
+   "en": "(Isn't there some good way...?)"
   },
   {
    "id": "0362.007",
@@ -57,7 +57,7 @@
    "speaker": "Nagi",
    "voice": 6141,
    "jp": "どうしたのだ？　ハヤテ？",
-   "en": ""
+   "en": "What's the matter, Hayate?"
   },
   {
    "id": "0362.008",
@@ -65,7 +65,7 @@
    "speaker": "Hayate",
    "voice": 6096,
    "jp": "ええと、そこに犯人らしき\n人影が……",
-   "en": ""
+   "en": "Um, there's someone who looks\nlike the culprit over there..."
   },
   {
    "id": "0362.009",
@@ -73,7 +73,7 @@
    "speaker": "Nagi",
    "voice": 6142,
    "jp": "なにっ！　何をしているハヤテ！\n必殺技の一つでもお見舞いして\n捕まえるのだ！！",
-   "en": ""
+   "en": "What?! What are you doing,\nHayate?! Hit him with a special\nmove or something and catch him!!"
   },
   {
    "id": "0362.010",
@@ -81,13 +81,13 @@
    "speaker": "Hayate",
    "voice": 6123,
    "jp": "で、でも……",
-   "en": ""
+   "en": "B-But..."
   },
   {
    "id": "0362.011",
    "form": "msg",
    "jp": "（相手はクラウスさんだし……\n　確証があるわけでもないし）",
-   "en": ""
+   "en": "(It's Klaus-san we're talking about...\nand I don't have any solid proof...)"
   },
   {
    "id": "0362.012",
@@ -95,7 +95,7 @@
    "speaker": "Hayate",
    "voice": 6125,
    "jp": "やっぱり無理ですよぉー！",
-   "en": ""
+   "en": "I really can't do iiit!"
   },
   {
    "id": "0362.013",
@@ -111,7 +111,7 @@
    "speaker": "Nagi",
    "voice": 6144,
    "jp": "無理……だと？",
-   "en": ""
+   "en": "Can't... you say?"
   },
   {
    "id": "0362.015",
@@ -119,7 +119,7 @@
    "speaker": "Hayate",
    "voice": 6126,
    "jp": "へ！？　……お嬢さま！？",
-   "en": ""
+   "en": "Huh?! ...M-Milady?!"
   },
   {
    "id": "0362.016",
@@ -127,7 +127,7 @@
    "speaker": "Nagi",
    "voice": 6145,
    "jp": "ハヤテ！　お前には失望した……\n私のために、たとえ火の中、水の中\n犯人を捕まえてくれると思ってい……",
-   "en": ""
+   "en": "Hayate! I'm disappointed in you... I\nthought that for me you'd go through\nfire and water to catch the culprit..."
   },
   {
    "id": "0362.017",
@@ -135,7 +135,7 @@
    "speaker": "Isumi",
    "voice": 6136,
    "jp": "ハヤテさま、残念です……",
-   "en": ""
+   "en": "Hayate-sama, how disappointing..."
   },
   {
    "id": "0362.018",
@@ -143,7 +143,7 @@
    "speaker": "Hayate",
    "voice": 6127,
    "jp": "い、伊澄さんまで！？\nぼ、僕がいったい何を……",
-   "en": ""
+   "en": "I-Isumi-san too?! Wh-What did I do...?"
   },
   {
    "id": "0362.019",
@@ -151,7 +151,7 @@
    "speaker": "Nagi",
    "voice": 6146,
    "jp": "残念だが、お前には\n万博会場から出てって\nもらうことにする。",
-   "en": ""
+   "en": "Regrettably, I must ask you\nto leave the fairgrounds."
   },
   {
    "id": "0362.020",
@@ -159,7 +159,7 @@
    "speaker": "Hayate",
    "voice": 6128,
    "jp": "ま、ままままままさか！\nこれってぇーーーーー！",
-   "en": ""
+   "en": "N-N-N-N-No way! Don't tell me this iiis...!"
   },
   {
    "id": "0362.021",
@@ -167,7 +167,7 @@
    "speaker": "Hayate",
    "voice": 6129,
    "jp": "バッドエンドぉぉーーーーーー！？",
-   "en": ""
+   "en": "A Bad Ennnnnd?!"
   },
   {
    "id": "0362.022",
@@ -175,7 +175,7 @@
    "speaker": "Hayate",
    "voice": 6130,
    "jp": "くっ、こうなったら\n気が進まないが必殺技で\n相手を捕まえよう……",
-   "en": ""
+   "en": "Kh, I don't like it, but I'll catch\nhim with a special move..."
   },
   {
    "id": "0362.023",
@@ -183,7 +183,7 @@
    "speaker": "Isumi",
    "voice": 6116,
    "jp": "ハヤテさま、どうなさいました？",
-   "en": ""
+   "en": "Hayate-sama, what is the matter?"
   },
   {
    "id": "0362.024",
@@ -191,7 +191,7 @@
    "speaker": "Hayate",
    "voice": 6131,
    "jp": "いえ、今、犯人らしき人影が……",
-   "en": ""
+   "en": "No, just now, I saw someone\nwho looks like the culprit..."
   },
   {
    "id": "0362.025",
@@ -199,7 +199,7 @@
    "speaker": "Nagi",
    "voice": 6147,
    "jp": "な、何だと！！　どこなのだっ！",
-   "en": ""
+   "en": "Wh-What!! Where?!"
   },
   {
    "id": "0362.026",
@@ -207,7 +207,7 @@
    "speaker": "Isumi",
    "voice": 6078,
    "jp": "あら？",
-   "en": ""
+   "en": "Oh my?"
   },
   {
    "id": "0362.027",
@@ -223,7 +223,7 @@
    "speaker": "Hayate",
    "voice": 6097,
    "jp": "え、展示物から警告！？",
-   "en": ""
+   "en": "Huh, a warning from an exhibit?!"
   },
   {
    "id": "0362.029",
@@ -231,7 +231,7 @@
    "speaker": "Nagi",
    "voice": 6148,
    "jp": "ん、な、なにがおこったのだ？",
-   "en": ""
+   "en": "Hm? Wh-What just happened?"
   },
   {
    "id": "0362.030",
@@ -239,7 +239,7 @@
    "speaker": "Maria",
    "voice": 6138,
    "jp": "いったい、何があったのですか？",
-   "en": ""
+   "en": "What on earth happened?"
   },
   {
    "id": "0362.031",
@@ -247,7 +247,7 @@
    "speaker": "Isumi",
    "voice": 6113,
    "jp": "いえ、こちらのレバーに\n触れてしまいまして……",
-   "en": ""
+   "en": "Well, I happened to touch this lever here..."
   },
   {
    "id": "0362.032",
@@ -255,7 +255,7 @@
    "speaker": "Nagi",
    "voice": 6149,
    "jp": "そ、それはっ！？",
-   "en": ""
+   "en": "Th-That's...?!"
   },
   {
    "id": "0362.033",
@@ -263,7 +263,7 @@
    "speaker": "Maria",
    "voice": 6139,
    "jp": "そ、それ、セキュリティ装置ですよ！？\nセキュリティの内容はパビリオンごとに\n違うのでわかりませんが……",
-   "en": ""
+   "en": "Th-That's a security device! Every\npavilion's security is different,\nso I can't say what it does..."
   },
   {
    "id": "0362.034",
@@ -271,13 +271,13 @@
    "speaker": "Hayate",
    "voice": 6098,
    "jp": "ええっ！　そんな機能が\nパビリオンに……",
-   "en": ""
+   "en": "Whaaat! The pavilion\nhas a feature like that..."
   },
   {
    "id": "0362.035",
    "form": "msg",
    "jp": "（っていうか、そんな誰でも\nさわってしまうところに\nなんで、そんな装置が……）",
-   "en": ""
+   "en": "(Or rather, why put a device like that\nwhere anybody could touch it...?)"
   },
   {
    "id": "0362.036",
@@ -293,7 +293,7 @@
    "speaker": "Hayate",
    "voice": 6100,
    "jp": "な、なんか、嫌な警告メッセージが……",
-   "en": ""
+   "en": "Th-That warning message\ndoesn't sound good..."
   },
   {
    "id": "0362.038",
@@ -301,7 +301,7 @@
    "speaker": "Isumi",
    "voice": 6114,
    "jp": "あらあら、なにやら\n変な装置がでてまいりました……",
-   "en": ""
+   "en": "Oh my, some sort of strange\ndevice has come out..."
   },
   {
    "id": "0362.039",
@@ -309,7 +309,7 @@
    "speaker": "Maria",
    "voice": 6140,
    "jp": "い、いけませんっ！？\n侵入者撃退装置が働いたみたいです！",
-   "en": ""
+   "en": "Oh no?! It seems the intruder\ndefense system has kicked in!"
   },
   {
    "id": "0362.040",
@@ -317,7 +317,7 @@
    "speaker": "Hayate",
    "voice": 6066,
    "jp": "な、なんで、そんなのが\n付いてるんですか！？",
-   "en": ""
+   "en": "Wh-Why does it even have\nsomething like that?!"
   },
   {
    "id": "0362.041",
@@ -325,7 +325,7 @@
    "speaker": "Isumi",
    "voice": 6115,
    "jp": "全ては、パビリオン制作者の\n想いからのようです……。",
-   "en": ""
+   "en": "It all seems to come from the\nfeelings of the pavilion's creator..."
   },
   {
    "id": "0362.042",
@@ -341,7 +341,7 @@
    "speaker": "Hayate",
    "voice": 6101,
    "jp": "な、なんというオーバーテクノロジー！！\n変な装置からミサイルがぁぁーーー！",
-   "en": ""
+   "en": "Wh-What over-technology!!\nMissiles from a weird device?!"
   },
   {
    "id": "0362.044",
@@ -349,13 +349,13 @@
    "speaker": "(narrator/system)",
    "voice": 5909,
    "jp": "まだ、攻撃の手はゆるめるな！\nファイエル！！",
-   "en": ""
+   "en": "Do not let up the attack yet! Feuer!!"
   },
   {
    "id": "0362.045",
    "form": "msg",
    "jp": "（くっ、こうなったら\n犯人逮捕のためではなく\nお嬢様たちのために……）",
-   "en": ""
+   "en": "(Kh, in that case... not to arrest the\nculprit, but for milady and the others...)"
   },
   {
    "id": "0362.046",
@@ -363,7 +363,7 @@
    "speaker": "Hayate",
    "voice": 6106,
    "jp": "と、とにかく、皆さん逃げましょう！\n早く、僕に捕まってください！",
-   "en": ""
+   "en": "A-Anyway, everyone, let's\nrun! Hurry, hold on to me!"
   },
   {
    "id": "0362.047",
@@ -371,7 +371,7 @@
    "speaker": "Nagi",
    "voice": 6150,
    "jp": "う、うむ……たのむぞ！",
-   "en": ""
+   "en": "M-Mm... I'm counting on you!"
   },
   {
    "id": "0362.048",
@@ -379,7 +379,7 @@
    "speaker": "Hayate",
    "voice": 6133,
    "jp": "行きますっ！！\nＢダッシュアターック！！",
-   "en": ""
+   "en": "Here I go!! B-Dash Attaaack!!"
   },
   {
    "id": "0362.049",
@@ -387,7 +387,7 @@
    "speaker": "Isumi",
    "voice": 6137,
    "jp": "素敵です、ハヤテさま……",
-   "en": ""
+   "en": "How wonderful, Hayate-sama..."
   },
   {
    "id": "0362.050",
@@ -395,25 +395,25 @@
    "speaker": "Hayate",
    "voice": 6071,
    "jp": "あああ、パビリオンがぁぁーーーー！",
-   "en": ""
+   "en": "Aaah, the pavilioooon!"
   },
   {
    "id": "0362.051",
    "form": "msg",
    "jp": "（これは、関係ないかもしれない……。）",
-   "en": ""
+   "en": "(This may not be related...)"
   },
   {
    "id": "0362.052",
    "form": "msg",
    "jp": "（これで、クラウスさんを\n捕まえるしかない……。）",
-   "en": ""
+   "en": "(This is the only way to catch Klaus-san...)"
   },
   {
    "id": "0362.053",
    "form": "msg",
    "jp": "（落ち着け、何か捕まえる方法が\nないかを考えるんだ……）",
-   "en": ""
+   "en": "(Calm down. Think of\nsome way to catch him...)"
   }
  ]
 }

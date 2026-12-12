@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 6090,
    "jp": "結局、手に入れたのは\nモーターと自転車……",
-   "en": ""
+   "en": "In the end, all I got was\na motor and a bicycle..."
   },
   {
    "id": "0361.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 6091,
    "jp": "コレでいったい、僕にどうしろと……",
-   "en": ""
+   "en": "What on earth am I supposed\nto do with these...?"
   },
   {
    "id": "0361.002",
@@ -23,7 +23,7 @@
    "speaker": "(narrator/system)",
    "voice": 6117,
    "jp": "神は時に残酷な運命を\n少年に課すものだ。",
-   "en": ""
+   "en": "At times, the gods impose a\ncruel fate upon a young man."
   },
   {
    "id": "0361.003",
@@ -31,31 +31,31 @@
    "speaker": "Hayate",
    "voice": 6092,
    "jp": "残酷な運命なんか\nいらないんですけど……ん？",
-   "en": ""
+   "en": "I could do without the\ncruel fate, thanks... Hm?"
   },
   {
    "id": "0361.004",
    "form": "msg",
    "jp": "（あれは、瀬川さんたちだ……\n何かを持ち出そうとしている……）",
-   "en": ""
+   "en": "(That's Segawa-san and the others...\nThey're trying to carry something out...)"
   },
   {
    "id": "0361.005",
    "form": "msg",
    "jp": "（ま、まさか、犯人は\nあの三人なのか？）",
-   "en": ""
+   "en": "(D-Don't tell me the\nculprits are those three?)"
   },
   {
    "id": "0361.006",
    "form": "msg",
    "jp": "（いままで、ノーマークだったけど\nやはり、あの打ち合わせは……）",
-   "en": ""
+   "en": "(They weren't on my radar until\nnow, but that meeting earlier...)"
   },
   {
    "id": "0361.007",
    "form": "msg",
    "jp": "（なにか、証拠を突き止める\n手立ては無いか……）",
-   "en": ""
+   "en": "(Is there any way to pin\ndown some proof...?)"
   },
   {
    "id": "0361.008",
@@ -63,7 +63,7 @@
    "speaker": "Hayate",
    "voice": 4512,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0361.009",
@@ -71,7 +71,7 @@
    "speaker": "Ayumu",
    "voice": 6087,
    "jp": "どうしたの？　ハヤテ君？",
-   "en": ""
+   "en": "What's wrong, Hayate-kun?"
   },
   {
    "id": "0361.010",
@@ -79,7 +79,7 @@
    "speaker": "Hayate",
    "voice": 6096,
    "jp": "ええと、そこに犯人らしき\n人影が……",
-   "en": ""
+   "en": "Um, there's someone who looks\nlike the culprit over there..."
   },
   {
    "id": "0361.011",
@@ -87,7 +87,7 @@
    "speaker": "Isumi",
    "voice": 6112,
    "jp": "はて、どこでしょう？",
-   "en": ""
+   "en": "Hmm, where might that be?"
   },
   {
    "id": "0361.012",
@@ -95,7 +95,7 @@
    "speaker": "Isumi",
    "voice": 6078,
    "jp": "あら？",
-   "en": ""
+   "en": "Oh my?"
   },
   {
    "id": "0361.013",
@@ -111,7 +111,7 @@
    "speaker": "Hayate",
    "voice": 6097,
    "jp": "え、展示物から警告！？",
-   "en": ""
+   "en": "Huh, a warning from an exhibit?!"
   },
   {
    "id": "0361.015",
@@ -119,7 +119,7 @@
    "speaker": "Ayumu",
    "voice": 6088,
    "jp": "え、な、なにがおこったのかな？",
-   "en": ""
+   "en": "Huh? Wh-What just happened, I wonder?"
   },
   {
    "id": "0361.016",
@@ -127,7 +127,7 @@
    "speaker": "Hinagiku",
    "voice": 6108,
    "jp": "いったい、何をしたの？\nあなたたち！？",
-   "en": ""
+   "en": "What on earth did you do?! You two?!"
   },
   {
    "id": "0361.017",
@@ -135,7 +135,7 @@
    "speaker": "Isumi",
    "voice": 6113,
    "jp": "いえ、こちらのレバーに\n触れてしまいまして……",
-   "en": ""
+   "en": "Well, I happened to touch this lever here..."
   },
   {
    "id": "0361.018",
@@ -143,7 +143,7 @@
    "speaker": "Hinagiku",
    "voice": 6109,
    "jp": "そ、それ、セキュリティ装置よ！？",
-   "en": ""
+   "en": "Th-That's a security device!"
   },
   {
    "id": "0361.019",
@@ -151,13 +151,13 @@
    "speaker": "Hayate",
    "voice": 6098,
    "jp": "ええっ！　そんな機能が\nパビリオンに……",
-   "en": ""
+   "en": "Whaaat! The pavilion\nhas a feature like that..."
   },
   {
    "id": "0361.020",
    "form": "msg",
    "jp": "（っていうか、そんな誰でも\nさわってしまうところに\nなんで、そんな装置が……）",
-   "en": ""
+   "en": "(Or rather, why put a device like that\nwhere anybody could touch it...?)"
   },
   {
    "id": "0361.021",
@@ -165,7 +165,7 @@
    "speaker": "(narrator/system)",
    "voice": 6118,
    "jp": "侵入者は殲滅あるのみだ！",
-   "en": ""
+   "en": "Intruders shall be annihilated, period!"
   },
   {
    "id": "0361.022",
@@ -173,7 +173,7 @@
    "speaker": "Hayate",
    "voice": 6100,
    "jp": "な、なんか、嫌な警告メッセージが……",
-   "en": ""
+   "en": "Th-That warning message\ndoesn't sound good..."
   },
   {
    "id": "0361.023",
@@ -181,7 +181,7 @@
    "speaker": "Isumi",
    "voice": 6114,
    "jp": "あらあら、なにやら\n変な装置がでてまいりました……",
-   "en": ""
+   "en": "Oh my, some sort of strange\ndevice has come out..."
   },
   {
    "id": "0361.024",
@@ -189,7 +189,7 @@
    "speaker": "Hinagiku",
    "voice": 6110,
    "jp": "い、いけない！？\n侵入者撃退装置が働いたみたいよ！",
-   "en": ""
+   "en": "Oh no?! Looks like the intruder\ndefense system has kicked in!"
   },
   {
    "id": "0361.025",
@@ -197,7 +197,7 @@
    "speaker": "Hayate",
    "voice": 6066,
    "jp": "な、なんで、そんなのが\n付いてるんですか！？",
-   "en": ""
+   "en": "Wh-Why does it even have\nsomething like that?!"
   },
   {
    "id": "0361.026",
@@ -205,7 +205,7 @@
    "speaker": "Isumi",
    "voice": 6115,
    "jp": "全ては、パビリオン制作者の\n想いからのようです……。",
-   "en": ""
+   "en": "It all seems to come from the\nfeelings of the pavilion's creator..."
   },
   {
    "id": "0361.027",
@@ -221,7 +221,7 @@
    "speaker": "Hayate",
    "voice": 6101,
    "jp": "な、なんというオーバーテクノロジー！！\n変な装置からミサイルがぁぁーーー！",
-   "en": ""
+   "en": "Wh-What over-technology!!\nMissiles from a weird device?!"
   },
   {
    "id": "0361.029",
@@ -229,13 +229,13 @@
    "speaker": "(narrator/system)",
    "voice": 5909,
    "jp": "まだ、攻撃の手はゆるめるな！\nファイエル！！",
-   "en": ""
+   "en": "Do not let up the attack yet! Feuer!!"
   },
   {
    "id": "0361.030",
    "form": "msg",
    "jp": "（三人組は取り逃がすけど\nこのままじゃマズい……）",
-   "en": ""
+   "en": "(The trio's getting away, but\nstaying here is bad news...)"
   },
   {
    "id": "0361.031",
@@ -243,7 +243,7 @@
    "speaker": "Hayate",
    "voice": 6103,
    "jp": "と、とにかく、皆さん逃げましょう！",
-   "en": ""
+   "en": "A-Anyway, everyone, let's run!"
   },
   {
    "id": "0361.032",
@@ -251,7 +251,7 @@
    "speaker": "Ayumu",
    "voice": 6089,
    "jp": "さ、賛成かなっ！",
-   "en": ""
+   "en": "A-Agreed, I guess!"
   },
   {
    "id": "0361.033",
@@ -259,7 +259,7 @@
    "speaker": "Hayate",
    "voice": 6071,
    "jp": "あああ、パビリオンがぁぁーーーー！",
-   "en": ""
+   "en": "Aaah, the pavilioooon!"
   },
   {
    "id": "0361.034",
@@ -267,7 +267,7 @@
    "speaker": "Hayate",
    "voice": 6104,
    "jp": "くっ、こうなったら\nこの自転車で追いかけよう……",
-   "en": ""
+   "en": "Kh, in that case, I'll chase\nthem on this bicycle..."
   },
   {
    "id": "0361.035",
@@ -275,7 +275,7 @@
    "speaker": "Isumi",
    "voice": 6116,
    "jp": "ハヤテさま、どうなさいました？",
-   "en": ""
+   "en": "Hayate-sama, what is the matter?"
   },
   {
    "id": "0361.036",
@@ -283,7 +283,7 @@
    "speaker": "Isumi",
    "voice": 6078,
    "jp": "あら？",
-   "en": ""
+   "en": "Oh my?"
   },
   {
    "id": "0361.037",
@@ -299,7 +299,7 @@
    "speaker": "Hayate",
    "voice": 6097,
    "jp": "え、展示物から警告！？",
-   "en": ""
+   "en": "Huh, a warning from an exhibit?!"
   },
   {
    "id": "0361.039",
@@ -307,7 +307,7 @@
    "speaker": "Ayumu",
    "voice": 6088,
    "jp": "え、な、なにがおこったのかな？",
-   "en": ""
+   "en": "Huh? Wh-What just happened, I wonder?"
   },
   {
    "id": "0361.040",
@@ -315,7 +315,7 @@
    "speaker": "Hinagiku",
    "voice": 6108,
    "jp": "いったい、何をしたの？\nあなたたち！？",
-   "en": ""
+   "en": "What on earth did you do?! You two?!"
   },
   {
    "id": "0361.041",
@@ -323,7 +323,7 @@
    "speaker": "Isumi",
    "voice": 6113,
    "jp": "いえ、こちらのレバーに\n触れてしまいまして……",
-   "en": ""
+   "en": "Well, I happened to touch this lever here..."
   },
   {
    "id": "0361.042",
@@ -331,7 +331,7 @@
    "speaker": "Hinagiku",
    "voice": 6109,
    "jp": "そ、それ、セキュリティ装置よ！？",
-   "en": ""
+   "en": "Th-That's a security device!"
   },
   {
    "id": "0361.043",
@@ -339,13 +339,13 @@
    "speaker": "Hayate",
    "voice": 6098,
    "jp": "ええっ！　そんな機能が\nパビリオンに……",
-   "en": ""
+   "en": "Whaaat! The pavilion\nhas a feature like that..."
   },
   {
    "id": "0361.044",
    "form": "msg",
    "jp": "（っていうか、そんな誰でも\nさわってしまうところに\nなんで、そんな装置が……）",
-   "en": ""
+   "en": "(Or rather, why put a device like that\nwhere anybody could touch it...?)"
   },
   {
    "id": "0361.045",
@@ -353,7 +353,7 @@
    "speaker": "(narrator/system)",
    "voice": 6118,
    "jp": "侵入者は殲滅あるのみだ！",
-   "en": ""
+   "en": "Intruders shall be annihilated, period!"
   },
   {
    "id": "0361.046",
@@ -361,7 +361,7 @@
    "speaker": "Hayate",
    "voice": 6100,
    "jp": "な、なんか、嫌な警告メッセージが……",
-   "en": ""
+   "en": "Th-That warning message\ndoesn't sound good..."
   },
   {
    "id": "0361.047",
@@ -369,7 +369,7 @@
    "speaker": "Isumi",
    "voice": 6114,
    "jp": "あらあら、なにやら\n変な装置がでてまいりました……",
-   "en": ""
+   "en": "Oh my, some sort of strange\ndevice has come out..."
   },
   {
    "id": "0361.048",
@@ -377,7 +377,7 @@
    "speaker": "Hinagiku",
    "voice": 6110,
    "jp": "い、いけない！？\n侵入者撃退装置が働いたみたいよ！",
-   "en": ""
+   "en": "Oh no?! Looks like the intruder\ndefense system has kicked in!"
   },
   {
    "id": "0361.049",
@@ -385,7 +385,7 @@
    "speaker": "Hayate",
    "voice": 6066,
    "jp": "な、なんで、そんなのが\n付いてるんですか！？",
-   "en": ""
+   "en": "Wh-Why does it even have\nsomething like that?!"
   },
   {
    "id": "0361.050",
@@ -393,7 +393,7 @@
    "speaker": "Isumi",
    "voice": 6115,
    "jp": "全ては、パビリオン制作者の\n想いからのようです……。",
-   "en": ""
+   "en": "It all seems to come from the\nfeelings of the pavilion's creator..."
   },
   {
    "id": "0361.051",
@@ -409,7 +409,7 @@
    "speaker": "Hayate",
    "voice": 6101,
    "jp": "な、なんというオーバーテクノロジー！！\n変な装置からミサイルがぁぁーーー！",
-   "en": ""
+   "en": "Wh-What over-technology!!\nMissiles from a weird device?!"
   },
   {
    "id": "0361.053",
@@ -417,13 +417,13 @@
    "speaker": "(narrator/system)",
    "voice": 5909,
    "jp": "まだ、攻撃の手はゆるめるな！\nファイエル！！",
-   "en": ""
+   "en": "Do not let up the attack yet! Feuer!!"
   },
   {
    "id": "0361.054",
    "form": "msg",
    "jp": "（まずは、自転車で脱出して\nそのまま、三人組を追いかけよう……）",
-   "en": ""
+   "en": "(First, escape on the bicycle,\nthen chase the trio from there...)"
   },
   {
    "id": "0361.055",
@@ -431,7 +431,7 @@
    "speaker": "Hayate",
    "voice": 6106,
    "jp": "と、とにかく、皆さん逃げましょう！\n早く、僕に捕まってください！",
-   "en": ""
+   "en": "A-Anyway, everyone, let's\nrun! Hurry, hold on to me!"
   },
   {
    "id": "0361.056",
@@ -439,7 +439,7 @@
    "speaker": "Hinagiku",
    "voice": 6111,
    "jp": "わ、わかったわ！",
-   "en": ""
+   "en": "O-Okay!"
   },
   {
    "id": "0361.057",
@@ -447,25 +447,25 @@
    "speaker": "Hayate",
    "voice": 6071,
    "jp": "あああ、パビリオンがぁぁーーーー！",
-   "en": ""
+   "en": "Aaah, the pavilioooon!"
   },
   {
    "id": "0361.058",
    "form": "msg",
    "jp": "（これは、関係ないかもしれない……。）",
-   "en": ""
+   "en": "(This may not be related...)"
   },
   {
    "id": "0361.059",
    "form": "msg",
    "jp": "（これで、三人を追跡できる\nかもしれない……。）",
-   "en": ""
+   "en": "(With this, I might be able to\ntrack the three of them...)"
   },
   {
    "id": "0361.060",
    "form": "msg",
    "jp": "（落ち着け、何か使える物は\nないかを考えるんだ……）",
-   "en": ""
+   "en": "(Calm down. Think about whether\nthere's anything I can use...)"
   }
  ]
 }

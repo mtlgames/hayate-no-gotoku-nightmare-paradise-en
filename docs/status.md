@@ -110,8 +110,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Tale", bars Pick/OK/Back/Play/Stop); item names in glossary; fit.py note tags fixed (`wordwrap:`), BAR_SLACK 12.
   - b010-b077: all dialogue, split in story order (hub 0087-0088 b010-b011, Nagi b011-b021, Maria b021-b033,
     Hinagiku b033-b039, Sakuya b039-b047, Isumi b047-b056, Ayumu b056-b068, finale b069-b077).
-    Translator agents: b010-015, b022-027, b034-039, b040-043, b048-052 started; then b016-021, b028-033, b044-047,
-    b053-056, b057-062, b063-068, b069-073, b074-077.
+    Merged: b010-b015, b022-b062 except b016-b021 (Nagi 2) and b063-b077 (Ayumu 2, finale), still with translators.
+    Reviewed and fixed (work/review/r_bNNN.md, fixes work/tl/fix_*.tsv): r_b001 r_b010 r_b022 r_b034 r_b040 r_b044
+    r_b048; running r_b028 r_b053 r_b057. Minors filed in docs/polish.md (`tools/review.py minors NAME`).
+    `tools/outfix.py FIX.tsv` patches unmerged out files.
   - Per-batch review: `tools/review.py NAME bNNN..` (pairs + review_agent.py claude) -> work/review/NAME.md; fixes via
     `batches.py fix`, Minors to docs/polish.md; then story pass per chapter (qa_gate.py).
 - **Next (phase 6):**

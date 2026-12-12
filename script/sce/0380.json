@@ -7,14 +7,14 @@
    "speaker": "Ayumu",
    "voice": 6630,
    "jp": "この世界は、\n私の夢の世界だったんだね……。",
-   "en": ""
+   "en": "So this world... was my dream world, huh..."
   },
   {
    "id": "0380.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え…！？",
-   "en": ""
+   "en": "Huh...?!"
   },
   {
    "id": "0380.002",
@@ -22,14 +22,14 @@
    "speaker": "Ayumu",
    "voice": 6631,
    "jp": "私は今夢を見てる。\nその中に、ハヤテ君と私がいるんだ。\nやっと気づいたよ。",
-   "en": ""
+   "en": "I'm dreaming right now. And you\nand I are inside it, Hayate-kun.\nI finally figured it out."
   },
   {
    "id": "0380.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……はい、その通りです",
-   "en": ""
+   "en": "...Yes, that's right."
   },
   {
    "id": "0380.004",
@@ -37,7 +37,7 @@
    "speaker": "Ayumu",
    "voice": 6632,
    "jp": "私の希望通り、\nハヤテ君と冒険ができた。",
-   "en": ""
+   "en": "Just like I wished, I got to go on\nan adventure with Hayate-kun."
   },
   {
    "id": "0380.005",
@@ -52,14 +52,14 @@
    "speaker": "Ayumu",
    "voice": 6633,
    "jp": "でも……夢だなんて、\nなんか虚しいよね、\nそんなの。",
-   "en": ""
+   "en": "But... if it's only a dream, that\nfeels kind of empty, doesn't it?"
   },
   {
    "id": "0380.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "虚しい……ですか？",
-   "en": ""
+   "en": "Empty...?"
   },
   {
    "id": "0380.008",
@@ -67,7 +67,7 @@
    "speaker": "Ayumu",
    "voice": 6634,
    "jp": "うん。\n自分の希望通りになり過ぎる世界も、\n味気なくてつまんないなって。",
-   "en": ""
+   "en": "Yeah. A world where everything\ngoes exactly the way you want is\nkind of dull and boring, I think."
   },
   {
    "id": "0380.009",
@@ -82,7 +82,7 @@
    "speaker": "Ayumu",
    "voice": 6635,
    "jp": "だから、思ったの。",
-   "en": ""
+   "en": "So I thought..."
   },
   {
    "id": "0380.011",
@@ -90,7 +90,7 @@
    "speaker": "Ayumu",
    "voice": 6636,
    "jp": "思い通りになんて\nならなくっていいから……",
-   "en": ""
+   "en": "It's fine if things don't go the way I want..."
   },
   {
    "id": "0380.012",
@@ -98,7 +98,7 @@
    "speaker": "Ayumu",
    "voice": 6637,
    "jp": "私は、ハヤテ君と\nずっと一緒にいたいかな、って！",
-   "en": ""
+   "en": "I just want to be with you\nforever, Hayate-kun... I guess?"
   },
   {
    "id": "0380.013",
@@ -113,14 +113,14 @@
    "speaker": "Ayumu",
    "voice": 6638,
    "jp": "……な、な〜んて、あはは、\nこ、これも高望みしすぎかな……？",
-   "en": ""
+   "en": "...J-Just kidding, ahaha... Th-That's\nasking way too much too, isn't it...?"
   },
   {
    "id": "0380.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……いえ、\nそんなことは………。",
-   "en": ""
+   "en": "...No, that's not..."
   },
   {
    "id": "0380.016",
@@ -128,7 +128,7 @@
    "speaker": "Ayumu",
    "voice": 6639,
    "jp": "そ、そうかな……。",
-   "en": ""
+   "en": "I-Is that so...?"
   },
   {
    "id": "0380.017",
@@ -143,14 +143,14 @@
    "speaker": "Ayumu",
    "voice": 6640,
    "jp": "…………。",
-   "en": ""
+   "en": "........."
   },
   {
    "id": "0380.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あ、あの……それじゃ西沢さん、\nそろそろ現実世界に帰りましょう",
-   "en": ""
+   "en": "...U-Um... Well then, Nishizawa-san,\nlet's head back to the real world."
   },
   {
    "id": "0380.020",
@@ -158,14 +158,14 @@
    "speaker": "Ayumu",
    "voice": 6641,
    "jp": "う、うん……。",
-   "en": ""
+   "en": "O-Okay..."
   },
   {
    "id": "0380.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ？　西沢さん？",
-   "en": ""
+   "en": "Huh? Nishizawa-san?"
   },
   {
    "id": "0380.022",
@@ -173,7 +173,7 @@
    "speaker": "Ayumu",
    "voice": 6642,
    "jp": "あの……ハヤテ君。",
-   "en": ""
+   "en": "Um... Hayate-kun."
   },
   {
    "id": "0380.023",
@@ -188,14 +188,14 @@
    "speaker": "Ayumu",
    "voice": 6643,
    "jp": "現実に帰る前に、\nあとひとつだけ……\n私の夢、叶えてくれないかな？",
-   "en": ""
+   "en": "Before we go back to reality,\ncould you make just one more of\nmy dreams come true, maybe?"
   },
   {
    "id": "0380.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……いいですよ。\n叶えられるなら、ぜひ……。",
-   "en": ""
+   "en": "...Sure. If I can, I'd be glad to..."
   },
   {
    "id": "0380.026",
@@ -203,14 +203,14 @@
    "speaker": "Ayumu",
    "voice": 6644,
    "jp": "あ、あのね、私ね……。",
-   "en": ""
+   "en": "Y-You see, I..."
   },
   {
    "id": "0380.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何でしょう？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "0380.028",
@@ -218,14 +218,14 @@
    "speaker": "Ayumu",
    "voice": 6645,
    "jp": "ハヤテ君と一緒の学校に登校したい",
-   "en": ""
+   "en": "I want to walk to school\nwith you, Hayate-kun."
   },
   {
    "id": "0380.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ？　ここは…？\nそして、この制服？\n僕の制服、潮見高校のヤツですっ！",
-   "en": ""
+   "en": "Huh? Where is this...? And this\nuniform? It's my Shiomi High uniform!"
   },
   {
    "id": "0380.030",
@@ -233,7 +233,7 @@
    "speaker": "Ayumu",
    "voice": 6646,
    "jp": "もし、ハヤテ君が\nまだ潮見高校に通ってたら、\n毎日こうやって登校してたんだよね…。",
-   "en": ""
+   "en": "If you were still going to Shiomi\nHigh, Hayate-kun, we'd be walking to\nschool like this every day, right...?"
   },
   {
    "id": "0380.031",
@@ -248,7 +248,7 @@
    "speaker": "Ayumu",
    "voice": 6647,
    "jp": "ねえ……ハヤテ君。",
-   "en": ""
+   "en": "Hey... Hayate-kun."
   },
   {
    "id": "0380.033",
@@ -256,14 +256,14 @@
    "speaker": "Ayumu",
    "voice": 6648,
    "jp": "もう少し、ゆっくり歩こう！\n二人で登校するの、\n今日だけ、だから……。",
-   "en": ""
+   "en": "Let's walk a little slower! Walking to\nschool together is just for today, so..."
   },
   {
    "id": "0380.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……そうですね。\n今日は、少しくらい遅刻しても\nかまいませんよね。",
-   "en": ""
+   "en": "...You're right. Today, it's\nfine if we're a little late."
   },
   {
    "id": "0380.035",
@@ -271,7 +271,7 @@
    "speaker": "Ayumu",
    "voice": 6649,
    "jp": "ありがとう、ハヤテ君。",
-   "en": ""
+   "en": "Thank you, Hayate-kun."
   }
  ]
 }

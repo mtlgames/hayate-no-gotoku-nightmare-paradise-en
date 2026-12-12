@@ -7,14 +7,14 @@
    "speaker": "Ayumu",
    "voice": 6266,
    "jp": "はぅぅ〜っ、\nせっかくの大冒険がぁ〜。",
-   "en": ""
+   "en": "Hauuu~, our big adventure~."
   },
   {
    "id": "0368.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん……。\nそんなに気を落とさないで\nくださいよ。",
-   "en": ""
+   "en": "Nishizawa-san... Please don't be so down."
   },
   {
    "id": "0368.002",
@@ -22,14 +22,14 @@
    "speaker": "Ayumu",
    "voice": 6267,
    "jp": "うん……\nありがとう、ハヤテ君……。",
-   "en": ""
+   "en": "Yeah... Thanks, Hayate-kun..."
   },
   {
    "id": "0368.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも……困ったな、\nこれじゃハッピーエンドに\nならないよな……。）",
-   "en": ""
+   "en": "(But... this is a problem. At this rate,\nthere won't be a happy ending...)"
   },
   {
    "id": "0368.004",
@@ -37,14 +37,14 @@
    "speaker": "Maria",
    "voice": 6276,
    "jp": "……さてと、あとはお豆腐と\n鶏肉があれば充分ね。",
-   "en": ""
+   "en": "...Now then, with some tofu and\nchicken, that should be plenty."
   },
   {
    "id": "0368.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あ、ああっ！\nマリアさんっ！？",
-   "en": ""
+   "en": "...Ah, ahh! Maria-san?!"
   },
   {
    "id": "0368.006",
@@ -52,14 +52,14 @@
    "speaker": "Maria",
    "voice": 6277,
    "jp": "あら、お二人とも\nまたお会いしましたわね。",
-   "en": ""
+   "en": "Oh my, we meet again, you two."
   },
   {
    "id": "0368.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん、その格好は\nもしかして……\nお買い物ですか？",
-   "en": ""
+   "en": "Maria-san, that outfit... Could\nit be... you're out shopping?"
   },
   {
    "id": "0368.008",
@@ -67,14 +67,14 @@
    "speaker": "Maria",
    "voice": 6278,
    "jp": "ええ。\n今夜のお夕食は\n鍋にしようと思って。",
-   "en": ""
+   "en": "Yes. I thought I'd make hot\npot for dinner tonight."
   },
   {
    "id": "0368.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……一流のスナイパーなのに\n夕食の買い物まで……。\nマリアさん、大変だな〜。）",
-   "en": ""
+   "en": "(...A top-class sniper, and she\nstill does the grocery shopping...\nMaria-san sure has it rough~.)"
   },
   {
    "id": "0368.010",
@@ -82,7 +82,7 @@
    "speaker": "Ayumu",
    "voice": 6268,
    "jp": "お鍋……いいですね〜っ。\nコンブ出汁とポン酢で\n熱々のおネギを……。",
-   "en": ""
+   "en": "Hot pot... Sounds great~. Kelp broth\nand ponzu, with piping-hot leeks..."
   },
   {
    "id": "0368.011",
@@ -90,7 +90,7 @@
    "speaker": "Maria",
    "voice": 6279,
    "jp": "そうそう、忘れてましたわ。\nネギも買って帰らないと。\nそうね……やっぱり徳田ネギかしら？",
-   "en": ""
+   "en": "Oh, that's right, I almost forgot.\nI need to buy leeks too. Let's\nsee... Tokuda leeks, I suppose?"
   },
   {
    "id": "0368.012",
@@ -98,21 +98,21 @@
    "speaker": "Ayumu",
    "voice": 6269,
    "jp": "え〜っ？　違うんじゃないかな？\nネギはやっぱり下仁田ネギだよ〜っ。",
-   "en": ""
+   "en": "Huh~? Isn't that wrong,\nmaybe? When it comes to leeks,\nit's gotta be Shimonita leeks~."
   },
   {
    "id": "0368.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……さっきまで争ってたのに、\nこんなにほのぼのした会話してて\nいいんだろうか……。）",
-   "en": ""
+   "en": "(...We were fighting a minute\nago. Is it really okay to be\nhaving such a cozy chat...?)"
   },
   {
    "id": "0368.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あれ、マリアさん、\nネギならもう買ってあるじゃ\nないですか？",
-   "en": ""
+   "en": "...Huh? Maria-san, haven't\nyou already bought leeks?"
   },
   {
    "id": "0368.015",
@@ -120,14 +120,14 @@
    "speaker": "Maria",
    "voice": 6280,
    "jp": "えっ？\nそんなはずはありませんわ。\nまだ八百屋さんには……。",
-   "en": ""
+   "en": "What? That can't be. I haven't\neven been to the greengrocer yet..."
   },
   {
    "id": "0368.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だって、ほら、それ……って、\nそ、そのエコバッグに入ってるのは\nもしかして……！？",
-   "en": ""
+   "en": "But look, right there... Wait, th-that\nthing in your eco bag... could it be...?!"
   },
   {
    "id": "0368.017",
@@ -135,7 +135,7 @@
    "speaker": "Ayumu",
    "voice": 6270,
    "jp": "そ、それは……\n丸めた秘宝の地図じゃ\nないのかなっ！？",
-   "en": ""
+   "en": "Th-That's... the rolled-up\ntreasure map, isn't it?!"
   },
   {
    "id": "0368.018",
@@ -143,14 +143,14 @@
    "speaker": "Maria",
    "voice": 6281,
    "jp": "！？　こ、これは……\nナギに渡そうと思って\nうっかりしてましたわ……。",
-   "en": ""
+   "en": "?! Th-This is... I meant to give it\nto Nagi, but it slipped my mind..."
   },
   {
    "id": "0368.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "よし……チャンスだ！\nなんとしてもマリアさんから\n地図を奪い取ろうっ！",
-   "en": ""
+   "en": "All right... This is our chance!\nWe have to get the map from\nMaria-san no matter what!"
   },
   {
    "id": "0368.020",
@@ -158,7 +158,7 @@
    "speaker": "Maria",
    "voice": 6282,
    "jp": "……ふっ、\n甘いですわね、ハヤテ君。",
-   "en": ""
+   "en": "...Hmph. How naive of you, Hayate-kun."
   },
   {
    "id": "0368.021",
@@ -166,14 +166,14 @@
    "speaker": "Maria",
    "voice": 6283,
    "jp": "こう見えても一流のスナイパー、\nたとえお買い物中でも、ぬけぬけと\n地図を奪われたりはしませんわ。",
-   "en": ""
+   "en": "I may not look it, but I'm a top-class\nsniper. Even while shopping, I won't\nlet anyone brazenly snatch the map."
   },
   {
    "id": "0368.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "くっ……さすがは\nコードネーム００１７、\n全然隙がない……。",
-   "en": ""
+   "en": "Ngh... As expected of Code Name 0017.\nShe hasn't got a single opening..."
   },
   {
    "id": "0368.023",
@@ -181,14 +181,14 @@
    "speaker": "Maria",
    "voice": 6284,
    "jp": "……はうっ！",
-   "en": ""
+   "en": "...Ugh!"
   },
   {
    "id": "0368.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あれ、でも\nどうしてコードネームが\n００１７なんだろう……？",
-   "en": ""
+   "en": "...Huh, but why is her code\nname 0017, I wonder...?"
   },
   {
    "id": "0368.025",
@@ -196,14 +196,14 @@
    "speaker": "Maria",
    "voice": 6285,
    "jp": "……くぅっ！！",
-   "en": ""
+   "en": "...Nngh!!"
   },
   {
    "id": "0368.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "コードネームの定番といえば\n７とか１３とかなのに……\nどうして００１７？",
-   "en": ""
+   "en": "The classic code names are things\nlike 7 or 13... So why 0017?"
   },
   {
    "id": "0368.027",
@@ -211,7 +211,7 @@
    "speaker": "Ayumu",
    "voice": 6271,
    "jp": "……１７っていう数字に\nなにか意味があるんじゃ\nないのかな？",
-   "en": ""
+   "en": "...Maybe the number 17\nmeans something special?"
   },
   {
    "id": "0368.028",
@@ -219,7 +219,7 @@
    "speaker": "Maria",
    "voice": 6286,
    "jp": "はぁうっ！？",
-   "en": ""
+   "en": "Hauh?!"
   },
   {
    "id": "0368.029",
@@ -227,14 +227,14 @@
    "speaker": "Maria",
    "voice": 6287,
    "jp": "あ、あの、すみません、\nそのコードネームを連呼するのは\nやめていただけませんか……？",
-   "en": ""
+   "en": "U-Um, excuse me, but would you please stop\nrepeating that code name over and over...?"
   },
   {
    "id": "0368.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "むっ……\nそこだぁ〜〜っ！！",
-   "en": ""
+   "en": "Hah... There's my opening!!"
   },
   {
    "id": "0368.031",
@@ -242,7 +242,7 @@
    "speaker": "Maria",
    "voice": 6288,
    "jp": "はっ！？\nし、しまった！！",
-   "en": ""
+   "en": "Ah?! Oh no!!"
   },
   {
    "id": "0368.032",
@@ -250,7 +250,7 @@
    "speaker": "Ayumu",
    "voice": 6272,
    "jp": "や、やった……！\n一瞬の隙をついて\n地図を……！！",
-   "en": ""
+   "en": "Y-You did it...! You grabbed the map\nin that split-second opening...!!"
   },
   {
    "id": "0368.033",
@@ -258,14 +258,14 @@
    "speaker": "Maria",
    "voice": 6289,
    "jp": "くっ……油断しましたわ。\nさすがハヤテ君、私の動揺を誘って\n隙を作るなんて……。",
-   "en": ""
+   "en": "Ngh... I let my guard down. As\nexpected of you, Hayate-kun,\nrattling me to make an opening..."
   },
   {
    "id": "0368.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……いや、動揺を誘ったつもりは\nないんですが……。",
-   "en": ""
+   "en": "...Well, I didn't actually\nmean to rattle you..."
   },
   {
    "id": "0368.035",
@@ -273,7 +273,7 @@
    "speaker": "Maria",
    "voice": 6290,
    "jp": "……ふっ、でも安心するのは\nまだ早いですわ。",
-   "en": ""
+   "en": "...Hmph. But it's too early to relax."
   },
   {
    "id": "0368.036",
@@ -281,7 +281,7 @@
    "speaker": "Ayumu",
    "voice": 6273,
    "jp": "えっ！？\nそ、それはどういう意味かなっ！？",
-   "en": ""
+   "en": "Huh?! Wh-What do you mean by that?!"
   },
   {
    "id": "0368.037",
@@ -289,7 +289,7 @@
    "speaker": "Maria",
    "voice": 6291,
    "jp": "その地図はすでに分析済みです。\n実物が無くても、私たちは\nちゃんとその場所を把握してます。",
-   "en": ""
+   "en": "We've already analyzed that map.\nEven without the real thing, we\nknow exactly where the spot is."
   },
   {
    "id": "0368.038",
@@ -297,14 +297,14 @@
    "speaker": "Ayumu",
    "voice": 6274,
    "jp": "ええ〜っ！？\nそ、そんなぁ……。",
-   "en": ""
+   "en": "Whaaat?! B-But that's not fair..."
   },
   {
    "id": "0368.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さすがはお嬢様……。\n簡単に秘宝を譲っては\nくれないみたいですね。",
-   "en": ""
+   "en": "As expected of Milady... It looks like she\nwon't hand over the treasure that easily."
   },
   {
    "id": "0368.040",
@@ -312,7 +312,7 @@
    "speaker": "Maria",
    "voice": 6292,
    "jp": "その地図は差し上げますわ。\nでは、現地でお会いしましょう。",
-   "en": ""
+   "en": "You may keep the map. Well\nthen, we'll see you there."
   },
   {
    "id": "0368.041",
@@ -320,7 +320,7 @@
    "speaker": "Maria",
    "voice": 6293,
    "jp": "っと、その前に……\nお二人とも、お屋敷でお鍋を\nご一緒しませんか？",
-   "en": ""
+   "en": "Oh, but before that... Would you two like\nto join us for hot pot at the mansion?"
   },
   {
    "id": "0368.042",
@@ -328,14 +328,14 @@
    "speaker": "Ayumu",
    "voice": 6275,
    "jp": "い、いいのかなっ！？\nやったよハヤテ君っ、\nお鍋に誘われちゃったよ〜っ！",
-   "en": ""
+   "en": "R-Really, is that okay?! We did it,\nHayate-kun! We got invited to hot pot~!"
   },
   {
    "id": "0368.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "に、西沢さん……\nマリアさんも……。",
-   "en": ""
+   "en": "N-Nishizawa-san... Maria-san, too..."
   },
   {
    "id": "0368.044",
@@ -343,7 +343,7 @@
    "speaker": "(narrator/system)",
    "voice": 6263,
    "jp": "こうして二人は、地図を頼りに\nお宝が眠る遺跡の場所――\n南米の奥地へと旅立ったのであった。",
-   "en": ""
+   "en": "And so, relying on the map, the two set\noff for the ruins where the treasure\nslept—deep in the heart of South America."
   },
   {
    "id": "0368.045",
@@ -351,14 +351,14 @@
    "speaker": "Ayumu",
    "voice": 6250,
    "jp": "……ふぇえ〜、やっと着いたよ。\n疲れたぁ〜っ、\n私、足がガクガクだよぉ。",
-   "en": ""
+   "en": "...Phew~, we finally made it. I'm\nso tired~. My legs are all wobbly."
   },
   {
    "id": "0368.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "飛行機、エコノミーでしたからね。\n某サッカー選手みたいに\n発症しないといいんですけど。",
-   "en": ""
+   "en": "We did fly economy. I just hope you\ndon't come down with economy-class\nsyndrome like a certain soccer player."
   },
   {
    "id": "0368.047",
@@ -366,14 +366,14 @@
    "speaker": "Ayumu",
    "voice": 6251,
    "jp": "……でも、機内食で出てきた\nスキヤキとビーフシチュー、\nおいしかったよね〜っ！",
-   "en": ""
+   "en": "...But the sukiyaki and beef stew\nthey served for the in-flight\nmeal were yummy, right~?!"
   },
   {
    "id": "0368.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうですか、\nよかったですね……。",
-   "en": ""
+   "en": "O-Oh, were they? Good for you..."
   },
   {
    "id": "0368.049",
@@ -381,7 +381,7 @@
    "speaker": "Ayumu",
    "voice": 6252,
    "jp": "さてと……、\n遺跡はどっちかな？",
-   "en": ""
+   "en": "Okay, then... Which way\nare the ruins, I wonder?"
   }
  ]
 }

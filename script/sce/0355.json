@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず、エントランスに\n来てはみたけど……",
-   "en": ""
+   "en": "Well, I came to the entrance for now, but..."
   },
   {
    "id": "0355.001",
@@ -38,14 +38,14 @@
    "speaker": "Maria",
    "voice": 5951,
    "jp": "ハヤテ君……\nなんでこんな所に？",
-   "en": ""
+   "en": "Hayate-kun... why did you\ncome to a place like this?"
   },
   {
    "id": "0355.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、えーと……\nなんとなく……です。",
-   "en": ""
+   "en": "W-Well... no particular reason..."
   },
   {
    "id": "0355.003",
@@ -53,28 +53,28 @@
    "speaker": "Isumi",
    "voice": 5849,
    "jp": "ハヤテさま、パビリオンに\n参りましょう？",
-   "en": ""
+   "en": "Hayate-sama, shall we\ngo on to the pavilions?"
   },
   {
    "id": "0355.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "す、すみません\nパビリオンに行きましょう……",
-   "en": ""
+   "en": "S-Sorry. Let's go to the pavilions..."
   },
   {
    "id": "0355.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず、エントランスに\n来てはみたけど……",
-   "en": ""
+   "en": "Well, I came to the entrance for now, but..."
   },
   {
    "id": "0355.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ、あの人たちは……",
-   "en": ""
+   "en": "Huh, those people are..."
   },
   {
    "id": "0355.007",
@@ -82,7 +82,7 @@
    "speaker": "Izumi?",
    "voice": 5872,
    "jp": "このままだと、桂ちゃん\nヤバいね……",
-   "en": ""
+   "en": "At this rate, Katsura-chan's\nin big trouble..."
   },
   {
    "id": "0355.008",
@@ -90,7 +90,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5879,
    "jp": "まぁ、身から出たサビ\nだけどな……",
-   "en": ""
+   "en": "Well, she brought it on herself..."
   },
   {
    "id": "0355.009",
@@ -98,7 +98,7 @@
    "speaker": "Miki or Risa?",
    "voice": 5884,
    "jp": "でも、ほっとく訳にも\nいかないんじゃないか？",
-   "en": ""
+   "en": "Still, we can't exactly leave her be, can we?"
   },
   {
    "id": "0355.010",
@@ -106,7 +106,7 @@
    "speaker": "Izumi?",
    "voice": 5873,
    "jp": "だよね〜……",
-   "en": ""
+   "en": "I knooow~..."
   },
   {
    "id": "0355.011",
@@ -114,14 +114,14 @@
    "speaker": "(misc)",
    "voice": 5878,
    "jp": "はぁ〜……",
-   "en": ""
+   "en": "Haaah~..."
   },
   {
    "id": "0355.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの〜、どうなさいました？",
-   "en": ""
+   "en": "Um~, is something the matter?"
   },
   {
    "id": "0355.013",
@@ -129,7 +129,7 @@
    "speaker": "Izumi?",
    "voice": 5875,
    "jp": "あ、ハヤ太くんだ！",
-   "en": ""
+   "en": "Oh, it's Hayata-kun!"
   },
   {
    "id": "0355.014",
@@ -137,7 +137,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5881,
    "jp": "立ち聞きしていたな……",
-   "en": ""
+   "en": "You were eavesdropping..."
   },
   {
    "id": "0355.015",
@@ -145,14 +145,14 @@
    "speaker": "Miki or Risa?",
    "voice": 5886,
    "jp": "立ち聞きとは\nあまり、感心できないな……",
-   "en": ""
+   "en": "Eavesdropping is hardly admirable..."
   },
   {
    "id": "0355.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いやぁ……\n立ち聞きする気があったわけじゃ……",
-   "en": ""
+   "en": "I-I wasn't trying to\neavesdrop or anything..."
   },
   {
    "id": "0355.017",
@@ -160,7 +160,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5882,
    "jp": "聞いていたということか。",
-   "en": ""
+   "en": "So you were listening."
   },
   {
    "id": "0355.018",
@@ -168,14 +168,14 @@
    "speaker": "Miki or Risa?",
    "voice": 5887,
    "jp": "聞いていたということだな。",
-   "en": ""
+   "en": "So you were listening, then."
   },
   {
    "id": "0355.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0355.020",
@@ -183,7 +183,7 @@
    "speaker": "Izumi?",
    "voice": 5876,
    "jp": "まぁまぁ、ハヤ太くんも\n話せばわかってくれるよ〜〜。",
-   "en": ""
+   "en": "Now, now, if we just talk to him,\nHayata-kun will understand~~."
   },
   {
    "id": "0355.021",
@@ -191,7 +191,7 @@
    "speaker": "Risa or Miki?",
    "voice": 5883,
    "jp": "そうもいかないだろう。",
-   "en": ""
+   "en": "It can't be that simple."
   },
   {
    "id": "0355.022",
@@ -199,7 +199,7 @@
    "speaker": "Miki or Risa?",
    "voice": 5888,
    "jp": "探偵助手だしな。",
-   "en": ""
+   "en": "He's a detective's assistant, after all."
   },
   {
    "id": "0355.023",
@@ -207,28 +207,28 @@
    "speaker": "Izumi?",
    "voice": 5877,
    "jp": "あ、そうだったね〜〜",
-   "en": ""
+   "en": "Oh, right~~"
   },
   {
    "id": "0355.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………あ、あのぉ\nなんで、後ずさってるんですか？",
-   "en": ""
+   "en": "......U-Um, why are you backing away?"
   },
   {
    "id": "0355.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………に、逃げた。",
-   "en": ""
+   "en": "......Th-They ran."
   },
   {
    "id": "0355.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（桂先生に、あの三人組……\nロボットの制作で何かあるのか？）",
-   "en": ""
+   "en": "(Ms. Katsura, and those\nthree... Is something going\non with building the robot?)"
   },
   {
    "id": "0355.027",

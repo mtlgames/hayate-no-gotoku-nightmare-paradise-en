@@ -5,7 +5,7 @@
    "id": "0359.000",
    "form": "msg",
    "jp": "（結局、あれ以外、\n事件の手がかりになる事は\n何も見つかりませんでした……）",
-   "en": ""
+   "en": "(In the end, apart from that, we found\nnothing that could be a clue to the case...)"
   },
   {
    "id": "0359.001",
@@ -13,7 +13,7 @@
    "speaker": "Hinagiku",
    "voice": 6050,
    "jp": "どう、もう気がすんだ？",
-   "en": ""
+   "en": "Well? Satisfied yet?"
   },
   {
    "id": "0359.002",
@@ -21,7 +21,7 @@
    "speaker": "Isumi",
    "voice": 6019,
    "jp": "ええ、とっても楽しかったです。",
-   "en": ""
+   "en": "Yes, it was a great deal of fun."
   },
   {
    "id": "0359.003",
@@ -35,19 +35,19 @@
    "id": "0359.004",
    "form": "msg",
    "jp": "（伊澄さん、楽しんでいるのは\nいいのですが……この夢の行き着く先が\nわからない……）",
-   "en": ""
+   "en": "(It's nice that Isumi-san is\nhaving fun, but... I can't tell\nwhere this dream is headed...)"
   },
   {
    "id": "0359.005",
    "form": "msg",
    "jp": "（事件の解決なのか……\nそれとも、楽しめればいいのか……）",
-   "en": ""
+   "en": "(Is it about solving the case... or\nis it enough just to have fun...?)"
   },
   {
    "id": "0359.006",
    "form": "msg",
    "jp": "（あ、あれは……タマ！？）",
-   "en": ""
+   "en": "(Ah, that's... Tama?!)"
   },
   {
    "id": "0359.007",
@@ -55,7 +55,7 @@
    "speaker": "Isumi",
    "voice": 6020,
    "jp": "ハヤテさま？\nいかがなさいました？",
-   "en": ""
+   "en": "Hayate-sama? Is something the matter?"
   },
   {
    "id": "0359.008",
@@ -69,13 +69,13 @@
    "id": "0359.009",
    "form": "msg",
    "jp": "（ここは、もう少し近づくまで\n様子を見よう……それにしても\n何かを狙っているようだ……）",
-   "en": ""
+   "en": "(I'll watch him until he gets a\nlittle closer... Still, he seems\nto be after something...)"
   },
   {
    "id": "0359.010",
    "form": "msg",
    "jp": "（いったい、何を狙っているんだ？\n思い当たる物といえば……）",
-   "en": ""
+   "en": "(What on earth is he after? The\nonly thing I can think of is...)"
   },
   {
    "id": "0359.011",
@@ -83,13 +83,13 @@
    "speaker": "Hayate",
    "voice": 4512,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0359.012",
    "form": "msg",
    "jp": "（伊澄さんの所に近づいてる！\nまさか！？　タマの狙いは……）",
-   "en": ""
+   "en": "(He's closing in on Isumi-san!\nDon't tell me?! Tama's target is...)"
   },
   {
    "id": "0359.013",
@@ -97,7 +97,7 @@
    "speaker": "Tama?",
    "voice": 6038,
    "jp": "ぐるるる……",
-   "en": ""
+   "en": "Grrrrr..."
   },
   {
    "id": "0359.014",
@@ -113,7 +113,7 @@
    "speaker": "Hayate",
    "voice": 5997,
    "jp": "危ないです、伊澄さん！",
-   "en": ""
+   "en": "Look out, Isumi-san!"
   },
   {
    "id": "0359.016",
@@ -121,7 +121,7 @@
    "speaker": "Tama?",
    "voice": 6039,
    "jp": "ぐおおおーーーーー！",
-   "en": ""
+   "en": "Graaaaaaah!"
   },
   {
    "id": "0359.017",
@@ -129,7 +129,7 @@
    "speaker": "Hayate",
    "voice": 5998,
    "jp": "だ、だめだ、間に合わないっ！",
-   "en": ""
+   "en": "N-No, I won't make it in time!"
   },
   {
    "id": "0359.018",
@@ -137,7 +137,7 @@
    "speaker": "Isumi",
    "voice": 6021,
    "jp": "こんにちわ、タマさん……",
-   "en": ""
+   "en": "Hello, Tama-san..."
   },
   {
    "id": "0359.019",
@@ -145,7 +145,7 @@
    "speaker": "Tama?",
    "voice": 6040,
    "jp": "ニャー",
-   "en": ""
+   "en": "Meow."
   },
   {
    "id": "0359.020",
@@ -153,19 +153,19 @@
    "speaker": "Hayate",
    "voice": 4512,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0359.021",
    "form": "msg",
    "jp": "（いったい、何のつもりですかタマ？）",
-   "en": ""
+   "en": "(Just what are you up to, Tama?)"
   },
   {
    "id": "0359.022",
    "form": "msg",
    "jp": "（そんなこと、オレ様が正直にいうと\n　思っているのかお前？）",
-   "en": ""
+   "en": "(Ya really think the great me's\ngonna tell ya the truth, huh?)"
   },
   {
    "id": "0359.023",
@@ -173,7 +173,7 @@
    "speaker": "Hayate",
    "voice": 4512,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0359.024",
@@ -181,7 +181,7 @@
    "speaker": "Isumi",
    "voice": 6022,
    "jp": "あのー、何かご用でしょうか……？",
-   "en": ""
+   "en": "Um... is there something you need...?"
   },
   {
    "id": "0359.025",
@@ -189,7 +189,7 @@
    "speaker": "Hayate",
    "voice": 6000,
    "jp": "いや、ご用って……伊澄さん？",
-   "en": ""
+   "en": "No, \"something you need\"... Isumi-san?"
   },
   {
    "id": "0359.026",
@@ -197,7 +197,7 @@
    "speaker": "Tama?",
    "voice": 6042,
    "jp": "ゴロニャァ〜。",
-   "en": ""
+   "en": "Purrrr~."
   },
   {
    "id": "0359.027",
@@ -205,7 +205,7 @@
    "speaker": "Isumi",
    "voice": 6023,
    "jp": "あらあら、コレが欲しいのですか？",
-   "en": ""
+   "en": "Oh my, do you want this?"
   },
   {
    "id": "0359.028",
@@ -213,7 +213,7 @@
    "speaker": "Tama?",
    "voice": 6043,
    "jp": "ニャウ〜ン",
-   "en": ""
+   "en": "Mrrrow~"
   },
   {
    "id": "0359.029",
@@ -221,7 +221,7 @@
    "speaker": "Hayate",
    "voice": 6001,
    "jp": "な、何を言ってるんですか！\n証拠品を動物に渡す探偵なんて\nいるはずが……",
-   "en": ""
+   "en": "Wh-What are you saying?! No detective\nwould ever hand evidence to an animal..."
   },
   {
    "id": "0359.030",
@@ -229,7 +229,7 @@
    "speaker": "Isumi",
    "voice": 5810,
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "0359.031",
@@ -245,7 +245,7 @@
    "speaker": "Hinagiku",
    "voice": 6051,
    "jp": "ココにいたみたいね……",
-   "en": ""
+   "en": "Looks like he was here..."
   },
   {
    "id": "0359.033",
@@ -253,7 +253,7 @@
    "speaker": "Hayate",
    "voice": 6003,
    "jp": "い、い、い…………\n伊澄さんっっっ！！！",
-   "en": ""
+   "en": "I-I-I.........Isumi-san!!!"
   },
   {
    "id": "0359.034",
@@ -261,7 +261,7 @@
    "speaker": "Isumi",
    "voice": 6025,
    "jp": "だって、とっても\n困ってるみたいでしたから",
-   "en": ""
+   "en": "But he looked so very troubled."
   },
   {
    "id": "0359.035",
@@ -269,7 +269,7 @@
    "speaker": "Hayate",
    "voice": 6004,
    "jp": "だからって泥棒に\n狙われてるものを渡す探偵なんて\nいませんよ……",
-   "en": ""
+   "en": "Even so, no detective hands over\nthe very thing a thief is after..."
   },
   {
    "id": "0359.036",
@@ -277,7 +277,7 @@
    "speaker": "Hayate",
    "voice": 6005,
    "jp": "こ、こうなったら僕が捕まえますっ！\nおとなしくしろ、タマっ！",
-   "en": ""
+   "en": "Th-Then I'll catch him\nmyself! Hold still, Tama!"
   },
   {
    "id": "0359.037",
@@ -285,7 +285,7 @@
    "speaker": "Ayumu",
    "voice": 6044,
    "jp": "私が言うのもなんだけど\n探偵には逮捕する権限はないかな？",
-   "en": ""
+   "en": "I'm not one to talk, but detectives\ncan't arrest people, can they?"
   },
   {
    "id": "0359.038",
@@ -293,7 +293,7 @@
    "speaker": "Hayate",
    "voice": 6047,
    "jp": "そんな事、言ってる場合ですかぁ！\nっていうか、手伝ってくださいよぉ。",
-   "en": ""
+   "en": "Is this really the time for\nthat?! Besides, please help me!"
   },
   {
    "id": "0359.039",
@@ -301,7 +301,7 @@
    "speaker": "Hinagiku",
    "voice": 6052,
    "jp": "何で、捕まえる必要があるの？",
-   "en": ""
+   "en": "Why do we need to catch him?"
   },
   {
    "id": "0359.040",
@@ -309,7 +309,7 @@
    "speaker": "Klaus?",
    "voice": 6027,
    "jp": "こんなところに居たのかタマ\nお嬢様の所に戻るぞ。",
-   "en": ""
+   "en": "So this is where you were, Tama.\nWe are returning to milady."
   },
   {
    "id": "0359.041",
@@ -325,7 +325,7 @@
    "speaker": "Klaus?",
    "voice": 6028,
    "jp": "それではお嬢様方、ハヤテ君\n失礼させてもらうよ。",
-   "en": ""
+   "en": "Well then, young ladies,\nHayate-kun, I shall take my leave."
   },
   {
    "id": "0359.043",
@@ -333,7 +333,7 @@
    "speaker": "Hayate",
    "voice": 6008,
    "jp": "え、ええと\n事態が良く飲み込めていないのですが……",
-   "en": ""
+   "en": "U-Um, I'm not quite following\nwhat just happened..."
   },
   {
    "id": "0359.044",
@@ -341,7 +341,7 @@
    "speaker": "Hayate",
    "voice": 6009,
    "jp": "……なんで手を振って\n逃がしているんでしょうか？",
-   "en": ""
+   "en": "...Why are you waving and\nletting them get away?"
   },
   {
    "id": "0359.045",
@@ -349,7 +349,7 @@
    "speaker": "Hinagiku",
    "voice": 6053,
    "jp": "なんでも、何も\n三千院家の執事とペットでしょ？",
-   "en": ""
+   "en": "What do you mean, \"why\"?\nThey're the Sanzenin family's\nbutler and pet, aren't they?"
   },
   {
    "id": "0359.046",
@@ -357,7 +357,7 @@
    "speaker": "Hayate",
    "voice": 6010,
    "jp": "え、ええっ！\nい、いかにもな展開で\nそんなオチですか！",
-   "en": ""
+   "en": "Wh-Wha?! After such a classic\nsetup, that's the punchline?!"
   },
   {
    "id": "0359.047",
@@ -365,7 +365,7 @@
    "speaker": "Hinagiku",
    "voice": 6054,
    "jp": "オチもなにも、そうでなかったら\n今頃、誰かに捕まってるわよ？",
-   "en": ""
+   "en": "Punchline or not, if they weren't, somebody\nwould have caught them by now, you know?"
   },
   {
    "id": "0359.048",
@@ -373,7 +373,7 @@
    "speaker": "Isumi",
    "voice": 6026,
    "jp": "さあ、行きましょう、ハヤテさま\nまだ、見ていないパビリオンは\nたくさんありますから……",
-   "en": ""
+   "en": "Come, let us go, Hayate-sama. There are\nstill many pavilions we have not seen..."
   },
   {
    "id": "0359.049",
@@ -381,7 +381,7 @@
    "speaker": "Hayate",
    "voice": 1736,
    "jp": "……………。",
-   "en": ""
+   "en": "..............."
   },
   {
    "id": "0359.050",
@@ -389,13 +389,13 @@
    "speaker": "Hayate",
    "voice": 6011,
    "jp": "……どうしたらいいんでしょうか、僕は？",
-   "en": ""
+   "en": "...What am I supposed to do?"
   },
   {
    "id": "0359.051",
    "form": "msg",
    "jp": "（ヒナギクさんの所に近づいてる！\nまさか！？　タマの狙いは……）",
-   "en": ""
+   "en": "(He's closing in on Hinagiku-san!\nDon't tell me?! Tama's target is...)"
   },
   {
    "id": "0359.052",
@@ -403,7 +403,7 @@
    "speaker": "Tama?",
    "voice": 6038,
    "jp": "ぐるるる……",
-   "en": ""
+   "en": "Grrrrr..."
   },
   {
    "id": "0359.053",
@@ -411,7 +411,7 @@
    "speaker": "Hayate",
    "voice": 6049,
    "jp": "危ないです、ヒナギクさん！",
-   "en": ""
+   "en": "Look out, Hinagiku-san!"
   },
   {
    "id": "0359.054",
@@ -419,7 +419,7 @@
    "speaker": "Hinagiku",
    "voice": 6055,
    "jp": "えっ、な、何？！",
-   "en": ""
+   "en": "Huh? Wh-What?!"
   },
   {
    "id": "0359.055",
@@ -427,7 +427,7 @@
    "speaker": "Tama?",
    "voice": 6039,
    "jp": "ぐおおおーーーーー！",
-   "en": ""
+   "en": "Graaaaaaah!"
   },
   {
    "id": "0359.056",
@@ -435,7 +435,7 @@
    "speaker": "Hayate",
    "voice": 5998,
    "jp": "だ、だめだ、間に合わないっ！",
-   "en": ""
+   "en": "N-No, I won't make it in time!"
   },
   {
    "id": "0359.057",
@@ -443,7 +443,7 @@
    "speaker": "Isumi",
    "voice": 6021,
    "jp": "こんにちわ、タマさん……",
-   "en": ""
+   "en": "Hello, Tama-san..."
   },
   {
    "id": "0359.058",
@@ -451,7 +451,7 @@
    "speaker": "Tama?",
    "voice": 6040,
    "jp": "ニャー",
-   "en": ""
+   "en": "Meow."
   },
   {
    "id": "0359.059",
@@ -459,19 +459,19 @@
    "speaker": "Hayate",
    "voice": 4512,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0359.060",
    "form": "msg",
    "jp": "（いったい、何のつもりですかタマ？）",
-   "en": ""
+   "en": "(Just what are you up to, Tama?)"
   },
   {
    "id": "0359.061",
    "form": "msg",
    "jp": "（そんなこと、オレ様が正直にいうと\n　思っているのかお前？）",
-   "en": ""
+   "en": "(Ya really think the great me's\ngonna tell ya the truth, huh?)"
   },
   {
    "id": "0359.062",
@@ -479,7 +479,7 @@
    "speaker": "Hayate",
    "voice": 4512,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0359.063",
@@ -487,7 +487,7 @@
    "speaker": "Isumi",
    "voice": 6022,
    "jp": "あのー、何かご用でしょうか……？",
-   "en": ""
+   "en": "Um... is there something you need...?"
   },
   {
    "id": "0359.064",
@@ -495,7 +495,7 @@
    "speaker": "Hayate",
    "voice": 6000,
    "jp": "いや、ご用って……伊澄さん？",
-   "en": ""
+   "en": "No, \"something you need\"... Isumi-san?"
   },
   {
    "id": "0359.065",
@@ -503,7 +503,7 @@
    "speaker": "Tama?",
    "voice": 6042,
    "jp": "ゴロニャァ〜。",
-   "en": ""
+   "en": "Purrrr~."
   },
   {
    "id": "0359.066",
@@ -511,7 +511,7 @@
    "speaker": "Isumi",
    "voice": 6023,
    "jp": "あらあら、コレが欲しいのですか？",
-   "en": ""
+   "en": "Oh my, do you want this?"
   },
   {
    "id": "0359.067",
@@ -519,7 +519,7 @@
    "speaker": "Tama?",
    "voice": 6043,
    "jp": "ニャウ〜ン",
-   "en": ""
+   "en": "Mrrrow~"
   },
   {
    "id": "0359.068",
@@ -527,7 +527,7 @@
    "speaker": "Hayate",
    "voice": 6001,
    "jp": "な、何を言ってるんですか！\n証拠品を動物に渡す探偵なんて\nいるはずが……",
-   "en": ""
+   "en": "Wh-What are you saying?! No detective\nwould ever hand evidence to an animal..."
   },
   {
    "id": "0359.069",
@@ -535,7 +535,7 @@
    "speaker": "Isumi",
    "voice": 5810,
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "0359.070",
@@ -551,7 +551,7 @@
    "speaker": "Hinagiku",
    "voice": 6051,
    "jp": "ココにいたみたいね……",
-   "en": ""
+   "en": "Looks like he was here..."
   },
   {
    "id": "0359.072",
@@ -559,7 +559,7 @@
    "speaker": "Hayate",
    "voice": 6003,
    "jp": "い、い、い…………\n伊澄さんっっっ！！！",
-   "en": ""
+   "en": "I-I-I.........Isumi-san!!!"
   },
   {
    "id": "0359.073",
@@ -567,7 +567,7 @@
    "speaker": "Isumi",
    "voice": 6025,
    "jp": "だって、とっても\n困ってるみたいでしたから",
-   "en": ""
+   "en": "But he looked so very troubled."
   },
   {
    "id": "0359.074",
@@ -575,7 +575,7 @@
    "speaker": "Hayate",
    "voice": 6004,
    "jp": "だからって泥棒に\n狙われてるものを渡す探偵なんて\nいませんよ……",
-   "en": ""
+   "en": "Even so, no detective hands over\nthe very thing a thief is after..."
   },
   {
    "id": "0359.075",
@@ -583,7 +583,7 @@
    "speaker": "Hayate",
    "voice": 6005,
    "jp": "こ、こうなったら僕が捕まえますっ！\nおとなしくしろ、タマっ！",
-   "en": ""
+   "en": "Th-Then I'll catch him\nmyself! Hold still, Tama!"
   },
   {
    "id": "0359.076",
@@ -591,7 +591,7 @@
    "speaker": "Ayumu",
    "voice": 6044,
    "jp": "私が言うのもなんだけど\n探偵には逮捕する権限はないかな？",
-   "en": ""
+   "en": "I'm not one to talk, but detectives\ncan't arrest people, can they?"
   },
   {
    "id": "0359.077",
@@ -599,7 +599,7 @@
    "speaker": "Hayate",
    "voice": 6047,
    "jp": "そんな事、言ってる場合ですかぁ！\nっていうか、手伝ってくださいよぉ。",
-   "en": ""
+   "en": "Is this really the time for\nthat?! Besides, please help me!"
   },
   {
    "id": "0359.078",
@@ -607,7 +607,7 @@
    "speaker": "Hinagiku",
    "voice": 6052,
    "jp": "何で、捕まえる必要があるの？",
-   "en": ""
+   "en": "Why do we need to catch him?"
   },
   {
    "id": "0359.079",
@@ -615,7 +615,7 @@
    "speaker": "Klaus?",
    "voice": 6027,
    "jp": "こんなところに居たのかタマ\nお嬢様の所に戻るぞ。",
-   "en": ""
+   "en": "So this is where you were, Tama.\nWe are returning to milady."
   },
   {
    "id": "0359.080",
@@ -631,7 +631,7 @@
    "speaker": "Klaus?",
    "voice": 6028,
    "jp": "それではお嬢様方、ハヤテ君\n失礼させてもらうよ。",
-   "en": ""
+   "en": "Well then, young ladies,\nHayate-kun, I shall take my leave."
   },
   {
    "id": "0359.082",
@@ -639,7 +639,7 @@
    "speaker": "Hayate",
    "voice": 6008,
    "jp": "え、ええと\n事態が良く飲み込めていないのですが……",
-   "en": ""
+   "en": "U-Um, I'm not quite following\nwhat just happened..."
   },
   {
    "id": "0359.083",
@@ -647,7 +647,7 @@
    "speaker": "Hayate",
    "voice": 6009,
    "jp": "……なんで手を振って\n逃がしているんでしょうか？",
-   "en": ""
+   "en": "...Why are you waving and\nletting them get away?"
   },
   {
    "id": "0359.084",
@@ -655,7 +655,7 @@
    "speaker": "Hinagiku",
    "voice": 6053,
    "jp": "なんでも、何も\n三千院家の執事とペットでしょ？",
-   "en": ""
+   "en": "What do you mean, \"why\"?\nThey're the Sanzenin family's\nbutler and pet, aren't they?"
   },
   {
    "id": "0359.085",
@@ -663,7 +663,7 @@
    "speaker": "Hayate",
    "voice": 6010,
    "jp": "え、ええっ！\nい、いかにもな展開で\nそんなオチですか！",
-   "en": ""
+   "en": "Wh-Wha?! After such a classic\nsetup, that's the punchline?!"
   },
   {
    "id": "0359.086",
@@ -671,7 +671,7 @@
    "speaker": "Hinagiku",
    "voice": 6054,
    "jp": "オチもなにも、そうでなかったら\n今頃、誰かに捕まってるわよ？",
-   "en": ""
+   "en": "Punchline or not, if they weren't, somebody\nwould have caught them by now, you know?"
   },
   {
    "id": "0359.087",
@@ -679,7 +679,7 @@
    "speaker": "Isumi",
    "voice": 6026,
    "jp": "さあ、行きましょう、ハヤテさま\nまだ、見ていないパビリオンは\nたくさんありますから……",
-   "en": ""
+   "en": "Come, let us go, Hayate-sama. There are\nstill many pavilions we have not seen..."
   },
   {
    "id": "0359.088",
@@ -693,25 +693,25 @@
    "id": "0359.089",
    "form": "msg",
    "jp": "（いまいち、釈然としないけど……\n捜査をすすめるか……）",
-   "en": ""
+   "en": "(Something doesn't sit right, but... I'd\nbetter press on with the investigation...)"
   },
   {
    "id": "0359.090",
    "form": "msg",
    "jp": "（これは、関係なさそうだぞ……。）",
-   "en": ""
+   "en": "(This doesn't seem related...)"
   },
   {
    "id": "0359.091",
    "form": "msg",
    "jp": "（これが、タマの狙いなのか……。）",
-   "en": ""
+   "en": "(So this is what Tama is after...)"
   },
   {
    "id": "0359.092",
    "form": "msg",
    "jp": "（今は、何が狙われているか……\nそれだけを考えた方がいいかもしれない。）",
-   "en": ""
+   "en": "(Right now, maybe I should focus\nonly on what's being targeted.)"
   }
  ]
 }

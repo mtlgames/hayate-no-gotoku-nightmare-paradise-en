@@ -30,14 +30,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず、ロボット前に\n来てはみたけど……",
-   "en": ""
+   "en": "Well, I came over to the\nrobot for now, but..."
   },
   {
    "id": "0354.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（なんだか、工事が進んでいるようには\n見えないな……）",
-   "en": ""
+   "en": "(It doesn't look like construction\nis making any progress...)"
   },
   {
    "id": "0354.002",
@@ -53,35 +53,35 @@
    "speaker": "Nagi",
    "voice": 5954,
    "jp": "どうしたのだ？　ハヤテ\nそんなにロボットが気に入ったのか？",
-   "en": ""
+   "en": "What's the matter? Hayate, are\nyou that taken with the robot?"
   },
   {
    "id": "0354.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ……すみません\n先を急ぎましょう……",
-   "en": ""
+   "en": "N-No... Sorry. Let's hurry on..."
   },
   {
    "id": "0354.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず、ロボット前に\n来てはみたけど……",
-   "en": ""
+   "en": "Well, I came over to the\nrobot for now, but..."
   },
   {
    "id": "0354.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（やっぱり、工事が進んでいるようには\n見えないな……）",
-   "en": ""
+   "en": "(Just as I thought, it doesn't look like\nconstruction is making any progress...)"
   },
   {
    "id": "0354.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん、あれは……",
-   "en": ""
+   "en": "Hm, that's..."
   },
   {
    "id": "0354.008",
@@ -89,14 +89,14 @@
    "speaker": "Yukiji?",
    "voice": 5910,
    "jp": "やっぱり、全然\n部材がたりないわね……\n早急に、何とかしないと……",
-   "en": ""
+   "en": "Just as I thought, we're way short on\nparts... I have to do something, and fast..."
   },
   {
    "id": "0354.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（桂先生とはいえ\n現場主任だから真面目に心配してるんだな。）",
-   "en": ""
+   "en": "(She may be Ms. Katsura, but she's the\nsite supervisor, so she really is worried.)"
   },
   {
    "id": "0354.010",
@@ -104,21 +104,21 @@
    "speaker": "Yukiji?",
    "voice": 5911,
    "jp": "このままだと、私の地位が、名誉が\n成功報酬が……",
-   "en": ""
+   "en": "At this rate, my position, my\nhonor, my success bonus..."
   },
   {
    "id": "0354.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（前言撤回……）",
-   "en": ""
+   "en": "(I take that back...)"
   },
   {
    "id": "0354.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あの……桂先生？\nなにかお困りですか？",
-   "en": ""
+   "en": "U-Um... Ms. Katsura? Is\nsomething troubling you?"
   },
   {
    "id": "0354.013",
@@ -126,14 +126,14 @@
    "speaker": "Yukiji?",
    "voice": 5912,
    "jp": "あ、あら、綾崎君！？\nどうかしたのかな？　あはは……",
-   "en": ""
+   "en": "O-Oh my, Ayasaki-kun?!\nWhat's up? Ahaha..."
   },
   {
    "id": "0354.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええと、聞いたのは\n僕なんですけど……\nまぁ、僕は捜査をしてまして……",
-   "en": ""
+   "en": "Um, I'm the one who asked... Well,\nI'm conducting an investigation..."
   },
   {
    "id": "0354.015",
@@ -141,21 +141,21 @@
    "speaker": "Yukiji?",
    "voice": 5913,
    "jp": "そ、そうだったわね！\nそ、それじゃ、私は仕事にもどるからっ！",
-   "en": ""
+   "en": "R-Right, of course you are!\nW-Well then, I'll get back to work!"
   },
   {
    "id": "0354.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ、桂先生っ！\n行ってしまった……",
-   "en": ""
+   "en": "Ah, Ms. Katsura! ...She's gone..."
   },
   {
    "id": "0354.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（部材が足りないって\nいってたけど……\nまぁ、いいか、他をあたろう……）",
-   "en": ""
+   "en": "(She said they're short on parts...\nOh well, I'll try somewhere else...)"
   },
   {
    "id": "0354.018",

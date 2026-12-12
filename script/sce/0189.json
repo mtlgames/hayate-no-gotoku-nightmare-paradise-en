@@ -5,19 +5,19 @@
    "id": "0189.n00",
    "form": "place",
    "jp": "南棟・小部屋\n",
-   "en": ""
+   "en": "South Wing: Small Room"
   },
   {
    "id": "0189.n01",
    "form": "place",
    "jp": "南廊下\n",
-   "en": ""
+   "en": "South Corridor"
   },
   {
    "id": "0189.n02",
    "form": "place",
    "jp": "南棟・大部屋\n",
-   "en": ""
+   "en": "South Wing: Large Room"
   },
   {
    "id": "0189.n03",
@@ -30,14 +30,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ、誰か居る……！\nあれは……ワタル君？）",
-   "en": ""
+   "en": "(Ah, someone's here...!\nIs that... Wataru-kun?)"
   },
   {
    "id": "0189.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（こんなところで\n何やってるんだろう？）",
-   "en": ""
+   "en": "(What's he doing in a place like this?)"
   },
   {
    "id": "0189.002",
@@ -45,14 +45,14 @@
    "speaker": "Wataru?",
    "voice": 3650,
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0189.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ワタル君、\n何してるんですか？",
-   "en": ""
+   "en": "Wataru-kun, what are you doing?"
   },
   {
    "id": "0189.004",
@@ -60,14 +60,14 @@
    "speaker": "Wataru?",
    "voice": 3651,
    "jp": "うわっ！！\n……お、脅かすなよ……！",
-   "en": ""
+   "en": "Whoa!! ...D-Don't scare me like that...!"
   },
   {
    "id": "0189.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "す、すみません！\nそんなに驚くとは思わなくて……。",
-   "en": ""
+   "en": "S-Sorry! I didn't think\nyou'd be that surprised..."
   },
   {
    "id": "0189.006",
@@ -75,7 +75,7 @@
    "speaker": "Wataru?",
    "voice": 3652,
    "jp": "いきなり背後から\n声かけられたら、驚くに決まってんだろ？",
-   "en": ""
+   "en": "Anybody'd be surprised if someone suddenly\ntalked to 'em from behind, ya know?"
   },
   {
    "id": "0189.007",
@@ -89,7 +89,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "と、ところで、ワタル君は\nこのお城で何をされてるんですか？\nもしかして……？",
-   "en": ""
+   "en": "B-By the way, Wataru-kun, what do\nyou do in this castle? Could it be...?"
   },
   {
    "id": "0189.009",
@@ -97,21 +97,21 @@
    "speaker": "Wataru?",
    "voice": 3653,
    "jp": "……見りゃわかるだろ？",
-   "en": ""
+   "en": "...Can't ya tell just by lookin'?"
   },
   {
    "id": "0189.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、使用人のお仕事ですよね！\nすいません、当たり前のこと聞いて。",
-   "en": ""
+   "en": "Ah, you're working as a servant, right!\nSorry for asking something so obvious."
   },
   {
    "id": "0189.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（よく考えたら、\nあの影はもっと背が高かったな。）",
-   "en": ""
+   "en": "(Come to think of it, that\nshadow was a lot taller.)"
   },
   {
    "id": "0189.012",
@@ -119,21 +119,21 @@
    "speaker": "Wataru?",
    "voice": 3654,
    "jp": "……おい。今、何か失礼なこと\n言わなかったか？",
-   "en": ""
+   "en": "...Hey. Did you just say something rude?"
   },
   {
    "id": "0189.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　あ、いえいえ\n何も言ってませんよ！",
-   "en": ""
+   "en": "Huh? Ah, no, no, I didn't say anything!"
   },
   {
    "id": "0189.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それよりワタル君。\nこの城で起きていることについて、\n何かご存じありませんか？",
-   "en": ""
+   "en": "More importantly, Wataru-kun. Do\nyou know anything about what's\nbeen happening in this castle?"
   },
   {
    "id": "0189.015",
@@ -141,21 +141,21 @@
    "speaker": "Wataru?",
    "voice": 3655,
    "jp": "ん？　何か起きてんのか？",
-   "en": ""
+   "en": "Hm? Something's happening?"
   },
   {
    "id": "0189.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ワタル君、\n気づいてなかったのか……）",
-   "en": ""
+   "en": "(So Wataru-kun hadn't noticed...)"
   },
   {
    "id": "0189.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "実はですね……。",
-   "en": ""
+   "en": "Well, you see..."
   },
   {
    "id": "0189.018",
@@ -163,14 +163,14 @@
    "speaker": "Wataru?",
    "voice": 3656,
    "jp": "へぇ。なるほどな。",
-   "en": ""
+   "en": "Huh. I see."
   },
   {
    "id": "0189.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あれ？\n意外とリアクション薄い……。）",
-   "en": ""
+   "en": "(Huh? That's a surprisingly\nweak reaction...)"
   },
   {
    "id": "0189.020",
@@ -178,14 +178,14 @@
    "speaker": "Wataru?",
    "voice": 3657,
    "jp": "薄気味悪い城だと思ってたが、\nそんなことまで起きてんのか。",
-   "en": ""
+   "en": "I always thought this castle was\ncreepy, but I didn't think stuff\nlike that was going on too."
   },
   {
    "id": "0189.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えぇ。\nさっきも、失踪現場に\n黒い影が現われて……。",
-   "en": ""
+   "en": "Yes. Just now, a black shadow showed up\nat the scene of the disappearance, too..."
   },
   {
    "id": "0189.022",
@@ -193,14 +193,14 @@
    "speaker": "Wataru?",
    "voice": 3658,
    "jp": "そういや、同じかわかんねーけど、\n前に東塔のあたりで、黒ずくめの\n人影を見たことがあるな。",
-   "en": ""
+   "en": "Come to think of it, dunno if it's the same\none, but I once saw somebody dressed all\nin black around the East Tower."
   },
   {
    "id": "0189.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "本当ですか！？",
-   "en": ""
+   "en": "Really?!"
   },
   {
    "id": "0189.024",
@@ -208,14 +208,14 @@
    "speaker": "Wataru?",
    "voice": 3659,
    "jp": "まぁ、見間違えかも、\n知れないけどな。",
-   "en": ""
+   "en": "Well, I might've seen wrong, though."
   },
   {
    "id": "0189.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（東塔か……。\n鍵があれば入れるのに……。）",
-   "en": ""
+   "en": "(The East Tower, huh... If only\nI had the key, I could get in...)"
   },
   {
    "id": "0189.026",
@@ -223,14 +223,14 @@
    "speaker": "Wataru?",
    "voice": 3650,
    "jp": "…………。",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "0189.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ワタル君？",
-   "en": ""
+   "en": "Wataru-kun?"
   },
   {
    "id": "0189.028",
@@ -238,7 +238,7 @@
    "speaker": "Wataru?",
    "voice": 3660,
    "jp": "うぉ！\nって、脅かすなって言っただろ！",
-   "en": ""
+   "en": "Whoa! Hey, I told you not\nto scare me like that!"
   },
   {
    "id": "0189.029",
@@ -253,14 +253,14 @@
    "speaker": "Wataru?",
    "voice": 3661,
    "jp": "お！　ちょうどいい所に来たな。",
-   "en": ""
+   "en": "Oh! You showed up at just the right time."
   },
   {
    "id": "0189.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？\nちょうどいいところって？",
-   "en": ""
+   "en": "Huh? The right time?"
   },
   {
    "id": "0189.032",
@@ -268,14 +268,14 @@
    "speaker": "Wataru?",
    "voice": 3662,
    "jp": "さっき、部屋の掃除してたら、\nこんなモンが出てきてさ。",
-   "en": ""
+   "en": "I was cleaning the room just\nnow, and this thing turned up."
   },
   {
    "id": "0189.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これって……！",
-   "en": ""
+   "en": "This is...!"
   },
   {
    "id": "0189.034",
@@ -283,14 +283,14 @@
    "speaker": "Wataru?",
    "voice": 3663,
    "jp": "どうも、東塔の鍵みたいだ。\n……もちろん、持ってくだろ？",
-   "en": ""
+   "en": "Looks like the East Tower Key.\n...You're taking it, of course?"
   },
   {
    "id": "0189.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ありがとうございます！",
-   "en": ""
+   "en": "Thank you very much!"
   },
   {
    "id": "0189.036",
@@ -298,14 +298,14 @@
    "speaker": "Wataru?",
    "voice": 3664,
    "jp": "あと、仕事もひと段落したし、\nオレとサキも探すの手伝ってやるよ。",
-   "en": ""
+   "en": "Also, my work's at a good stopping\npoint, so me and Saki'll help you search."
   },
   {
    "id": "0189.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "本当ですか！？",
-   "en": ""
+   "en": "Really?!"
   },
   {
    "id": "0189.038",
@@ -313,7 +313,7 @@
    "speaker": "Wataru?",
    "voice": 3665,
    "jp": "一応、居なくなった連中は、\n同僚なわけだしな。",
-   "en": ""
+   "en": "I mean, the ones who disappeared\nare our coworkers, after all."
   },
   {
    "id": "0189.039",
@@ -321,35 +321,35 @@
    "speaker": "Wataru?",
    "voice": 3666,
    "jp": "二手のほうが効率もいいし、\nとりあえずオレたちは\n時計回りに他の棟へ行ってみる。",
-   "en": ""
+   "en": "Splitting up's more efficient,\nso for now we'll check the\nother wings, going clockwise."
   },
   {
    "id": "0189.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！\nよろしくお願いします！",
-   "en": ""
+   "en": "Okay! Thank you so much!"
   },
   {
    "id": "0189.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これで、西塔と東塔の\nカギが揃ったぞ……！",
-   "en": ""
+   "en": "Now I have both the West\nTower and East Tower keys...!"
   },
   {
    "id": "0189.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まずは、ワタル君の話を確かめに、\n東塔に行くべきか……。",
-   "en": ""
+   "en": "First, should I go to the East Tower\nto check out Wataru-kun's story...?"
   },
   {
    "id": "0189.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はっ！\n……って、マリアさんでしたか。\nあれ？　お嬢様はご一緒では？",
-   "en": ""
+   "en": "Ah! ...Oh, it was you, Maria-san.\nHuh? Isn't Milady with you?"
   },
   {
    "id": "0189.044",
@@ -357,14 +357,14 @@
    "speaker": "Maria",
    "voice": 3627,
    "jp": "えぇ。今は隣の部屋で、\n調査中ですわ。",
-   "en": ""
+   "en": "Yes. She's investigating the\nroom next door right now."
   },
   {
    "id": "0189.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　でも一人にするのは\n危険では……？",
-   "en": ""
+   "en": "Huh? But isn't it dangerous\nto leave her alone...?"
   },
   {
    "id": "0189.046",
@@ -372,7 +372,7 @@
    "speaker": "Maria",
    "voice": 3628,
    "jp": "大丈夫ですよ。\nそれより、少しお話があります。",
-   "en": ""
+   "en": "It's fine. More importantly, there's\nsomething I'd like to talk to you about."
   },
   {
    "id": "0189.047",
@@ -385,127 +385,127 @@
    "id": "0189.048",
    "form": "msg",
    "jp": "（随分と、大きなぬいぐるみですね。）",
-   "en": ""
+   "en": "(That's an awfully big stuffed animal.)"
   },
   {
    "id": "0189.049",
    "form": "msg",
    "jp": "（クローゼットの中に\n何か役に立ちそうなものが\n入ってないかな……。）",
-   "en": ""
+   "en": "(I wonder if there's anything\nuseful inside the closet...)"
   },
   {
    "id": "0189.050",
    "form": "msg",
    "jp": "（って、どこかの勇者みたいな事\n僕はしませんよ。）",
-   "en": ""
+   "en": "(Wait, I'm not some hero who goes\nrummaging through people's dressers.)"
   },
   {
    "id": "0189.051",
    "form": "msg",
    "jp": "（あ、時計がありますね。\n今の時間は……あれ。）",
-   "en": ""
+   "en": "(Oh, there's a clock. The\ntime right now is... Huh?)"
   },
   {
    "id": "0189.052",
    "form": "msg",
    "jp": "（この時計、止まってますね……。）",
-   "en": ""
+   "en": "(This clock has stopped...)"
   },
   {
    "id": "0189.053",
    "form": "msg",
    "jp": "（ん、この写真は……。）",
-   "en": ""
+   "en": "(Hm, this photo is...)"
   },
   {
    "id": "0189.054",
    "form": "msg",
    "jp": "（お城の外観の写真のようですね……。）",
-   "en": ""
+   "en": "(It seems to be a photo of\nthe outside of the castle...)"
   },
   {
    "id": "0189.055",
    "form": "msg",
    "jp": "（お城の探索に役に立つかもしれませんし\n一応、持っていきますか。）",
-   "en": ""
+   "en": "(It might be useful for exploring the\ncastle, so I'll take it just in case.)"
   },
   {
    "id": "0189.056",
    "form": "msg",
    "jp": "（あれ？ぬいぐるみに何か書いてある……\nなになに……。）",
-   "en": ""
+   "en": "(Huh? Something's written on\nthe stuffed animal... Let's see...)"
   },
   {
    "id": "0189.057",
    "form": "msg",
    "jp": "『ご自由にお持ちください』",
-   "en": ""
+   "en": "\"Please help yourself\""
   },
   {
    "id": "0189.058",
    "form": "msg",
    "jp": "………。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0189.059",
    "form": "msg",
    "jp": "（あ、あからさまですね……。）",
-   "en": ""
+   "en": "(Th-That's awfully blatant...)"
   },
   {
    "id": "0189.060",
    "form": "msg",
    "jp": "（怪しい……すごく、怪しい……\nでも、念のために持っていきますか。）",
-   "en": ""
+   "en": "(Suspicious... Very, very suspicious...\nBut I'll take it, just in case.)"
   },
   {
    "id": "0189.061",
    "form": "msg",
    "jp": "（なんだろう、この雑誌は……。）",
-   "en": ""
+   "en": "(What's this magazine...?)"
   },
   {
    "id": "0189.062",
    "form": "msg",
    "jp": "なになに\n『世界の名城シリーズ\n〜メイドさんは見た！〜』",
-   "en": ""
+   "en": "Let's see... \"Great Castles of the\nWorld Series ~The Maid Saw It All!~\""
   },
   {
    "id": "0189.063",
    "form": "msg",
    "jp": "（え、えーと、平日の午後にやっていそうな\nサスペンスドラマのような\nタイトルですが……。）",
-   "en": ""
+   "en": "(Uh, umm, that sounds like the\ntitle of some suspense drama that\nairs on weekday afternoons...)"
   },
   {
    "id": "0189.064",
    "form": "msg",
    "jp": "（中身は普通にお城の特集記事みたいですね。）",
-   "en": ""
+   "en": "(The contents look like a normal\nfeature article on castles, though.)"
   },
   {
    "id": "0189.065",
    "form": "msg",
    "jp": "（もしかしたら、このお城についての\n情報もあるかもしれませんし\n念のために持っていきましょう。）",
-   "en": ""
+   "en": "(There might be some information about\nthis castle in it, so I'll take it just in case.)"
   },
   {
    "id": "0189.066",
    "form": "msg",
    "jp": "（こんなに散らかっていると\n執事としては見過ごせませんね。）",
-   "en": ""
+   "en": "(As a butler, I can't\noverlook a mess like this.)"
   },
   {
    "id": "0189.067",
    "form": "msg",
    "jp": "（とりあえず、持って行って\nしまえる場所を見つけたら\n片付けましょう。）",
-   "en": ""
+   "en": "(For now, I'll take these with me and tidy\nthem up once I find a place to put them.)"
   },
   {
    "id": "0189.068",
    "form": "msg",
    "jp": "（新聞の記事の切抜きや写真ですね……。）",
-   "en": ""
+   "en": "(Newspaper clippings and photos...)"
   }
  ]
 }

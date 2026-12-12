@@ -7,7 +7,7 @@
    "speaker": "Maria",
    "voice": 3831,
    "jp": "では、この古城に詳しい\nナギと咲夜さんにナビゲーターを\nお願いします。",
-   "en": ""
+   "en": "Then I'll ask Nagi and\nSakuya-san, who know this old\ncastle well, to be our navigators."
   },
   {
    "id": "0211.001",
@@ -15,7 +15,7 @@
    "speaker": "Nagi",
    "voice": 3838,
    "jp": "よし！　皆のもの、\n私に続くのだ！！",
-   "en": ""
+   "en": "Right! Everyone, follow me!!"
   },
   {
    "id": "0211.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 3814,
    "jp": "ちょ、ちょっと待って下さい！\nアテはあるんですか？",
-   "en": ""
+   "en": "W-Wait a second, please! Do\nyou have any idea where to go?"
   },
   {
    "id": "0211.003",
@@ -31,7 +31,7 @@
    "speaker": "Nagi",
    "voice": 3839,
    "jp": "もちろん……ない！",
-   "en": ""
+   "en": "Of course... not!"
   },
   {
    "id": "0211.004",
@@ -39,7 +39,7 @@
    "speaker": "Hayate",
    "voice": 3815,
    "jp": "ガクッ。",
-   "en": ""
+   "en": "*facefault*"
   },
   {
    "id": "0211.005",
@@ -47,7 +47,7 @@
    "speaker": "Sakuya",
    "voice": 3844,
    "jp": "しっかし、ヒナギクさんは\nどこにおるんやろうな？",
-   "en": ""
+   "en": "Still, where in the world\nis Hinagiku-san, anyway?"
   },
   {
    "id": "0211.006",
@@ -55,7 +55,7 @@
    "speaker": "Sakuya",
    "voice": 3845,
    "jp": "少し気を落ち着けて、\n考えた方が良さそうや……。",
-   "en": ""
+   "en": "Looks like we'd better calm\ndown a bit and think it over..."
   },
   {
    "id": "0211.007",
@@ -63,7 +63,7 @@
    "speaker": "Sakuya",
    "voice": 3846,
    "jp": "なあ、ハヤテ。気分転換に、\nなんやおもろいことでも\nしてくれへんか？",
-   "en": ""
+   "en": "Hey, Hayate. How about doin'\nsomethin' funny to lighten the mood?"
   },
   {
    "id": "0211.008",
@@ -71,7 +71,7 @@
    "speaker": "Hayate",
    "voice": 3816,
    "jp": "おもしろいことですか？",
-   "en": ""
+   "en": "Something funny?"
   },
   {
    "id": "0211.009",
@@ -79,7 +79,7 @@
    "speaker": "Sakuya",
    "voice": 3847,
    "jp": "せや！　景気良くパーッと\n気持ちがカラッとすることや。",
-   "en": ""
+   "en": "Yeah! Somethin' big and splashy\nthat clears everybody's heads."
   },
   {
    "id": "0211.010",
@@ -87,7 +87,7 @@
    "speaker": "Sakuya",
    "voice": 3848,
    "jp": "おーっと！\nなぜか露出度の高い\nコスプレ衣装があるで！",
-   "en": ""
+   "en": "Whoa there! For some reason, there's a\nreal skimpy cosplay outfit right here!"
   },
   {
    "id": "0211.011",
@@ -95,7 +95,7 @@
    "speaker": "Hayate",
    "voice": 3817,
    "jp": "まさか、僕に女装しろと……！？",
-   "en": ""
+   "en": "Don't tell me you want me\nto dress up as a girl...?!"
   },
   {
    "id": "0211.012",
@@ -103,7 +103,7 @@
    "speaker": "Sakuya",
    "voice": 3849,
    "jp": "話芸がないんやったら、\n体はって笑いを取るしか\nないやろ？",
-   "en": ""
+   "en": "If ya can't get laughs with your mouth,\nya gotta get 'em with your body, right?"
   },
   {
    "id": "0211.013",
@@ -111,7 +111,7 @@
    "speaker": "Hayate",
    "voice": 3818,
    "jp": "そ、そう言われましても……。",
-   "en": ""
+   "en": "E-Even if you say that..."
   },
   {
    "id": "0211.014",
@@ -119,7 +119,7 @@
    "speaker": "Nagi",
    "voice": 3840,
    "jp": "何をぶつぶつ言っているのだ。\n私と一緒に来るのか？　来ないのか？\nはっきりしろ、ハヤテ！",
-   "en": ""
+   "en": "What are you muttering about?\nAre you coming with me or not?\nMake up your mind, Hayate!"
   },
   {
    "id": "0211.015",
@@ -127,7 +127,7 @@
    "speaker": "Sakuya",
    "voice": 3850,
    "jp": "ウチと探した方が、\n楽しいと思うで。",
-   "en": ""
+   "en": "I bet searchin' with me'll be way more fun."
   },
   {
    "id": "0211.016",
@@ -135,7 +135,7 @@
    "speaker": "Hayate",
    "voice": 3819,
    "jp": "う〜ん。どちらと一緒に\n行けばいいのか……？",
-   "en": ""
+   "en": "Hmmm. Which of them should I go with...?"
   },
   {
    "id": "0211.017",
@@ -143,7 +143,7 @@
    "speaker": "Maria",
    "voice": 3832,
    "jp": "迷ってる時間はありませんよ。\n一刻を争う事態なのですから。",
-   "en": ""
+   "en": "There's no time to hesitate. Every\nsecond counts in a situation like this."
   },
   {
    "id": "0211.018",
@@ -151,7 +151,7 @@
    "speaker": "Hayate",
    "voice": 3820,
    "jp": "そ、そうですよね！",
-   "en": ""
+   "en": "R-Right, of course!"
   },
   {
    "id": "0211.019",
@@ -159,7 +159,7 @@
    "speaker": "Nagi",
    "voice": 3841,
    "jp": "ハヤテにはがっかりだ。\n私は私の道を行くからな！",
-   "en": ""
+   "en": "You disappoint me, Hayate.\nI'm going my own way!"
   },
   {
    "id": "0211.020",
@@ -167,7 +167,7 @@
    "speaker": "Hayate",
    "voice": 3821,
    "jp": "お、お嬢様！\n亡霊が出るかもしれない城を\n一人で歩くのは危険です！",
-   "en": ""
+   "en": "M-Milady! It's dangerous to walk alone\nin a castle where a ghost might appear!"
   },
   {
    "id": "0211.021",
@@ -175,7 +175,7 @@
    "speaker": "Hayate",
    "voice": 3822,
    "jp": "なんて言っても、\n聞いてくれないか……。\n……ん？",
-   "en": ""
+   "en": "Not that she'll listen\neven if I tell her... Hm?"
   },
   {
    "id": "0211.022",
@@ -183,7 +183,7 @@
    "speaker": "Nagi",
    "voice": 6143,
    "jp": "……。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0211.023",
@@ -191,7 +191,7 @@
    "speaker": "Hayate",
    "voice": 3823,
    "jp": "あれ？　どうしましたお嬢様？\nぴたりと足が止まったようですが…",
-   "en": ""
+   "en": "Huh? What's wrong, Milady? You\nstopped dead in your tracks..."
   },
   {
    "id": "0211.024",
@@ -199,7 +199,7 @@
    "speaker": "Maria",
    "voice": 3833,
    "jp": "やっぱり一人は怖いんでしょう。",
-   "en": ""
+   "en": "She must be scared of being alone after all."
   },
   {
    "id": "0211.025",
@@ -207,7 +207,7 @@
    "speaker": "Nagi",
    "voice": 3842,
    "jp": "こ、怖くなどないっ！\nけ、けど、ハヤテが私といたいなら、\nいさせてやってもいいぞ！！",
-   "en": ""
+   "en": "I-I am not scared! B-But if Hayate\nwants to be with me, I'll allow it!!"
   },
   {
    "id": "0211.026",
@@ -215,7 +215,7 @@
    "speaker": "Hayate",
    "voice": 3824,
    "jp": "……わ、わかりました。\nお供させていただきます。",
-   "en": ""
+   "en": "...V-Very well. Allow me to accompany you."
   },
   {
    "id": "0211.027",
@@ -223,7 +223,7 @@
    "speaker": "Maria",
    "voice": 3834,
    "jp": "では、まずは\n北棟へ向かいましょう。",
-   "en": ""
+   "en": "Then let's head to the North Wing first."
   },
   {
    "id": "0211.028",
@@ -231,7 +231,7 @@
    "speaker": "Sakuya",
    "voice": 3851,
    "jp": "またんかーい！！",
-   "en": ""
+   "en": "Hold it right there!!"
   },
   {
    "id": "0211.029",
@@ -239,7 +239,7 @@
    "speaker": "Sakuya",
    "voice": 3852,
    "jp": "せっかく南の島ならぬ南の塔から\nバンジージャンプさせたろ\n思っとったのに！！",
-   "en": ""
+   "en": "And here I was gonna have ya\nbungee jump off a southern tower\ninstead of a southern island!!"
   },
   {
    "id": "0211.030",
@@ -247,7 +247,7 @@
    "speaker": "Sakuya",
    "voice": 3853,
    "jp": "こらー、無視すんなやーー！！",
-   "en": ""
+   "en": "Hey, don't ignore meee!!"
   },
   {
    "id": "0211.031",
@@ -255,7 +255,7 @@
    "speaker": "Hayate",
    "voice": 3825,
    "jp": "正直、僕としては\nのんびり南の島でアロハ〜！\nしたい気分ですよ。",
-   "en": ""
+   "en": "Honestly, I'd rather be off kicking back\non a southern island going \"Aloha~!\""
   },
   {
    "id": "0211.032",
@@ -263,7 +263,7 @@
    "speaker": "Sakuya",
    "voice": 3854,
    "jp": "そうと決まれば、さっそく\n南棟へレッツゴーや！",
-   "en": ""
+   "en": "Then it's settled! To the\nSouth Wing, let's go!"
   },
   {
    "id": "0211.033",
@@ -271,7 +271,7 @@
    "speaker": "Hayate",
    "voice": 3826,
    "jp": "えっ？　南棟？\n南の島ではなく？",
-   "en": ""
+   "en": "Huh? The South Wing?\nNot a southern island?"
   },
   {
    "id": "0211.034",
@@ -279,7 +279,7 @@
    "speaker": "Sakuya",
    "voice": 3855,
    "jp": "アホか！",
-   "en": ""
+   "en": "Ya idiot!"
   },
   {
    "id": "0211.035",
@@ -287,7 +287,7 @@
    "speaker": "Sakuya",
    "voice": 3856,
    "jp": "自分みたいな若手芸人は\n南の棟からバンジーでもして、\nウケをとるしかないやろ。",
-   "en": ""
+   "en": "A rookie comedian like you's\ngotta bungee jump off the South\nWing or somethin' to get a laugh."
   },
   {
    "id": "0211.036",
@@ -295,7 +295,7 @@
    "speaker": "Hayate",
    "voice": 3827,
    "jp": "そ、そんなぁ〜！",
-   "en": ""
+   "en": "N-No waaay!"
   },
   {
    "id": "0211.037",
@@ -303,7 +303,7 @@
    "speaker": "Maria",
    "voice": 3835,
    "jp": "ハヤテ君！？\nヒナギクさんの捜索を\n諦めるっていうんですか？",
-   "en": ""
+   "en": "Hayate-kun?! Are you saying you're\ngiving up the search for Hinagiku-san?"
   },
   {
    "id": "0211.038",
@@ -311,7 +311,7 @@
    "speaker": "Hayate",
    "voice": 3828,
    "jp": "……いえ、なんというか……\n発想の転換ですよ。",
-   "en": ""
+   "en": "...No, it's more like...\nthinking outside the box."
   },
   {
    "id": "0211.039",
@@ -319,7 +319,7 @@
    "speaker": "Hayate",
    "voice": 3829,
    "jp": "も、もしかしたら、失踪ではなく\nヒナギクさんは南の島で\n楽しく過ごしてるかもしれません。",
-   "en": ""
+   "en": "M-Maybe she didn't disappear at\nall, and Hinagiku-san is having a\ngreat time on a southern island."
   },
   {
    "id": "0211.040",
@@ -335,7 +335,7 @@
    "speaker": "Maria",
    "voice": 3836,
    "jp": "……あのー、ハヤテ君。",
-   "en": ""
+   "en": "...Um, Hayate-kun."
   },
   {
    "id": "0211.042",
@@ -343,7 +343,7 @@
    "speaker": "Maria",
    "voice": 3837,
    "jp": "こんなことしている間に\nヒナギクさんの身に万が一のことが\nあったら、どうするんですか？",
-   "en": ""
+   "en": "What will you do if something\nhappens to Hinagiku-san while\nwe're fooling around like this?"
   },
   {
    "id": "0211.043",
@@ -351,7 +351,7 @@
    "speaker": "Hayate",
    "voice": 3830,
    "jp": "そ、そうですね！\nとりあえず南棟を捜索しましょう！",
-   "en": ""
+   "en": "Y-You're right! For now,\nlet's search the South Wing!"
   },
   {
    "id": "0211.044",
@@ -359,13 +359,13 @@
    "speaker": "Sakuya",
    "voice": 3857,
    "jp": "なんや、それ？\n新手のギャグのつもりか？\nもっと修行をせんかい！",
-   "en": ""
+   "en": "What's that s'posed to be? Some\nnew kinda gag? Go train some more!"
   },
   {
    "id": "0211.045",
    "form": "msg",
    "jp": "（空振り……かなぁ。）",
-   "en": ""
+   "en": "(Missed... I guess.)"
   },
   {
    "id": "0211.046",
@@ -373,13 +373,13 @@
    "speaker": "Nagi",
    "voice": 3843,
    "jp": "は、ハヤテっ！\nそんな恥ずかしいものを出すなっ！",
-   "en": ""
+   "en": "H-Hayate! Don't bring out\nsomething so embarrassing!"
   },
   {
    "id": "0211.047",
    "form": "msg",
    "jp": "（恥ずかしくはないと\n思いますけど……。）",
-   "en": ""
+   "en": "(I don't think it's embarrassing, though...)"
   },
   {
    "id": "0211.048",
@@ -387,13 +387,13 @@
    "speaker": "Sakuya",
    "voice": 3858,
    "jp": "……自分……今の間……\nイマイチやったな。",
-   "en": ""
+   "en": "...You... your timing just\nnow... wasn't quite there."
   },
   {
    "id": "0211.049",
    "form": "msg",
    "jp": "（えっ？　問題はタイミング……？）",
-   "en": ""
+   "en": "(Huh? The problem is the timing...?)"
   }
  ]
 }

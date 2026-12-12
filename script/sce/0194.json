@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あ、あれ？\nこの部屋、誰もいないのか……。",
-   "en": ""
+   "en": "...H-Huh? Nobody's in this room..."
   },
   {
    "id": "0194.001",
@@ -38,14 +38,14 @@
    "speaker": "Tama?",
    "voice": 3688,
    "jp": "コッチヲ見ロォ〜〜ッ！",
-   "en": ""
+   "en": "Look over heeere!!"
   },
   {
    "id": "0194.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "第２の爆弾！？\nじゃなくて、誰だっ！！",
-   "en": ""
+   "en": "The second bomb?! I mean, who's there?!"
   },
   {
    "id": "0194.003",
@@ -53,7 +53,7 @@
    "speaker": "Tama?",
    "voice": 3689,
    "jp": "よっ！　借金執事！",
-   "en": ""
+   "en": "Yo! Debt Butler!"
   },
   {
    "id": "0194.004",
@@ -67,7 +67,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "床に伏せて何やってるんだ？\n某かくれんぼゲームのマネ？",
-   "en": ""
+   "en": "What are you doing lying flat on the floor?\nImitating a certain hide-and-seek game?"
   },
   {
    "id": "0194.006",
@@ -75,14 +75,14 @@
    "speaker": "Tama?",
    "voice": 3690,
    "jp": "見りゃわかるだろ？",
-   "en": ""
+   "en": "Can't ya tell just by lookin'?"
   },
   {
    "id": "0194.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わかるか！",
-   "en": ""
+   "en": "How would I?!"
   },
   {
    "id": "0194.008",
@@ -90,21 +90,21 @@
    "speaker": "Tama?",
    "voice": 3691,
    "jp": "獲物を待ち伏せしてんだよ。\n……どちらかと言えば、\nモンスターハ……。",
-   "en": ""
+   "en": "I'm lyin' in wait for prey. ...If\nanything, it's more like Monster Hun..."
   },
   {
    "id": "0194.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それ以上はまずいって！",
-   "en": ""
+   "en": "Don't say any more than that!"
   },
   {
    "id": "0194.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、そうじゃなくて、\nさっき見た黒い影は\nお前だったのか？",
-   "en": ""
+   "en": "Wait, that's not the point. Was that\nblack shadow I saw earlier you?"
   },
   {
    "id": "0194.011",
@@ -112,7 +112,7 @@
    "speaker": "Tama?",
    "voice": 3692,
    "jp": "はぁ？　なんのことだ？\nつーか今、自分で言ってて、\nおかしいと思わなかったか？",
-   "en": ""
+   "en": "Huh? What're ya talkin' about?\nDidn't it sound weird to you\neven while you were sayin' it?"
   },
   {
    "id": "0194.012",
@@ -127,14 +127,14 @@
    "speaker": "Tama?",
    "voice": 3693,
    "jp": "オレのどこ見りゃ\n『黒い影』になるんだよ。",
-   "en": ""
+   "en": "Which part of me looks\nlike a \"black shadow\"?"
   },
   {
    "id": "0194.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ……！",
-   "en": ""
+   "en": "Ah...!"
   },
   {
    "id": "0194.015",
@@ -142,14 +142,14 @@
    "speaker": "Tama?",
    "voice": 3694,
    "jp": "まったく……。\nで？　その黒い影ってのは何なんだ？",
-   "en": ""
+   "en": "Honestly... So? What's\nthis black shadow thing?"
   },
   {
    "id": "0194.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それが……。",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "0194.017",
@@ -157,14 +157,14 @@
    "speaker": "Tama?",
    "voice": 3695,
    "jp": "で、お嬢をリビングに\n置いて来たってのか？",
-   "en": ""
+   "en": "So you left Missy behind in the living room?"
   },
   {
    "id": "0194.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いや、でも……。",
-   "en": ""
+   "en": "No, but..."
   },
   {
    "id": "0194.019",
@@ -172,7 +172,7 @@
    "speaker": "Tama?",
    "voice": 3696,
    "jp": "アホゥ！\nお嬢を一人ぼっちにするなんざ、\n執事失格じゃねーのか！！",
-   "en": ""
+   "en": "Ya idiot! Leavin' Missy all alone? Ain't\nthat a total failure as a butler?!"
   },
   {
    "id": "0194.020",
@@ -180,14 +180,14 @@
    "speaker": "Tama?",
    "voice": 3697,
    "jp": "今すぐ戻れ！\nダッシュで戻れ！\n怖がってたらどうすんだよ！",
-   "en": ""
+   "en": "Get back there right now! Run\nback! What if she's scared?!"
   },
   {
    "id": "0194.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ト、トラに論されるなんて……。",
-   "en": ""
+   "en": "B-Being lectured by a tiger..."
   },
   {
    "id": "0194.022",
@@ -195,26 +195,26 @@
    "speaker": "Tama?",
    "voice": 3698,
    "jp": "まだグズグズしてんのか！\n早く行けっての！",
-   "en": ""
+   "en": "You're still dawdlin'?! Get goin' already!"
   },
   {
    "id": "0194.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わ、わかったから、\nそんな大声だすなよ……。",
-   "en": ""
+   "en": "O-Okay, I get it, so stop yelling like that..."
   },
   {
    "id": "0194.024",
    "form": "msg",
    "jp": "（こんな所に椅子が……\n予備の椅子でしょうか？）",
-   "en": ""
+   "en": "(A chair in a place like\nthis... A spare one, maybe?)"
   },
   {
    "id": "0194.025",
    "form": "msg",
    "jp": "（それぞれ、別人ですし\nこのお城の、歴代の主の肖像画ですかね？）",
-   "en": ""
+   "en": "(They're all different people... Portraits\nof this castle's past masters, I wonder?)"
   }
  ]
 }

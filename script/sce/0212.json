@@ -7,7 +7,7 @@
    "speaker": "Maria",
    "voice": 3878,
    "jp": "さて、鍵も見つかりましたし、\n西塔へ向かいましょうか。",
-   "en": ""
+   "en": "Now then, we've found the key, so\nshall we head to the West Tower?"
   },
   {
    "id": "0212.001",
@@ -15,7 +15,7 @@
    "speaker": "Nagi",
    "voice": 3885,
    "jp": "いや、待て！\n鍵を見つけた場所へ行くのは、\n後回しにするのがゲームの鉄則だ！",
-   "en": ""
+   "en": "No, wait! In games, the iron rule is to put\noff going where the key goes until later!"
   },
   {
    "id": "0212.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 3861,
    "jp": "説得力があるような、\nないような……。",
-   "en": ""
+   "en": "That sounds convincing... and also not..."
   },
   {
    "id": "0212.003",
@@ -31,7 +31,7 @@
    "speaker": "Maria",
    "voice": 3879,
    "jp": "たしかに、鍵がここにある以上、\n出入りは制限されているわけですし、\n一理ありますね。",
-   "en": ""
+   "en": "True, as long as the key is here, nobody\ncan get in or out, so she has a point."
   },
   {
    "id": "0212.004",
@@ -39,7 +39,7 @@
    "speaker": "Hayate",
    "voice": 3862,
    "jp": "と言うことは、\n次は南棟へ向かうんですか？",
-   "en": ""
+   "en": "So that means we're heading\nto the South Wing next?"
   },
   {
    "id": "0212.005",
@@ -47,7 +47,7 @@
    "speaker": "Nagi",
    "voice": 3886,
    "jp": "いや、それも待て！",
-   "en": ""
+   "en": "No, hold that thought too!"
   },
   {
    "id": "0212.006",
@@ -55,7 +55,7 @@
    "speaker": "Hayate",
    "voice": 3863,
    "jp": "は？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0212.007",
@@ -63,7 +63,7 @@
    "speaker": "Nagi",
    "voice": 3887,
    "jp": "もう一度、北棟を調査する！",
-   "en": ""
+   "en": "We're investigating the\nNorth Wing one more time!"
   },
   {
    "id": "0212.008",
@@ -71,7 +71,7 @@
    "speaker": "Maria",
    "voice": 3880,
    "jp": "どうしてですか？",
-   "en": ""
+   "en": "Why is that?"
   },
   {
    "id": "0212.009",
@@ -79,7 +79,7 @@
    "speaker": "Nagi",
    "voice": 3888,
    "jp": "……えーと、それはだなー……\nさっきは結局、\n何も見つけられなかったし……。",
-   "en": ""
+   "en": "...Well, um, you see... In the end we\ndidn't find anything there before..."
   },
   {
    "id": "0212.010",
@@ -87,7 +87,7 @@
    "speaker": "Nagi",
    "voice": 3889,
    "jp": "まだ私は『こ、この○○は！』とか\n『犯人はこの中にいる！』とか\n言ってないのだ！",
-   "en": ""
+   "en": "And I haven't gotten to say \"Wh-Why, this\n___ is...!\" or \"The culprit is among us!\" yet!"
   },
   {
    "id": "0212.011",
@@ -101,7 +101,7 @@
    "id": "0212.012",
    "form": "msg",
    "jp": "（犯人がこの中に居てもらっては、\n困るんですけど……。）",
-   "en": ""
+   "en": "(It would be a problem if the\nculprit were among us, though...)"
   },
   {
    "id": "0212.013",
@@ -109,7 +109,7 @@
    "speaker": "Nagi",
    "voice": 3890,
    "jp": "とにかく、もう一回調べるぞ！",
-   "en": ""
+   "en": "Anyway, we're searching it again!"
   },
   {
    "id": "0212.014",
@@ -117,7 +117,7 @@
    "speaker": "Hayate",
    "voice": 3864,
    "jp": "そう言われましても……。",
-   "en": ""
+   "en": "Even if you say that..."
   },
   {
    "id": "0212.015",
@@ -125,7 +125,7 @@
    "speaker": "Nagi",
    "voice": 3891,
    "jp": "大体、ハヤテのせいだぞ！\n何も見つけれられなかったのは！",
-   "en": ""
+   "en": "Besides, it's your fault, Hayate!\nThat we didn't find anything!"
   },
   {
    "id": "0212.016",
@@ -133,7 +133,7 @@
    "speaker": "Hayate",
    "voice": 3865,
    "jp": "え、えぇ〜！　そんなぁ！",
-   "en": ""
+   "en": "Wh-Whaaat?! That's not fair!"
   },
   {
    "id": "0212.017",
@@ -141,7 +141,7 @@
    "speaker": "Nagi",
    "voice": 3892,
    "jp": "まったく、私が調査を\n始めたばかりだというのに。",
-   "en": ""
+   "en": "Honestly, I had only just\nstarted investigating."
   },
   {
    "id": "0212.018",
@@ -149,7 +149,7 @@
    "speaker": "Nagi",
    "voice": 3893,
    "jp": "私より先に\n鍵など見つけてしまいおって……。",
-   "en": ""
+   "en": "And you went and found\nthe key before me..."
   },
   {
    "id": "0212.019",
@@ -157,7 +157,7 @@
    "speaker": "Hayate",
    "voice": 3866,
    "jp": "すみません……。",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "0212.020",
@@ -165,7 +165,7 @@
    "speaker": "Ayumu",
    "voice": 3859,
    "jp": "でも、ハヤテ君たちが\n調査したあとだし、\n時間のムダじゃないかな？",
-   "en": ""
+   "en": "But Hayate-kun and the others\nalready searched there, so isn't it\nkind of a waste of time, maybe?"
   },
   {
    "id": "0212.021",
@@ -173,7 +173,7 @@
    "speaker": "Nagi",
    "voice": 3894,
    "jp": "う、うるさい！\n探してみなければ\nわからんではないか！",
-   "en": ""
+   "en": "Q-Quiet! We won't know\nuntil we look, will we?!"
   },
   {
    "id": "0212.022",
@@ -181,13 +181,13 @@
    "speaker": "Nagi",
    "voice": 3895,
    "jp": "……それに、\nあそこにはきっと何かがいる！\nそんな気がするのだ。",
-   "en": ""
+   "en": "...Besides, I'm sure something is\nin there! I just have that feeling."
   },
   {
    "id": "0212.023",
    "form": "msg",
    "jp": "（まぁ、タマが隠れているので\n当たってはいるんですが……。）",
-   "en": ""
+   "en": "(Well, Tama is hiding there,\nso she's actually right...)"
   },
   {
    "id": "0212.024",
@@ -195,7 +195,7 @@
    "speaker": "Nagi",
    "voice": 3896,
    "jp": "なぁ、ハヤテ。\nお前もそう思わないか？",
-   "en": ""
+   "en": "Say, Hayate. Don't you think so too?"
   },
   {
    "id": "0212.025",
@@ -203,7 +203,7 @@
    "speaker": "Hayate",
    "voice": 3867,
    "jp": "え、いや、その……。",
-   "en": ""
+   "en": "Huh, well, um..."
   },
   {
    "id": "0212.026",
@@ -211,7 +211,7 @@
    "speaker": "Nagi",
    "voice": 3897,
    "jp": "……なんだよ、もぉ！\n例えお前たちが来なくとも……。",
-   "en": ""
+   "en": "...What, come on! Even\nif you two won't come..."
   },
   {
    "id": "0212.027",
@@ -219,7 +219,7 @@
    "speaker": "Hayate",
    "voice": 3868,
    "jp": "あ、お嬢様！",
-   "en": ""
+   "en": "Ah, Milady!"
   },
   {
    "id": "0212.028",
@@ -227,7 +227,7 @@
    "speaker": "Nagi",
    "voice": 3898,
    "jp": "……いいのか！？\n私は、一人でも……。",
-   "en": ""
+   "en": "...Is that all right?! I'll\ngo alone, you know..."
   },
   {
    "id": "0212.029",
@@ -243,7 +243,7 @@
    "speaker": "Maria",
    "voice": 3881,
    "jp": "……予想通り、\n廊下の手前で止まって、\nこっちを見てますね……。",
-   "en": ""
+   "en": "...Just as I expected, she's\nstopped at the near end of the\ncorridor and is looking this way..."
   },
   {
    "id": "0212.031",
@@ -251,7 +251,7 @@
    "speaker": "Maria",
    "voice": 3882,
    "jp": "……仕方ありません。\n行きましょう、ハヤテ君。",
-   "en": ""
+   "en": "...It can't be helped. Let's go, Hayate-kun."
   },
   {
    "id": "0212.032",
@@ -267,7 +267,7 @@
    "speaker": "Hayate",
    "voice": 3871,
    "jp": "で、でもお嬢様。\nあそこにはもう、げっ歯類の巣しか\nないと思いますよ。",
-   "en": ""
+   "en": "B-But, Milady, I don't think there's\nanything left there but a rodent den."
   },
   {
    "id": "0212.034",
@@ -275,7 +275,7 @@
    "speaker": "Nagi",
    "voice": 3899,
    "jp": "ん？\nげっ歯類ならそこにもいるが……。",
-   "en": ""
+   "en": "Hm? If it's rodents,\nthere's one right there..."
   },
   {
    "id": "0212.035",
@@ -283,7 +283,7 @@
    "speaker": "Ayumu",
    "voice": 3860,
    "jp": "だ、誰がげっ歯類かなっ！",
-   "en": ""
+   "en": "J-Just who are you calling a rodent, huh?!"
   },
   {
    "id": "0212.036",
@@ -291,7 +291,7 @@
    "speaker": "Hayate",
    "voice": 3872,
    "jp": "いや、そうではなくて……。\n……聞いたところによると、\nかなりの大物がいるようです。",
-   "en": ""
+   "en": "No, that's not what I meant... From what\nI've heard, there's a pretty big one in there."
   },
   {
    "id": "0212.037",
@@ -299,7 +299,7 @@
    "speaker": "Nagi",
    "voice": 3900,
    "jp": "お、大物……？\nそ、それはどのくらい大物なのだ？",
-   "en": ""
+   "en": "A-A big one...? J-Just\nhow big are we talking?"
   },
   {
    "id": "0212.038",
@@ -307,7 +307,7 @@
    "speaker": "Hayate",
    "voice": 3873,
    "jp": "たぶん……かなりの大物かと……。",
-   "en": ""
+   "en": "Probably... a pretty big one, I'd say..."
   },
   {
    "id": "0212.039",
@@ -323,7 +323,7 @@
    "speaker": "Maria",
    "voice": 3883,
    "jp": "仕方ありませんわね。\nナギがどうしても行きたいようですし、\nもう一度、北棟へ……。",
-   "en": ""
+   "en": "It can't be helped. Nagi seems determined\nto go, so to the North Wing once more..."
   },
   {
    "id": "0212.041",
@@ -331,7 +331,7 @@
    "speaker": "Nagi",
    "voice": 3901,
    "jp": "……ま、まぁ、\nハヤテがそこまで言うなら、\n南棟へ行こう！",
-   "en": ""
+   "en": "...W-Well, if Hayate insists that\nmuch, let's go to the South Wing!"
   },
   {
    "id": "0212.042",
@@ -339,7 +339,7 @@
    "speaker": "Hayate",
    "voice": 3874,
    "jp": "は、はぁ……。\nでは、南棟へ……って、\n押さないでください、お嬢様。",
-   "en": ""
+   "en": "Uh, okay... Then, to the South Wing...\nWait, please don't push me, Milady."
   },
   {
    "id": "0212.043",
@@ -347,7 +347,7 @@
    "speaker": "Nagi",
    "voice": 3902,
    "jp": "う、うるさい！",
-   "en": ""
+   "en": "Q-Quiet!"
   },
   {
    "id": "0212.044",
@@ -355,7 +355,7 @@
    "speaker": "Nagi",
    "voice": 3903,
    "jp": "物に釣られるほど、\n子供ではない！",
-   "en": ""
+   "en": "I'm not some child who can\nbe bribed with presents!"
   },
   {
    "id": "0212.045",
@@ -363,13 +363,13 @@
    "speaker": "Hayate",
    "voice": 3875,
    "jp": "そ、そんなつもりは……。",
-   "en": ""
+   "en": "Th-That's not what I meant..."
   },
   {
    "id": "0212.046",
    "form": "msg",
    "jp": "（全然、ダメみたいだ……。）",
-   "en": ""
+   "en": "(Looks like that didn't work at all...)"
   },
   {
    "id": "0212.047",
@@ -377,7 +377,7 @@
    "speaker": "Nagi",
    "voice": 3904,
    "jp": "……？\nスマンが、元ネタがわからん。",
-   "en": ""
+   "en": "...? Sorry, I don't get the reference."
   },
   {
    "id": "0212.048",
@@ -385,13 +385,13 @@
    "speaker": "Hayate",
    "voice": 3876,
    "jp": "いえ、別にギャグでは……。",
-   "en": ""
+   "en": "No, it wasn't meant as a joke..."
   },
   {
    "id": "0212.049",
    "form": "msg",
    "jp": "（あれ？　失敗？）",
-   "en": ""
+   "en": "(Huh? Did I blow it?)"
   },
   {
    "id": "0212.050",
@@ -399,7 +399,7 @@
    "speaker": "Maria",
    "voice": 3884,
    "jp": "ハヤテ君。\nそっちは、後回しにしようと\n言いませんでしたっけ？",
-   "en": ""
+   "en": "Hayate-kun. Didn't we say\nwe'd leave that one for later?"
   },
   {
    "id": "0212.051",
@@ -407,7 +407,7 @@
    "speaker": "Hayate",
    "voice": 3877,
    "jp": "あ、そうですよね……。",
-   "en": ""
+   "en": "Ah, that's right..."
   },
   {
    "id": "0212.052",
@@ -415,13 +415,13 @@
    "speaker": "Nagi",
    "voice": 3915,
    "jp": "……ハヤテ。\n何か今、不吉なことを\n言わなかったか……？",
-   "en": ""
+   "en": "...Hayate. Didn't you just\nsay something ominous...?"
   },
   {
    "id": "0212.053",
    "form": "msg",
    "jp": "（しまった。\nタイミングを外した……。）",
-   "en": ""
+   "en": "(Oops. I got the timing wrong...)"
   }
  ]
 }

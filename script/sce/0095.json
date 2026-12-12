@@ -13,14 +13,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だんだん……ねむく……\nなって……きた……",
-   "en": ""
+   "en": "I'm getting... sleepier... and... sleepier..."
   },
   {
    "id": "0095.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0095.003",
@@ -320,7 +320,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0095.043",
@@ -357,7 +357,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ねてますね。",
-   "en": ""
+   "en": "She's asleep."
   },
   {
    "id": "0095.048",
@@ -394,7 +394,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんだ、寝言か……",
-   "en": ""
+   "en": "Oh, she's just talking in her sleep..."
   },
   {
    "id": "0095.053",
@@ -423,7 +423,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "う、うわっ！",
-   "en": ""
+   "en": "Wh-Whoa!"
   },
   {
    "id": "0095.057",
@@ -460,7 +460,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うなされているのか……",
-   "en": ""
+   "en": "Is she having a nightmare...?"
   },
   {
    "id": "0095.062",
@@ -482,7 +482,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おきてますね。",
-   "en": ""
+   "en": "She's awake."
   },
   {
    "id": "0095.065",
@@ -519,7 +519,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "0095.070",
@@ -534,7 +534,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（やはり、全員を夢から救出して\nミカゲさんに……）",
-   "en": ""
+   "en": "(Just as I thought, I have to\nrescue everyone from their\ndreams and then Mikage-san...)"
   },
   {
    "id": "0095.072",
@@ -590,7 +590,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは……トルソー？",
-   "en": ""
+   "en": "Is this... a dress form?"
   },
   {
    "id": "0095.079",
@@ -598,7 +598,7 @@
    "speaker": "Hayate",
    "voice": 264,
    "jp": "（見るからに怪しいけれど\nいったい、何に使うんだろう？）",
-   "en": ""
+   "en": "(It looks suspicious, all right.\nWhat on earth is it for?)"
   },
   {
    "id": "0095.080",
@@ -622,7 +622,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": ""
+   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
   },
   {
    "id": "0095.083",
@@ -638,7 +638,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": ""
+   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
   },
   {
    "id": "0095.085",
@@ -646,7 +646,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは……トルソー？",
-   "en": ""
+   "en": "Is this... a dress form?"
   },
   {
    "id": "0095.086",
@@ -654,7 +654,7 @@
    "speaker": "Hayate",
    "voice": 264,
    "jp": "（見るからに怪しいけれど\nいったい、何に使うんだろう？）",
-   "en": ""
+   "en": "(It looks suspicious, all right.\nWhat on earth is it for?)"
   },
   {
    "id": "0095.087",
@@ -678,7 +678,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": ""
+   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
   },
   {
    "id": "0095.090",
@@ -694,7 +694,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": ""
+   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
   }
  ]
 }

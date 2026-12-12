@@ -14,14 +14,14 @@
    "speaker": "Ayumu",
    "voice": 6504,
    "jp": "ハヤテ君……どうしちゃったのかな？\nさっきからず〜っと\n黙りこんじゃってるけど？",
-   "en": ""
+   "en": "Hayate-kun... what's wrong, I wonder?\nYou've been quiet this whole time."
   },
   {
    "id": "0374.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうですか？\n別に僕は普段どおりですけど……\nねえ、マリアさん？",
-   "en": ""
+   "en": "I-Is that so? I'm just my usual\nself... Right, Maria-san?"
   },
   {
    "id": "0374.003",
@@ -29,7 +29,7 @@
    "speaker": "Maria",
    "voice": 6525,
    "jp": "…………は、はいっ？\nいま、なにかおっしゃいましたか？",
-   "en": ""
+   "en": ".........Y-Yes? Did you\nsay something just now?"
   },
   {
    "id": "0374.004",
@@ -37,7 +37,7 @@
    "speaker": "Ayumu",
    "voice": 6505,
    "jp": "マリアさんまで……。\n二人とも、やっぱりおかしいよ？",
-   "en": ""
+   "en": "Even you, Maria-san... You're\nboth acting weird, you know?"
   },
   {
    "id": "0374.005",
@@ -45,21 +45,21 @@
    "speaker": "Hinagiku",
    "voice": 6515,
    "jp": "やっぱり、ナギのことが\n気になるのね？",
-   "en": ""
+   "en": "You're worried about Nagi, aren't you?"
   },
   {
    "id": "0374.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……実は……。",
-   "en": ""
+   "en": "Y-Yes... To be honest..."
   },
   {
    "id": "0374.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、暗いところが苦手なのに\n一人で意地を張ってしまって\n大丈夫かなぁと……。",
-   "en": ""
+   "en": "Milady is afraid of the dark, but she\ngot stubborn and went off alone, so\nI was wondering if she's all right..."
   },
   {
    "id": "0374.008",
@@ -67,7 +67,7 @@
    "speaker": "Maria",
    "voice": 6526,
    "jp": "……心配ですわね。",
-   "en": ""
+   "en": "...I'm worried too."
   },
   {
    "id": "0374.009",
@@ -75,7 +75,7 @@
    "speaker": "Ayumu",
    "voice": 6506,
    "jp": "そっか……わかったよ。",
-   "en": ""
+   "en": "I see... Got it."
   },
   {
    "id": "0374.010",
@@ -83,14 +83,14 @@
    "speaker": "Ayumu",
    "voice": 6507,
    "jp": "じゃあ、今からでも\nさっきの分かれ道に戻って\nナギちゃんと同じ道を行こうよ！",
-   "en": ""
+   "en": "Then let's go back to that fork right now\nand take the same path as Nagi-chan!"
   },
   {
    "id": "0374.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、西沢さん……？",
-   "en": ""
+   "en": "Huh, Nishizawa-san...?"
   },
   {
    "id": "0374.012",
@@ -98,7 +98,7 @@
    "speaker": "Maria",
    "voice": 6527,
    "jp": "西沢さん、よろしいんですか？\nナギが先に秘宝を見つけてしまうかも\nしれませんよ？",
-   "en": ""
+   "en": "Nishizawa-san, are you sure? Nagi\nmight find the treasure first, you know."
   },
   {
    "id": "0374.013",
@@ -106,7 +106,7 @@
    "speaker": "Ayumu",
    "voice": 6508,
    "jp": "う、うん、それはイヤだけど……\nでも、ハヤテ君の心配そうな顔を\nずっと見てるのもイヤだから。",
-   "en": ""
+   "en": "Y-Yeah, I'd hate that... But I'd also hate to\nkeep seeing Hayate-kun look so worried."
   },
   {
    "id": "0374.014",
@@ -114,7 +114,7 @@
    "speaker": "Ayumu",
    "voice": 6509,
    "jp": "……それに、私だって\nあの子のこと、気になるし。",
-   "en": ""
+   "en": "...Besides, I'm worried about that girl too."
   },
   {
    "id": "0374.015",
@@ -129,14 +129,14 @@
    "speaker": "Hinagiku",
    "voice": 6516,
    "jp": "そういうことなら\n急いで戻りましょう！",
-   "en": ""
+   "en": "In that case, let's hurry back!"
   },
   {
    "id": "0374.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "皆さん……ありがとうございます！\nさあ、マリアさん、\nさっきの分かれ道まで急ぎましょう！",
-   "en": ""
+   "en": "Everyone... Thank you! Come on,\nMaria-san, let's hurry to that fork!"
   },
   {
    "id": "0374.018",
@@ -144,7 +144,7 @@
    "speaker": "Maria",
    "voice": 6528,
    "jp": "ええ、ハヤテ君……！",
-   "en": ""
+   "en": "Yes, Hayate-kun...!"
   },
   {
    "id": "0374.019",
@@ -152,7 +152,7 @@
    "speaker": "(narrator/system)",
    "voice": 6536,
    "jp": "と、張り切ったまでは良かったが。",
-   "en": ""
+   "en": "All that enthusiasm was\nwell and good, but..."
   },
   {
    "id": "0374.020",
@@ -160,14 +160,14 @@
    "speaker": "Maria",
    "voice": 6529,
    "jp": "……あら？\nハヤテ君、この道、\nさっきも通りませんでした？",
-   "en": ""
+   "en": "...Oh my? Hayate-kun, didn't we\ncome down this path before?"
   },
   {
    "id": "0374.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、そうですか？\nそんなはずは……。",
-   "en": ""
+   "en": "Huh, did we? That can't be..."
   },
   {
    "id": "0374.022",
@@ -175,7 +175,7 @@
    "speaker": "Hinagiku",
    "voice": 6517,
    "jp": "……確かにそうね。\nこの壁の模様、見覚えあるわ。",
-   "en": ""
+   "en": "...She's right. I recognize\nthe pattern on this wall."
   },
   {
    "id": "0374.023",
@@ -183,14 +183,14 @@
    "speaker": "Ayumu",
    "voice": 6510,
    "jp": "ええっ、そうなのかなっ！？\n全然見分けがつかないけど。",
-   "en": ""
+   "en": "Huh, is that so?! I can't\ntell them apart at all."
   },
   {
    "id": "0374.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まさか、僕たち……\n道に迷ったんでしょうか？",
-   "en": ""
+   "en": "Don't tell me... we're lost?"
   },
   {
    "id": "0374.025",
@@ -198,7 +198,7 @@
    "speaker": "Hinagiku",
    "voice": 6518,
    "jp": "認めたくはないけど……\nどうやら、そのようね。",
-   "en": ""
+   "en": "I don't want to admit it...\nbut it looks that way."
   },
   {
    "id": "0374.026",
@@ -206,7 +206,7 @@
    "speaker": "Ayumu",
    "voice": 6511,
    "jp": "そんなぁ〜〜っ！",
-   "en": ""
+   "en": "Oh nooo~!"
   },
   {
    "id": "0374.027",
@@ -214,7 +214,7 @@
    "speaker": "Maria",
    "voice": 6530,
    "jp": "どうしましょう……\nナギ、一人で不安がってるんじゃ\nないでしょうか……。",
-   "en": ""
+   "en": "What should we do... I'm worried Nagi\nmight be all alone and frightened..."
   },
   {
    "id": "0374.028",
@@ -222,7 +222,7 @@
    "speaker": "Wataru?",
    "voice": 6537,
    "jp": "よう、観光客ども。\n困ってるみてえだな。",
-   "en": ""
+   "en": "Yo, tourists. Looks like you're in a fix."
   },
   {
    "id": "0374.029",
@@ -230,14 +230,14 @@
    "speaker": "Saki?",
    "voice": 6533,
    "jp": "皆さん、お困りのようですね。",
-   "en": ""
+   "en": "Everyone, you seem to be in trouble."
   },
   {
    "id": "0374.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ワタル君、それにサキさん！？\nいったいどうやってここまで\n来たんですかっ！？",
-   "en": ""
+   "en": "Wataru-kun, and Saki-san?! How on\nearth did you get all the way out here?!"
   },
   {
    "id": "0374.031",
@@ -245,7 +245,7 @@
    "speaker": "Wataru?",
    "voice": 6538,
    "jp": "いや、伊澄がどーしてもって\n言うからさ……。",
-   "en": ""
+   "en": "Well, Isumi wouldn't\ntake no for an answer..."
   },
   {
    "id": "0374.032",
@@ -253,14 +253,14 @@
    "speaker": "Isumi",
    "voice": 6520,
    "jp": "妙な胸騒ぎがしたので、\nワタル君にここまで連れてきて\nもらったのです。",
-   "en": ""
+   "en": "I had a strange feeling of unease, so\nI asked Wataru-kun to bring me here."
   },
   {
    "id": "0374.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さんまで！？\nさっき帰ったばかりなのに……。",
-   "en": ""
+   "en": "Isumi-san too?! But you\nonly just went home..."
   },
   {
    "id": "0374.034",
@@ -268,14 +268,14 @@
    "speaker": "Isumi",
    "voice": 6521,
    "jp": "やはり、ナギの身に何か\n起こったのですね……？",
-   "en": ""
+   "en": "So something did happen\nto Nagi after all...?"
   },
   {
    "id": "0374.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、え〜と……はい、というか、\nすぐに合流できるとは\n思いますけど……",
-   "en": ""
+   "en": "Uh, um... Yes, sort of... though I\nthink we'll meet up with her soon..."
   },
   {
    "id": "0374.036",
@@ -283,7 +283,7 @@
    "speaker": "Maria",
    "voice": 6531,
    "jp": "でも、心配なのは確かですわ。",
-   "en": ""
+   "en": "But it is worrying, that's certain."
   },
   {
    "id": "0374.037",
@@ -291,7 +291,7 @@
    "speaker": "Wataru?",
    "voice": 6539,
    "jp": "よし、話はわかった。\nそんな時こそ、うちのガイドの出番だな！",
-   "en": ""
+   "en": "All right, I get it. Times like this\nare when our guide gets to shine!"
   },
   {
    "id": "0374.038",
@@ -299,14 +299,14 @@
    "speaker": "Isumi",
    "voice": 6522,
    "jp": "私が、ナギの居所を\n探し出してみせます。\n皆さん、おまかせください……。",
-   "en": ""
+   "en": "I shall find out where Nagi is.\nEveryone, please leave it to me..."
   },
   {
    "id": "0374.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……伊澄さんが、ですか？",
-   "en": ""
+   "en": "Huh... You, Isumi-san?"
   },
   {
    "id": "0374.040",
@@ -314,14 +314,14 @@
    "speaker": "Saki?",
    "voice": 6534,
    "jp": "ご心配なら、\n私もご一緒しましょうか？",
-   "en": ""
+   "en": "If you're worried, shall\nI come along as well?"
   },
   {
    "id": "0374.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……サキさんも、ですか？",
-   "en": ""
+   "en": "Huh... You too, Saki-san?"
   },
   {
    "id": "0374.042",
@@ -329,14 +329,14 @@
    "speaker": "Wataru?",
    "voice": 6540,
    "jp": "借金執事の言いてぇことは\nよくわかる！　けど男には\nそういうときもあるもんだろ？",
-   "en": ""
+   "en": "I know exactly what you wanna\nsay, Debt Butler! But a guy's gotta\nhave moments like that, right?"
   },
   {
    "id": "0374.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はあ……",
-   "en": ""
+   "en": "R-Right..."
   },
   {
    "id": "0374.044",
@@ -352,7 +352,7 @@
    "speaker": "Ayumu",
    "voice": 6512,
    "jp": "ふぇ？\nガイドさん、どうしたのかな？",
-   "en": ""
+   "en": "Huh? What's wrong, Miss Guide?"
   },
   {
    "id": "0374.046",
@@ -360,14 +360,14 @@
    "speaker": "Isumi",
    "voice": 6524,
    "jp": "いま、あちらのほうから\nナギの声が聞こえたような……。",
-   "en": ""
+   "en": "Just now, I thought I heard\nNagi's voice from over there..."
   },
   {
    "id": "0374.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ……伊澄さんっ！\nどこへ行くんですかっ！？",
-   "en": ""
+   "en": "Ah... Isumi-san! Where are you going?!"
   },
   {
    "id": "0374.048",
@@ -375,7 +375,7 @@
    "speaker": "Wataru?",
    "voice": 6541,
    "jp": "伊澄、待て！\nひとりじゃ危険だ！\nオレも一緒に……。",
-   "en": ""
+   "en": "Isumi, wait! It's dangerous\nalone! I'll go with..."
   },
   {
    "id": "0374.049",
@@ -383,7 +383,7 @@
    "speaker": "Saki?",
    "voice": 6535,
    "jp": "あっ、若っ！！　きゃっ！",
-   "en": ""
+   "en": "Ah, Young Master!! Eek!"
   },
   {
    "id": "0374.050",
@@ -391,14 +391,14 @@
    "speaker": "Wataru?",
    "voice": 6542,
    "jp": "おいっ！　サキ！\n大丈夫かっ？",
-   "en": ""
+   "en": "Hey! Saki! You okay?"
   },
   {
    "id": "0374.051",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ワタルくん、\n伊澄さんのことは任せてください！！",
-   "en": ""
+   "en": "Wataru-kun, leave Isumi-san to me!!"
   },
   {
    "id": "0374.052",
@@ -406,14 +406,14 @@
    "speaker": "Wataru?",
    "voice": 6543,
    "jp": "すまねえ、借金執事！",
-   "en": ""
+   "en": "Sorry, Debt Butler!"
   },
   {
    "id": "0374.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん、待ってください！\n伊澄さぁ〜んっ！！",
-   "en": ""
+   "en": "Isumi-san, please wait! Isumi-saaan!!"
   },
   {
    "id": "0374.054",
@@ -421,7 +421,7 @@
    "speaker": "Hinagiku",
    "voice": 6519,
    "jp": "歩、私たちも行くわよ。",
-   "en": ""
+   "en": "Ayumu, we're going too."
   },
   {
    "id": "0374.055",
@@ -429,7 +429,7 @@
    "speaker": "Ayumu",
    "voice": 6513,
    "jp": "えっ？　え〜っと……\nあっちの二人はいいのかな、\n放っておいても……？",
-   "en": ""
+   "en": "Huh? Uh, um... Is it okay to just leave\nthose two over there, maybe...?"
   },
   {
    "id": "0374.056",
@@ -437,7 +437,7 @@
    "speaker": "Maria",
    "voice": 6532,
    "jp": "いまは伊澄さんを\n追いかけるほうが先決ですわ。",
-   "en": ""
+   "en": "Right now, going after\nIsumi-san comes first."
   },
   {
    "id": "0374.057",
@@ -445,14 +445,14 @@
    "speaker": "Ayumu",
    "voice": 6514,
    "jp": "う、うん、わかったよ。",
-   "en": ""
+   "en": "O-Okay, got it."
   },
   {
    "id": "0374.058",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "待っていてください、伊澄さん！\nお嬢様！",
-   "en": ""
+   "en": "Please wait for us, Isumi-san! Milady!"
   }
  ]
 }

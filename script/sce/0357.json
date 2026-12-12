@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 5967,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0357.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 5968,
    "jp": "……あの\n泥棒、行ってしまったんですが？",
-   "en": ""
+   "en": "...That thief just left, you know?"
   },
   {
    "id": "0357.002",
@@ -23,7 +23,7 @@
    "speaker": "Isumi",
    "voice": 5981,
    "jp": "ええ、そうですね。",
-   "en": ""
+   "en": "Yes, so he did."
   },
   {
    "id": "0357.003",
@@ -31,7 +31,7 @@
    "speaker": "Hayate",
    "voice": 5969,
    "jp": "いえ、そうですね、って……。",
-   "en": ""
+   "en": "No, I mean, \"so he did\"..."
   },
   {
    "id": "0357.004",
@@ -39,7 +39,7 @@
    "speaker": "Isumi",
    "voice": 5982,
    "jp": "大丈夫です。　これは\nあの方に必要のないものですから……。",
-   "en": ""
+   "en": "It is all right. These are\nthings he has no need of..."
   },
   {
    "id": "0357.005",
@@ -47,7 +47,7 @@
    "speaker": "Hayate",
    "voice": 5970,
    "jp": "えっ、普通は必要なものを\n渡してはいけないのでは……。",
-   "en": ""
+   "en": "Huh? Normally, isn't it the things they\nneed that you shouldn't hand over...?"
   },
   {
    "id": "0357.006",
@@ -55,7 +55,7 @@
    "speaker": "Isumi",
    "voice": 5983,
    "jp": "それもそうですね……",
-   "en": ""
+   "en": "That is true..."
   },
   {
    "id": "0357.007",
@@ -63,25 +63,25 @@
    "speaker": "Hayate",
    "voice": 5971,
    "jp": "……はぁ、とにかく\nこれからどうしましょう？",
-   "en": ""
+   "en": "...Sigh. Anyway, what should we do now?"
   },
   {
    "id": "0357.008",
    "form": "msg",
    "jp": "（ヒナギクさんには\n　くるなと言われたけど……）",
-   "en": ""
+   "en": "(Hinagiku-san told me not to come, but...)"
   },
   {
    "id": "0357.009",
    "form": "msg",
    "jp": "（やっぱり、ヒナギクさんの\n　パビリオンも気になるよなぁ……）",
-   "en": ""
+   "en": "(I'm still curious about\nHinagiku-san's pavilion...)"
   },
   {
    "id": "0357.010",
    "form": "msg",
    "jp": "（でも、他にも見るところはあるし……）",
-   "en": ""
+   "en": "(But there are other places to see, too...)"
   },
   {
    "id": "0357.011",
@@ -89,7 +89,7 @@
    "speaker": "Isumi",
    "voice": 5984,
    "jp": "ハヤテさま、どうしましょう……？",
-   "en": ""
+   "en": "Hayate-sama, what shall we do...?"
   },
   {
    "id": "0357.012",
@@ -97,7 +97,7 @@
    "speaker": "Hayate",
    "voice": 5975,
    "jp": "とりあえず、近くにある\nパビリオンから順に見ましょうか？",
-   "en": ""
+   "en": "For now, shall we look at the pavilions\nin order, starting with the nearest?"
   },
   {
    "id": "0357.013",
@@ -105,7 +105,7 @@
    "speaker": "Isumi",
    "voice": 5985,
    "jp": "はい、がんばりましょう\nハヤテさま……",
-   "en": ""
+   "en": "Yes. Let us do our best, Hayate-sama..."
   },
   {
    "id": "0357.014",
@@ -113,7 +113,7 @@
    "speaker": "Hayate",
    "voice": 5976,
    "jp": "もちろんです！",
-   "en": ""
+   "en": "Of course!"
   },
   {
    "id": "0357.015",
@@ -121,7 +121,7 @@
    "speaker": "Hayate",
    "voice": 5977,
    "jp": "ヒナギクさんも\n迷惑しているみたいですし……",
-   "en": ""
+   "en": "And it seems Hinagiku-san is\nbeing troubled by all this too..."
   },
   {
    "id": "0357.016",
@@ -129,7 +129,7 @@
    "speaker": "Hayate",
    "voice": 5978,
    "jp": "とりあえず、ヒナギクさんの\nパビリオンを探しましょうか？",
-   "en": ""
+   "en": "For now, shall we look for\nHinagiku-san's pavilion?"
   },
   {
    "id": "0357.017",
@@ -137,7 +137,7 @@
    "speaker": "Isumi",
    "voice": 5985,
    "jp": "はい、がんばりましょう\nハヤテさま……",
-   "en": ""
+   "en": "Yes. Let us do our best, Hayate-sama..."
   },
   {
    "id": "0357.018",
@@ -145,7 +145,7 @@
    "speaker": "Hayate",
    "voice": 5976,
    "jp": "もちろんです！",
-   "en": ""
+   "en": "Of course!"
   },
   {
    "id": "0357.019",
@@ -153,13 +153,13 @@
    "speaker": "Isumi",
    "voice": 5986,
    "jp": "そういえば、そうですね\n気になります……",
-   "en": ""
+   "en": "Now that you mention it,\nthat is so. I am curious..."
   },
   {
    "id": "0357.020",
    "form": "msg",
    "jp": "（興味はあるみたいですね。）",
-   "en": ""
+   "en": "(She seems interested.)"
   },
   {
    "id": "0357.021",
@@ -167,13 +167,13 @@
    "speaker": "Isumi",
    "voice": 5987,
    "jp": "そうですねぇ……",
-   "en": ""
+   "en": "Hmm, I wonder..."
   },
   {
    "id": "0357.022",
    "form": "msg",
    "jp": "（うーん、乗り気じゃないのかなぁ……）",
-   "en": ""
+   "en": "(Hmm, maybe she's not too keen...)"
   }
  ]
 }

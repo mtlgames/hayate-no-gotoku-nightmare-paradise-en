@@ -6,35 +6,35 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それでは、ヒナギクさん……\nヒナギクさんの夢の中へ……",
-   "en": ""
+   "en": "Well then, Hinagiku-san...\nInto Hinagiku-san's dream..."
   },
   {
    "id": "0091.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だんだん……ねむく……\nなって……きた……",
-   "en": ""
+   "en": "I'm getting... sleepier... and... sleepier..."
   },
   {
    "id": "0091.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0091.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ふぅ……。",
-   "en": ""
+   "en": "Phew..."
   },
   {
    "id": "0091.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これで良かったかな？",
-   "en": ""
+   "en": "I wonder if that went all right?"
   },
   {
    "id": "0091.005",
@@ -42,7 +42,7 @@
    "speaker": "Hinagiku",
    "voice": 566,
    "jp": "……うーん……お姉ちゃん……\nまた人に迷惑かけて……今回は絶対……\n許さないん……だから……。",
-   "en": ""
+   "en": "Mmm... Sis... causing trouble for\npeople again... This time I'm...\ndefinitely not... forgiving you..."
   },
   {
    "id": "0091.006",
@@ -50,14 +50,14 @@
    "speaker": "Hinagiku",
    "voice": 567,
    "jp": "あれ？　ハヤテ君？",
-   "en": ""
+   "en": "Huh? Hayate-kun?"
   },
   {
    "id": "0091.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん、大丈夫ですか？",
-   "en": ""
+   "en": "Hinagiku-san, are you all right?"
   },
   {
    "id": "0091.008",
@@ -65,21 +65,21 @@
    "speaker": "Hinagiku",
    "voice": 568,
    "jp": "私は平気よ。\nハヤテ君こそ……ミスしないでね……くぅ。",
-   "en": ""
+   "en": "I'm fine. You're the one who...\nshouldn't mess up, Hayate-kun... Zzz."
   },
   {
    "id": "0091.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（よかった、寝ぼけてはいるけど、\n大丈夫みたいだ。）",
-   "en": ""
+   "en": "(Thank goodness. She's half\nasleep, but she seems to be okay.)"
   },
   {
    "id": "0091.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、ここは僕に任せて、\nヒナギクさんはもう少し休んでいてください。",
-   "en": ""
+   "en": "Yes, leave this to me, Hinagiku-san.\nPlease rest a little longer."
   },
   {
    "id": "0091.011",
@@ -87,7 +87,7 @@
    "speaker": "Hinagiku",
    "voice": 569,
    "jp": "うん、そうするね。\n……くぅ……。",
-   "en": ""
+   "en": "Mm, I will... Zzz..."
   },
   {
    "id": "0091.012",
@@ -95,7 +95,7 @@
    "speaker": "Mikage?",
    "voice": 575,
    "jp": "なかなかよかったのお。",
-   "en": ""
+   "en": "That was rather fine indeed."
   },
   {
    "id": "0091.013",
@@ -103,14 +103,14 @@
    "speaker": "Mikage?",
    "voice": 576,
    "jp": "ええのう……運動に励む\n娘っ子たちの物語は……。",
-   "en": ""
+   "en": "How lovely... a tale of young\nlasses toiling away at sport..."
   },
   {
    "id": "0091.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ミカゲさんだって\n夢を紡ぐ以外にも\n体を動かしたりはできるんじゃ？",
-   "en": ""
+   "en": "Mikage-san, couldn't you get some\nexercise too, besides spinning dreams?"
   },
   {
    "id": "0091.015",
@@ -118,14 +118,14 @@
    "speaker": "Mikage?",
    "voice": 577,
    "jp": "わ、わちきのことはええんじゃ！\n……それに、そうもいかぬ……",
-   "en": ""
+   "en": "N-Never ye mind about me!\n...Besides, 'tis not so simple..."
   },
   {
    "id": "0091.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……。",
-   "en": ""
+   "en": "Er... okay."
   },
   {
    "id": "0091.017",
@@ -133,20 +133,20 @@
    "speaker": "Mikage?",
    "voice": 578,
    "jp": "それより次の物語じゃ。\nわちきを退屈させるでないぞ！",
-   "en": ""
+   "en": "More to the point, the next tale\nawaits. See that ye do not bore me!"
   },
   {
    "id": "0091.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ヒナギクさん、起きてるかな？）",
-   "en": ""
+   "en": "(I wonder if Hinagiku-san is awake?)"
   },
   {
    "id": "0091.019",
    "form": "msg",
    "jp": "ヒナギクさん、\n入りますねー。",
-   "en": ""
+   "en": "Hinagiku-san, I'm coming in."
   },
   {
    "id": "0091.020",
@@ -154,14 +154,14 @@
    "speaker": "Hinagiku",
    "voice": 1799,
    "jp": "は、ハヤテ君っ！？",
-   "en": ""
+   "en": "H-Hayate-kun?!"
   },
   {
    "id": "0091.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ああっ、す、すみません！\n……って、その格好……。",
-   "en": ""
+   "en": "Ah, s-sorry! ...Wait, that outfit..."
   },
   {
    "id": "0091.022",
@@ -169,7 +169,7 @@
    "speaker": "Hinagiku",
    "voice": 1800,
    "jp": "ち、違うの、\nこれはその、\n起きたらここに置いてあって、",
-   "en": ""
+   "en": "Th-This isn't what it looks like! It\nwas just lying here when I woke up,"
   },
   {
    "id": "0091.023",
@@ -177,7 +177,7 @@
    "speaker": "Hinagiku",
    "voice": 1801,
    "jp": "それで、\nどんな服かなーと思って\n着てみただけで……",
-   "en": ""
+   "en": "so I tried it on just to see\nwhat kind of outfit it was..."
   },
   {
    "id": "0091.024",
@@ -185,7 +185,7 @@
    "speaker": "Hinagiku",
    "voice": 1802,
    "jp": "とくに深い意味とか\nそういうことはないから！",
-   "en": ""
+   "en": "It doesn't mean anything,\nor anything like that!"
   },
   {
    "id": "0091.025",
@@ -193,7 +193,7 @@
    "speaker": "Hinagiku",
    "voice": 1803,
    "jp": "だ、だから……！",
-   "en": ""
+   "en": "S-So...!"
   },
   {
    "id": "0091.026",
@@ -208,21 +208,21 @@
    "speaker": "Hinagiku",
    "voice": 1804,
    "jp": "誰にも言っちゃダメよ……。",
-   "en": ""
+   "en": "Don't you dare tell anyone..."
   },
   {
    "id": "0091.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい、わかりました。",
-   "en": ""
+   "en": "Y-Yes, understood."
   },
   {
    "id": "0091.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それにしても、\nすごい衣装ですね……。",
-   "en": ""
+   "en": "Still, that's quite the outfit..."
   },
   {
    "id": "0091.030",
@@ -230,14 +230,14 @@
    "speaker": "Hinagiku",
    "voice": 1805,
    "jp": "う、うん……。",
-   "en": ""
+   "en": "Y-Yeah..."
   },
   {
    "id": "0091.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういうのが似合う人って\nなかなかいないですけど、\nヒナギクさんにはぴったりですね。",
-   "en": ""
+   "en": "Not many people can pull that off, but\nit suits you perfectly, Hinagiku-san."
   },
   {
    "id": "0091.032",
@@ -253,14 +253,14 @@
    "speaker": "Hinagiku",
    "voice": 1806,
    "jp": "似合うかな？　この服？",
-   "en": ""
+   "en": "Does it suit me? This outfit?"
   },
   {
    "id": "0091.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい。\n似合ってますよ、とても。\nすごく健康的で。",
-   "en": ""
+   "en": "Yes. It looks great on you,\nreally. Very healthy and sporty."
   },
   {
    "id": "0091.035",
@@ -268,14 +268,14 @@
    "speaker": "Hinagiku",
    "voice": 1807,
    "jp": "そ、そう？",
-   "en": ""
+   "en": "R-Really?"
   },
   {
    "id": "0091.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、とっても。",
-   "en": ""
+   "en": "Yes, very much."
   },
   {
    "id": "0091.037",
@@ -283,14 +283,14 @@
    "speaker": "Hinagiku",
    "voice": 1808,
    "jp": "ありがとう。　でも……\nこのまま外に出るわけにも\nいかないわよね……。",
-   "en": ""
+   "en": "Thanks. But... I can't exactly\ngo outside like this, can I..."
   },
   {
    "id": "0091.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "たしかに。\nお嬢様たちに見つかったら\n確実にネタにされますね……。",
-   "en": ""
+   "en": "True. If Milady and the others found you,\nthey'd definitely make a joke out of it..."
   },
   {
    "id": "0091.039",
@@ -298,14 +298,14 @@
    "speaker": "Hinagiku",
    "voice": 1809,
    "jp": "じゃあ、着替えようかな。\nハヤテ君が褒めてくれたから\nちょっと残念だけど。",
-   "en": ""
+   "en": "Then I guess I'll change. It's a\nlittle disappointing, though, since\nyou complimented me, Hayate-kun."
   },
   {
    "id": "0091.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はは。\nじゃあ、僕は外に出てますね。",
-   "en": ""
+   "en": "Haha. Then I'll wait outside."
   },
   {
    "id": "0091.041",
@@ -313,7 +313,7 @@
    "speaker": "Hinagiku",
    "voice": 1810,
    "jp": "うん。\n……あ、ちょっと待って。",
-   "en": ""
+   "en": "Okay. ...Ah, wait a second."
   },
   {
    "id": "0091.042",
@@ -328,28 +328,28 @@
    "speaker": "Hinagiku",
    "voice": 1811,
    "jp": "ハヤテ君、\nこれは、私とハヤテ君だけの\n秘密だからね？",
-   "en": ""
+   "en": "Hayate-kun, this is a secret\njust between you and me, okay?"
   },
   {
    "id": "0091.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、わかりました。\n二人だけの秘密です。",
-   "en": ""
+   "en": "Yes, understood. A secret\njust between the two of us."
   },
   {
    "id": "0091.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（はー、ドキドキしたー！）",
-   "en": ""
+   "en": "(Phew, my heart was pounding!)"
   },
   {
    "id": "0091.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ねてますね。",
-   "en": ""
+   "en": "She's asleep."
   },
   {
    "id": "0091.047",
@@ -364,14 +364,14 @@
    "speaker": "Hinagiku",
    "voice": 7379,
    "jp": "ん、ハヤテ君……。",
-   "en": ""
+   "en": "Mm, Hayate-kun..."
   },
   {
    "id": "0091.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん？",
-   "en": ""
+   "en": "Hinagiku-san?"
   },
   {
    "id": "0091.050",
@@ -379,21 +379,21 @@
    "speaker": "Hinagiku",
    "voice": 7380,
    "jp": "うーん……すぅ……。",
-   "en": ""
+   "en": "Mmm... Zzz..."
   },
   {
    "id": "0091.051",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんだ、寝言か……",
-   "en": ""
+   "en": "Oh, she's just talking in her sleep..."
   },
   {
    "id": "0091.052",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ヒナギクさん、必ず\n夢から救い出してみせます……）",
-   "en": ""
+   "en": "(Hinagiku-san, I'll rescue you from\nthis dream, no matter what...)"
   },
   {
    "id": "0091.053",
@@ -408,14 +408,14 @@
    "speaker": "Hinagiku",
    "voice": 7381,
    "jp": "な、何してるの！\nハヤテ君っ！",
-   "en": ""
+   "en": "Wh-What are you doing?! Hayate-kun!"
   },
   {
    "id": "0091.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "う、うわっ！",
-   "en": ""
+   "en": "Wh-Whoa!"
   },
   {
    "id": "0091.056",
@@ -423,14 +423,14 @@
    "speaker": "Hinagiku",
    "voice": 7382,
    "jp": "……もう少し真面目に！\n……すぅ……。",
-   "en": ""
+   "en": "...Be a little more serious! ...Zzz..."
   },
   {
    "id": "0091.057",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ね、寝言か……ビックリした\n僕は、ヒナギクさんの夢の中で\n何をしているんだ？",
-   "en": ""
+   "en": "Sh-She was talking in her sleep...\nThat startled me. What am I\ndoing in Hinagiku-san's dream?"
   },
   {
    "id": "0091.058",
@@ -445,14 +445,14 @@
    "speaker": "Hinagiku",
    "voice": 7383,
    "jp": "……うっ……！",
-   "en": ""
+   "en": "...Ugh...!"
   },
   {
    "id": "0091.060",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うなされているのか……",
-   "en": ""
+   "en": "Is she having a nightmare...?"
   },
   {
    "id": "0091.061",
@@ -460,28 +460,28 @@
    "speaker": "Hinagiku",
    "voice": 7384,
    "jp": "……も、もう少しの辛抱よ\n……すぅ……。",
-   "en": ""
+   "en": "...J-Just hang in there\na little longer... Zzz..."
   },
   {
    "id": "0091.062",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……ヒナギクさんは夢の中で\nどうなっているんだ？",
-   "en": ""
+   "en": "...What's happening to\nHinagiku-san in her dream?"
   },
   {
    "id": "0091.063",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おきてますね。",
-   "en": ""
+   "en": "She's awake."
   },
   {
    "id": "0091.064",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん。",
-   "en": ""
+   "en": "Hinagiku-san."
   },
   {
    "id": "0091.065",
@@ -489,14 +489,14 @@
    "speaker": "Hinagiku",
    "voice": 7385,
    "jp": "ん……あら、ハヤテ君？",
-   "en": ""
+   "en": "Mm... Oh, Hayate-kun?"
   },
   {
    "id": "0091.066",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん\n疲れは取れましたか？",
-   "en": ""
+   "en": "Hinagiku-san, are you feeling less tired?"
   },
   {
    "id": "0091.067",
@@ -504,14 +504,14 @@
    "speaker": "Hinagiku",
    "voice": 7386,
    "jp": "まだ、ちょっと\n体がだるい感じがするわ……。",
-   "en": ""
+   "en": "My body still feels kind of sluggish..."
   },
   {
    "id": "0091.068",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "0091.069",
@@ -519,14 +519,14 @@
    "speaker": "Hinagiku",
    "voice": 7387,
    "jp": "ごめんね、ハヤテ君\nもう少し休ませて……。",
-   "en": ""
+   "en": "Sorry, Hayate-kun. Let\nme rest a little longer..."
   },
   {
    "id": "0091.070",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（やはり、全員を夢から救出して\nミカゲさんに……）",
-   "en": ""
+   "en": "(Just as I thought, I have to\nrescue everyone from their\ndreams and then Mikage-san...)"
   },
   {
    "id": "0091.071",
@@ -534,7 +534,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『包帯（救急箱）』\nですね……。",
-   "en": ""
+   "en": "This is the \"Bandage (First-Aid\nKit)\" from the dream..."
   },
   {
    "id": "0091.072",
@@ -542,7 +542,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『エプロン』\nですね……。",
-   "en": ""
+   "en": "This is the \"Apron\" from the dream..."
   },
   {
    "id": "0091.073",
@@ -550,7 +550,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『名前入りペアラケット』\nですね……。",
-   "en": ""
+   "en": "This is the \"Pair of Name-Engraved\nRackets\" from the dream..."
   },
   {
    "id": "0091.074",
@@ -558,7 +558,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『通天閣』\nですね……。",
-   "en": ""
+   "en": "This is the \"Tsutenkaku\nTower\" from the dream..."
   },
   {
    "id": "0091.075",
@@ -566,7 +566,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『和風ラケット』\nですね……。",
-   "en": ""
+   "en": "This is the \"Japanese\nRacket\" from the dream..."
   },
   {
    "id": "0091.076",
@@ -574,7 +574,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『お揃いのお守り』\nですね……。",
-   "en": ""
+   "en": "These are the \"Matching\nCharms\" from the dream..."
   },
   {
    "id": "0091.077",
@@ -582,7 +582,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは……トルソー？",
-   "en": ""
+   "en": "Is this... a dress form?"
   },
   {
    "id": "0091.078",
@@ -590,7 +590,7 @@
    "speaker": "Hayate",
    "voice": 264,
    "jp": "（見るからに怪しいけれど\nいったい、何に使うんだろう？）",
-   "en": ""
+   "en": "(It looks suspicious, all right.\nWhat on earth is it for?)"
   },
   {
    "id": "0091.079",
@@ -606,7 +606,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "この水着は……。",
-   "en": ""
+   "en": "This swimsuit is..."
   },
   {
    "id": "0091.081",
@@ -614,7 +614,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": ""
+   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
   },
   {
    "id": "0091.082",
@@ -630,7 +630,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": ""
+   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
   },
   {
    "id": "0091.084",
@@ -638,7 +638,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは……トルソー？",
-   "en": ""
+   "en": "Is this... a dress form?"
   },
   {
    "id": "0091.085",
@@ -646,7 +646,7 @@
    "speaker": "Hayate",
    "voice": 264,
    "jp": "（見るからに怪しいけれど\nいったい、何に使うんだろう？）",
-   "en": ""
+   "en": "(It looks suspicious, all right.\nWhat on earth is it for?)"
   },
   {
    "id": "0091.086",
@@ -662,7 +662,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "このテニスウェアは……。",
-   "en": ""
+   "en": "This tennis wear is..."
   },
   {
    "id": "0091.088",
@@ -670,7 +670,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": ""
+   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
   },
   {
    "id": "0091.089",
@@ -686,7 +686,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": ""
+   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
   }
  ]
 }

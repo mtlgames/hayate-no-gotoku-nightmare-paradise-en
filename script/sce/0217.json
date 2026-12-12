@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 3973,
    "jp": "姿を現せ、真犯人！\nこの僕が相手になるぞ！",
-   "en": ""
+   "en": "Show yourself, real culprit!\nI'll be your opponent!"
   },
   {
    "id": "0217.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 3974,
    "jp": "お嬢様とクラウスさんを\n解放しろ！",
-   "en": ""
+   "en": "Release Milady and Klaus-san!"
   },
   {
    "id": "0217.002",
@@ -23,7 +23,7 @@
    "speaker": "Klaus?",
    "voice": 4001,
    "jp": "……まぁ、そこまで言うなら、\n姿を現しましょう。",
-   "en": ""
+   "en": "...Well, if you insist that\nmuch, I shall show myself."
   },
   {
    "id": "0217.003",
@@ -31,7 +31,7 @@
    "speaker": "Maria",
    "voice": 4018,
    "jp": "意外に素直な犯人ですね……。\nまさか本当に姿を現すとは……。",
-   "en": ""
+   "en": "What an unexpectedly obliging culprit... I\nnever thought he'd actually show himself..."
   },
   {
    "id": "0217.004",
@@ -39,7 +39,7 @@
    "speaker": "Hayate",
    "voice": 3975,
    "jp": "ダメモトで言ってみた\nつもりだったんですけど……。",
-   "en": ""
+   "en": "I only said it on the off\nchance it might work..."
   },
   {
    "id": "0217.005",
@@ -47,7 +47,7 @@
    "speaker": "Hinagiku",
    "voice": 4051,
    "jp": "……ハヤテ君、ここは\n私に任せて。",
-   "en": ""
+   "en": "...Hayate-kun, leave this to me."
   },
   {
    "id": "0217.006",
@@ -55,7 +55,7 @@
    "speaker": "Hayate",
    "voice": 4049,
    "jp": "相手は亡霊ですよ！？\nいくらヒナギクさんでも\n危険すぎますって！",
-   "en": ""
+   "en": "Our opponent's a ghost, you\nknow?! Even for you, Hinagiku-san,\nthat's way too dangerous!"
   },
   {
    "id": "0217.007",
@@ -63,7 +63,7 @@
    "speaker": "Hinagiku",
    "voice": 4052,
    "jp": "大丈夫よ。\nこの正宗があるから！！",
-   "en": ""
+   "en": "It's fine. I've got this Masamune!!"
   },
   {
    "id": "0217.008",
@@ -71,7 +71,7 @@
    "speaker": "(narrator/system)",
    "voice": 4062,
    "jp": "名匠として知られる刀鍛冶、\n正宗が作り出した、\nその名も木刀正宗。",
-   "en": ""
+   "en": "Forged by Masamune, the swordsmith\nfamed as a master craftsman, its\nname is the Wooden Sword Masamune."
   },
   {
    "id": "0217.009",
@@ -79,7 +79,7 @@
    "speaker": "(narrator/system)",
    "voice": 4063,
    "jp": "装備者の潜在能力を\n極限まで引き出す宝具なのだが、\n一つだけ問題が……。",
-   "en": ""
+   "en": "A treasured artifact that draws out\nits wielder's hidden potential to\nthe limit, but it has one problem..."
   },
   {
    "id": "0217.010",
@@ -87,7 +87,7 @@
    "speaker": "Hinagiku",
    "voice": 4053,
    "jp": "くっ……！\nどうしたのかしら？\n正宗が……！",
-   "en": ""
+   "en": "Ugh...! What's wrong? The Masamune is...!"
   },
   {
    "id": "0217.011",
@@ -95,7 +95,7 @@
    "speaker": "Hayate",
    "voice": 4050,
    "jp": "正宗の調子が\n良くないようですね。\nここは僕に任せて下さい！",
-   "en": ""
+   "en": "It seems the Masamune isn't in good\nshape. Please leave this to me!"
   },
   {
    "id": "0217.012",
@@ -103,7 +103,7 @@
    "speaker": "Maria",
    "voice": 4061,
    "jp": "ハヤテ君、お願い！",
-   "en": ""
+   "en": "Hayate-kun, please!"
   },
   {
    "id": "0217.013",
@@ -111,7 +111,7 @@
    "speaker": "Klaus?",
    "voice": 4002,
    "jp": "愚か者め。\n私に楯突くなど、愚の骨頂！",
-   "en": ""
+   "en": "Fool. To defy me is the height of folly!"
   },
   {
    "id": "0217.014",
@@ -119,7 +119,7 @@
    "speaker": "Klaus?",
    "voice": 4003,
    "jp": "大人しくこの城を立ち去るなら、\n見逃してやってもいいが。",
-   "en": ""
+   "en": "If you quietly leave this\ncastle, I might let you go."
   },
   {
    "id": "0217.015",
@@ -127,7 +127,7 @@
    "speaker": "Hayate",
    "voice": 3980,
    "jp": "お嬢様を取り戻すまでは\nここを動きません！",
-   "en": ""
+   "en": "I'm not moving from this\nspot until I get Milady back!"
   },
   {
    "id": "0217.016",
@@ -135,7 +135,7 @@
    "speaker": "Klaus?",
    "voice": 4004,
    "jp": "愚か者め……っ。",
-   "en": ""
+   "en": "Fool...!"
   },
   {
    "id": "0217.017",
@@ -143,7 +143,7 @@
    "speaker": "Hayate",
    "voice": 3981,
    "jp": "お嬢様を……\n返してもらいますっ！！",
-   "en": ""
+   "en": "I'm taking... Milady back!!"
   },
   {
    "id": "0217.018",
@@ -151,7 +151,7 @@
    "speaker": "Maria",
    "voice": 4020,
    "jp": "は、ハヤテ君！",
-   "en": ""
+   "en": "H-Hayate-kun!"
   },
   {
    "id": "0217.019",
@@ -159,7 +159,7 @@
    "speaker": "Hinagiku",
    "voice": 4054,
    "jp": "徒手空拳で亡霊に\n立ち向かう気なの？\n無謀だわ！",
-   "en": ""
+   "en": "You're going to face a ghost with\nyour bare hands? That's reckless!"
   },
   {
    "id": "0217.020",
@@ -167,7 +167,7 @@
    "speaker": "Hayate",
    "voice": 3982,
    "jp": "お嬢様のためなら\n関係ありません！",
-   "en": ""
+   "en": "When it's for Milady, that doesn't matter!"
   },
   {
    "id": "0217.021",
@@ -183,7 +183,7 @@
    "speaker": "Klaus?",
    "voice": 4005,
    "jp": "ふっふっふ。おもしろい。\nそんなに死にたいというならば、\nこの私が相手になってやるぞ！",
-   "en": ""
+   "en": "Hmhmhm. Interesting. If you are so\neager to die, I shall be your opponent!"
   },
   {
    "id": "0217.023",
@@ -191,7 +191,7 @@
    "speaker": "Klaus?",
    "voice": 4006,
    "jp": "くらえ！　黒マントキック！",
-   "en": ""
+   "en": "Take this! Black Cape Kick!"
   },
   {
    "id": "0217.024",
@@ -199,7 +199,7 @@
    "speaker": "Hayate",
    "voice": 3983,
    "jp": "うわぁっ！",
-   "en": ""
+   "en": "Whoa!"
   },
   {
    "id": "0217.025",
@@ -207,7 +207,7 @@
    "speaker": "(narrator/system)",
    "voice": 4046,
    "jp": "絶体絶命のピンチ！\n黒マントの攻撃を受けたハヤテは、\n屋上からまっ逆さまに……！",
-   "en": ""
+   "en": "A desperate predicament! Struck\nby the black cape's attack, Hayate\nfalls headfirst off the roof...!"
   },
   {
    "id": "0217.026",
@@ -215,19 +215,19 @@
    "speaker": "Maria",
    "voice": 4021,
    "jp": "ハヤテ君ーーーー！！",
-   "en": ""
+   "en": "Hayate-kun!!!"
   },
   {
    "id": "0217.027",
    "form": "msg",
    "jp": "（こ、これは……\n死ぬーーー！！）",
-   "en": ""
+   "en": "(Th-This is... I'm gonna diiie!!)"
   },
   {
    "id": "0217.028",
    "form": "msg",
    "jp": "（こ、ここはいったい……？\n僕は本当に死んだ……のか？）",
-   "en": ""
+   "en": "(Wh-Where on earth am\nI...? Did I really... die?)"
   },
   {
    "id": "0217.029",
@@ -235,13 +235,13 @@
    "speaker": "Nagi",
    "voice": 4034,
    "jp": "……ハヤテ！　……ハヤテ！",
-   "en": ""
+   "en": "...Hayate! ...Hayate!"
   },
   {
    "id": "0217.030",
    "form": "msg",
    "jp": "（お嬢様の声がする……！）",
-   "en": ""
+   "en": "(I hear Milady's voice...!)"
   },
   {
    "id": "0217.031",
@@ -249,7 +249,7 @@
    "speaker": "Nagi",
    "voice": 4035,
    "jp": "ハヤテ！\nしっかりしろ、ハヤテ！",
-   "en": ""
+   "en": "Hayate! Pull yourself together, Hayate!"
   },
   {
    "id": "0217.032",
@@ -257,7 +257,7 @@
    "speaker": "Hayate",
    "voice": 3985,
    "jp": "……お、お嬢様……",
-   "en": ""
+   "en": "...M-Milady..."
   },
   {
    "id": "0217.033",
@@ -265,13 +265,13 @@
    "speaker": "Nagi",
    "voice": 4036,
    "jp": "よ、よかった！！\n目を覚ましたか、ハヤテ！！",
-   "en": ""
+   "en": "Th-Thank goodness!!\nYou're awake, Hayate!!"
   },
   {
    "id": "0217.034",
    "form": "msg",
    "jp": "（確かワタル君が、\n真犯人は……眼鏡の男と\n言っていたはずだ！）",
-   "en": ""
+   "en": "(If I remember right, Wataru-kun said the\nreal culprit was... the man in glasses!)"
   },
   {
    "id": "0217.035",
@@ -279,13 +279,13 @@
    "speaker": "(narrator/system)",
    "voice": 4047,
    "jp": "その時、黒マントの影から\nキラリと光る何かが見えた。",
-   "en": ""
+   "en": "Just then, something glinted from\nwithin the black cape's shadow."
   },
   {
    "id": "0217.036",
    "form": "msg",
    "jp": "（あれは……眼鏡？）",
-   "en": ""
+   "en": "(Is that... glasses?)"
   },
   {
    "id": "0217.037",
@@ -293,7 +293,7 @@
    "speaker": "(narrator/system)",
    "voice": 4048,
    "jp": "ハヤテは\n黒マントに飛びかかった！",
-   "en": ""
+   "en": "Hayate leaped at the black cape!"
   },
   {
    "id": "0217.038",
@@ -301,7 +301,7 @@
    "speaker": "Klaus?",
    "voice": 4007,
    "jp": "ぐぁっ！",
-   "en": ""
+   "en": "Gwah!"
   },
   {
    "id": "0217.039",
@@ -309,7 +309,7 @@
    "speaker": "Hayate",
    "voice": 3986,
    "jp": "もう逃げられないぞ！\n顔をさらしてもらう！",
-   "en": ""
+   "en": "There's no escape now! Show me your face!"
   },
   {
    "id": "0217.040",
@@ -317,7 +317,7 @@
    "speaker": "Klaus?",
    "voice": 4008,
    "jp": "や、やめろ！",
-   "en": ""
+   "en": "S-Stop it!"
   },
   {
    "id": "0217.041",
@@ -325,7 +325,7 @@
    "speaker": "Hayate",
    "voice": 3987,
    "jp": "！！",
-   "en": ""
+   "en": "!!"
   },
   {
    "id": "0217.042",
@@ -341,7 +341,7 @@
    "speaker": "Hinagiku",
    "voice": 4055,
    "jp": "！！",
-   "en": ""
+   "en": "!!"
   },
   {
    "id": "0217.044",
@@ -349,7 +349,7 @@
    "speaker": "Hayate",
    "voice": 3988,
    "jp": "……クラウスさん！！\nクラウスさんが真犯人だったんですね。",
-   "en": ""
+   "en": "...Klaus-san!! So you were\nthe real culprit, Klaus-san."
   },
   {
    "id": "0217.045",
@@ -357,7 +357,7 @@
    "speaker": "Klaus?",
    "voice": 4009,
    "jp": "……ばれてしまっては仕方ない。\nえぇ！　真犯人は、\nわ・た・しだったのです！！",
-   "en": ""
+   "en": "...Now that I've been found out,\nit can't be helped. Yes! The real\nculprit was... me... all... along!!"
   },
   {
    "id": "0217.046",
@@ -365,7 +365,7 @@
    "speaker": "Hinagiku",
    "voice": 4056,
    "jp": "開き直ったわね……。",
-   "en": ""
+   "en": "Now he's just owning it..."
   },
   {
    "id": "0217.047",
@@ -373,7 +373,7 @@
    "speaker": "Hayate",
    "voice": 3989,
    "jp": "クラウスさん、\nどうして、こんなことを？",
-   "en": ""
+   "en": "Klaus-san, why would you\ndo something like this?"
   },
   {
    "id": "0217.048",
@@ -381,7 +381,7 @@
    "speaker": "Klaus?",
    "voice": 4060,
    "jp": "目的は、この城に眠る財宝です。\n亡霊伝説で脅かせば、\nあなた方は立ち去るはずだと……。",
-   "en": ""
+   "en": "My goal was the treasure that sleeps\nin this castle. I thought the ghost\nlegend would scare you all away..."
   },
   {
    "id": "0217.049",
@@ -389,7 +389,7 @@
    "speaker": "Klaus?",
    "voice": 4011,
    "jp": "そうすれば、\n楽々と財宝を探せますからね。",
-   "en": ""
+   "en": "Then I could search for the\ntreasure at my leisure."
   },
   {
    "id": "0217.050",
@@ -397,7 +397,7 @@
    "speaker": "Maria",
    "voice": 4022,
    "jp": "なんてことを……。",
-   "en": ""
+   "en": "How could you..."
   },
   {
    "id": "0217.051",
@@ -405,7 +405,7 @@
    "speaker": "Klaus?",
    "voice": 4012,
    "jp": "唯一の誤算は、お嬢様も\nパーティーの\n準備をしていたことです。",
-   "en": ""
+   "en": "My only miscalculation was that\nmilady was preparing a party as well."
   },
   {
    "id": "0217.052",
@@ -413,7 +413,7 @@
    "speaker": "Klaus?",
    "voice": 4013,
    "jp": "そんな事さえなければ、\n財宝が手に入ったはずなのに！\nくぅっ……とほほ……。",
-   "en": ""
+   "en": "If not for that, the treasure would\nhave been mine! Grr... Alas..."
   },
   {
    "id": "0217.053",
@@ -421,7 +421,7 @@
    "speaker": "Hayate",
    "voice": 3990,
    "jp": "ということは、\nどうやら、財宝の在り処は\n謎のままのようですね。",
-   "en": ""
+   "en": "So that means the treasure's\nwhereabouts are still a mystery, it seems."
   },
   {
    "id": "0217.054",
@@ -429,7 +429,7 @@
    "speaker": "Maria",
    "voice": 4023,
    "jp": "……いえ、謎は\n解けちゃいましたけど。",
-   "en": ""
+   "en": "...No, actually, I've already\nsolved that mystery."
   },
   {
    "id": "0217.055",
@@ -445,7 +445,7 @@
    "speaker": "Maria",
    "voice": 4024,
    "jp": "偶然、遠い昔にこの城に\n住んでいた方の日記を\n見つけたのです。",
-   "en": ""
+   "en": "By chance, I found the diary of someone\nwho lived in this castle long, long ago."
   },
   {
    "id": "0217.057",
@@ -453,7 +453,7 @@
    "speaker": "Maria",
    "voice": 4025,
    "jp": "その中に、謎を解く\nヒントが書いてありました。",
-   "en": ""
+   "en": "It had a hint for solving\nthe mystery written in it."
   },
   {
    "id": "0217.058",
@@ -461,7 +461,7 @@
    "speaker": "Maria",
    "voice": 4026,
    "jp": "そこに、年代物の望遠鏡が\n設置してありますよね？\nのぞいてみて下さい。",
-   "en": ""
+   "en": "There's an antique telescope set up over\nthere, right? Please take a look through it."
   },
   {
    "id": "0217.059",
@@ -477,7 +477,7 @@
    "speaker": "Hinagiku",
    "voice": 4057,
    "jp": "何が見えるの？",
-   "en": ""
+   "en": "What can you see?"
   },
   {
    "id": "0217.061",
@@ -485,7 +485,7 @@
    "speaker": "Hayate",
    "voice": 3992,
    "jp": "応接間が見えますね。\n……あぁっ！！",
-   "en": ""
+   "en": "I can see the drawing room. ...Ah!!"
   },
   {
    "id": "0217.062",
@@ -493,7 +493,7 @@
    "speaker": "Hinagiku",
    "voice": 4058,
    "jp": "ど、どうしたの？",
-   "en": ""
+   "en": "Wh-What's wrong?"
   },
   {
    "id": "0217.063",
@@ -501,7 +501,7 @@
    "speaker": "Hayate",
    "voice": 3993,
    "jp": "家族の肖像画が見えます。\n応接間で見上げた時は、\n見えなかったのに……",
-   "en": ""
+   "en": "I can see the family portrait.\nWhen I looked up at it in the\ndrawing room, I couldn't see it..."
   },
   {
    "id": "0217.064",
@@ -509,7 +509,7 @@
    "speaker": "Hayate",
    "voice": 3994,
    "jp": "ここからだと、家族の他に\nもう一人の姿があるんです。",
-   "en": ""
+   "en": "But from here, there's one more\nperson besides the family."
   },
   {
    "id": "0217.065",
@@ -517,7 +517,7 @@
    "speaker": "Hinagiku",
    "voice": 4059,
    "jp": "トリックアートの\nようなものかしら？",
-   "en": ""
+   "en": "Is it some kind of trick art?"
   },
   {
    "id": "0217.066",
@@ -525,7 +525,7 @@
    "speaker": "Maria",
    "voice": 4027,
    "jp": "……それは、その家族に仕える\nメイドさんの姿ですわ。",
-   "en": ""
+   "en": "...That's the figure of the\nmaid who served that family."
   },
   {
    "id": "0217.067",
@@ -541,7 +541,7 @@
    "speaker": "Maria",
    "voice": 4028,
    "jp": "昔は、主人と使用人の間には\n超えられない大きな壁がありました。",
-   "en": ""
+   "en": "In the old days, there was a great\nwall between masters and servants\nthat could never be crossed."
   },
   {
    "id": "0217.069",
@@ -549,7 +549,7 @@
    "speaker": "Maria",
    "voice": 4029,
    "jp": "肖像画に共に描かれるなど、\n許されない時代です。",
-   "en": ""
+   "en": "It was an age when being\npainted into a portrait together\nwith them was not allowed."
   },
   {
    "id": "0217.070",
@@ -557,7 +557,7 @@
    "speaker": "Hayate",
    "voice": 3996,
    "jp": "……きっと、家族にとって\nメイドさんの存在は、\n宝物だったんでしょうね。",
-   "en": ""
+   "en": "...To that family, their maid\nmust have been a treasure."
   },
   {
    "id": "0217.071",
@@ -565,7 +565,7 @@
    "speaker": "Hayate",
    "voice": 3997,
    "jp": "お嬢様にとっての、\nマリアさんのように……。",
-   "en": ""
+   "en": "Just like Maria-san is to Milady..."
   },
   {
    "id": "0217.072",
@@ -581,7 +581,7 @@
    "speaker": "Klaus?",
    "voice": 4014,
    "jp": "伝説の財宝が、\nメイドとの肖像画だったとは！\n私の苦労も徒労に……。",
-   "en": ""
+   "en": "To think the legendary treasure\nwas a portrait with a maid! All\nmy toil was for nothing..."
   },
   {
    "id": "0217.074",
@@ -589,7 +589,7 @@
    "speaker": "Maria",
    "voice": 4030,
    "jp": "謎は解けましたが、\n肝心のナギの姿はどこにも……。",
-   "en": ""
+   "en": "The mystery is solved, but there's still\nno sign of Nagi herself anywhere..."
   },
   {
    "id": "0217.075",
@@ -597,7 +597,7 @@
    "speaker": "Hayate",
    "voice": 3998,
    "jp": "い、いましたっ！\n望遠鏡をのぞいてみてください！",
-   "en": ""
+   "en": "Th-There she is! Please\nlook through the telescope!"
   },
   {
    "id": "0217.076",
@@ -605,7 +605,7 @@
    "speaker": "Maria",
    "voice": 4031,
    "jp": "は、はい。",
-   "en": ""
+   "en": "Y-Yes."
   },
   {
    "id": "0217.077",
@@ -613,7 +613,7 @@
    "speaker": "Hayate",
    "voice": 3999,
    "jp": "応接間の\nソファの後ろで……\n寝ちゃってるみたいですね。",
-   "en": ""
+   "en": "Behind the sofa in the drawing room...\nIt looks like she's fallen asleep."
   },
   {
    "id": "0217.078",
@@ -621,7 +621,7 @@
    "speaker": "Maria",
    "voice": 4032,
    "jp": "え？　寝ちゃってるって……",
-   "en": ""
+   "en": "Huh? Fallen asleep...?"
   },
   {
    "id": "0217.079",
@@ -629,7 +629,7 @@
    "speaker": "Maria",
    "voice": 4033,
    "jp": "まったく、人騒がせなんだから。",
-   "en": ""
+   "en": "Honestly, what a troublemaker."
   },
   {
    "id": "0217.080",
@@ -637,7 +637,7 @@
    "speaker": "Klaus?",
    "voice": 4015,
    "jp": "あぁん？\n今何か聞こえたが……。\nただの負け犬の遠ぼえか。",
-   "en": ""
+   "en": "Hmm? I thought I heard\nsomething just now... Merely\nthe howling of a loser, it seems."
   },
   {
    "id": "0217.081",
@@ -645,7 +645,7 @@
    "speaker": "Hayate",
    "voice": 4000,
    "jp": "くっ！　びくともしない……。",
-   "en": ""
+   "en": "Ugh! He's not even flinching..."
   },
   {
    "id": "0217.082",
@@ -653,7 +653,7 @@
    "speaker": "Klaus?",
    "voice": 4016,
    "jp": "何だ、それは？\n今、それを出して何の意味がある？\n現実逃避か？",
-   "en": ""
+   "en": "What is that? What good does bringing\nthat out do now? Escaping from reality?"
   },
   {
    "id": "0217.083",
@@ -667,13 +667,13 @@
    "speaker": "Klaus?",
    "voice": 4017,
    "jp": "あぁっ、耳がかゆい！\n貴様のせいで耳がかゆい！",
-   "en": ""
+   "en": "Agh, that stings! Your words sting my ears!"
   },
   {
    "id": "0217.085",
    "form": "msg",
    "jp": "（あ、反応してる……。）",
-   "en": ""
+   "en": "(Oh, that got a reaction...)"
   }
  ]
 }

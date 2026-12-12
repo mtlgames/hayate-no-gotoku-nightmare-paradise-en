@@ -6,21 +6,21 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは……\n普通の街、みたいですね。",
-   "en": ""
+   "en": "This place... looks like an ordinary town."
   },
   {
    "id": "0366.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "街並みも普通、\n空の色も普通、\nすれちがう人の姿も普通……。",
-   "en": ""
+   "en": "Ordinary streets, an ordinary\nsky, ordinary people walking by..."
   },
   {
    "id": "0366.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "庶民的、というか\nなんというか……\n平凡だな〜。",
-   "en": ""
+   "en": "It's... down-to-earth, or, how\nto put it... Just so plain~."
   },
   {
    "id": "0366.003",
@@ -28,14 +28,14 @@
    "speaker": "Ayumu",
    "voice": 6200,
    "jp": "……ハヤテ君、\nどうしたのかな？",
-   "en": ""
+   "en": "...Hayate-kun, what's\nthe matter, I wonder?"
   },
   {
    "id": "0366.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はいっ！\nって……西沢さん？",
-   "en": ""
+   "en": "Y-Yes?! Wait... Nishizawa-san?"
   },
   {
    "id": "0366.005",
@@ -43,14 +43,14 @@
    "speaker": "Ayumu",
    "voice": 6201,
    "jp": "急に立ち止まったりして、\n具合でも悪いのかな？",
-   "en": ""
+   "en": "You stopped all of a sudden.\nYou're not feeling sick, are you?"
   },
   {
    "id": "0366.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いいえ！\nなんともないですよ。\n僕はもうぜんっぜん元気ですっ！",
-   "en": ""
+   "en": "N-No! I'm perfectly fine. I'm\ntotally, completely full of energy!"
   },
   {
    "id": "0366.007",
@@ -58,7 +58,7 @@
    "speaker": "Ayumu",
    "voice": 6202,
    "jp": "……そっか、\nよかった♪",
-   "en": ""
+   "en": "...Oh, okay. Good~."
   },
   {
    "id": "0366.008",
@@ -66,7 +66,7 @@
    "speaker": "Ayumu",
    "voice": 6203,
    "jp": "……でも、まだ信じられないよ。\nハヤテ君がまたうちの学校に\n戻ってきてくれるなんて……。",
-   "en": ""
+   "en": "...But I still can't believe it. You actually\ncame back to our school, Hayate-kun..."
   },
   {
    "id": "0366.009",
@@ -74,21 +74,21 @@
    "speaker": "Ayumu",
    "voice": 6204,
    "jp": "しかも、こうして一緒に文化祭の\n買い出しができちゃうなんて……\n夢じゃないのかな？",
-   "en": ""
+   "en": "And now we even get to go\nshopping together for the culture\nfestival... This isn't a dream, is it?"
   },
   {
    "id": "0366.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（まあ、夢なんだけど……。\nそうか、僕と西沢さんは同じ学校の\nクラスメートなのか……。）",
-   "en": ""
+   "en": "(Well, it is a dream... So,\nNishizawa-san and I are classmates\nat the same school here...)"
   },
   {
    "id": "0366.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（どうやら西沢さんの夢は\nごく普通の内容みたいだ。\n危険なこともなさそうだし）",
-   "en": ""
+   "en": "(It looks like Nishizawa-san's dream\nis a perfectly ordinary one. Nothing\ndangerous about it, either.)"
   },
   {
    "id": "0366.012",
@@ -96,14 +96,14 @@
    "speaker": "Ayumu",
    "voice": 6205,
    "jp": "ね、ねえ、\nハヤテ君……？",
-   "en": ""
+   "en": "H-Hey, Hayate-kun...?"
   },
   {
    "id": "0366.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、\nなんですか、西沢さん？",
-   "en": ""
+   "en": "Yes? What is it, Nishizawa-san?"
   },
   {
    "id": "0366.014",
@@ -111,14 +111,14 @@
    "speaker": "Ayumu",
    "voice": 6206,
    "jp": "こ、これってさ、\nまわりの人から見たら、私たち、\nデートしてるみたい……かな？",
-   "en": ""
+   "en": "S-So, um, to the people around us, it kinda\nlooks like we're... on a date... right?"
   },
   {
    "id": "0366.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうですね。\nそんなふうに見えるかも\nしれませんね。",
-   "en": ""
+   "en": "W-Well, yes. I suppose\nit might look that way."
   },
   {
    "id": "0366.016",
@@ -126,14 +126,14 @@
    "speaker": "Ayumu",
    "voice": 6207,
    "jp": "……ああ〜〜〜〜っ！！\nい、いいのかなっ、\nこんなに幸せでいいのかなっ！？",
-   "en": ""
+   "en": "...Aaaaaah!! I-Is this okay?! Am I\nreally allowed to be this happy?!"
   },
   {
    "id": "0366.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あの、西沢さん？\nどうかしたんですか？",
-   "en": ""
+   "en": "...Um, Nishizawa-san? Is something wrong?"
   },
   {
    "id": "0366.018",
@@ -141,21 +141,21 @@
    "speaker": "Ayumu",
    "voice": 6208,
    "jp": "あっ、ううん、\nなんでもないよ……\nうふふふ〜っ。",
-   "en": ""
+   "en": "Oh, n-no, it's nothing... Ufufufu~."
   },
   {
    "id": "0366.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（文化祭の買い出しで\nデートみたいとかって……\nベタベタな展開だよな〜）",
-   "en": ""
+   "en": "(Shopping for the culture festival and it\nfeels like a date... What a cliché setup~.)"
   },
   {
    "id": "0366.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも、この展開でどうやって\nハッピーエンドに持っていけば\nいいんだろう……？）",
-   "en": ""
+   "en": "(But how am I supposed to get from\nthis setup to a happy ending...?)"
   },
   {
    "id": "0366.021",
@@ -163,7 +163,7 @@
    "speaker": "(narrator/system)",
    "voice": 6233,
    "jp": "や〜きいもぉ〜、\nいぃしやぁき〜いもぉお〜、\nやぁき〜たてぇ〜、っとくらぁ",
-   "en": ""
+   "en": "Baaaked sweet potatooo~,\nstone-baaaked sweet potatooo~,\npiiiping hooot~, come and get 'em!"
   },
   {
    "id": "0366.022",
@@ -171,14 +171,14 @@
    "speaker": "Ayumu",
    "voice": 6209,
    "jp": "……じぃ〜〜〜〜〜〜〜っ。",
-   "en": ""
+   "en": "...Staaaaaare."
   },
   {
    "id": "0366.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、\n焼き芋食べたいんですか？",
-   "en": ""
+   "en": "Nishizawa-san, do you want\na baked sweet potato?"
   },
   {
    "id": "0366.024",
@@ -186,14 +186,14 @@
    "speaker": "Ayumu",
    "voice": 6210,
    "jp": "えぇっ？　え、えっと、\nう、ううん、そんなことっ、\nあ、あるようなないような……。",
-   "en": ""
+   "en": "Huh?! Uh, um, n-no, not really, I\nmean, m-maybe kinda, maybe not..."
   },
   {
    "id": "0366.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ちょっと待っててください。\n……はい、\n熱いから気をつけてくださいね。",
-   "en": ""
+   "en": "Wait here a second. ...Here\nyou go. It's hot, so be careful."
   },
   {
    "id": "0366.026",
@@ -201,7 +201,7 @@
    "speaker": "Ayumu",
    "voice": 6211,
    "jp": "あ……う、うん、\nありがとう、ハヤテ君。",
-   "en": ""
+   "en": "Oh... Y-Yeah, thanks, Hayate-kun."
   },
   {
    "id": "0366.027",
@@ -209,7 +209,7 @@
    "speaker": "Ayumu",
    "voice": 6212,
    "jp": "……あっ、熱つつつっ、\nふ〜っ、ふぅぅ〜〜っ、\n……はむっ。",
-   "en": ""
+   "en": "...Ah, hot hot hot! Fooo, fuuuuu... *nom*."
   },
   {
    "id": "0366.028",
@@ -217,21 +217,21 @@
    "speaker": "Ayumu",
    "voice": 6213,
    "jp": "……はぁぁぁ〜っ、\nやっぱりこれだよ、これっ！\n庶民の味だよねぇ〜〜〜っ！！",
-   "en": ""
+   "en": "...Haaaah~! This is it, this is the\nstuff! The taste of the common folk~!!"
   },
   {
    "id": "0366.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さん、すごく嬉しそうだけど\n……まさか、焼き芋をゲットして\nハッピーエンドって事はないよな？）",
-   "en": ""
+   "en": "(Nishizawa-san looks thrilled... but\nthe happy ending can't be just getting\na baked sweet potato, can it?)"
   },
   {
    "id": "0366.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ？　西沢さん、その\n焼き芋の包み紙、変わってますね。\n普通の新聞紙じゃないみたいです。",
-   "en": ""
+   "en": "Huh? Nishizawa-san, that wrapping\npaper on your sweet potato is unusual.\nIt doesn't look like ordinary newspaper."
   },
   {
    "id": "0366.031",
@@ -239,7 +239,7 @@
    "speaker": "Ayumu",
    "voice": 6214,
    "jp": "えっ？　あ、本当だ。\nなにか書いてある。\nなにかな……？",
-   "en": ""
+   "en": "Huh? Oh, you're right. Something's\nwritten on it. What could it be...?"
   },
   {
    "id": "0366.032",
@@ -247,14 +247,14 @@
    "speaker": "Ayumu",
    "voice": 6215,
    "jp": "こっ、これは……！？　伝説の秘宝\n『ロマンチックストーン』の\n隠し場所を示した地図……っ！！",
-   "en": ""
+   "en": "Wh-What is this?! It's a map showing\nwhere the legendary treasure, the\n\"Romantic Stone,\" is hidden...!!"
   },
   {
    "id": "0366.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、なんだって……！？\nって、なんで焼き芋の包み紙に\nそんなものが……？",
-   "en": ""
+   "en": "Wh-What did you say?! Wait, why\nwould a sweet potato wrapper\nhave something like that on it...?"
   },
   {
    "id": "0366.034",
@@ -262,7 +262,7 @@
    "speaker": "(narrator/system)",
    "voice": 6234,
    "jp": "解説しよう！\n秘宝『ロマンチックストーン』とは、\n甘ぁ〜い初恋から老いらくの恋まで、",
-   "en": ""
+   "en": "Allow me to explain! The legendary\n\"Romantic Stone\" is a stone that, from\nsweeeet first love to late-life romance,"
   },
   {
    "id": "0366.035",
@@ -270,7 +270,7 @@
    "speaker": "(narrator/system)",
    "voice": 6235,
    "jp": "ありとあらゆる恋愛を\n成就させてしまうという\n禁断の石なのだ……！",
-   "en": ""
+   "en": "will make any and every kind of love\ncome true... A forbidden stone indeed...!"
   },
   {
    "id": "0366.036",
@@ -278,14 +278,14 @@
    "speaker": "Ayumu",
    "voice": 6216,
    "jp": "と、そういうわけなんだよ\nハヤテ君っ！",
-   "en": ""
+   "en": "So that's how it is, Hayate-kun!"
   },
   {
    "id": "0366.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はあ……って、\nいま、誰かほかの人が解説して\nくれたような気がするけど……",
-   "en": ""
+   "en": "R-Right... Wait, I feel like somebody\nelse just explained that for us..."
   },
   {
    "id": "0366.038",
@@ -293,7 +293,7 @@
    "speaker": "Ayumu",
    "voice": 6217,
    "jp": "こうしちゃいられないよ、\nハヤテ君！",
-   "en": ""
+   "en": "We can't just stand around, Hayate-kun!"
   },
   {
    "id": "0366.039",
@@ -301,28 +301,28 @@
    "speaker": "Ayumu",
    "voice": 6218,
    "jp": "この地図をたどって、\nロマンチックストーンを\n私たちの手でゲットしよう！",
-   "en": ""
+   "en": "Let's follow this map and get our hands\non the Romantic Stone ourselves!"
   },
   {
    "id": "0366.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……なるほど、\nここはそういう設定なのか）",
-   "en": ""
+   "en": "(...I see, so that's the setup here.)"
   },
   {
    "id": "0366.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あれ？　でも……\n西沢さんの好きな人って\n……僕……？）",
-   "en": ""
+   "en": "(Huh? But... the person\nNishizawa-san likes is... me...?)"
   },
   {
    "id": "0366.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（と、ということは、西沢さんは\n僕との恋愛を成就させるために\nわざわざ秘宝を……？）",
-   "en": ""
+   "en": "(S-So that means Nishizawa-san is\ngoing after the treasure just to\nmake her love for me come true...?)"
   },
   {
    "id": "0366.043",
@@ -330,7 +330,7 @@
    "speaker": "Ayumu",
    "voice": 6219,
    "jp": "いや〜、冒険だね、\nアドベンチャーだね、\nわくわくするねぇ〜〜っ！",
-   "en": ""
+   "en": "Woo~, it's a quest, it's an\nadventure! How exciting~!!"
   },
   {
    "id": "0366.044",
@@ -338,7 +338,7 @@
    "speaker": "Ayumu",
    "voice": 6220,
    "jp": "きっと落とし穴を飛び越えたり、\n大きな岩に追いかけられたり、\n酒場で乱闘になったり、",
-   "en": ""
+   "en": "I bet we'll be leaping over pit traps,\ngetting chased by giant boulders,\ngetting into brawls in taverns,"
   },
   {
    "id": "0366.045",
@@ -346,28 +346,28 @@
    "speaker": "Ayumu",
    "voice": 6221,
    "jp": "地下の遺跡に閉じこめられて、\n毒蛇の大群に襲われちゃったりとか\nしちゃうんじゃないかなっ！？",
-   "en": ""
+   "en": "getting trapped in underground ruins,\nattacked by swarms of venomous\nsnakes... Stuff like that, maybe?!"
   },
   {
    "id": "0366.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも、西沢さんノリノリだなあ。\nもしかして、単に冒険がしてみたい\nだけだったりとか……？）",
-   "en": ""
+   "en": "(Nishizawa-san sure is fired up,\nthough. Maybe she just wants\nto go on an adventure...?)"
   },
   {
    "id": "0366.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（わざわざ、僕なんかのために\n秘宝を……って、考えるより\nそのほうが自然だな、うん。）",
-   "en": ""
+   "en": "(That makes more sense than\nher going after a treasure just\nfor someone like me. Yeah.)"
   },
   {
    "id": "0366.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "では、とにかく出発しましょう！\n西沢さん、最初の目的地はどこですか？",
-   "en": ""
+   "en": "Well then, let's set off! Nishizawa-san,\nwhere's our first destination?"
   },
   {
    "id": "0366.049",
@@ -375,7 +375,7 @@
    "speaker": "Ayumu",
    "voice": 6222,
    "jp": "う、うんっ！\nちょっと待っててね、\nえ〜っと、この地図だと……",
-   "en": ""
+   "en": "O-Okay! Hang on a sec, let's\nsee, according to this map..."
   },
   {
    "id": "0366.050",
@@ -383,7 +383,7 @@
    "speaker": "(narrator/system)",
    "voice": 6236,
    "jp": "――その時、神風が吹いた。",
-   "en": ""
+   "en": "—Just then, a divine wind blew."
   },
   {
    "id": "0366.051",
@@ -391,14 +391,14 @@
    "speaker": "Ayumu",
    "voice": 6223,
    "jp": "……きゃぁあああああっ！！",
-   "en": ""
+   "en": "...Eeeeeeeek!!"
   },
   {
    "id": "0366.052",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ああっ、地図がっ！",
-   "en": ""
+   "en": "Ah, the map!"
   },
   {
    "id": "0366.053",
@@ -406,7 +406,7 @@
    "speaker": "Ayumu",
    "voice": 6224,
    "jp": "……と、飛ばされちゃったよぉ〜〜\nっ！！",
-   "en": ""
+   "en": "...I-It blew awaaaay!!"
   },
   {
    "id": "0366.054",
@@ -414,14 +414,14 @@
    "speaker": "(narrator/system)",
    "voice": 6237,
    "jp": "秘宝の地図は風にあおられ\n無情にもはるか彼方の夕陽の中へと\n消えていったとさ――。",
-   "en": ""
+   "en": "Swept up by the wind, the treasure\nmap vanished without mercy into\nthe setting sun, far, far away—"
   },
   {
    "id": "0366.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……いえ、まだ昼間なんですが。",
-   "en": ""
+   "en": "...Um, it's still the middle of the day."
   },
   {
    "id": "0366.056",
@@ -429,7 +429,7 @@
    "speaker": "Ayumu",
    "voice": 6225,
    "jp": "あああ〜っ、\nせっかくの宝の地図が……。",
-   "en": ""
+   "en": "Aaaah~, our precious treasure map..."
   },
   {
    "id": "0366.057",
@@ -437,14 +437,14 @@
    "speaker": "Ayumu",
    "voice": 6226,
    "jp": "夢みたいな大冒険が\n待ってると思ったのに……\nがっかりだよ〜。",
-   "en": ""
+   "en": "I thought a dreamy big adventure was\nwaiting for us... What a letdown~."
   },
   {
    "id": "0366.058",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "諦めるのは早いですよ、\n西沢さん。",
-   "en": ""
+   "en": "It's too early to give up, Nishizawa-san."
   },
   {
    "id": "0366.059",
@@ -452,21 +452,21 @@
    "speaker": "Ayumu",
    "voice": 6227,
    "jp": "……え？\nそれはどういう意味かな……？",
-   "en": ""
+   "en": "...Huh? What do you mean by that...?"
   },
   {
    "id": "0366.060",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "地図が飛んでいった方角は\nだいたいわかってます。\n急げば追いつけますよ！",
-   "en": ""
+   "en": "I have a pretty good idea which way the map\nflew. If we hurry, we can catch up to it!"
   },
   {
    "id": "0366.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（というより、夢の世界なんだから\n絶対に追いつけるはずだ……）",
-   "en": ""
+   "en": "(Actually, this is a dream world,\nso we're bound to catch up to it...)"
   },
   {
    "id": "0366.062",
@@ -474,7 +474,7 @@
    "speaker": "Ayumu",
    "voice": 6228,
    "jp": "……う、うん。\nわかったよ、ハヤテ君。",
-   "en": ""
+   "en": "...O-Okay. Got it, Hayate-kun."
   },
   {
    "id": "0366.063",
@@ -482,14 +482,14 @@
    "speaker": "Ayumu",
    "voice": 6229,
    "jp": "そうだよね、\nこんな夢みたいなシチュエーション、\n諦めるのはもったいないよっ！",
-   "en": ""
+   "en": "You're right. It'd be such a waste to\ngive up on a dreamy situation like this!"
   },
   {
    "id": "0366.064",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "数々の危険を乗り越えて、\n秘宝の石をゲットしましょう！",
-   "en": ""
+   "en": "Let's overcome every danger\nand get that treasure stone!"
   },
   {
    "id": "0366.065",
@@ -504,7 +504,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "では、とにかく出発しましょう！\nまずは地図を探さないと！",
-   "en": ""
+   "en": "Well then, let's set off! First\nwe have to find the map!"
   },
   {
    "id": "0366.067",
@@ -512,14 +512,14 @@
    "speaker": "Ayumu",
    "voice": 6231,
    "jp": "……あ、ハヤテ君！\nその前にちょっとだけ……\nいいかな？",
-   "en": ""
+   "en": "...Oh, Hayate-kun! Before that,\ncan I have just a moment...?"
   },
   {
    "id": "0366.068",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい？\nなんですか、西沢さん？",
-   "en": ""
+   "en": "Yes? What is it, Nishizawa-san?"
   },
   {
    "id": "0366.069",
@@ -527,14 +527,14 @@
    "speaker": "Ayumu",
    "voice": 6232,
    "jp": "……焼き芋、もう一本だけ\n食べてもいいかな？\n緊張したらお腹すいちゃったよ……。",
-   "en": ""
+   "en": "...Can I have just one more baked\nsweet potato, maybe? Getting\nnervous made me hungry..."
   },
   {
    "id": "0366.070",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……わ、わかりました。\nいま買ってきます。",
-   "en": ""
+   "en": "...V-Very well. I'll go buy one now."
   }
  ]
 }

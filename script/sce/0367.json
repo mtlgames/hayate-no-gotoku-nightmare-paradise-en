@@ -7,7 +7,7 @@
    "speaker": "Ayumu",
    "voice": 6238,
    "jp": "……はぁぁぁう〜〜っ、\n地図、盗られちゃったよぉ〜。",
-   "en": ""
+   "en": "...Haaauuu~, they stole the map~."
   },
   {
    "id": "0367.001",
@@ -22,7 +22,7 @@
    "speaker": "Ayumu",
    "voice": 6239,
    "jp": "せっかくの大冒険が、\nスタートする前に終わっちゃうなんて\n……がっかりだよ〜。",
-   "en": ""
+   "en": "Our big adventure ended before it\neven started... What a letdown~."
   },
   {
    "id": "0367.003",
@@ -30,14 +30,14 @@
    "speaker": "Ayumu",
    "voice": 6240,
    "jp": "……ごめんね、ハヤテ君。\n私のわがままにつきあってもらったのに\nこんな結果で終わるなんて……。",
-   "en": ""
+   "en": "...I'm sorry, Hayate-kun. You\nwent along with my selfish\nwish, and it ended like this..."
   },
   {
    "id": "0367.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いいえっ！\n僕のほうこそ、役に立てなくて\nすみませんでした……。",
-   "en": ""
+   "en": "N-No! I'm the one who should\napologize for being so useless..."
   },
   {
    "id": "0367.005",
@@ -45,7 +45,7 @@
    "speaker": "Ayumu",
    "voice": 6241,
    "jp": "……はぁぁ〜っ。\nやっぱり、大冒険の主人公なんて\n私には無理なのかな……。",
-   "en": ""
+   "en": "...Haaah. I guess being the hero\nof a big adventure just isn't\nfor someone like me, huh..."
   },
   {
    "id": "0367.006",
@@ -53,7 +53,7 @@
    "speaker": "Ayumu",
    "voice": 6242,
    "jp": "やっぱり、\nハムスターはハムスターって\nことなのかな……？",
-   "en": ""
+   "en": "I guess a Hamster is just a\nHamster after all... right?"
   },
   {
    "id": "0367.007",
@@ -67,14 +67,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（こんなに落ち込むなんて……。\nよっぽどロマンチックストーンが\n欲しかったんだな……）",
-   "en": ""
+   "en": "(I can't believe she's this down... She must\nhave really wanted that Romantic Stone...)"
   },
   {
    "id": "0367.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……それとも、主役っていうのに\n憧れてたのかな……？）",
-   "en": ""
+   "en": "(...Or maybe she longed to\nbe the star of the story...?)"
   },
   {
    "id": "0367.010",
@@ -82,7 +82,7 @@
    "speaker": "Hinagiku",
    "voice": 6253,
    "jp": "――静かに。\n大声を出さないで。",
-   "en": ""
+   "en": "—Quiet. Don't raise your voice."
   },
   {
    "id": "0367.011",
@@ -97,14 +97,14 @@
    "speaker": "Hinagiku",
    "voice": 6254,
    "jp": "しぃっ！\n大声出さないでって\n言ってるでしょう！",
-   "en": ""
+   "en": "Shh! I told you not to raise your voice!"
   },
   {
    "id": "0367.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "す、すみませんっ。\nでも……いったいどうして？",
-   "en": ""
+   "en": "S-Sorry. But... what's going on?"
   },
   {
    "id": "0367.014",
@@ -112,7 +112,7 @@
    "speaker": "Hinagiku",
    "voice": 6255,
    "jp": "悪いけど、\n長話してる時間はないの。",
-   "en": ""
+   "en": "Sorry, but I don't have time for a long chat."
   },
   {
    "id": "0367.015",
@@ -120,14 +120,14 @@
    "speaker": "Hinagiku",
    "voice": 6256,
    "jp": "ナギには『アイス買ってくる』って\n言って抜け出してきたのよ。\n早く戻らないと怪しまれるわ。",
-   "en": ""
+   "en": "I told Nagi I was \"going to buy ice\ncream\" and slipped away. If I'm not\nback soon, she'll get suspicious."
   },
   {
    "id": "0367.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、ですから……\nどうしてここに？",
-   "en": ""
+   "en": "No, I mean... why are you here?"
   },
   {
    "id": "0367.017",
@@ -135,7 +135,7 @@
    "speaker": "Hinagiku",
    "voice": 6257,
    "jp": "借りを返しに来たの。\n――はい、これ。",
-   "en": ""
+   "en": "I came to repay a debt. —Here, take this."
   },
   {
    "id": "0367.018",
@@ -143,7 +143,7 @@
    "speaker": "Ayumu",
    "voice": 6243,
    "jp": "えっ？　わ、私にっ？\nな、何なのかな……？",
-   "en": ""
+   "en": "Huh? F-For me? Wh-What is it, I wonder...?"
   },
   {
    "id": "0367.019",
@@ -151,7 +151,7 @@
    "speaker": "Hinagiku",
    "voice": 6258,
    "jp": "コンビニでコピーしてきたの。\nこれを持って行くといいわ。",
-   "en": ""
+   "en": "I made a copy at the convenience\nstore. Take it with you."
   },
   {
    "id": "0367.020",
@@ -159,14 +159,14 @@
    "speaker": "Ayumu",
    "voice": 6244,
    "jp": "こ、これって……\n地図のコピーじゃないかな！",
-   "en": ""
+   "en": "Th-This is... a copy of the map, isn't it?!"
   },
   {
    "id": "0367.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ひ、ヒナギクさん……\nいいんですか、\nこんなことして？",
-   "en": ""
+   "en": "H-Hinagiku-san... Is it really\nokay for you to do this?"
   },
   {
    "id": "0367.022",
@@ -174,7 +174,7 @@
    "speaker": "Hinagiku",
    "voice": 6259,
    "jp": "言ったでしょ、借りを返すって。\n私、曲がったことは嫌いなの。\nでも、ナギには秘密だからね。",
-   "en": ""
+   "en": "I told you, I'm repaying a debt. I\ncan't stand anything crooked. But\nkeep it a secret from Nagi, okay?"
   },
   {
    "id": "0367.023",
@@ -182,7 +182,7 @@
    "speaker": "Ayumu",
    "voice": 6245,
    "jp": "あ……ありがとう、\nヒナギクさん……。",
-   "en": ""
+   "en": "Th-Thank you, Hinagiku-san..."
   },
   {
    "id": "0367.024",
@@ -190,7 +190,7 @@
    "speaker": "Hinagiku",
    "voice": 6260,
    "jp": "お礼を言うのはこっちよ。\nさっきは言いそびれたけど……\nありがとね。",
-   "en": ""
+   "en": "I'm the one who should be thanking you. I\ndidn't get the chance earlier, but... thanks."
   },
   {
    "id": "0367.025",
@@ -213,7 +213,7 @@
    "speaker": "Hinagiku",
    "voice": 6261,
    "jp": "……いけない！\nコンビニで領収書もらうの\n忘れてた！",
-   "en": ""
+   "en": "...Oh no! I forgot to get a\nreceipt at the convenience store!"
   },
   {
    "id": "0367.028",
@@ -221,7 +221,7 @@
    "speaker": "Hinagiku",
    "voice": 6262,
    "jp": "一旦コンビニに戻らないと！\nじゃ、私行くわね。\nまた会いましょう！",
-   "en": ""
+   "en": "I have to go back there!\nWell, I'm off. See you again!"
   },
   {
    "id": "0367.029",
@@ -229,14 +229,14 @@
    "speaker": "Ayumu",
    "voice": 6247,
    "jp": "あ、待って……って\n早っ！\nもういなくなっちゃったよ。",
-   "en": ""
+   "en": "Ah, wait... Whoa, fast! She's already gone."
   },
   {
    "id": "0367.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "領収書……いいんでしょうか？\n内緒の行動のはずなのに、\nそんなもの持ち帰ったりして？",
-   "en": ""
+   "en": "A receipt... Is that really okay?\nThis was supposed to be a secret,\nand she's bringing home proof?"
   },
   {
    "id": "0367.031",
@@ -244,7 +244,7 @@
    "speaker": "Ayumu",
    "voice": 6248,
    "jp": "曲がったことが嫌いって、\n本当なんだね〜。",
-   "en": ""
+   "en": "She really does hate\nanything crooked, huh~."
   },
   {
    "id": "0367.032",
@@ -252,14 +252,14 @@
    "speaker": "Ayumu",
    "voice": 6249,
    "jp": "でも……やったよ〜！\nこれで秘宝の地図をゲットできたよ！\nコピーだけど！！",
-   "en": ""
+   "en": "But... we did it~! Now we've got\nthe treasure map! Well, a copy!!"
   },
   {
    "id": "0367.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "やりましたね、\n西沢さん！",
-   "en": ""
+   "en": "We did it, Nishizawa-san!"
   },
   {
    "id": "0367.034",
@@ -267,7 +267,7 @@
    "speaker": "(narrator/system)",
    "voice": 6263,
    "jp": "こうして二人は、地図を頼りに\nお宝が眠る遺跡の場所――\n南米の奥地へと旅立ったのであった。",
-   "en": ""
+   "en": "And so, relying on the map, the two set\noff for the ruins where the treasure\nslept—deep in the heart of South America."
   },
   {
    "id": "0367.035",
@@ -275,14 +275,14 @@
    "speaker": "Ayumu",
    "voice": 6250,
    "jp": "……ふぇえ〜、やっと着いたよ。\n疲れたぁ〜っ、\n私、足がガクガクだよぉ。",
-   "en": ""
+   "en": "...Phew~, we finally made it. I'm\nso tired~. My legs are all wobbly."
   },
   {
    "id": "0367.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "飛行機、エコノミーでしたからね。\n某サッカー選手みたいに\n発症しないといいんですけど。",
-   "en": ""
+   "en": "We did fly economy. I just hope you\ndon't come down with economy-class\nsyndrome like a certain soccer player."
   },
   {
    "id": "0367.037",
@@ -290,14 +290,14 @@
    "speaker": "Ayumu",
    "voice": 6251,
    "jp": "……でも、機内食で出てきた\nスキヤキとビーフシチュー、\nおいしかったよね〜っ！",
-   "en": ""
+   "en": "...But the sukiyaki and beef stew\nthey served for the in-flight\nmeal were yummy, right~?!"
   },
   {
    "id": "0367.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうですか、\nよかったですね……。",
-   "en": ""
+   "en": "O-Oh, were they? Good for you..."
   },
   {
    "id": "0367.039",
@@ -305,7 +305,7 @@
    "speaker": "Ayumu",
    "voice": 6252,
    "jp": "さてと……、\n遺跡はどっちかな？",
-   "en": ""
+   "en": "Okay, then... Which way\nare the ruins, I wonder?"
   }
  ]
 }

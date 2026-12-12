@@ -11,32 +11,32 @@
    "id": "0206.n01",
    "form": "place",
    "jp": "西塔・部屋\n",
-   "en": ""
+   "en": "West Tower: Room"
   },
   {
    "id": "0206.n02",
    "form": "place",
    "jp": "西塔・地下牢\n",
-   "en": ""
+   "en": "West Tower: Dungeon"
   },
   {
    "id": "0206.n03",
    "form": "place",
    "jp": "東塔・部屋\n",
-   "en": ""
+   "en": "East Tower: Room"
   },
   {
    "id": "0206.n04",
    "form": "place",
    "jp": "東塔・屋上\n",
-   "en": ""
+   "en": "East Tower: Rooftop"
   },
   {
    "id": "0206.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大広間に戻って、\nすべて振り出しに戻った\n感じがしますね。",
-   "en": ""
+   "en": "Coming back to the great hall, it feels\nlike we're right back to square one."
   },
   {
    "id": "0206.001",
@@ -44,7 +44,7 @@
    "speaker": "Maria",
    "voice": 3727,
    "jp": "気のせいでしょうか……。\n部屋の雰囲気が少し\n変わったような気が……。",
-   "en": ""
+   "en": "Is it just my imagination...? I feel like the\nroom's atmosphere has changed a little..."
   },
   {
    "id": "0206.002",
@@ -59,7 +59,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "た、タマ！？\n（こ、ここで何をしてるんだ？）",
-   "en": ""
+   "en": "T-Tama?! (Wh-What are you doing here?)"
   },
   {
    "id": "0206.004",
@@ -67,7 +67,7 @@
    "speaker": "Tama?",
    "voice": 3766,
    "jp": "（お嬢が行方不明と聞いて、\n城中を探しまわってんだよ。）",
-   "en": ""
+   "en": "(I heard Missy's gone missin', so I've\nbeen searchin' all over the castle.)"
   },
   {
    "id": "0206.005",
@@ -75,14 +75,14 @@
    "speaker": "Tama?",
    "voice": 3767,
    "jp": "（お嬢の匂いと温もりを追って\nこの部屋までたどり着いたんだが。）",
-   "en": ""
+   "en": "(I followed Missy's scent and warmth,\nand it led me all the way to this room.)"
   },
   {
    "id": "0206.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（この部屋には、\nお嬢様の姿は見えないぞ。）",
-   "en": ""
+   "en": "(I don't see Milady anywhere in this room.)"
   },
   {
    "id": "0206.007",
@@ -90,14 +90,14 @@
    "speaker": "Tama?",
    "voice": 3768,
    "jp": "（早くお嬢を見つけねーと！\nじゃ、オレは行くぜ！）",
-   "en": ""
+   "en": "(I gotta find Missy, quick! Later, I'm off!)"
   },
   {
    "id": "0206.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "た、タマっ！\n……行っちゃったよ。",
-   "en": ""
+   "en": "T-Tama! ...He's gone."
   },
   {
    "id": "0206.009",
@@ -105,21 +105,21 @@
    "speaker": "Maria",
    "voice": 3728,
    "jp": "誰かこちらに来るようです。\nあれは……クラウスさん！",
-   "en": ""
+   "en": "It looks like someone's coming\nthis way. That's... Klaus-san!"
   },
   {
    "id": "0206.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "クラウスさんなら、\n何か知っているかもしれません。\nちょっと話を聞いてみます。",
-   "en": ""
+   "en": "Klaus-san might know\nsomething. I'll go ask him."
   },
   {
    "id": "0206.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの、クラウスさん、\nお嬢様たちを見ませんでしたか？",
-   "en": ""
+   "en": "Um, Klaus-san, have you\nseen Milady and the others?"
   },
   {
    "id": "0206.012",
@@ -127,14 +127,14 @@
    "speaker": "Klaus?",
    "voice": 3711,
    "jp": "まさかお嬢様の身に何か\nあったのか？",
-   "en": ""
+   "en": "Surely nothing has happened to milady?"
   },
   {
    "id": "0206.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うっ……そのまさかです。",
-   "en": ""
+   "en": "Ugh... I'm afraid something has."
   },
   {
    "id": "0206.014",
@@ -142,14 +142,14 @@
    "speaker": "Klaus?",
    "voice": 3712,
    "jp": "それでもお嬢様の執事か！",
-   "en": ""
+   "en": "And you call yourself milady's butler?!"
   },
   {
    "id": "0206.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うっ……面目ありません。",
-   "en": ""
+   "en": "Ugh... I have no excuse."
   },
   {
    "id": "0206.016",
@@ -157,7 +157,7 @@
    "speaker": "Klaus?",
    "voice": 3713,
    "jp": "何度も警告したはずだ。\nこの城は呪われていると。",
-   "en": ""
+   "en": "I warned you time and\nagain. This castle is cursed."
   },
   {
    "id": "0206.017",
@@ -165,7 +165,7 @@
    "speaker": "Klaus?",
    "voice": 3714,
    "jp": "やはり、お嬢様をつれて\n即刻立ち去るべきだったのだ。",
-   "en": ""
+   "en": "As I thought, you should have\ntaken milady and left at once."
   },
   {
    "id": "0206.018",
@@ -173,7 +173,7 @@
    "speaker": "Maria",
    "voice": 3729,
    "jp": "この城に秘められている謎とは\nいったい何なのですか？",
-   "en": ""
+   "en": "What on earth is this\nmystery hidden in the castle?"
   },
   {
    "id": "0206.019",
@@ -181,7 +181,7 @@
    "speaker": "Maria",
    "voice": 3730,
    "jp": "その謎が解ければ、\nこの事件を解決できるような\n気がするんです。",
-   "en": ""
+   "en": "I feel that if we can solve that mystery,\nwe'll be able to solve this case."
   },
   {
    "id": "0206.020",
@@ -189,7 +189,7 @@
    "speaker": "Klaus?",
    "voice": 3715,
    "jp": "仕方ない。\n特別に教えましょう。",
-   "en": ""
+   "en": "Very well. I shall tell\nyou, as a special favor."
   },
   {
    "id": "0206.021",
@@ -197,7 +197,7 @@
    "speaker": "Klaus?",
    "voice": 3716,
    "jp": "伝説では、この城には\n財宝が隠されているのだ。",
-   "en": ""
+   "en": "Legend has it that a treasure\nis hidden in this castle."
   },
   {
    "id": "0206.022",
@@ -205,14 +205,14 @@
    "speaker": "Klaus?",
    "voice": 3717,
    "jp": "その財宝を巡って、この城では\n昔から数々の忌まわしい\n殺人事件が繰り広げられてきた。",
-   "en": ""
+   "en": "Over that treasure, a great many\nabominable murders have been committed\nin this castle since days of old."
   },
   {
    "id": "0206.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "財宝？\nそれはいったい何ですか？",
-   "en": ""
+   "en": "A treasure? What on earth is it?"
   },
   {
    "id": "0206.024",
@@ -220,7 +220,7 @@
    "speaker": "Klaus?",
    "voice": 3718,
    "jp": "その財宝が何か……\nそれこそが謎なのだ。",
-   "en": ""
+   "en": "What that treasure is...\nthat is the mystery itself."
   },
   {
    "id": "0206.025",
@@ -228,14 +228,14 @@
    "speaker": "Klaus?",
    "voice": 3719,
    "jp": "ただ一つ言えることは、\nその謎を暴こうとする者は\n必ず命を落とす。",
-   "en": ""
+   "en": "I can tell you only one thing:\nwhoever tries to uncover that\nmystery is sure to lose their life."
   },
   {
    "id": "0206.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えぇっ！？　命を！？\nそこまでの財宝っていったい……。",
-   "en": ""
+   "en": "Whaaat?! Their life?! What kind\nof treasure is worth that...?"
   },
   {
    "id": "0206.027",
@@ -243,7 +243,7 @@
    "speaker": "Klaus?",
    "voice": 3720,
    "jp": "考えたくもないが、\nお嬢様はその謎に\n近付きすぎたのかもしれん。",
-   "en": ""
+   "en": "I hate to think it, but milady may\nhave drawn too close to that mystery."
   },
   {
    "id": "0206.028",
@@ -251,14 +251,14 @@
    "speaker": "Isumi",
    "voice": 3799,
    "jp": "謎を守るために、\n亡霊がナギを……。",
-   "en": ""
+   "en": "To protect the mystery,\nthe ghost made Nagi..."
   },
   {
    "id": "0206.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんな……！",
-   "en": ""
+   "en": "No way...!"
   },
   {
    "id": "0206.030",
@@ -273,7 +273,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様は\n必ず助け出してみせます！",
-   "en": ""
+   "en": "I'll rescue Milady, no matter what!"
   },
   {
    "id": "0206.032",
@@ -281,7 +281,7 @@
    "speaker": "Klaus?",
    "voice": 3721,
    "jp": "私も捜査に加わりましょう。\n皆さんは西塔へ！\n私は東塔を探します！",
-   "en": ""
+   "en": "I too shall join the search. All\nof you, to the West Tower! I\nshall search the East Tower!"
   },
   {
    "id": "0206.033",
@@ -289,28 +289,28 @@
    "speaker": "Klaus?",
    "voice": 3722,
    "jp": "では！",
-   "en": ""
+   "en": "Farewell!"
   },
   {
    "id": "0206.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ちょ、クラウスさんっ！\n待って下さいよっ！",
-   "en": ""
+   "en": "H-Hey, Klaus-san! Please wait!"
   },
   {
    "id": "0206.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん？　何だ、これ？",
-   "en": ""
+   "en": "Hm? What's this?"
   },
   {
    "id": "0206.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは……鍵ですね。",
-   "en": ""
+   "en": "This is... a key."
   },
   {
    "id": "0206.037",
@@ -318,28 +318,28 @@
    "speaker": "Isumi",
    "voice": 3800,
    "jp": "それは……地下牢の鍵です。",
-   "en": ""
+   "en": "That is... the Dungeon Key."
   },
   {
    "id": "0206.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わ、分かるんですか？\n見たところ\n普通の鍵ですが……あぁっ！",
-   "en": ""
+   "en": "Y-You can tell? It looks\nlike an ordinary key... Ah!"
   },
   {
    "id": "0206.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "『地下牢の鍵』とわざわざ\n丁寧に書かれていましたね……。",
-   "en": ""
+   "en": "It very helpfully said \"Dungeon Key\" on it..."
   },
   {
    "id": "0206.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それにしても、地下牢って！？\nそんな血なまぐさい場所が\nこの城の中にあるなんてっ！",
-   "en": ""
+   "en": "But still, a dungeon?! To think there's\nsuch a gory place inside this castle!"
   },
   {
    "id": "0206.041",
@@ -347,14 +347,14 @@
    "speaker": "Isumi",
    "voice": 3801,
    "jp": "地下牢……。",
-   "en": ""
+   "en": "The dungeon..."
   },
   {
    "id": "0206.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫ですよ、伊澄さん！\n僕がずっとそばにいますから。",
-   "en": ""
+   "en": "It's all right, Isumi-san! I'll be\nby your side the whole time."
   },
   {
    "id": "0206.043",
@@ -362,7 +362,7 @@
    "speaker": "Isumi",
    "voice": 3802,
    "jp": "ハヤテさまが\nいてくださるなら……。",
-   "en": ""
+   "en": "If you will be with me, Hayate-sama..."
   },
   {
    "id": "0206.044",
@@ -370,7 +370,7 @@
    "speaker": "Maria",
    "voice": 3731,
    "jp": "確か、地下牢は西塔に\nあるはずです、\n早速向かいましょう！",
-   "en": ""
+   "en": "If I remember right, the dungeon\nshould be in the West Tower.\nLet's head there right away!"
   },
   {
    "id": "0206.045",

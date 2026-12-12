@@ -31,7 +31,7 @@
    "speaker": "Maria",
    "voice": 3546,
    "jp": "では西沢さん、伊澄さん。\nナギをお願いしますね。",
-   "en": ""
+   "en": "Well then, Nishizawa-san, Isumi-san.\nPlease look after Nagi for us."
   },
   {
    "id": "0183.001",
@@ -39,7 +39,7 @@
    "speaker": "Isumi",
    "voice": 3523,
    "jp": "はい……お二人も\n気をつけて……。",
-   "en": ""
+   "en": "Yes... Please be careful... both of you..."
   },
   {
    "id": "0183.002",
@@ -47,7 +47,7 @@
    "speaker": "Ayumu",
    "voice": 3521,
    "jp": "ナギちゃんのことは、\n任せてくださいっ！",
-   "en": ""
+   "en": "Leave Nagi-chan to us!"
   },
   {
    "id": "0183.003",
@@ -55,7 +55,7 @@
    "speaker": "Nagi",
    "voice": 3557,
    "jp": "二人とも、気をつけるのだぞ……。",
-   "en": ""
+   "en": "Be careful, you two..."
   },
   {
    "id": "0183.004",
@@ -63,7 +63,7 @@
    "speaker": "Maria",
    "voice": 3547,
    "jp": "はい。\n行きましょうか、ハヤテ君。",
-   "en": ""
+   "en": "Yes. Shall we go, Hayate-kun?"
   },
   {
    "id": "0183.005",
@@ -78,21 +78,21 @@
    "speaker": "Nagi",
    "voice": 3558,
    "jp": "まだか、ハヤテ。",
-   "en": ""
+   "en": "Aren't you done yet, Hayate?"
   },
   {
    "id": "0183.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "も、もう少々お待ちくださいね。",
-   "en": ""
+   "en": "J-Just a little longer, please."
   },
   {
    "id": "0183.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（まずい……退屈で\n機嫌が悪くなってる……。）",
-   "en": ""
+   "en": "(Uh-oh... She's getting bored, and\nit's putting her in a bad mood...)"
   },
   {
    "id": "0183.009",
@@ -100,14 +100,14 @@
    "speaker": "Nagi",
    "voice": 3559,
    "jp": "何かわかったか、ハヤテ？",
-   "en": ""
+   "en": "Have you found anything, Hayate?"
   },
   {
    "id": "0183.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それが、手がかりに\nなりそうなものは、何も……。",
-   "en": ""
+   "en": "W-Well, nothing that looks\nlike it could be a clue..."
   },
   {
    "id": "0183.011",
@@ -115,14 +115,14 @@
    "speaker": "Nagi",
    "voice": 3560,
    "jp": "じゃあ、\n特に危険なものもないんだな？",
-   "en": ""
+   "en": "Then there's nothing particularly\ndangerous here either?"
   },
   {
    "id": "0183.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　あ、はい。",
-   "en": ""
+   "en": "Huh? Ah, no, there isn't."
   },
   {
    "id": "0183.013",
@@ -130,7 +130,7 @@
    "speaker": "Nagi",
    "voice": 3562,
    "jp": "よーし、いよいよ私の出番だな！\nこの事件、私が見事に\n解決してみせよう！",
-   "en": ""
+   "en": "Very well, at last it's my turn! I\nshall solve this case brilliantly!"
   },
   {
    "id": "0183.014",
@@ -138,14 +138,14 @@
    "speaker": "Nagi",
    "voice": 3563,
    "jp": "じっちゃんの名にかけ……\nたくはないか。よく考えたら。\n私の祖父はあのジジイだった。",
-   "en": ""
+   "en": "On my grandpa's good na... Actually,\nmaybe not. Come to think of it, my\ngrandfather is that old geezer."
   },
   {
    "id": "0183.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まぁ、かけられると、\n色々ＮＧですけど……。",
-   "en": ""
+   "en": "Well, swearing on his name would\nbe a no-go on several levels..."
   },
   {
    "id": "0183.016",

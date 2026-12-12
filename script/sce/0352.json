@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは、歴史パビリオンですね。",
-   "en": ""
+   "en": "This is the History Pavilion."
   },
   {
    "id": "0352.001",
@@ -38,14 +38,14 @@
    "speaker": "Hinagiku",
    "voice": 5930,
    "jp": "あれ、ハヤテ君は\nこのパビリオンをもう見たの？",
-   "en": ""
+   "en": "Huh, Hayate-kun, have you\nalready seen this pavilion?"
   },
   {
    "id": "0352.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええ……まぁ……",
-   "en": ""
+   "en": "Yes... more or less..."
   },
   {
    "id": "0352.003",
@@ -53,7 +53,7 @@
    "speaker": "Ayumu",
    "voice": 5915,
    "jp": "じゃ、ほかの所に行く？",
-   "en": ""
+   "en": "Then should we go somewhere else?"
   },
   {
    "id": "0352.004",
@@ -61,7 +61,7 @@
    "speaker": "Isumi",
    "voice": 5933,
    "jp": "いえ、もう少し見てみたいです。",
-   "en": ""
+   "en": "No, I would like to look a little longer."
   },
   {
    "id": "0352.005",
@@ -75,7 +75,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（さっき、ずいぶんと見てたのに\nまだ、見るんですか……）",
-   "en": ""
+   "en": "(You were looking at it for ages just\nnow, and you still want to look...?)"
   },
   {
    "id": "0352.007",
@@ -83,7 +83,7 @@
    "speaker": "Hinagiku",
    "voice": 5931,
    "jp": "そう？　それなら\n各自、捜査しようか。",
-   "en": ""
+   "en": "Oh? Then let's all investigate on our own."
   },
   {
    "id": "0352.008",
@@ -91,14 +91,14 @@
    "speaker": "Isumi",
    "voice": 5851,
    "jp": "では……",
-   "en": ""
+   "en": "Well then..."
   },
   {
    "id": "0352.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ、伊澄さん……\nまた、行ってしまった……",
-   "en": ""
+   "en": "Ah, Isumi-san... She's gone again..."
   },
   {
    "id": "0352.010",
@@ -106,21 +106,21 @@
    "speaker": "Ayumu",
    "voice": 5916,
    "jp": "じゃ、ヒナさん\n私たちも見にいこっか？",
-   "en": ""
+   "en": "Then, Hina-san, should we\ngo look around too, maybe?"
   },
   {
    "id": "0352.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（う〜ん、僕はどうしようかな……）",
-   "en": ""
+   "en": "(Hmm, what should I do...?)"
   },
   {
    "id": "0352.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは……伊澄さん。",
-   "en": ""
+   "en": "That's... Isumi-san."
   },
   {
    "id": "0352.013",
@@ -136,7 +136,7 @@
    "speaker": "Isumi",
    "voice": 5934,
    "jp": "……じーっ………",
-   "en": ""
+   "en": "...Staaare......"
   },
   {
    "id": "0352.015",
@@ -151,7 +151,7 @@
    "speaker": "Isumi",
    "voice": 5935,
    "jp": "あ……ハヤテさま。",
-   "en": ""
+   "en": "Ah... Hayate-sama."
   },
   {
    "id": "0352.017",
@@ -159,7 +159,7 @@
    "speaker": "Isumi",
    "voice": 5936,
    "jp": "すごいです、この部屋……\n大きな機械がたくさんあります。",
-   "en": ""
+   "en": "This room is amazing... There\nare so many large machines."
   },
   {
    "id": "0352.018",
@@ -167,7 +167,7 @@
    "speaker": "Isumi",
    "voice": 5937,
    "jp": "とっても、感動です……。",
-   "en": ""
+   "en": "I am deeply moved..."
   },
   {
    "id": "0352.019",
@@ -182,14 +182,14 @@
    "speaker": "Isumi",
    "voice": 5938,
    "jp": "……じーっ…………",
-   "en": ""
+   "en": "...Staaare......."
   },
   {
    "id": "0352.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……調べてるというより\n……見物してる？）",
-   "en": ""
+   "en": "(...She's less investigating\nthan sightseeing...?)"
   },
   {
    "id": "0352.022",
@@ -197,7 +197,7 @@
    "speaker": "Isumi",
    "voice": 5939,
    "jp": "あのー、ハヤテさま？",
-   "en": ""
+   "en": "Um, Hayate-sama?"
   },
   {
    "id": "0352.023",
@@ -205,14 +205,14 @@
    "speaker": "Isumi",
    "voice": 5940,
    "jp": "あそこに、あるボタン\n気になりませんか？",
-   "en": ""
+   "en": "Are you not curious about\nthat button over there?"
   },
   {
    "id": "0352.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ、あからさまに\n『さわるなキケン』って\n書いてありますが……）",
-   "en": ""
+   "en": "(I-It says \"DANGER: DO\nNOT TOUCH\" right on it...)"
   },
   {
    "id": "0352.025",
@@ -220,14 +220,14 @@
    "speaker": "Isumi",
    "voice": 5941,
    "jp": "ちょっとだけ、調べてみようかと……。",
-   "en": ""
+   "en": "I thought I might examine it, just a little..."
   },
   {
    "id": "0352.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ……だ、だめですよ！\nさわっちゃ！",
-   "en": ""
+   "en": "Huh... N-No, you can't! Don't touch it!"
   },
   {
    "id": "0352.027",
@@ -235,7 +235,7 @@
    "speaker": "Isumi",
    "voice": 5942,
    "jp": "え……？",
-   "en": ""
+   "en": "Oh...?"
   },
   {
    "id": "0352.028",
@@ -243,21 +243,21 @@
    "speaker": "Isumi",
    "voice": 5943,
    "jp": "それでは、さらにその向こうにある\n手頃な大きさのレバーを……。",
-   "en": ""
+   "en": "Then, the conveniently\nsized lever just beyond it..."
   },
   {
    "id": "0352.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それもだめですっ！",
-   "en": ""
+   "en": "Th-That's no good either!"
   },
   {
    "id": "0352.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ、あからさまに\n危険な香りが……）",
-   "en": ""
+   "en": "(That one obviously reeks of danger...)"
   },
   {
    "id": "0352.031",
@@ -265,35 +265,35 @@
    "speaker": "Isumi",
    "voice": 5944,
    "jp": "それでは、その上の方にある\n赤いつまみを……",
-   "en": ""
+   "en": "Then, the red knob up above it..."
   },
   {
    "id": "0352.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とにかく！\nどれも触っちゃだめですからね！",
-   "en": ""
+   "en": "Anyway! You can't touch\nany of them, okay?!"
   },
   {
    "id": "0352.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（というか、なぜ\nこんなに危険なものが山ほど……）",
-   "en": ""
+   "en": "(Or rather, why is there a whole\nmountain of dangerous stuff here...?)"
   },
   {
    "id": "0352.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん……何か\n手に当たりましたけど……。",
-   "en": ""
+   "en": "Hm... My hand bumped into something..."
   },
   {
    "id": "0352.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……これは……？",
-   "en": ""
+   "en": "...What's this...?"
   },
   {
    "id": "0352.036",
@@ -301,21 +301,21 @@
    "speaker": "Isumi",
    "voice": 5945,
    "jp": "ハヤテさま、\n『蒸気超チャージャモーター』\nって、書いてありますよ……",
-   "en": ""
+   "en": "Hayate-sama, it says\n\"Steam Supercharger\"..."
   },
   {
    "id": "0352.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……まあ、名前については\n突っ込まないとして……。",
-   "en": ""
+   "en": "...Well, I won't comment on the name..."
   },
   {
    "id": "0352.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これ……どうして\nここにあるのでしょうか……？",
-   "en": ""
+   "en": "Why would this... be here...?"
   },
   {
    "id": "0352.039",
@@ -323,7 +323,7 @@
    "speaker": "Isumi",
    "voice": 5946,
    "jp": "それはわかりません……\nだれかの忘れ物でしょうか……",
-   "en": ""
+   "en": "I do not know... Perhaps\nsomeone left it behind..."
   },
   {
    "id": "0352.040",
@@ -331,7 +331,7 @@
    "speaker": "Ayumu",
    "voice": 5917,
    "jp": "あれ、どうしたのかな？\n二人とも？",
-   "en": ""
+   "en": "Huh, what's up with you two, I wonder?"
   },
   {
    "id": "0352.041",
@@ -339,14 +339,14 @@
    "speaker": "Isumi",
    "voice": 5947,
    "jp": "ハヤテさま？\nいかがなさいました？",
-   "en": ""
+   "en": "Hayate-sama? Is something the matter?"
   },
   {
    "id": "0352.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……い、いえ\nなんでもないです。",
-   "en": ""
+   "en": "...N-No, it's nothing."
   },
   {
    "id": "0352.043",
@@ -354,7 +354,7 @@
    "speaker": "Isumi",
    "voice": 5948,
    "jp": "………そうですか。",
-   "en": ""
+   "en": "......I see."
   },
   {
    "id": "0352.044",
@@ -362,14 +362,14 @@
    "speaker": "Ayumu",
    "voice": 5918,
    "jp": "え……あー、ハヤテくん\nどうしたのかな？",
-   "en": ""
+   "en": "Huh... Ah, Hayate-kun,\nwhat's wrong, I wonder?"
   },
   {
    "id": "0352.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー、今回の事件\n記者から見たらどうなのかな\nって、思っていまして……",
-   "en": ""
+   "en": "Um, I was just wondering how this case\nlooks from a reporter's point of view..."
   },
   {
    "id": "0352.046",
@@ -377,14 +377,14 @@
    "speaker": "Ayumu",
    "voice": 5919,
    "jp": "んー、この警備の状況だと\n部外者は犯行しづらいとは思うかな……",
-   "en": ""
+   "en": "Hmm, with security like this, I think it'd be\nhard for an outsider to pull it off, maybe..."
   },
   {
    "id": "0352.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "たしかに……今までも\n関係者しか見かけてませんしね……",
-   "en": ""
+   "en": "True... So far, we've only seen\npeople involved with the fair..."
   },
   {
    "id": "0352.048",
@@ -392,14 +392,14 @@
    "speaker": "Ayumu",
    "voice": 5920,
    "jp": "あ、そうだ、ハヤテ君！\nあっちにおもしろい所があったよ！",
-   "en": ""
+   "en": "Oh, right, Hayate-kun! I\nfound a fun spot over there!"
   },
   {
    "id": "0352.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、ちょっと、西沢さん？",
-   "en": ""
+   "en": "Ah, hey, Nishizawa-san?"
   },
   {
    "id": "0352.050",
@@ -407,14 +407,14 @@
    "speaker": "Ayumu",
    "voice": 5921,
    "jp": "すごいね、この展示……\nまるで、本物の遺跡みたい……",
-   "en": ""
+   "en": "This exhibit is amazing...\nIt's just like real ruins..."
   },
   {
    "id": "0352.051",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ホントですね……細部まで\nしっかり再現されていて……",
-   "en": ""
+   "en": "It really is... Every detail\nis faithfully recreated..."
   },
   {
    "id": "0352.052",
@@ -422,14 +422,14 @@
    "speaker": "Ayumu",
    "voice": 5922,
    "jp": "あのね、ハヤテ君……\n私ね、冒険にあこがれてるんだ。",
-   "en": ""
+   "en": "You know, Hayate-kun... I've\nalways dreamed of adventure."
   },
   {
    "id": "0352.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "冒険……ですか？",
-   "en": ""
+   "en": "Adventure... you say?"
   },
   {
    "id": "0352.054",
@@ -437,14 +437,14 @@
    "speaker": "Ayumu",
    "voice": 5923,
    "jp": "うん、誰も見つけていない遺跡探しや\n秘宝を手に入れたり……\nわくわくするような冒険がしたいの……",
-   "en": ""
+   "en": "Yeah. Finding undiscovered ruins,\ngetting hidden treasures... I want an\nadventure that makes my heart pound..."
   },
   {
    "id": "0352.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（意外だな、冒険と縁が無いように\n見えるんだけど……）",
-   "en": ""
+   "en": "(That's a surprise. She doesn't\nseem like the adventurous type...)"
   },
   {
    "id": "0352.056",
@@ -452,7 +452,7 @@
    "speaker": "Ayumu",
    "voice": 5924,
    "jp": "でも、不思議だよね。\n私は新聞記者、ハヤテくんは探偵助手で\n知り合ったばかりのはずなのに……",
-   "en": ""
+   "en": "But it's strange, right? I'm a newspaper\nreporter, you're a detective's assistant,\nHayate-kun, and we just met..."
   },
   {
    "id": "0352.057",
@@ -460,7 +460,7 @@
    "speaker": "Ayumu",
    "voice": 5925,
    "jp": "どうしてかな……こうしてると\nずーっと前から、知り合いのような……\nそんな気がして……",
-   "en": ""
+   "en": "So why is it, I wonder... Being like this, it\nfeels like we've known each other forever..."
   },
   {
    "id": "0352.058",
@@ -474,7 +474,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん、何かにぶつかったぞ……\nって、なんでこんな物が……",
-   "en": ""
+   "en": "Hm, I bumped into something...\nWait, why is this here...?"
   },
   {
    "id": "0352.060",
@@ -482,14 +482,14 @@
    "speaker": "Ayumu",
    "voice": 5926,
    "jp": "自転車……みたいだけど\nなんかすごいデザインだね……",
-   "en": ""
+   "en": "It's... a bicycle, I guess? But\nthe design is kind of amazing..."
   },
   {
    "id": "0352.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（だって、現代の\nマウンテンバイクですからね……これ）",
-   "en": ""
+   "en": "(Well, it's a modern\nmountain bike, after all...)"
   },
   {
    "id": "0352.062",
@@ -497,14 +497,14 @@
    "speaker": "Ayumu",
    "voice": 5927,
    "jp": "でも、なんで\nこんな物がここにあるのかな？",
-   "en": ""
+   "en": "But why would something\nlike this be here, I wonder?"
   },
   {
    "id": "0352.063",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういえば、そうですね。\n遺跡の展示には不必要なものですし……",
-   "en": ""
+   "en": "Now that you mention it, you're right.\nA ruins exhibit has no use for one..."
   },
   {
    "id": "0352.064",
@@ -512,14 +512,14 @@
    "speaker": "Ayumu",
    "voice": 5928,
    "jp": "何か、事件につながる手がかり……かな？",
-   "en": ""
+   "en": "Could it be... a clue to the case, maybe?"
   },
   {
    "id": "0352.065",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（うーん、自転車なんて……\n何に使うんだ……？）",
-   "en": ""
+   "en": "(Hmm, a bicycle... What would\nanyone use that for...?)"
   },
   {
    "id": "0352.066",

@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは、歴史パビリオンですね。",
-   "en": ""
+   "en": "This is the History Pavilion."
   },
   {
    "id": "0348.001",
@@ -38,14 +38,14 @@
    "speaker": "Sakuya",
    "voice": 5891,
    "jp": "なんや、自分？\nこのパビリオンはもう見たんかいな？",
-   "en": ""
+   "en": "Huh? Did ya already see this pavilion?"
   },
   {
    "id": "0348.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "一応……",
-   "en": ""
+   "en": "More or less..."
   },
   {
    "id": "0348.003",
@@ -53,7 +53,7 @@
    "speaker": "Sakuya",
    "voice": 5892,
    "jp": "ほな、ほかの所行くか？",
-   "en": ""
+   "en": "Then wanna go someplace else?"
   },
   {
    "id": "0348.004",
@@ -61,7 +61,7 @@
    "speaker": "Isumi",
    "voice": 5850,
    "jp": "いえ、もう少し見てみたいですね……",
-   "en": ""
+   "en": "No, I would like to look a little longer..."
   },
   {
    "id": "0348.005",
@@ -75,7 +75,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（さっき、ずいぶんと見てたのに\nまだ、見るんですか……）",
-   "en": ""
+   "en": "(You were looking at it for ages just\nnow, and you still want to look...?)"
   },
   {
    "id": "0348.007",
@@ -83,7 +83,7 @@
    "speaker": "Sakuya",
    "voice": 5893,
    "jp": "さよか、ほんなら\n各自、捜査しよか。",
-   "en": ""
+   "en": "Gotcha. Then let's split up and investigate."
   },
   {
    "id": "0348.008",
@@ -91,14 +91,14 @@
    "speaker": "Isumi",
    "voice": 5851,
    "jp": "では……",
-   "en": ""
+   "en": "Well then..."
   },
   {
    "id": "0348.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ、伊澄さん……\nまた、行ってしまった……",
-   "en": ""
+   "en": "Ah, Isumi-san... She's gone again..."
   },
   {
    "id": "0348.010",
@@ -106,21 +106,21 @@
    "speaker": "Sakuya",
    "voice": 5894,
    "jp": "ほんなら、ウチも行くで。",
-   "en": ""
+   "en": "Then I'm off too."
   },
   {
    "id": "0348.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（う〜ん、僕はどうしようかな……）",
-   "en": ""
+   "en": "(Hmm, what should I do...?)"
   },
   {
    "id": "0348.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは……伊澄さん。",
-   "en": ""
+   "en": "That's... Isumi-san."
   },
   {
    "id": "0348.013",
@@ -135,7 +135,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（なにやら、平安時代の着物の展示を\nまじまじと見つめているみたいだ……）",
-   "en": ""
+   "en": "(She seems to be staring intently at\nan exhibit of Heian-period kimono...)"
   },
   {
    "id": "0348.015",
@@ -150,14 +150,14 @@
    "speaker": "Isumi",
    "voice": 5852,
    "jp": "……あ",
-   "en": ""
+   "en": "...Ah."
   },
   {
    "id": "0348.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いっしょに、手がかりを……",
-   "en": ""
+   "en": "Let's look for clues together..."
   },
   {
    "id": "0348.018",
@@ -165,7 +165,7 @@
    "speaker": "Isumi",
    "voice": 5853,
    "jp": "あの、ハヤテさま。\nそこにいると、危ないです。",
-   "en": ""
+   "en": "Um, Hayate-sama. It is\ndangerous to stand there."
   },
   {
    "id": "0348.019",
@@ -173,7 +173,7 @@
    "speaker": "Isumi",
    "voice": 5854,
    "jp": "……動きました。",
-   "en": ""
+   "en": "...It moved."
   },
   {
    "id": "0348.020",
@@ -187,7 +187,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、何が動いてるんですか！？",
-   "en": ""
+   "en": "Wh-What's moving?!"
   },
   {
    "id": "0348.022",
@@ -195,21 +195,21 @@
    "speaker": "Isumi",
    "voice": 5855,
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "0348.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……い……",
-   "en": ""
+   "en": "...I-..."
   },
   {
    "id": "0348.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん、その格好！？",
-   "en": ""
+   "en": "Isumi-san, what are you wearing?!"
   },
   {
    "id": "0348.025",
@@ -217,7 +217,7 @@
    "speaker": "Isumi",
    "voice": 5856,
    "jp": "着られてしまったみたいです。",
-   "en": ""
+   "en": "It seems it has... put itself on me."
   },
   {
    "id": "0348.026",
@@ -225,14 +225,14 @@
    "speaker": "Isumi",
    "voice": 5857,
    "jp": "この着物は\n呪われているようです。",
-   "en": ""
+   "en": "This kimono appears to be cursed."
   },
   {
    "id": "0348.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "呪われている十二単！？",
-   "en": ""
+   "en": "A cursed junihitoe?!"
   },
   {
    "id": "0348.028",
@@ -248,7 +248,7 @@
    "speaker": "Isumi",
    "voice": 5859,
    "jp": "それは遠い平安時代\n自分の娘に着せようと伝説の職人が\n作っていたのですが……",
-   "en": ""
+   "en": "Long ago, in the Heian period, a\nlegendary artisan made it for\nhis own daughter to wear, but..."
   },
   {
    "id": "0348.030",
@@ -256,7 +256,7 @@
    "speaker": "Isumi",
    "voice": 5860,
    "jp": "力を入れすぎるあまり\nさまざまな機能を付けすぎて普通の人が\n着られるものではなくなり……",
-   "en": ""
+   "en": "He put so much into it, and added\nso many functions, that no\nordinary person could wear it..."
   },
   {
    "id": "0348.031",
@@ -264,14 +264,14 @@
    "speaker": "Isumi",
    "voice": 5861,
    "jp": "結局、人に着られる事なく\nしまわれてしまった怨念が宿っている\nみたいです……",
-   "en": ""
+   "en": "In the end it was put away\nwithout ever being worn, and that\ngrudge seems to dwell within it..."
   },
   {
    "id": "0348.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……さまざまな機能って？",
-   "en": ""
+   "en": "...So many functions?"
   },
   {
    "id": "0348.033",
@@ -279,14 +279,14 @@
    "speaker": "Isumi",
    "voice": 5862,
    "jp": "さぁ、そこまでは……。",
-   "en": ""
+   "en": "Well, I could not say..."
   },
   {
    "id": "0348.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "っていうか。\nなんでそんなのがパビリオンを\n動き回ってるんすか！？",
-   "en": ""
+   "en": "And anyway, why is something like\nthat wandering around the pavilion?!"
   },
   {
    "id": "0348.035",
@@ -294,7 +294,7 @@
    "speaker": "Isumi",
    "voice": 5863,
    "jp": "ここは日本のいろいろな物が\n集まった場所ですから……",
-   "en": ""
+   "en": "This is a place where all manner of\nthings from Japan have gathered..."
   },
   {
    "id": "0348.036",
@@ -302,14 +302,14 @@
    "speaker": "Isumi",
    "voice": 5864,
    "jp": "そう、感じます……\n他の物からもいろいろ……",
-   "en": ""
+   "en": "That is what I sense... from\nthe other things here, too..."
   },
   {
    "id": "0348.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー、ところで伊澄さん\nそれって脱げます？",
-   "en": ""
+   "en": "Um, by the way, Isumi-san,\ncan you take that off?"
   },
   {
    "id": "0348.038",
@@ -317,21 +317,21 @@
    "speaker": "Isumi",
    "voice": 5865,
    "jp": "ぬ、脱げません……です。",
-   "en": ""
+   "en": "I-It will not... come off."
   },
   {
    "id": "0348.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そうですか……。",
-   "en": ""
+   "en": "I-I see..."
   },
   {
    "id": "0348.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（今は退魔の力は無い……のかな？）",
-   "en": ""
+   "en": "(I guess she doesn't have her\nexorcism powers right now...?)"
   },
   {
    "id": "0348.041",
@@ -339,14 +339,14 @@
    "speaker": "Isumi",
    "voice": 5866,
    "jp": "あの、ハヤテさま。\n……似合っていますか？",
-   "en": ""
+   "en": "Um, Hayate-sama... Does it suit me?"
   },
   {
    "id": "0348.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい、とても……。",
-   "en": ""
+   "en": "Y-Yes, very much..."
   },
   {
    "id": "0348.043",
@@ -354,14 +354,14 @@
    "speaker": "Isumi",
    "voice": 5867,
    "jp": "……良かった。",
-   "en": ""
+   "en": "...I am glad."
   },
   {
    "id": "0348.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……何が？）",
-   "en": ""
+   "en": "(...About what?)"
   },
   {
    "id": "0348.045",
@@ -369,14 +369,14 @@
    "speaker": "Sakuya",
    "voice": 5895,
    "jp": "自分、何かあったんか？",
-   "en": ""
+   "en": "Hey, did something happen?"
   },
   {
    "id": "0348.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、咲夜さん！？",
-   "en": ""
+   "en": "Ah, Sakuya-san?!"
   },
   {
    "id": "0348.047",
@@ -392,14 +392,14 @@
    "speaker": "Isumi",
    "voice": 5869,
    "jp": "私、似合っているでしょうか。",
-   "en": ""
+   "en": "Does it suit me, I wonder?"
   },
   {
    "id": "0348.049",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……はい、とても。",
-   "en": ""
+   "en": "...Yes, very much."
   },
   {
    "id": "0348.050",
@@ -407,7 +407,7 @@
    "speaker": "Isumi",
    "voice": 5870,
    "jp": "………よかった。",
-   "en": ""
+   "en": "......I am glad."
   },
   {
    "id": "0348.051",
@@ -415,7 +415,7 @@
    "speaker": "Sakuya",
    "voice": 5896,
    "jp": "せや、おもろい所、見つけたで！",
-   "en": ""
+   "en": "Oh yeah, I found a fun spot!"
   },
   {
    "id": "0348.052",
@@ -423,35 +423,35 @@
    "speaker": "Isumi",
    "voice": 5871,
    "jp": "おもしろいところ？",
-   "en": ""
+   "en": "A fun spot?"
   },
   {
    "id": "0348.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（咲夜さんが、おもしろいという所……\nなんか、嫌な予感が……）",
-   "en": ""
+   "en": "(A place Sakuya-san calls fun... I\nhave a bad feeling about this...)"
   },
   {
    "id": "0348.054",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、ここは……",
-   "en": ""
+   "en": "Th-This is..."
   },
   {
    "id": "0348.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何だか、どこかで\n見たことがあるようなないような……",
-   "en": ""
+   "en": "Somehow, I feel like I've seen\nthis somewhere... or maybe not..."
   },
   {
    "id": "0348.056",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さんは……？",
-   "en": ""
+   "en": "Where's Sakuya-san...?"
   },
   {
    "id": "0348.057",
@@ -459,14 +459,14 @@
    "speaker": "Sakuya",
    "voice": 5897,
    "jp": "どや、似合うかー？",
-   "en": ""
+   "en": "Ta-da! Does it suit me?"
   },
   {
    "id": "0348.058",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、何ですかその格好！？",
-   "en": ""
+   "en": "Wh-What are you wearing?!"
   },
   {
    "id": "0348.059",
@@ -474,7 +474,7 @@
    "speaker": "Sakuya",
    "voice": 5898,
    "jp": "いや、何ですかと言われても……",
-   "en": ""
+   "en": "Well, even if ya ask me what..."
   },
   {
    "id": "0348.060",
@@ -482,14 +482,14 @@
    "speaker": "Sakuya",
    "voice": 5899,
    "jp": "ここに来たら、いつの間にか\nこの服、着とったんやけどな。",
-   "en": ""
+   "en": "I just came in here, and next\nthing I knew, I had this on."
   },
   {
    "id": "0348.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いつの間にかって……",
-   "en": ""
+   "en": "Next thing you knew...?"
   },
   {
    "id": "0348.062",
@@ -497,7 +497,7 @@
    "speaker": "Sakuya",
    "voice": 5900,
    "jp": "お、なんか服に解説の札が\n付いとるな……どれどれ",
-   "en": ""
+   "en": "Oh, there's an info tag on\nthe outfit... Let's see..."
   },
   {
    "id": "0348.063",
@@ -505,14 +505,14 @@
    "speaker": "Sakuya",
    "voice": 5901,
    "jp": "えー、このレオタードは\n『呪いのレオタード』やて……",
-   "en": ""
+   "en": "Uh, it says this leotard is\nthe \"Cursed Leotard\"..."
   },
   {
    "id": "0348.064",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "『呪いのレオタード』！？",
-   "en": ""
+   "en": "The \"Cursed Leotard\"?!"
   },
   {
    "id": "0348.065",
@@ -520,7 +520,7 @@
    "speaker": "Sakuya",
    "voice": 5902,
    "jp": "持ち主の女怪盗はこの服を着て\n９９９回の盗みに成功しましたが\n１０００回目で失敗……",
-   "en": ""
+   "en": "\"Its owner, a female phantom\nthief, pulled off 999 heists in this\noutfit, but failed on the 1000th...\""
   },
   {
    "id": "0348.066",
@@ -528,14 +528,14 @@
    "speaker": "Sakuya",
    "voice": 5903,
    "jp": "その悔しさが取り憑いて\n呪いの服になりました……やて",
-   "en": ""
+   "en": "\"...and her bitter regret possessed\nit, turning it into a cursed\ngarment.\" That's what it says."
   },
   {
    "id": "0348.067",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "悔しさが取り憑いて……！\nって、こっちも\n呪いのグッズですかぁーーー！",
-   "en": ""
+   "en": "Her bitter regret possessed it...!\nWait, so this is another cursed item?!"
   },
   {
    "id": "0348.068",
@@ -543,14 +543,14 @@
    "speaker": "Sakuya",
    "voice": 5904,
    "jp": "ウチ、呪われたって事になるんか？",
-   "en": ""
+   "en": "So that means I'm cursed?"
   },
   {
    "id": "0348.069",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そう、なりますね……",
-   "en": ""
+   "en": "I... suppose so..."
   },
   {
    "id": "0348.070",
@@ -558,14 +558,14 @@
    "speaker": "Sakuya",
    "voice": 5905,
    "jp": "ウチ、なんか今\n怪盗しとうてしゃーないわ！",
-   "en": ""
+   "en": "Man, right now I'm just itching\nto go be a phantom thief!"
   },
   {
    "id": "0348.071",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "や、やっぱりそうなるんですか……",
-   "en": ""
+   "en": "I-I knew it would come to that..."
   },
   {
    "id": "0348.072",
@@ -573,14 +573,14 @@
    "speaker": "Sakuya",
    "voice": 5906,
    "jp": "ちゅーわけで、さっそく盗んでみたで！\nじゃーん、これや！",
-   "en": ""
+   "en": "So I went ahead and stole something\nalready! Ta-daaa, check it out!"
   },
   {
    "id": "0348.073",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だから咲夜さん、警察で……\nって……何ですか、それ？",
-   "en": ""
+   "en": "Like I said, Sakuya-san, you're with\nthe police... Wait... What is that?"
   },
   {
    "id": "0348.074",
@@ -588,14 +588,14 @@
    "speaker": "Sakuya",
    "voice": 5907,
    "jp": "へ？　……そう言われると\n何やろ、これ？",
-   "en": ""
+   "en": "Huh? ...Now that ya mention\nit, what is this thing?"
   },
   {
    "id": "0348.075",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何かも分からないで\n盗んでたんですか！？",
-   "en": ""
+   "en": "You stole it without even\nknowing what it is?!"
   },
   {
    "id": "0348.076",
@@ -603,14 +603,14 @@
    "speaker": "Sakuya",
    "voice": 5908,
    "jp": "怪盗は盗む事こそが生き甲斐やしな。\nうーん、難しい事はわからへんけど、\nよく見ると、何かの発信器やなこれ。",
-   "en": ""
+   "en": "Stealing's what a phantom thief lives\nfor. I dunno the tricky stuff, but it\nlooks like some kinda transmitter."
   },
   {
    "id": "0348.077",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（発信器……何に使うんだ……。）",
-   "en": ""
+   "en": "(A transmitter... What\nwould that be for...?)"
   },
   {
    "id": "0348.078",

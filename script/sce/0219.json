@@ -6,21 +6,21 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ふう、ここがヒナギクさんの\n夢の中か……）",
-   "en": ""
+   "en": "(Phew, so this is inside\nHinagiku-san's dream...)"
   },
   {
    "id": "0219.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうやら、ここは\n白皇学院みたいですね……",
-   "en": ""
+   "en": "It looks like this is Hakuo Academy..."
   },
   {
    "id": "0219.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ヒナギクさんの夢は\n白皇学院を舞台にしたもの……か）",
-   "en": ""
+   "en": "(So Hinagiku-san's dream\nis set at Hakuo Academy...)"
   },
   {
    "id": "0219.003",
@@ -28,14 +28,14 @@
    "speaker": "Hinagiku",
    "voice": 4099,
    "jp": "あら、ハヤテ君\nここにいたのね。",
-   "en": ""
+   "en": "Oh, Hayate-kun, there you are."
   },
   {
    "id": "0219.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、ヒナギクさん。",
-   "en": ""
+   "en": "Ah, Hinagiku-san."
   },
   {
    "id": "0219.005",
@@ -43,7 +43,7 @@
    "speaker": "Hinagiku",
    "voice": 4100,
    "jp": "ちょうど良かったわ\nこれから今度の大会について\n説明したかったの。",
-   "en": ""
+   "en": "Perfect timing. I wanted to explain\nabout the upcoming tournament."
   },
   {
    "id": "0219.006",
@@ -51,21 +51,21 @@
    "speaker": "Hinagiku",
    "voice": 4101,
    "jp": "みんなそろそろ来る頃だから\nハヤテ君も一緒に行きましょ。",
-   "en": ""
+   "en": "Everyone should be arriving soon,\nso come along with me, Hayate-kun."
   },
   {
    "id": "0219.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（今度の大会？）",
-   "en": ""
+   "en": "(The upcoming tournament?)"
   },
   {
    "id": "0219.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いったい、何の大会だろう……\nま、ついて行けば分かる……か）",
-   "en": ""
+   "en": "(What kind of tournament could it be...\nWell, I'll find out if I follow her, I guess.)"
   },
   {
    "id": "0219.009",
@@ -73,7 +73,7 @@
    "speaker": "Hinagiku",
    "voice": 4102,
    "jp": "みんな、集まってくれたのね。",
-   "en": ""
+   "en": "Good, everyone's here."
   },
   {
    "id": "0219.010",
@@ -81,7 +81,7 @@
    "speaker": "Nagi",
    "voice": 4120,
    "jp": "うむ、話だけは\n聞いてやろうと思ってな。",
-   "en": ""
+   "en": "Mm. I thought I'd at least hear you out."
   },
   {
    "id": "0219.011",
@@ -89,14 +89,14 @@
    "speaker": "Maria",
    "voice": 4118,
    "jp": "私は、どういう大会なのか\nちょっと興味がありますわ。",
-   "en": ""
+   "en": "I'm a little curious about what\nkind of tournament it is."
   },
   {
    "id": "0219.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ？\nお嬢様がいるのは分かるんですが\nなぜ、マリアさんがここに？",
-   "en": ""
+   "en": "Huh? I can see why Milady is here,\nbut why are you here, Maria-san?"
   },
   {
    "id": "0219.013",
@@ -104,7 +104,7 @@
    "speaker": "Hinagiku",
    "voice": 4103,
    "jp": "何をいっているの、ハヤテ君。",
-   "en": ""
+   "en": "What are you talking about, Hayate-kun?"
   },
   {
    "id": "0219.014",
@@ -112,14 +112,14 @@
    "speaker": "Hinagiku",
    "voice": 4104,
    "jp": "オープンな大会にするために\nハヤテ君がみんなに\n声をかけてくれたんじゃない。",
-   "en": ""
+   "en": "Hayate-kun, you're the one who invited\neveryone, to make it an open tournament."
   },
   {
    "id": "0219.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ぼ、僕の知らないところで\nそういうことを\nしていた設定なんですね……）",
-   "en": ""
+   "en": "(S-So the setup is that I did that\nwithout knowing about it...)"
   },
   {
    "id": "0219.016",
@@ -127,7 +127,7 @@
    "speaker": "(narrator/system)",
    "voice": 4127,
    "jp": "まぁ、他人が見ている夢に\n途中から飛び込んだら\nそういうことになる。",
-   "en": ""
+   "en": "Well, that's what happens when you jump\ninto the middle of someone else's dream."
   },
   {
    "id": "0219.017",
@@ -135,7 +135,7 @@
    "speaker": "Sakuya",
    "voice": 4124,
    "jp": "せやで、自分\nみんなを呼んでおいて\n知らぬ存ぜぬはないやろ。",
-   "en": ""
+   "en": "That's right. Ya can't call everybody here\nand then act like ya don't know nothin'."
   },
   {
    "id": "0219.018",
@@ -143,14 +143,14 @@
    "speaker": "Isumi",
    "voice": 4116,
    "jp": "……コクコク",
-   "en": ""
+   "en": "...*nod nod*"
   },
   {
    "id": "0219.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さんに伊澄さん！",
-   "en": ""
+   "en": "Sakuya-san and Isumi-san!"
   },
   {
    "id": "0219.020",
@@ -158,14 +158,14 @@
    "speaker": "Ayumu",
    "voice": 4094,
    "jp": "まぁ、具体的に何をするかは\nこれから、ヒナさんが\n説明してくれると思うよ。",
-   "en": ""
+   "en": "Well, I think Hina-san's about to explain\nwhat exactly we'll be doing, maybe?"
   },
   {
    "id": "0219.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "に、西沢さんまで……",
-   "en": ""
+   "en": "E-Even Nishizawa-san..."
   },
   {
    "id": "0219.022",
@@ -173,7 +173,7 @@
    "speaker": "Hinagiku",
    "voice": 4105,
    "jp": "それじゃ、みんな集まったようだし\n始めるわね。",
-   "en": ""
+   "en": "Well then, it looks like\neveryone's here, so let's begin."
   },
   {
    "id": "0219.023",
@@ -181,7 +181,7 @@
    "speaker": "Hinagiku",
    "voice": 4106,
    "jp": "このたび白皇学院・生徒会は、\n男女混合テニス大会を開催します！",
-   "en": ""
+   "en": "The Hakuo Academy student\ncouncil is hereby holding a\nmixed-doubles tennis tournament!"
   },
   {
    "id": "0219.024",
@@ -189,7 +189,7 @@
    "speaker": "Ayumu",
    "voice": 4095,
    "jp": "男女混合のテニス大会だって\nどうしよう、ハヤテ君！",
-   "en": ""
+   "en": "A mixed tennis tournament!\nWhat do we do, Hayate-kun?!"
   },
   {
    "id": "0219.025",
@@ -203,7 +203,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんか、目が輝いてますね、\n西沢さん……",
-   "en": ""
+   "en": "Your eyes are kind of\nsparkling, Nishizawa-san..."
   },
   {
    "id": "0219.027",
@@ -211,7 +211,7 @@
    "speaker": "Hinagiku",
    "voice": 4107,
    "jp": "当然、私も参加するつもりだし\n参加するからには、全力で試合に臨むわ！",
-   "en": ""
+   "en": "Of course, I plan to enter too,\nand if I'm entering, I'll give\nevery match everything I've got!"
   },
   {
    "id": "0219.028",
@@ -219,7 +219,7 @@
    "speaker": "Sakuya",
    "voice": 4125,
    "jp": "生徒会長さん、えらい\n気合いが入っとるな……。",
-   "en": ""
+   "en": "Madam President's sure fired up..."
   },
   {
    "id": "0219.029",
@@ -227,14 +227,14 @@
    "speaker": "Nagi",
    "voice": 4121,
    "jp": "じゃ、私はパスで。",
-   "en": ""
+   "en": "Then I'll pass."
   },
   {
    "id": "0219.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様。",
-   "en": ""
+   "en": "M-Milady."
   },
   {
    "id": "0219.031",

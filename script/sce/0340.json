@@ -30,14 +30,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これが、ナギお嬢様自慢の\nロボット……",
-   "en": ""
+   "en": "So this is Lady Nagi's\npride and joy, the robot..."
   },
   {
    "id": "0340.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、変わったところは\n特になさそうだな……",
-   "en": ""
+   "en": "But nothing seems\nparticularly out of place..."
   },
   {
    "id": "0340.002",
@@ -52,7 +52,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "じゃあ、演芸パビリオンに\nいきましょうか。",
-   "en": ""
+   "en": "Then shall we go to the\nEntertainment Pavilion?"
   },
   {
    "id": "0340.004",
@@ -60,49 +60,49 @@
    "speaker": "Isumi",
    "voice": 5810,
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "0340.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これが、ナギお嬢様自慢の\nロボット……",
-   "en": ""
+   "en": "So this is Lady Nagi's\npride and joy, the robot..."
   },
   {
    "id": "0340.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、変わったところは\n特になさそうだな……",
-   "en": ""
+   "en": "But nothing seems\nparticularly out of place..."
   },
   {
    "id": "0340.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これが、ナギお嬢様自慢の\nロボット……",
-   "en": ""
+   "en": "So this is Lady Nagi's\npride and joy, the robot..."
   },
   {
    "id": "0340.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さんが見た人影が\n伊澄さんだといいけど……",
-   "en": ""
+   "en": "I hope the figure Nishizawa-san\nsaw was Isumi-san..."
   },
   {
    "id": "0340.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん？　だれかいるぞ……",
-   "en": ""
+   "en": "Hm? Someone's there..."
   },
   {
    "id": "0340.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……って、お前は！",
-   "en": ""
+   "en": "Um... Wait, you're...!"
   },
   {
    "id": "0340.011",
@@ -110,21 +110,21 @@
    "speaker": "Tama?",
    "voice": 5828,
    "jp": "！？",
-   "en": ""
+   "en": "?!"
   },
   {
    "id": "0340.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、ま、待てーーー！！",
-   "en": ""
+   "en": "Ah, h-hey, waaait!!"
   },
   {
    "id": "0340.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（演芸パビリオンの方に\n走っていったぞ……）",
-   "en": ""
+   "en": "(He ran off toward the\nEntertainment Pavilion...)"
   },
   {
    "id": "0340.014",

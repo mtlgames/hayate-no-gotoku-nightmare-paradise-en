@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 3916,
    "jp": "お話って……一体なんですか？",
-   "en": ""
+   "en": "What did you want to talk about...?"
   },
   {
    "id": "0215.001",
@@ -15,7 +15,7 @@
    "speaker": "Maria",
    "voice": 3936,
    "jp": "もちろん、このお城で起きている、\n一連の事件のことですわ。",
-   "en": ""
+   "en": "The series of incidents happening\nin this castle, of course."
   },
   {
    "id": "0215.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 3964,
    "jp": "あ、それなんですが、\nこの城には、亡霊が……。",
-   "en": ""
+   "en": "Ah, about that, there's\na ghost in this castle..."
   },
   {
    "id": "0215.003",
@@ -31,7 +31,7 @@
    "speaker": "Maria",
    "voice": 3967,
    "jp": "居ませんわ。",
-   "en": ""
+   "en": "There isn't."
   },
   {
    "id": "0215.004",
@@ -47,7 +47,7 @@
    "speaker": "Maria",
    "voice": 3968,
    "jp": "亡霊どころか、\nそもそも事件などでは\nなかったんです。",
-   "en": ""
+   "en": "Far from a ghost, there was\nnever any case to begin with."
   },
   {
    "id": "0215.006",
@@ -55,7 +55,7 @@
    "speaker": "Hayate",
    "voice": 3919,
    "jp": "ど、どういうことですか？",
-   "en": ""
+   "en": "Wh-What do you mean?"
   },
   {
    "id": "0215.007",
@@ -63,7 +63,7 @@
    "speaker": "Maria",
    "voice": 3938,
    "jp": "……謎はすべて解けた、\nということです。",
-   "en": ""
+   "en": "...I mean that every\nmystery has been solved."
   },
   {
    "id": "0215.008",
@@ -71,7 +71,7 @@
    "speaker": "Hayate",
    "voice": 3920,
    "jp": "本当ですか！？\n……と、とりあえずお嬢様を\n呼んできます！",
-   "en": ""
+   "en": "Really?! ...F-For now, I'll go call Milady!"
   },
   {
    "id": "0215.009",
@@ -79,7 +79,7 @@
    "speaker": "Maria",
    "voice": 3969,
    "jp": "その様子では、\nまだわかっていないようですわね。",
-   "en": ""
+   "en": "From the look of it, you\nstill haven't figured it out."
   },
   {
    "id": "0215.010",
@@ -95,7 +95,7 @@
    "speaker": "Maria",
    "voice": 3970,
    "jp": "では、順を追って説明しましょう。",
-   "en": ""
+   "en": "Then let me explain it step by step."
   },
   {
    "id": "0215.012",
@@ -103,7 +103,7 @@
    "speaker": "Maria",
    "voice": 3941,
    "jp": "今にして思えば、\n最初からおかしい点は\nあったのですけれど……。",
-   "en": ""
+   "en": "Looking back now, there were strange\npoints right from the start..."
   },
   {
    "id": "0215.013",
@@ -111,7 +111,7 @@
    "speaker": "Hayate",
    "voice": 3922,
    "jp": "最初から……ですか？",
-   "en": ""
+   "en": "From the start...?"
   },
   {
    "id": "0215.014",
@@ -119,7 +119,7 @@
    "speaker": "Maria",
    "voice": 3942,
    "jp": "えぇ。\nそれに、どのケースも\n物理的にムリがあるんです。",
-   "en": ""
+   "en": "Yes. And every one of the\ncases is physically impossible."
   },
   {
    "id": "0215.015",
@@ -135,7 +135,7 @@
    "speaker": "Maria",
    "voice": 3943,
    "jp": "それこそ、亡霊の仕業じゃないと\n不可能に思えるくらいに……。",
-   "en": ""
+   "en": "So much so that it seems impossible\nunless it really was the work of a ghost..."
   },
   {
    "id": "0215.017",
@@ -143,7 +143,7 @@
    "speaker": "Hayate",
    "voice": 3923,
    "jp": "ち、違うんですか……？",
-   "en": ""
+   "en": "I-It wasn't...?"
   },
   {
    "id": "0215.018",
@@ -151,7 +151,7 @@
    "speaker": "Maria",
    "voice": 3944,
    "jp": "えぇ。亡霊の仕業だとすると、\n絶対にあり得ないことがあるんです。",
-   "en": ""
+   "en": "No. If it were a ghost's doing,\nthere's one thing that absolutely\ncouldn't have happened."
   },
   {
    "id": "0215.019",
@@ -159,7 +159,7 @@
    "speaker": "Hayate",
    "voice": 3924,
    "jp": "そ、それは一体……？",
-   "en": ""
+   "en": "Wh-What on earth is that...?"
   },
   {
    "id": "0215.020",
@@ -167,7 +167,7 @@
    "speaker": "Maria",
    "voice": 3945,
    "jp": "まだ、わかりませんか？\n……ナギのことですわ。",
-   "en": ""
+   "en": "You still don't see it? ...I mean Nagi."
   },
   {
    "id": "0215.021",
@@ -175,7 +175,7 @@
    "speaker": "Hayate",
    "voice": 3925,
    "jp": "お嬢様……？\n……あ！",
-   "en": ""
+   "en": "Milady...? ...Ah!"
   },
   {
    "id": "0215.022",
@@ -183,7 +183,7 @@
    "speaker": "Maria",
    "voice": 3946,
    "jp": "こんな事件が起きてるんです。\n普段のナギだったら、私たちのそばを\n離れるわけがありません。",
-   "en": ""
+   "en": "With something like this going on, the\nusual Nagi would never leave our side."
   },
   {
    "id": "0215.023",
@@ -191,7 +191,7 @@
    "speaker": "Hayate",
    "voice": 3926,
    "jp": "そう言えば、\nさっきもリビングに一人だったのに、\n怖がってなかったですね……。",
-   "en": ""
+   "en": "Come to think of it, earlier she\nwas all alone in the living room,\nbut she wasn't scared at all..."
   },
   {
    "id": "0215.024",
@@ -199,7 +199,7 @@
    "speaker": "Maria",
    "voice": 3947,
    "jp": "つまり、ナギは事件の真相を\n知っている……。\nだから、怖がっていなかった。",
-   "en": ""
+   "en": "In other words, Nagi knows\nthe truth behind this case...\nThat's why she wasn't scared."
   },
   {
    "id": "0215.025",
@@ -207,7 +207,7 @@
    "speaker": "Maria",
    "voice": 3948,
    "jp": "ナギが誘拐犯とも\n思えませんし、必然的に\n導き出される答えは……。",
-   "en": ""
+   "en": "And I can't imagine Nagi is the kidnapper,\nso the answer we inevitably arrive at is..."
   },
   {
    "id": "0215.026",
@@ -215,7 +215,7 @@
    "speaker": "Hayate",
    "voice": 3927,
    "jp": "ということは、\nまさか、お嬢様の狂言……？",
-   "en": ""
+   "en": "So that means... don't tell\nme Milady staged it all...?"
   },
   {
    "id": "0215.027",
@@ -223,7 +223,7 @@
    "speaker": "Maria",
    "voice": 3971,
    "jp": "……えぇ。\n詳しくは、そこに居る方に\nお聞きしましょう。",
-   "en": ""
+   "en": "...Yes. For the details, let's ask\nthe person standing right there."
   },
   {
    "id": "0215.028",
@@ -239,7 +239,7 @@
    "speaker": "Hinagiku",
    "voice": 3934,
    "jp": "ばれてたんですね。",
-   "en": ""
+   "en": "So you saw through it."
   },
   {
    "id": "0215.030",
@@ -255,7 +255,7 @@
    "speaker": "Maria",
    "voice": 3950,
    "jp": "大体、ヒナギクさん程の人を\nあっさり連れ去るなんて、\n普通の人には不可能ですわ。",
-   "en": ""
+   "en": "For starters, snatching away someone\nlike Hinagiku-san that easily would\nbe impossible for an ordinary person."
   },
   {
    "id": "0215.032",
@@ -263,7 +263,7 @@
    "speaker": "Maria",
    "voice": 3951,
    "jp": "……まぁ、高い戦闘力を持った\n顔見知りの犯行、\nという可能性もありましたけど。",
-   "en": ""
+   "en": "...Well, it could also have been\nthe work of an acquaintance\nwith formidable combat skills."
   },
   {
    "id": "0215.033",
@@ -271,7 +271,7 @@
    "speaker": "Hayate",
    "voice": 3930,
    "jp": "何で僕を見るんですか！",
-   "en": ""
+   "en": "Why are you looking at me?!"
   },
   {
    "id": "0215.034",
@@ -279,7 +279,7 @@
    "speaker": "Maria",
    "voice": 3972,
    "jp": "……冗談はさておき、詳しい話を\n聞かせていただきましょうか？\nヒナギクさん？",
-   "en": ""
+   "en": "...Jokes aside, shall we hear\nthe details, Hinagiku-san?"
   },
   {
    "id": "0215.035",
@@ -287,7 +287,7 @@
    "speaker": "Hinagiku",
    "voice": 3935,
    "jp": "ふぅ。\nマリアさんには、敵いませんね。",
-   "en": ""
+   "en": "*sigh*. I'm no match for you, Maria-san."
   },
   {
    "id": "0215.036",
@@ -295,7 +295,7 @@
    "speaker": "Hayate",
    "voice": 3931,
    "jp": "あ、お嬢様！　そう言えば、\nこんな事件が起きてるのに、\nほとんど怖がっていませんね！",
-   "en": ""
+   "en": "Ah, Milady! Come to think of it, even with\nall this going on, she's hardly scared at all!"
   },
   {
    "id": "0215.037",
@@ -303,7 +303,7 @@
    "speaker": "Maria",
    "voice": 3953,
    "jp": "えぇ。\n普段のナギだったら、\n私たちのそばから離れないはず……。",
-   "en": ""
+   "en": "Yes. The usual Nagi would\nnever leave our side..."
   },
   {
    "id": "0215.038",
@@ -311,7 +311,7 @@
    "speaker": "Hayate",
    "voice": 3932,
    "jp": "さっきのリビングの一件は、\nそれを確かめるためだったんですね。",
-   "en": ""
+   "en": "So that business with the living\nroom earlier was to confirm that."
   },
   {
    "id": "0215.039",
@@ -319,7 +319,7 @@
    "speaker": "Maria",
    "voice": 3954,
    "jp": "その通りです。\n予想通りナギは、リビングに\n一人ぼっちでも平然としていました。",
-   "en": ""
+   "en": "Exactly. Just as I expected,\nNagi was perfectly calm even\nall alone in the living room."
   },
   {
    "id": "0215.040",
@@ -327,7 +327,7 @@
    "speaker": "Maria",
    "voice": 3955,
    "jp": "従って、ナギは事件の真相を\n知っている可能性が高い、\nということになります。",
-   "en": ""
+   "en": "Therefore, it's highly likely that Nagi\nknows the truth behind this case."
   },
   {
    "id": "0215.041",
@@ -335,7 +335,7 @@
    "speaker": "Hayate",
    "voice": 3933,
    "jp": "つまり、お嬢様の狂言……？",
-   "en": ""
+   "en": "In other words, Milady staged it all...?"
   },
   {
    "id": "0215.042",
@@ -343,7 +343,7 @@
    "speaker": "Maria",
    "voice": 3956,
    "jp": "……まさか、ナギが\n誘拐犯のわけもありませんしね。",
-   "en": ""
+   "en": "...After all, there's no way\nNagi would be the kidnapper."
   },
   {
    "id": "0215.043",
@@ -351,7 +351,7 @@
    "speaker": "Maria",
    "voice": 3957,
    "jp": "……詳しくは、そこに居る方に\nお聞きしましょうか。",
-   "en": ""
+   "en": "...For the details, shall we ask\nthe person standing right there?"
   },
   {
    "id": "0215.044",
@@ -367,7 +367,7 @@
    "speaker": "Isumi",
    "voice": 3966,
    "jp": "あ、これはその……\nオロオロ……。",
-   "en": ""
+   "en": "Ah, this is, um... *flustered*..."
   },
   {
    "id": "0215.046",
@@ -383,7 +383,7 @@
    "speaker": "Maria",
    "voice": 3959,
    "jp": "何ですか、それは？\n人の話は、マジメに聞いてください。",
-   "en": ""
+   "en": "What is that supposed to be? Please\nlisten seriously when people are talking."
   },
   {
    "id": "0215.048",
@@ -391,13 +391,13 @@
    "speaker": "Hayate",
    "voice": 3866,
    "jp": "すみません……。",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "0215.049",
    "form": "msg",
    "jp": "（怒られちゃった……。）",
-   "en": ""
+   "en": "(I got scolded...)"
   },
   {
    "id": "0215.050",
@@ -405,13 +405,13 @@
    "speaker": "Maria",
    "voice": 3960,
    "jp": "余計な茶々は、\n入れないでくれませんか？",
-   "en": ""
+   "en": "Would you mind not butting\nin with pointless remarks?"
   },
   {
    "id": "0215.051",
    "form": "msg",
    "jp": "（あれ？　違った？）",
-   "en": ""
+   "en": "(Huh? Wrong answer?)"
   },
   {
    "id": "0215.052",
@@ -419,13 +419,13 @@
    "speaker": "Maria",
    "voice": 3961,
    "jp": "ハヤテ君。\nいきなり核心をつくのは、\nルール違反ですわ。",
-   "en": ""
+   "en": "Hayate-kun. Jumping straight to the\nheart of the matter is against the rules."
   },
   {
    "id": "0215.053",
    "form": "msg",
    "jp": "（あ、あれ？\n少し早かったのかな？）",
-   "en": ""
+   "en": "(H-Huh? Was that a bit too early?)"
   }
  ]
 }

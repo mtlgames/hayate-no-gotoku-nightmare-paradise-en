@@ -7,7 +7,7 @@
    "speaker": "Hinagiku",
    "voice": 6185,
    "jp": "お、落ちちゃう！\nた、高いところは、だ、ダメ……",
-   "en": ""
+   "en": "I-I'm gonna fall! H-Heights\nare... n-no good..."
   },
   {
    "id": "0364.001",
@@ -15,7 +15,7 @@
    "speaker": "Ayumu",
    "voice": 6178,
    "jp": "ハヤテ君、私たち絶体絶命かなっ！",
-   "en": ""
+   "en": "Hayate-kun, we're in a\nreal pinch here, I guess!"
   },
   {
    "id": "0364.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 6181,
    "jp": "ヒナギクさんと西沢さんを\n助けなきゃいけないのに……\nこれじゃ防戦一方だ……",
-   "en": ""
+   "en": "I have to save Hinagiku-san\nand Nishizawa-san, but... all\nI can do is defend like this..."
   },
   {
    "id": "0364.003",
@@ -31,7 +31,7 @@
    "speaker": "Hayate",
    "voice": 6156,
    "jp": "だけど……\n相手は巨大ロボット……",
-   "en": ""
+   "en": "But... my opponent is a giant robot..."
   },
   {
    "id": "0364.004",
@@ -39,7 +39,7 @@
    "speaker": "Hayate",
    "voice": 6157,
    "jp": "どうすれば……！？",
-   "en": ""
+   "en": "What should I do...?!"
   },
   {
    "id": "0364.005",
@@ -55,19 +55,19 @@
    "speaker": "Ayumu",
    "voice": 6179,
    "jp": "た、助けてほしいかな……",
-   "en": ""
+   "en": "I-I'd kinda like some help, maybe..."
   },
   {
    "id": "0364.007",
    "form": "msg",
    "jp": "（まずは、どちらかを\n助け出すところからだ……）",
-   "en": ""
+   "en": "(First, I have to rescue one of them...)"
   },
   {
    "id": "0364.008",
    "form": "msg",
    "jp": "（問題は、どっちから\n助け出すか……）",
-   "en": ""
+   "en": "(The question is, which\none to rescue first...)"
   },
   {
    "id": "0364.009",
@@ -75,7 +75,7 @@
    "speaker": "Hayate",
    "voice": 4512,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0364.010",
@@ -83,7 +83,7 @@
    "speaker": "Hayate",
    "voice": 6182,
    "jp": "よしっ！\nここは、名探偵の助手として\nヒナギクさんから助けます！！",
-   "en": ""
+   "en": "All right! As the great detective's\nassistant, I'll save Hinagiku-san first!!"
   },
   {
    "id": "0364.011",
@@ -91,7 +91,7 @@
    "speaker": "Hayate",
    "voice": 6161,
    "jp": "でやあああーーーーー！！！",
-   "en": ""
+   "en": "Hyaaaaaah!!!"
   },
   {
    "id": "0364.012",
@@ -99,7 +99,7 @@
    "speaker": "Isumi",
    "voice": 6172,
    "jp": "まぁ……！",
-   "en": ""
+   "en": "My...!"
   },
   {
    "id": "0364.013",
@@ -107,7 +107,7 @@
    "speaker": "Hinagiku",
    "voice": 6187,
    "jp": "と、飛んだ……！",
-   "en": ""
+   "en": "H-He jumped...!"
   },
   {
    "id": "0364.014",
@@ -115,7 +115,7 @@
    "speaker": "Hayate",
    "voice": 6162,
    "jp": "必殺……シャイニングストライク\n執事キーーーック！",
-   "en": ""
+   "en": "Special move... Shining\nStrike Butler Kiiiick!"
   },
   {
    "id": "0364.015",
@@ -123,7 +123,7 @@
    "speaker": "Hayate",
    "voice": 6163,
    "jp": "…………くっ！？",
-   "en": ""
+   "en": "......Kh?!"
   },
   {
    "id": "0364.016",
@@ -131,7 +131,7 @@
    "speaker": "(enemy)",
    "voice": 6151,
    "jp": "フフフフ……",
-   "en": ""
+   "en": "Heh heh heh heh..."
   },
   {
    "id": "0364.017",
@@ -139,7 +139,7 @@
    "speaker": "Hayate",
    "voice": 6164,
    "jp": "くっ……だめ、なのか！？",
-   "en": ""
+   "en": "Kh... It's no good?!"
   },
   {
    "id": "0364.018",
@@ -147,7 +147,7 @@
    "speaker": "(enemy)",
    "voice": 6152,
    "jp": "そんなキック\nこの鋼鉄製のボディに効果……",
-   "en": ""
+   "en": "A kick like that won't\nwork on this steel body..."
   },
   {
    "id": "0364.019",
@@ -155,7 +155,7 @@
    "speaker": "(enemy)",
    "voice": 6153,
    "jp": "あれ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0364.020",
@@ -163,7 +163,7 @@
    "speaker": "(enemy)",
    "voice": 6154,
    "jp": "か、胴体が折れたぁぁぁーー！",
-   "en": ""
+   "en": "M-My torso snappeeed!"
   },
   {
    "id": "0364.021",
@@ -171,7 +171,7 @@
    "speaker": "Hinagiku",
    "voice": 6188,
    "jp": "あ…………！",
-   "en": ""
+   "en": "Ah......!"
   },
   {
    "id": "0364.022",
@@ -179,7 +179,7 @@
    "speaker": "Ayumu",
    "voice": 6180,
    "jp": "な、何がおこったのかな！",
-   "en": ""
+   "en": "Wh-What just happened, I wonder?!"
   },
   {
    "id": "0364.023",
@@ -187,7 +187,7 @@
    "speaker": "Hayate",
    "voice": 6165,
    "jp": "いけないっ！　このままだと\n二人とも落ちてしまう！！",
-   "en": ""
+   "en": "Oh no! At this rate, they'll both fall!!"
   },
   {
    "id": "0364.024",
@@ -195,7 +195,7 @@
    "speaker": "Hayate",
    "voice": 6166,
    "jp": "二人を助けないと！",
-   "en": ""
+   "en": "I have to save them both!"
   },
   {
    "id": "0364.025",
@@ -203,7 +203,7 @@
    "speaker": "Hayate",
    "voice": 6183,
    "jp": "よしっ！\nここは、名探偵の助手として\n西沢さんから助けます！！",
-   "en": ""
+   "en": "All right! As the great detective's\nassistant, I'll save Nishizawa-san first!!"
   },
   {
    "id": "0364.026",
@@ -211,7 +211,7 @@
    "speaker": "Hayate",
    "voice": 6161,
    "jp": "でやあああーーーーー！！！",
-   "en": ""
+   "en": "Hyaaaaaah!!!"
   },
   {
    "id": "0364.027",
@@ -219,7 +219,7 @@
    "speaker": "Isumi",
    "voice": 6172,
    "jp": "まぁ……！",
-   "en": ""
+   "en": "My...!"
   },
   {
    "id": "0364.028",
@@ -227,7 +227,7 @@
    "speaker": "Hinagiku",
    "voice": 6187,
    "jp": "と、飛んだ……！",
-   "en": ""
+   "en": "H-He jumped...!"
   },
   {
    "id": "0364.029",
@@ -235,7 +235,7 @@
    "speaker": "Hayate",
    "voice": 6162,
    "jp": "必殺……シャイニングストライク\n執事キーーーック！",
-   "en": ""
+   "en": "Special move... Shining\nStrike Butler Kiiiick!"
   },
   {
    "id": "0364.030",
@@ -243,7 +243,7 @@
    "speaker": "Hayate",
    "voice": 6163,
    "jp": "…………くっ！？",
-   "en": ""
+   "en": "......Kh?!"
   },
   {
    "id": "0364.031",
@@ -251,7 +251,7 @@
    "speaker": "(enemy)",
    "voice": 6151,
    "jp": "フフフフ……",
-   "en": ""
+   "en": "Heh heh heh heh..."
   },
   {
    "id": "0364.032",
@@ -259,7 +259,7 @@
    "speaker": "Hayate",
    "voice": 6164,
    "jp": "くっ……だめ、なのか！？",
-   "en": ""
+   "en": "Kh... It's no good?!"
   },
   {
    "id": "0364.033",
@@ -267,7 +267,7 @@
    "speaker": "(enemy)",
    "voice": 6152,
    "jp": "そんなキック\nこの鋼鉄製のボディに効果……",
-   "en": ""
+   "en": "A kick like that won't\nwork on this steel body..."
   },
   {
    "id": "0364.034",
@@ -275,7 +275,7 @@
    "speaker": "(enemy)",
    "voice": 6153,
    "jp": "あれ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0364.035",
@@ -283,7 +283,7 @@
    "speaker": "(enemy)",
    "voice": 6154,
    "jp": "か、胴体が折れたぁぁぁーー！",
-   "en": ""
+   "en": "M-My torso snappeeed!"
   },
   {
    "id": "0364.036",
@@ -291,7 +291,7 @@
    "speaker": "Hinagiku",
    "voice": 6188,
    "jp": "あ…………！",
-   "en": ""
+   "en": "Ah......!"
   },
   {
    "id": "0364.037",
@@ -299,7 +299,7 @@
    "speaker": "Ayumu",
    "voice": 6180,
    "jp": "な、何がおこったのかな！",
-   "en": ""
+   "en": "Wh-What just happened, I wonder?!"
   },
   {
    "id": "0364.038",
@@ -307,7 +307,7 @@
    "speaker": "Hayate",
    "voice": 6165,
    "jp": "いけないっ！　このままだと\n二人とも落ちてしまう！！",
-   "en": ""
+   "en": "Oh no! At this rate, they'll both fall!!"
   },
   {
    "id": "0364.039",
@@ -315,19 +315,19 @@
    "speaker": "Hayate",
    "voice": 6166,
    "jp": "二人を助けないと！",
-   "en": ""
+   "en": "I have to save them both!"
   },
   {
    "id": "0364.040",
    "form": "msg",
    "jp": "（ヒナギクさんか……西沢さんか\nもう少し考えよう……。）",
-   "en": ""
+   "en": "(Hinagiku-san... or Nishizawa-san...\nLet me think a little more...)"
   },
   {
    "id": "0364.041",
    "form": "msg",
    "jp": "（落ち着け、今は\nどちらを助けるかを考えるんだ……）",
-   "en": ""
+   "en": "(Calm down. Right now, I need\nto decide which one to save...)"
   }
  ]
 }

@@ -5,19 +5,19 @@
    "id": "0188.n00",
    "form": "place",
    "jp": "南廊下\n",
-   "en": ""
+   "en": "South Corridor"
   },
   {
    "id": "0188.n01",
    "form": "place",
    "jp": "南棟・小部屋\n",
-   "en": ""
+   "en": "South Wing: Small Room"
   },
   {
    "id": "0188.n02",
    "form": "place",
    "jp": "南棟・大部屋\n",
-   "en": ""
+   "en": "South Wing: Large Room"
   },
   {
    "id": "0188.n03",
@@ -30,14 +30,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ、はぁ、はぁ……。\n逃げられたか……。\n一体、あの人影は何者だろう？",
-   "en": ""
+   "en": "*pant*, *pant*... It got away... Who\non earth was that shadowy figure?"
   },
   {
    "id": "0188.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "亡霊……？\nでも、もし本当に亡霊なら\n足音はしないよな……。",
-   "en": ""
+   "en": "A ghost...? But if it really were a\nghost, it wouldn't make footsteps..."
   },
   {
    "id": "0188.002",
@@ -53,14 +53,14 @@
    "speaker": "Nagi",
    "voice": 3629,
    "jp": "ハヤテ！　無事か！？",
-   "en": ""
+   "en": "Hayate! Are you all right?!"
   },
   {
    "id": "0188.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えぇ。僕は大丈夫です。\n……ただ、さっきの影には\n逃げられてしまいました。",
-   "en": ""
+   "en": "Yes. I'm fine. ...But that\nshadow got away from me."
   },
   {
    "id": "0188.005",
@@ -68,7 +68,7 @@
    "speaker": "Nagi",
    "voice": 3630,
    "jp": "いや、気にするな。\nそれより、お前まで居なくなるかと、\n少し心配したぞ。",
-   "en": ""
+   "en": "No, don't worry about it. More\nimportantly, I was a little\nworried you'd disappear too."
   },
   {
    "id": "0188.006",
@@ -83,14 +83,14 @@
    "speaker": "Maria",
    "voice": 3613,
    "jp": "それにしても、\nハヤテ君から逃げ切るなんて……。\nただ者ではありませんね。",
-   "en": ""
+   "en": "Still, to outrun Hayate-kun...\nThat was no ordinary person."
   },
   {
    "id": "0188.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あの影は、\n犯人なんでしょうか？\nそれとも、亡霊なんでしょうか……？",
-   "en": ""
+   "en": "...Was that shadow the\nculprit? Or was it a ghost...?"
   },
   {
    "id": "0188.009",
@@ -106,14 +106,14 @@
    "speaker": "Maria",
    "voice": 3614,
    "jp": "ハヤテ君。ちょっといいですか？",
-   "en": ""
+   "en": "Hayate-kun. Do you have a moment?"
   },
   {
    "id": "0188.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　あ、はい！",
-   "en": ""
+   "en": "Huh? Ah, yes!"
   },
   {
    "id": "0188.012",
@@ -121,14 +121,14 @@
    "speaker": "Maria",
    "voice": 3615,
    "jp": "（試したいことがあります。\nしばらく、何も言わずに\n聞いていてください。）",
-   "en": ""
+   "en": "(There's something I want to\ntry. Please just listen for a\nwhile without saying anything.)"
   },
   {
    "id": "0188.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？\nそれは、どういう……？",
-   "en": ""
+   "en": "Huh? What do you mean...?"
   },
   {
    "id": "0188.014",
@@ -136,7 +136,7 @@
    "speaker": "Nagi",
    "voice": 3631,
    "jp": "こら！　二人で何を\nこそこそ話しているのだ！",
-   "en": ""
+   "en": "Hey! What are you two whispering about?!"
   },
   {
    "id": "0188.015",
@@ -144,7 +144,7 @@
    "speaker": "Maria",
    "voice": 3616,
    "jp": "ふふ。何でもありませんわ。\nそれよりナギ、早く皆さんを\n探さなくてはいけませんね。",
-   "en": ""
+   "en": "Hehe. It's nothing at all. More importantly,\nNagi, we have to hurry and find everyone."
   },
   {
    "id": "0188.016",
@@ -152,7 +152,7 @@
    "speaker": "Nagi",
    "voice": 3632,
    "jp": "あぁ、わかっている。",
-   "en": ""
+   "en": "Yes, I know."
   },
   {
    "id": "0188.017",
@@ -160,7 +160,7 @@
    "speaker": "Maria",
    "voice": 3617,
    "jp": "とりあえず、予定通り\nこれから南棟への調査に向かいます。",
-   "en": ""
+   "en": "For now, as planned, we'll go\ninvestigate the South Wing."
   },
   {
    "id": "0188.018",
@@ -176,7 +176,7 @@
    "speaker": "Maria",
    "voice": 3618,
    "jp": "ただ、先ほどの人影が\n潜んでいるかも知れません。\nですので、安全とわかるまで……。",
-   "en": ""
+   "en": "However, that shadowy figure\nfrom earlier may be hiding there.\nSo until we know it's safe..."
   },
   {
    "id": "0188.020",
@@ -184,7 +184,7 @@
    "speaker": "Nagi",
    "voice": 3633,
    "jp": "……リビングに居ろ、と言うのだろ？",
-   "en": ""
+   "en": "...I'm to stay in the living room, you mean?"
   },
   {
    "id": "0188.021",
@@ -192,7 +192,7 @@
    "speaker": "Maria",
    "voice": 3619,
    "jp": "さすがナギ。\n話が早いですわね。",
-   "en": ""
+   "en": "That's Nagi for you. You catch on quickly."
   },
   {
    "id": "0188.022",
@@ -200,21 +200,21 @@
    "speaker": "Nagi",
    "voice": 3634,
    "jp": "当然だ！\nよし、では早速行くぞ、ハヤテ。",
-   "en": ""
+   "en": "Of course! Right, then\nlet's go at once, Hayate."
   },
   {
    "id": "0188.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、はい！",
-   "en": ""
+   "en": "Ah, yes!"
   },
   {
    "id": "0188.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん。\nさっきのは一体……？",
-   "en": ""
+   "en": "Maria-san. What on earth\nwas that just now...?"
   },
   {
    "id": "0188.025",
@@ -222,21 +222,21 @@
    "speaker": "Maria",
    "voice": 3622,
    "jp": "気になります？",
-   "en": ""
+   "en": "Curious?"
   },
   {
    "id": "0188.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "もちろんですよ。\nいきなり、何も言うな、\nなんて言われて……。",
-   "en": ""
+   "en": "Of course I am. Suddenly being\ntold not to say anything..."
   },
   {
    "id": "0188.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……もしかして、\n何かわかったんですか？",
-   "en": ""
+   "en": "...Could it be that you've\nfigured something out?"
   },
   {
    "id": "0188.028",
@@ -244,14 +244,14 @@
    "speaker": "Maria",
    "voice": 3623,
    "jp": "ふふ。それは内緒です。\nもう少し、確証が得られたら\nお話しますわ。",
-   "en": ""
+   "en": "Hehe. That's a secret. I'll tell you\nonce I have a little more proof."
   },
   {
    "id": "0188.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……な、なんだろう一体……。）",
-   "en": ""
+   "en": "(...Wh-What on earth is going on...?)"
   },
   {
    "id": "0188.030",
@@ -259,14 +259,14 @@
    "speaker": "Maria",
    "voice": 3624,
    "jp": "そのためにも、\nまだ調べる必要があるんです。",
-   "en": ""
+   "en": "And to get it, we still need to investigate."
   },
   {
    "id": "0188.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……えっと、僕はどうすれば\nいいんでしょう？",
-   "en": ""
+   "en": "...Um, what should I do, then?"
   },
   {
    "id": "0188.032",
@@ -274,21 +274,21 @@
    "speaker": "Maria",
    "voice": 3625,
    "jp": "私は、この辺りを調べますわ。\nハヤテ君はお部屋のほうをどうぞ。",
-   "en": ""
+   "en": "I'll investigate around here.\nHayate-kun, please take the rooms."
   },
   {
    "id": "0188.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、はい。",
-   "en": ""
+   "en": "Ah, okay."
   },
   {
    "id": "0188.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……何だろう？\nさっきからなぜか、\n迫力ある笑顔……？）",
-   "en": ""
+   "en": "(...What is it? For some reason, her smile\nhas been really intense for a while now...)"
   },
   {
    "id": "0188.035",
@@ -296,14 +296,14 @@
    "speaker": "Maria",
    "voice": 3626,
    "jp": "……何か言いましたか？\nハヤテ君……？",
-   "en": ""
+   "en": "...Did you say something, Hayate-kun...?"
   },
   {
    "id": "0188.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ、何も！\n……そ、それじゃ、行ってきます！",
-   "en": ""
+   "en": "N-No, nothing! ...W-Well then, I'm off!"
   },
   {
    "id": "0188.037",
@@ -318,7 +318,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（何か考えてるみたいだ……。\n邪魔しちゃ悪いな。）",
-   "en": ""
+   "en": "(She seems to be thinking about\nsomething... I shouldn't disturb her.)"
   }
  ]
 }

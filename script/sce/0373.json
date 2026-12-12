@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん、一人で\n大丈夫なんでしょうか……。",
-   "en": ""
+   "en": "I wonder if Maria-san is\nall right on her own..."
   },
   {
    "id": "0373.001",
@@ -14,7 +14,7 @@
    "speaker": "Nagi",
    "voice": 6490,
    "jp": "ま、マリアなら大丈夫だ。\n大丈夫に決まってるではないか。\nな、何を無駄な心配しているのだ？",
-   "en": ""
+   "en": "M-Maria will be fine. Of course\nshe'll be fine. Wh-Why are you\nwasting your time worrying?"
   },
   {
    "id": "0373.002",
@@ -22,7 +22,7 @@
    "speaker": "Ayumu",
    "voice": 6477,
    "jp": "……ナギちゃん、声が震えてるよ？\n寒いのかな？",
-   "en": ""
+   "en": "...Nagi-chan, your voice is shaking,\nyou know? Are you cold, maybe?"
   },
   {
    "id": "0373.003",
@@ -30,7 +30,7 @@
    "speaker": "Nagi",
    "voice": 6491,
    "jp": "う、うるさいっ！\n私はどこかの小動物みたいに\n震えてなんかいないぞっ！",
-   "en": ""
+   "en": "Sh-Shut up! I'm not shaking like a\ncertain small animal I could name!"
   },
   {
    "id": "0373.004",
@@ -38,7 +38,7 @@
    "speaker": "Hinagiku",
    "voice": 6484,
    "jp": "薄暗いところでマリアさんと\n離れるのが怖いんじゃないの？　ナギ",
-   "en": ""
+   "en": "Aren't you just scared of being apart from\nMaria-san somewhere this dark, Nagi?"
   },
   {
    "id": "0373.005",
@@ -46,7 +46,7 @@
    "speaker": "Nagi",
    "voice": 6492,
    "jp": "う、うるさいうるさいっ！",
-   "en": ""
+   "en": "Sh-Shut up, shut up!"
   },
   {
    "id": "0373.006",
@@ -54,7 +54,7 @@
    "speaker": "Nagi",
    "voice": 6493,
    "jp": "こ、怖がってなどいないぞっ。\nこ、この三千院ファミリーのボスが\nこの程度の闇を恐れるはずが……。\n",
-   "en": ""
+   "en": "I-I'm not scared. Th-The boss of the\nSanzenin Family could never be afraid\nof a little darkness like this..."
   },
   {
    "id": "0373.007",
@@ -62,7 +62,7 @@
    "speaker": "Ayumu",
    "voice": 6478,
    "jp": "とか言いながら、ハヤテ君の手を\nず〜っと握りっぱなしなのは\nどうしてかなっ！？",
-   "en": ""
+   "en": "Then why are you holding on to\nHayate-kun's hand the whoooole\ntime while you say that, I wonder?!"
   },
   {
    "id": "0373.008",
@@ -70,21 +70,21 @@
    "speaker": "Nagi",
    "voice": 6494,
    "jp": "うっ……！",
-   "en": ""
+   "en": "Urk...!"
   },
   {
    "id": "0373.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様、マリアさんがいないと\nやっぱり不安なんだろうな。\nなんとかして雰囲気を変えなきゃ……。）",
-   "en": ""
+   "en": "(Milady must feel uneasy\nwithout Maria-san. I have to\nlighten the mood somehow...)"
   },
   {
    "id": "0373.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……そうだ。\nお嬢様、ここでゲームでも\nしてみませんか？",
-   "en": ""
+   "en": "...I know. Milady, why\ndon't we play a game here?"
   },
   {
    "id": "0373.011",
@@ -92,14 +92,14 @@
    "speaker": "Nagi",
    "voice": 6495,
    "jp": "さ、さすがだなハヤテ！\nこんなところにまで携帯ゲーム機を\n持ってきているとは！",
-   "en": ""
+   "en": "A-As expected of you, Hayate!\nYou even brought a handheld game\nconsole all the way out here!"
   },
   {
    "id": "0373.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、そういうゲームじゃなくって\nその……両足でぴょんぴょん跳ねて\n進む、なんてどうですか？",
-   "en": ""
+   "en": "No, not that kind of game. Um... How about\nwe move forward by hopping on both feet?"
   },
   {
    "id": "0373.013",
@@ -107,7 +107,7 @@
    "speaker": "Nagi",
    "voice": 6496,
    "jp": "……なんなのだ、それは。\nそれのどこがゲームなのだ？",
-   "en": ""
+   "en": "...What is that? How is that a game?"
   },
   {
    "id": "0373.014",
@@ -115,7 +115,7 @@
    "speaker": "Hinagiku",
    "voice": 6485,
    "jp": "ハヤテ君……急にどうしたの？",
-   "en": ""
+   "en": "Hayate-kun... what's gotten\ninto you all of a sudden?"
   },
   {
    "id": "0373.015",
@@ -123,35 +123,35 @@
    "speaker": "Ayumu",
    "voice": 6479,
    "jp": "ハヤテ君、もしかして\n変なモノでも食べたのかな？",
-   "en": ""
+   "en": "Hayate-kun, did you eat\nsomething funny, maybe?"
   },
   {
    "id": "0373.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "う……\nびっくりするほど不評ですね……",
-   "en": ""
+   "en": "Ugh... That went over shockingly badly..."
   },
   {
    "id": "0373.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……ほ、ほら、ここは秘宝の眠る\n遺跡の地下じゃないですか。",
-   "en": ""
+   "en": "...W-Well, you see, we're underground\nin ruins where a treasure sleeps, right?"
   },
   {
    "id": "0373.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "遺跡といえば、秘宝を守る怪物です。\nミイラ男やドラゴン、そして\n……ぴょんぴょん飛び跳ねるゾンビ！",
-   "en": ""
+   "en": "And ruins mean monsters\nguarding the treasure. Mummies,\ndragons, and... hopping zombies!"
   },
   {
    "id": "0373.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "で、僕たちが先に飛び跳ねることで\n怪物の出鼻をくじいて\n襲われないようにする作戦です！",
-   "en": ""
+   "en": "So the plan is, we hop first to\nthrow the monsters off their\ngame so they don't attack us!"
   },
   {
    "id": "0373.020",
@@ -159,7 +159,7 @@
    "speaker": "Nagi",
    "voice": 6143,
    "jp": "………………。",
-   "en": ""
+   "en": "........."
   },
   {
    "id": "0373.021",
@@ -167,7 +167,7 @@
    "speaker": "Ayumu",
    "voice": 6480,
    "jp": "ハヤテ君、それって……\nなにかの冗談なのかな？",
-   "en": ""
+   "en": "Hayate-kun, is that... some kind of joke?"
   },
   {
    "id": "0373.022",
@@ -175,21 +175,21 @@
    "speaker": "Hinagiku",
    "voice": 6486,
    "jp": "そもそも、あのお札を顔につけて\nぴょんぴょん飛び跳ねるゾンビは\n東洋系じゃない？",
-   "en": ""
+   "en": "Besides, aren't those hopping\nzombies with talismans stuck\non their faces an Eastern thing?"
   },
   {
    "id": "0373.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ああっ、\n白い目で見られてる……。）",
-   "en": ""
+   "en": "(Ahh, they're giving me the cold stare...)"
   },
   {
    "id": "0373.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様を\n元気づけようと思ったのに……。）",
-   "en": ""
+   "en": "(And here I was trying to cheer Milady up...)"
   },
   {
    "id": "0373.025",
@@ -197,7 +197,7 @@
    "speaker": "Nagi",
    "voice": 6497,
    "jp": "まったく、ハヤテは……。",
-   "en": ""
+   "en": "Honestly, Hayate..."
   },
   {
    "id": "0373.026",
@@ -205,7 +205,7 @@
    "speaker": "Nagi",
    "voice": 6498,
    "jp": "両足でぴょんぴょん……こうか？\nぴょん、ぴょん、ぴょん……。",
-   "en": ""
+   "en": "Hopping on both feet...\nlike this? Hop, hop, hop..."
   },
   {
    "id": "0373.027",
@@ -213,7 +213,7 @@
    "speaker": "Nagi",
    "voice": 6499,
    "jp": "……ん？\nう、う〜む、これは……。\nぴょん、ぴょん、ぴょん。",
-   "en": ""
+   "en": "...Hm? W-Well now, this is... Hop, hop, hop."
   },
   {
    "id": "0373.028",
@@ -221,14 +221,14 @@
    "speaker": "Nagi",
    "voice": 6500,
    "jp": "……ふん。\n案外楽しいではないかっ！",
-   "en": ""
+   "en": "...Hmph. It's surprisingly fun!"
   },
   {
    "id": "0373.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え……ほ、本当ですか……？",
-   "en": ""
+   "en": "Huh... R-Really...?"
   },
   {
    "id": "0373.030",
@@ -236,7 +236,7 @@
    "speaker": "Nagi",
    "voice": 6501,
    "jp": "おまえたちも、見てないでやるのだ！",
-   "en": ""
+   "en": "You lot too! Don't just watch, do it!"
   },
   {
    "id": "0373.031",
@@ -244,7 +244,7 @@
    "speaker": "Hinagiku",
    "voice": 6487,
    "jp": "な、ナギ……。",
-   "en": ""
+   "en": "N-Nagi..."
   },
   {
    "id": "0373.032",
@@ -252,7 +252,7 @@
    "speaker": "Ayumu",
    "voice": 6481,
    "jp": "え〜っと……私たちも\nやらなくちゃいけないのかな？",
-   "en": ""
+   "en": "Uh, um... Do we have to do it too, maybe?"
   },
   {
    "id": "0373.033",
@@ -260,7 +260,7 @@
    "speaker": "Nagi",
    "voice": 6502,
    "jp": "あたりまえだ！　ほら！",
-   "en": ""
+   "en": "Of course! Come on!"
   },
   {
    "id": "0373.034",
@@ -268,7 +268,7 @@
    "speaker": "Hinagiku",
    "voice": 6488,
    "jp": "……し、仕方ないわね。\nやりましょう、歩。",
-   "en": ""
+   "en": "...F-Fine, I guess. Let's do it, Ayumu."
   },
   {
    "id": "0373.035",
@@ -276,7 +276,7 @@
    "speaker": "Ayumu",
    "voice": 6482,
    "jp": "う……わ、わかったよ。\nぴょん、ぴょん、ぴょん……。",
-   "en": ""
+   "en": "Ugh... O-Okay. Hop, hop, hop..."
   },
   {
    "id": "0373.036",
@@ -291,7 +291,7 @@
    "speaker": "Nagi",
    "voice": 6503,
    "jp": "ぴょん、ぴょん、ぴょん！",
-   "en": ""
+   "en": "Hop, hop, hop!"
   },
   {
    "id": "0373.038",
@@ -299,14 +299,14 @@
    "speaker": "Nagi",
    "voice": 6503,
    "jp": "ぴょん、ぴょん、ぴょん！",
-   "en": ""
+   "en": "Hop, hop, hop!"
   },
   {
    "id": "0373.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様、ちょ…！\nどこまでぴょん、ぴょん\nいくんですかー！？",
-   "en": ""
+   "en": "Milady, wai...! How far are\nyou going to hop, hop?!"
   },
   {
    "id": "0373.040",
@@ -314,7 +314,7 @@
    "speaker": "Ayumu",
    "voice": 6483,
    "jp": "な、ナギちゃんの姿が\n見えなくなっちゃったけど……。",
-   "en": ""
+   "en": "I-I can't see Nagi-chan anymore..."
   },
   {
    "id": "0373.041",
@@ -322,7 +322,7 @@
    "speaker": "Nagi",
    "voice": 427,
    "jp": "……うわぁぁあ〜〜〜っ！！",
-   "en": ""
+   "en": "...Waaaaaaah!!"
   },
   {
    "id": "0373.042",
@@ -330,14 +330,14 @@
    "speaker": "Hinagiku",
    "voice": 6489,
    "jp": "いまの……ナギの悲嗚！？",
-   "en": ""
+   "en": "That was... Nagi's scream?!"
   },
   {
    "id": "0373.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっちです！　急ぎましょう！！",
-   "en": ""
+   "en": "Over there! Let's hurry!!"
   }
  ]
 }

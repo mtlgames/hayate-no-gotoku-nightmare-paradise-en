@@ -7,7 +7,7 @@
    "speaker": "Hinagiku",
    "voice": 6599,
    "jp": "ガイドさんが、\nなぜこんなところまで来たの？",
-   "en": ""
+   "en": "Miss Guide, why did you\ncome all the way out here?"
   },
   {
    "id": "0378.001",
@@ -15,14 +15,14 @@
    "speaker": "Sakuya",
    "voice": 6602,
    "jp": "それはやな……\n咲夜ＥＮＤのために無理やりや！",
-   "en": ""
+   "en": "Well, y'see... I forced my way in for\nthe sake of the Sakuya ending!"
   },
   {
    "id": "0378.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ、ぶっちゃけた……）",
-   "en": ""
+   "en": "(Oh, she just came out and said it...)"
   },
   {
    "id": "0378.003",
@@ -30,14 +30,14 @@
    "speaker": "Sakuya",
    "voice": 6603,
    "jp": "ウチ、ハヤテの意外な行動力に\n若干惚れたわ。",
-   "en": ""
+   "en": "I've kinda fallen for ya, Hayate, with\nthat surprisin' get-up-and-go of yours."
   },
   {
    "id": "0378.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（うわあ、展開早いなー…）",
-   "en": ""
+   "en": "(Whoa, this is moving fast...)"
   },
   {
    "id": "0378.005",
@@ -45,14 +45,14 @@
    "speaker": "Sakuya",
    "voice": 6604,
    "jp": "典型的な巻き込まれ型主人公やと\n思うとったら、\nゲームではちいとアクティブやないか！",
-   "en": ""
+   "en": "I figured you were your typical\nswept-along protagonist, but in the\ngame you're pretty proactive, huh!"
   },
   {
    "id": "0378.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、まぁ、多少は……。",
-   "en": ""
+   "en": "W-Well, somewhat..."
   },
   {
    "id": "0378.007",
@@ -60,7 +60,7 @@
    "speaker": "(narrator/system)",
    "voice": 6614,
    "jp": "ゲームは主人公が能動的じゃないと、\n話が進みにくいのである",
-   "en": ""
+   "en": "In a game, the story doesn't move along\nunless the protagonist takes action."
   },
   {
    "id": "0378.008",
@@ -68,14 +68,14 @@
    "speaker": "Sakuya",
    "voice": 6605,
    "jp": "せやから、ハヤテ。\n自分をガイドにスカウトしにきたんや！",
-   "en": ""
+   "en": "So, Hayate. I came to\nscout ya to be a guide!"
   },
   {
    "id": "0378.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ！？　僕がガイド！？",
-   "en": ""
+   "en": "Whaaat?! Me, a guide?!"
   },
   {
    "id": "0378.010",
@@ -83,14 +83,14 @@
    "speaker": "Sakuya",
    "voice": 6606,
    "jp": "そや。ウチは典型的な美少女で、\n自分は典型的な巻き込まれ。\n典型コンビでガイド界を制覇や！",
-   "en": ""
+   "en": "Yup. I'm your typical pretty girl, and you're\nyour typical swept-along guy. A typical\nduo, gonna conquer the guide world!"
   },
   {
    "id": "0378.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……美少女……？",
-   "en": ""
+   "en": "Uh... pretty girl...?"
   },
   {
    "id": "0378.012",
@@ -98,14 +98,14 @@
    "speaker": "Sakuya",
    "voice": 6607,
    "jp": "そうと決まれば、\nさっそくコンビ結成や。\n今日は激流下りが混んどるんや！",
-   "en": ""
+   "en": "Now that that's settled, let's form our duo\nright away. The rapids run's packed today!"
   },
   {
    "id": "0378.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ちょちょ、ちょっと！\n勝手に話を進めないで下さい！",
-   "en": ""
+   "en": "W-W-Wait a second! Please\ndon't decide things on your own!"
   },
   {
    "id": "0378.014",
@@ -113,7 +113,7 @@
    "speaker": "Sakuya",
    "voice": 6608,
    "jp": "ほな、皆さん。\nウチ、ハヤテを借りてくわ。無期限で。\nほなな〜。",
-   "en": ""
+   "en": "Okay, everybody. I'm borrowin'\nHayate. Indefinitely. Seeya~."
   },
   {
    "id": "0378.015",
@@ -121,7 +121,7 @@
    "speaker": "Nagi",
    "voice": 6601,
    "jp": "怒涛の急展開だな……。",
-   "en": ""
+   "en": "What a torrent of sudden twists..."
   },
   {
    "id": "0378.016",
@@ -129,7 +129,7 @@
    "speaker": "Ayumu",
    "voice": 6598,
    "jp": "私とハヤテ君は\nこのまま…さようならなのかな……。",
-   "en": ""
+   "en": "So is this... goodbye for me\nand Hayate-kun, I wonder..."
   },
   {
    "id": "0378.017",
@@ -137,14 +137,14 @@
    "speaker": "Hinagiku",
    "voice": 6600,
    "jp": "亡霊への対応が芳しくなかったわね。\nハヤテ君。",
-   "en": ""
+   "en": "You didn't handle the ghost\nvery well, Hayate-kun."
   },
   {
    "id": "0378.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ちょ、ちょっと咲夜さん！",
-   "en": ""
+   "en": "H-Hey, wait, Sakuya-san!"
   },
   {
    "id": "0378.019",
@@ -152,14 +152,14 @@
    "speaker": "Sakuya",
    "voice": 6609,
    "jp": "ほな、ルーロ！　ポイント１消費！",
-   "en": ""
+   "en": "Okay, Zoomo! One point used!"
   },
   {
    "id": "0378.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ほげーーーーっ！",
-   "en": ""
+   "en": "Hogyaaaaaah!"
   },
   {
    "id": "0378.021",
@@ -167,7 +167,7 @@
    "speaker": "Sakuya",
    "voice": 6610,
    "jp": "よっしゃ！\n今日もメインスポット『激流川下り・\nもれなく滝壺オプション付き』",
-   "en": ""
+   "en": "All right! Today's main attraction:\n\"White-Water Rapids Run,\nWaterfall Plunge Option Included\""
   },
   {
    "id": "0378.022",
@@ -175,14 +175,14 @@
    "speaker": "Sakuya",
    "voice": 6611,
    "jp": "ガンガン行くで〜！",
-   "en": ""
+   "en": "Let's go all out~!"
   },
   {
    "id": "0378.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの、咲夜さん。\nちなみに毎日何往復ぐらい\nするんですか？",
-   "en": ""
+   "en": "Um, Sakuya-san. Just out of curiosity, how\nmany round trips do you make every day?"
   },
   {
    "id": "0378.024",
@@ -190,14 +190,14 @@
    "speaker": "Sakuya",
    "voice": 6612,
    "jp": "１０往復は最低やな。\n今日は混んでるから、\n２０はいくんちゃうか？",
-   "en": ""
+   "en": "Ten round trips, minimum. It's busy\ntoday, so we'll prob'ly hit twenty, huh?"
   },
   {
    "id": "0378.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こんなの\nほぼバッドエンドじゃないですか〜〜！！",
-   "en": ""
+   "en": "This is practically a bad ending!!"
   },
   {
    "id": "0378.026",
@@ -205,14 +205,14 @@
    "speaker": "(narrator/system)",
    "voice": 6615,
    "jp": "そして、ジャングルの人気者\n咲夜とハヤテは、今日も元気に\n激流を下っています―。",
-   "en": ""
+   "en": "And so Sakuya and Hayate, the\njungle's favorite duo, are cheerfully\nriding the rapids again today—"
   },
   {
    "id": "0378.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "このたびは〜、\n咲夜＆ハヤテ交通をご利用頂き、\n…う、ううううう……",
-   "en": ""
+   "en": "Thank you for choosing Sakuya &\nHayate Transit today... Ugh, uuuuu..."
   },
   {
    "id": "0378.028",
@@ -220,7 +220,7 @@
    "speaker": "Sakuya",
    "voice": 6613,
    "jp": "なに泣いとんねん！\n辛気くさいわーーーっ！！",
-   "en": ""
+   "en": "What're ya cryin' for?! Way too gloomy!!"
   }
  ]
 }

@@ -5,26 +5,26 @@
    "id": "0381.n00",
    "form": "place",
    "jp": "街中\n",
-   "en": ""
+   "en": "Downtown"
   },
   {
    "id": "0381.n01",
    "form": "place",
    "jp": "三千院邸\n",
-   "en": ""
+   "en": "Sanzenin Mansion"
   },
   {
    "id": "0381.n02",
    "form": "place",
    "jp": "潮見高校前\n",
-   "en": ""
+   "en": "Outside Shiomi High"
   },
   {
    "id": "0381.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、\n地図がどっちに飛んでいったか\nわかりますか？",
-   "en": ""
+   "en": "Nishizawa-san, do you know\nwhich way the map flew?"
   },
   {
    "id": "0381.001",
@@ -32,7 +32,7 @@
    "speaker": "Ayumu",
    "voice": 6650,
    "jp": "えっと、多分あっちのほうじゃ\nなかったかな？",
-   "en": ""
+   "en": "Um, it was probably that way, wasn't it?"
   },
   {
    "id": "0381.002",
@@ -40,26 +40,26 @@
    "speaker": "Ayumu",
    "voice": 6651,
    "jp": "それとも、こっちだったかな？\nもしかして向こうのほうかな？\nそれとも……",
-   "en": ""
+   "en": "Or was it this way? Maybe\nover there? Or else..."
   },
   {
    "id": "0381.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……つまり、\nわからないんですね。",
-   "en": ""
+   "en": "...In other words, you don't know."
   },
   {
    "id": "0381.004",
    "form": "msg",
    "jp": "（よく見慣れた景色って感じですね。）",
-   "en": ""
+   "en": "(This scenery looks really familiar.)"
   },
   {
    "id": "0381.005",
    "form": "msg",
    "jp": "（歩行者用の陸橋ですね。）",
-   "en": ""
+   "en": "(It's a pedestrian bridge.)"
   }
  ]
 }

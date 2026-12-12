@@ -66,7 +66,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "演芸パビリオンの警備ですか？\nお疲れ様です。",
-   "en": ""
+   "en": "Are you guarding the Entertainment\nPavilion? Thank you for your hard work."
   },
   {
    "id": "0342.006",
@@ -74,14 +74,14 @@
    "speaker": "Sakuya",
    "voice": 5812,
    "jp": "ちゃうちゃう\nココにおるんは、個人的趣味や！",
-   "en": ""
+   "en": "Nah, nah. I'm here for\nmy own personal hobby!"
   },
   {
    "id": "0342.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、個人的趣味……ですか？",
-   "en": ""
+   "en": "A p-personal hobby... is it?"
   },
   {
    "id": "0342.008",
@@ -89,7 +89,7 @@
    "speaker": "Sakuya",
    "voice": 5813,
    "jp": "せや、ここは古今東西の\n演芸を展示したパビリオンや！",
-   "en": ""
+   "en": "Yep! This pavilion shows off\nentertainment from every age\nand every corner of the world!"
   },
   {
    "id": "0342.009",
@@ -97,14 +97,14 @@
    "speaker": "Sakuya",
    "voice": 5814,
    "jp": "特に、お笑いのメッカ……\nこの大阪に関する展示が\nウチの心にジャストミートなんや！",
-   "en": ""
+   "en": "And 'specially the exhibits on Osaka,\nthe mecca of comedy... They hit me\nright in the heart, dead center!"
   },
   {
    "id": "0342.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（よ、よくみると……\nなぜか、大阪の町並みがあるぞ……）",
-   "en": ""
+   "en": "(L-Looking closely... for some reason,\nthere's an Osaka street in here...)"
   },
   {
    "id": "0342.011",
@@ -112,7 +112,7 @@
    "speaker": "Sakuya",
    "voice": 5815,
    "jp": "ふふーん……どうや？\nウチがもっとも注目するパビリオンや。",
-   "en": ""
+   "en": "Heh heh... Well? This is\nthe pavilion I'm most into."
   },
   {
    "id": "0342.012",
@@ -120,7 +120,7 @@
    "speaker": "Sakuya",
    "voice": 5816,
    "jp": "どや、ものごっつう\nかっこええやろ？",
-   "en": ""
+   "en": "C'mon, ain't it super-duper cool?"
   },
   {
    "id": "0342.013",
@@ -135,7 +135,7 @@
    "speaker": "Sakuya",
    "voice": 5817,
    "jp": "まあ、『ゆきだおれ一郎』が\n盗まれたのは残念やが……",
-   "en": ""
+   "en": "Still, it's a real shame\n\"Yukidaore Ichiro\" got stolen..."
   },
   {
    "id": "0342.015",
@@ -143,14 +143,14 @@
    "speaker": "Klaus?",
    "voice": 5842,
    "jp": "おや、綾崎ハヤテ君と……\nそれに、咲夜お嬢様。",
-   "en": ""
+   "en": "Oh? Hayate Ayasaki-kun...\nand Lady Sakuya as well."
   },
   {
    "id": "0342.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、クラウスさん",
-   "en": ""
+   "en": "Ah, Klaus-san."
   },
   {
    "id": "0342.017",
@@ -158,7 +158,7 @@
    "speaker": "Sakuya",
    "voice": 5846,
    "jp": "クラウスさんに、話を聞かんでええのか？",
-   "en": ""
+   "en": "Ain't ya gonna ask\nKlaus-san a few questions?"
   },
   {
    "id": "0342.018",
@@ -173,21 +173,21 @@
    "speaker": "Klaus?",
    "voice": 5843,
    "jp": "捜査は順調に進んでいるのかね？",
-   "en": ""
+   "en": "Is your investigation\nprogressing smoothly?"
   },
   {
    "id": "0342.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "も、もちろんです……ははは",
-   "en": ""
+   "en": "O-Of course... Hahaha."
   },
   {
    "id": "0342.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ど、どうしてクラウスさんは\n伊澄さんが居ないときに限って……）",
-   "en": ""
+   "en": "(Wh-Why does Klaus-san always show up\nexactly when Isumi-san isn't around...?)"
   },
   {
    "id": "0342.022",
@@ -195,7 +195,7 @@
    "speaker": "Klaus?",
    "voice": 5844,
    "jp": "そういえば、さっき\n誰かロボットの前にいたようだが……",
-   "en": ""
+   "en": "Come to think of it, someone appeared to\nbe in front of the robot a short while ago..."
   },
   {
    "id": "0342.023",
@@ -210,40 +210,40 @@
    "speaker": "Klaus?",
    "voice": 5845,
    "jp": "ハヤテ君……君は\n私がウソをつく人間だと\n本当は思っているのだろう？",
-   "en": ""
+   "en": "Hayate-kun... Deep down, you believe\nI am a man who tells lies, don't you?"
   },
   {
    "id": "0342.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そんなこと\nこれっぽっちも思ってませんよ。",
-   "en": ""
+   "en": "N-Not in the slightest, sir."
   },
   {
    "id": "0342.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、そうだ\n僕は探しものがあるんでこれで……",
-   "en": ""
+   "en": "Oh, right, I'm looking for\nsomething, so I'll be going..."
   },
   {
    "id": "0342.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さんが見つかるまで\n　話しかけない方がいいだろう……）",
-   "en": ""
+   "en": "(I'd better not talk to him\nuntil I find Isumi-san...)"
   },
   {
    "id": "0342.028",
    "form": "msg",
    "jp": "（これは、エジプトの遺跡の\nミニチュア模型みたいですね。）",
-   "en": ""
+   "en": "(This looks like a miniature\nmodel of Egyptian ruins.)"
   },
   {
    "id": "0342.029",
    "form": "msg",
    "jp": "（遺跡から発掘された品々が\n展示されているみたいです。）",
-   "en": ""
+   "en": "(It seems they're displaying\nartifacts dug up from the ruins.)"
   }
  ]
 }

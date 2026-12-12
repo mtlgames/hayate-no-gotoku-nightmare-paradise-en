@@ -5,19 +5,19 @@
    "id": "0186.n00",
    "form": "place",
    "jp": "南棟・大部屋\n",
-   "en": ""
+   "en": "South Wing: Large Room"
   },
   {
    "id": "0186.n01",
    "form": "place",
    "jp": "南廊下\n",
-   "en": ""
+   "en": "South Corridor"
   },
   {
    "id": "0186.n02",
    "form": "place",
    "jp": "南棟・小部屋\n",
-   "en": ""
+   "en": "South Wing: Small Room"
   },
   {
    "id": "0186.n03",
@@ -30,14 +30,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん？　誰か居る……。",
-   "en": ""
+   "en": "Hm? Someone's here..."
   },
   {
    "id": "0186.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは……サキさん？\nこんなところで、\n何やってるんだろう。",
-   "en": ""
+   "en": "Is that... Saki-san? What's\nshe doing in a place like this?"
   },
   {
    "id": "0186.002",
@@ -45,14 +45,14 @@
    "speaker": "Saki?",
    "voice": 3579,
    "jp": "あら、ハヤテさん！",
-   "en": ""
+   "en": "Oh my, Hayate-san!"
   },
   {
    "id": "0186.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、こんにちは……。\n……あのー、サキさん。\nこちらで何を……？",
-   "en": ""
+   "en": "H-Hello... Um, Saki-san.\nWhat are you doing here...?"
   },
   {
    "id": "0186.004",
@@ -60,14 +60,14 @@
    "speaker": "Saki?",
    "voice": 3580,
    "jp": "ごらんの通り、\n仕事中ですけど……？",
-   "en": ""
+   "en": "Working, as you can see...?"
   },
   {
    "id": "0186.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なるほど。\nやっぱりメイドさん\nなんですよね？",
-   "en": ""
+   "en": "I see. So you really are a maid, then?"
   },
   {
    "id": "0186.006",
@@ -75,14 +75,14 @@
    "speaker": "Saki?",
    "voice": 3581,
    "jp": "えぇ、そうですけど……。",
-   "en": ""
+   "en": "Yes, that's right..."
   },
   {
    "id": "0186.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なるほど……ところでサキさん、\nこの辺りで何かおかしな\nことは起きてませんか？",
-   "en": ""
+   "en": "I see... By the way, Saki-san, has\nanything strange happened around here?"
   },
   {
    "id": "0186.008",
@@ -90,14 +90,14 @@
    "speaker": "Saki?",
    "voice": 3582,
    "jp": "ど、どうしたんですか？\nいきなり……。",
-   "en": ""
+   "en": "Wh-What's the matter? All of a sudden..."
   },
   {
    "id": "0186.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それがですね……。",
-   "en": ""
+   "en": "Well, you see..."
   },
   {
    "id": "0186.010",
@@ -105,14 +105,14 @@
    "speaker": "Saki?",
    "voice": 3583,
    "jp": "失踪事件！？",
-   "en": ""
+   "en": "A disappearance?!"
   },
   {
    "id": "0186.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうなんです。\nそれで今、南棟を調べてる\n最中なんです。",
-   "en": ""
+   "en": "That's right. So now we're in the\nmiddle of searching the South Wing."
   },
   {
    "id": "0186.012",
@@ -120,28 +120,28 @@
    "speaker": "Saki?",
    "voice": 3584,
    "jp": "ま、まさか私を\n犯人だって言うんですか！？",
-   "en": ""
+   "en": "D-Don't tell me you're\nsaying I'm the culprit?!"
   },
   {
    "id": "0186.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いやいや、\nそんなことは思ってませんから！",
-   "en": ""
+   "en": "No, no, I don't think that at all!"
   },
   {
    "id": "0186.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（大体、サキさんがヒナギクさんを\nさらえるわけないし……。）",
-   "en": ""
+   "en": "(Besides, there's no way Saki-san\ncould kidnap Hinagiku-san...)"
   },
   {
    "id": "0186.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ただ、何かご存じないかと\n思いまして……。",
-   "en": ""
+   "en": "I was just wondering if you\nmight know something..."
   },
   {
    "id": "0186.016",
@@ -149,14 +149,14 @@
    "speaker": "Saki?",
    "voice": 3585,
    "jp": "いえ、特に何も……。\nあ！　そう言えば……！",
-   "en": ""
+   "en": "No, nothing in particular... Ah!\nNow that you mention it...!"
   },
   {
    "id": "0186.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何か知ってるんですか？！",
-   "en": ""
+   "en": "You know something?!"
   },
   {
    "id": "0186.018",
@@ -164,21 +164,21 @@
    "speaker": "Saki?",
    "voice": 3586,
    "jp": "南棟は、\n洗濯物のかわきが悪いんです。\n……お城の南側だっていうのに！",
-   "en": ""
+   "en": "Laundry won't dry in the South\nWing. ...Even though it's the\nsouth side of the castle!"
   },
   {
    "id": "0186.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は……はぁ。",
-   "en": ""
+   "en": "Uh... I see."
   },
   {
    "id": "0186.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、えーと、貴重な情報、\nありがとうございました。\n……非常に参考になりました。",
-   "en": ""
+   "en": "U-Um, thank you for the valuable\ninformation. ...It was very enlightening."
   },
   {
    "id": "0186.021",
@@ -186,14 +186,14 @@
    "speaker": "Saki?",
    "voice": 3587,
    "jp": "お役に立てて、よかったです。",
-   "en": ""
+   "en": "I'm glad I could help."
   },
   {
    "id": "0186.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あはは……はぁ。",
-   "en": ""
+   "en": "Ah, ahaha... *sigh*."
   },
   {
    "id": "0186.023",
@@ -201,21 +201,21 @@
    "speaker": "Saki?",
    "voice": 3588,
    "jp": "……あら？\nどうかされたんですか？",
-   "en": ""
+   "en": "...Oh? Is something the matter?"
   },
   {
    "id": "0186.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、いえ、何でもないです。\n……失礼しますね。",
-   "en": ""
+   "en": "Ah, no, it's nothing. ...Excuse me, then."
   },
   {
    "id": "0186.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（さっきの様子だと、\nここには何もなさそうだな……。）",
-   "en": ""
+   "en": "(Judging by that, there's\nprobably nothing here...)"
   },
   {
    "id": "0186.026",
@@ -223,37 +223,37 @@
    "speaker": "Saki?",
    "voice": 3589,
    "jp": "……？",
-   "en": ""
+   "en": "...?"
   },
   {
    "id": "0186.027",
    "form": "msg",
    "jp": "鎧から槍から何でも\nある城だな……。",
-   "en": ""
+   "en": "This castle has everything,\nfrom armor to spears..."
   },
   {
    "id": "0186.028",
    "form": "msg",
    "jp": "重そうだけどいろいろと\n使えそうだから一本借りていこう。",
-   "en": ""
+   "en": "It looks heavy, but it seems useful for\nall sorts of things, so I'll borrow one."
   },
   {
    "id": "0186.029",
    "form": "msg",
    "jp": "ん？\nとりゃっ……このっ！",
-   "en": ""
+   "en": "Hm? Hyah... Come on!"
   },
   {
    "id": "0186.030",
    "form": "msg",
    "jp": "壁に張り付いてて\n取れそうにないな。諦めよう……。",
-   "en": ""
+   "en": "It's fixed to the wall. Looks like\nit won't come off. I'll give up..."
   },
   {
    "id": "0186.031",
    "form": "msg",
    "jp": "このお城のご婦人の\nかな……。",
-   "en": ""
+   "en": "I wonder if it belongs to\nthe lady of this castle..."
   }
  ]
 }

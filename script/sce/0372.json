@@ -7,7 +7,7 @@
    "speaker": "Ayumu",
    "voice": 6425,
    "jp": "こっちの道で、正解なのかな？\n私、不安だよ…",
-   "en": ""
+   "en": "Is this the right path, I\nwonder? I'm worried..."
   },
   {
    "id": "0372.001",
@@ -15,7 +15,7 @@
    "speaker": "Hinagiku",
    "voice": 6440,
    "jp": "考えてばかりいてもしかたないわ。",
-   "en": ""
+   "en": "There's no point just thinking about it."
   },
   {
    "id": "0372.002",
@@ -23,14 +23,14 @@
    "speaker": "Hinagiku",
    "voice": 6441,
    "jp": "だから、\n三人で勇気を持って進みましょう！",
-   "en": ""
+   "en": "So let's be brave and go on, the three of us!"
   },
   {
    "id": "0372.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "中庸の美っていう言葉が\nありますし、\n真ん中の道が一番無難ですかね。",
-   "en": ""
+   "en": "There's that saying about the golden mean,\nso maybe the middle path is the safest bet."
   },
   {
    "id": "0372.004",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 6462,
    "jp": "言い訳がましいぞ。ハヤテ。\nど〜せ、どの道を進んだって、\nそれなりの苦難は待っているのだ。",
-   "en": ""
+   "en": "That's just an excuse, Hayate.\nWhichever path we take, there's\nsure to be some hardship waiting."
   },
   {
    "id": "0372.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とほほ…。\nまあ、得てして\nそんな展開っぽいですよね…",
-   "en": ""
+   "en": "Sigh... Well, that does tend to\nbe how things go around here..."
   },
   {
    "id": "0372.006",
@@ -53,21 +53,21 @@
    "speaker": "Maria",
    "voice": 6451,
    "jp": "そういうスラップスティックが\nウリの漫画ですからね。",
-   "en": ""
+   "en": "After all, slapstick is this\nmanga's selling point."
   },
   {
    "id": "0372.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（漫画？　これは夢ではあるけど、\n漫画ではないよな…）",
-   "en": ""
+   "en": "(Manga? This may be a dream,\nbut it's not a manga...)"
   },
   {
    "id": "0372.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（まあ、\n漫画のような夢の世界であることは\n確かだけど…）",
-   "en": ""
+   "en": "(Well, it's definitely a dream\nworld that's a lot like a manga...)"
   },
   {
    "id": "0372.009",
@@ -75,7 +75,7 @@
    "speaker": "Ayumu",
    "voice": 6426,
    "jp": "スラップスティッ…痛いッ！\n舌喘んじゃったかな……。",
-   "en": ""
+   "en": "Slapstic... Ow! I think I bit my tongue..."
   },
   {
    "id": "0372.010",
@@ -83,7 +83,7 @@
    "speaker": "Maria",
    "voice": 6452,
    "jp": "あらあら。西沢さんったら、\nかわいいリアクションですね。\nうふふ♪",
-   "en": ""
+   "en": "Oh my. Nishizawa-san, what\na cute reaction. Ufufu~."
   },
   {
    "id": "0372.011",
@@ -91,7 +91,7 @@
    "speaker": "Ayumu",
    "voice": 6427,
    "jp": "あのぉ…、\nスラップスティックって何ですか？",
-   "en": ""
+   "en": "Um... what does \"slapstick\" mean?"
   },
   {
    "id": "0372.012",
@@ -99,7 +99,7 @@
    "speaker": "Maria",
    "voice": 6453,
    "jp": "そうですわね…\n改めて質問されると、\n説明が難しいですけど……。",
-   "en": ""
+   "en": "Let's see... It's hard to explain\nwhen someone asks you outright..."
   },
   {
    "id": "0372.013",
@@ -107,7 +107,7 @@
    "speaker": "Hinagiku",
    "voice": 6442,
    "jp": "直訳はないけど、\n『ドタバタ』と訳すのが\n一番わかりやすいんじゃない？",
-   "en": ""
+   "en": "There's no direct translation, but\n\"knockabout comedy\" is probably\nthe easiest way to put it, isn't it?"
   },
   {
    "id": "0372.014",
@@ -115,14 +115,14 @@
    "speaker": "Ayumu",
    "voice": 6428,
    "jp": "なるほど。ドタバタ…。",
-   "en": ""
+   "en": "I see. Knockabout comedy..."
   },
   {
    "id": "0372.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（たしかに、ドタバタな夢だな…）",
-   "en": ""
+   "en": "(It sure is a knockabout dream...)"
   },
   {
    "id": "0372.016",
@@ -130,14 +130,14 @@
    "speaker": "Nagi",
    "voice": 6463,
    "jp": "スラップスティックって名前の\nテレビドラマもあったぞ。",
-   "en": ""
+   "en": "There was a TV drama\ncalled \"Slapstick,\" too."
   },
   {
    "id": "0372.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ドラマ？",
-   "en": ""
+   "en": "A drama?"
   },
   {
    "id": "0372.018",
@@ -145,7 +145,7 @@
    "speaker": "Nagi",
    "voice": 6464,
    "jp": "うん。ゲチュ９ドラマだ。",
-   "en": ""
+   "en": "Mm. A Monday Nine drama."
   },
   {
    "id": "0372.019",
@@ -153,7 +153,7 @@
    "speaker": "Maria",
    "voice": 6454,
    "jp": "ありましたっけ？\n私、覚えていませんわ。",
-   "en": ""
+   "en": "Was there? I don't remember it."
   },
   {
    "id": "0372.020",
@@ -161,7 +161,7 @@
    "speaker": "Nagi",
    "voice": 6465,
    "jp": "四上博史と狭末涼子の\nラブストーリーだ。",
-   "en": ""
+   "en": "A love story with Hiroshi\nYonkami and Ryoko Semasue."
   },
   {
    "id": "0372.021",
@@ -169,7 +169,7 @@
    "speaker": "Hinagiku",
    "voice": 6443,
    "jp": "再放送で少し観たことあるかも。",
-   "en": ""
+   "en": "I might have caught a bit of it in reruns."
   },
   {
    "id": "0372.022",
@@ -177,14 +177,14 @@
    "speaker": "Ayumu",
    "voice": 6429,
    "jp": "私も再放送で観たことある！\nハムスター……じゃなくて、\n猫が出てくるドラマだったかな！",
-   "en": ""
+   "en": "I saw it in reruns too! It was the drama\nwith a Hamster... no, a cat in it, I think?!"
   },
   {
    "id": "0372.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "へ〜。僕は全然わからないです。\n女子は、男子よりもテレビドラマを\n観てる傾向にありますよね。",
-   "en": ""
+   "en": "Huh~. I have no idea. Girls do tend to watch\nmore TV dramas than guys, don't they?"
   },
   {
    "id": "0372.024",
@@ -192,21 +192,21 @@
    "speaker": "Maria",
    "voice": 6455,
    "jp": "女子は虚構の世界に\n夢を馳せるんですよ。",
-   "en": ""
+   "en": "Girls like to let their dreams\nwander in worlds of fiction."
   },
   {
    "id": "0372.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ〜、何だか大所帯での冒険に\nなって、気が楽だなぁ〜。\n赤信号みんなで渡れば怖くな……！？）",
-   "en": ""
+   "en": "(Ahh~, with this many people on\nthe adventure, I feel so at ease~.\nThere's safety in numb...?!)"
   },
   {
    "id": "0372.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0372.027",
@@ -214,7 +214,7 @@
    "speaker": "Nagi",
    "voice": 1852,
    "jp": "どうしたのだ？　ハヤテ",
-   "en": ""
+   "en": "What is it, Hayate?"
   },
   {
    "id": "0372.028",
@@ -222,14 +222,14 @@
    "speaker": "Maria",
    "voice": 6456,
    "jp": "私とナギの顔に\n何かついていますか？",
-   "en": ""
+   "en": "Is there something on my face, or Nagi's?"
   },
   {
    "id": "0372.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、何でお嬢様とマリアさんが\nこの道にいるんですかーーっ！？",
-   "en": ""
+   "en": "Wait, why are Milady and\nMaria-san on this path?!"
   },
   {
    "id": "0372.030",
@@ -237,7 +237,7 @@
    "speaker": "Ayumu",
    "voice": 6430,
    "jp": "い、言われてみれば！",
-   "en": ""
+   "en": "N-Now that you mention it!"
   },
   {
    "id": "0372.031",
@@ -245,14 +245,14 @@
    "speaker": "Hinagiku",
    "voice": 6444,
    "jp": "さっき別れたのに、\n自然に日常会話に参加してたから、\n全然気づかなかったわね。",
-   "en": ""
+   "en": "We split up a minute ago, but you\ntwo joined the small talk so\nnaturally that I didn't notice at all."
   },
   {
    "id": "0372.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何で！？　何で僕たちと一緒に！？",
-   "en": ""
+   "en": "Why?! Why are you here with us?!"
   },
   {
    "id": "0372.033",
@@ -260,14 +260,14 @@
    "speaker": "Nagi",
    "voice": 6466,
    "jp": "こっちの道に瞬間移動したいって、\n思ったら、瞬間移動できたぞ。",
-   "en": ""
+   "en": "I thought, \"I want to teleport over to\nthat path,\" and then I could teleport."
   },
   {
    "id": "0372.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ！？",
-   "en": ""
+   "en": "Whaaat?!"
   },
   {
    "id": "0372.035",
@@ -275,21 +275,21 @@
    "speaker": "Maria",
    "voice": 6457,
    "jp": "続いて私は、\n『待って下さいナギ』って思ったら\nそのまま、瞬間移動してしまいました。",
-   "en": ""
+   "en": "Then I thought, \"Wait for me, Nagi,\" and I\nended up teleporting right along after her."
   },
   {
    "id": "0372.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えーっ！？！？",
-   "en": ""
+   "en": "Whaaaat?!?!"
   },
   {
    "id": "0372.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（この瞬間移動は『夢だからＯＫ』\nという一言で\n片づけられるんだろうな……）",
-   "en": ""
+   "en": "(I bet this teleporting gets brushed off\nwith just \"It's a dream, so it's fine\"...)"
   },
   {
    "id": "0372.038",
@@ -297,14 +297,14 @@
    "speaker": "(narrator/system)",
    "voice": 6474,
    "jp": "夢だからＯＫ",
-   "en": ""
+   "en": "It's a dream, so it's fine."
   },
   {
    "id": "0372.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ほら……",
-   "en": ""
+   "en": "See..."
   },
   {
    "id": "0372.040",
@@ -312,7 +312,7 @@
    "speaker": "Nagi",
    "voice": 6467,
    "jp": "ハヤテに隙ありっ！！",
-   "en": ""
+   "en": "I see an opening, Hayate!!"
   },
   {
    "id": "0372.041",
@@ -327,7 +327,7 @@
    "speaker": "Nagi",
    "voice": 6468,
    "jp": "ここに移動した以上、\nハヤテ＆ヒナギク＆ハムスターの\n会話に紛れ込み、",
-   "en": ""
+   "en": "Now that we've moved here, we'll\nblend into the Hayate & Hinagiku\n& Hamster conversation,"
   },
   {
    "id": "0372.043",
@@ -335,14 +335,14 @@
    "speaker": "Nagi",
    "voice": 6469,
    "jp": "油断したところを、\n一気に抜き去るのだっ！",
-   "en": ""
+   "en": "and the moment you drop your\nguard, we'll overtake you in one go!"
   },
   {
    "id": "0372.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "抜き去るってどういうことですか？",
-   "en": ""
+   "en": "What do you mean, \"overtake\"?"
   },
   {
    "id": "0372.045",
@@ -350,7 +350,7 @@
    "speaker": "Nagi",
    "voice": 6470,
    "jp": "じゃあな！　ハヤテ！\n私とマリアはこの道を\n先に突破するのだ！　てやぁッ！",
-   "en": ""
+   "en": "So long, Hayate! Maria and I will\nbreak through this path first! Hyaah!"
   },
   {
    "id": "0372.046",
@@ -358,14 +358,14 @@
    "speaker": "Maria",
    "voice": 6458,
    "jp": "ナギ！\nちょっと待ってください！",
-   "en": ""
+   "en": "Nagi! Please wait a moment!"
   },
   {
    "id": "0372.047",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……な、何だったんでしょう？",
-   "en": ""
+   "en": "...Wh-What was that all about?"
   },
   {
    "id": "0372.048",
@@ -373,7 +373,7 @@
    "speaker": "Hinagiku",
    "voice": 6445,
    "jp": "あっちの道とこっちの道が、\nすぐに合流するルートに\nなってたのかしら？",
-   "en": ""
+   "en": "Maybe that path and this one were\na route that joins up right away?"
   },
   {
    "id": "0372.049",
@@ -381,7 +381,7 @@
    "speaker": "Ayumu",
    "voice": 6431,
    "jp": "瞬間移動なんて\nありえないですもんね。",
-   "en": ""
+   "en": "Teleporting is impossible, after all."
   },
   {
    "id": "0372.050",
@@ -389,14 +389,14 @@
    "speaker": "(narrator/system)",
    "voice": 6475,
    "jp": "シェロやふずいあきらの\n瞬間移動だって、\nちゃんとタネがあるのである。",
-   "en": ""
+   "en": "Even the teleports of Shyril and Akira\nFuzui have a proper trick behind them."
   },
   {
    "id": "0372.051",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……。",
-   "en": ""
+   "en": "Er... okay."
   },
   {
    "id": "0372.052",
@@ -404,7 +404,7 @@
    "speaker": "Ayumu",
    "voice": 6432,
    "jp": "ナギちゃんは抜き去るって言ってたけど、\nこの道が正しいとは限らないのに、\n先を急いで良いことあるのかな…。",
-   "en": ""
+   "en": "Nagi-chan said she'd overtake us, but\nthis path might not be right. Is\nrushing ahead a good idea, I wonder...?"
   },
   {
    "id": "0372.053",
@@ -412,14 +412,14 @@
    "speaker": "Hinagiku",
    "voice": 6446,
    "jp": "この道が正しい道だったら、\nナギは正解よね。でも結果はどうかしら？\n私たちは落ち着いて進みましょうね。",
-   "en": ""
+   "en": "If this path is the right one, Nagi made\nthe right call. But who knows how it'll\nturn out? Let's take it calmly."
   },
   {
    "id": "0372.054",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "じゃあ改めて、\n冒険再開の一歩ということで！",
-   "en": ""
+   "en": "Well then, let's call this the first\nstep of our adventure, take two!"
   },
   {
    "id": "0372.055",
@@ -427,14 +427,14 @@
    "speaker": "Hinagiku",
    "voice": 6447,
    "jp": "そうね。ナギとマリアさんのせいで、\n出鼻挫かれちゃったから、改めて\n三人並んで第一歩を踏み出しましょ。",
-   "en": ""
+   "en": "Right. Nagi and Maria-san spoiled our\nstart, so let's take that first step\nagain, the three of us side by side."
   },
   {
    "id": "0372.056",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "並んで？　そこまでしなくても。",
-   "en": ""
+   "en": "Side by side? We don't need to go that far."
   },
   {
    "id": "0372.057",
@@ -442,7 +442,7 @@
    "speaker": "Ayumu",
    "voice": 6433,
    "jp": "ということは…！　三人四脚！",
-   "en": ""
+   "en": "Which means...! A three-person,\nfour-legged race!"
   },
   {
    "id": "0372.058",
@@ -450,7 +450,7 @@
    "speaker": "Ayumu",
    "voice": 6434,
    "jp": "ハヤテ君と二人三脚をするという\nささやかな夢が、微妙にかなってる\nような気もする！",
-   "en": ""
+   "en": "I feel like my modest dream of running\na three-legged race with Hayate-kun\nis kinda, sorta coming true!"
   },
   {
    "id": "0372.059",
@@ -458,7 +458,7 @@
    "speaker": "Hinagiku",
    "voice": 6448,
    "jp": "歩。何をごちゃごちゃ言ってるの？",
-   "en": ""
+   "en": "Ayumu. What are you mumbling about?"
   },
   {
    "id": "0372.060",
@@ -466,14 +466,14 @@
    "speaker": "Ayumu",
    "voice": 6435,
    "jp": "な、何でもないっ！！",
-   "en": ""
+   "en": "N-Nothing!!"
   },
   {
    "id": "0372.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まあ……\n普通に歩いて、\n先を目指しましょう。",
-   "en": ""
+   "en": "Well... let's just walk\nnormally and press on."
   },
   {
    "id": "0372.062",
@@ -481,7 +481,7 @@
    "speaker": "Hinagiku",
    "voice": 6449,
    "jp": "それもそうね。",
-   "en": ""
+   "en": "Fair enough."
   },
   {
    "id": "0372.063",
@@ -489,7 +489,7 @@
    "speaker": "Ayumu",
    "voice": 6436,
    "jp": "あ……。結局、\nはじめの一歩やらないんだ……。",
-   "en": ""
+   "en": "Oh... So we're not doing\nthe first step after all..."
   },
   {
    "id": "0372.064",
@@ -497,7 +497,7 @@
    "speaker": "Ayumu",
    "voice": 6437,
    "jp": "……って何！？！？　何の音ぉ！？",
-   "en": ""
+   "en": "...Wait, what?!?! What was that sound?!"
   },
   {
    "id": "0372.065",
@@ -505,14 +505,14 @@
    "speaker": "Nagi",
    "voice": 6471,
    "jp": "キャーーーーッ！！\n落ちるーーーーーッ！！",
-   "en": ""
+   "en": "Kyaaaaah!! I'm falliiiing!!"
   },
   {
    "id": "0372.066",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様の声っ！！",
-   "en": ""
+   "en": "That's Milady's voice!!"
   },
   {
    "id": "0372.067",
@@ -520,14 +520,14 @@
    "speaker": "Maria",
    "voice": 6459,
    "jp": "きゃああああ！！\nこの仕掛けは、\n何なんですか〜〜〜っ！？",
-   "en": ""
+   "en": "Kyaaaaah!! What is this trap~?!"
   },
   {
    "id": "0372.068",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさんっ！！",
-   "en": ""
+   "en": "Maria-san!!"
   },
   {
    "id": "0372.069",
@@ -535,7 +535,7 @@
    "speaker": "Ayumu",
    "voice": 6438,
    "jp": "な、何が起こったのかな！？",
-   "en": ""
+   "en": "Wh-What happened?!"
   },
   {
    "id": "0372.070",
@@ -543,7 +543,7 @@
    "speaker": "Nagi",
    "voice": 6472,
    "jp": "うわぁ〜〜〜〜ッ！！\n落ちるーーーーーーッ！！",
-   "en": ""
+   "en": "Waaaaah!! I'm falliiiiing!!"
   },
   {
    "id": "0372.071",
@@ -551,14 +551,14 @@
    "speaker": "Maria",
    "voice": 6460,
    "jp": "ナギ、しっかりっ！！\nって、私も落ちますわーーーっ！！",
-   "en": ""
+   "en": "Nagi, hold on!! ...Wait, I'm falling toooo!!"
   },
   {
    "id": "0372.072",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "落ちるっ！？　どこに！？",
-   "en": ""
+   "en": "Falling?! Where?!"
   },
   {
    "id": "0372.073",
@@ -566,7 +566,7 @@
    "speaker": "Nagi",
    "voice": 6473,
    "jp": "ていうか、落ちたーーーーっ！！\nあ〜〜〜〜れ〜〜〜〜…………",
-   "en": ""
+   "en": "I mean, I FELL!! Help, hurryyyy~......"
   },
   {
    "id": "0372.074",
@@ -574,14 +574,14 @@
    "speaker": "Maria",
    "voice": 6461,
    "jp": "私も落ちましたわっ！\nカ〜〜〜〜レ〜〜〜〜…………",
-   "en": ""
+   "en": "I've fallen too! Curryyyy~......"
   },
   {
    "id": "0372.075",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様！　マリアさん！",
-   "en": ""
+   "en": "Milady! Maria-san!"
   },
   {
    "id": "0372.076",
@@ -589,7 +589,7 @@
    "speaker": "Hinagiku",
    "voice": 6450,
    "jp": "急ぎましょう！\nトラブルみたいだわ！",
-   "en": ""
+   "en": "Let's hurry! Sounds like trouble!"
   },
   {
    "id": "0372.077",
@@ -597,7 +597,7 @@
    "speaker": "Ayumu",
    "voice": 6439,
    "jp": "そうだね！\nハヤテ君！\n走るよ！",
-   "en": ""
+   "en": "Right! Hayate-kun! Let's run!"
   },
   {
    "id": "0372.078",
@@ -611,7 +611,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（本当にこの世界は……。\n息つく暇が全くないなぁ……）",
-   "en": ""
+   "en": "(Honestly, this world... There's no\ntime to even catch my breath...)"
   },
   {
    "id": "0372.080",
@@ -619,7 +619,7 @@
    "speaker": "(narrator/system)",
    "voice": 6476,
    "jp": "マリアさんが落ちる時に『カレ〜』\nと言ったことは、\n一応突っ込んでおこうではないか！",
-   "en": ""
+   "en": "We'd be remiss not to point out that\nMaria-san yelled \"Curry~\" as she fell!"
   }
  ]
 }

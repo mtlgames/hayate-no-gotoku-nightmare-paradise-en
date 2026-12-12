@@ -7,14 +7,14 @@
    "speaker": "Hinagiku",
    "voice": 6311,
    "jp": "──遺跡はこっちの方角のはずよ。\n急ぎましょうっ！",
-   "en": ""
+   "en": "—The ruins should be in\nthis direction. Let's hurry!"
   },
   {
    "id": "0369.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね。\nお嬢様たちに、先を越されないように\nしなければ……。",
-   "en": ""
+   "en": "Right. We can't let Milady and the\nothers get there ahead of us..."
   },
   {
    "id": "0369.002",
@@ -22,7 +22,7 @@
    "speaker": "Ayumu",
    "voice": 6294,
    "jp": "……はひ〜〜っ、\n二人とも、ちょっと急ぎすぎじゃ\nないかな〜っ？",
-   "en": ""
+   "en": "...Hah, hahhh~. Aren't you two\nhurrying a little too much~?"
   },
   {
    "id": "0369.003",
@@ -30,21 +30,21 @@
    "speaker": "Ayumu",
    "voice": 6295,
    "jp": "すごいジャングルだよ〜。\nもう少しゆっくり急いでも\nいいんじゃないかな……？",
-   "en": ""
+   "en": "This jungle is crazy~. Couldn't we\nhurry a little more slowly, maybe...?"
   },
   {
    "id": "0369.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "すみません、西沢さん。\nのんびりしてると、秘宝を\n奪われるかもしれないんですよ。",
-   "en": ""
+   "en": "I'm sorry, Nishizawa-san. If we take\nour time, the treasure might get taken."
   },
   {
    "id": "0369.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そうなったら、この物語も\nハッピーエンドを迎えられなく\nなってしまう……。）",
-   "en": ""
+   "en": "(And if that happens, this story\nwon't get its happy ending...)"
   },
   {
    "id": "0369.006",
@@ -52,7 +52,7 @@
    "speaker": "Ayumu",
    "voice": 6296,
    "jp": "はぁ、ふぅ……。\nわ、私、やっぱり大冒険には\n向いてないのかな……？",
-   "en": ""
+   "en": "Hah, phew... M-Maybe I'm just not cut\nout for big adventures after all...?"
   },
   {
    "id": "0369.007",
@@ -60,7 +60,7 @@
    "speaker": "(narrator/system)",
    "voice": 6339,
    "jp": "いまごろ気づいても遅いっつーの、\nハム公。",
-   "en": ""
+   "en": "Bit late to figure that out now, Hammy."
   },
   {
    "id": "0369.008",
@@ -68,7 +68,7 @@
    "speaker": "Ayumu",
    "voice": 6297,
    "jp": "こ、これが私の限界……\nなのかな？",
-   "en": ""
+   "en": "I-Is this my limit... I wonder?"
   },
   {
    "id": "0369.009",
@@ -76,7 +76,7 @@
    "speaker": "Hinagiku",
    "voice": 6312,
    "jp": "……止まって、ハヤテ君。",
-   "en": ""
+   "en": "...Stop, Hayate-kun."
   },
   {
    "id": "0369.010",
@@ -84,14 +84,14 @@
    "speaker": "Ayumu",
    "voice": 6298,
    "jp": "はぁ、ふぅ……\nや、やっと休憩かな……？",
-   "en": ""
+   "en": "Hah, phew... F-Finally a break, maybe...?"
   },
   {
    "id": "0369.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん、\nどうかしたんですか？",
-   "en": ""
+   "en": "Hinagiku-san, is something wrong?"
   },
   {
    "id": "0369.012",
@@ -99,7 +99,7 @@
    "speaker": "Hinagiku",
    "voice": 6313,
    "jp": "さっき、向こうの葉陰で\nなにかが光ったのが見えたの",
-   "en": ""
+   "en": "Just now, I saw something glint in\nthe shadows of the leaves over there."
   },
   {
    "id": "0369.013",
@@ -107,7 +107,7 @@
    "speaker": "Hinagiku",
    "voice": 6314,
    "jp": "……たぶん、\n肉食動物の目だと思う。",
-   "en": ""
+   "en": "...I think it was the eyes of a carnivore."
   },
   {
    "id": "0369.014",
@@ -115,14 +115,14 @@
    "speaker": "Ayumu",
    "voice": 6299,
    "jp": "ひぇぇぇぇ〜〜っ！？\nに、肉食動物って……\nものすごいピンチじゃないかな！？",
-   "en": ""
+   "en": "Eeeeeek?! C-Carnivore... Isn't\nthat a super huge crisis?!"
   },
   {
    "id": "0369.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん、確かですか？\nよく見たら『シカでした』って\nことはないですか？",
-   "en": ""
+   "en": "Hinagiku-san, are you sure? It\nwon't be a case of \"It Was a Deer\"\nonce you look closer, will it?"
   },
   {
    "id": "0369.016",
@@ -130,14 +130,14 @@
    "speaker": "Hinagiku",
    "voice": 6315,
    "jp": "それはわからないけど……\nでも、ただならぬ気配を感じるの。\n油断はできないわ。",
-   "en": ""
+   "en": "I can't say for sure... but I\ncan sense something ominous.\nWe can't let our guard down."
   },
   {
    "id": "0369.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "確かに……邪悪な気配を感じます。\n西沢さん、危険ですから\n下がっててください。",
-   "en": ""
+   "en": "You're right... I sense an evil\npresence. Nishizawa-san, it's\ndangerous, so please stay back."
   },
   {
    "id": "0369.018",
@@ -145,7 +145,7 @@
    "speaker": "Ayumu",
    "voice": 6300,
    "jp": "う、うん、\nわかったよ……。",
-   "en": ""
+   "en": "O-Okay, got it..."
   },
   {
    "id": "0369.019",
@@ -153,14 +153,14 @@
    "speaker": "Hinagiku",
    "voice": 6316,
    "jp": "さあ、そこのケダモノ！\n隠れてないで出てきなさい！！",
-   "en": ""
+   "en": "All right, you beast over there!\nStop hiding and come out!!"
   },
   {
    "id": "0369.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの、動物なんですから\n言葉は通じないんじゃないかと……。",
-   "en": ""
+   "en": "Um, it's an animal, so I don't\nthink it can understand words..."
   },
   {
    "id": "0369.021",
@@ -168,7 +168,7 @@
    "speaker": "Tama?",
    "voice": 6330,
    "jp": "ぐるぉぉぉ〜〜〜っ！！\n（訳：呼ばれて飛び出て\nオレ、参上〜〜〜っ！！）",
-   "en": ""
+   "en": "Grrrooooar!! (Translation: You called,\nso here I am, makin' my grand entrance!!)"
   },
   {
    "id": "0369.022",
@@ -176,14 +176,14 @@
    "speaker": "Ayumu",
    "voice": 6301,
    "jp": "うわぁあああっ！？\nと、トラだよっ！？",
-   "en": ""
+   "en": "Waaaaah?! I-It's a tiger?!"
   },
   {
    "id": "0369.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……なるほど、\n言葉の通じる動物ですか。",
-   "en": ""
+   "en": "...I see. An animal that\nunderstands words, then."
   },
   {
    "id": "0369.024",
@@ -191,14 +191,14 @@
    "speaker": "Hinagiku",
    "voice": 6317,
    "jp": "あれは……この地に君臨する\n最強の肉食獣、\nジャングルの王者タマ！！",
-   "en": ""
+   "en": "That's... the mightiest carnivore\nreigning over this land, the King\nof the Jungle, Tama!!"
   },
   {
    "id": "0369.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えええっ！？\nあいつ、そんな偉そうな\n役なんですかぁ！？",
-   "en": ""
+   "en": "Whaaat?! He gets to play some\nbig important role like that?!"
   },
   {
    "id": "0369.026",
@@ -206,7 +206,7 @@
    "speaker": "Tama?",
    "voice": 6331,
    "jp": "がおぉぉぉぉ〜〜っ！！\n（訳：そこの彼女、よかったら\nここでオレと暮らさな〜い？）",
-   "en": ""
+   "en": "Rawwwwr!! (Translation: Hey there,\nbabe. How'd ya like to live here with me?)"
   },
   {
    "id": "0369.027",
@@ -214,7 +214,7 @@
    "speaker": "Tama?",
    "voice": 6332,
    "jp": "ぐるるるるる……。\n（訳：今なら、ジャングルの女王様の\n権利がもれなくついてくるよ〜！）",
-   "en": ""
+   "en": "Grrrrrr... (Translation: Sign up\nnow, and you get the title of Queen\nof the Jungle, absolutely free!)"
   },
   {
    "id": "0369.028",
@@ -222,14 +222,14 @@
    "speaker": "Hinagiku",
    "voice": 6318,
    "jp": "なにか言ってるみたいだけど……\nとりあえず、こいつを倒さないと\n先へは進めないようね。",
-   "en": ""
+   "en": "Seems like it's saying something...\nbut anyway, it looks like we can't\ngo on unless we beat this thing."
   },
   {
    "id": "0369.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……わかりました。\n僕が囮になりますから、その隙に\nヒナギクさんはあいつを……！",
-   "en": ""
+   "en": "...Understood. I'll be the decoy,\nand while it's distracted,\nHinagiku-san, you take it...!"
   },
   {
    "id": "0369.030",
@@ -237,14 +237,14 @@
    "speaker": "Ayumu",
    "voice": 6302,
    "jp": "えええ〜っ！？\nは、ハヤテ君、危ないよっ？\n食べられちゃうよ〜〜っ！？",
-   "en": ""
+   "en": "Whaaat?! H-Hayate-kun, isn't that\ndangerous? It's gonna eat you~?!"
   },
   {
    "id": "0369.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さんは、そのジャングル特有の\nやたら曲がりくねった植物の陰に\n隠れていてください。",
-   "en": ""
+   "en": "Nishizawa-san, please hide\nbehind that weirdly twisty plant\nthat's so typical of the jungle."
   },
   {
    "id": "0369.032",
@@ -259,7 +259,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫です。\n西沢さんは、\n僕が必ず守ります！",
-   "en": ""
+   "en": "It's all right. I'll protect you no\nmatter what, Nishizawa-san!"
   },
   {
    "id": "0369.034",
@@ -267,7 +267,7 @@
    "speaker": "Ayumu",
    "voice": 6304,
    "jp": "……ハヤテ君……。",
-   "en": ""
+   "en": "...Hayate-kun..."
   },
   {
    "id": "0369.035",
@@ -275,14 +275,14 @@
    "speaker": "Hinagiku",
    "voice": 6319,
    "jp": "じゃ、私は背後に回りこむわ。\n気をつけてね、ハヤテ君。",
-   "en": ""
+   "en": "Then I'll circle around behind\nit. Be careful, Hayate-kun."
   },
   {
    "id": "0369.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はいっ！\n──さあ来い、ジャングルの王者！\n僕が相手だ！！",
-   "en": ""
+   "en": "Right! —Come on, King of the\nJungle! I'm your opponent!!"
   },
   {
    "id": "0369.037",
@@ -290,7 +290,7 @@
    "speaker": "Tama?",
    "voice": 6333,
    "jp": "がぉぉぉぉおおぅっ！！\n（訳：オマエに用はねーんだよ！\nさっきのねーちゃんと話させろ！！）",
-   "en": ""
+   "en": "Graaaaoooowr!! (Translation: I\ngot no business with you! Lemme\ntalk to that babe from before!!)"
   },
   {
    "id": "0369.038",
@@ -298,7 +298,7 @@
    "speaker": "Hinagiku",
    "voice": 6320,
    "jp": "え、え……私っ？\nど、どうしてこっちに\n向かってくるのっ！？",
-   "en": ""
+   "en": "Wh-What... me? Wh-Why\nis it coming at me?!"
   },
   {
    "id": "0369.039",
@@ -306,14 +306,14 @@
    "speaker": "Ayumu",
    "voice": 6305,
    "jp": "ああっ！\nヒナさん、危ないっ！！",
-   "en": ""
+   "en": "Ah! Hina-san, look out!!"
   },
   {
    "id": "0369.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさんっ！\n……させるかぁっ！\nどりゃあああああっ！！",
-   "en": ""
+   "en": "Hinagiku-san! ...I won't\nlet you! Hyaaaaaaah!!"
   },
   {
    "id": "0369.041",
@@ -321,14 +321,14 @@
    "speaker": "Tama?",
    "voice": 6334,
    "jp": "……ぐおおおおおっ！！\n（訳：や、やられたぁ〜〜っ！！）",
-   "en": ""
+   "en": "...Gwoooooooh!! (Translation:\nY-You got meee!!)"
   },
   {
    "id": "0369.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……いや、そんな台詞まで\n訳さなくてもいいんじゃないかと\n思うんですけど。",
-   "en": ""
+   "en": "...Um, I really don't think you need\nto translate even lines like that."
   },
   {
    "id": "0369.043",
@@ -336,7 +336,7 @@
    "speaker": "Ayumu",
    "voice": 6306,
    "jp": "ヒナさん、大丈夫！？",
-   "en": ""
+   "en": "Hina-san, are you okay?!"
   },
   {
    "id": "0369.044",
@@ -344,7 +344,7 @@
    "speaker": "Hinagiku",
    "voice": 6321,
    "jp": "え、ええ……っていうか、\n私、結果的になにも\nしてないんだけど……。",
-   "en": ""
+   "en": "Y-Yeah... I mean, in the end, I\ndidn't actually do anything..."
   },
   {
    "id": "0369.045",
@@ -352,14 +352,14 @@
    "speaker": "Tama?",
    "voice": 6335,
    "jp": "ぐるるるるぅ……。\n（訳：負けたよ、お嬢ちゃん。\nオレの完敗だ……。）",
-   "en": ""
+   "en": "Grrrrruuu... (Translation: You beat\nme, little lady. A total defeat...)"
   },
   {
    "id": "0369.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの、勝ったのは僕なんですが\n……って、聞いてないですね。",
-   "en": ""
+   "en": "Um, I'm the one who won...\nand he's not listening."
   },
   {
    "id": "0369.047",
@@ -367,7 +367,7 @@
    "speaker": "Tama?",
    "voice": 6336,
    "jp": "がうぅ……（訳：オレに勝った以上、\n今日からアンタがこのジャングルの\n暫定王者だ。）",
-   "en": ""
+   "en": "Gauu... (Translation: Since you\nbeat me, starting today you're\nthe interim King of this jungle.)"
   },
   {
    "id": "0369.048",
@@ -375,7 +375,7 @@
    "speaker": "Tama?",
    "voice": 6337,
    "jp": "ぐるぅ……。\n（訳：王者の証として、\nこれを受け取るがいい。）",
-   "en": ""
+   "en": "Grruu... (Translation: As proof\nof your reign, accept this.)"
   },
   {
    "id": "0369.049",
@@ -383,7 +383,7 @@
    "speaker": "Hinagiku",
    "voice": 6322,
    "jp": "え……なにこれ？\nくれるの？　私に？",
-   "en": ""
+   "en": "Huh... What's this? You're giving it to me?"
   },
   {
    "id": "0369.050",
@@ -391,7 +391,7 @@
    "speaker": "Hinagiku",
    "voice": 6323,
    "jp": "って、これ……\n虎縞のビキニ！？\nなに考えてるのよっ！！",
-   "en": ""
+   "en": "Wait, this is... a tiger-stripe\nbikini?! What are you thinking?!"
   },
   {
    "id": "0369.051",
@@ -399,14 +399,14 @@
    "speaker": "Tama?",
    "voice": 6338,
    "jp": "がぅ……（訳：オレには無理だったが、\nアンタならこの王者の証を\n身につけられるに違いない。）",
-   "en": ""
+   "en": "Gau... (Translation: I couldn't\npull it off, but you can surely\nwear this symbol of the King.)"
   },
   {
    "id": "0369.052",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん、いいじゃないですか。\nなんの役に立つかわからないけど、\nここは受け取っておきましょう。",
-   "en": ""
+   "en": "Come on, Hinagiku-san. We\ndon't know what it'll be good\nfor, but let's take it for now."
   },
   {
    "id": "0369.053",
@@ -414,7 +414,7 @@
    "speaker": "Ayumu",
    "voice": 6307,
    "jp": "そうだよ。\nヒナさん、きっと似合うと思うよ！",
-   "en": ""
+   "en": "Yeah. Hina-san, I bet it'd look great on you!"
   },
   {
    "id": "0369.054",
@@ -422,14 +422,14 @@
    "speaker": "Hinagiku",
    "voice": 6324,
    "jp": "ハヤテ君、歩まで……\nもう、なに言ってるのよ。",
-   "en": ""
+   "en": "Hayate-kun, even you, Ayumu...\nJeez, what are you saying?"
   },
   {
    "id": "0369.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それを着て三日月に腰かける\nヒナギクさんの姿が\n目に浮かぶようです！",
-   "en": ""
+   "en": "I can just picture you wearing it,\nHinagiku-san, sitting on a crescent moon!"
   },
   {
    "id": "0369.056",
@@ -437,7 +437,7 @@
    "speaker": "Hinagiku",
    "voice": 6325,
    "jp": "そんなことしないわよっ！\n……もう、しょうがないなぁ。",
-   "en": ""
+   "en": "I'm not doing that! ...Jeez, fine, fine."
   },
   {
    "id": "0369.057",
@@ -445,7 +445,7 @@
    "speaker": "Hinagiku",
    "voice": 6326,
    "jp": "泳ぐ機会もあるかもしれないし\n……一応、もらっておくわ。",
-   "en": ""
+   "en": "I might get a chance to go swimming...\nSo, just in case, I'll take it."
   },
   {
    "id": "0369.058",
@@ -453,14 +453,14 @@
    "speaker": "(narrator/system)",
    "voice": 6340,
    "jp": "プレイヤー様にはお気の毒ですが、\nそんなシーンは用意していません。\nあしからず。",
-   "en": ""
+   "en": "We're terribly sorry, dear\nplayer, but no such scene has\nbeen prepared. Our apologies."
   },
   {
    "id": "0369.059",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの、今ここでバラさなくっても\nよかったんじゃないですか？\nもう少し引き延ばしても……。",
-   "en": ""
+   "en": "Um, did you really have to spill\nthat right now? You could have\nstrung them along a bit longer..."
   },
   {
    "id": "0369.060",
@@ -468,7 +468,7 @@
    "speaker": "(narrator/system)",
    "voice": 6341,
    "jp": "期待させといて裏切るのは\nかえって極悪だろーがよ。",
-   "en": ""
+   "en": "Getting their hopes up just to let 'em\ndown would be way more evil, y'know."
   },
   {
    "id": "0369.061",
@@ -476,7 +476,7 @@
    "speaker": "Hinagiku",
    "voice": 6327,
    "jp": "さあ、先を急ぎましょう。",
-   "en": ""
+   "en": "Come on, let's hurry on."
   },
   {
    "id": "0369.062",
@@ -484,7 +484,7 @@
    "speaker": "(narrator/system)",
    "voice": 6342,
    "jp": "かくして三人はジャングルの\n奥地へと進み、そして──",
-   "en": ""
+   "en": "And so the three pressed on into\nthe depths of the jungle, until—"
   },
   {
    "id": "0369.063",
@@ -492,7 +492,7 @@
    "speaker": "Hinagiku",
    "voice": 6328,
    "jp": "見つけたわ。\nあれが遺跡の入り口よ！",
-   "en": ""
+   "en": "Found it. That's the entrance to the ruins!"
   },
   {
    "id": "0369.064",
@@ -500,7 +500,7 @@
    "speaker": "Ayumu",
    "voice": 6308,
    "jp": "やった……やったよ！\nとうとう見つけたんだね！",
-   "en": ""
+   "en": "We did it... We did it! We finally found it!"
   },
   {
    "id": "0369.065",
@@ -508,7 +508,7 @@
    "speaker": "Ayumu",
    "voice": 6309,
    "jp": "これも二人のおかげだよ！\nありがとう！",
-   "en": ""
+   "en": "It's all thanks to you two! Thank you!"
   },
   {
    "id": "0369.066",
@@ -516,14 +516,14 @@
    "speaker": "Hinagiku",
    "voice": 6329,
    "jp": "……なに言ってるのよ。\nそれに、喜ぶのはまだ早いわ。",
-   "en": ""
+   "en": "...What are you saying? Besides,\nit's too early to celebrate."
   },
   {
    "id": "0369.067",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですよ。\nこれから遺跡の内部を調べて\n秘宝を手に入れなくては！",
-   "en": ""
+   "en": "That's right. Now we have to search\ninside the ruins and get the treasure!"
   },
   {
    "id": "0369.068",
@@ -531,7 +531,7 @@
    "speaker": "Ayumu",
    "voice": 6310,
    "jp": "うん……そうだね！\n私、がんばるよ！",
-   "en": ""
+   "en": "Yeah... You're right! I'll do my best!"
   }
  ]
 }

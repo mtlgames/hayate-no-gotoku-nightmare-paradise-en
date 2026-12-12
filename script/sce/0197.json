@@ -5,7 +5,7 @@
    "id": "0197.n00",
    "form": "place",
    "jp": "西塔・部屋\n",
-   "en": ""
+   "en": "West Tower: Room"
   },
   {
    "id": "0197.n01",
@@ -17,19 +17,19 @@
    "id": "0197.n02",
    "form": "place",
    "jp": "西塔・地下牢\n",
-   "en": ""
+   "en": "West Tower: Dungeon"
   },
   {
    "id": "0197.n03",
    "form": "place",
    "jp": "東塔・部屋\n",
-   "en": ""
+   "en": "East Tower: Room"
   },
   {
    "id": "0197.n04",
    "form": "place",
    "jp": "東塔・屋上\n",
-   "en": ""
+   "en": "East Tower: Rooftop"
   },
   {
    "id": "0197.000",
@@ -37,14 +37,14 @@
    "speaker": "(narrator/system)",
    "voice": 3769,
    "jp": "入手した西塔の鍵で、\n西塔のドアが……開いた！",
-   "en": ""
+   "en": "With the West Tower Key in hand, the\ndoor to the West Tower... opened!"
   },
   {
    "id": "0197.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うぅ……さむっ！\n西塔は、思いのほか空気が\n冷たいような……。",
-   "en": ""
+   "en": "Ugh... Cold! The air in the West\nTower is chillier than I expected..."
   },
   {
    "id": "0197.002",
@@ -52,14 +52,14 @@
    "speaker": "Sakuya",
    "voice": 3755,
    "jp": "うわっ！",
-   "en": ""
+   "en": "Boo!"
   },
   {
    "id": "0197.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "う、うわぁっ！！\nな、何ですか、急に\n大声を出してっ？",
-   "en": ""
+   "en": "Wh-Whoaaa!! Wh-What's the\nidea, shouting all of a sudden?!"
   },
   {
    "id": "0197.004",
@@ -67,14 +67,14 @@
    "speaker": "Sakuya",
    "voice": 3756,
    "jp": "ここまできたら、いつ亡霊が\n出てもおかしくない状況やろ？\nちゅーわけで、びっくりするリハーサルや。",
-   "en": ""
+   "en": "We've come this far, so a ghost could\npop out any second now, right? So that\nwas a rehearsal for gettin' spooked."
   },
   {
    "id": "0197.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えーと、心臓が止まるかと\n思いました……。",
-   "en": ""
+   "en": "Umm, I thought my heart\nwas going to stop..."
   },
   {
    "id": "0197.006",
@@ -82,21 +82,21 @@
    "speaker": "Sakuya",
    "voice": 3757,
    "jp": "肝っ玉のちっさい男やな。\nそんなんやったら、\n一人前の芸人にはなれへんで！",
-   "en": ""
+   "en": "What a scaredy-cat. Keep that up and\nya'll never make it as a real comedian!"
   },
   {
    "id": "0197.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なれなくて\n結構です……。",
-   "en": ""
+   "en": "I'm fine with not making it..."
   },
   {
    "id": "0197.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "念のため、僕が先頭に立ちます。\n足下に気をつけて下さい。",
-   "en": ""
+   "en": "Just in case, I'll take the\nlead. Please watch your step."
   },
   {
    "id": "0197.009",
@@ -104,7 +104,7 @@
    "speaker": "Maria",
    "voice": 3732,
    "jp": "ふふっ。",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "0197.010",
@@ -119,14 +119,14 @@
    "speaker": "Maria",
    "voice": 3733,
    "jp": "今日のハヤテ君は、\n何だかいつもより\n頼もしく見えますね。",
-   "en": ""
+   "en": "Somehow, you look more dependable\nthan usual today, Hayate-kun."
   },
   {
    "id": "0197.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いや、頼もしいなんて、\nそんな……照れるな〜。",
-   "en": ""
+   "en": "Oh, dependable? Come on...\nYou're making me blush~"
   },
   {
    "id": "0197.013",
@@ -134,14 +134,14 @@
    "speaker": "Sakuya",
    "voice": 3755,
    "jp": "うわっ！",
-   "en": ""
+   "en": "Boo!"
   },
   {
    "id": "0197.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "う、うわぁっーーー！！\nな、何ですかー！！",
-   "en": ""
+   "en": "Wh-Whoaaaaa!! Wh-What is it?!"
   },
   {
    "id": "0197.015",
@@ -149,7 +149,7 @@
    "speaker": "Sakuya",
    "voice": 3758,
    "jp": "な？\nちっとも頼もしくないやろ？",
-   "en": ""
+   "en": "See? Not dependable one bit, right?"
   },
   {
    "id": "0197.016",
@@ -164,7 +164,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……。\n遊んでないで早く探しましょう。",
-   "en": ""
+   "en": "... Quit fooling around and\nlet's hurry up and search."
   },
   {
    "id": "0197.018",
@@ -172,14 +172,14 @@
    "speaker": "Sakuya",
    "voice": 3759,
    "jp": "ウチは隣の部屋を\n見てくるわ！",
-   "en": ""
+   "en": "I'm gonna go check the room next door!"
   },
   {
    "id": "0197.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうやら、この部屋には\n誰もいないようですね。",
-   "en": ""
+   "en": "It looks like nobody's in this room."
   },
   {
    "id": "0197.020",
@@ -187,14 +187,14 @@
    "speaker": "Maria",
    "voice": 3734,
    "jp": "……ハヤテ君。",
-   "en": ""
+   "en": "...Hayate-kun."
   },
   {
    "id": "0197.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何ですか？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "0197.022",
@@ -202,7 +202,7 @@
    "speaker": "Maria",
    "voice": 3735,
    "jp": "さっき私が言ったこと、\nナギには内緒にしておいて\nくださいね。",
-   "en": ""
+   "en": "What I told you earlier, please\nkeep it a secret from Nagi."
   },
   {
    "id": "0197.023",
@@ -210,14 +210,14 @@
    "speaker": "Maria",
    "voice": 3736,
    "jp": "独りぼっちが怖いなんて言って、\nナギを心配させたくないんです。",
-   "en": ""
+   "en": "I don't want to worry Nagi by\nsaying I'm afraid of being alone."
   },
   {
    "id": "0197.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わかりました。\n誰にも言いませんよ。",
-   "en": ""
+   "en": "Understood. I won't tell anyone."
   },
   {
    "id": "0197.025",
@@ -225,14 +225,14 @@
    "speaker": "Maria",
    "voice": 3737,
    "jp": "私達だけの……秘密ですね？",
-   "en": ""
+   "en": "It's a secret... just between us, then?"
   },
   {
    "id": "0197.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ドキっ……！\nそ、そんなにまっすぐ\n見つめられるとっ！）",
-   "en": ""
+   "en": "(*thump*...! I-If she looks\nat me that directly...!)"
   },
   {
    "id": "0197.027",
@@ -240,21 +240,21 @@
    "speaker": "Maria",
    "voice": 3738,
    "jp": "ハヤテ君、私……\nあなたにずっと\n言いたいことが……。",
-   "en": ""
+   "en": "Hayate-kun, I... There's something I've\nwanted to tell you for a long time..."
   },
   {
    "id": "0197.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、マリアさん……。",
-   "en": ""
+   "en": "M-Maria-san..."
   },
   {
    "id": "0197.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（薄暗い部屋で、男女が\n二人っきり……これは、\nまさかの展開なのか！？）",
-   "en": ""
+   "en": "(A man and a woman alone together\nin a dim room... Could this be the\ntwist I never expected?!)"
   },
   {
    "id": "0197.030",
@@ -277,14 +277,14 @@
    "speaker": "Maria",
    "voice": 3740,
    "jp": "ずっと言いたかったのですが、\n……あれは何でしょうか？",
-   "en": ""
+   "en": "I've been wanting to say this\nfor a while, but... what is that?"
   },
   {
    "id": "0197.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "へ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "0197.034",
@@ -292,21 +292,21 @@
    "speaker": "Maria",
    "voice": 3741,
    "jp": "そこに落ちている\nキラキラ光ってる物です。",
-   "en": ""
+   "en": "That sparkly thing lying over there."
   },
   {
    "id": "0197.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えぇっ！？\nえっと、これは……。",
-   "en": ""
+   "en": "Whaaat?! Um, this is..."
   },
   {
    "id": "0197.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "十字架のペンダントのようです。",
-   "en": ""
+   "en": "It looks like a cross pendant."
   },
   {
    "id": "0197.037",
@@ -314,14 +314,14 @@
    "speaker": "Sakuya",
    "voice": 3760,
    "jp": "隣の部屋には何もなかったで。\nん？　どうしたんや、ハヤテ？\n顔が赤いで。",
-   "en": ""
+   "en": "There was nothin' in the room\nnext door. Hm? What's up,\nHayate? Your face is all red."
   },
   {
    "id": "0197.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、何でもありませんっ！\nこの部屋にもいませんし、\n他の部屋へ行きましょう。",
-   "en": ""
+   "en": "I-It's nothing! She's not in this room\neither, so let's go to another one."
   },
   {
    "id": "0197.039",
@@ -329,44 +329,44 @@
    "speaker": "Maria",
    "voice": 3742,
    "jp": "西塔でまだ行ってない部屋は、\n地下牢のみです。",
-   "en": ""
+   "en": "The only room in the West Tower we\nhaven't checked yet is the dungeon."
   },
   {
    "id": "0197.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "急ぎましょう！",
-   "en": ""
+   "en": "Let's hurry!"
   },
   {
    "id": "0197.041",
    "form": "msg",
    "jp": "（この絵は……）",
-   "en": ""
+   "en": "(This painting is...)"
   },
   {
    "id": "0197.042",
    "form": "msg",
    "jp": "（服装も豪華ですし\n貴族の一家でしょうか？）",
-   "en": ""
+   "en": "(Their clothes are luxurious\ntoo... A noble family, maybe?)"
   },
   {
    "id": "0197.043",
    "form": "msg",
    "jp": "（とくに、役に立ちそうな物は\nなさそうですね。）",
-   "en": ""
+   "en": "(Nothing here seems particularly useful.)"
   },
   {
    "id": "0197.044",
    "form": "msg",
    "jp": "（この絵は……）",
-   "en": ""
+   "en": "(This painting is...)"
   },
   {
    "id": "0197.045",
    "form": "msg",
    "jp": "（この絵は、ただの風景画ですね。）",
-   "en": ""
+   "en": "(This painting is just\nan ordinary landscape.)"
   }
  ]
 }

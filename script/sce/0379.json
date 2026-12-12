@@ -6,35 +6,35 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ＺＺＺ…………。",
-   "en": ""
+   "en": "Zzz........."
   },
   {
    "id": "0379.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ＺＺ……ハッ！？",
-   "en": ""
+   "en": "Zz... Huh?!"
   },
   {
    "id": "0379.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あれ？　僕、眠ってた？）",
-   "en": ""
+   "en": "(Huh? Was I asleep?)"
   },
   {
    "id": "0379.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（何してたんだっけ？）",
-   "en": ""
+   "en": "(What was I doing?)"
   },
   {
    "id": "0379.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そうだ！\nマリアさんのコンサートで……。）",
-   "en": ""
+   "en": "(That's right! At Maria-san's concert...)"
   },
   {
    "id": "0379.005",
@@ -42,21 +42,21 @@
    "speaker": "(narrator/system)",
    "voice": 6628,
    "jp": "ちなみに、\nあの罠の名前は『離さずマイクの罠』\n今初めて公表した。",
-   "en": ""
+   "en": "Incidentally, that trap is called the\n\"Never-Let-Go-of-the-Mic Trap.\" This\nis the first time we've announced it."
   },
   {
    "id": "0379.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（離さずマイクの罠で、\n歌い踊り疲れて、意識が飛んで、\nそのまま、倒れちゃったんだ……。）",
-   "en": ""
+   "en": "(The Never-Let-Go-of-the-Mic Trap\nwore me out singing and dancing\nuntil I blacked out and collapsed...)"
   },
   {
    "id": "0379.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれ？　みんなはどこ？",
-   "en": ""
+   "en": "H-Huh? Where is everyone?"
   },
   {
    "id": "0379.008",
@@ -64,14 +64,14 @@
    "speaker": "Isumi",
    "voice": 6617,
    "jp": "ハヤテさま……。",
-   "en": ""
+   "en": "Hayate-sama..."
   },
   {
    "id": "0379.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん！　ほ、他の皆さんは？",
-   "en": ""
+   "en": "Isumi-san! Wh-Where are the others?"
   },
   {
    "id": "0379.010",
@@ -79,7 +79,7 @@
    "speaker": "Isumi",
    "voice": 6618,
    "jp": "わかりません。\n起きたら、\n私とハヤテさまだけでした。",
-   "en": ""
+   "en": "I do not know. When I woke up, it\nwas only you and me, Hayate-sama."
   },
   {
    "id": "0379.011",
@@ -87,21 +87,21 @@
    "speaker": "Isumi",
    "voice": 6619,
    "jp": "他の方々を探しますか……？",
-   "en": ""
+   "en": "Shall we look for the others...?"
   },
   {
    "id": "0379.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい。そうしましょう。",
-   "en": ""
+   "en": "Yes. Let's do that."
   },
   {
    "id": "0379.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさ〜ん！",
-   "en": ""
+   "en": "Maria-saaan!"
   },
   {
    "id": "0379.014",
@@ -109,14 +109,14 @@
    "speaker": "Isumi",
    "voice": 6620,
    "jp": "ヒナギクさーん。",
-   "en": ""
+   "en": "Hinagiku-san."
   },
   {
    "id": "0379.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さ〜ん！",
-   "en": ""
+   "en": "Nishizawa-saaan!"
   },
   {
    "id": "0379.016",
@@ -124,49 +124,49 @@
    "speaker": "Isumi",
    "voice": 6621,
    "jp": "ナギー、咲夜〜。",
-   "en": ""
+   "en": "Nagi... Sakuya..."
   },
   {
    "id": "0379.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……伊澄さ〜ん！",
-   "en": ""
+   "en": "...Isumi-saaan!"
   },
   {
    "id": "0379.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どこですか〜、伊澄さ〜ん！\n返事してください、\n伊澄さぁ〜んっ！！",
-   "en": ""
+   "en": "Where are you~, Isumi-saaan!\nPlease answer me, Isumi-saaan!!"
   },
   {
    "id": "0379.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ああ、とうとう伊澄さんまでが\n迷子になってしまった……。）",
-   "en": ""
+   "en": "(Ah, now even Isumi-san has gotten lost...)"
   },
   {
    "id": "0379.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そんな予感は……\nちょっとだけしてたけど……）",
-   "en": ""
+   "en": "(I did have... a little bit of a\nfeeling this would happen...)"
   },
   {
    "id": "0379.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（他の人たちも心配だけど、\nまずは伊澄さんを探さなければ！）",
-   "en": ""
+   "en": "(I'm worried about the others too,\nbut first I have to find Isumi-san!)"
   },
   {
    "id": "0379.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さ〜ん、\n伊澄さぁ〜んっ！！",
-   "en": ""
+   "en": "Isumi-saaan, Isumi-saaan!!"
   },
   {
    "id": "0379.023",
@@ -174,7 +174,7 @@
    "speaker": "Isumi",
    "voice": 6622,
    "jp": "おろおろおろおろ……。",
-   "en": ""
+   "en": "Oh dear, oh dear, oh dear..."
   },
   {
    "id": "0379.024",
@@ -182,7 +182,7 @@
    "speaker": "Sakuya",
    "voice": 6627,
    "jp": "で、今度は借金執事が\n迷子になった、と。\nなんや、かなわんな〜。",
-   "en": ""
+   "en": "So now the Debt Butler's the one\nwho got lost. Jeez, gimme a break~."
   },
   {
    "id": "0379.025",
@@ -190,7 +190,7 @@
    "speaker": "Isumi",
    "voice": 6623,
    "jp": "私が、ちょっと目を離した隙に\n……。",
-   "en": ""
+   "en": "The moment I took my eyes\noff him for a second..."
   },
   {
    "id": "0379.026",
@@ -198,7 +198,7 @@
    "speaker": "Isumi",
    "voice": 6624,
    "jp": "まったくハヤテさまにも\n困ったものです……",
-   "en": ""
+   "en": "Hayate-sama really is a troublesome one..."
   },
   {
    "id": "0379.027",
@@ -206,7 +206,7 @@
    "speaker": "Wataru?",
    "voice": 6629,
    "jp": "ま、まあ、伊澄だけでも無事で\nよ、良かったよ。",
-   "en": ""
+   "en": "W-Well, at least you're\nsafe, Isumi. Th-That's good."
   },
   {
    "id": "0379.028",
@@ -214,7 +214,7 @@
    "speaker": "Nagi",
    "voice": 6626,
    "jp": "のんきなことを言ってる\n場合ではない！\nマリア、ハヤテを探さねば！",
-   "en": ""
+   "en": "This is no time for such carefree\ntalk! Maria, we must find Hayate!"
   },
   {
    "id": "0379.029",
@@ -222,7 +222,7 @@
    "speaker": "Maria",
    "voice": 6625,
    "jp": "はぁ、そう言われましても……\nこの広いジャングルを\nどうやって探せば……。",
-   "en": ""
+   "en": "Well, even if you say so... how are we\nsupposed to search this huge jungle..."
   },
   {
    "id": "0379.030",
@@ -238,7 +238,7 @@
    "speaker": "Ayumu",
    "voice": 6616,
    "jp": "うわあぁぁ〜〜んっ！\nどーしてこーなっちゃうかなぁ〜っ！？",
-   "en": ""
+   "en": "Waaaaaaah! Why does it\nalways turn out like thiiis~?!"
   }
  ]
 }

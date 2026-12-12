@@ -6,21 +6,21 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それでは、西沢さん……\n西沢さんの夢の中へ……",
-   "en": ""
+   "en": "Well then, Nishizawa-san...\nInto Nishizawa-san's dream..."
   },
   {
    "id": "0090.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だんだん……ねむく……\nなって……きた……",
-   "en": ""
+   "en": "I'm getting... sleepier... and... sleepier..."
   },
   {
    "id": "0090.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0090.003",
@@ -34,7 +34,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんか超大作だったなあ、\n西沢さんの夢……",
-   "en": ""
+   "en": "That was quite the epic,\nNishizawa-san's dream..."
   },
   {
    "id": "0090.005",
@@ -42,7 +42,7 @@
    "speaker": "Ayumu",
    "voice": 603,
    "jp": "ふにゃ〜。",
-   "en": ""
+   "en": "Funyaa~."
   },
   {
    "id": "0090.006",
@@ -50,14 +50,14 @@
    "speaker": "Ayumu",
    "voice": 604,
    "jp": "あれ〜、ハヤテ君。\n絶体絶命のピンチは？",
-   "en": ""
+   "en": "Huh~? Hayate-kun. What\nabout our desperate pinch?"
   },
   {
    "id": "0090.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "心配しなくても、\nここは安全地帯ですから、\n今はゆっくり休んでくださいね。",
-   "en": ""
+   "en": "Don't worry, this is a safe zone, so\njust get some rest for now, okay?"
   },
   {
    "id": "0090.008",
@@ -65,14 +65,14 @@
    "speaker": "Ayumu",
    "voice": 605,
    "jp": "そうなんだ〜。\nじゃあ、お休み、ハヤテ君。\nぐぅ〜……。",
-   "en": ""
+   "en": "Oh, I see~. Then good\nnight, Hayate-kun. Zzz~..."
   },
   {
    "id": "0090.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "やれやれ。\nこれで一安心かな？",
-   "en": ""
+   "en": "Whew. I guess that's a relief?"
   },
   {
    "id": "0090.010",
@@ -80,14 +80,14 @@
    "speaker": "Mikage?",
    "voice": 610,
    "jp": "まったく見事なものじゃな。\nおぬしは主人公の才能があるぞ！",
-   "en": ""
+   "en": "Truly splendid work. Ye have a gift\nfor playing the hero of the tale, boy!"
   },
   {
    "id": "0090.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんだか、褒められても\n素直に喜べないですね……。",
-   "en": ""
+   "en": "Somehow, I can't quite be\nhappy about the praise..."
   },
   {
    "id": "0090.012",
@@ -95,14 +95,14 @@
    "speaker": "Mikage?",
    "voice": 611,
    "jp": "もう少し喜ばんか！\nこのわちきが褒めておるのじゃぞ？",
-   "en": ""
+   "en": "Show a little more joy! 'Tis I\nwho am praising ye, after all!"
   },
   {
    "id": "0090.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "その、あなたは一体何なんですか。\nそろそろ教えてくれても……。",
-   "en": ""
+   "en": "Um, what exactly are you?\nIt's about time you told me..."
   },
   {
    "id": "0090.014",
@@ -110,7 +110,7 @@
    "speaker": "Mikage?",
    "voice": 612,
    "jp": "それは、全ての夢を\n完結させてからじゃ！",
-   "en": ""
+   "en": "That shall wait until every\ndream is brought to its end!"
   },
   {
    "id": "0090.015",
@@ -118,14 +118,14 @@
    "speaker": "Mikage?",
    "voice": 613,
    "jp": "それでは、期待しておるぞ！",
-   "en": ""
+   "en": "Well then, I shall expect great things!"
   },
   {
    "id": "0090.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さーん。\n入りますよー。",
-   "en": ""
+   "en": "Nishizawa-saaan. I'm coming in..."
   },
   {
    "id": "0090.017",
@@ -133,14 +133,14 @@
    "speaker": "Ayumu",
    "voice": 1837,
    "jp": "あわわわわわっ！\nハヤテ君、ちょっと待っ……！",
-   "en": ""
+   "en": "Wawawawawa! Hayate-kun, wait a sec...!"
   },
   {
    "id": "0090.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "す、すいません！\n起きていましたか！？",
-   "en": ""
+   "en": "S-Sorry! Were you awake?!"
   },
   {
    "id": "0090.019",
@@ -148,14 +148,14 @@
    "speaker": "Ayumu",
    "voice": 1838,
    "jp": "う、うん。",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "0090.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、なんでテニスウェアなんですか？\nしかも……その……何て言うか……。",
-   "en": ""
+   "en": "But why are you in tennis wear?\nAnd... um... how should I put it..."
   },
   {
    "id": "0090.021",
@@ -163,14 +163,14 @@
    "speaker": "Ayumu",
    "voice": 1839,
    "jp": "えーっと……ひょっとして\nフリフリで、ミニミニで\n萌え萌えだって言いたいのかな？",
-   "en": ""
+   "en": "Umm... Could it be you want to\nsay it's frilly-frilly, mini-mini,\nand moe-moe, maybe?"
   },
   {
    "id": "0090.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……言いません！",
-   "en": ""
+   "en": "...I don't!"
   },
   {
    "id": "0090.023",
@@ -178,7 +178,7 @@
    "speaker": "Ayumu",
    "voice": 1840,
    "jp": "あ、いや、これはね。\nそこにあったのを見つけて……。",
-   "en": ""
+   "en": "Oh, no, this, see... I found it lying there..."
   },
   {
    "id": "0090.024",
@@ -186,21 +186,21 @@
    "speaker": "Ayumu",
    "voice": 1841,
    "jp": "可愛いから、\nちょっと着てみようかな〜なんて。",
-   "en": ""
+   "en": "It was cute, so I thought maybe\nI'd try it on~, or something."
   },
   {
    "id": "0090.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……。",
-   "en": ""
+   "en": "Uh-huh..."
   },
   {
    "id": "0090.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、確かに、その……、\n目のやり場には困りますね。",
-   "en": ""
+   "en": "But, um... I really don't know where to look."
   },
   {
    "id": "0090.027",
@@ -208,7 +208,7 @@
    "speaker": "Ayumu",
    "voice": 1842,
    "jp": "あ、下はアンダースコートだから、\n大丈夫……なのかな？　これ。",
-   "en": ""
+   "en": "Oh, I've got bloomers on underneath,\nso it's okay... I guess? Is it?"
   },
   {
    "id": "0090.028",
@@ -216,14 +216,14 @@
    "speaker": "Ayumu",
    "voice": 1843,
    "jp": "うう……。\nやっぱり恥ずかしいかな？",
-   "en": ""
+   "en": "Ugh... It's embarrassing after all, maybe?"
   },
   {
    "id": "0090.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ……、\nそれじゃあ僕、そろそろ行きますね。",
-   "en": ""
+   "en": "Ah... W-Well then, I'd better get going."
   },
   {
    "id": "0090.030",
@@ -231,14 +231,14 @@
    "speaker": "Ayumu",
    "voice": 1844,
    "jp": "あれ？　ハヤテ君\n私に用があったんじゃないかな？",
-   "en": ""
+   "en": "Huh? Hayate-kun, didn't you come\nbecause you needed me for something?"
   },
   {
    "id": "0090.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、いや、いいんですよ。",
-   "en": ""
+   "en": "Oh, no, it's fine."
   },
   {
    "id": "0090.032",
@@ -246,14 +246,14 @@
    "speaker": "Ayumu",
    "voice": 1845,
    "jp": "でも、\nこんな夜中に私の寝てる部屋に……、\nま、まさか……！！",
-   "en": ""
+   "en": "But coming into the room\nwhere I'm sleeping, this late\nat night... D-Don't tell me...!!"
   },
   {
    "id": "0090.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "違います！",
-   "en": ""
+   "en": "It's not that!"
   },
   {
    "id": "0090.034",
@@ -261,7 +261,7 @@
    "speaker": "(narrator/system)",
    "voice": 1851,
    "jp": "そっと、\n夢の中に忍び込みに来ただけである。",
-   "en": ""
+   "en": "He merely came to sneak\nquietly into her dream."
   },
   {
    "id": "0090.035",
@@ -269,21 +269,21 @@
    "speaker": "Ayumu",
    "voice": 1846,
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0090.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わーわーわー！",
-   "en": ""
+   "en": "Wawawawa!"
   },
   {
    "id": "0090.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ほ、ほら。\n西沢さん、倒れたから、\n心配になって様子を見に来たんですよ。",
-   "en": ""
+   "en": "L-Look, Nishizawa-san, you collapsed, so\nI got worried and came to check on you."
   },
   {
    "id": "0090.038",
@@ -291,14 +291,14 @@
    "speaker": "Ayumu",
    "voice": 1847,
    "jp": "そ、そうなんだ。\nそうだよね。\nははは……！",
-   "en": ""
+   "en": "O-Oh, I see. Of course. Hahaha...!"
   },
   {
    "id": "0090.039",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……夜は冷えますんで、\n着替えてから眠った方がいいですよ。\nそれじゃあ……。",
-   "en": ""
+   "en": "...It gets cold at night, so you'd better\nchange before you sleep. Well then..."
   },
   {
    "id": "0090.040",
@@ -306,14 +306,14 @@
    "speaker": "Ayumu",
    "voice": 1848,
    "jp": "うん。お休み、ハヤテ君",
-   "en": ""
+   "en": "Okay. Good night, Hayate-kun."
   },
   {
    "id": "0090.041",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうそう、ひとつ言い忘れてました。",
-   "en": ""
+   "en": "Oh, right, there's one thing I forgot to say."
   },
   {
    "id": "0090.042",
@@ -321,14 +321,14 @@
    "speaker": "Ayumu",
    "voice": 1849,
    "jp": "ん？　なにかな？",
-   "en": ""
+   "en": "Hm? What is it, I wonder?"
   },
   {
    "id": "0090.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "可愛いですよ、その格好。\nじゃ、お休みなさい！",
-   "en": ""
+   "en": "That outfit looks cute\non you. Well, good night!"
   },
   {
    "id": "0090.044",
@@ -336,14 +336,14 @@
    "speaker": "Ayumu",
    "voice": 1850,
    "jp": "か…可愛いだって……。",
-   "en": ""
+   "en": "C...Cute, he said..."
   },
   {
    "id": "0090.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ねてますね。",
-   "en": ""
+   "en": "She's asleep."
   },
   {
    "id": "0090.046",
@@ -358,14 +358,14 @@
    "speaker": "Ayumu",
    "voice": 7365,
    "jp": "ん、ハヤテ君……。",
-   "en": ""
+   "en": "Mm, Hayate-kun..."
   },
   {
    "id": "0090.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん？",
-   "en": ""
+   "en": "Nishizawa-san?"
   },
   {
    "id": "0090.049",
@@ -373,21 +373,21 @@
    "speaker": "Ayumu",
    "voice": 7366,
    "jp": "むにゃむにゃ……。",
-   "en": ""
+   "en": "Mumble, mumble..."
   },
   {
    "id": "0090.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんだ、寝言か……",
-   "en": ""
+   "en": "Oh, she's just talking in her sleep..."
   },
   {
    "id": "0090.051",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さん、必ず\n夢から救い出してみせます……）",
-   "en": ""
+   "en": "(Nishizawa-san, I promise I'll\nrescue you from this dream...)"
   },
   {
    "id": "0090.052",
@@ -409,7 +409,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "う、うわっ！",
-   "en": ""
+   "en": "Wh-Whoa!"
   },
   {
    "id": "0090.055",
@@ -417,14 +417,14 @@
    "speaker": "Ayumu",
    "voice": 7368,
    "jp": "……食べ物の独り占めは\n……むにゃむにゃ……。",
-   "en": ""
+   "en": "...No hogging all the\nfood... *mumble mumble*..."
   },
   {
    "id": "0090.056",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ね、寝言か……ビックリした\n僕は、西沢さんの夢の中で\n何をしているんだ？",
-   "en": ""
+   "en": "Sh-She's talking in her sleep...\nThat startled me. What am I\ndoing in Nishizawa-san's dream?"
   },
   {
    "id": "0090.057",
@@ -439,14 +439,14 @@
    "speaker": "Ayumu",
    "voice": 7369,
    "jp": "……うっ……！",
-   "en": ""
+   "en": "...Ugh...!"
   },
   {
    "id": "0090.059",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うなされているのか……",
-   "en": ""
+   "en": "Is she having a nightmare...?"
   },
   {
    "id": "0090.060",
@@ -454,28 +454,28 @@
    "speaker": "Ayumu",
    "voice": 7370,
    "jp": "……ハヤテ君、早く逃げなきゃ\n……すぅ……。",
-   "en": ""
+   "en": "...Hayate-kun, we have\nto run, quick... *snore*..."
   },
   {
    "id": "0090.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……西沢さんは夢の中で\n何をしているんだ？",
-   "en": ""
+   "en": "...What is Nishizawa-san\ndoing in her dream?"
   },
   {
    "id": "0090.062",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おきてますね。",
-   "en": ""
+   "en": "She's awake."
   },
   {
    "id": "0090.063",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん。",
-   "en": ""
+   "en": "Nishizawa-san."
   },
   {
    "id": "0090.064",
@@ -483,14 +483,14 @@
    "speaker": "Ayumu",
    "voice": 7371,
    "jp": "ん……ハヤテ君\nどうしたの？",
-   "en": ""
+   "en": "Mm... Hayate-kun, what's up?"
   },
   {
    "id": "0090.065",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん\n疲れは取れましたか？",
-   "en": ""
+   "en": "Nishizawa-san, are you feeling less tired?"
   },
   {
    "id": "0090.066",
@@ -498,14 +498,14 @@
    "speaker": "Ayumu",
    "voice": 7372,
    "jp": "うーん、なんだか\nまだ体がだるいよ。",
-   "en": ""
+   "en": "Hmm, my body still feels kinda sluggish."
   },
   {
    "id": "0090.067",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "0090.068",
@@ -513,14 +513,14 @@
    "speaker": "Ayumu",
    "voice": 7373,
    "jp": "ごめんね、ハヤテ君\nもう少し休んでもいいかな？",
-   "en": ""
+   "en": "Sorry, Hayate-kun. Is it okay\nif I rest a little longer, maybe?"
   },
   {
    "id": "0090.069",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（やはり、全員を夢から救出して\nミカゲさんに……）",
-   "en": ""
+   "en": "(Just as I thought, I have to\nrescue everyone from their\ndreams and then Mikage-san...)"
   },
   {
    "id": "0090.070",
@@ -528,7 +528,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『秘宝の地図』\nですね……。",
-   "en": ""
+   "en": "This is the \"Treasure\nMap\" from the dream..."
   },
   {
    "id": "0090.071",
@@ -536,7 +536,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『銃』\nですね……。",
-   "en": ""
+   "en": "This is the \"Gun\" from the dream..."
   },
   {
    "id": "0090.072",
@@ -544,7 +544,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『扉を守る魔よけ』\nですね……。",
-   "en": ""
+   "en": "This is the \"Amulet Guarding\nthe Door\" from the dream..."
   },
   {
    "id": "0090.073",
@@ -552,7 +552,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『いかだ』\nですね……。",
-   "en": ""
+   "en": "This is the \"Raft\" from the dream..."
   },
   {
    "id": "0090.074",
@@ -560,7 +560,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『ジャングルの植物』\nですね……。",
-   "en": ""
+   "en": "This is the \"Jungle Plant\" from the dream..."
   },
   {
    "id": "0090.075",
@@ -568,7 +568,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『ロマンチックストーン甲』\nですね……。",
-   "en": ""
+   "en": "This is \"Romantic Stone\nA\" from the dream..."
   },
   {
    "id": "0090.076",
@@ -576,7 +576,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは……トルソー？",
-   "en": ""
+   "en": "Is this... a dress form?"
   },
   {
    "id": "0090.077",
@@ -584,7 +584,7 @@
    "speaker": "Hayate",
    "voice": 264,
    "jp": "（見るからに怪しいけれど\nいったい、何に使うんだろう？）",
-   "en": ""
+   "en": "(It looks suspicious, all right.\nWhat on earth is it for?)"
   },
   {
    "id": "0090.078",
@@ -600,7 +600,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "このテニスウェアは……。",
-   "en": ""
+   "en": "This tennis wear is..."
   },
   {
    "id": "0090.080",
@@ -608,7 +608,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": ""
+   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
   },
   {
    "id": "0090.081",
@@ -624,7 +624,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": ""
+   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
   },
   {
    "id": "0090.083",
@@ -632,7 +632,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは……トルソー？",
-   "en": ""
+   "en": "Is this... a dress form?"
   },
   {
    "id": "0090.084",
@@ -640,7 +640,7 @@
    "speaker": "Hayate",
    "voice": 264,
    "jp": "（見るからに怪しいけれど\nいったい、何に使うんだろう？）",
-   "en": ""
+   "en": "(It looks suspicious, all right.\nWhat on earth is it for?)"
   },
   {
    "id": "0090.085",
@@ -656,7 +656,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "この水着は……。",
-   "en": ""
+   "en": "This swimsuit is..."
   },
   {
    "id": "0090.087",
@@ -664,7 +664,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": ""
+   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
   },
   {
    "id": "0090.088",
@@ -680,7 +680,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": ""
+   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
   }
  ]
 }

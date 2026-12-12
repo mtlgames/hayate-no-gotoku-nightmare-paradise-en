@@ -5,26 +5,26 @@
    "id": "0384.n00",
    "form": "place",
    "jp": "ジャングル入り口\n",
-   "en": ""
+   "en": "Jungle Entrance"
   },
   {
    "id": "0384.n01",
    "form": "place",
    "jp": "ジャングル東部\n",
-   "en": ""
+   "en": "Eastern Jungle"
   },
   {
    "id": "0384.n02",
    "form": "place",
    "jp": "ジャングル西部\n",
-   "en": ""
+   "en": "Western Jungle"
   },
   {
    "id": "0384.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "しかし、すごいジャングルですね。\n迷ったら最後、二度と出られなく\nなりそうです。",
-   "en": ""
+   "en": "This sure is an incredible jungle,\nthough. Get lost here and it looks\nlike we'd never get out again."
   },
   {
    "id": "0384.001",
@@ -32,14 +32,14 @@
    "speaker": "Ayumu",
    "voice": 6679,
    "jp": "ちょ、ちょっとハヤテ君！\n恐ろしいこと言わないで\nくれるかな〜っ？",
-   "en": ""
+   "en": "H-Hey, Hayate-kun! Could you\nnot say scary stuff like that~?"
   },
   {
    "id": "0384.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "地図には、なんて書いて\nあるんですか？",
-   "en": ""
+   "en": "What does the map say?"
   },
   {
    "id": "0384.003",
@@ -47,7 +47,7 @@
    "speaker": "Ayumu",
    "voice": 6680,
    "jp": "それが、複雑すぎてよく\nわからないんだよね……。",
-   "en": ""
+   "en": "Thing is, it's way too complicated\nfor me to make sense of..."
   },
   {
    "id": "0384.004",
@@ -55,21 +55,21 @@
    "speaker": "Ayumu",
    "voice": 6681,
    "jp": "ジャングルの奥に遺跡があるのは\n確かなんだけど、そこまでの道が\nすっごく入り組んでて……。",
-   "en": ""
+   "en": "I know for sure there are ruins deep in the\njungle, but the way there is super twisty..."
   },
   {
    "id": "0384.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうなんですか……。\nこれは、下手に動くのは\n致命的ですね。",
-   "en": ""
+   "en": "I see... Then moving\ncarelessly could be fatal."
   },
   {
    "id": "0384.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうだ、現地の人をガイドとして\n雇うってのはどうでしょう？",
-   "en": ""
+   "en": "I know, how about hiring a local as a guide?"
   },
   {
    "id": "0384.007",
@@ -77,7 +77,7 @@
    "speaker": "Ayumu",
    "voice": 6682,
    "jp": "おお〜っ！\nそれはなかなか名案じゃないかなっ？",
-   "en": ""
+   "en": "Ooh~! Isn't that a pretty great idea?"
   },
   {
    "id": "0384.008",

@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは、歴史パビリオンですね。",
-   "en": ""
+   "en": "This is the History Pavilion."
   },
   {
    "id": "0356.001",
@@ -38,14 +38,14 @@
    "speaker": "Nagi",
    "voice": 5955,
    "jp": "なんだ？　ハヤテは\nこのパビリオンをもう見たのか？",
-   "en": ""
+   "en": "What? Hayate, have you\nalready seen this pavilion?"
   },
   {
    "id": "0356.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "一応……",
-   "en": ""
+   "en": "More or less..."
   },
   {
    "id": "0356.003",
@@ -53,7 +53,7 @@
    "speaker": "Maria",
    "voice": 5952,
    "jp": "では、ほかの所に行きましょうか？",
-   "en": ""
+   "en": "Then shall we go somewhere else?"
   },
   {
    "id": "0356.004",
@@ -61,7 +61,7 @@
    "speaker": "Isumi",
    "voice": 5850,
    "jp": "いえ、もう少し見てみたいですね……",
-   "en": ""
+   "en": "No, I would like to look a little longer..."
   },
   {
    "id": "0356.005",
@@ -75,7 +75,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（さっき、ずいぶんと見てたのに\nまだ、見るんですか……）",
-   "en": ""
+   "en": "(You were looking at it for ages just\nnow, and you still want to look...?)"
   },
   {
    "id": "0356.007",
@@ -83,7 +83,7 @@
    "speaker": "Nagi",
    "voice": 5956,
    "jp": "それなら\n各自、捜査しようか。",
-   "en": ""
+   "en": "Then we shall each investigate on our own."
   },
   {
    "id": "0356.008",
@@ -91,14 +91,14 @@
    "speaker": "Isumi",
    "voice": 5851,
    "jp": "では……",
-   "en": ""
+   "en": "Well then..."
   },
   {
    "id": "0356.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ、伊澄さん……\nまた、行ってしまった……",
-   "en": ""
+   "en": "Ah, Isumi-san... She's gone again..."
   },
   {
    "id": "0356.010",
@@ -106,21 +106,21 @@
    "speaker": "Nagi",
    "voice": 5957,
    "jp": "それでは、マリア\n私たちも行くとしようか？",
-   "en": ""
+   "en": "Well then, Maria, shall we be off too?"
   },
   {
    "id": "0356.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（う〜ん、僕はどうしようかな……）",
-   "en": ""
+   "en": "(Hmm, what should I do...?)"
   },
   {
    "id": "0356.012",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは……伊澄さん。",
-   "en": ""
+   "en": "That's... Isumi-san."
   },
   {
    "id": "0356.013",
@@ -136,7 +136,7 @@
    "speaker": "Isumi",
    "voice": 5934,
    "jp": "……じーっ………",
-   "en": ""
+   "en": "...Staaare......"
   },
   {
    "id": "0356.015",
@@ -151,7 +151,7 @@
    "speaker": "Isumi",
    "voice": 5949,
    "jp": "あ、ハヤテさま。",
-   "en": ""
+   "en": "Ah, Hayate-sama."
   },
   {
    "id": "0356.017",
@@ -159,7 +159,7 @@
    "speaker": "Isumi",
    "voice": 5950,
    "jp": "この部屋……\n未来のヒーローグッズがたくさん……",
-   "en": ""
+   "en": "This room... It is full of hero\ngoods from the future..."
   },
   {
    "id": "0356.018",
@@ -167,7 +167,7 @@
    "speaker": "Isumi",
    "voice": 5937,
    "jp": "とっても、感動です……。",
-   "en": ""
+   "en": "I am deeply moved..."
   },
   {
    "id": "0356.019",
@@ -182,14 +182,14 @@
    "speaker": "Isumi",
    "voice": 5938,
    "jp": "……じーっ…………",
-   "en": ""
+   "en": "...Staaare......."
   },
   {
    "id": "0356.021",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……調べてるというより\n……見物してる？）",
-   "en": ""
+   "en": "(...She's less investigating\nthan sightseeing...?)"
   },
   {
    "id": "0356.022",
@@ -197,7 +197,7 @@
    "speaker": "Isumi",
    "voice": 5939,
    "jp": "あのー、ハヤテさま？",
-   "en": ""
+   "en": "Um, Hayate-sama?"
   },
   {
    "id": "0356.023",
@@ -205,14 +205,14 @@
    "speaker": "Isumi",
    "voice": 5940,
    "jp": "あそこに、あるボタン\n気になりませんか？",
-   "en": ""
+   "en": "Are you not curious about\nthat button over there?"
   },
   {
    "id": "0356.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ、あからさまに\n『さわるなキケン』って\n書いてありますが……）",
-   "en": ""
+   "en": "(I-It says \"DANGER: DO\nNOT TOUCH\" right on it...)"
   },
   {
    "id": "0356.025",
@@ -220,14 +220,14 @@
    "speaker": "Isumi",
    "voice": 5941,
    "jp": "ちょっとだけ、調べてみようかと……。",
-   "en": ""
+   "en": "I thought I might examine it, just a little..."
   },
   {
    "id": "0356.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ……だ、だめですよ！\nさわっちゃ！",
-   "en": ""
+   "en": "Huh... N-No, you can't! Don't touch it!"
   },
   {
    "id": "0356.027",
@@ -235,7 +235,7 @@
    "speaker": "Isumi",
    "voice": 5942,
    "jp": "え……？",
-   "en": ""
+   "en": "Oh...?"
   },
   {
    "id": "0356.028",
@@ -243,21 +243,21 @@
    "speaker": "Isumi",
    "voice": 5943,
    "jp": "それでは、さらにその向こうにある\n手頃な大きさのレバーを……。",
-   "en": ""
+   "en": "Then, the conveniently\nsized lever just beyond it..."
   },
   {
    "id": "0356.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それもだめですっ！",
-   "en": ""
+   "en": "Th-That's no good either!"
   },
   {
    "id": "0356.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ、あからさまに\n危険な香りが……）",
-   "en": ""
+   "en": "(That one obviously reeks of danger...)"
   },
   {
    "id": "0356.031",
@@ -265,35 +265,35 @@
    "speaker": "Isumi",
    "voice": 5944,
    "jp": "それでは、その上の方にある\n赤いつまみを……",
-   "en": ""
+   "en": "Then, the red knob up above it..."
   },
   {
    "id": "0356.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とにかく！\nどれも触っちゃだめですからね！",
-   "en": ""
+   "en": "Anyway! You can't touch\nany of them, okay?!"
   },
   {
    "id": "0356.033",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（というか、なぜ\nこんなに危険なものが山ほど……）",
-   "en": ""
+   "en": "(Or rather, why is there a whole\nmountain of dangerous stuff here...?)"
   },
   {
    "id": "0356.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん……何か\n手に当たりましたけど……。",
-   "en": ""
+   "en": "Hm... My hand bumped into something..."
   },
   {
    "id": "0356.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……これは……？",
-   "en": ""
+   "en": "...What's this...?"
   },
   {
    "id": "0356.036",
@@ -301,21 +301,21 @@
    "speaker": "Isumi",
    "voice": 5945,
    "jp": "ハヤテさま、\n『蒸気超チャージャモーター』\nって、書いてありますよ……",
-   "en": ""
+   "en": "Hayate-sama, it says\n\"Steam Supercharger\"..."
   },
   {
    "id": "0356.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……まあ、名前については\n突っ込まないとして……。",
-   "en": ""
+   "en": "...Well, I won't comment on the name..."
   },
   {
    "id": "0356.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これ……どうして\nここにあるのでしょうか……？",
-   "en": ""
+   "en": "Why would this... be here...?"
   },
   {
    "id": "0356.039",
@@ -323,7 +323,7 @@
    "speaker": "Isumi",
    "voice": 5946,
    "jp": "それはわかりません……\nだれかの忘れ物でしょうか……",
-   "en": ""
+   "en": "I do not know... Perhaps\nsomeone left it behind..."
   },
   {
    "id": "0356.040",
@@ -331,7 +331,7 @@
    "speaker": "Nagi",
    "voice": 5958,
    "jp": "なんだ？　二人とも……\nどうしたのだ？",
-   "en": ""
+   "en": "What is it? You two... what's the matter?"
   },
   {
    "id": "0356.041",
@@ -339,14 +339,14 @@
    "speaker": "Isumi",
    "voice": 5947,
    "jp": "ハヤテさま？\nいかがなさいました？",
-   "en": ""
+   "en": "Hayate-sama? Is something the matter?"
   },
   {
    "id": "0356.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……い、いえ\nなんでもないです。",
-   "en": ""
+   "en": "...N-No, it's nothing."
   },
   {
    "id": "0356.043",
@@ -354,7 +354,7 @@
    "speaker": "Isumi",
    "voice": 5948,
    "jp": "………そうですか。",
-   "en": ""
+   "en": "......I see."
   },
   {
    "id": "0356.044",
@@ -362,14 +362,14 @@
    "speaker": "Nagi",
    "voice": 5959,
    "jp": "ん？　どうしたのだ、ハヤテ？",
-   "en": ""
+   "en": "Hm? What's the matter, Hayate?"
   },
   {
    "id": "0356.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー、今回の事件\nお嬢様から見たらどうなのかな\nって、思って……",
-   "en": ""
+   "en": "Um, I was just wondering how this case\nlooks from your point of view, Milady..."
   },
   {
    "id": "0356.046",
@@ -377,7 +377,7 @@
    "speaker": "Nagi",
    "voice": 5960,
    "jp": "うむ、この警備の状況だと\n部外者の犯行は難しいとは思うが……",
-   "en": ""
+   "en": "Mm. With security like this, I'd\nsay an outsider would have a\nhard time pulling it off, but..."
   },
   {
    "id": "0356.047",
@@ -385,14 +385,14 @@
    "speaker": "Maria",
    "voice": 5953,
    "jp": "そうですね……警察や\n伊澄さん、それにハヤテ君\n警備体制は強化してますしね……",
-   "en": ""
+   "en": "That's right... The police,\nIsumi-san, and you too, Hayate-kun,\nhave all tightened security..."
   },
   {
    "id": "0356.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "たしかに……今までも\n関係者しか見かけてませんしね……",
-   "en": ""
+   "en": "True... So far, we've only seen\npeople involved with the fair..."
   },
   {
    "id": "0356.049",
@@ -400,14 +400,14 @@
    "speaker": "Nagi",
    "voice": 5961,
    "jp": "そんなことより、ハヤテ！\nおまえは、この未来のヒーローの\n展示には心おどらないのか？",
-   "en": ""
+   "en": "Never mind that, Hayate!\nDoesn't this exhibit of future\nheroes set your heart racing?"
   },
   {
    "id": "0356.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うーん、僕にはちょっと……",
-   "en": ""
+   "en": "Hmm, it's not really my thing..."
   },
   {
    "id": "0356.051",
@@ -415,7 +415,7 @@
    "speaker": "Nagi",
    "voice": 5962,
    "jp": "ハヤテ、正義の味方と\n悪の秘密結社が、血沸き、肉躍るような\nアツイ戦いを繰り広げるのだぞ！",
-   "en": ""
+   "en": "Hayate, it's heroes of justice and evil\nsecret societies locked in\nblood-boiling, pulse-pounding battle!"
   },
   {
    "id": "0356.052",
@@ -430,14 +430,14 @@
    "speaker": "Nagi",
    "voice": 5963,
    "jp": "私もいつか、このヒーローのように\n悪をなぎ倒してみたいものだ。",
-   "en": ""
+   "en": "Someday I'd like to mow down\nevil like these heroes, too."
   },
   {
    "id": "0356.054",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（まぁ、それに近いことは\n　すでに夢で叶えてますよ。）",
-   "en": ""
+   "en": "(Well, you've already done\nsomething close to that in a dream.)"
   },
   {
    "id": "0356.055",
@@ -445,7 +445,7 @@
    "speaker": "Nagi",
    "voice": 5964,
    "jp": "弱きを挫き、強きを助ける\n私設戦隊ナギレンジャーなんていうのは\nどうだろうな？",
-   "en": ""
+   "en": "How about a private Sentai squad\nthat crushes the weak and helps\nthe strong: the Nagi Rangers?"
   },
   {
    "id": "0356.056",
@@ -460,7 +460,7 @@
    "speaker": "Nagi",
    "voice": 5965,
    "jp": "何だかノリが悪いぞ、ハヤテ。",
-   "en": ""
+   "en": "You're no fun at all, Hayate."
   },
   {
    "id": "0356.058",
@@ -468,21 +468,21 @@
    "speaker": "Nagi",
    "voice": 5966,
    "jp": "ともかくだ！\n必殺技を使って悪を栽くのだ！",
-   "en": ""
+   "en": "Anyway! You pass judgment\non evil with a special move!"
   },
   {
    "id": "0356.059",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ、必殺技ですか……",
-   "en": ""
+   "en": "Er, a special move, huh..."
   },
   {
    "id": "0356.060",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そういえば、やはり犯人にも\n必殺技を使う時がくるのでしょうか……。）",
-   "en": ""
+   "en": "(Come to think of it, will the time\ncome when I have to use a special\nmove on the culprit too...?)"
   },
   {
    "id": "0356.061",

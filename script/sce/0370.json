@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "──それで、地図にはなにか\n遺跡のヒントになるようなことは\n書かれてないんですか？",
-   "en": ""
+   "en": "—So, doesn't the map say anything\nthat could be a hint about the ruins?"
   },
   {
    "id": "0370.001",
@@ -14,7 +14,7 @@
    "speaker": "Ayumu",
    "voice": 6343,
    "jp": "うん、なにか書いてあるんだけど\n意味がよくわからないんだよ。",
-   "en": ""
+   "en": "Yeah, something's written here, but\nI can't really tell what it means."
   },
   {
    "id": "0370.002",
@@ -22,7 +22,7 @@
    "speaker": "Ayumu",
    "voice": 6344,
    "jp": "『アタシ　秘宝\n歳？　３０２３\nまあ、今年で３０２４』",
-   "en": ""
+   "en": "\"Me? Treasure. Age? 3023.\nWell, turning 3024 this year.\""
   },
   {
    "id": "0370.003",
@@ -30,14 +30,14 @@
    "speaker": "Ayumu",
    "voice": 6345,
    "jp": "『発見？　まあ当たり前にまだ\nてか、される訳ないじゃんみたいな。』",
-   "en": ""
+   "en": "\"Discovered? Like, obviously not yet. I\nmean, as if anyone ever would, y'know?\""
   },
   {
    "id": "0370.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それはなんというか……\nわかりづらい上に、\nなんかイラつく文章ですね〜。",
-   "en": ""
+   "en": "Th-That's, how do I put it... Hard to\nfollow, and kind of irritating to read~."
   },
   {
    "id": "0370.005",
@@ -45,28 +45,28 @@
    "speaker": "Ayumu",
    "voice": 6346,
    "jp": "う〜ん……やっぱり\n私たちだけで遺跡を探すなんて\n無理なのかな〜？",
-   "en": ""
+   "en": "Hmm... I guess finding the\nruins all by ourselves is just\nimpossible after all, huh~?"
   },
   {
    "id": "0370.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そんなことありませんよ。\n西沢さん、元気出してください。\n……おや、あれは……？",
-   "en": ""
+   "en": "That's not true. Cheer up,\nNishizawa-san. ...Oh, what's that...?"
   },
   {
    "id": "0370.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、向こうに現地の方らしい\n人影が見えます！\n道を聞いてみましょう！",
-   "en": ""
+   "en": "Nishizawa-san, I see someone\nover there who looks like a\nlocal! Let's ask for directions!"
   },
   {
    "id": "0370.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あの、すみません、\n道をお尋ねしたいのですが……？",
-   "en": ""
+   "en": "...Um, excuse me, I'd like\nto ask for directions...?"
   },
   {
    "id": "0370.009",
@@ -74,7 +74,7 @@
    "speaker": "Izumi?",
    "voice": 6366,
    "jp": "やあやあ、ハヤ太くん\nいらっしゃ〜い！",
-   "en": ""
+   "en": "Hey hey, Hayata-kun, welcome~!"
   },
   {
    "id": "0370.010",
@@ -82,7 +82,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6381,
    "jp": "観光のお客様は\nどなたでも大歓迎。",
-   "en": ""
+   "en": "All tourists are most welcome."
   },
   {
    "id": "0370.011",
@@ -90,7 +90,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6373,
    "jp": "私たち、原住民の生徒会三人娘が\n心をこめておもてなしするぞ。",
-   "en": ""
+   "en": "We, the native Student Council Trio,\nwill give you a wholehearted welcome."
   },
   {
    "id": "0370.012",
@@ -98,7 +98,7 @@
    "speaker": "Ayumu",
    "voice": 6347,
    "jp": "……ハヤテ君、聞いた！？\nおもてなしだって！\nラッキーだねぇ！！",
-   "en": ""
+   "en": "...Hayate-kun, did you hear that?!\nA warm welcome! Lucky us!!"
   },
   {
    "id": "0370.013",
@@ -106,14 +106,14 @@
    "speaker": "Ayumu",
    "voice": 6348,
    "jp": "もしかして、ごちそうとか\nしてくれるのかな？　あ、\nでも虫とかはさすがに無理だよね〜。",
-   "en": ""
+   "en": "Maybe they'll treat us to a feast,\nI wonder? Oh, but bugs and stuff\nwould be a no-go for sure~."
   },
   {
    "id": "0370.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さすがにそれはないんじゃ……。\nあ、でも向こうで大きなお鍋が\nぐつぐつ煮えてますね。",
-   "en": ""
+   "en": "I doubt it'd be that... Oh, but there's\na big pot bubbling away over there."
   },
   {
    "id": "0370.015",
@@ -121,7 +121,7 @@
    "speaker": "Izumi?",
    "voice": 6367,
    "jp": "あ、いやはははは〜、\n見つかっちゃったよぉ〜。",
-   "en": ""
+   "en": "Ah, ahahahaha~, you spotted it~."
   },
   {
    "id": "0370.016",
@@ -129,14 +129,14 @@
    "speaker": "Risa or Miki?",
    "voice": 6374,
    "jp": "あの大鍋は、料理のタメじゃないんだよ\nハヤ太君。",
-   "en": ""
+   "en": "That big pot isn't for cooking, Hayata-kun."
   },
   {
    "id": "0370.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　そうなんですか？\nそれじゃいったい何の……。",
-   "en": ""
+   "en": "Huh? It isn't? Then what on earth is it..."
   },
   {
    "id": "0370.018",
@@ -144,7 +144,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6382,
    "jp": "ふっふっふ。\nそれはだな〜……\n今だ、やっちまえ〜！！",
-   "en": ""
+   "en": "Heh heh heh. Well, y'see~... Now! Get 'em~!!"
   },
   {
    "id": "0370.019",
@@ -152,14 +152,14 @@
    "speaker": "Ayumu",
    "voice": 6349,
    "jp": "……うわぁああっ！\nな、なにをするのかなっ！？",
-   "en": ""
+   "en": "...Waaaaah! Wh-What are you doing?!"
   },
   {
    "id": "0370.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん！　……って、ああ、\nし、しまった！！",
-   "en": ""
+   "en": "Nishizawa-san! ...Ah, n-no!!"
   },
   {
    "id": "0370.021",
@@ -167,14 +167,14 @@
    "speaker": "Ayumu",
    "voice": 6350,
    "jp": "ふぇぇぇぇ〜〜、\n動けないよぉ〜！！",
-   "en": ""
+   "en": "Waaaaah~, I can't moooove~!!"
   },
   {
    "id": "0370.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ぼ、僕たちを縛りあげて\nどうするつもりですか！？",
-   "en": ""
+   "en": "Wh-What are you going to do\nwith us after tying us up?!"
   },
   {
    "id": "0370.023",
@@ -182,7 +182,7 @@
    "speaker": "Izumi?",
    "voice": 6368,
    "jp": "ふふふふふ〜。\nどうするつもりかって？\n聞きたい？　聞きたい？",
-   "en": ""
+   "en": "Hehehehe~. What are we going to\ndo? Wanna know? Wanna know?"
   },
   {
    "id": "0370.024",
@@ -190,7 +190,7 @@
    "speaker": "Ayumu",
    "voice": 6351,
    "jp": "え、え〜っと……私はべつに\n聞かなくってもいいかな〜っ。",
-   "en": ""
+   "en": "Uh, um... I think I'm fine\nnot knowing, maybe~."
   },
   {
    "id": "0370.025",
@@ -198,7 +198,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6383,
    "jp": "ふふふっ、ならば特別に\n教えてあげよう。",
-   "en": ""
+   "en": "Heh heh. Then, as a special\nfavor, we'll tell you."
   },
   {
    "id": "0370.026",
@@ -206,7 +206,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6375,
    "jp": "君たち二人は、今から\nこの大鍋で茹であげられて……",
-   "en": ""
+   "en": "You two are about to be\nboiled in this big pot..."
   },
   {
    "id": "0370.027",
@@ -214,14 +214,14 @@
    "speaker": "Risa or Miki?",
    "voice": 6376,
    "jp": "我らが神、\n空飛ぶスパゲティモンスター様の\n生け贄となるのだ！！",
-   "en": ""
+   "en": "...and offered as sacrifices to our god,\nthe great Flying Spaghetti Monster!!"
   },
   {
    "id": "0370.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、なんで原住民のみなさんが\nそんな最先端の宗教を\n信仰してるんですか〜！？",
-   "en": ""
+   "en": "Wh-Why are you natives worshipping\nsuch a cutting-edge religion?!"
   },
   {
    "id": "0370.029",
@@ -229,7 +229,7 @@
    "speaker": "Ayumu",
    "voice": 6352,
    "jp": "うわあああ〜、\n生け贄なんてやだよ〜！！",
-   "en": ""
+   "en": "Waaaaah~, I don't wanna be a sacrifice~!!"
   },
   {
    "id": "0370.030",
@@ -237,14 +237,14 @@
    "speaker": "Ayumu",
    "voice": 6353,
    "jp": "うぅ……せめてもの救いは\n神様がスパゲティってこと\nだけだね〜……。",
-   "en": ""
+   "en": "Ugh... I guess the only saving grace\nis that their god is spaghetti~..."
   },
   {
    "id": "0370.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、\nそんな弱気なことを\n言わないでください！",
-   "en": ""
+   "en": "Nishizawa-san, please don't\nsay such defeatist things!"
   },
   {
    "id": "0370.032",
@@ -259,7 +259,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫です！\n西沢さんは、この僕が\n必ず守ってみせます！！",
-   "en": ""
+   "en": "It's all right! I'll protect you no\nmatter what, Nishizawa-san!!"
   },
   {
    "id": "0370.034",
@@ -267,14 +267,14 @@
    "speaker": "Ayumu",
    "voice": 6304,
    "jp": "……ハヤテ君……。",
-   "en": ""
+   "en": "...Hayate-kun..."
   },
   {
    "id": "0370.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "──ふんっ！\nうおおおおおお〜〜っ！！",
-   "en": ""
+   "en": "—Hngh! Raaaaaaaagh!!"
   },
   {
    "id": "0370.036",
@@ -282,7 +282,7 @@
    "speaker": "Izumi?",
    "voice": 6369,
    "jp": "うわあ！\nすごい気迫だよっ！！",
-   "en": ""
+   "en": "Whoa! What intense spirit!!"
   },
   {
    "id": "0370.037",
@@ -290,14 +290,14 @@
    "speaker": "Miki or Risa?",
    "voice": 6384,
    "jp": "まさか……象が踏んでも切れない\nこの特殊強化ロープを\n引きちぎろうというのか……！？",
-   "en": ""
+   "en": "No way... He's trying to tear apart this\nspecial reinforced rope that won't snap\neven if an elephant steps on it...?!"
   },
   {
    "id": "0370.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "──とりゃあああっ！！",
-   "en": ""
+   "en": "—Hyaaaaah!!"
   },
   {
    "id": "0370.039",
@@ -305,14 +305,14 @@
    "speaker": "Risa or Miki?",
    "voice": 6377,
    "jp": "うおおっ！！\nし、しまった！！",
-   "en": ""
+   "en": "Whoa!! Oh, no!!"
   },
   {
    "id": "0370.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さあ、逃げましょう\n西沢さん！！",
-   "en": ""
+   "en": "Come on, let's run, Nishizawa-san!!"
   },
   {
    "id": "0370.041",
@@ -320,7 +320,7 @@
    "speaker": "Ayumu",
    "voice": 6354,
    "jp": "う、うんっ！！",
-   "en": ""
+   "en": "O-Okay!!"
   },
   {
    "id": "0370.042",
@@ -328,7 +328,7 @@
    "speaker": "Izumi?",
    "voice": 6370,
    "jp": "あっ、こら〜！\n待ちなさ〜い！！",
-   "en": ""
+   "en": "Ah, hey~! Waaait~!!"
   },
   {
    "id": "0370.043",
@@ -336,7 +336,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6385,
    "jp": "そう簡単に逃げられると思ったら\n大間違いだ！",
-   "en": ""
+   "en": "If you think you can escape\nthat easily, you're dead wrong!"
   },
   {
    "id": "0370.044",
@@ -344,14 +344,14 @@
    "speaker": "Risa or Miki?",
    "voice": 6378,
    "jp": "どこまで逃げても\n必ず追いつめてやるぞ！",
-   "en": ""
+   "en": "No matter how far you\nrun, we'll hunt you down!"
   },
   {
    "id": "0370.045",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、\nしっかりつかまって！",
-   "en": ""
+   "en": "Nishizawa-san, hold on tight!"
   },
   {
    "id": "0370.046",
@@ -359,7 +359,7 @@
    "speaker": "Ayumu",
    "voice": 6355,
    "jp": "う、うん……きゃああっ！？",
-   "en": ""
+   "en": "O-Okay... Eeeek?!"
   },
   {
    "id": "0370.047",
@@ -367,14 +367,14 @@
    "speaker": "(narrator/system)",
    "voice": 6391,
    "jp": "ハヤテは木の枝へと飛び上がり、\n枝から枝へ、まるで猿のごとくに\n飛び移ってゆく……！！",
-   "en": ""
+   "en": "Hayate leaps up into the\nbranches and swings from branch\nto branch, just like a monkey...!!"
   },
   {
    "id": "0370.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あの〜、すみません、\nもう少しマシな例はないでしょうか。\n猿はちょっと……。",
-   "en": ""
+   "en": "...Um, excuse me, but isn't there a\nnicer comparison? A monkey is a bit..."
   },
   {
    "id": "0370.049",
@@ -382,21 +382,21 @@
    "speaker": "Ayumu",
    "voice": 6356,
    "jp": "すごいよ、ハヤテ君……。\nまるで映画のクモ男さんみたい。",
-   "en": ""
+   "en": "That's amazing, Hayate-kun... You're\njust like Spider-Guy in the movies."
   },
   {
    "id": "0370.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん……マシな例えを\nありがとうございま……",
-   "en": ""
+   "en": "Nishizawa-san... Thank\nyou for the nicer compari..."
   },
   {
    "id": "0370.051",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……ああっ！\nえ、枝が……。",
-   "en": ""
+   "en": "...Ah! Th-The branch..."
   },
   {
    "id": "0370.052",
@@ -404,7 +404,7 @@
    "speaker": "Ayumu",
    "voice": 6357,
    "jp": "きゃああああ〜〜っ！！",
-   "en": ""
+   "en": "Eeeeeeek!!"
   },
   {
    "id": "0370.053",
@@ -412,7 +412,7 @@
    "speaker": "Izumi?",
    "voice": 6371,
    "jp": "……あ〜あ、\n川に落ちちゃったよ〜。",
-   "en": ""
+   "en": "...Awww, they fell in the river~."
   },
   {
    "id": "0370.054",
@@ -420,7 +420,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6386,
    "jp": "このセーヌ川は、流れが速くて\n追いかけるのは面倒だな。",
-   "en": ""
+   "en": "This Seine River's current is fast.\nChasing them would be a pain."
   },
   {
    "id": "0370.055",
@@ -428,7 +428,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6379,
    "jp": "その、必要以上に優雅な\n川の名前もどうかと思うけどな。",
-   "en": ""
+   "en": "Not sure about that needlessly\nelegant name for the river, though."
   },
   {
    "id": "0370.056",
@@ -436,7 +436,7 @@
    "speaker": "Izumi?",
    "voice": 6372,
    "jp": "ねえ、どうしようか？\n追いかけるの？",
-   "en": ""
+   "en": "Hey, what should we do? Do we chase them?"
   },
   {
    "id": "0370.057",
@@ -444,7 +444,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6387,
    "jp": "う〜ん……。",
-   "en": ""
+   "en": "Hmmm..."
   },
   {
    "id": "0370.058",
@@ -452,14 +452,14 @@
    "speaker": "Risa or Miki?",
    "voice": 6380,
    "jp": "微妙なとこだな。",
-   "en": ""
+   "en": "It's a tough call."
   },
   {
    "id": "0370.059",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ、はぁ、はぁ……\nに、西沢さんっ、\n大丈夫ですか！？",
-   "en": ""
+   "en": "Hah, hah, hah... N-Nishizawa-san,\nare you all right?!"
   },
   {
    "id": "0370.060",
@@ -467,21 +467,21 @@
    "speaker": "Ayumu",
    "voice": 6358,
    "jp": "けほ、けほっ……う、うん、\nハヤテ君のおかげで\n助かったよ〜。",
-   "en": ""
+   "en": "*cough, cough*... Y-Yeah, thanks\nto you, Hayate-kun, I'm saved~."
   },
   {
    "id": "0370.061",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ずいぶん流されてしまいましたね\n……って、ああっ！？",
-   "en": ""
+   "en": "We got carried pretty far\ndownstream... Wait, ah?!"
   },
   {
    "id": "0370.062",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "に、西沢さん！\n後ろを見てください！！",
-   "en": ""
+   "en": "N-Nishizawa-san! Look behind you!!"
   },
   {
    "id": "0370.063",
@@ -489,14 +489,14 @@
    "speaker": "Ayumu",
    "voice": 6359,
    "jp": "こ、これは！？　もしかして\nあれが遺跡じゃないかなっ！？",
-   "en": ""
+   "en": "Wh-What's this?! Could that\nbe... the ruins, maybe?!"
   },
   {
    "id": "0370.064",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "な、なんというご都合主義……。",
-   "en": ""
+   "en": "Wh-What a convenient plot twist..."
   },
   {
    "id": "0370.065",
@@ -504,7 +504,7 @@
    "speaker": "Ayumu",
    "voice": 6360,
    "jp": "やったよ、ハヤテ君！",
-   "en": ""
+   "en": "We did it, Hayate-kun!"
   },
   {
    "id": "0370.066",
@@ -512,7 +512,7 @@
    "speaker": "Ayumu",
    "voice": 6361,
    "jp": "私たち、とうとう遺跡に\nたどり着いたんだねっ！！",
-   "en": ""
+   "en": "We finally made it to the ruins!!"
   },
   {
    "id": "0370.067",
@@ -527,7 +527,7 @@
    "speaker": "Sakuya",
    "voice": 6388,
    "jp": "……おろ？\n自分ら、こんなとこで\nなにしとるん？",
-   "en": ""
+   "en": "...Huh? What're you guys\ndoin' in a place like this?"
   },
   {
    "id": "0370.069",
@@ -542,7 +542,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん、伊澄さん……！？\nお二人こそ、こんなところで\nいったい何を……？",
-   "en": ""
+   "en": "Sakuya-san, Isumi-san...?! What are\nyou two doing in a place like this?"
   },
   {
    "id": "0370.071",
@@ -550,7 +550,7 @@
    "speaker": "Isumi",
    "voice": 6364,
    "jp": "それが……私たち、\n泉へお水を飲みに行こうと\nしたのですが……。",
-   "en": ""
+   "en": "Well... we were trying to go to\nthe spring for a drink of water..."
   },
   {
    "id": "0370.072",
@@ -558,28 +558,28 @@
    "speaker": "Sakuya",
    "voice": 6389,
    "jp": "そやから、あの分かれ道を\n右やって言うたやん！",
-   "en": ""
+   "en": "See, I told ya to go right at that fork!"
   },
   {
    "id": "0370.073",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……つまり、また迷ったんですね。",
-   "en": ""
+   "en": "...In other words, you got lost again."
   },
   {
    "id": "0370.074",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まあ、せっかくですから\n僕たちと一緒に遺跡を\n調べてもらえませんか？",
-   "en": ""
+   "en": "Well, since you're here, would\nyou help us explore the ruins?"
   },
   {
    "id": "0370.075",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "秘宝を手に入れたら、その帰りに\n僕がお二人をガイドショップまで\nお送りしますよ。",
-   "en": ""
+   "en": "Once we have the treasure, I'll escort you\nboth back to the guide shop on our way."
   },
   {
    "id": "0370.076",
@@ -587,7 +587,7 @@
    "speaker": "Sakuya",
    "voice": 6390,
    "jp": "お〜、そいつは助かるなぁ。\nほな、お願いしよか？",
-   "en": ""
+   "en": "Ooh, that'd be a real help. Okay,\nguess we'll take ya up on it?"
   },
   {
    "id": "0370.077",
@@ -595,7 +595,7 @@
    "speaker": "Isumi",
    "voice": 6365,
    "jp": "……よろしくお願いいたします、\nハヤテさま。",
-   "en": ""
+   "en": "...Thank you very much, Hayate-sama."
   },
   {
    "id": "0370.078",
@@ -603,7 +603,7 @@
    "speaker": "Ayumu",
    "voice": 6362,
    "jp": "……あうぅぅぅ〜、\n二人っきりじゃ\nなくなっちゃったよ〜。",
-   "en": ""
+   "en": "...Auuuuu~, it's not just\nthe two of us anymore~."
   }
  ]
 }

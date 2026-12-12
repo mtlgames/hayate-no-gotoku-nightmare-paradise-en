@@ -5,7 +5,7 @@
    "id": "0210.n00",
    "form": "place",
    "jp": "東塔・屋上\n",
-   "en": ""
+   "en": "East Tower: Rooftop"
   },
   {
    "id": "0210.n01",
@@ -17,26 +17,26 @@
    "id": "0210.n02",
    "form": "place",
    "jp": "西塔・部屋\n",
-   "en": ""
+   "en": "West Tower: Room"
   },
   {
    "id": "0210.n03",
    "form": "place",
    "jp": "西塔・地下牢\n",
-   "en": ""
+   "en": "West Tower: Dungeon"
   },
   {
    "id": "0210.n04",
    "form": "place",
    "jp": "東塔・部屋\n",
-   "en": ""
+   "en": "East Tower: Room"
   },
   {
    "id": "0210.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "屋上へやってきました。",
-   "en": ""
+   "en": "We've made it to the rooftop."
   },
   {
    "id": "0210.001",
@@ -44,7 +44,7 @@
    "speaker": "Maria",
    "voice": 3751,
    "jp": "あっ！　屋上の向こうへ、\n黒い影が逃げていきます！",
-   "en": ""
+   "en": "Ah! The black shadow is escaping\nto the far side of the rooftop!"
   },
   {
    "id": "0210.002",
@@ -52,7 +52,7 @@
    "speaker": "Isumi",
    "voice": 3810,
    "jp": "お、追いかけましょう！",
-   "en": ""
+   "en": "L-Let us go after it!"
   },
   {
    "id": "0210.003",
@@ -60,25 +60,25 @@
    "speaker": "(narrator/system)",
    "voice": 3772,
    "jp": "いよいよ真犯人との対決の\n瞬間が訪れる！！",
-   "en": ""
+   "en": "At last, the moment of the showdown\nwith the real culprit has come!!"
   },
   {
    "id": "0210.004",
    "form": "msg",
    "jp": "（この高さだと遠くの街までよく見えますね。）",
-   "en": ""
+   "en": "(From this high up, you can see\nall the way to the distant town.)"
   },
   {
    "id": "0210.005",
    "form": "msg",
    "jp": "（この置物は何だろう……。）",
-   "en": ""
+   "en": "(I wonder what this ornament is...)"
   },
   {
    "id": "0210.006",
    "form": "msg",
    "jp": "（とくに仕掛けがあるわけでは\n無さそうですね。）",
-   "en": ""
+   "en": "(There doesn't seem to be\nany particular trick to it.)"
   }
  ]
 }

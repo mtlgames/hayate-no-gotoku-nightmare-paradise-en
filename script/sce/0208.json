@@ -5,7 +5,7 @@
    "id": "0208.n00",
    "form": "place",
    "jp": "西塔・地下牢\n",
-   "en": ""
+   "en": "West Tower: Dungeon"
   },
   {
    "id": "0208.n01",
@@ -17,19 +17,19 @@
    "id": "0208.n02",
    "form": "place",
    "jp": "西塔・部屋\n",
-   "en": ""
+   "en": "West Tower: Room"
   },
   {
    "id": "0208.n03",
    "form": "place",
    "jp": "東塔・部屋\n",
-   "en": ""
+   "en": "East Tower: Room"
   },
   {
    "id": "0208.n04",
    "form": "place",
    "jp": "東塔・屋上\n",
-   "en": ""
+   "en": "East Tower: Rooftop"
   },
   {
    "id": "0208.000",
@@ -37,7 +37,7 @@
    "speaker": "(narrator/system)",
    "voice": 3770,
    "jp": "入手した地下牢の鍵で、\n地下牢のドアが……開いた！",
-   "en": ""
+   "en": "With the Dungeon Key in hand, the\ndoor to the dungeon... opened!"
   },
   {
    "id": "0208.001",
@@ -45,14 +45,14 @@
    "speaker": "Isumi",
    "voice": 3807,
    "jp": "ハヤテ様……\n真っ暗で\n何も見えません。",
-   "en": ""
+   "en": "Hayate-sama... It is pitch\ndark. I cannot see anything."
   },
   {
    "id": "0208.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん、大丈夫です！\n僕の手に掴まっていてください！",
-   "en": ""
+   "en": "It's all right, Isumi-san!\nPlease hold on to my hand!"
   },
   {
    "id": "0208.003",
@@ -60,14 +60,14 @@
    "speaker": "Isumi",
    "voice": 3808,
    "jp": "私の手を離さないで\nくださいね。",
-   "en": ""
+   "en": "Please do not let go of my hand."
   },
   {
    "id": "0208.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "もちろんです！",
-   "en": ""
+   "en": "Of course!"
   },
   {
    "id": "0208.005",
@@ -75,7 +75,7 @@
    "speaker": "Maria",
    "voice": 3743,
    "jp": "物音がします！\n誰かがいるようです！\nハヤテ君、灯りを！",
-   "en": ""
+   "en": "I hear something! Someone's\nin here! Hayate-kun, a light!"
   },
   {
    "id": "0208.006",
@@ -89,14 +89,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "声がします！\nあっ、あそこにいるのは……！",
-   "en": ""
+   "en": "I hear voices! Ah, over there...!"
   },
   {
    "id": "0208.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん！\nそれに、西沢さんに咲夜さんも！",
-   "en": ""
+   "en": "Hinagiku-san! And Nishizawa-san\nand Sakuya-san too!"
   },
   {
    "id": "0208.009",
@@ -104,7 +104,7 @@
    "speaker": "Maria",
    "voice": 3744,
    "jp": "縛られているようです。\n早く助けないと！",
-   "en": ""
+   "en": "They seem to be tied up. We\nhave to help them, quickly!"
   },
   {
    "id": "0208.010",
@@ -118,7 +118,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫ですか？\n誰が、こんなことを？",
-   "en": ""
+   "en": "Are you all right? Who did this to you?"
   },
   {
    "id": "0208.012",
@@ -126,14 +126,14 @@
    "speaker": "Sakuya",
    "voice": 3792,
    "jp": "黒い影に突然背後から、\nクロロホルム的なもんを\n嗅がされたんや。",
-   "en": ""
+   "en": "A black shadow came up behind me\noutta nowhere and made me sniff\nsome chloroform kinda stuff."
   },
   {
    "id": "0208.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "黒い影ですか？\n白い影ではなく？",
-   "en": ""
+   "en": "A black shadow? Not a white one?"
   },
   {
    "id": "0208.014",
@@ -141,7 +141,7 @@
    "speaker": "Sakuya",
    "voice": 3793,
    "jp": "せや。気が付いた時には、\n縛られて、ここに\n閉じこめられてたんや。",
-   "en": ""
+   "en": "Yeah. By the time I came to, I\nwas tied up and locked in here."
   },
   {
    "id": "0208.015",
@@ -149,7 +149,7 @@
    "speaker": "Ayumu",
    "voice": 3701,
    "jp": "私もびっくりしたよ〜。\nちらっと見えたのは、\n黒いマント姿の男で……",
-   "en": ""
+   "en": "It scared me too~. What I caught a\nglimpse of was a man in a black cape..."
   },
   {
    "id": "0208.016",
@@ -157,7 +157,7 @@
    "speaker": "Isumi",
    "voice": 3809,
    "jp": "このようなことは\nナギの計画には\nないはずです。",
-   "en": ""
+   "en": "Something like this should\nnot be part of Nagi's plan."
   },
   {
    "id": "0208.017",
@@ -165,14 +165,14 @@
    "speaker": "Ayumu",
    "voice": 3702,
    "jp": "あの黒マントはまるで\n……吸血鬼のようだったよ。",
-   "en": ""
+   "en": "That guy in the black cape looked\njust like... a vampire, I guess?"
   },
   {
    "id": "0208.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "吸血鬼！？\nそれが、この城の亡霊の正体！？",
-   "en": ""
+   "en": "A vampire?! So that's the true\nidentity of this castle's ghost?!"
   },
   {
    "id": "0208.019",
@@ -180,7 +180,7 @@
    "speaker": "Maria",
    "voice": 3745,
    "jp": "ですが、少し腑に落ちません。",
-   "en": ""
+   "en": "Still, something doesn't quite add up."
   },
   {
    "id": "0208.020",
@@ -195,14 +195,14 @@
    "speaker": "Maria",
    "voice": 3746,
    "jp": "本当に犯人が吸血鬼なら、\nこんな回りくどいことはせずに\n手っ取り早く血を吸うはずです。",
-   "en": ""
+   "en": "If the culprit were really a\nvampire, it would skip all this\nfuss and just drink their blood."
   },
   {
    "id": "0208.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それもそうですね。",
-   "en": ""
+   "en": "That's true."
   },
   {
    "id": "0208.023",
@@ -210,14 +210,14 @@
    "speaker": "Maria",
    "voice": 3747,
    "jp": "私達は亡霊が出るという伝説に\n踊らされていただけでは\nないかと思えるんです。",
-   "en": ""
+   "en": "I can't help thinking we were just being\nled around by the legend of the ghost."
   },
   {
    "id": "0208.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "亡霊じゃないとしたら、\n真犯人は……？",
-   "en": ""
+   "en": "If it isn't a ghost, then\nthe real culprit is...?"
   },
   {
    "id": "0208.025",
@@ -225,14 +225,14 @@
    "speaker": "Klaus?",
    "voice": 3723,
    "jp": "ギャーーー！！",
-   "en": ""
+   "en": "Gyaaaaah!!"
   },
   {
    "id": "0208.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あの声はクラウスさん！",
-   "en": ""
+   "en": "Th-That voice is Klaus-san!"
   },
   {
    "id": "0208.027",
@@ -240,14 +240,14 @@
    "speaker": "Maria",
    "voice": 3748,
    "jp": "東塔へ行くと\nおっしゃってましたよね？",
-   "en": ""
+   "en": "He said he was going to\nthe East Tower, didn't he?"
   },
   {
    "id": "0208.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "急ぎましょう！",
-   "en": ""
+   "en": "Let's hurry!"
   },
   {
    "id": "0208.029",
@@ -255,14 +255,14 @@
    "speaker": "Ayumu",
    "voice": 3703,
    "jp": "東塔へ行くの？\n扉を開けたら呪われるって、\n曰く付きの開かずの間に？",
-   "en": ""
+   "en": "You're going to the East Tower?\nThat forbidden room where they say\nyou get cursed if you open the door?"
   },
   {
    "id": "0208.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "迷ってる時間はありません！",
-   "en": ""
+   "en": "There's no time to hesitate!"
   },
   {
    "id": "0208.031",
@@ -270,14 +270,14 @@
    "speaker": "Hinagiku",
    "voice": 3797,
    "jp": "ハヤテ君、\nこれを見つけたのだけれど。",
-   "en": ""
+   "en": "Hayate-kun, I found this."
   },
   {
    "id": "0208.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは鍵ですね。\nまたもご丁寧に『屋上の鍵』と\n書いてあります。",
-   "en": ""
+   "en": "It's a key. Once again, it helpfully\nsays \"Rooftop Key\" on it."
   },
   {
    "id": "0208.033",
@@ -285,14 +285,14 @@
    "speaker": "Hinagiku",
    "voice": 3798,
    "jp": "何かの役に立つかもしれないわ。\n念のため持っていって。",
-   "en": ""
+   "en": "It might come in handy.\nTake it, just in case."
   },
   {
    "id": "0208.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ありがとうございます！",
-   "en": ""
+   "en": "Thank you very much!"
   },
   {
    "id": "0208.035",
@@ -300,32 +300,32 @@
    "speaker": "Ayumu",
    "voice": 3796,
    "jp": "私達も一緒に行くよ。",
-   "en": ""
+   "en": "We're coming with you too."
   },
   {
    "id": "0208.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい。みんなで力を合わせて、\nお嬢様とクラウスさんを\n救出しましょう！",
-   "en": ""
+   "en": "Yes. Let's all work together and\nrescue Milady and Klaus-san!"
   },
   {
    "id": "0208.037",
    "form": "msg",
    "jp": "（錠前が錆びていて\n簡単には開きそうにないですね……。）",
-   "en": ""
+   "en": "(The lock is rusted... It doesn't\nlook like it'll open easily...)"
   },
   {
    "id": "0208.038",
    "form": "msg",
    "jp": "（ロウソクの明かりが無かったら\nきっと、真っ暗で何も見えないな……。）",
-   "en": ""
+   "en": "(If it weren't for the candlelight,\nit'd surely be pitch dark in here...)"
   },
   {
    "id": "0208.039",
    "form": "msg",
    "jp": "（どうやら、階段が\nらせん状になっているみたいですね。）",
-   "en": ""
+   "en": "(It looks like the stairs spiral around.)"
   }
  ]
 }

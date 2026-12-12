@@ -5,7 +5,7 @@
    "id": "0199.n00",
    "form": "place",
    "jp": "東塔・部屋\n",
-   "en": ""
+   "en": "East Tower: Room"
   },
   {
    "id": "0199.n01",
@@ -17,32 +17,32 @@
    "id": "0199.n02",
    "form": "place",
    "jp": "西塔・部屋\n",
-   "en": ""
+   "en": "West Tower: Room"
   },
   {
    "id": "0199.n03",
    "form": "place",
    "jp": "西塔・地下牢\n",
-   "en": ""
+   "en": "West Tower: Dungeon"
   },
   {
    "id": "0199.n04",
    "form": "place",
    "jp": "東塔・屋上\n",
-   "en": ""
+   "en": "East Tower: Rooftop"
   },
   {
    "id": "0199.n05",
    "form": "place",
    "jp": "東塔・屋上\n",
-   "en": ""
+   "en": "East Tower: Rooftop"
   },
   {
    "id": "0199.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "心の準備はいいですか？\n東塔への扉を開けますよっ。",
-   "en": ""
+   "en": "Are you ready? I'm opening\nthe door to the East Tower."
   },
   {
    "id": "0199.001",
@@ -50,7 +50,7 @@
    "speaker": "(narrator/system)",
    "voice": 3771,
    "jp": "つ、ついに……禁断の\n開かずの間の扉を開け放った！",
-   "en": ""
+   "en": "A-At long last... the door to the forbidden\nsealed room has been flung open!"
   },
   {
    "id": "0199.002",
@@ -58,14 +58,14 @@
    "speaker": "Klaus?",
    "voice": 3723,
    "jp": "ギャーーー！！",
-   "en": ""
+   "en": "Gyaaaaah!!"
   },
   {
    "id": "0199.003",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "クラウスさんの声です！\n真犯人に捕われて\nいるんでしょうか？",
-   "en": ""
+   "en": "That's Klaus-san's voice! Has he\nbeen captured by the real culprit?"
   },
   {
    "id": "0199.004",
@@ -73,7 +73,7 @@
    "speaker": "Klaus?",
    "voice": 3724,
    "jp": "この城の呪いは本物だーー！\n謎に近付けば、消されるぞーー！",
-   "en": ""
+   "en": "This castle's curse is real! Draw near\nthe mystery and you shall vanish!"
   },
   {
    "id": "0199.005",
@@ -81,14 +81,14 @@
    "speaker": "Klaus?",
    "voice": 3725,
    "jp": "私のことは構うな！\n早く逃げろ！\n逃げるんだーーーー！",
-   "en": ""
+   "en": "Never mind me! Run, quickly! Ruuun!"
   },
   {
    "id": "0199.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "クラウスさんを置いて、\n逃げるわけないじゃないですか！",
-   "en": ""
+   "en": "There's no way we'd run away\nand leave you behind, Klaus-san!"
   },
   {
    "id": "0199.007",
@@ -96,14 +96,14 @@
    "speaker": "Maria",
    "voice": 3749,
    "jp": "ハヤテ君、物陰に誰かが！",
-   "en": ""
+   "en": "Hayate-kun, there's\nsomeone in the shadows!"
   },
   {
    "id": "0199.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ！　\n誰かが倒れてます！\n……ワタル君にサキさんです！",
-   "en": ""
+   "en": "Ah! Someone's collapsed! ...It's\nWataru-kun and Saki-san!"
   },
   {
    "id": "0199.009",
@@ -118,14 +118,14 @@
    "speaker": "Saki?",
    "voice": 3764,
    "jp": "こ、これを……。",
-   "en": ""
+   "en": "T-Take this..."
   },
   {
    "id": "0199.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは……ニンニクの首飾り！\nやっぱり真犯人は吸血鬼！？",
-   "en": ""
+   "en": "This is... a garlic necklace! So the\nreal culprit is a vampire after all?!"
   },
   {
    "id": "0199.012",
@@ -133,21 +133,21 @@
    "speaker": "Wataru?",
    "voice": 3773,
    "jp": "真犯人は……眼鏡の男。",
-   "en": ""
+   "en": "The real culprit is... the man in glasses."
   },
   {
    "id": "0199.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "眼鏡の男……？\n……わかりました！",
-   "en": ""
+   "en": "The man in glasses...? ...Understood!"
   },
   {
    "id": "0199.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "安心してください。\nお嬢様とクラウスさんは必ず\n助け出しますから！",
-   "en": ""
+   "en": "Don't worry. We'll rescue Milady\nand Klaus-san, no matter what!"
   },
   {
    "id": "0199.015",
@@ -155,7 +155,7 @@
    "speaker": "Klaus?",
    "voice": 3726,
    "jp": "私のことはいいから、\n早く逃げろーー！！\n振り返るなーー！！",
-   "en": ""
+   "en": "Forget about me, run\nquickly!! Don't look back!!"
   },
   {
    "id": "0199.016",
@@ -163,7 +163,7 @@
    "speaker": "Isumi",
    "voice": 3710,
    "jp": "ハヤテさま！\n今、屋上に向かう黒い影が！",
-   "en": ""
+   "en": "Hayate-sama! A black shadow\njust went toward the rooftop!"
   },
   {
    "id": "0199.017",
@@ -171,7 +171,7 @@
    "speaker": "Hinagiku",
    "voice": 3707,
    "jp": "あの影は私達を襲った影に\n間違いないわ！",
-   "en": ""
+   "en": "That's definitely the\nshadow that attacked us!"
   },
   {
    "id": "0199.018",
@@ -179,7 +179,7 @@
    "speaker": "Maria",
    "voice": 3750,
    "jp": "サキさんとワタル君は\nヒナギクさん達にお任せして、\n屋上へ急ぎましょう、ハヤテ君！",
-   "en": ""
+   "en": "Let's leave Saki-san and Wataru-kun\nto Hinagiku-san and the others, and\nhurry to the rooftop, Hayate-kun!"
   },
   {
    "id": "0199.019",
@@ -192,19 +192,19 @@
    "id": "0199.020",
    "form": "msg",
    "jp": "（煽台がありますね……。）",
-   "en": ""
+   "en": "(There's a candlestick...)"
   },
   {
    "id": "0199.021",
    "form": "msg",
    "jp": "（それにしても、人物画が多いお屋敷ですね。）",
-   "en": ""
+   "en": "(Even so, this mansion sure\nhas a lot of portraits.)"
   },
   {
    "id": "0199.022",
    "form": "msg",
    "jp": "（風景が描かれている\n絵のようです……。）",
-   "en": ""
+   "en": "(It seems to be a landscape painting...)"
   }
  ]
 }

@@ -5,19 +5,19 @@
    "id": "0184.n00",
    "form": "place",
    "jp": "南廊下\n",
-   "en": ""
+   "en": "South Corridor"
   },
   {
    "id": "0184.n01",
    "form": "place",
    "jp": "南棟・小部屋\n",
-   "en": ""
+   "en": "South Wing: Small Room"
   },
   {
    "id": "0184.n02",
    "form": "place",
    "jp": "南棟・大部屋\n",
-   "en": ""
+   "en": "South Wing: Large Room"
   },
   {
    "id": "0184.n03",
@@ -38,7 +38,7 @@
    "speaker": "Maria",
    "voice": 3576,
    "jp": "こうしていても、仕方がありません。\nハヤテ君、とりあえず手分けをして\n南棟を探しましょう。",
-   "en": ""
+   "en": "Standing around won't help.\nHayate-kun, for now let's split\nup and search the South Wing."
   },
   {
    "id": "0184.002",
@@ -69,7 +69,7 @@
    "speaker": "Maria",
    "voice": 3577,
    "jp": "南棟に、危険人物が\n潜んでいる可能性もありますから。\nまず、私たちで調べます。",
-   "en": ""
+   "en": "Someone dangerous might be lurking in\nthe South Wing. We'll check it out first."
   },
   {
    "id": "0184.006",

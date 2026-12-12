@@ -67,14 +67,14 @@
    "speaker": "Sakuya",
    "voice": 5811,
    "jp": "お、さっきぶりやな！　自分！",
-   "en": ""
+   "en": "Hey, it's you again! Didn't take long, huh?"
   },
   {
    "id": "0338.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "演芸パビリオンの警備ですか？\nお疲れ様です。",
-   "en": ""
+   "en": "Are you guarding the Entertainment\nPavilion? Thank you for your hard work."
   },
   {
    "id": "0338.007",
@@ -82,14 +82,14 @@
    "speaker": "Sakuya",
    "voice": 5812,
    "jp": "ちゃうちゃう\nココにおるんは、個人的趣味や！",
-   "en": ""
+   "en": "Nah, nah. I'm here for\nmy own personal hobby!"
   },
   {
    "id": "0338.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、個人的趣味……ですか？",
-   "en": ""
+   "en": "A p-personal hobby... is it?"
   },
   {
    "id": "0338.009",
@@ -97,7 +97,7 @@
    "speaker": "Sakuya",
    "voice": 5813,
    "jp": "せや、ここは古今東西の\n演芸を展示したパビリオンや！",
-   "en": ""
+   "en": "Yep! This pavilion shows off\nentertainment from every age\nand every corner of the world!"
   },
   {
    "id": "0338.010",
@@ -105,14 +105,14 @@
    "speaker": "Sakuya",
    "voice": 5814,
    "jp": "特に、お笑いのメッカ……\nこの大阪に関する展示が\nウチの心にジャストミートなんや！",
-   "en": ""
+   "en": "And 'specially the exhibits on Osaka,\nthe mecca of comedy... They hit me\nright in the heart, dead center!"
   },
   {
    "id": "0338.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（よ、よくみると……\nなぜか、大阪の町並みがあるぞ……）",
-   "en": ""
+   "en": "(L-Looking closely... for some reason,\nthere's an Osaka street in here...)"
   },
   {
    "id": "0338.012",
@@ -120,7 +120,7 @@
    "speaker": "Sakuya",
    "voice": 5815,
    "jp": "ふふーん……どうや？\nウチがもっとも注目するパビリオンや。",
-   "en": ""
+   "en": "Heh heh... Well? This is\nthe pavilion I'm most into."
   },
   {
    "id": "0338.013",
@@ -128,7 +128,7 @@
    "speaker": "Sakuya",
    "voice": 5816,
    "jp": "どや、ものごっつう\nかっこええやろ？",
-   "en": ""
+   "en": "C'mon, ain't it super-duper cool?"
   },
   {
    "id": "0338.014",
@@ -143,7 +143,7 @@
    "speaker": "Sakuya",
    "voice": 5817,
    "jp": "まあ、『ゆきだおれ一郎』が\n盗まれたのは残念やが……",
-   "en": ""
+   "en": "Still, it's a real shame\n\"Yukidaore Ichiro\" got stolen..."
   },
   {
    "id": "0338.016",
@@ -151,7 +151,7 @@
    "speaker": "Sakuya",
    "voice": 5818,
    "jp": "ん？　なんや……なんか落ちとるな",
-   "en": ""
+   "en": "Hm? What's this... Something's lying here."
   },
   {
    "id": "0338.017",
@@ -159,14 +159,14 @@
    "speaker": "Sakuya",
    "voice": 5819,
    "jp": "こ、これは！",
-   "en": ""
+   "en": "Wh-Why, this is...!"
   },
   {
    "id": "0338.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ、これって……\n見覚えがある部品……というか……",
-   "en": ""
+   "en": "Huh, this is... a part I've\nseen before... or rather..."
   },
   {
    "id": "0338.019",
@@ -174,14 +174,14 @@
    "speaker": "Sakuya",
    "voice": 5820,
    "jp": "『ゆきだおれ一郎のメガネ』やないか！",
-   "en": ""
+   "en": "It's Yukidaore Ichiro's glasses!"
   },
   {
    "id": "0338.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これって、犯人が\n落としていったんでしょうか？",
-   "en": ""
+   "en": "Do you think the culprit dropped them?"
   },
   {
    "id": "0338.021",
@@ -189,7 +189,7 @@
    "speaker": "Sakuya",
    "voice": 5821,
    "jp": "うーん、どうやろう……\nけど、ウチが拾ったのも何かの縁……",
-   "en": ""
+   "en": "Hmm, who knows... But it's gotta be\nfate that I'm the one who found 'em..."
   },
   {
    "id": "0338.022",
@@ -197,21 +197,21 @@
    "speaker": "Sakuya",
    "voice": 5822,
    "jp": "これはウチが形見として大切に……",
-   "en": ""
+   "en": "So I'm gonna treasure 'em as a keepsake..."
   },
   {
    "id": "0338.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だ、だめですよっ！\nこれは大切な証拠品です！",
-   "en": ""
+   "en": "N-No, you can't! This\nis important evidence!"
   },
   {
    "id": "0338.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、咲夜さん警察の人でしょ！\nそういうのはいけませんよ……",
-   "en": ""
+   "en": "I mean, Sakuya-san, you're with the\npolice! You can't do things like that..."
   },
   {
    "id": "0338.025",
@@ -219,14 +219,14 @@
    "speaker": "Sakuya",
    "voice": 5823,
    "jp": "わ、分かっとるわ\nちょっとボケただけやないか……",
-   "en": ""
+   "en": "I-I know that! I was just\nhamming it up a little, c'mon..."
   },
   {
    "id": "0338.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とにかく、コレは僕が預かります！",
-   "en": ""
+   "en": "Anyway, I'll hold on to this!"
   },
   {
    "id": "0338.027",
@@ -234,14 +234,14 @@
    "speaker": "Sakuya",
    "voice": 5824,
    "jp": "……なんやケチ",
-   "en": ""
+   "en": "...Hmph. Cheapskate."
   },
   {
    "id": "0338.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの、咲夜さん？",
-   "en": ""
+   "en": "Um, Sakuya-san?"
   },
   {
    "id": "0338.029",
@@ -256,21 +256,21 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（だ、だめだ……\n　機嫌が悪そうだ……）",
-   "en": ""
+   "en": "(I-It's no use... She seems\nto be in a bad mood...)"
   },
   {
    "id": "0338.031",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "仕方がない……\n伊澄さんを探そう……",
-   "en": ""
+   "en": "Oh well... I'll go look for Isumi-san..."
   },
   {
    "id": "0338.032",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、伊澄さん！？",
-   "en": ""
+   "en": "Ah, Isumi-san?!"
   },
   {
    "id": "0338.033",
@@ -278,21 +278,21 @@
    "speaker": "Isumi",
    "voice": 5800,
    "jp": "あら、ハヤテさま？\nいかがなさいました？",
-   "en": ""
+   "en": "Oh my, Hayate-sama? Is\nsomething the matter?"
   },
   {
    "id": "0338.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（い、伊澄さんを\n探していたんですけど……）",
-   "en": ""
+   "en": "(I-I was looking for you, Isumi-san...)"
   },
   {
    "id": "0338.035",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それはそうと\nこちらに誰かきませんでしたか？",
-   "en": ""
+   "en": "A-Anyway, has anyone come this way?"
   },
   {
    "id": "0338.036",
@@ -300,7 +300,7 @@
    "speaker": "Isumi",
    "voice": 5801,
    "jp": "うーん……\nどなたも見かけておりませんが……",
-   "en": ""
+   "en": "Hmm... I have not seen anyone..."
   },
   {
    "id": "0338.037",
@@ -308,14 +308,14 @@
    "speaker": "Isumi",
    "voice": 5802,
    "jp": "それより……ハヤテさま\nナギスポ、とても楽しいですね……",
-   "en": ""
+   "en": "More importantly... Hayate-sama,\nthe Nagi Fair is a great deal of fun..."
   },
   {
    "id": "0338.038",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えっ……はい\nあの、ところで事件のことは……",
-   "en": ""
+   "en": "Huh... Y-Yes. Um, but about the case..."
   },
   {
    "id": "0338.039",
@@ -323,14 +323,14 @@
    "speaker": "Isumi",
    "voice": 5803,
    "jp": "芸術パビリオンも素敵でした……",
-   "en": ""
+   "en": "The Art Pavilion was lovely as well..."
   },
   {
    "id": "0338.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええと、それはいいんですが",
-   "en": ""
+   "en": "Um, that's nice, but..."
   },
   {
    "id": "0338.041",
@@ -338,14 +338,14 @@
    "speaker": "Isumi",
    "voice": 5804,
    "jp": "歴史パビリオンも……",
-   "en": ""
+   "en": "And the History Pavilion..."
   },
   {
    "id": "0338.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あの",
-   "en": ""
+   "en": "...Um."
   },
   {
    "id": "0338.043",
@@ -353,7 +353,7 @@
    "speaker": "Isumi",
    "voice": 5805,
    "jp": "大丈夫ですよ",
-   "en": ""
+   "en": "It will be all right."
   },
   {
    "id": "0338.044",
@@ -368,14 +368,14 @@
    "speaker": "Isumi",
    "voice": 5806,
    "jp": "私、名探偵ですもの。",
-   "en": ""
+   "en": "I am a great detective, after all."
   },
   {
    "id": "0338.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、いや、それはそうですけど……",
-   "en": ""
+   "en": "Huh? W-Well, sure, that's true, but..."
   },
   {
    "id": "0338.047",
@@ -383,7 +383,7 @@
    "speaker": "Isumi",
    "voice": 5807,
    "jp": "だから、この事件\n解決してみせます。",
-   "en": ""
+   "en": "So I will solve this case. You will see."
   },
   {
    "id": "0338.048",
@@ -397,7 +397,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（って、それはいいんですけど……\n結局、手がかりとか推理とかは……）",
-   "en": ""
+   "en": "(That's all well and good... but\nwhat about clues, or deductions...?)"
   },
   {
    "id": "0338.050",
@@ -405,14 +405,14 @@
    "speaker": "Isumi",
    "voice": 5808,
    "jp": "……あら\nこれは……何でしょうか？",
-   "en": ""
+   "en": "...Oh my, what is this...?"
   },
   {
    "id": "0338.051",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何かの鍵でしょうか……\nグリップには見覚えのある顔が……",
-   "en": ""
+   "en": "Some kind of key...? There's\na familiar face on the grip..."
   },
   {
    "id": "0338.052",
@@ -420,14 +420,14 @@
    "speaker": "Isumi",
    "voice": 5809,
    "jp": "ナギの顔……ですね。",
-   "en": ""
+   "en": "It is... Nagi's face."
   },
   {
    "id": "0338.053",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うーん、どうしてこんなものが\nここに落ちているんでしょうか……",
-   "en": ""
+   "en": "Hmm, why would something like\nthis be lying around here...?"
   },
   {
    "id": "0338.054",
@@ -435,14 +435,14 @@
    "speaker": "Sakuya",
    "voice": 5826,
    "jp": "それは、ロボットの起動キーやな。",
-   "en": ""
+   "en": "That's the robot's start key."
   },
   {
    "id": "0338.055",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、咲夜さん！",
-   "en": ""
+   "en": "S-Sakuya-san!"
   },
   {
    "id": "0338.056",
@@ -450,26 +450,26 @@
    "speaker": "Sakuya",
    "voice": 5827,
    "jp": "演芸パビリオンとは\n関係の無いものや……怪しいで……",
-   "en": ""
+   "en": "It's got nothing to do with the\nEntertainment Pavilion... Smells fishy..."
   },
   {
    "id": "0338.057",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まだ、何か有るかもしれませんね……\n周りを探してみましょう！！",
-   "en": ""
+   "en": "There may be something else,\ntoo... Let's search the area!!"
   },
   {
    "id": "0338.058",
    "form": "msg",
    "jp": "（これは、エジプトの遺跡の\nミニチュア模型みたいですね。）",
-   "en": ""
+   "en": "(This looks like a miniature\nmodel of Egyptian ruins.)"
   },
   {
    "id": "0338.059",
    "form": "msg",
    "jp": "（遺跡から発掘された品々が\n展示されているみたいです。）",
-   "en": ""
+   "en": "(It seems they're displaying\nartifacts dug up from the ruins.)"
   }
  ]
 }

@@ -7,21 +7,21 @@
    "speaker": "Maria",
    "voice": 6568,
    "jp": "ハヤテ君、\nコンサートの第２ステージを、\n秘宝の間で今からやりますよ〜♪",
-   "en": ""
+   "en": "Hayate-kun, I'm doing the second stage of\nthe concert in the treasure chamber now~!"
   },
   {
    "id": "0376.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええーーっ！",
-   "en": ""
+   "en": "Whaaaat?!"
   },
   {
    "id": "0376.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いったい何が\n起こってるんですか……？",
-   "en": ""
+   "en": "Wh-What on earth is going on...?"
   },
   {
    "id": "0376.003",
@@ -29,14 +29,14 @@
    "speaker": "Isumi",
    "voice": 6566,
    "jp": "ハヤテさま……。\n呪いの力が強過ぎて、\n私たちでは抑えきれませんでした…。",
-   "en": ""
+   "en": "Hayate-sama... The curse's power was\ntoo strong. We could not hold it back..."
   },
   {
    "id": "0376.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん！　どこにいるんですか？\nそれに皆さんの姿も見えませんけど…！！",
-   "en": ""
+   "en": "Isumi-san! Where are you? And I\ncan't see anyone else either...!!"
   },
   {
    "id": "0376.005",
@@ -44,7 +44,7 @@
    "speaker": "Isumi",
    "voice": 6567,
    "jp": "すみません……\nハヤテさま……。",
-   "en": ""
+   "en": "I am sorry... Hayate-sama..."
   },
   {
    "id": "0376.006",
@@ -52,14 +52,14 @@
    "speaker": "Maria",
    "voice": 6569,
    "jp": "ハヤテ君。今日から貴方は、\n私のマネージャーですよ。",
-   "en": ""
+   "en": "Hayate-kun. Starting\ntoday, you're my manager."
   },
   {
    "id": "0376.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、椅子に座れば眠るという噂の、\n激務アイドルマネージャー……。\n僕がそんなことできるわけなーい！",
-   "en": ""
+   "en": "A grueling idol manager's job, where\nrumor says you fall asleep the moment you\nsit down... There's no way I can do thaaat!"
   },
   {
    "id": "0376.008",
@@ -67,14 +67,14 @@
    "speaker": "Maria",
    "voice": 6570,
    "jp": "みなさ〜ん♪\n学園祭へようこそ〜♪\n今日もいっぱい歌っちゃいま〜す！",
-   "en": ""
+   "en": "Hello, everyoooone~! Welcome to\nthe school festival~! I'm gonna\nsing lots for you again today~!"
   },
   {
    "id": "0376.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（すごい歓声だなぁ……。）",
-   "en": ""
+   "en": "(What a huge cheer...)"
   },
   {
    "id": "0376.010",
@@ -82,7 +82,7 @@
    "speaker": "Maria",
    "voice": 6571,
    "jp": "マネージャーさん。",
-   "en": ""
+   "en": "Mister Manager."
   },
   {
    "id": "0376.011",
@@ -97,14 +97,14 @@
    "speaker": "Maria",
    "voice": 6572,
    "jp": "いつものミネラルウォーターを\n買ってきて下さる？",
-   "en": ""
+   "en": "Would you go buy my usual mineral water?"
   },
   {
    "id": "0376.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、またですかぁ……。",
-   "en": ""
+   "en": "A-Again...?"
   },
   {
    "id": "0376.014",
@@ -112,14 +112,14 @@
    "speaker": "Maria",
    "voice": 6573,
    "jp": "私はあの天然水しか飲みませんわよ♪",
-   "en": ""
+   "en": "That spring water is\nthe only water I drink~."
   },
   {
    "id": "0376.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "今日は事務所じゃないから、\n近くにあの天然水売ってるか\nわかりませんよぉ……。",
-   "en": ""
+   "en": "We're not at the agency today,\nso I don't know if anywhere near\nhere sells that spring water..."
   },
   {
    "id": "0376.016",
@@ -127,14 +127,14 @@
    "speaker": "Maria",
    "voice": 6574,
    "jp": "いいから早く、\n買ってきてくださいね♪",
-   "en": ""
+   "en": "Never mind that, just hurry and go buy it~."
   },
   {
    "id": "0376.017",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は…はいぃ！",
-   "en": ""
+   "en": "Y... Yessir!"
   }
  ]
 }

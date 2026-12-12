@@ -11,19 +11,19 @@
    "id": "0191.n01",
    "form": "place",
    "jp": "南廊下\n",
-   "en": ""
+   "en": "South Corridor"
   },
   {
    "id": "0191.n02",
    "form": "place",
    "jp": "南棟・小部屋\n",
-   "en": ""
+   "en": "South Wing: Small Room"
   },
   {
    "id": "0191.n03",
    "form": "place",
    "jp": "南棟・大部屋\n",
-   "en": ""
+   "en": "South Wing: Large Room"
   },
   {
    "id": "0191.000",
@@ -31,7 +31,7 @@
    "speaker": "Maria",
    "voice": 3620,
    "jp": "……では、少しの間\n待っていてくださいね。",
-   "en": ""
+   "en": "...Well then, please wait\nhere for a little while."
   },
   {
    "id": "0191.001",
@@ -46,7 +46,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……マリアさん、\nどういうつもりなんだろう？）",
-   "en": ""
+   "en": "(...What is Maria-san up to?)"
   },
   {
    "id": "0191.003",
@@ -54,14 +54,14 @@
    "speaker": "Maria",
    "voice": 3621,
    "jp": "では、行きましょうか、ハヤテくん",
-   "en": ""
+   "en": "Well then, shall we go, Hayate-kun?"
   },
   {
    "id": "0191.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、ちょっと\n待ってくださいよ〜！",
-   "en": ""
+   "en": "Ah, w-wait for me~!"
   },
   {
    "id": "0191.005",
@@ -69,14 +69,14 @@
    "speaker": "Nagi",
    "voice": 3558,
    "jp": "まだか、ハヤテ？",
-   "en": ""
+   "en": "Aren't you done yet, Hayate?"
   },
   {
    "id": "0191.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "もう少々お待ちください。\n……ところでお嬢様、\n一人で大丈夫ですか？",
-   "en": ""
+   "en": "Just a little longer, please. ...By the way,\nMilady, are you all right by yourself?"
   },
   {
    "id": "0191.007",
@@ -84,21 +84,21 @@
    "speaker": "Nagi",
    "voice": 3635,
    "jp": "いや、別に大丈夫だが？\nそれより、待ってるのも飽きたから、\n早く呼びに来てくれよな。",
-   "en": ""
+   "en": "Hm? I'm perfectly fine. More\nimportantly, I'm tired of waiting,\nso hurry up and come get me."
   },
   {
    "id": "0191.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、はい！\nなるべく急ぎますね。",
-   "en": ""
+   "en": "Ah, yes! I'll be as quick as I can."
   },
   {
    "id": "0191.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（……なんだろう、この違和感……。）",
-   "en": ""
+   "en": "(...What is it, this feeling\nthat something's off...?)"
   },
   {
    "id": "0191.010",
@@ -106,14 +106,14 @@
    "speaker": "Nagi",
    "voice": 3636,
    "jp": "おぉ、ハヤテ！\nもしかして……。",
-   "en": ""
+   "en": "Oh, Hayate! Could it be...?"
   },
   {
    "id": "0191.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！　お待たせしました。\n……どうやら、南棟に不審なものは\nないようです。",
-   "en": ""
+   "en": "Yes! Sorry to keep you waiting.\n...It seems there's nothing\nsuspicious in the South Wing."
   },
   {
    "id": "0191.012",
@@ -121,21 +121,21 @@
    "speaker": "Nagi",
    "voice": 3637,
    "jp": "よし！\nいよいよこの私の出番だな！",
-   "en": ""
+   "en": "Very well! At last, it's my turn!"
   },
   {
    "id": "0191.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あれ？\n怖がってるかと思ったのに……。\nっていうか、張り切ってる？）",
-   "en": ""
+   "en": "(Huh? I thought she'd be scared...\nActually, is she all fired up?)"
   },
   {
    "id": "0191.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、待ってください、お嬢様！\n一人では危険ですよ！",
-   "en": ""
+   "en": "Ah, please wait, Milady!\nIt's dangerous on your own!"
   },
   {
    "id": "0191.015",
@@ -143,14 +143,14 @@
    "speaker": "Nagi",
    "voice": 3638,
    "jp": "ならば、マリアと一緒にいれば、\n問題なかろう！",
-   "en": ""
+   "en": "Then if I stay with Maria,\nthere's no problem, is there?!"
   },
   {
    "id": "0191.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、行っちゃった……。",
-   "en": ""
+   "en": "Ah, she's gone..."
   },
   {
    "id": "0191.017",

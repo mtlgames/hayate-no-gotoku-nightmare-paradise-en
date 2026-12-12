@@ -7,14 +7,14 @@
    "speaker": "Sakuya",
    "voice": 6410,
    "jp": "ほな、遺跡へ向けて\n出発しよか？",
-   "en": ""
+   "en": "Okay, let's head out for the ruins!"
   },
   {
    "id": "0371.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はいっ、\nよろしくお願いします！",
-   "en": ""
+   "en": "Right, we're counting on you!"
   },
   {
    "id": "0371.002",
@@ -22,7 +22,7 @@
    "speaker": "Ayumu",
    "voice": 6392,
    "jp": "これで、秘宝に一歩\n近づけるねっ！",
-   "en": ""
+   "en": "Now we're one step closer to the treasure!"
   },
   {
    "id": "0371.003",
@@ -30,14 +30,14 @@
    "speaker": "(narrator/system)",
    "voice": 6422,
    "jp": "ところが、そう話はうまく\n進まないんだな〜、これが。",
-   "en": ""
+   "en": "But, as it turns out, things don't go\nthat smoothly~. Funny how that works."
   },
   {
    "id": "0371.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……こうなる予感は\nしてたんですよね〜。",
-   "en": ""
+   "en": "...I had a feeling this would happen~."
   },
   {
    "id": "0371.005",
@@ -45,7 +45,7 @@
    "speaker": "Sakuya",
    "voice": 6389,
    "jp": "そやから、あの分かれ道を\n右やって言うたやん！",
-   "en": ""
+   "en": "See, I told ya to go right at that fork!"
   },
   {
    "id": "0371.006",
@@ -53,7 +53,7 @@
    "speaker": "Isumi",
    "voice": 6398,
    "jp": "まあまあ咲夜、\nそんなに気を落とさないで……。",
-   "en": ""
+   "en": "Now, now, Sakuya, don't be so down..."
   },
   {
    "id": "0371.007",
@@ -61,7 +61,7 @@
    "speaker": "Sakuya",
    "voice": 6411,
    "jp": "ウチのせいかいっ！！",
-   "en": ""
+   "en": "So it's MY fault?!"
   },
   {
    "id": "0371.008",
@@ -69,28 +69,28 @@
    "speaker": "Ayumu",
    "voice": 6393,
    "jp": "え〜〜んっ、\nどーしてこーなっちゃうかなっ！？",
-   "en": ""
+   "en": "Waaaah~, why does it\nalways turn out like this?!"
   },
   {
    "id": "0371.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "に、西沢さん\n泣かないでくださいよ……。",
-   "en": ""
+   "en": "N-Nishizawa-san, please don't cry..."
   },
   {
    "id": "0371.010",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、ほら、皆さん！\nそこに現地の人がいますよ。\n道を聞いてみましょう！",
-   "en": ""
+   "en": "Oh, look, everyone! There are some locals\nright there. Let's ask for directions!"
   },
   {
    "id": "0371.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あの、すみません、\n道をお尋ねしたいのですが……？",
-   "en": ""
+   "en": "...Um, excuse me, I'd like\nto ask for directions...?"
   },
   {
    "id": "0371.012",
@@ -98,7 +98,7 @@
    "speaker": "Izumi?",
    "voice": 6366,
    "jp": "やあやあハヤ太君、\nいらっしゃ〜い！",
-   "en": ""
+   "en": "Hey hey, Hayata-kun, welcome~!"
   },
   {
    "id": "0371.013",
@@ -106,7 +106,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6381,
    "jp": "観光のお客様は\nどなたでも大歓迎。",
-   "en": ""
+   "en": "All tourists are most welcome."
   },
   {
    "id": "0371.014",
@@ -114,7 +114,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6373,
    "jp": "私たち、原住民の生徒会三人娘が\n心をこめておもてなしするぞ。",
-   "en": ""
+   "en": "We, the native Student Council Trio,\nwill give you a wholehearted welcome."
   },
   {
    "id": "0371.015",
@@ -122,7 +122,7 @@
    "speaker": "Ayumu",
    "voice": 6347,
    "jp": "……ハヤテ君、聞いた！？\nおもてなしだって！\nラッキーだねぇ！！",
-   "en": ""
+   "en": "...Hayate-kun, did you hear that?!\nA warm welcome! Lucky us!!"
   },
   {
    "id": "0371.016",
@@ -130,7 +130,7 @@
    "speaker": "Sakuya",
    "voice": 6412,
    "jp": "……なあ、伊澄さん。\nこのへんの原住民って、もしかして\nウンパルンパ族ちゃうか？",
-   "en": ""
+   "en": "...Hey, Isumi-san. Ain't the natives\naround here the Oompa-Loompa\nTribe, by any chance?"
   },
   {
    "id": "0371.017",
@@ -138,14 +138,14 @@
    "speaker": "Isumi",
    "voice": 6399,
    "jp": "まあ……それは大変。",
-   "en": ""
+   "en": "Oh my... That is terrible."
   },
   {
    "id": "0371.018",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ウンパルンパ族……って\nなんなんですか？",
-   "en": ""
+   "en": "The Oompa-Loompa Tribe... What's that?"
   },
   {
    "id": "0371.019",
@@ -153,7 +153,7 @@
    "speaker": "Sakuya",
    "voice": 6413,
    "jp": "妙な宗教を信仰しとってな、\n道に迷った観光客を、生け贄として\n捧げとるっちゅう噂や。",
-   "en": ""
+   "en": "They worship some weird religion. Rumor is\nthey offer up lost tourists as sacrifices."
   },
   {
    "id": "0371.020",
@@ -161,7 +161,7 @@
    "speaker": "Izumi?",
    "voice": 6406,
    "jp": "失礼だな〜、愛沢さん。",
-   "en": ""
+   "en": "How rude~, Aizawa-san."
   },
   {
    "id": "0371.021",
@@ -169,7 +169,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6409,
    "jp": "我々は、そんな野蛮なことは\nしていない。",
-   "en": ""
+   "en": "We do not do anything so barbaric."
   },
   {
    "id": "0371.022",
@@ -177,7 +177,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6407,
    "jp": "どうか安心してほしい。",
-   "en": ""
+   "en": "Please, rest assured."
   },
   {
    "id": "0371.023",
@@ -185,7 +185,7 @@
    "speaker": "Isumi",
    "voice": 6400,
    "jp": "まあ、そうでしたか。\nそれは失礼しました……。",
-   "en": ""
+   "en": "Oh, is that so? Then I apologize..."
   },
   {
    "id": "0371.024",
@@ -193,7 +193,7 @@
    "speaker": "Ayumu",
    "voice": 6394,
    "jp": "で、でも……ハヤテ君、\nあの木の向こうに見えるのは\nなんなのかな……？",
-   "en": ""
+   "en": "B-But... Hayate-kun, what's that thing\nI see behind that tree, I wonder...?"
   },
   {
    "id": "0371.025",
@@ -201,7 +201,7 @@
    "speaker": "Izumi?",
    "voice": 6367,
    "jp": "あ、いやはははは〜、\n見つかっちゃったよぉ〜。",
-   "en": ""
+   "en": "Ah, ahahahaha~, you spotted it~."
   },
   {
    "id": "0371.026",
@@ -209,14 +209,14 @@
    "speaker": "Risa or Miki?",
    "voice": 6374,
    "jp": "あの大鍋は、料理のタメじゃないんだよ\nハヤ太君。",
-   "en": ""
+   "en": "That big pot isn't for cooking, Hayata-kun."
   },
   {
    "id": "0371.027",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　そうなんですか？\nそれじゃいったい何の……。",
-   "en": ""
+   "en": "Huh? It isn't? Then what on earth is it..."
   },
   {
    "id": "0371.028",
@@ -224,7 +224,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6382,
    "jp": "ふっふっふ。\nそれはだな〜……\n今だ、やっちまえ〜！！",
-   "en": ""
+   "en": "Heh heh heh. Well, y'see~... Now! Get 'em~!!"
   },
   {
    "id": "0371.029",
@@ -232,14 +232,14 @@
    "speaker": "Sakuya",
    "voice": 6414,
    "jp": "のわああっ！\nな、なにすんのや！？",
-   "en": ""
+   "en": "Whoaaa! Wh-What're ya doin'?!"
   },
   {
    "id": "0371.030",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "危ない！\n皆さん、逃げてください！",
-   "en": ""
+   "en": "Look out! Everyone, run!"
   },
   {
    "id": "0371.031",
@@ -247,7 +247,7 @@
    "speaker": "Izumi?",
    "voice": 6370,
    "jp": "あっ、こら〜！\n待ちなさ〜い！！",
-   "en": ""
+   "en": "Ah, hey~! Waaait~!!"
   },
   {
    "id": "0371.032",
@@ -255,7 +255,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6385,
    "jp": "そう簡単に逃げられると思ったら\n大間違いだ！",
-   "en": ""
+   "en": "If you think you can escape\nthat easily, you're dead wrong!"
   },
   {
    "id": "0371.033",
@@ -263,14 +263,14 @@
    "speaker": "Risa or Miki?",
    "voice": 6408,
    "jp": "どこまで逃げても\n必ず追いつめてやる〜！",
-   "en": ""
+   "en": "No matter how far you run,\nwe'll hunt you dowwwn~!"
   },
   {
    "id": "0371.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、伊澄さん、\nしっかりつかまって！",
-   "en": ""
+   "en": "Nishizawa-san, Isumi-san, hold on tight!"
   },
   {
    "id": "0371.035",
@@ -278,7 +278,7 @@
    "speaker": "Ayumu",
    "voice": 6355,
    "jp": "う、うん……きゃああっ！？",
-   "en": ""
+   "en": "O-Okay... Eeeek?!"
   },
   {
    "id": "0371.036",
@@ -286,14 +286,14 @@
    "speaker": "Isumi",
    "voice": 6401,
    "jp": "は、ハヤテさま……。",
-   "en": ""
+   "en": "H-Hayate-sama..."
   },
   {
    "id": "0371.037",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "すみませんけど、咲夜さんは\n自力で逃げてください！",
-   "en": ""
+   "en": "Sorry, Sakuya-san, but you'll\nhave to escape on your own!"
   },
   {
    "id": "0371.038",
@@ -301,7 +301,7 @@
    "speaker": "Sakuya",
    "voice": 6415,
    "jp": "なっ、なんやそら！？\n自分、相方を見捨てると\nろくなことにならへんでぇ！？",
-   "en": ""
+   "en": "Wh-What the heck?! Ditch your\ncomedy partner and nothin' good's\ngonna come of it, ya know?!"
   },
   {
    "id": "0371.039",
@@ -309,14 +309,14 @@
    "speaker": "(narrator/system)",
    "voice": 6423,
    "jp": "こうしてハヤテは、歩と伊澄を\n両腕に抱えて、咲夜を引き連れて\n逃亡を図ったのだが……。",
-   "en": ""
+   "en": "And so Hayate attempted an escape,\ncarrying Ayumu and Isumi in his\narms, with Sakuya in tow... but..."
   },
   {
    "id": "0371.040",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "か、川が流れてる……まさか、\nい、行き止まり……\nしまった！！",
-   "en": ""
+   "en": "Th-There's a river... Don't tell\nme, it's a d-dead end... Oh no!!"
   },
   {
    "id": "0371.041",
@@ -324,14 +324,14 @@
    "speaker": "(narrator/system)",
    "voice": 6424,
    "jp": "世の中、そう甘くはねえっつーの。",
-   "en": ""
+   "en": "Life ain't that sweet, y'know."
   },
   {
    "id": "0371.042",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "どうしよう……女性三人を連れて\nこの川を渡るのは無理だ……。",
-   "en": ""
+   "en": "What do I do... There's no way I can cross\nthis river with three girls in tow..."
   },
   {
    "id": "0371.043",
@@ -339,7 +339,7 @@
    "speaker": "Sakuya",
    "voice": 6416,
    "jp": "ん……ちょい待ち。\n伊澄さん、この川って\nもしかして……。",
-   "en": ""
+   "en": "Hm... Hang on a sec. Isumi-san,\nthis river, could it be..."
   },
   {
    "id": "0371.044",
@@ -347,7 +347,7 @@
    "speaker": "Sakuya",
    "voice": 6417,
    "jp": "このまま川を下ったら、\nまっすぐ、遺跡んとこまで\n行けるんちゃうか？",
-   "en": ""
+   "en": "If we head down this river, won't\nit take us straight to the ruins?"
   },
   {
    "id": "0371.045",
@@ -355,14 +355,14 @@
    "speaker": "Isumi",
    "voice": 6402,
    "jp": "あら……そうだったの？",
-   "en": ""
+   "en": "Oh my... Is that so?"
   },
   {
    "id": "0371.046",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "本当ですか！？\nだとしたら、これは逆に\nチャンスかも知れませんね！",
-   "en": ""
+   "en": "Really?! If so, this might\nactually be a chance!"
   },
   {
    "id": "0371.047",
@@ -370,14 +370,14 @@
    "speaker": "Ayumu",
    "voice": 6395,
    "jp": "こ、この川を泳いで下るのかなっ？\nずいぶん流れが急だよ〜っ？",
-   "en": ""
+   "en": "A-Are we swimming down this river?\nThe current's really fast, isn't it~?"
   },
   {
    "id": "0371.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、もう追手が迫ってます。\n選択の余地はありませんよ！",
-   "en": ""
+   "en": "But our pursuers are closing\nin. We have no choice!"
   },
   {
    "id": "0371.049",
@@ -385,7 +385,7 @@
    "speaker": "Ayumu",
    "voice": 6396,
    "jp": "う……うん、わかったよ。\n怖いけど……私、やってみる！",
-   "en": ""
+   "en": "O... Okay, got it. I'm scared, but... I'll try!"
   },
   {
    "id": "0371.050",
@@ -393,7 +393,7 @@
    "speaker": "Ayumu",
    "voice": 6397,
    "jp": "私だって、\nやる時はやるんだから！",
-   "en": ""
+   "en": "When it counts, even I can step up!"
   },
   {
    "id": "0371.051",
@@ -401,14 +401,14 @@
    "speaker": "Isumi",
    "voice": 6403,
    "jp": "では、さっそく水着に\n着替えないと……。",
-   "en": ""
+   "en": "Then I must change into\nmy swimsuit right away..."
   },
   {
    "id": "0371.052",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん、そんな暇は……って、\n伊澄さん、\n水着持って来てるんですか！？",
-   "en": ""
+   "en": "Isumi-san, there's no time for... Wait,\nIsumi-san, you brought a swimsuit?!"
   },
   {
    "id": "0371.053",
@@ -416,7 +416,7 @@
    "speaker": "Sakuya",
    "voice": 6418,
    "jp": "のんきにおしゃべりしとる暇は\nあらへんで！",
-   "en": ""
+   "en": "There ain't time for chit-chat!"
   },
   {
    "id": "0371.054",
@@ -424,7 +424,7 @@
    "speaker": "Sakuya",
    "voice": 6419,
    "jp": "みんな、準備ええか？\nほな行くで！！",
-   "en": ""
+   "en": "Everybody ready? Here we go!!"
   },
   {
    "id": "0371.055",
@@ -432,14 +432,14 @@
    "speaker": "Isumi",
    "voice": 6404,
    "jp": "あら……。",
-   "en": ""
+   "en": "Oh my..."
   },
   {
    "id": "0371.056",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、早くっ！",
-   "en": ""
+   "en": "Nishizawa-san, hurry!"
   },
   {
    "id": "0371.057",
@@ -447,7 +447,7 @@
    "speaker": "Ayumu",
    "voice": 6357,
    "jp": "きゃああああ〜〜っ！！",
-   "en": ""
+   "en": "Eeeeeeek!!"
   },
   {
    "id": "0371.058",
@@ -455,7 +455,7 @@
    "speaker": "Izumi?",
    "voice": 6371,
    "jp": "……あ〜あ、\n川に落ちちゃったよ〜。",
-   "en": ""
+   "en": "...Awww, they fell in the river~."
   },
   {
    "id": "0371.059",
@@ -463,7 +463,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6386,
    "jp": "このセーヌ川は、流れが速くて\n追いかけるのは面倒だな。",
-   "en": ""
+   "en": "This Seine River's current is fast.\nChasing them would be a pain."
   },
   {
    "id": "0371.060",
@@ -471,7 +471,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6379,
    "jp": "その、必要以上に優雅な\n川の名前もどうかと思うけどな。",
-   "en": ""
+   "en": "Not sure about that needlessly\nelegant name for the river, though."
   },
   {
    "id": "0371.061",
@@ -479,7 +479,7 @@
    "speaker": "Izumi?",
    "voice": 6372,
    "jp": "ねえ、どうしようか？\n追いかけるの？",
-   "en": ""
+   "en": "Hey, what should we do? Do we chase them?"
   },
   {
    "id": "0371.062",
@@ -487,7 +487,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6387,
    "jp": "う〜ん……。",
-   "en": ""
+   "en": "Hmmm..."
   },
   {
    "id": "0371.063",
@@ -495,14 +495,14 @@
    "speaker": "Risa or Miki?",
    "voice": 6380,
    "jp": "微妙なとこだな。",
-   "en": ""
+   "en": "It's a tough call."
   },
   {
    "id": "0371.064",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ、はぁ、はぁ……\nみ、皆さん、\n大丈夫ですか！？",
-   "en": ""
+   "en": "Hah, hah, hah... A-Are\nyou all right, everyone?!"
   },
   {
    "id": "0371.065",
@@ -510,7 +510,7 @@
    "speaker": "Ayumu",
    "voice": 6358,
    "jp": "けほ、けほっ……う、うん、\nハヤテ君のおかげで\n助かったよ〜。",
-   "en": ""
+   "en": "*cough, cough*... Y-Yeah, thanks\nto you, Hayate-kun, I'm saved~."
   },
   {
    "id": "0371.066",
@@ -518,7 +518,7 @@
    "speaker": "Isumi",
    "voice": 6405,
    "jp": "私も……無事です。",
-   "en": ""
+   "en": "I am... unharmed as well."
   },
   {
    "id": "0371.067",
@@ -526,21 +526,21 @@
    "speaker": "Sakuya",
    "voice": 6420,
    "jp": "うっひゃ〜、\nひどい目に遭うたわ。",
-   "en": ""
+   "en": "Whoa~, that was rough."
   },
   {
    "id": "0371.068",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ずいぶん流されてしまいましたね\n……って、ああっ！？",
-   "en": ""
+   "en": "We got carried pretty far\ndownstream... Wait, ah?!"
   },
   {
    "id": "0371.069",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "に、西沢さん！\n後ろを見てください！！",
-   "en": ""
+   "en": "N-Nishizawa-san! Look behind you!!"
   },
   {
    "id": "0371.070",
@@ -548,7 +548,7 @@
    "speaker": "Ayumu",
    "voice": 6359,
    "jp": "こ、これは！？　もしかして\nあれが遺跡じゃないかなっ！？",
-   "en": ""
+   "en": "Wh-What's this?! Could that\nbe... the ruins, maybe?!"
   },
   {
    "id": "0371.071",
@@ -556,7 +556,7 @@
    "speaker": "Ayumu",
    "voice": 6360,
    "jp": "やったよ、ハヤテ君！",
-   "en": ""
+   "en": "We did it, Hayate-kun!"
   },
   {
    "id": "0371.072",
@@ -564,7 +564,7 @@
    "speaker": "Ayumu",
    "voice": 6361,
    "jp": "私たち、とうとう遺跡に\nたどり着いたんだねっ！！",
-   "en": ""
+   "en": "We finally made it to the ruins!!"
   },
   {
    "id": "0371.073",
@@ -579,14 +579,14 @@
    "speaker": "Sakuya",
    "voice": 6421,
    "jp": "ほら見てみぃ。\nウチらをガイドに雇った甲斐が\nあったやろ？",
-   "en": ""
+   "en": "See? Wasn't it worth\nhirin' us as your guides?"
   },
   {
    "id": "0371.075",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それは……\nどうなんでしょうか？",
-   "en": ""
+   "en": "W-Well... I'm not so sure about that."
   }
  ]
 }

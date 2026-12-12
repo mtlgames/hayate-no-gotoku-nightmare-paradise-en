@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 6056,
    "jp": "伊澄さんに咲夜さん……\nお二人とも呪いのアイテムに\n取り憑かれてしまって……",
-   "en": ""
+   "en": "Isumi-san and Sakuya-san... both\npossessed by cursed items..."
   },
   {
    "id": "0360.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 6057,
    "jp": "このまま、パビリオンから\n出るとまずいですよね？",
-   "en": ""
+   "en": "It'd be bad if they left the\npavilion like this, right?"
   },
   {
    "id": "0360.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 6058,
    "jp": "……どうしたら\n呪いが解けるんでしょう……。",
-   "en": ""
+   "en": "...How can the curse be broken...?"
   },
   {
    "id": "0360.003",
@@ -31,7 +31,7 @@
    "speaker": "Hayate",
    "voice": 6059,
    "jp": "っ！？　また、呪いのアイテム？",
-   "en": ""
+   "en": "?! Another cursed item?"
   },
   {
    "id": "0360.004",
@@ -39,25 +39,25 @@
    "speaker": "Hayate",
    "voice": 6060,
    "jp": "……じゃなくて、これは……！",
-   "en": ""
+   "en": "...No, this is...!"
   },
   {
    "id": "0360.005",
    "form": "msg",
    "jp": "（あれは……タマ？）",
-   "en": ""
+   "en": "(That's... Tama?)"
   },
   {
    "id": "0360.006",
    "form": "msg",
    "jp": "（いままで、はぐらかされては来たが\nやはり、タマは怪しい……）",
-   "en": ""
+   "en": "(He's dodged my questions so far,\nbut Tama really is suspicious...)"
   },
   {
    "id": "0360.007",
    "form": "msg",
    "jp": "（なにか、証拠を突き止める\n手立ては無いか……）",
-   "en": ""
+   "en": "(Is there any way to pin\ndown some proof...?)"
   },
   {
    "id": "0360.008",
@@ -65,7 +65,7 @@
    "speaker": "Hayate",
    "voice": 4512,
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "0360.009",
@@ -73,7 +73,7 @@
    "speaker": "Isumi",
    "voice": 6078,
    "jp": "あら？",
-   "en": ""
+   "en": "Oh my?"
   },
   {
    "id": "0360.010",
@@ -89,7 +89,7 @@
    "speaker": "Hayate",
    "voice": 6064,
    "jp": "『呪われた十二単』から警告！？",
-   "en": ""
+   "en": "A warning from the \"Cursed Junihitoe\"?!"
   },
   {
    "id": "0360.012",
@@ -97,7 +97,7 @@
    "speaker": "Isumi",
    "voice": 6079,
    "jp": "どうやら、この十二単には\nくせ者警告装置がついているみたいです。",
-   "en": ""
+   "en": "It seems this junihitoe is\nfitted with an intruder alarm."
   },
   {
    "id": "0360.013",
@@ -105,7 +105,7 @@
    "speaker": "Hayate",
    "voice": 6065,
    "jp": "と、突然、オーバーテクノロジーな\nことを申されましても……",
-   "en": ""
+   "en": "Y-You can't just spring over-technology\non me out of nowhere like that..."
   },
   {
    "id": "0360.014",
@@ -121,7 +121,7 @@
    "speaker": "Isumi",
    "voice": 6080,
    "jp": "あらあら、なにやら\n変な装置が……",
-   "en": ""
+   "en": "Oh my, some sort of strange device has..."
   },
   {
    "id": "0360.016",
@@ -129,7 +129,7 @@
    "speaker": "Sakuya",
    "voice": 6085,
    "jp": "あ、あかん！？\n迎撃装置が働いたみたいやで！",
-   "en": ""
+   "en": "Aw, man?! Looks like an\ninterception system kicked in!"
   },
   {
    "id": "0360.017",
@@ -137,7 +137,7 @@
    "speaker": "Hayate",
    "voice": 6066,
    "jp": "な、なんで、そんなのが\n付いてるんですか！？",
-   "en": ""
+   "en": "Wh-Why does it even have\nsomething like that?!"
   },
   {
    "id": "0360.018",
@@ -145,7 +145,7 @@
    "speaker": "Isumi",
    "voice": 6081,
    "jp": "全ては職人の想いからのようです……。",
-   "en": ""
+   "en": "It all seems to come from\nthe artisan's feelings..."
   },
   {
    "id": "0360.019",
@@ -161,7 +161,7 @@
    "speaker": "Hayate",
    "voice": 6067,
    "jp": "な、なんというオーバーテクノロジー！！\n十二単からミサイルがぁぁーーー！",
-   "en": ""
+   "en": "Wh-What over-technology!!\nMissiles from a junihitoeee!"
   },
   {
    "id": "0360.021",
@@ -169,7 +169,7 @@
    "speaker": "Tama?",
    "voice": 6086,
    "jp": "にゃぎゃーーーーーーー！！",
-   "en": ""
+   "en": "Nyagyaaaaaaah!!"
   },
   {
    "id": "0360.022",
@@ -177,7 +177,7 @@
    "speaker": "Hayate",
    "voice": 6068,
    "jp": "え！？　なんだかんだで\nタマが撃退されたのか？",
-   "en": ""
+   "en": "Huh?! So after all that,\nTama got driven off?"
   },
   {
    "id": "0360.023",
@@ -185,7 +185,7 @@
    "speaker": "Isumi",
    "voice": 6082,
    "jp": "くせ者撃退ですね、でも……",
-   "en": ""
+   "en": "Intruder repelled. However..."
   },
   {
    "id": "0360.024",
@@ -193,7 +193,7 @@
    "speaker": "(narrator/system)",
    "voice": 5909,
    "jp": "まだ、攻撃の手はゆるめるな！\nファイエル！！",
-   "en": ""
+   "en": "Do not let up the attack yet! Feuer!!"
   },
   {
    "id": "0360.025",
@@ -201,7 +201,7 @@
    "speaker": "Isumi",
    "voice": 6083,
    "jp": "よほど、昔年の怨念を\nつのらせていたのでしょうね……",
-   "en": ""
+   "en": "It must have been nursing its ancient\ngrudge for a very long time..."
   },
   {
    "id": "0360.026",
@@ -209,7 +209,7 @@
    "speaker": "Hayate",
    "voice": 6069,
    "jp": "あの、怨念を鎮める方法は……？",
-   "en": ""
+   "en": "Um, is there any way to calm its grudge...?"
   },
   {
    "id": "0360.027",
@@ -217,7 +217,7 @@
    "speaker": "Isumi",
    "voice": 6084,
    "jp": "多分、撃ち尽くすまで\n止まらないのではないかと……。",
-   "en": ""
+   "en": "Most likely, it will not stop until\nit has fired every last shot..."
   },
   {
    "id": "0360.028",
@@ -225,7 +225,7 @@
    "speaker": "Hayate",
    "voice": 286,
    "jp": "そ、そんなー！",
-   "en": ""
+   "en": "N-Nooo!"
   },
   {
    "id": "0360.029",
@@ -233,7 +233,7 @@
    "speaker": "Hayate",
    "voice": 6071,
    "jp": "あああ、パビリオンがぁぁーーーー！",
-   "en": ""
+   "en": "Aaah, the pavilioooon!"
   },
   {
    "id": "0360.030",
@@ -241,7 +241,7 @@
    "speaker": "Hayate",
    "voice": 6072,
    "jp": "くっ、こうなったら\nこの発信器をタマにつけよう……\nえいっ！",
-   "en": ""
+   "en": "Kh, in that case, I'll put this\ntransmitter on Tama... Hyah!"
   },
   {
    "id": "0360.031",
@@ -249,7 +249,7 @@
    "speaker": "Hayate",
    "voice": 6073,
    "jp": "ふう、コレでとりあえずは……",
-   "en": ""
+   "en": "Phew, that should do for now..."
   },
   {
    "id": "0360.032",
@@ -257,7 +257,7 @@
    "speaker": "Isumi",
    "voice": 6078,
    "jp": "あら？",
-   "en": ""
+   "en": "Oh my?"
   },
   {
    "id": "0360.033",
@@ -273,7 +273,7 @@
    "speaker": "Hayate",
    "voice": 6064,
    "jp": "『呪われた十二単』から警告！？",
-   "en": ""
+   "en": "A warning from the \"Cursed Junihitoe\"?!"
   },
   {
    "id": "0360.035",
@@ -281,7 +281,7 @@
    "speaker": "Isumi",
    "voice": 6079,
    "jp": "どうやら、この十二単には\nくせ者警告装置がついているみたいです。",
-   "en": ""
+   "en": "It seems this junihitoe is\nfitted with an intruder alarm."
   },
   {
    "id": "0360.036",
@@ -289,7 +289,7 @@
    "speaker": "Hayate",
    "voice": 6065,
    "jp": "と、突然、オーバーテクノロジーな\nことを申されましても……",
-   "en": ""
+   "en": "Y-You can't just spring over-technology\non me out of nowhere like that..."
   },
   {
    "id": "0360.037",
@@ -305,7 +305,7 @@
    "speaker": "Isumi",
    "voice": 6080,
    "jp": "あらあら、なにやら\n変な装置が……",
-   "en": ""
+   "en": "Oh my, some sort of strange device has..."
   },
   {
    "id": "0360.039",
@@ -313,7 +313,7 @@
    "speaker": "Sakuya",
    "voice": 6085,
    "jp": "あ、あかん！？\n迎撃装置が働いたみたいやで！",
-   "en": ""
+   "en": "Aw, man?! Looks like an\ninterception system kicked in!"
   },
   {
    "id": "0360.040",
@@ -321,7 +321,7 @@
    "speaker": "Hayate",
    "voice": 6066,
    "jp": "な、なんで、そんなのが\n付いてるんですか！？",
-   "en": ""
+   "en": "Wh-Why does it even have\nsomething like that?!"
   },
   {
    "id": "0360.041",
@@ -329,7 +329,7 @@
    "speaker": "Isumi",
    "voice": 6081,
    "jp": "全ては職人の想いからのようです……。",
-   "en": ""
+   "en": "It all seems to come from\nthe artisan's feelings..."
   },
   {
    "id": "0360.042",
@@ -345,7 +345,7 @@
    "speaker": "Hayate",
    "voice": 6067,
    "jp": "な、なんというオーバーテクノロジー！！\n十二単からミサイルがぁぁーーー！",
-   "en": ""
+   "en": "Wh-What over-technology!!\nMissiles from a junihitoeee!"
   },
   {
    "id": "0360.044",
@@ -353,7 +353,7 @@
    "speaker": "(narrator/system)",
    "voice": 5909,
    "jp": "まだ、攻撃の手はゆるめるな！\nファイエル！！",
-   "en": ""
+   "en": "Do not let up the attack yet! Feuer!!"
   },
   {
    "id": "0360.045",
@@ -361,7 +361,7 @@
    "speaker": "Isumi",
    "voice": 6083,
    "jp": "よほど、昔年の怨念を\nつのらせていたのでしょうね……",
-   "en": ""
+   "en": "It must have been nursing its ancient\ngrudge for a very long time..."
   },
   {
    "id": "0360.046",
@@ -369,7 +369,7 @@
    "speaker": "Hayate",
    "voice": 6069,
    "jp": "あの、怨念を鎮める方法は……？",
-   "en": ""
+   "en": "Um, is there any way to calm its grudge...?"
   },
   {
    "id": "0360.047",
@@ -377,7 +377,7 @@
    "speaker": "Isumi",
    "voice": 6084,
    "jp": "多分、撃ち尽くすまで\n止まらないのではないかと……。",
-   "en": ""
+   "en": "Most likely, it will not stop until\nit has fired every last shot..."
   },
   {
    "id": "0360.048",
@@ -385,7 +385,7 @@
    "speaker": "Hayate",
    "voice": 6070,
    "jp": "そんなぁ！",
-   "en": ""
+   "en": "No way!"
   },
   {
    "id": "0360.049",
@@ -393,25 +393,25 @@
    "speaker": "Hayate",
    "voice": 6071,
    "jp": "あああ、パビリオンがぁぁーーーー！",
-   "en": ""
+   "en": "Aaah, the pavilioooon!"
   },
   {
    "id": "0360.050",
    "form": "msg",
    "jp": "（これは、関係ないかもしれない……。）",
-   "en": ""
+   "en": "(This may not be related...)"
   },
   {
    "id": "0360.051",
    "form": "msg",
    "jp": "（これで、タマを追跡できる\nかもしれない……。）",
-   "en": ""
+   "en": "(With this, I might be able to track Tama...)"
   },
   {
    "id": "0360.052",
    "form": "msg",
    "jp": "（落ち着け、何か使える物は\nないかを考えるんだ……）",
-   "en": ""
+   "en": "(Calm down. Think about whether\nthere's anything I can use...)"
   }
  ]
 }

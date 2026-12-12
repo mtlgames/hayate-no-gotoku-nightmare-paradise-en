@@ -5,26 +5,26 @@
    "id": "0382.n00",
    "form": "place",
    "jp": "三千院邸\n",
-   "en": ""
+   "en": "Sanzenin Mansion"
   },
   {
    "id": "0382.n01",
    "form": "place",
    "jp": "街中\n",
-   "en": ""
+   "en": "Downtown"
   },
   {
    "id": "0382.n02",
    "form": "place",
    "jp": "潮見高校前\n",
-   "en": ""
+   "en": "Outside Shiomi High"
   },
   {
    "id": "0382.000",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは……三千院家のお屋敷？\nそれに、あそこにいる二人は……。",
-   "en": ""
+   "en": "This is... the Sanzenin mansion?\nAnd those two over there are..."
   },
   {
    "id": "0382.001",
@@ -32,7 +32,7 @@
    "speaker": "Nagi",
    "voice": 6660,
    "jp": "何！　それは本当か！？",
-   "en": ""
+   "en": "What! Is that true?!"
   },
   {
    "id": "0382.002",
@@ -40,7 +40,7 @@
    "speaker": "Maria",
    "voice": 6656,
    "jp": "鷹の目を持つと言われる私の目に\n狂いはありませんわ。",
-   "en": ""
+   "en": "My eyes, said to be those\nof a hawk, are never wrong."
   },
   {
    "id": "0382.003",
@@ -48,7 +48,7 @@
    "speaker": "Nagi",
    "voice": 6661,
    "jp": "こうしてはいられない！\nマリア、さっそく行動開始だ！\nヒナギクにも連絡しておけ！",
-   "en": ""
+   "en": "We can't just sit here! Maria, we begin\noperations at once! Contact Hinagiku too!"
   },
   {
    "id": "0382.004",
@@ -56,21 +56,21 @@
    "speaker": "Maria",
    "voice": 6657,
    "jp": "わかりました、ナギ。",
-   "en": ""
+   "en": "Understood, Nagi."
   },
   {
    "id": "0382.005",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様たち、\nなにを話してるんだろう？",
-   "en": ""
+   "en": "What are Milady and\nMaria-san talking about?"
   },
   {
    "id": "0382.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "気になるけど……\n今は、西沢さんの夢をかなえるのが\n最優先だな。",
-   "en": ""
+   "en": "I'm curious... but right now,\nmaking Nishizawa-san's\ndream come true comes first."
   },
   {
    "id": "0382.007",
@@ -78,7 +78,7 @@
    "speaker": "Nagi",
    "voice": 6662,
    "jp": "頼んだぞ、マリア。\nでは私はゲームの続きをするので\n部屋に引きこもるからな。",
-   "en": ""
+   "en": "I'm counting on you, Maria.\nNow, I'll be shutting myself in\nmy room to continue my game."
   },
   {
    "id": "0382.008",
@@ -86,20 +86,20 @@
    "speaker": "Maria",
    "voice": 6658,
    "jp": "……はぁ。",
-   "en": ""
+   "en": "...Sigh."
   },
   {
    "id": "0382.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……お嬢様、相変わらずだな〜。",
-   "en": ""
+   "en": "...Milady, same as ever~."
   },
   {
    "id": "0382.010",
    "form": "msg",
    "jp": "（なんだか、久しぶりに\nお屋敷を見た気がしますね……）",
-   "en": ""
+   "en": "(It feels like it's been a while\nsince I saw the mansion...)"
   }
  ]
 }
