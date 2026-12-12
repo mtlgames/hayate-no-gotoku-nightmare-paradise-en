@@ -12,9 +12,11 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| files.md | ISO, cmn.bin PAC, HED tables, .lba archives, TTH textures | verified (swizzle flag unknown) |
-| text.md | glyph-code encoding, font, cell table (`tbl/cells.txt`), `sce` bytecode, other text sites | encoding/font verified; bytecode jumps guessed |
-| graphics.md | graphics-text survey | in progress |
+| files.md | ISO, cmn.bin PAC, HED tables, .lba archives, free space, TTH textures | verified (growth by boot test) |
+| text.md | glyph-code encoding, font, cell table (`tbl/cells.txt`), `sce` bytecode, text ranges | verified (no offsets in scripts: static scan + growth boot test); header list values guessed as ids |
+| graphics.md (+ graphics_survey.tsv) | graphics-text survey: every texture, the tour, XMB, movies | done |
 
 Tools: `tools/lba.py` (archives), `tools/tth.py` (textures), `tools/font.py` (font cells, render), `tools/cells.py`
-(table), `tools/cellsheet.py` (check sheets), `tools/glyphmatch.py` (first-guess OCR), `tools/texdump.py` (survey).
+(table), `tools/cellsheet.py` (check sheets), `tools/glyphmatch.py` (first-guess OCR), `tools/texdump.py` (survey),
+`tools/survey_prompts.py` (review prompts from sheets), `tools/sce.py` (script ops, jump scan, dump),
+`tools/pactext.py` (text runs and their addressing in non-script files).

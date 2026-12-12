@@ -1,0 +1,199 @@
+texture	kind	reading	what
+data2_0002_0	JP	魔物のエサ / コンソメ味 (snack bag label)	other
+data2_0011_0	JP	封 (seal on a paper charm)	other
+data2_0021_0	JP	御守護 (on both amulets)	other
+data2_0041_0	JP	? the blue card's surface may have lettering; at this size it looks like a picture, not text	other
+data2_0044_0	JP	テニス大会, plus a small logo above it (card art; the logo is too small to read) ?	other
+data2_0050_0	JP	? the red book cover has gold decoration that may be a title; too small to read	other
+data2_0051_0	JP	? the blue book cover has gold decoration that may be a title; too small to read	other
+data2_0169_000_16	JP	?a tiny strip of glyphs at the top left of a blank texture (too small to read)	other
+data2_0282_1	JP	? nameplate above door, possibly 会議室; paper notice on wall (unreadable)	sign
+data2_0285_3	JP	? bulletin board header and posters, unreadable	sign
+data2_0287_4	JP	? engraved plaque/monument with gold lettering, unreadable	sign
+data2_0288_0	JP	消火栓 (fire hydrant cabinet label)	sign
+data2_0288_1	JP	? small wall nameplate, unreadable	sign
+data2_0294_1	JP	おでん (paper lantern); ? paper talismans on wall, unreadable	sign
+data2_0294_3	JP	? paper talismans/labels stuck on painting, unreadable	other
+data2_0300_0	JP	? museum info panels with dense small text, unreadable	sign
+data2_0300_1	JP	? museum info panels/display cards, unreadable	sign
+data2_0313_2	JP	? small wall nameplate, unreadable	sign
+data2_0370_0	JP	石やきいも (shop banner/stall sign); ? vertical banner 石やき…	sign
+data2_0372_0	JP	夢物語の全貌は遊んでみてのお楽しみ！ / ハヤテのごとく! ナイトメアパラダイス logo / 2009年春発売予定！楽しみに待っててね！	banner
+data2_0373_0	JP	夢物語の全貌は遊んでからのお楽しみだ！ / ハヤテのごとく! ナイトメアパラダイス logo / 2009年春発売予定！楽しみに待っているのだぞ！	banner
+data2_0374_0	JP	ハヤテのごとく!! ナイトメアパラダイス logo (corner watermark, with small EN subtitle)	logo
+data2_0375_0	JP	ハヤテのごとく!! ナイトメアパラダイス logo (corner watermark)	logo
+data2_0376_0	JP	ハヤテのごとく!! ナイトメアパラダイス logo (corner watermark)	logo
+data2_0377_0	JP	ハヤテのごとく!! ナイトメアパラダイス logo (corner watermark)	logo
+data2_0378_0	JP	ハヤテのごとく!! ナイトメアパラダイス logo (corner watermark)	logo
+data2_0379_0	JP	ハヤテのごとく!! ナイトメアパラダイス logo (corner watermark)	logo
+data2_0380_0	JP	ハヤテのごとく!! ナイトメアパラダイス logo (corner watermark)	logo
+data2_0381_0	JP	ハヤテのごとく!! ナイトメアパラダイス logo (corner watermark)	logo
+data2_0399_000_0	JP	? several lines of small dark lettering on a wooden signboard (too small to read)	sign
+data2_0411_000_0	JP	? lettering at the foot of a vertical pink banner/poster (too small to read)	banner
+data2_0416_000_0	JP	おでん	sign
+data3_0213_000_0	JP	? vertical kanji carved in stone, maybe 「陸王番扇之墓」 (a grave inscription)	sign
+data3_0216_000_0	JP	Romantic Stone 乙 (romaji plus kanji 乙)	sign
+data3_0228_000_1	JP	? ○ × 開 / ○ × 閉 (two plaques; the second kanji may be 閉 or a different kanji)	sign
+data3_0230_000_0	JP	御守護 (gold embroidery, on red and on purple)	sign
+data3_0236_000_0	JP	? 御火炎 / 悪霊退散 (paper talisman)	sign
+data3_0239_000_0	JP	? vertical kanji on yellow banner, unreadable (first may be 博)	banner
+data3_0249_000_1	JP	仮	sign
+data3_0251_000_0	JP	Romantic Stone 甲 (romaji plus kanji 甲)	sign
+data3_0303_000_1	JP	場所選択	banner
+data3_0303_000_1	JP	○決定 ×戻る	button
+data_0000_1	JP	©畑健二郎/小学館・白皇学院生徒会・テレビ東京 / ©2009 Konami Digital Entertainment	other
+data_0000_2	JP	©畑健二郎/小学館 / ©2009 Konami Digital Entertainment	other
+data_0001_000_10	JP	ハヤテのごとく (title logo part)	logo
+data_0001_000_11	JP	ナイトメ (logo glyph pieces)	logo
+data_0001_000_12	JP	パアラ (logo glyph pieces)	logo
+data_0001_000_13	JP	ダイス (logo glyph pieces)	logo
+data_0001_000_14	JP	©畑健二郎/小学館・白皇学院生徒会・テレビ東京 ©2009 Konami Digital Entertainment	other
+data_0001_000_5	JP	ハヤテのごとく!! Hayate the combat butler 2nd season ナイトメアパラダイス (small full logo)	logo
+data_0001_000_6	JP	ハヤテのごとく!! (large logo)	logo
+data_0001_000_9	JP	ナイトメアパラダイス!! (two variants, coloured and white)	logo
+data_0002_000_0	JP	ハヤテのごとく! ナイトメアパラダイス 体験版 + copyright lines (full title screen)	logo
+data_0003_000_0	JP	はじめから / オプション / つづきから / おまけ (two layouts)	menu
+data_0003_000_1	JP	ハヤテのごとく!! ナイトメアパラダイス (small logo on purple bg)	logo
+data_0013_000_0	JP	ハヤテ ナギ マリア ヒナギク 咲夜 伊澄 歩 ミカゲ クラウス タマ ワタル (white)	menu
+data_0013_000_1	JP	キーワード / アイテム (small)	menu
+data_0013_000_3	JP	場所選択	banner
+data_0014_000_0	JP	ハヤテ ナギ マリア ヒナギク 咲夜 伊澄 歩 ミカゲ クラウス タマ… (yellow)	menu
+data_0014_000_1	JP	キーワード / アイテム (small)	menu
+data_0015_000_0	JP	ハヤテ ナギ マリア ヒナギク 咲夜 伊澄 歩 ミカゲ クラウス タマ… (blue)	menu
+data_0015_000_1	JP	キーワード / アイテム (small)	menu
+data_0015_000_3	JP	場所選択	banner
+data_0016_000_0	JP	ハヤテ ナギ マリア ヒナギク 咲夜 伊澄 歩 ミカゲ クラウス タマ… (pink)	menu
+data_0016_000_1	JP	キーワード / アイテム (small)	menu
+data_0016_000_3	JP	場所選択	banner
+data_0017_000_0	JP	ハヤテ ナギ マリア ヒナギク 咲夜 伊澄 歩 ミカゲ クラウス タマ… (light blue)	menu
+data_0017_000_1	JP	キーワード / アイテム (small)	menu
+data_0017_000_3	JP	場所選択	banner
+data_0018_000_0	JP	ハヤテ ナギ マリア ヒナギク 咲夜 伊澄 歩 ミカゲ クラウス タマ… (lavender)	menu
+data_0018_000_1	JP	キーワード / アイテム (small)	menu
+data_0018_000_3	JP	場所選択	banner
+data_0019_000_0	JP	ハヤテ ナギ マリア ヒナギク 咲夜 伊澄 歩 ミカゲ クラウス タマ… (orange)	menu
+data_0019_000_1	JP	キーワード / アイテム (small, faint)	menu
+data_0020_048_0	JP	見せられないよ! (sign held by character)	sign
+data_0020_050_0	JP	見せられないよ! (sign held by character, variant)	sign
+data_0021_000_2	JP	キーワード / アイテム	menu
+data_0022_000_0	JP	?隠しアイテム (tiny label, bottom-left of frame)	menu
+data_0022_003_1	JP	メニュー オプション アイテム ストーリーマップ キーワード	menu
+data_0023_003_1	JP	メニュー / オプション / アイテム / ストーリーマップ / キーワード	menu
+data_0024_003_1	JP	メニュー オプション アイテム ストーリーマップ キーワード	menu
+data_0025_003_1	JP	メニュー オプション アイテム ストーリーマップ キーワード	menu
+data_0026_003_1	JP	メニュー / オプション / アイテム / ストーリーマップ / キーワード	menu
+data_0027_003_1	JP	メニュー オプション アイテム ストーリーマップ キーワード	menu
+data_0028_003_1	JP	メニュー オプション アイテム ストーリーマップ キーワード	menu
+data_0057_000_11	JP	ストーリCG鑑賞サウ / アニメションムビンド (glyph strip for gallery titles)	menu
+data_0057_000_2	JP	おまけメニュー header + START/SELECT button icons	banner
+data_0058_000_1	JP	サウンド鑑賞 header; キャラクター BGM アニメーション VOICE; START SELECT	banner
+data_0058_000_6	JP	キャラクター	banner
+data_0059_000_1	JP	ストーリー鑑賞 header + START/SELECT icons	banner
+data_0061_000_1	JP	アニメーション鑑賞 header; キャラクター BGM アニメーション VOICE; START SELECT	banner
+data_0062_000_1	JP	CG鑑賞 header; New!! label; START/SELECT icons	banner
+data_0064_000_1	JP	ハヤテのごとく!! ナイトメアパラダイス (title logo, beneath a scene image)	logo
+data_0065_000_1	JP	ハヤテのごとく!! ナイトメアパラダイス (title logo, beneath a scene image)	logo
+data_0066_000_1	JP	ハヤテのごとく!! ナイトメアパラダイス (title logo, beneath a scene image)	logo
+data_0067_000_1	JP	ハヤテのごとく!! ナイトメアパラダイス (title logo, beneath a scene image)	logo
+data_0068_000_1	JP	ハヤテのごとく!! ナイトメアパラダイス (title logo, beneath a scene image)	logo
+data_0069_000_1	JP	ハヤテのごとく!! ナイトメアパラダイス (title logo, beneath a scene image)	logo
+data_0071_002_10	JP	credits name list: 楠 まどか / 多田 宗寛 / 金子 友裕 / 歌島 一 / 太田 達也 / 黒川 海 / 高木 聖子 / 岡本 和久 / 服藤 泰如 / 高椋 稔 / 丹野 洋一郎	other
+data_0071_002_11	JP	credits name list, 2 columns: 島崎 洋一郎 / 友野 加世子 / 中山 尚司 / 中嶌 真崇 / 菊池 絵里 / 井上 馨 / 中川 大輔 / 高野 淳 / 池田 繁美 / 芦田 麻名 / 丸山 由紀子 / 加藤 夏樹 / 海老澤 卓也 / 鮫島 光 / 大久保 修一 / 初海 健 / 高山 八大 / 三浦 正博 / 加藤 正樹 / 橋本 真作 / 峯田 佳実 / 中村 圭吾	other
+data_0071_002_12	JP	credits name list, 2 columns: 鈴木 英之 / 小森 崇 / 柏崎 歩 / 古市 直彦 / 安慶名 伸行 / 高野 あさ子 / 渡邉 勉 / 鳥山 亮介 / 宮本 英明 / 小河原 健 / Barbara Aki / 小森 崇 / 森脇 正敏 / 中山 克洋 / 蔵屋 智久 / 高橋 英伸 / 佐藤 敦史 / 植野 隆文 / 熊坂 希代子 / 湯川 拓海 / 米堂 謙子 / 藤井 百代	other
+data_0071_002_13	JP	credits name list: 有泉 富三彦 / 岩崎 大介 / 山野辺 一記 / 勝沢 哲也 / 松倉 友二 / 柏田 真一郎 / 中川 二郎 / 野澤 勝彦 / 熊谷 崇 / 大沢 知巳 / 内田 和伸	other
+data_0071_002_14	JP	credits name list, 2 columns: 田原 誠 / 藤井 昌宏 / 柳 美貞 / 張 裕植 / 横井川 美奈子 / 荻野 信子 / 山崎 幸恵 / 亀山 朋子 / 毛塚 就子 / 山田 香織 / 齋藤 高宏 / 内田 昌伸 / 日向 弘幸 / 澤野 瑠花 / 岡田 文博 / 芝田 千紗 / 中山 大輔 / 白崎 詩織 / 真田 正幸 / 鈴木 悠羽 / 須藤 桂介 / 高田 浩美	other
+data_0071_002_5	JP	アシスタントプロデューサー / チーフプロデューサー (credits role headings in yellow, under two purple brush bars, with a star)	other
+data_0071_002_6	JP	原作 畑 健二郎 / CAST 統括マネージャー / STAFF / 制作・著作 / プランニング ユニット / プログラム ユニット / デザイン ユニット / サウンド ユニット / プロダクトデザイン / プロモーション / WEB制作 (credits headings in yellow; CAST and STAFF are English)	other
+data_0071_002_7	JP	credits roles: プランニング J.C.STAFF / シナリオ Defa / メイン・プログラム / システム・プログラム / デザイナーマネジメント / 2Dチーフデザイナー / 2Dデザイナー / 背景デザイナー / 3Dチーフデザイナー / 3Dデザイナー / モーションデザイナー / モーションキャプチャディレクション / モーションキャプチャーエンジニア / モーションアクター / チーフサウンドプロデューサー / サウンドプロデューサー	other
+data_0071_002_8	JP	small credits text: 週刊少年サンデー連載『ハヤテのごとく!』 / 株式会社コナミデジタルエンタテインメント / 熊谷 崇 (『週刊少年サンデー』編集部) / アニメーション・イベントCG製作 / 作画監督 『週刊少年サンデー』編集部 / 原画 坂井 正樹 / 動画 大倉 佑子 / 色彩設計 中里 伸也 / 仕上げ / 背景・美術	other
+data_0071_002_9	JP	cast list: 綾崎ハヤテ …白石 涼子 / 三千院ナギ …釘宮 理恵 / マリア …田中 理恵 / 桂ヒナギク …伊藤 静 / 鷺ノ宮伊澄 …松来 未祐 / 愛沢咲夜 …植田 佳奈 / 橘ワタル …井上 麻里奈 / 貴嶋サキ …中島 沙樹 / 西沢歩 …高橋 美佳子 / 桂雪路 …生天目 仁美 / 瀬川泉 …矢作 紗友里	other
+data2_0004_0	EN	KEY (keycard label)	other
+data2_0020_0	EN	MEDICAL BOX (first-aid box)	other
+data2_0300_3	EN	?several lines of tiny Latin-letter text on a white sign plate (too small to read)	sign
+data2_0305_4	EN	?small marking painted on the road at the top right (too small to read)	sign
+data2_0305_5	EN	?\"X 90\" (or similar) painted on the road surface	sign
+data2_0372_0	EN	Hayate the combat butler (logo subtitle)	logo
+data2_0373_0	EN	Hayate the combat butler (logo subtitle)	logo
+data2_0398_000_0	EN	8 (number painted on the orange robot's body)	other
+data3_0211_000_0	EN	? tiny \"010\"-like marks on a character/costume texture	other
+data3_0225_000_0	EN	FIRST AID	sign
+data3_0227_000_0	EN	H (emblem letter, twice)	logo
+data3_0227_000_1	EN	H (emblem letter on a grid)	logo
+data3_0241_000_0	EN	TOOL BOX	sign
+data3_0247_000_0	EN	? small gold plaques with Latin-letter engraving, unreadable	sign
+data3_0254_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0255_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0256_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0257_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0258_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0259_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0260_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0261_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0262_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0263_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0264_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0265_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0266_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0267_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0268_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0269_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0270_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0271_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0272_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0273_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0274_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0275_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0276_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0277_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0278_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0279_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0280_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0281_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0282_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0283_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0284_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0285_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0286_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0287_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0288_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0289_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0290_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0291_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0292_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0293_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0294_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0295_000_0	EN	Latin letter on locker plate (Z/M/S/A..., checked at 2x zoom)	other
+data3_0296_000_0	EN	? ornate mirrored Latin lettering on book cover/spine (red)	other
+data3_0297_000_0	EN	? ornate mirrored Latin lettering on book cover/spine (blue)	other
+data3_0297_000_0	FONT	?garbled blue/gold pattern, same layout as data3_0296	other
+data3_0303_000_1	EN	z Z z (sleep marks, three sizes)	sfx
+data_0000_0	EN	KONAMI	logo
+data_0001_000_1	EN	PRESS START BUTTON	other
+data_0001_000_7	EN	Hayate the combat butler / nd season 2	logo
+data_0005_0	FONT	font atlas: digits, ASCII, kana	other
+data_0005_1	FONT	font atlas: kanji	other
+data_0005_2	FONT	font atlas: kanji (partial)	other
+data_0006_0	FONT	font atlas: digits, ASCII, kana	other
+data_0006_1	FONT	font atlas: kanji	other
+data_0006_2	FONT	font atlas: kanji (partial)	other
+data_0007_0	FONT	font atlas: digits, ASCII, kana	other
+data_0007_1	FONT	font atlas: kanji	other
+data_0007_2	FONT	font atlas: kanji (partial)	other
+data_0008_0	FONT	font atlas: digits, ASCII, kana	other
+data_0008_1	FONT	font atlas: kanji	other
+data_0008_2	FONT	font atlas: kanji (partial)	other
+data_0009_0	FONT	font atlas: digits, ASCII, kana	other
+data_0009_1	FONT	font atlas: kanji	other
+data_0009_2	FONT	font atlas: kanji (partial)	other
+data_0010_0	FONT	font atlas: digits, ASCII, kana	other
+data_0010_1	FONT	font atlas: kanji	other
+data_0010_2	FONT	font atlas: kanji (partial)	other
+data_0011_0	FONT	font atlas: digits, ASCII, kana	other
+data_0011_1	FONT	font atlas: kanji	other
+data_0011_2	FONT	font atlas: kanji (partial)	other
+data_0013_007_0	EN	Auto	button
+data_0013_007_1	EN	Skip	button
+data_0022_003_0	EN	START / SELECT / L / R (button icons)	button
+data_0036_000_0	EN	BAD	other
+data_0036_000_8	EN	NORMAL / TRUE	other
+data_0062_000_2	FONT	digits 0123456789/	other

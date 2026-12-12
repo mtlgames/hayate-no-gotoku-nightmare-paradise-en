@@ -29,15 +29,19 @@ cmn.bin entries 0-3 are `HED\0`, `05 06 06 00`, `u32 count`, `u32 0`, then `coun
 0x10 (first = 0). Offsets are 0x800-aligned. HED0 -> data.lba, HED1 -> data2.lba, HED2 -> data3.lba, HED3 -> bgm.lba.
 `tools/lba.py x work/lba` unpacks to `work/lba/<archive>/<nnnn>.<magic>`.
 
-Free space / growth: none needed inside an archive. A grown file can be appended to the end of its .lba (update the
-HED table in cmn.bin, keep 0x800 alignment), and `iso9660.patch` moves a grown .lba or cmn.bin to the end of the
-image. Whether the EBOOT also holds archive sizes or sector counts: **guess no**, check in the identity build (phase 3)
-by rebuilding data.lba with one file moved.
+Free space / growth (**verified**): the HED list is contiguous (file i ends where file i+1 starts), so a grown file
+is stored by rewriting the archive: every later file shifts and every later HED offset moves (0x800 steps). Test:
+data.lba file 0005 grown by 0x800, all 415 later files shifted, HED0 rewritten, `iso9660.patch` moved data.lba to the
+end of the image; boot -> title -> New Game -> first story scene was frame-identical to the original at every shot
+(`work/qa/grow_growtest` vs `work/qa/grow_hayate_np`). So nothing else (EBOOT included) holds archive offsets or
+sizes. A file that grows within its 0x800-padded slot moves nothing.
 
 ## TTH textures (verified: fonts and title art decode cleanly; `tools/tth.py`)
 
 `TTH\0`, `u32 0x110`, `u32 count`, `u32 0`; `count` x {u32 hash, u32 offset from data start, u32 fmt, u16 w, u16 h};
 then `u32 0xFFFFFFFF`, `u32 data size`, 8 zero bytes; data. Each image = RGBA8888 palette then pixels.
-fmt 3 = 4bpp (16 colours), fmt 5 = 8bpp (256). Pixels are PSP-swizzled (16-byte x 8-row blocks) at least in the
-fonts; title art (data 0000) decodes linear: the swizzle flag is **not found yet** (guess: a bit in the u32 at 0x04 or
-the hash entry; check data2 images both ways).
+fmt 2, 3 = 4bpp (16 colours), fmt 4, 5 = 8bpp (256), fmt 0x80000008 = 16bpp direct, no palette (data3 room depth
+maps). **Every image is PSP-swizzled** (16-byte x 8-row blocks; a last block row under 8 rows holds just those rows):
+verified by eye on the whole survey; there is no flag. An earlier per-image guess picked "linear" for flat-topped or
+smooth images (boot splash data 0000, skies, card frames) and showed them as noise. The TTH header u32 at 0x04 is
+0x110 (top-level files) or 0x50610 (inside PACs), unrelated to swizzle.

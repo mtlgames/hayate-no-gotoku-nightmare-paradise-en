@@ -2,7 +2,7 @@
 
     python -X utf8 tools/texdump.py OUTDIR      # OUTDIR/<archive>_<file>[_<sub>]_<img>.png + index.tsv
 
-Swizzle is guessed per image (tth.decode swizzled=None); a noisy PNG may need the other mode.
+Every image is unswizzled (tth.decode); all TTH textures in this game are swizzled.
 """
 import sys
 from pathlib import Path
