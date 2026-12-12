@@ -30,6 +30,47 @@ NCELLS = 3 * 784
 CAVE_SIZE = 0x1000
 POOL = int(os.environ.get("HNP_POOL", 160))   # dialogue window glyph sprites (JP: 96; a 3-line English page ~130)
 REL_TYPE = 0x700000A0
+SCE_ARENA = 0x20000      # script arena bytes (JP 0x10000); build checks every sce file + 0x44 fits
+# R1 text object glyph capacities, by the jal to 0x08852690 that builds the object (textprobe.py logs site + count;
+# docs/re/vwf.md has the field each one is). 672 heap bytes per glyph: retest heavy screens after a raise.
+# Tickers (help bars that scroll sideways) come from the wrapper 0x088967EC(obj, count), which builds two copies of the
+# object (the scroll wraps around): one by jal at 0x08896810, one by tail call. Its callers pass the count as an
+# immediate; raising it there raises both copies of that bar only (raising 0x08896810 for all hung the extras: heap).
+TICKERS = {
+    0x088A05AC: 128,  # pause help bar = item / keyword description (JP up to 55 chars): 64
+    0x088772A0: 96,   # title help (d0003-8): 64
+    0x08877038: 96,   # title help, second one: 64
+    0x08868E20: 96,   # extras / options help: 64
+    0x08861A50: 96,   # anime help (d0061-9, delay slot): 64
+}
+CAPS_OFF = set(os.environ.get("HNP_CAPS_OFF", "").lower().split(","))   # bisect: sites (hex) left as is, or all
+CAPS = {
+    0x0885E074: 40,   # button bar (cmn5 c001-c004) in extras: 12
+    0x088A05C0: 40,   # button bar in the pause screens: 12
+    0x08861A14: 24,   # anime: キャラ変更 button label (d0061-10): 20
+    0x08861ACC: 24,   # anime list rows (d0061-2..8): 10
+    0x08861B14: 24,   # anime: character name label (d0061-2..8 .000): 7
+    0x08869FF0: 32,   # sound: header labels (d0058-3/10/11): 10, 20, 30
+    0x0886CD10: 48,   # sound: button bar (d0058-13): 30
+    0x0886CE10: 32,   # sound: voice / BGM list rows (d0058-3..10): 10, 20 .. 60 by row
+    0x08872364: 48,   # story extras: button bar (d0059-3): 30
+    0x088894F8: 32,   # book select rows (cmn5 c010-c015): 10
+    0x08897F0C: 32,   # item list rows (d005N-0 item names): 12
+    0x08898198: 32,   # keyword list rows (d005N-0 keyword names): 12
+    0x0889CFD0: 24,   # pause menu rows (d0022-8 0-8): 12
+    0x088AA4B0: 32,   # options labels (d0043-3 0-6): 15
+    0x088AA504: 10,   # options values, left (d0043-3 16-24): 3
+    0x088AA52C: 10,   # options values, middle: 3
+    0x088AA554: 10,   # options values, right: 3
+    0x0885E084: 96,   # extras help (d0057-3, d0058-12, d0061-9, d0062-2): 64
+    0x088723F4: 96,   # story extras title (d0059-5): 64
+    0x0889E898: 32,   # place-name banner (sce place entries; one-glyph drawer 0x088516AC): 11
+    0x088C2EA4: 32,   # the other 0x088516AC object (11): to identify
+    # GUESSES, not seen in game yet (counts match the strings): item / keyword obtained popups (cmn5 005-009: title
+    # <= 15, "<name>を取得しました" <= 40) and the real-world room names (cmn5 016-023, <= 7)
+    0x088957D0: 32, 0x088957E4: 64, 0x08895AB0: 32, 0x08895AC4: 64,   # 15, 40, 15, 40
+    0x0887CFA0: 32,   # 7
+}
 
 
 def load():
@@ -138,6 +179,8 @@ def patch(elf, widths):
         (0x08850E94, "lwc1 $f1, 0x44($s0)", ["lw $v1, 0x68($s0)", "lhu $v1, 0($v1)", "andi $v1, $v1, 0x7fff"],
          "$f1", 0x08850E9C),
         (0x088C331C, "lwc1 $f0, 0x180($s0)", ["lw $v1, 0($sp)", "lhu $v1, 0x284($v1)"], "$f0", 0x088C3324),
+        # one-glyph-per-call drawer 0x088516AC (place-name banner): sprite in $s3, pitch +0x44 into $f1
+        (0x088517A8, "lwc1 $f1, 0x44($s0)", ["lhu $v1, 0x284($s3)"], "$f1", 0x088517B0),
     ]
     for site, orig, load_cell, freg, back in hooks:
         so = SEG0_OFF + site - BASE
@@ -161,6 +204,52 @@ def patch(elf, widths):
         words.append((site, f"jal {call - BASE:#x}", f"jal {code_at - BASE:#x}"))
         blob += tramp
         code_at += len(tramp)
+    # R1 glyph capacity (docs/re/vwf.md): the pool builder 0x08852690(obj, count) keeps count in $s4 (seh at
+    # 0x088526A0). The hook looks the caller's return address up in a (ra, count) table and replaces the count, so
+    # sites that pass the count in a register are covered too.
+    if CAPS:
+        tab = bytearray()
+        for jal, n in sorted(CAPS.items()):
+            if f"{jal:08x}" in CAPS_OFF or "all" in CAPS_OFF:
+                continue
+            tab += struct.pack("<Ii", jal + 8, n)
+        tab += bytes(8)
+        tab_at = code_at
+        blob += tab
+        code_at += len(tab)
+        th, tl = hi_lo(tab_at)
+        code = asm(f"""
+            sll $s4, $a1, 16
+            sra $s4, $s4, 16
+            lui $v0, {th:#x}
+            addiu $v0, $v0, {tl}
+        loop:
+            lw $v1, 0($v0)
+            beq $v1, $zero, out
+            nop
+            bne $v1, $ra, next
+            nop
+            b out
+            lw $s4, 4($v0)
+        next:
+            b loop
+            addiu $v0, $v0, 8
+        out:
+            j 0x088526A8
+            nop
+        """, code_at)
+        so = SEG0_OFF + 0x088526A0 - BASE        # seh $s4, $a1 (MIPS32r2: keystone can't assemble it)
+        assert bytes(elf[so:so + 4]) == struct.pack("<I", 0x7C05A620), elf[so:so + 4].hex()
+        elf[so:so + 4] = asm(f"j {code_at:#x}", 0x088526A0)
+        blob += code
+        code_at += len(code)
+    # script arena (script manager +0x1350: base, capacity, used): one sce file + 0x44 must fit, 64 KB in JP. English
+    # grows the big scripts past it (0089 at 2x JP width: 65,176 bytes) and New Game hangs on Now Loading.
+    words += [(0x088A43EC, "lui $a2, 1", f"lui $a2, {SCE_ARENA >> 16:#x}"),     # alloc size
+              (0x088A43F8, "lui $v1, 1", f"lui $v1, {SCE_ARENA >> 16:#x}")]     # capacity
+    for site, n in TICKERS.items():
+        if f"{site:08x}" not in CAPS_OFF and "all" not in CAPS_OFF:
+            words.append((site, "addiu $a1, $zero, 0x40", f"addiu $a1, $zero, {n:#x}"))
     for site, old, new in words:
         so = SEG0_OFF + site - BASE
         at = site - BASE if old.startswith("jal") else site

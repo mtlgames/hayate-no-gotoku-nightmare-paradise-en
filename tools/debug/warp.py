@@ -13,6 +13,8 @@ A scene (tools/debug/scenes.tsv row) is: setup, route, frames, proof.
            sce:N      はじめから, and the game's first script load (data.lba 0089, the prologue) becomes file N:
                       the game sets N up as it does the prologue (room, then the script from entry 0)
            items      every item of every book owned (pause menu > アイテム lists them all)
+           pc:OFF     continue the script at file offset OFF (hex, an instruction start) right after the load
+           pclate:OFF the same at the route's '|' (after its first part: the room has loaded by then)
   route  emu.py route syntax (';' between steps), played after the setup
   frames frames to run after the route (default 60); --mash presses circle every N of them
   proof  comma list, all must hold: sce (the script thread runs file N; implied by sce:N, checked on load),
@@ -132,6 +134,10 @@ def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='
         if 'booksel' in setup:   # between the route's two parts: what the \booksel op does (manager state 8)
             m = s.r32(SCE_MGR)
             s.w8(m + 5, 0); s.w8(m + 4, 8)
+        for x in setup:
+            if x.startswith('pclate:'):   # pc: after the route's first part (the room is loaded by then)
+                th = s.r32(s.r32(SCE_MGR) + 0x10)
+                s.w32(th + 0x28, s.r32(th + 0x18) + int(x[7:], 16))
         play(after)
         t = 0
         while t < frames:

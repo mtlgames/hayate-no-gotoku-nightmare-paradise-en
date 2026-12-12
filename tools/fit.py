@@ -22,7 +22,20 @@ BOXES = ROOT / "docs" / "boxes.tsv"
 ITEM_TABLES = {f"d{n:04d}-0" for n in range(50, 57)}
 ITEM_PARTS = [(0, "item_name"), (31, "item_desc"), (62, "kw_name"), (108, "kw_desc")]   # first index of each part
 # tables that hold two kinds of string (index ranges found with the marker build, docs/boxes.tsv notes)
-SPLIT = {}
+SPLIT = {
+    "d0022-8": [(0, "pause_list"), (9, "help")],                                  # pause menu rows, help ticker
+    "d0043-3": [(0, "opt_label"), (7, "help"), (16, "opt_value")],                # options screen
+    "cmn5": [(0, "unused"), (1, "bar"), (5, "notice"), (10, "book_list"), (16, "room")],
+    **{f"d0061-{n}": [(0, "char_label"), (1, "anime_list")] for n in range(2, 9)},    # name on the banner, rows
+}
+# whole tables that share a box with others (same object, same budget)
+SAME = {
+    "d0003-8": "help", "d0057-3": "help", "d0058-12": "help", "d0059-4": "help", "d0061-9": "help",
+    "d0062-2": "help",
+    "d0058-13": "bar", "d0059-3": "bar", "d0061-10": "bar",
+    **{f"d0058-{n}": "sound_list" for n in range(3, 11)},
+    "d0058-11": "char_label", "d0059-5": "story_title",
+}
 
 
 def group(rel, i, e):
@@ -31,8 +44,8 @@ def group(rel, i, e):
     name = rel[4:-5]
     if name in ITEM_TABLES:
         return [g for k, g in ITEM_PARTS if i >= k][-1]
-    parts =[g for lo, g in SPLIT.get(name, []) if i >= lo]
-    return parts[-1] if parts else f"tab.{name}"
+    parts = [g for lo, g in SPLIT.get(name, []) if i >= lo]
+    return parts[-1] if parts else SAME.get(name, f"tab.{name}")
 
 
 def entries():
@@ -69,6 +82,25 @@ def measure(text, widths):
     return [sum(widths.get(c, 18) for c in ln) for ln in lines], sum(len(ln) for ln in lines)
 
 
+def bar_labels(s):
+    """Button-bar string -> [(full-width spaces before, label)]: the bar pads with 　 (16 px, the icon slots)."""
+    return [(len(pad), lab) for pad, lab in re.findall(r"(　*)([^　]+)", s)]
+
+
+def bar_problems(e, g, widths):
+    """Button bars (note `bar`): icons are drawn at fixed x, the labels between them by 　 padding. English keeps the
+    JP structure (same 　 runs) and each label fits its JP label's width (16 px a JP cell); the build pads it."""
+    jp, en = bar_labels(e["jp"]), bar_labels(e["en"])
+    if [p for p, _ in jp] != [p for p, _ in en]:
+        return [f"{e['id']} ({g}): button bar needs the JP 　 runs {[p for p, _ in jp]}, has {[p for p, _ in en]}"]
+    out = []
+    for (_, j), (_, t) in zip(jp, en):
+        px = measure(t, widths)[0][0]
+        if px > 16 * len(j):
+            out.append(f"{e['id']} ({g}): label {t!r} is {px} px, slot {16 * len(j)} ({j})")
+    return out
+
+
 def problems(boxes=None):
     boxes = boxes or read_boxes()
     widths = {ch: w for ch, w in engfont.char_widths().items()}
@@ -83,6 +115,9 @@ def problems(boxes=None):
             out.append(f"{e['id']}: group {g} has no row in {BOXES.name}")
             continue
         if b["wrap"] != "px":
+            continue
+        if "bar" in b["note"].split():
+            out += bar_problems(e, g, widths)
             continue
         px, n = measure(en.rstrip("\n"), widths)
         lim = int(b["line_max"])
@@ -104,7 +139,7 @@ def export(out, marker=False):
         import text
         pick = marker_mod.pick_factory(engfont.widths(), text.Codec(lang="en").enc)
     for rel, i, e in entries():
-        if not e["jp"].strip("\n　"):
+        if not e["jp"].strip("\n　") or group(rel, i, e) == "unused":    # cmn5.000: a debug test string
             continue
         en = (pick(e) if pick else e.get("en")) or ""
         rows.append([e["id"], group(rel, i, e), e["jp"].replace("\n", "\\n"), en.replace("\n", "\\n")])

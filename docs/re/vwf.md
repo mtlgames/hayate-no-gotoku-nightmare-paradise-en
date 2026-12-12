@@ -23,8 +23,22 @@ so the free page-2 cells 1797-2351 work as new glyphs: `tools/engfont.py` draws 
   sites pass constants: 0x40 x7, 0xC x6, 0x1E x4, 0xF x3, 3 x3, 0xA x2, 7 x2, 0x28 x2, 0x18 x2, 0xB x2, 0x10, 0x14,
   9, 0x11, 0x48, and three from registers. Marker build shows the cut: list rows stop at 10 glyphs ("d0061-2.00"),
   option values at 3 ("d00"). Raising a field = patching its call site's `addiu $a1, $zero, N` (heap cost 672 bytes
-  per extra glyph). Mapping call site -> field: still to do (hook 0x08852690, log ra/a1/a0, match a0 to the probe's
-  R1 objects).
+  per extra glyph). Mapping call site -> field: below.
+- **Capacity map (verified, phase 5):** `tools/debug/textprobe.py` hooks 0x08852690 and logs each object's call site
+  (the jal, from $ra - 8) and count; `tools/debug/capmap.py` lists site -> count -> strings. The table with what each
+  site draws is `CAPS` in `tools/eboot.py`. Raised by one hook at 0x088526A0 (the builder's `seh $s4, $a1`, kept as
+  sll/sra in the cave): a (return address, count) table overrides the count, so register-passed counts (anime and
+  sound lists: 10, 20 .. 60 by row) are covered. Marker build: every raised field draws its marker in full.
+- **Tickers (verified):** help bars and the item/keyword description scroll sideways when longer than the screen (JP
+  item descriptions of 55 chars scroll; work/qa/x_desc_long). They come from the wrapper 0x088967EC(obj, count),
+  which builds two copies of the object (jal at 0x08896810 and a tail call, so the probe sees site 0x08896810 and the
+  wrapper's caller). Raise the caller's immediate (`TICKERS` in eboot.py). Raising 0x08896810 for every wrapper
+  object to 128 hung the extras screens (CPU stuck in the destructor loop 0x088967CC): heap. 128 for the pause help
+  bar only, 96 for the others.
+- **One-glyph drawer 0x088516AC(obj, code) (verified):** draws one code into an R1-style object (count +0x3C, used
+  +0x3E), pen += pitch (+0x44) x scale (+0x6C) at 0x088517A8 (VWF hook there; the sprite is in $s3). Callers
+  0x0889E6BC and 0x088C2304; objects built at 0x0889E898 and 0x088C2EA4 (11 glyphs each). One of them is the dungeon
+  place-name banner (top left, sce `place` entries).
 - Number fields: 0x08851530 draws a value digit by digit with cells 1-10 (full-width ０-９), same pitch: not hooked.
 
 ## Renderer R3: the dialogue window (verified)
@@ -54,6 +68,16 @@ so the free page-2 cells 1797-2351 work as new glyphs: `tools/engfont.py` draws 
   in 16/17/18-px windows.
 - `jal` slots in the plain ELF carry R_MIPS_26 relocations: the file holds target - 0x08804000 and the loader adds the
   base. A patched `jal` must be written that way; a `j` written into a slot with no relocation is absolute.
+
+## Script arena (verified, phase 5)
+
+The script manager (u32 0x089FBDF4) keeps a linear arena at +0x1350: base, capacity (+0x1354), used (+0x1358). A
+script load (0x088AC248) takes the file size plus 0x44 from it and fails when it doesn't fit (0x088AC2E8): the load is
+never issued and New Game sits on Now Loading. The arena is 64 KB in JP (alloc `lui $a2, 1` at 0x088A43EC, capacity
+`lui $v1, 1` at 0x088A43F8); used = 0 at each load (one script at a time). English text roughly doubles the bytes
+of a message, so the biggest scripts (0074, 0077, 0078, 0089: 38 KB in JP) pass 64 KB: 0089 at 2x JP width is
+65,176 bytes and hung (bisected with HNP_ONLY). `tools/eboot.py` SCE_ARENA = 128 KB; `build.py` asserts every sce
+file + 0x44 fits.
 
 ## Script entry points (verified, fixed in phase 5)
 

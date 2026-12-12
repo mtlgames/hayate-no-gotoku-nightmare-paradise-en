@@ -2,8 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike done (English glyphs + VWF + dialogue pool in game); marker build boots; width gate in
-  progress (R1 field capacities, boxes.tsv). Last build: `build/marker.iso` (marker text, `build.py --marker`).
+- **Phase:** 5. Width gate nearly done: R1 capacities raised, script arena raised, torture line passes, docs/boxes.tsv
+  has every group; two groups (notice, room) still measured by guess. Last build: `build/marker.iso` (factor 1);
+  `build/stress.iso` (`--marker 2.5`), `build/torture.iso`.
 - **Done:**
   - Step 0: template wired, hooks (`core.hooksPath tools/hooks`), `tools/check.py`, PPSSPP v2.0 + xdelta3 in `tools/`,
     selfcheck passes (`--mash-key circle`), `tools/routes/boot.txt` reaches the title menu, smoke passes, guard canary blocked.
@@ -66,26 +67,42 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (CG, story, map, anime, sound voice/BGM), pause menu + items/map/options/title, save, prologue, dream 1/4 intro,
       0116, FA battle 1, ending 81. `tools/fit.py export|check`: text groups (msg, place, item_name/item_desc/
       kw_name/kw_desc, tab.<table>) and the px lint against docs/boxes.tsv (not written yet).
-- **Next (phase 5, finish the width gate; `references/pipeline.md` §Width gate):**
-  - R1 field capacities: each R1 text object has a glyph capacity set by `0x08852690(obj, count)` from a constant at
-    41 call sites (docs/re/vwf.md); the marker shows cuts (list rows 10 glyphs, option values 3). Hook 0x08852690 in
-    textprobe (log ra, a1, a0), map every probed R1 object to its call site and capacity, then raise the ones English
-    needs by patching `addiu $a1, $zero, N` in `tools/eboot.py` (672 heap bytes per glyph: retest heavy scenes —
-    hub pause menu, FA battles, dreams — after each raise). Record per group `glyphs=N` in docs/boxes.tsv.
-  - Write docs/boxes.tsv (group, px, line_max px, shot, `lines= glyphs=`) for every group `fit.py export` lists;
-    split mixed tables in `fit.SPLIT` by index (d0022-8: pause list 0-7, help 9+; d0043-3: labels 0-6, help 7-15,
-    values 16-24; cmn5: button bars c001.., book list c010-c015, notices). Button bars (cmn5 c001.., d0058-13,
-    d0059-3, d0061-10) align labels to icon graphics with full-width spaces: budget each label between icons.
-    Help bars at y=98 x0=-220 (pause help 0x011 at x=270: a scrolling ticker? check). Measure each from the probe
-    shots (`work/qa/probe/*/final.png`, crops with sheet.py --zoom).
-  - Place names (sce form `place`, ops 0x80C/0x804): not drawn by R1/R3 in s0116; find where they show (map screen?).
-  - Scenes that miss their proof on the marker build (route timing with longer text): items_book1/3/5 (s0096+book),
-    credits_72 (staff roll). Lengthen waits or mash in scenes.tsv; dream 2/3/5/6 windows still to probe.
-  - Torture line in game (all ASCII, double spaces) on both renderers; check thin styles (0008/0011) spacing.
-  - Then `boxes.py work/text.tsv docs/boxes.tsv` exit 0 = phase 5 done.
+  - Phase 5 width gate (this session; notes docs/re/vwf.md, rows docs/boxes.tsv):
+    - textprobe logs each R1 object's capacity site + count (hook 0x08852690); `tools/debug/capmap.py` lists them.
+      `tools/eboot.py` CAPS (one hook at 0x088526A0 overrides the count by return address) raises list rows, option
+      labels/values, book select, anime/sound lists, button bars, labels; TICKERS raises the help bars per caller
+      (pause help = item/keyword description: 128; others 96). Raising the shared wrapper site for all tickers hung
+      the extras (heap). Marker build: every raised field draws in full.
+    - Help bars and descriptions are tickers (scroll sideways when long): no px limit, glyph cap only.
+    - Place names: dungeon banner top left, drawn by the one-glyph drawer 0x088516AC (VWF hook 0x088517A8, cap 32);
+      `text.sce_rebuild` appends the line break a place name must end with (without it the banner drew garbage).
+    - Script arena: scripts load into a 64 KB arena in the script manager; the 2.5x stress build hung New Game.
+      SCE_ARENA = 128 KB (eboot.py), build.py asserts every sce + 0x44 fits.
+    - `fit.py`: groups msg, place, room, item_name/kw_name, item_desc/kw_desc, help, pause_list, opt_label,
+      opt_value, bar, notice, book_list, sound_list, anime_list, char_label, story_title (SPLIT/SAME); `bar` lint:
+      button-bar labels keep the JP 　 runs and fit their JP label's width.
+    - Torture line (all ASCII, double spaces, é – — quotes …) correct on R3, R1 ticker, R1 list, place banner
+      (`work/qa/torture/`). Dream windows 1-6 put text at the same x0; JP lines reach the same edge: 360 px holds.
+    - warp.py `pclate:OFF` (pc jump at the route's `|`); new scenes place_116, pause_items_desc, pause_keywords,
+      dpause_bN / ditems_bN / dkw_bN (dream-book pause frames; the item list there still shows book 0's items).
+- **Next (phase 5 finish):**
+  - Measure the two GUESS rows in docs/boxes.tsv: `notice` (item/keyword obtained popup, cmn5 005-009; sce op 0x0808
+    gives an item: 0087 @0x6128 `0808 0 b`; a pc jump mid-dialogue didn't take, try from a dungeon click or
+    pc at load into a script whose room is already up) and `room` (cmn5 016-023, real-world room names; capacity
+    site guessed 0x0887CFA0, 7 glyphs: find the screen, maybe the library's room prompt in 0090). Their caps in
+    eboot.py CAPS are guesses (marked). Probe with textprobe + capmap to confirm the sites.
+  - Copy each measured shot into a kept place (work/qa/boxes/<group>.png) and point docs/boxes.tsv at it, then
+    `python -X utf8 "$(python tools/skill.py)/scripts/boxes.py" work/text.tsv docs/boxes.tsv` (after
+    `tools/fit.py export`) exit 0 = phase 5 done.
+  - Button bars: the build must pad each English label to its JP label width (VWF moves labels off their icons):
+    implement in phase 7 insertion (fit.bar_labels gives the slots); `opt_value` budgets differ per row (45 px is the
+    smallest).
+  - Pause scenes' routes press Start at a fixed frame: on long text (stress build) they land mid-typing and miss the
+    proof. Mash circle before Start in scenes.tsv when QA needs them on English builds.
   - Phase 6 notes: punctuation-only lines (~300, ………, ！？) need English punctuation (batches.py `needs_english`
     skips them); copy `assets/batches.py` into tools/ and fit its ADAPTER (NEWLINE is a real "\n"; TOKEN `[XXXX]`);
-    translators get px budgets from docs/boxes.tsv and `fit.py check` as the fit lint.
+    translators get px budgets from docs/boxes.tsv and `fit.py check` as the fit lint; the item-get notice is
+    "<item name>" + cmn5.007 (を取得しました): English must read as "<name> obtained." (suffix only).
 - **Open bugs:** none.
 - **Debug-tool limits:** a bare sNNNN warp keeps book 0, so dream scripts draw the real-world text window; each
   dream has its own window style (see dreamN_intro, items_bookN): add `book:N` to the setup when QA needs the real

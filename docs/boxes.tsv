@@ -1,0 +1,25 @@
+# Text boxes, one row per group (tools/fit.py group(); format: the skill's boxes.py). All groups are VWF (`px`):
+# tools/fit.py check owns the widths. line_max = px from the text's x0 to the first thing it must not touch, read off
+# the shot (screen x = 240 + object x0). Notes: lines=N per box, glyphs=N sprites per string (R1 object capacity,
+# tools/eboot.py CAPS; a space is a glyph), bar = button bar (each label fits its JP label, fit.bar_problems),
+# ticker = scrolls sideways when longer than the screen (no px limit; glyphs is the limit). Measured on
+# build/marker.iso (factor 1) and build/stress.iso (factor 2.5), probe output in work/qa/probe2 and work/qa/stress.
+#group	wrap	line_max	shot	note
+msg	px	360	work/qa/probe/prologue/final.png	lines=3 glyphs=160 dialogue window R3, x0 75, moon decoration from x 435; no auto-wrap (pre-wrap); pool tools/eboot.py POOL
+place	px	220	work/qa/probe2/place_116/final.png	lines=1 glyphs=32 dungeon place banner top left, x0 30, banner fades out at ~x 255 (one-glyph drawer 0x088516AC, VWF hook)
+room	px	220	work/qa/probe2/place_116/final.png	lines=1 glyphs=32 GUESS: cmn5 016-023 real-world room names, assumed the place banner; not seen yet
+item_name	px	180	work/qa/probe2/ditems_b1/final.png	lines=1 glyphs=32 item list rows x0 60, scrollbar at x 250 (both frames)
+kw_name	px	180	work/qa/probe2/ditems_b1/final.png	lines=1 glyphs=32 keyword list = the item list's code and frame (sites 0x08898198)
+item_desc	px	9999	work/qa/probe2/pause_items_desc/final.png	lines=1 glyphs=128 ticker: description in the help bar (generic object 0x08896810)
+kw_desc	px	9999	work/qa/probe2/pause_items_desc/final.png	lines=1 glyphs=128 ticker, as item_desc
+help	px	9999	work/qa/stress/extras_sound_bgm/final.png	lines=1 glyphs=96 ticker: help bars (pause, options, title, extras)
+pause_list	px	135	work/qa/probe2/dpause_b1/final.png	lines=1 glyphs=24 pause menu rows x0 65; dream frame border at x 205 (real-world frame is wider)
+opt_label	px	165	work/qa/stress/title_options/final.png	lines=1 glyphs=32 option labels x0 65, values start at x 240
+opt_value	px	45	work/qa/stress/title_options/final.png	lines=1 glyphs=10 values at fixed x: 小 240 (stars from 285), 大 430, speed 270/325/380, 既読/全文 and ON/OFF 290/360
+bar	px	9999	work/qa/stress/extras_sound_bgm/final.png	lines=1 glyphs=40 bar: icons at fixed x, labels padded with 　 (16 px)
+notice	px	300	work/qa/probe2/ditems_b1/final.png	lines=1 GUESS: item/keyword obtained popup (cmn5 005-009), not seen yet
+book_list	px	280	work/qa/probe2/booksel/final.png	lines=1 glyphs=32 book select rows x0 175, centred list, no frame
+sound_list	px	140	work/qa/stress/extras_sound_voice/final.png	lines=1 glyphs=32 voice / BGM rows x0 70, scrollbar at x 212
+anime_list	px	135	work/qa/probe2/extras_anime/final.png	lines=1 glyphs=24 anime rows x0 75, scrollbar at x 212
+char_label	px	115	work/qa/stress/extras_sound_voice/final.png	lines=1 glyphs=24 character name on the banner, x0 340-350, banner end ~x 465
+story_title	px	130	work/qa/stress/extras_story/final.png	lines=1 glyphs=96 story extras: book title on the banner, x0 20, banner end ~x 150

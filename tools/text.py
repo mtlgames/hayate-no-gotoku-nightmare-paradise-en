@@ -211,7 +211,10 @@ def sce_rebuild(codec, d, name, texts):
     moves = []                                  # (old end of a slot, new end): positions after it shift
     for e in slots:
         out += d[p:e["start"]]
-        out += encode_run(codec, texts[e["id"]], len(out)) if e["id"] in texts else d[e["start"]:e["end"]]
+        t = texts.get(e["id"])
+        if t is not None and e["form"] == "place" and not t.endswith("\n"):
+            t += "\n"       # a place name ends with its line break: the banner draws on past it (torture test)
+        out += encode_run(codec, t, len(out)) if t is not None else d[e["start"]:e["end"]]
         p = e["end"]
         moves.append((p, len(out)))
     out += d[p:]

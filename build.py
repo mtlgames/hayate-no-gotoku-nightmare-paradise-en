@@ -54,7 +54,12 @@ def apply_edits(cmn, archives, marker=None, qa=None):
     only = os.environ.get("HNP_ONLY", "")     # bisecting: only entries whose id starts with one of these (comma list)
     keep = (lambda e: True) if not only else (lambda e: e["id"].startswith(tuple(only.split(","))))
     pick = (lambda e: qa.get(e["id"], base(e) if keep(e) else None))
-    cmn, changed, _ = text.apply(cmn, archives, text.load_docs(), pick, codec=codec)
+    docs = text.load_docs()
+    cmn, changed, _ = text.apply(cmn, archives, docs, pick, codec=codec)
+    for rel, doc in docs.items():   # the script arena holds one sce file + 0x44 (docs/re/vwf.md)
+        if rel.startswith("sce/"):
+            n = len(archives["data"][int(doc["source"].split("/")[1])])
+            assert n + 0x44 <= eboot.SCE_ARENA, f"{rel}: {n} bytes, script arena {eboot.SCE_ARENA:#x}"
     return cmn, changed | {"data"}, eboot.patch(eboot.load(), widths)
 
 
