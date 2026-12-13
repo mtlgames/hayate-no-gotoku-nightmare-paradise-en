@@ -2,8 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (phase 5 width gate done: every group in docs/boxes.tsv measured in game with a shot,
-  `boxes.py work/text.tsv docs/boxes.tsv` exits 0, `fit.py check` 0 problems). Last builds: `build/hayate_np_en.iso`
+- **Phase:** 7. Insert and QA, not started (phase 6 done: all 17,223 entries in English, `batches.py lint` 0 problems,
+  every batch reviewed, story pass 27/27 chapters, `qa_gate.py check work/qa/story/manifest.tsv
+  work/qa/story/verdicts` exits 0, Critical/Important fixed; 410 Minor items open in docs/polish.md). Phase 5 width
+  gate: every group in docs/boxes.tsv measured in game with a shot,
+  `boxes.py work/text.tsv docs/boxes.tsv` exits 0, `fit.py check` 0 problems. Last builds: `build/hayate_np_en.iso`
   (smoke ok), `build/marker.iso` (factor 1), `build/stress.iso` (`--marker 2.5`), `build/wrap.iso` (FA panel test).
 - **Done:**
   - Step 0: template wired, hooks (`core.hooksPath tools/hooks`), `tools/check.py`, PPSSPP v2.0 + xdelta3 in `tools/`,
@@ -121,10 +124,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (work/tl/fix_*.tsv), Minors in docs/polish.md. Story pass: 27 chapters (dreams split ~100 KB, docs/synopsis.md);
     `tools/review.py story CHAPTER` -> work/qa/story/reports/, then `qa_gate.py verdict REPORT
     work/qa/story/verdicts/<chapter>.tsv --polish docs/polish.md`; a misparsed verdict gets a later line in
-    verdicts/zz_overrides.tsv. Queues q1-q6 (work/qa/story/qN.log) cover all 27 chapters.
+    verdicts/zz_overrides.tsv. Story pass done: 27/27 ok or fixed (fixes work/tl/fix_s*.tsv: Hayate's
+    "Y-Yes, Milady!" copied by dup_key onto は、はい！ answers to Maria/Isumi/Hinagiku, 0220.020, 0225.018, 0072.239,
+    0074.210, 0380.031); sheets regenerated after review got `fixed` lines in verdicts/zz_regen.tsv.
+    Lesson: a dup_key copy carries its first copy's address term into other scenes; check copies' context.
   - Phase 7 notes: eboot.132684 (歩の夢, 11-byte slot) is "Ayumu Dream": relocate the string to say "Ayumu's Dream";
     eboot.132588 / 0076.220 keep a trailing 　 (present now; edit tools strip it, so write it with `batches.py fix`).
-- **Next (phase 6):**
+- **Next (phase 7):**
+  - Build with the full script (`build.py`), EBOOT/SFO strings inserted, eboot.132684 relocation, EBOOT signing;
+    regen states and visual QA tour; polish pass over docs/polish.md (Minor items) alongside.
   - Button bars: the build must pad each English label to its JP label width (VWF moves labels off their icons):
     implement in phase 7 insertion (fit.bar_labels gives the slots); `opt_value` budgets differ per row (45 px is the
     smallest).
