@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (graphics text: title menu, pause headers, HUD, map select done; see
+- **Phase:** 8. QA in the emulator, in progress (graphics text: logo, title menu, pause headers, HUD, map select, extras titles done; see
   "Phase 8 progress"; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
@@ -181,14 +181,32 @@ Updated at the end of every session. Keep it to what the next session needs; his
     select frame title "Destination" data_0013/15-18_000_3, map select screen data3_0303_000_1 (Destination + OK/Back;
     likely the real-world room select: scene room_select, ~25 min premash, run it in the background), pause item
     list label 所持アイテム -> "Inventory" data_0022_000_0 (not visible in pause_items' final frame).
+  - English title logo (this session, commit 80dc7e3): `tools/logo.py` draws "Hayate the / Combat Butler!! /
+    Nightmare Paradise" with Lilita One (fonts/, OFL, docs/fonts.md); gfx.py `art` specs composite it (under
+    clear / inpaint (harmonic-smoothed) / rows (sky band) / keep, `opacity`). Done: data_0001_000_5 (whole logo),
+    intro pieces 6 (chunks), 9, 10 (flash shapes), 11-13 (one sprite per JP letter -> Ni|gh|tm|ar|e|Pa|ra|di|s|e),
+    7 ("2nd season" sprites cleared), 14 (legal line, squeezed); title menu bg data_0003_000_1; loading screens
+    data2_0374-0381 (tinted by their palettes); save pictures data_0064-0069_000_1; `PSP_GAME/ICON0.PNG`
+    (build.ICON_PATH, romcheck allows it). Boot splash legal line data_0000_1/2. Seen in game: logo intro + title
+    (work/qa/logo_en/sheet*.png), title menu (work/qa/gfx/extras_en_sheet.png).
+  - Extras: titles data_0057/0058/0059/0061/0062 (Extras, Sound/Story/Animation/CG Gallery) and the Characters /
+    Animation tab labels (0058_000_1, 0061_000_1, 0058_000_6); seen in game (extras_sound, extras_anime).
+    Gag sign data_0020_048/050 "Can't show / you this!" (gfx show only; scene not located).
 - **Next (phase 8, QA in the emulator):**
-  - Graphics text first (any gfx change makes every tour sheet stale for `qa_gate.py scope`): remaining
-    docs/re/graphics.md groups: title logo (data_0001_000_5,6,9-13; 0003_000_1; 0064-0069_000_1; data2_0374-0381;
-    ICON0.PNG), extras titles data_0057-0062 (+ glyph strip 0057_000_11: check the layout records, it may be a
-    cells case), credits data_0071_002_5-14 (D3), gag sign data_0020_048/050, demo card data2_0372/0373, item art,
-    puzzle props, boot splash legal line. 8bpp/large art (logo) needs a redraw PNG rather than lettering rects:
-    extend gfx.py (an `image` spec: a PNG under gfx/ quantized to the palette). Check each with `gfx.py show` and a
-    zoomed cold-boot shot; find where the "not yet seen" rows above are drawn and shoot them.
+  - Graphics text left (any gfx change makes every tour sheet stale for `qa_gate.py scope`):
+    - Extras carousel label (★CG鑑賞★ in extras_menu): per-glyph sprites from strip data_0057_000_11 (256x48, 20
+      cells, all used; 鑑賞 and ー are shared by every label). Needs the label layout records (scan data 0057 PAC
+      subs with the uvscan idea in gfx.py notes) repointed per label, like the title menu's PATCHES; no free cells,
+      so pack English pieces into the 20 cells (labels: Story, CG, Sound, Animation (+ Movie?) + "Gallery").
+    - Credits data_0071_002_5-14 (D3): role labels (katakana, easy), companies, voice cast (official romaji), staff
+      names in kanji (romanize carefully; Hepburn, D2; flag unsure readings in docs/polish.md). Big: ~300 lines.
+    - Item art (data2_0002/0011/0021/0044, data3_0230: tth.parse fails on it, a different container), puzzle props
+      (data3_0216/0251/0228_000_1), match the script's English names.
+    - Demo cards data2_0372/0373 ("release spring 2009") and trial title data_0002_000_0: trial leftovers; check
+      whether retail ever draws them (textcover/drawlog), translate only if reached.
+    - Find where the "not yet seen" rows above are drawn (HUD Keywords/Items, map select, Inventory, gag sign).
+  - Extras button bars: the last label runs off the right edge ("Bac"/"Ba" in extras_sound / extras_anime
+    final.png); compare with the JP shot, likely fit.bar_pad + the bar's x; QA item.
   - work/tex/all PNGs of data_0023_003_1 / data_0026_003_1 are stale noise; `tth.decode` reads them fine.
   - Then: regen, full `tour.py` (English) + JP twin, `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob
     "*sheet*.png" --build build/hayate_np_en.iso`, plus menu/scene proof shots (work/qa/shots, full frames, div 1)
@@ -217,6 +235,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `docs/re/debug.md` (which file is which ending) is from op positions and shots, still to confirm against the
   extracted text (script/sce/0081-0086.json).
 - **Waiting on the user:** none blocking (owner answers are in docs/decisions.md D1-D7). Non-blocking, defaults taken:
+  - Title logo: a new English logo (D10), not a copy of the official US series logo art; "2nd season" dropped.
   - Background signage painted into 3D rooms and scenery (おでん lantern, 消火栓, talismans, grave, unreadable notices;
     graphics.md last row) stays Japanese by default (diegetic, mostly unreadable at game resolution); item pictures,
     puzzle props named in dialogue, logo, menus, HUD, credits are translated per D5.
