@@ -145,6 +145,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/romcheck.py` + `tools/romdiff.py` (copied from the skill); `tools/check.py` now always runs
       `batches.py lint` and `fit.py check`. Not covered by romcheck: what the sce/table edits do inside a changed file
       (test_text roundtrips cover the format) and the archives' unchanged files only through the ISO file compare.
+    - Phase 7 review fixes (.harness review): `eboot.allowed_ranges(elf, text.EBOOT_RANGES)` (CODE_SITES + TICKERS
+      words, cave + terminator, silenced relocs, string ranges and their R_MIPS_32 pointer words, worked out from the
+      ELF, not the log); romcheck fails any logged write outside them (`writes_outside`). test_build: a stray logged
+      write fails; `test_text_all_written` re-extracts the temp image and compares every sce entry and every table
+      copy with en/jp (bars padded), per-table counts. `pointer_words` fails on any LO16 user. pyeboot output
+      silenced (fd 1); romdiff closes its log (also a skill fix: scripts/romdiff.py).
 - **Next (phase 8, QA in the emulator):**
   - `tools/debug/regen.py --iso build/hayate_np_en.iso --jobs 4` (states + shots on the English build), then the
     visual QA tour per `references/emulator-qa.md`: contact sheets per chapter, dialogue crops at `--zoom 2`,
@@ -153,6 +159,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     JP in work/qa/warp/extras_sound_bgm/final.png), HUD, credits: redraw per `references/graphics.md`; then
     `inkbox.py` on choice/centred boxes, stress saves, `textcover.py`.
   - Polish pass over docs/polish.md (410 Minor items) alongside.
+  - System dialogs with line breaks the JP lacks (eboot.12fdc4, 12fec0, 130518, 1305f8): add the no-Memory-Stick
+    boot, autosave notice and changed-stick prompts to the QA tour and look at them; real-hardware checklist item.
   - `opt_value` budgets differ per row (45 px is the smallest).
   - Pause scenes' routes press Start at a fixed frame: on long text (stress build) they land mid-typing and miss the
     proof. Mash circle before Start in scenes.tsv when QA needs them on English builds.

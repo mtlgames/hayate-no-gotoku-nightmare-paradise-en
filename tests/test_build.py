@@ -1,7 +1,9 @@
 """The full build, into a temp image (never build/): romcheck passes, every EBOOT/SFO string with English is in the
-image (in its slot, or spilled to the string room with its pointer repointed), the EBOOT is signed, and romdiff fails
-on a byte the write log doesn't cover. Skipped without rom/hayate_np.iso."""
+image (in its slot, or spilled to the string room with its pointer repointed), every sce/table entry decodes back to
+its English (table copies included), the EBOOT is signed, romdiff fails on a byte the write log doesn't cover and
+romcheck on a logged write outside the allowed ranges. Skipped without rom/hayate_np.iso."""
 import json
+import re
 import struct
 import sys
 import tempfile
@@ -13,6 +15,9 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
 import build  # noqa: E402
 import eboot  # noqa: E402
+import engfont  # noqa: E402
+import fit  # noqa: E402
+import lba  # noqa: E402
 import romcheck  # noqa: E402
 import romdiff  # noqa: E402
 import sfo  # noqa: E402
@@ -70,6 +75,49 @@ class FullBuild(unittest.TestCase):
         bad[0x1000] ^= 0xFF                      # .text, no write there
         errs, _ = romdiff.check(self.orig, bytes(bad), [], writes)
         self.assertTrue(errs)
+
+    def test_write_outside_allowed_ranges_fails(self):
+        writes = romdiff.load_writes(str(build.writes_log(self.iso)))
+        allowed = eboot.allowed_ranges(self.orig, text.EBOOT_RANGES)
+        self.assertEqual(romcheck.writes_outside(writes, allowed), [])
+        o = 0x1000                               # .text, not a hook site: logged, original bytes right, still fails
+        bad = writes + [(o, bytes(self.orig[o:o + 4]), b"\0\0\0\0", "stray hook")]
+        errs = romcheck.writes_outside(bad, allowed)
+        self.assertEqual(len(errs), 1)
+        self.assertIn("stray hook", errs[0])
+
+    def test_text_all_written(self):
+        """Re-extract the image with the English codec: every sce entry and every table, each copy included, holds
+        en (bars padded as the build pads them) or, with no en, the JP."""
+        read = build.reader(self.iso)
+        cmn, archives = read("cmn.bin"), lba.files(read=read, names=["data"])
+        codec = text.Codec(lang="en")
+        bars, cw = fit.bar_ids(), engfont.char_widths()
+        docs = text.load_docs()
+        bad, counts = [], {}
+        for i in text.SCE_FILES:
+            got = {e["id"]: e["jp"] for e in text.sce_slots(codec, archives["data"][i], f"{i:04d}")}
+            entries = docs[f"sce/{i:04d}.json"]["entries"]
+            counts[f"sce/{i:04d}"] = (len(got), len(entries))
+            for e in entries:
+                want = e["en"] or e["jp"]
+                g = got.get(e["id"])
+                # a place name ends with the line break text.sce_rebuild adds
+                if g != want and not (re.search(r"\.n\d+$", e["id"]) and g == want + "\n"):
+                    bad.append((e["id"], want, g))
+        built = dict(text.tables(cmn, archives))
+        for rel, doc in docs.items():
+            if not rel.startswith("tab/"):
+                continue
+            want = [fit.bar_pad(e["jp"], e["en"], cw) if e["en"] and e["id"] in bars else e["en"] or e["jp"]
+                    for e in doc["entries"]]
+            for key in [doc["source"]] + doc["copies"]:
+                got = [codec.decode(v) for _, _, v in text.tab_strings(codec, built[key])]
+                counts[key] = (len(got), len(want))
+                bad += [(f"{key} #{n}", w, g) for n, (w, g) in enumerate(zip(want, got)) if w != g]
+        self.assertEqual({k: v for k, v in counts.items() if v[0] != v[1]}, {})
+        self.assertEqual(bad[:10], [])
+        self.assertGreater(len(counts), 349 + 36)   # every sce file, every table and its copies
 
 
 if __name__ == "__main__":

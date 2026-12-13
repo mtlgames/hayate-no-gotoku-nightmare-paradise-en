@@ -6,7 +6,9 @@
   files, not sectors).
 - EBOOT.BIN: signed (`~PSP`), decrypts to an ELF of the original's length, and romdiff.check against the original
   plain ELF passes with the build's write log (build/<stem>.eboot_writes.txt, from eboot.put): every changed byte has
-  a write, every write's original bytes match the dump, no write overwrote or overlapped another.
+  a write, every write's original bytes match the dump, no write overwrote or overlapped another, and every write
+  lies inside eboot.allowed_ranges (hook and patch sites, cave, silenced relocations, string ranges and their
+  pointer words), worked out from the original ELF rather than the log.
 - cmn.bin: the same PAC entries; only HED0 (data.lba's table) and sub 5 (cmn5 strings) changed.
 - data.lba: the same file count; only script files (script/sce/*.json sources), string-table files
   (script/tab/*.json source + copies; inside a PAC only the table's own sub) and the font TTHs (engfont.STYLES)
@@ -82,9 +84,25 @@ def check_eboot(signed, log):
         return [f"EBOOT ELF length {len(new)} != {len(old)}"]
     if not log.is_file():
         return [f"{log}: no write log (build.py writes it next to the image)"]
-    errs, _ = romdiff.check(old, new, [], romdiff.load_writes(str(log)))
+    writes = romdiff.load_writes(str(log))
+    allowed = eboot.allowed_ranges(old, text.EBOOT_RANGES)
+    errs, _ = romdiff.check(old, new, allowed, writes)
+    errs += writes_outside(writes, allowed)
     print(f"EBOOT: {sum(x != y for x, y in zip(old, new))} bytes changed, {len(errs)} problems")
     return [f"EBOOT: {e}" for e in errs]
+
+
+def writes_outside(writes, allowed):
+    """Errors for logged writes not wholly inside the allowed ranges (romdiff.check counts a write as allowed by
+    itself, so a hook at a wrong address would pass it)."""
+    spans = []
+    for lo, hi in sorted((r.start, r.stop) for r in allowed):
+        if spans and lo <= spans[-1][1]:
+            spans[-1][1] = max(spans[-1][1], hi)
+        else:
+            spans.append([lo, hi])
+    return [f"0x{off:06X}: {by} writes {len(a)} bytes outside the allowed ranges" for off, a, _, by in writes
+            if not any(lo <= off and off + len(a) <= hi for lo, hi in spans)]
 
 
 def check_cmn(old, new):

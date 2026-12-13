@@ -100,7 +100,16 @@ def _pyeboot(fn, data, *args):
         src, dst = os.path.join(d, "in.bin"), os.path.join(d, "out.bin")
         with open(src, "wb") as f:
             f.write(data)
-        fn(src, dst, *args)
+        # pyeboot prints progress ("Initializing KIRK engine...") from C: silence fd 1, keep the check output quiet
+        sys.stdout.flush()
+        saved = os.dup(1)
+        try:
+            with open(os.devnull, "w") as null:
+                os.dup2(null.fileno(), 1)
+                fn(src, dst, *args)
+        finally:
+            os.dup2(saved, 1)
+            os.close(saved)
         with open(dst, "rb") as f:
             return f.read()
 
@@ -161,9 +170,50 @@ def pointer_words(elf, vaddr):
         w, = struct.unpack_from("<I", elf, at)
         if t == 2 and addr_base == 0 and w == vaddr:
             out.append(at)
-        assert not (t == 6 and addr_base == 0 and w & 0xFFFF == lo and w >> 26 in (9, 13)), \
+        # any LO16 user (addiu/ori, or a load/store such as lbu rt, %lo(slot)(rt)) would bypass the repointed word
+        assert not (t == 6 and addr_base == 0 and w & 0xFFFF == lo), \
             f"code at {at:#x} builds {vaddr:#x} with a lo16 immediate: cannot spill"
     return out
+
+
+# Instruction words the build may rewrite, by runtime address. Written out here on purpose, apart from patch(): romcheck
+# checks every logged write against allowed_ranges(), so a write at a wrong address fails even when its original bytes
+# match. A new hook or word patch goes in both places.
+CODE_SITES = [
+    0x08850E94, 0x088C331C, 0x088517A8,          # VWF hooks (j to the cave)
+    0x08850D7C,                                  # R1 word-wrap hook
+    0x088526A0,                                  # R1 glyph capacity (CAPS) hook
+    0x088C448C, 0x088C4508, 0x088C4590,          # dialogue glyph pool: count, bitmap, drawn list
+    0x088C44B4, 0x088C44CC,                      # dialogue glyph pool: alloc / memset jal to a trampoline
+    0x088A43EC, 0x088A43F8,                      # script arena size, capacity
+]
+
+
+def string_pointer_words(elf, ranges):
+    """File offsets of the R_MIPS_32 words (segment-0 relative) that point into the string ranges (file offsets)."""
+    segs = seg_vaddrs(elf)
+    out = []
+    for _, r_off, info in relocs(elf):
+        if info & 0xFF == 2 and info >> 16 & 0xFF == 0:
+            at = SEG0_OFF + segs[info >> 8 & 0xFF] + r_off
+            w, = struct.unpack_from("<I", elf, at)
+            if any(lo <= SEG0_OFF + w < hi for lo, hi in ranges):
+                out.append(at)
+    return out
+
+
+def allowed_ranges(elf, string_ranges):
+    """[range of file offsets] the build may write in the original ELF, worked out from the ELF itself (not from the
+    write log): CODE_SITES and TICKERS words, the cave (code, width table, string room) and its frame-list terminator,
+    the relocation entries silenced by the cave cut, the UTF-8 string ranges (text.EBOOT_RANGES) and the pointer words
+    into them (a spilled string is repointed there)."""
+    term, start, end = cave(elf)
+    spans = [(SEG0_OFF + s - BASE, 4) for s in CODE_SITES + sorted(TICKERS)]
+    spans += [(SEG0_OFF + term, 4), (SEG0_OFF + start, end - start)]
+    spans += [(o + 4, 4) for o, r_off, info in relocs(elf) if term <= r_off < end and info & 0xFF]
+    spans += [(lo, hi - lo) for lo, hi in string_ranges]
+    spans += [(at, 4) for at in string_pointer_words(elf, string_ranges)]
+    return [range(a, a + n) for a, n in spans]
 
 
 SPILL = {}       # patch() sets {"at": next free vaddr, "end": room end vaddr}

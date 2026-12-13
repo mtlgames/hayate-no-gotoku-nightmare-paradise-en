@@ -19,7 +19,9 @@ import bisect, mmap, sys
 
 def load_writes(path):
 	writes = []
-	for n, line in enumerate(open(path, encoding="utf-8"), 1):
+	with open(path, encoding="utf-8") as f:
+		lines = f.read().splitlines()
+	for n, line in enumerate(lines, 1):
 		parts = line.split("#")[0].split(None, 3)
 		if not parts:
 			continue
