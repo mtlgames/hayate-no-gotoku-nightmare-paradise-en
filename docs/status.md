@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (graphics text done incl. FA tabs + save icons; visual-QA gate round 1 running: menus reviewed + fixed, dialogue chunks in review; see
+- **Phase:** 8. QA in the emulator, in progress (graphics text done incl. FA tabs + save icons; visual-QA round 1 done: menus fixed + ok, 40 dialogue issues to fix (moon ornament overlap, milady, breaks); see
   "Phase 8 progress"; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
@@ -243,11 +243,40 @@ Updated at the end of every session. Keep it to what the next session needs; his
     cast credit lines (one size, <= 206 px: they ran off their brush strokes), bar icon gaps (fit.BAR_LEAD),
     volume "Low" x -10 (eboot OPT_LOW_SITES), capture misses (pause_keywords row dropped: duplicate of
     pause_storymap; notice_item 220 frames; dream4_intro 1800: only timing, the scene goes on).
+  - Done since: JP twin tour complete (work/qa/tour_jp_dlg, 349 scripts, the same 30 known stops); named scenes
+    regenerated on build 370166e5 (85/85) and their menu pairs re-reviewed: all 40 changed sheets ok. Dialogue
+    review round 1 done: 32 chunks, 40 issues, list in work/qa/vqa/round1_dialogue_issues.txt (one chunk wrote ids
+    without the `sheets/` prefix, 0138-0146...: those sheets show up again in `qa_gate.py todo`).
+  - tour.py sheets now keep a tile at 0.2% changed pixels (CHANGED; was 1%): 0085.002 "...I see." after "..." was
+    dropped from the sheet although drawn. All sheets need `--sheets-only` again (EN and JP twin).
 - **Next (phase 8, QA in the emulator):**
-  - In flight: full JP twin tour (work/qa/tour_jp_dlg), dialogue review round 1 (chunks chunk_3cf4b3ca3d77_*),
-    named-scene regen on build 370166e5 (EN) + menus sheets to rebuild and re-review. Then fix issues, re-tour
-    English in full on the final build (`tour.py --iso build/hayate_np_en.iso --out work/qa/tour --jobs 4`),
-    `qa_gate.py init ... --build build/hayate_np_en.iso`, review what changed, `qa_gate.py check` exit 0.
+  - In flight when this session ended: full English tour on build 370166e5 into work/qa/tour_new (old 1% sheets;
+    frames are what matters). After it: `tour.py --out work/qa/tour_new --sheets-only` and the same for
+    work/qa/tour_jp_dlg (new threshold), copy work/qa/tour_new/sheets over work/qa/tour/sheets, `qa_gate.py init
+    work/qa/manifest.tsv work/qa/tour --glob "*sheet*.png" --build build/hayate_np_en.iso`, review `todo`.
+  - Round-1 dialogue issues to fix (work/qa/vqa/round1_dialogue_issues.txt):
+    - **Page-advance moon** (0089 sheet_7, 0223, 0224, 0239, 0243, 0317 x3, 0319 x2): the box's moon ornament
+      sits at screen x 409-437, y 226-254 (lines 2-3; work/qa/scratch_moon.png from work/qa/tour/0317/f000450.png);
+      msg lines run to x 435 (360 px from x0 75). Estimate (work/qa/vqa/moon_estimate.py, full greedy reflow):
+      limits line 1 <= 340 / lines 2-3 <= 330 px -> 1145 entries rewrap, 88 need > 3 lines; with the text start
+      moved 10 px left (R3 line start +0x164 = -165 -> -175: the left swirl ends ~x 55) -> 647 rewrap, 47 over 3
+      lines (shorten those). Plan: move x0 (eboot, a CODE_SITES word; check every window style's left edge in the
+      book:N dream shots), set per-line limits in fit/batches (boxes.tsv msg + a lines-2-3 limit), reflow via
+      `batches.py fix`, rewrite the >3-line ones, lint, rebuild, re-tour.
+    - **"Milady" referring, not addressing** (glossary: lowercase mid-sentence): 0196, 0198, 0201, 0203, 0206,
+      0330, 0334, 0365, 0368, 0369 and the rest: work/qa/vqa/milady_candidates.txt (256 hits not set off by
+      punctuation; lowercase only where the previous word is a letter-word, keep sentence-initial, stutters
+      "M-Milady", "Milady'yy"). Write id<TAB>English rows (\n as backslash-n) to work/tl/fix_vqa1.tsv,
+      `batches.py fix work/tl/fix_vqa1.tsv`.
+    - Line breaks: 0140/0144/0148 .033 "awfully / creepy" (drop the \n), 0145/0149 "Demon / Lord", 0152 .230/.354
+      "Breakdown / Wrench" (keep names on one line).
+    - Capture timing, not bugs (re-tour with `--mash 70`, work/qa/tour_m70, shows the full lines): 0211 sheet/
+      sheet_3, 0215, 0085 (with the new threshold). 0413 sheet_5 / 0415 sheet_4 last lines missing and 0415
+      sheet_2/3 mid-typing: re-check with --mash 70 (budget or timing). Mark with `id<TAB>fixed<TAB>note` in
+      work/qa/verdicts/recheck_<n>.tsv after looking at the new sheet.
+    - 0417 end card 2009年春発売予定: unreachable trial leftover (no sceJump to 0417), stays JP: add it to the
+      standing non-bugs in docs/visual-qa-brief.md and mark ok.
+  - Then: `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` exit 0 on the final build.
   - Graphics text left (any gfx change makes every tour sheet stale for `qa_gate.py scope`):
     - Find where the "not yet seen" rows above are drawn (HUD Keywords/Items, map select, Inventory, gag sign,
       the data3 Romantic Stone plates / 3D charms): `loadlog.py --find data:21,data3:303,data3:216,...` over the

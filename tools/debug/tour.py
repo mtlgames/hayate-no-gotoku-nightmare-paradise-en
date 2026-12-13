@@ -35,13 +35,18 @@ def messages(n):
         return sum(1 for e in json.load(f)['entries'] if e.get('form') != 'place')
 
 
+# A tile is kept when more than this fraction of the box crop differs from the last kept one. 0.01 (480 px of the
+# 48,000-px box) dropped 0085.002 "...I see." after 0085.001 "...": a short line that extends the last one's text.
+CHANGED = '0.002'
+
+
 def sheets(out, n):
     src, dst = os.path.join(out, f'{n:04d}'), os.path.join(out, 'sheets', f'{n:04d}')
     os.makedirs(dst, exist_ok=True)
     for old in os.listdir(dst):
         os.remove(os.path.join(dst, old))
     r = subprocess.run([sys.executable, '-X', 'utf8', os.path.join(SKILL, 'scripts', 'sheet.py'), src, '--crop', BOX,
-                        '--zoom', '2', '--cols', '2', '--max', '24', '--changed', '0.01',
+                        '--zoom', '2', '--cols', '2', '--max', '24', '--changed', CHANGED,
                         '--out', os.path.join(dst, 'sheet.png')], capture_output=True, text=True)
     return len(os.listdir(dst)) if r.returncode == 0 else f'sheet.py failed: {r.stderr.strip()[-200:]}'
 
