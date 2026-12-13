@@ -127,8 +127,9 @@ CAP = 220
 RIGHT_SLACK = 4
 # tex 9's cast lines (24 px rows) sit on brush strokes about 215 px wide: a wider line ran off the stroke onto the
 # film strip (visual QA, work/qa/tour/menus/credits_72). They get at most CAST_CAP, all in one smaller size (the two
-# longest are squeezed a little: Ayumu 224 -> 206 px).
-CAST_CAP = 206
+# longest are squeezed a little: Ayumu 224 -> 190 px). 206 still put Ayumu's "A" on the stroke's left tip beside the
+# film strip (visual QA round 4, 0073m286): the line is centred on the JP line's centre, ~9 px left of the stroke's.
+CAST_CAP = 190
 CAST_SIZE = 12
 
 
