@@ -158,6 +158,48 @@ PATCHES = {f"data_{_n:04d}_001": [(o + d, _uv_rect(*old), _uv_rect(*new)) for o 
                                   for d, old, new in ((0, (280, 112), (328, 112)), (0x70, (304, 112), (328, 160)))]
            for _n in (3, 4)}
 
+# Extras carousel label (★CG鑑賞★ under the film strip, extras_menu): the code draws each JP glyph as its own
+# 24x24 sprite (ANM records in data 0057 sub 1, one per cell of strip data_0057_000_11; texture 256x64) at a pitch
+# of ~17.5 px, centred on the label (work/qa/carousel_jp2). 鑑賞 and ー are shared between labels, so the strip is
+# redrawn as one whole English phrase per label, and each label's middle sprite gets a quad as wide as its phrase,
+# centred on the label (dx: that sprite's slot from the centre, in pitches); every other sprite gets an empty quad.
+_PITCH = 17.5
+_CAR_REC = {"C": 0xa50, "G": 0xad0, "鑑": 0xb50, "賞": 0xbd0, "ス": 0xc50, "ト": 0xcd0, "ー": 0xd50, "リ": 0xdd0,
+            "ア": 0xe50, "ニ": 0xed0, "メ": 0xf50, "シ": 0xfd0, "ョ": 0x1050, "ン": 0x10d0, "ム": 0x1150,
+            "ビ": 0x11d0, "サ": 0x1250, "ウ": 0x12d0, "ン2": 0x1350, "ド": 0x13d0}
+_CAR_CELL = dict(zip(_CAR_REC, [(96, 1), (120, 1), (144, 1), (168, 1), (0, 1), (24, 1), (48, 1), (72, 1),
+                                (0, 24), (24, 24), (48, 24), (72, 24), (96, 24), (120, 24), (144, 24), (168, 24),
+                                (192, 1), (216, 1), (192, 24), (216, 24)]))
+# rect widths: the gap between the label's two stars (they sit at the JP label's ends); CG and Sound are squeezed
+_CAR = [("Animation Gallery", (0, 0, 160, 24), "シ", 0), ("CG Gallery", (160, 0, 66, 24), "G", -0.5),
+        ("Story Gallery", (0, 24, 128, 24), "リ", 0), ("Sound Gallery", (128, 24, 98, 24), "ド", 0.5)]
+SPECS["data_0057_000_11"] = [{"rect": r, "text": t, "size": 16, "weight": "medium", "squeeze": True, "dy": -1}
+                             for t, r, _, _ in _CAR] + [dict(_CLR, rect=(226, 0, 30, 48), art="none")]
+
+
+def _quad(x0, x1, y0=-12, y1=12):
+    import struct
+    return b"".join(struct.pack("<4f", x, y, 0, 1) for x, y in ((x0, y0), (x1, y0), (x0, y1), (x1, y1)))
+
+
+def _carousel():
+    out = []
+    shown = {k: (r, dx) for _, r, k, dx in _CAR}
+    for k, off in _CAR_REC.items():
+        cx, cy = _CAR_CELL[k]
+        old = _uv_rect(cx, cy, 24, 24, 256, 64) + (_quad(-13, 11) if k == "C" else _quad(-12, 12))
+        if k in shown:
+            (x, y, w, h), dx = shown[k]
+            c = -dx * _PITCH                              # the label centre, from this sprite's slot
+            new = _uv_rect(x, y, w, h, 256, 64) + _quad(c - w / 2, c + w / 2)
+        else:
+            new = old[:32] + _quad(0, 0, 0, 0)
+        out.append((off, old, new))
+    return out
+
+
+PATCHES["data_0057_001"] = _carousel()
+
 
 def targets():
     """Every (archive, file, sub or None) the build changes here: SPECS textures and PATCHES layouts."""

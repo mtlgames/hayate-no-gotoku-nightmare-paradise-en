@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (graphics text: logo, title menu, pause headers, HUD, map select, extras titles done; see
+- **Phase:** 8. QA in the emulator, in progress (graphics text: logo, title menu, pause headers, HUD, map select, extras titles + carousel, button bars done; credits next; see
   "Phase 8 progress"; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
@@ -192,21 +192,30 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Extras: titles data_0057/0058/0059/0061/0062 (Extras, Sound/Story/Animation/CG Gallery) and the Characters /
     Animation tab labels (0058_000_1, 0061_000_1, 0058_000_6); seen in game (extras_sound, extras_anime).
     Gag sign data_0020_048/050 "Can't show / you this!" (gfx show only; scene not located).
+  - Extras carousel label (this session): strip data_0057_000_11 redrawn as four whole phrases (Animation / CG /
+    Story / Sound Gallery); the 20 per-glyph sprite records (ANM, data 0057 sub 1, found with `tools/uvscan.py`)
+    patched: each label's middle sprite gets a phrase-wide quad centred on the label (JP pitch 17.5 px), the rest
+    empty quads (gfx.py `_carousel`). Seen in game: work/qa/carousel_en2 vs carousel_jp2 (only 4 labels exist; the
+    ム/ビ cells are unused). States: work/states/xm_en.ppst / xm_jp.ppst (extras menu).
+  - Button bars (this session): `fit.bar_pad` pads against the running pen, so every label starts at its JP x (the
+    extras bars had drifted 7 px right and cut "Back"); caps raised for the CG (0x08868E38) and animation
+    (0x088619C0) bars ("Back" was missing / "Bac"); lint: the bar may end at most 8 px past the JP one (`LAST_SLACK`;
+    cmn5.004 exempt, drawn nowhere found). Seen: work/qa/warp/extras_{anime,cg,sound,sound_bgm,story}/final.png.
+    textprobe over 27 menu scenes on the English build (work/qa/probe_en): no other R1 object at its glyph cap.
 - **Next (phase 8, QA in the emulator):**
   - Graphics text left (any gfx change makes every tour sheet stale for `qa_gate.py scope`):
-    - Extras carousel label (★CG鑑賞★ in extras_menu): per-glyph sprites from strip data_0057_000_11 (256x48, 20
-      cells, all used; 鑑賞 and ー are shared by every label). Needs the label layout records (scan data 0057 PAC
-      subs with the uvscan idea in gfx.py notes) repointed per label, like the title menu's PATCHES; no free cells,
-      so pack English pieces into the 20 cells (labels: Story, CG, Sound, Animation (+ Movie?) + "Gallery").
     - Credits data_0071_002_5-14 (D3): role labels (katakana, easy), companies, voice cast (official romaji), staff
       names in kanji (romanize carefully; Hepburn, D2; flag unsure readings in docs/polish.md). Big: ~300 lines.
+      Each texture is a column of 24 px rows (one line each, yellow/white on transparent, 256 or 512 wide): 5 =
+      section headers (原作 畑健二郎, CAST, STAFF, 制作・著作, the role list), 6 = roles, 7 = roles + companies
+      (株式会社 小学館 ...), 9 = cast "character …actor" (names per glossary.md), 10-14 = staff names (not read yet).
+      Plan: one gfx.py rect spec per row (size ~16, left aligned like the JP; check where the credits layout
+      positions rows: uvscan the data 0071 PAC subs with --tw/--th of each texture), warp credits_72 to check.
     - Item art (data2_0002/0011/0021/0044, data3_0230: tth.parse fails on it, a different container), puzzle props
       (data3_0216/0251/0228_000_1), match the script's English names.
     - Demo cards data2_0372/0373 ("release spring 2009") and trial title data_0002_000_0: trial leftovers; check
       whether retail ever draws them (textcover/drawlog), translate only if reached.
     - Find where the "not yet seen" rows above are drawn (HUD Keywords/Items, map select, Inventory, gag sign).
-  - Extras button bars: the last label runs off the right edge ("Bac"/"Ba" in extras_sound / extras_anime
-    final.png); compare with the JP shot, likely fit.bar_pad + the bar's x; QA item.
   - work/tex/all PNGs of data_0023_003_1 / data_0026_003_1 are stale noise; `tth.decode` reads them fine.
   - Then: regen, full `tour.py` (English) + JP twin, `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob
     "*sheet*.png" --build build/hayate_np_en.iso`, plus menu/scene proof shots (work/qa/shots, full frames, div 1)

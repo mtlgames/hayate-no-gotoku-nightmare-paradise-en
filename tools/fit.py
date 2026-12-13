@@ -129,6 +129,10 @@ def bar_labels(s):
 # a bar icon (~14 px) sits at the right end of its 32 px 　　 pad, just before its label: a label may run into the
 # empty start of the next pad (work/qa/barzoom.png, from work/qa/stress/extras_sound_bgm/final.png)
 BAR_SLACK = 12
+LAST_SLACK = 8   # JP 戻る ends at x 471 in extras_sound (work/qa/warp_jp/extras_sound/final.png)
+# bars no probed scene draws (textprobe over the 27 menu scenes, work/qa/probe_en): cmn5.004 Pick/Play/Back ends
+# 11 px past 戻る, which would cut 3 px of "k" if it is drawn at x 45 like cmn5.001; docs/status.md
+BAR_UNSEEN = {"cmn5.004"}
 
 
 def bar_problems(e, g, widths):
@@ -138,9 +142,13 @@ def bar_problems(e, g, widths):
     if [p for p, _ in jp] != [p for p, _ in en]:
         return [f"{e['id']} ({g}): button bar needs the JP 　 runs {[p for p, _ in jp]}, has {[p for p, _ in en]}"]
     out = []
+    padded = bar_labels(bar_pad(e["jp"], e["en"], widths))
+    end = sum(16 * p + measure(t, widths)[0][0] for p, t in padded) - sum(16 * (p + len(j)) for p, j in jp)
+    if end > LAST_SLACK and e["id"] not in BAR_UNSEEN:     # no icon after the last label, but the extras bars end ~9 px from the screen edge
+        out.append(f"{e['id']} ({g}): the bar ends {end} px past the JP one (screen edge: {LAST_SLACK})")
     for k, ((_, j), (_, t)) in enumerate(zip(jp, en)):
         px = measure(t, widths)[0][0]
-        if k == len(jp) - 1 and px <= 120:     # the last label has no icon after it: free to the right
+        if k == len(jp) - 1:
             continue
         if px > 16 * len(j) + BAR_SLACK:
             out.append(f"{e['id']} ({g}): label {t!r} is {px} px, slot {16 * len(j)} ({j})")
@@ -167,11 +175,18 @@ def bar_pad(jp, en, widths):
     j, t = bar_labels(jp), bar_labels(en)
     if [p for p, _ in j] != [p for p, _ in t]:
         return en
-    out = []
+    # pad against the running pen: a label wider than its slot (Pick 34 px > 選択 32) is paid back by the next pads,
+    # so every label starts at its JP label's x (the extras bars ran 7 px right and cut "Back" at the screen edge)
+    out, jp_x, en_x = [], 0, 0
     for k, ((p, jl), (_, tl)) in enumerate(zip(j, t)):
+        jp_x, en_x = jp_x + 16 * p, en_x + 16 * p
+        en_x += measure(tl, widths)[0][0]
+        jp_x += 16 * len(jl)
         if k < len(j) - 1:
-            gap = max(0, 16 * len(jl) - measure(tl, widths)[0][0])
-            tl += " " * round(gap % 16 / widths[" "]) + "　" * (gap // 16)   # 　: 16 px in one glyph (bar glyph cap)
+            gap = max(0, jp_x - en_x)
+            n_sp = round(gap % 16 / widths[" "])
+            tl += " " * n_sp + "　" * (gap // 16)   # 　: 16 px in one glyph (bar glyph cap)
+            en_x += n_sp * widths[" "] + 16 * (gap // 16)
         out.append("　" * p + tl)
     return "".join(out) + en[len(en.rstrip("　")):]
 

@@ -34,9 +34,11 @@ class BarPad(unittest.TestCase):
         out = fit.bar_pad(jp, "　　Pick　　OK　　Back", w)
         labels = fit.bar_labels(out)
         self.assertEqual([p for p, _ in labels], [2, 2, 2])
-        for _, lab in labels[:-1]:
-            self.assertLessEqual(abs(fit.measure(lab, w)[0][0] - 32), w[" "] // 2 + 1, lab)
         self.assertEqual(labels[-1][1], "Back")             # the last label: no icon after it, no padding
+        self.assertEqual(labels[0][1], "Pick")              # 34 px: wider than 選択 already, no pad
+        # every label starts at its JP label's x: OK's pad pays back Pick's 2 px (running pen)
+        start = 2 * 16 + fit.measure("Pick", w)[0][0] + 2 * 16 + fit.measure(labels[1][1], w)[0][0] + 2 * 16
+        self.assertLessEqual(abs(start - 6 * 16 - 2 * 32), w[" "] // 2)
 
     def test_whole_cells_pad_with_a_full_width_space(self):
         w = engfont.char_widths()

@@ -48,3 +48,12 @@ pause-menu textures above. The boot autosave notice is an EBOOT string in the sy
 |---|---|
 | XMB: ICON0.PNG, PIC1.PNG, PARAM.SFO | ICON0 carries the logo: redraw with the title logo; SFO title -> English (`sfo.py`) |
 | book_*.pmf (6 movies, 9.7 s each) | no Japanese: a book opens on pseudo-Latin cursive pages (sampled at 2 fps, `work/pmf/all.png`) |
+
+## Sprite layout records (ANM subs)
+
+A PAC sub starting `ANM\0` holds sprite records, 0x80 apart: 8 floats = the UV corners of a texture rect (u0 v0,
+u1 v0, u0 v1, u1 v1, over the power-of-two texture size), then 4 vertices (x, y, z=0, w=1) = the quad around the
+sprite's position, then `01 00 00 00` and the marker `53 66 9d 7f`. `tools/uvscan.py PAC --tw W --th H` lists them.
+A sprite can show any rect of its texture at any quad size, so a label drawn one JP glyph per sprite can be redrawn
+as one phrase in one sprite and the others given empty quads (extras carousel, data 0057 sub 1, gfx.py `_carousel`).
+`LAY\0` subs place whole layers; label glyph sequences for the carousel live in code, not in the PAC.

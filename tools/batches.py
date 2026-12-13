@@ -231,7 +231,7 @@ def width_problems(entry, en):
         return [f"{n} bytes, slot {entry['max']}"] if n > entry["max"] else []
     out = []
     for g in entry.get("_groups") or []:
-        e = {"id": "", "jp": entry["jp"].replace(NEWLINE, "\n"), "en": en.replace(NEWLINE, "\n")}
+        e = {"id": entry.get("id", ""), "jp": entry["jp"].replace(NEWLINE, "\n"), "en": en.replace(NEWLINE, "\n")}
         out += [p.split(": ", 1)[1] for p in pxfit.box_problems(e, e["en"], g, _boxes().get(g), _widths())]
     return out
 

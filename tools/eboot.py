@@ -63,6 +63,8 @@ CAPS_OFF = set(os.environ.get("HNP_CAPS_OFF", "").lower().split(","))   # bisect
 CAPS = {
     0x0885E074: 40,   # button bar (cmn5 c001-c004) in extras: 12
     0x088A05C0: 40,   # button bar in the pause screens: 12
+    0x08868E38: 40,   # button bar (cmn5 c001) in the CG gallery: 12 (lost "Back")
+    0x088619C0: 40,   # button bar (cmn5 c001) in the animation gallery: 16 ("Bac")
     0x08861A14: 24,   # anime: キャラ変更 button label (d0061-10): 20
     0x08861ACC: 24,   # anime list rows (d0061-2..8): 10
     0x08861B14: 24,   # anime: character name label (d0061-2..8 .000): 7
