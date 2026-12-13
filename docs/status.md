@@ -315,6 +315,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Dream item/keyword tables: new warp setup `tab:N` swaps the table load (data 0050 -> 005N; `book:N` alone kept
     the real-world table), cover_scenes rows use it: d0051-0056 all shown (work/qa/cover/scenes_r5).
     Place names now count: cover.py hooks the 0x80C/0x804 op handlers (test 0116: n00-n03 logged).
+  - **Coverage 16,223/16,400 + 93 waived** (work/qa/cover: tour_r4, tour_m1-m6, scenes_r5-r11): left only the voice
+    list lines d0058-8/9 (runs cov_voice / cov_voice_ayumu / cov_voice_mikage were still logging; rerun
+    `cover.py scenes --scenes <those rows>` if they died). Message-jump tour: `tour.py --missing TEXTCOVER_OUT
+    [--split N]` warps `msg:IDX` (dirs NNNNmIII; JP twins in work/qa/tour_jp_dlg). Waived: 0080 (63, epilogue: the
+    warp stalls on \ending, JP too; phase 9 playtest must see it), 24 dream-3 destination names (same text shown
+    elsewhere), cmn5.023, d0058-12.004/13.001/13.003 (docs/text_unshown.tsv). inkbox: booksel centred
+    (work/qa/inkbox.txt).
+  - **Round-4 visual QA** (manifest re-inited on 167e3b14: 2,724 sheets, chunks work/qa/chunks_r4, 74 chunks,
+    `ls work/qa/chunks_r4/*.txt | xargs -P 6 -n 1 python -X utf8 tools/review.py visual`, log work/qa/vqa_r4.log).
+    Issues so far: FA-debate lines (they advance on their own) shown whole only briefly / cut in the capture:
+    **fixed in the working tree** by eboot.TYPE_DELAY (reveal delay per glyph Slow 6->3, Mid 3->1; FA forces Mid);
+    seen in work/qa/scratch_t90 (0212 "I'm sorry..." now whole). That is a code change: after all round-4 fixes,
+    rebuild, regen, full re-tour (`tour.py --entries --cover` + the m-rounds' `--missing` lists, or a fresh
+    textcover + `--missing`), re-init, review changed sheets. Other issues: 0222 one-word last line, 0270 Tama
+    break, extras_story_play text x 45 vs JP 70 (story viewer window: MSG_X0 moved all windows 10 px left),
+    0073m286 credits banner line wider than its brush.
   - **Next:** after it: the JP twin of the entry jobs (`tour.py 72-420:e --iso rom/hayate_np.iso --out
     work/qa/tour_jp_dlg --jobs 6`: `A-B:e` runs only the entries), copy tour_r4 sheets into work/qa/tour/sheets, `--mash 70` set into sheets_m70,
     `qa_gate.py init ... --build`, review changed sheets (`tools/review.py visual`), recheck_r3.tsv for round-3

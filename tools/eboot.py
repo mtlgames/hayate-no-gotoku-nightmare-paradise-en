@@ -191,6 +191,13 @@ MSG_X0 = ("lwc1 $f3, 0x64fc($v0)", "lwc1 $f3, 0x61d8($v0)")
 BOOKSEL_X_SITE = 0x08889540
 BOOKSEL_X = ("lwc1 $f12, 0x5f2c($s5)", "lwc1 $f12, 0x51d0($s5)")
 
+# Dialogue reveal speed: R3 (0x088C30DC) gets the frames to wait after each glyph from 0x088B4900(window+4, speed):
+# Slow 6, Mid 3, Fast 0 (system data +0x18; R3 turns Fast into Mid while window state 7, the FA debate, is on). English
+# runs ~2x the JP glyph count, so FA lines (which advance on their own) typed late and stayed whole only a few frames
+# (visual QA round 4: 0211-0214, 0413, 0415). Halved: Slow 3, Mid 1, the JP reading pace again.
+TYPE_DELAY = [(0x088B4918, "addiu $v0, $zero, 6", "addiu $v0, $zero, 3"),     # Slow
+              (0x088B492C, "addiu $v0, $zero, 3", "addiu $v0, $zero, 1")]     # Mid (and Fast in FA debates)
+
 
 # Instruction words the build may rewrite, by runtime address. Written out here on purpose, apart from patch(): romcheck
 # checks every logged write against allowed_ranges(), so a write at a wrong address fails even when its original bytes
@@ -205,6 +212,7 @@ CODE_SITES = [
     0x088AA5A4, 0x088AA608, 0x088AA65C,          # options: the volume rows' "Low" x (OPT_LOW_SITES)
     MSG_X0_SITE,                                 # dialogue window line start x (MSG_X0)
     BOOKSEL_X_SITE,                              # book select rows' x (BOOKSEL_X)
+    0x088B4918, 0x088B492C,                      # dialogue reveal delay per glyph (TYPE_DELAY)
 ]
 OPT_LOW_SITES = (0x088AA5A4, 0x088AA608, 0x088AA65C)
 OPT_LOW_X = 0x089398B8   # .rodata float -10.0
@@ -516,6 +524,7 @@ def patch(elf, widths):
     words += [(site, "mtc1 $zero, $f12", f"lwc1 $f12, {OPT_LOW_X - 0x08940000:#x}($s4)") for site in OPT_LOW_SITES]
     words.append((MSG_X0_SITE, *MSG_X0))
     words.append((BOOKSEL_X_SITE, *BOOKSEL_X))
+    words += TYPE_DELAY
     for site, n in TICKERS.items():
         if f"{site:08x}" not in CAPS_OFF and "all" not in CAPS_OFF:
             words.append((site, "addiu $a1, $zero, 0x40", f"addiu $a1, $zero, {n:#x}"))
