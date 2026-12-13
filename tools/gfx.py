@@ -71,6 +71,74 @@ PAUSE_HDR = [((248, 48, 80, 24), "Menu"), ((248, 72, 80, 24), "Items"), ((152, 8
 for _n in range(22, 29):
     SPECS[f"data_{_n:04d}_003_1"] = [{"rect": r, "text": t, "size": 16, "align": "left"} for r, t in PAUSE_HDR]
 
+# Title logo (data 0001 sub 0, tools/logo.py). Image 5 = the whole logo after the intro; the intro's pieces: 6 =
+# ハヤテの / ごとく / ! / ! chunks (layout records in sub 1 cut exactly these rects), 10 = their white flash shapes,
+# 9 = navy line-2 silhouette under the castle, white line 2 and a white !!, 11-13 = one sprite per letter of
+# ナイトメアパラダイス (rects = each letter's ink), relettered with a piece of "Nightmare Paradise" each.
+_CLR = {"under": "clear"}
+# image 5's rows 104+ are opaque sky (drawn under the logo's last line): letters there are painted over with the
+# sky's own row colours (columns 0-78 hold no lettering).
+SPECS["data_0001_000_5"] = [dict(_CLR, rect=(0, 0, 512, 104), art="none"),
+                            dict(rect=(78, 104, 402, 64), art="none", under="rows", ref=(0, 78)),
+                            dict(rect=(48, 2, 384, 164), art="full")]
+# image 7: the JP logo's "Hayate the combat butler" / "2nd season" sprites: the English title says it already.
+SPECS["data_0001_000_7"] = [dict(_CLR, rect=(0, 0, 256, 32), art="none")]
+# image 14: the title screen's legal lines; line 1 ©畑健二郎/小学館・白皇学院生徒会・テレビ東京 (Konami line kept).
+COPYRIGHT = "©Kenjiro Hata/Shogakukan, Hakuo Academy Student Council, TV Tokyo"
+# Boot splash (data 0000 images 1 and 2): the same line in red on white; image 2 has the short form.
+SPECS["data_0000_1"] = [{"rect": (82, 114, 346, 21), "text": COPYRIGHT, "size": 12, "weight": "medium",
+                         "align": "left", "squeeze": True, "sample": "lum", "swap": True, "ring": 0}]
+SPECS["data_0000_2"] = [{"rect": (115, 114, 160, 21), "text": "©Kenjiro Hata/Shogakukan", "size": 12,
+                         "weight": "medium", "align": "left", "sample": "lum", "swap": True, "ring": 0}]
+SPECS["data_0001_000_14"] = [{"rect": (0, 2, 256, 17), "text": COPYRIGHT, "size": 10, "weight": "medium",
+                              "squeeze": True}]
+SPECS["data_0001_000_6"] = [dict(_CLR, rect=(1, 1, 222, 78), art="line1a"),
+                            dict(_CLR, rect=(1, 81, 150, 70), art="line1b_stack"),
+                            dict(_CLR, rect=(153, 81, 46, 70), art="bang"),
+                            dict(_CLR, rect=(201, 81, 46, 70), art="bang")]
+SPECS["data_0001_000_10"] = [dict(_CLR, rect=(0, 0, 256, 54), art="line1a_white"),
+                             dict(_CLR, rect=(0, 54, 124, 50), art="none"),
+                             dict(_CLR, rect=(124, 54, 132, 50), art="line1b_white")]
+SPECS["data_0001_000_9"] = [dict(_CLR, rect=(0, 30, 314, 50), art="line2_navy"),
+                            dict(_CLR, rect=(0, 81, 306, 55), art="line2_white")]
+_PIECES = {11: [((2, 1, 44, 46), "Ni"), ((51, 1, 33, 31), "gh"), ((51, 33, 35, 31), "tm"), ((90, 2, 36, 38), "ar")],
+           12: [((60, 5, 33, 32), "e"), ((0, 4, 56, 49), "Pa"), ((97, 3, 30, 28), "ra")],
+           13: [((2, 3, 37, 43), "di"), ((40, 32, 15, 16), ""), ((43, 2, 33, 30), "s"), ((81, 4, 39, 42), "e")]}
+# Extras screen titles on the swirl banner (image 1 or 2 of data 0057-0062, top centre) and the sound/anime list tab
+# labels キャラクター / アニメーション (BGM, VOICE are English already).
+EXTRAS_TITLE = {"data_0057_000_2": ((164, 3, 152, 30), "Extras"), "data_0058_000_1": ((172, 3, 140, 30), "Sound Gallery"),
+                "data_0059_000_1": ((166, 3, 150, 30), "Story Gallery"),
+                "data_0061_000_1": ((154, 3, 176, 30), "Animation Gallery"),
+                "data_0062_000_1": ((166, 3, 150, 30), "CG Gallery")}
+for _k, (_r, _t) in EXTRAS_TITLE.items():
+    SPECS[_k] = [{"rect": _r, "text": _t, "size": 17 if len(_t) < 16 else 16, "inpaint": True, "smooth": 300,
+                  "sample": "lum"}]
+for _k in ("data_0058_000_1", "data_0061_000_1"):
+    SPECS[_k] += [{"rect": (0, 96, 86, 15), "text": "Characters", "size": 11, "weight": "medium", "align": "left"},
+                  {"rect": (0, 112, 86, 15), "text": "Animation", "size": 11, "weight": "medium", "align": "left"}]
+SPECS["data_0058_000_6"] = [{"rect": (18, 1, 76, 18), "text": "Characters", "size": 11, "weight": "medium",
+                             "inpaint": True, "smooth": 200, "sample": "lum"}]
+
+# Story gag sign 見せられないよ！ (data 0020 sub 48 small, sub 50 large): red on the white card, two lines.
+_SIGN = {"fill": (215, 60, 95, 255), "outline": (215, 60, 95, 255), "ring": 0}   # flat card white under
+SPECS["data_0020_050_0"] = [dict(_SIGN, rect=(121, 83, 115, 38), text="Can't show", size=20),  # between the hands
+                            dict(_SIGN, rect=(121, 121, 115, 38), text="you this!", size=20),
+                            dict(_SIGN, rect=(236, 84, 5, 16), text=" ", size=20),     # れ's tail, ！ by the hand
+                            dict(_SIGN, rect=(236, 124, 8, 36), text=" ", size=20)]
+SPECS["data_0020_048_0"] = [dict(_SIGN, rect=(60, 39, 57, 20), text="Can't show", size=10),
+                            dict(_SIGN, rect=(60, 59, 57, 21), text="you this!", size=10)]
+
+# The logo on art: title menu background, the 8 tinted loading screens (data2 0374-0381; each palette is one tint,
+# so the palette map tints the logo too), the save-slot pictures' banner (data 0064-0069 image 1, y 80+).
+SPECS["data_0003_000_1"] = [dict(rect=(22, 8, 186, 100), art="full", under="inpaint")]
+for _n in range(374, 382):
+    SPECS[f"data2_{_n:04d}_0"] = [dict(rect=(304, 148, 168, 98), art="full", under="inpaint", opacity=0.8)]
+for _n in range(64, 70):
+    SPECS[f"data_{_n:04d}_000_1"] = [dict(rect=(4, 82, 120, 68), art="full", under="inpaint", opacity=0.85)]
+for _n, _ps in _PIECES.items():
+    SPECS[f"data_0001_000_{_n}"] = [dict(_CLR, rect=r, letters=t) if t else dict(_CLR, rect=r, art="none")
+                                    for r, t in _ps]
+
 for _n in (3, 4):  # data 0004 = the same title PAC (subs 0-8 identical)
     SPECS[f"data_{_n:04d}_000_0"] = (
         [{"rect": (x, y, 88, 24), "text": t, "size": 15, "align": "left"} for t, (x, y), _ in TITLE_MENU]
@@ -125,9 +193,17 @@ def put_tth(archives, name, new):
     archives[a][f] = text.data_pac_join(d, subs)
 
 
-def _coverage(size, text, weight, w, h, align="center", dx=0, dy=0):
-    """-> fill coverage (h x w floats) of text centred in a w x h box (OVER-sampled, then averaged down)."""
+def _coverage(size, text, weight, w, h, align="center", dx=0, dy=0, squeeze=False):
+    """-> fill coverage (h x w floats) of text centred in a w x h box (OVER-sampled, then averaged down).
+    squeeze: text wider than the box (less 4 px) is narrowed sideways to fit (legal lines)."""
     font = ImageFont.truetype(str(FONT[weight]), size * OVER)
+    tw = font.getlength(text) / OVER
+    if squeeze and tw > w - 4:
+        wide, _ = _coverage(size, text, weight, int(tw) + 6, h, "center", 0, dy)
+        im = Image.fromarray((wide * 255).astype(np.uint8)).resize((w - 2, h), Image.LANCZOS)
+        out = np.zeros((h, w), np.float32)
+        out[:, 1:w - 1] = np.asarray(im, dtype=np.float32) / 255
+        return out, font
     im = Image.new("L", (w * OVER, h * OVER), 0)
     x = {"center": w * OVER / 2, "left": 2 * OVER, "right": (w - 2) * OVER}[align] + dx * OVER
     anchor = {"center": "mm", "left": "lm", "right": "rm"}[align]
@@ -207,8 +283,42 @@ def _sample(pal, boxes):
     return pal[fill], pal[out]
 
 
+def _art_rect(pal, idx, w, spec):
+    """`art` spec: composite an RGBA picture (tools/logo.py ART[name](w, h), or logo.letters for `letters`) into
+    spec's rect over: see-through (`under: clear`), diffusion from the rect border (`inpaint`), or the old pixels
+    (`keep`, the default: the picture covers them only where it has ink)."""
+    import logo
+    x0, y0, rw, rh = spec["rect"]
+    full = np.frombuffer(bytes(idx), dtype=np.uint8).reshape(-1, w).copy()
+    box = full[y0:y0 + rh, x0:x0 + rw]
+    colours = np.array(pal, dtype=np.float32)
+    pv = np.concatenate([colours[:, :3] * colours[:, 3:4] / 255, colours[:, 3:4]], axis=-1)  # premultiplied
+    if spec.get("letters"):
+        colour = spec.get("colour")
+        if colour is None:      # the JP sprite's commonest opaque colour
+            ops = box[np.array([pal[i][3] > 200 for i in range(len(pal))])[box]]
+            colour = pal[np.bincount(ops).argmax()][:3]
+        pic = logo.letters(spec["letters"], tuple(int(c) for c in colour), rw, rh)
+    else:
+        pic = logo.ART[spec["art"]](rw, rh)
+    p = np.asarray(pic, dtype=np.float32)
+    alpha = p[..., 3] / 255 * spec.get("opacity", 1)
+    def rows():     # each row = its median colour over columns `ref` (x0, x1) of the texture: a vertical gradient
+        ref = pv[full[y0:y0 + rh, spec["ref"][0]:spec["ref"][1]]]
+        return np.broadcast_to(np.median(ref, axis=1)[:, None, :], (rh, rw, 4))
+    under = {"clear": lambda: np.zeros((rh, rw, 4)), "inpaint": lambda: _diffuse(pv[box], smooth=400),
+             "keep": lambda: pv[box], "rows": rows}[spec.get("under", "keep")]()
+    want = np.concatenate([p[..., :3] * alpha[..., None] + under[..., :3] * (1 - alpha[..., None]),
+                           (alpha * 255 + under[..., 3] * (1 - alpha))[..., None]], axis=-1)
+    d = ((want.reshape(-1, 1, 4) - pv[None]) ** 2).sum(-1)
+    full[y0:y0 + rh, x0:x0 + rw] = d.argmin(1).astype(np.uint8).reshape(rh, rw)
+    return full.reshape(-1).tobytes()
+
+
 def letter(pal, idx, w, spec):
     """Letter spec's rect, or each of its glyph cells (`cells`: see _cell_layout)."""
+    if spec.get("art") or spec.get("letters"):
+        return _art_rect(pal, idx, w, spec)
     if not spec.get("cells"):
         return _letter_rect(pal, idx, w, spec)
     cw, ch = spec.get("cw", 24), spec.get("ch", 24)
@@ -220,9 +330,9 @@ def letter(pal, idx, w, spec):
     return idx
 
 
-def _diffuse(px):
+def _diffuse(px, smooth=0):
     """Fill a box (h x w x 4) from its 1 px border inward: each unknown pixel takes the mean of its known
-    4-neighbours, ring by ring (typeset.inpaint's diffusion, whole box)."""
+    4-neighbours, ring by ring (typeset.inpaint's diffusion, whole box); then `smooth` harmonic steps."""
     h, w, _ = px.shape
     cur = px.astype(np.float64).copy()
     known = np.zeros((h, w), bool)
@@ -240,6 +350,12 @@ def _diffuse(px):
         new = ~known & (n > 0)
         cur[new] = acc[new] / n[new][:, None]
         known |= new
+    if smooth:      # harmonic fill (Jacobi steps on the inside): no streaks from bright border pixels (stars)
+        inside = np.zeros((h, w), bool)
+        inside[1:-1, 1:-1] = True
+        for _ in range(smooth):
+            avg = (np.roll(cur, 1, 0) + np.roll(cur, -1, 0) + np.roll(cur, 1, 1) + np.roll(cur, -1, 1)) / 4
+            cur[inside] = avg[inside]
     return cur
 
 
@@ -264,14 +380,14 @@ def _letter_rect(pal, idx, w, spec):
     cov = spec.get("cov")
     if cov is None:
         cov, _ = _coverage(spec["size"], spec["text"], spec.get("weight", "bold"), rw, rh,
-                           spec.get("align", "center"), spec.get("dx", 0), spec.get("dy", 0))
+                           spec.get("align", "center"), spec.get("dx", 0), spec.get("dy", 0), spec.get("squeeze", False))
     ring = _ring(cov, spec.get("ring", 1)) if spec.get("ring", 1) else cov
     a_fill, a_ring = cov, ring * (1 - cov)
     alpha = a_fill + a_ring
     rgb = (fill[None, None, :3] * a_fill[..., None] + edge[None, None, :3] * a_ring[..., None])
     pv = np.concatenate([colours[:, :3] * colours[:, 3:4] / 255, colours[:, 3:4]], axis=-1)  # premultiplied
     if spec.get("inpaint"):     # text on art: diffuse the rect's border pixels inward (premultiplied RGBA)
-        under = _diffuse(pv[box])
+        under = _diffuse(pv[box], smooth=spec.get("smooth", 0))
     else:                       # flat: the background index
         under = np.broadcast_to(pv[bg], (rh, rw, 4))
     # composite over the background (premultiplied), then nearest palette entry
@@ -294,7 +410,8 @@ def edit(tth_bytes, image, specs):
     pal = [tuple(d[p + 4 * i:p + 4 * i + 4]) for i in range(pal_len // 4)]
     idx = tth.decode(bytes(d))[image][5]
     # one fill/outline per texture for its plain rect labels, sampled over all of them
-    plain = [s for s in specs if not s.get("cells") and s.get("sample") != "lum" and not s.get("fill")]
+    plain = [s for s in specs if not s.get("cells") and s.get("sample") != "lum" and not s.get("fill")
+             and not s.get("art") and not s.get("letters")]
     if plain:
         full = np.frombuffer(bytes(idx), dtype=np.uint8).reshape(-1, w)
         fill, edge = _sample(pal, [full[y:y + rh, x:x + rw] for x, y, rw, rh in (s["rect"] for s in plain)])

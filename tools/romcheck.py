@@ -35,7 +35,7 @@ import sfo  # noqa: E402
 import text  # noqa: E402
 
 ARCHES = sorted({"data"} | {t[0] for t in gfx.targets()})    # archives the build may change
-CHANGED_OK = {build.EBOOT_PATH, build.SFO_PATH, lba.ISO_DATA + "cmn.bin"} | {lba.ISO_DATA + a + ".lba" for a in ARCHES}
+CHANGED_OK = {build.EBOOT_PATH, build.SFO_PATH, build.ICON_PATH, lba.ISO_DATA + "cmn.bin"} | {lba.ISO_DATA + a + ".lba" for a in ARCHES}
 
 
 def iso_files(path):

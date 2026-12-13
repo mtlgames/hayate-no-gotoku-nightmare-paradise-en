@@ -23,6 +23,7 @@ import fit  # noqa: E402
 import gfx  # noqa: E402
 import iso9660  # noqa: E402
 import lba  # noqa: E402
+import logo  # noqa: E402
 import marker as marker_mod  # noqa: E402
 import sfo  # noqa: E402
 import text  # noqa: E402
@@ -31,6 +32,7 @@ ORIG = ROOT / "rom" / "hayate_np.iso"
 OUT = ROOT / "build" / "hayate_np_en.iso"
 EBOOT_PATH = eboot.EBOOT_PATH
 SFO_PATH = "PSP_GAME/PARAM.SFO"
+ICON_PATH = "PSP_GAME/ICON0.PNG"    # XMB icon: the English logo (tools/logo.py)
 
 
 def reader(iso):
@@ -112,6 +114,8 @@ def build(out=OUT, repack_all=False, iso=ORIG, edits=True, marker=None, qa=None)
         writes_log(out).write_text(eboot.writes_text(), encoding="utf-8")
     if title is not None:
         repl[SFO_PATH] = sfo.set_str(text.iso_file(SFO_PATH, iso), "TITLE", title)
+    if edits:
+        repl[ICON_PATH] = logo.icon0(text.iso_file(ICON_PATH, iso))
     iso9660.patch(str(iso), str(out), repl)
     return sorted(repl)
 
