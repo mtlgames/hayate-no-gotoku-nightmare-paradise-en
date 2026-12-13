@@ -31,7 +31,7 @@
    "speaker": "Hayate",
    "voice": 6092,
    "jp": "残酷な運命なんか\nいらないんですけど……ん？",
-   "en": "I could do without the cruel fate, thanks...\nHm?"
+   "en": "I could do without the cruel fate,\nthanks... Hm?"
   },
   {
    "id": "0361.004",
@@ -43,7 +43,7 @@
    "id": "0361.005",
    "form": "msg",
    "jp": "（ま、まさか、犯人は\nあの三人なのか？）",
-   "en": "(D-Don't tell me the culprits are those\nthree?)"
+   "en": "(D-Don't tell me the culprits are\nthose three?)"
   },
   {
    "id": "0361.006",
@@ -431,7 +431,7 @@
    "speaker": "Hayate",
    "voice": 6106,
    "jp": "と、とにかく、皆さん逃げましょう！\n早く、僕に捕まってください！",
-   "en": "A-Anyway, everyone, let's\nrun! Hurry, hold on to me!"
+   "en": "A-Anyway, everyone, let's run!\nHurry, hold on to me!"
   },
   {
    "id": "0361.056",

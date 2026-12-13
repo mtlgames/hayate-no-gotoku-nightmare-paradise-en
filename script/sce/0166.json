@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "やっぱり、睨んだ通り、\n狂言だったわけですか……",
-   "en": "So it was a staged prank after\nall, just as I suspected..."
+   "en": "So it was a staged prank after all,\njust as I suspected..."
   },
   {
    "id": "0166.001",
@@ -121,7 +121,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ところで、他のみなさんは？\nもう種明かしは済んだのですし、\nそろそろ姿を見せても……。",
-   "en": "By the way, where's everyone\nelse? The trick's been revealed, so\nit's about time they came out..."
+   "en": "By the way, where's everyone else?\nThe trick's been revealed,\nso it's about time they came out..."
   },
   {
    "id": "0166.016",
@@ -272,14 +272,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まさか、お嬢様まで失踪！？\nはははは！　冗談ですよね？\n僕達を驚かせようと……。",
-   "en": "Don't tell me milady has disappeared\ntoo?! Hahaha! You're kidding,\nright? You're trying to surprise us..."
+   "en": "Don't tell me milady has disappeared too?!\nHahaha! You're kidding, right?\nYou're trying to surprise us..."
   },
   {
    "id": "0166.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "呼ばれて飛び出て、\nジャジャジャジャーンって、\n出てくるんですよね？",
-   "en": "She's going to pop out going \"You\nrang? Ta-da-da-daaah!\", right?"
+   "en": "She's going to pop out going \"You rang?\nTa-da-da-daaah!\", right?"
   },
   {
    "id": "0166.037",
@@ -341,7 +341,7 @@
    "speaker": "(narrator/system)",
    "voice": 3301,
    "jp": "とりあえず３分待ってみたが、\n何も起こらなかった。",
-   "en": "They waited three minutes for\nnow, but nothing happened."
+   "en": "They waited three minutes for now,\nbut nothing happened."
   },
   {
    "id": "0166.045",

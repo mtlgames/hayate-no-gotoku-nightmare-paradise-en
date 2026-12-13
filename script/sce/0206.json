@@ -112,7 +112,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "クラウスさんなら、\n何か知っているかもしれません。\nちょっと話を聞いてみます。",
-   "en": "Klaus-san might know\nsomething. I'll go ask him."
+   "en": "Klaus-san might know something.\nI'll go ask him."
   },
   {
    "id": "0206.011",
@@ -157,7 +157,7 @@
    "speaker": "Klaus?",
    "voice": 3713,
    "jp": "何度も警告したはずだ。\nこの城は呪われていると。",
-   "en": "I warned you time and\nagain. This castle is cursed."
+   "en": "I warned you time and again.\nThis castle is cursed."
   },
   {
    "id": "0206.017",
@@ -395,7 +395,7 @@
    "id": "0206.048",
    "form": "msg",
    "jp": "（周辺の農村の風景でしょうか？）",
-   "en": "(Is it a landscape of the surrounding farm\nvillages?)"
+   "en": "(Is it a landscape of the surrounding\nfarm villages?)"
   }
  ]
 }

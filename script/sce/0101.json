@@ -147,7 +147,7 @@
    "speaker": "Hinagiku",
    "voice": 2011,
    "jp": "そんなのでごまかせると思ってるの！\nいいから、ここを開けなさい！",
-   "en": "You think that's going to fool\nanyone?! Just open this door!"
+   "en": "You think that's going to fool anyone?!\nJust open this door!"
   },
   {
    "id": "0101.019",
@@ -342,7 +342,7 @@
    "speaker": "Nagi",
    "voice": 2028,
    "jp": "問題ない。\n何せボス戦だからな。\n３対１でも少ないくらいだ。",
-   "en": "No problem. It's a boss battle, after\nall. Three on one is hardly enough."
+   "en": "No problem. It's a boss battle, after all.\nThree on one is hardly enough."
   },
   {
    "id": "0101.044",
@@ -468,7 +468,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いくら相手が桂先生とはいえ、\n流石にこれは可哀想かも。\n助け舟を出すべきかな？）",
-   "en": "(Even if it's Ms.\nKatsura, this might be a little cruel.\nShould I throw her a lifeline?)"
+   "en": "(Even if it's Ms. Katsura, this\nmight be a little cruel.\nShould I throw her a lifeline?)"
   }
  ]
 }

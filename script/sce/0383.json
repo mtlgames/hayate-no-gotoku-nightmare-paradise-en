@@ -61,7 +61,7 @@
    "speaker": "Saki?",
    "voice": 6675,
    "jp": "あら、ハヤテさん。\nハヤテさんもチラシをどうぞ。\nレンタル半額になりますよ。",
-   "en": "Oh, Hayate-san. Please take a flyer\ntoo. You'll get half off rentals."
+   "en": "Oh, Hayate-san. Please take a flyer too.\nYou'll get half off rentals."
   },
   {
    "id": "0383.006",
@@ -204,7 +204,7 @@
    "speaker": "Nagi",
    "voice": 6668,
    "jp": "ハヤテ、お前に勝ち目はないぞ。\nその地図をこちらに渡すのだ。",
-   "en": "Hayate, you have no chance of\nwinning. Hand over that map."
+   "en": "Hayate, you have no chance of winning.\nHand over that map."
   },
   {
    "id": "0383.025",

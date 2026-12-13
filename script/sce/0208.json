@@ -45,7 +45,7 @@
    "speaker": "Isumi",
    "voice": 3807,
    "jp": "ハヤテ様……\n真っ暗で\n何も見えません。",
-   "en": "Hayate-sama... It is pitch\ndark. I cannot see anything."
+   "en": "Hayate-sama... It is pitch dark.\nI cannot see anything."
   },
   {
    "id": "0208.002",
@@ -187,7 +187,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何がですか？",
-   "en": "What is?"
+   "en": "What doesn't?"
   },
   {
    "id": "0208.021",

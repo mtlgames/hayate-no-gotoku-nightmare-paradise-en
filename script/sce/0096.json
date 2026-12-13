@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれ？\n石の床と壁……\nここは？",
-   "en": "H-Huh? Stone floors and\nwalls... Where is this?"
+   "en": "H-Huh? Stone floors and walls...\nWhere is this?"
   },
   {
    "id": "0096.001",
@@ -278,7 +278,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そうか、\nお嬢様が大活躍して、\n魔王を倒せばハッピーエンドなんだな。）",
-   "en": "(I see. If milady gets to shine and\ndefeats the Demon Lord, that's the\nhappy ending.)"
+   "en": "(I see. If milady gets to shine and defeats\nthe Demon Lord,\nthat's the happy ending.)"
   },
   {
    "id": "0096.037",
@@ -376,7 +376,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……\n普段から良く着られている\nお洋服に見えますが……。",
-   "en": "Um... It looks like the outfit you always\nwear..."
+   "en": "Um... It looks like the outfit you\nalways wear..."
   },
   {
    "id": "0096.050",
@@ -446,7 +446,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、お嬢様。\n変身の時に一瞬裸になるのは、\nはしたないですよ。",
-   "en": "But, Milady, being naked for an instant\nduring the transformation is rather\nunladylike."
+   "en": "But, Milady, being naked for an instant\nduring the transformation is\nrather unladylike."
   },
   {
    "id": "0096.059",
@@ -635,7 +635,7 @@
    "speaker": "Nagi",
    "voice": 1892,
    "jp": "武装が重くて歩けん。\nナントカしてくれ。",
-   "en": "This armor's too heavy to walk\nin. Do something about it."
+   "en": "This armor's too heavy to walk in.\nDo something about it."
   },
   {
    "id": "0096.084",
@@ -643,7 +643,7 @@
    "speaker": "(narrator/system)",
    "voice": 1900,
    "jp": "武装神姫ナギは特別設定です。\n本家武装神姫とは、\nあんまり関わりありません。",
-   "en": "Busou Shinki Nagi is a special\nedition. She has little to do\nwith the real Busou Shinki."
+   "en": "Busou Shinki Nagi is a special edition.\nShe has little to do with the real\nBusou Shinki."
   },
   {
    "id": "0096.085",

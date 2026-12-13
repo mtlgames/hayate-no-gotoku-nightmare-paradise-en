@@ -30,7 +30,7 @@
    "speaker": "Nagi",
    "voice": 3380,
    "jp": "ま、マリア！？\nだ、抱きつくな！\nく、苦しいっ！",
-   "en": "M-Maria?! D-Don't hug\nme! I-I can't breathe!"
+   "en": "M-Maria?! D-Don't hug me!\nI-I can't breathe!"
   },
   {
    "id": "0173.004",
@@ -188,7 +188,7 @@
    "speaker": "Sakuya",
    "voice": 3424,
    "jp": "サプライズにはならへん\nかったけど、マリアさんのために頑張った\nことに変わりはないやろ。",
-   "en": "It wasn't much of a surprise,\nbut ya still worked hard for\nMaria-san. That ain't changed."
+   "en": "It wasn't much of a surprise,\nbut ya still worked hard for Maria-san.\nThat ain't changed."
   },
   {
    "id": "0173.024",
@@ -303,7 +303,7 @@
    "speaker": "Isumi",
    "voice": 3433,
    "jp": "どうやら、私とハヤテさま\nにしか見えないようですけれども。",
-   "en": "It seems only you and I can see it,\nHayate-sama."
+   "en": "It seems only you and I can see\nit, Hayate-sama."
   },
   {
    "id": "0173.039",
@@ -348,7 +348,7 @@
    "speaker": "Isumi",
    "voice": 3436,
    "jp": "あの霊はどうやら\n押し付けられた借金を返済するため\nこのお城の執事となったようです。",
-   "en": "It seems that spirit became this castle's\nbutler to repay a debt that was forced\nupon him."
+   "en": "It seems that spirit became this castle's\nbutler to repay a debt that was\nforced upon him."
   },
   {
    "id": "0173.045",
@@ -423,7 +423,7 @@
    "speaker": "Isumi",
    "voice": 3440,
    "jp": "私が迷子にならないように\nですよね？　ハヤテさま。",
-   "en": "It is so that I do not get\nlost, is it not? Hayate-sama."
+   "en": "It is so that I do not get lost,\nis it not? Hayate-sama."
   },
   {
    "id": "0173.055",

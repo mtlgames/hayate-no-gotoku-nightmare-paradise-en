@@ -145,7 +145,7 @@
    "speaker": "Ayumu",
    "voice": 3397,
    "jp": "ヒナさんがそんなミスを！？\nなぜだかニヤニヤが\n止まらないよー。",
-   "en": "Hina-san made a mistake like that?!\nFor some reason I can't stop grinning,\nI guess!"
+   "en": "Hina-san made a mistake like that?!\nFor some reason I can't stop\ngrinning, I guess!"
   },
   {
    "id": "0174.019",
@@ -223,7 +223,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "違うんですっ……頭が痛いっ。\nフラフラする……だんだん視界が\nぼやけて……えっ？　えぇっ！？",
-   "en": "It's not that... My head hurts.\nI'm all woozy... My vision's\ngetting blurry... Huh? Whaaat?!"
+   "en": "It's not that... My head hurts.\nI'm all woozy... My vision's getting\nblurry... Huh? Whaaat?!"
   },
   {
    "id": "0174.029",
@@ -289,7 +289,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "逃げろって言われても、\nブレーキが壊れててっ！",
-   "en": "Even if you tell me to get\naway, the brakes are broken!"
+   "en": "Even if you tell me to get away,\nthe brakes are broken!"
   },
   {
    "id": "0174.038",

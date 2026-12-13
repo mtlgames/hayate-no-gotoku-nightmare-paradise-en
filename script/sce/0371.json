@@ -377,7 +377,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、もう追手が迫ってます。\n選択の余地はありませんよ！",
-   "en": "But our pursuers are closing\nin. We have no choice!"
+   "en": "But our pursuers are closing in.\nWe have no choice!"
   },
   {
    "id": "0371.049",
@@ -533,7 +533,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ずいぶん流されてしまいましたね\n……って、ああっ！？",
-   "en": "We got carried pretty far\ndownstream... Wait, ah?!"
+   "en": "We got carried pretty far downstream...\nWait, ah?!"
   },
   {
    "id": "0371.069",
@@ -548,7 +548,7 @@
    "speaker": "Ayumu",
    "voice": 6359,
    "jp": "こ、これは！？　もしかして\nあれが遺跡じゃないかなっ！？",
-   "en": "Wh-What's this?! Could that\nbe... the ruins, maybe?!"
+   "en": "Wh-What's this?! Could that be...\nthe ruins, maybe?!"
   },
   {
    "id": "0371.071",

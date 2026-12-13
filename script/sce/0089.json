@@ -528,7 +528,7 @@
    "speaker": "Isumi",
    "voice": 351,
    "jp": "はい、ハヤテさまは\n『執事の飾り』です。",
-   "en": "Yes. Hayate-sama is a true\nmodel... butler figurine."
+   "en": "Yes. Hayate-sama is a true model...\nbutler figurine."
   },
   {
    "id": "0089.068",
@@ -587,7 +587,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……なぜだろう、\nそこはかとなく、不安が……\nやっぱり一緒に行くべきだったかな。",
-   "en": "...Why do I have this vague sense of\nunease...? Maybe I should've gone with\nthem after all."
+   "en": "...Why do I have this vague\nsense of unease...? Maybe I should've\ngone with them after all."
   },
   {
    "id": "0089.076",
@@ -994,7 +994,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様……じゃない……。",
-   "en": "You're not... Milady..."
+   "en": "You're not... milady..."
   },
   {
    "id": "0089.129",
@@ -1430,7 +1430,7 @@
    "speaker": "Sakuya",
    "voice": 489,
    "jp": "内容が想像できるような、\nできんような……。",
-   "en": "I can kinda picture what it's\nabout... or maybe I can't..."
+   "en": "I can kinda picture what it's about...\nor maybe I can't..."
   },
   {
    "id": "0089.186",

@@ -20,7 +20,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それにしても、ここは\nなにかのアトラクション施設かな？",
-   "en": "Still, is this some kind of amusement\nfacility?"
+   "en": "Still, is this some kind of\namusement facility?"
   },
   {
    "id": "0317.003",
@@ -64,7 +64,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お、お嬢様！\nそれにクラウスさんも……\nどうしたんですか？",
-   "en": "M-Milady! And Klaus-san\ntoo... What's going on?"
+   "en": "M-Milady! And Klaus-san too...\nWhat's going on?"
   },
   {
    "id": "0317.009",
@@ -198,7 +198,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さぁ、世紀の大研究者として\nこの実験を成し遂げましょう！！",
-   "en": "Now, as the greatest\nresearcher of the century, let\nus complete this experiment!!"
+   "en": "Now, as the greatest researcher\nof the century, let us complete\nthis experiment!!"
   },
   {
    "id": "0317.027",
@@ -257,7 +257,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ダメだ……\n意識が遠の…い……て………",
-   "en": "It's no use... I'm... losing...\nconscious...ness..."
+   "en": "It's no use... I'm...\nlosing... conscious...ness..."
   },
   {
    "id": "0317.035",
@@ -633,7 +633,7 @@
    "speaker": "Nagi",
    "voice": 5347,
    "jp": "このままでは、万博の開催も\n危ぶまれるからな……",
-   "en": "At this rate, the World's Fair may not even\nopen..."
+   "en": "At this rate,\nthe World's Fair may not even open..."
   },
   {
    "id": "0317.085",

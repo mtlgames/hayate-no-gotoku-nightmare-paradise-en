@@ -54,7 +54,7 @@
    "speaker": "Hinagiku",
    "voice": 6555,
    "jp": "この遺跡には、まだ探していない\n通路がいくつもあるはず。\n片っ端から探してみましょう。",
-   "en": "There must be lots of passages in\nthese ruins we haven't searched\nyet. Let's check every single one."
+   "en": "There must be lots of passages in these\nruins we haven't searched yet.\nLet's check every single one."
   },
   {
    "id": "0375.007",
@@ -122,7 +122,7 @@
    "speaker": "Nagi",
    "voice": 6562,
    "jp": "マリアはどこかへ行ってしまったし、\nヒナギクはあのハムスターと一緒に\n張り切っているし……。",
-   "en": "Maria has wandered off somewhere,\nand Hinagiku is all fired up with that\nHamster..."
+   "en": "Maria has wandered off somewhere,\nand Hinagiku is all fired up with\nthat Hamster..."
   },
   {
    "id": "0375.016",
@@ -204,7 +204,7 @@
    "speaker": "(narrator/system)",
    "voice": 6565,
    "jp": "―その頃、\n問題のハムスターはというと……。",
-   "en": "—Meanwhile, as for the Hamster in\nquestion..."
+   "en": "—Meanwhile, as for the Hamster\nin question..."
   },
   {
    "id": "0375.027",

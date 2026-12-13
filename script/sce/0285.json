@@ -46,7 +46,7 @@
    "speaker": "Yukiji?",
    "voice": 7446,
    "jp": "まったく……たるんでるぞ\n罰として、今夜は飲みに行くからね！",
-   "en": "Honestly... you're getting\nsloppy. As punishment, we're\ngoing drinking tonight!"
+   "en": "Honestly... you're getting sloppy.\nAs punishment,\nwe're going drinking tonight!"
   },
   {
    "id": "0285.003",
@@ -143,7 +143,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "怪盗義賊団の件は\nどうなったんですか！？",
-   "en": "What happened with the Phantom Thieves\ncase?!"
+   "en": "What happened with\nthe Phantom Thieves case?!"
   },
   {
    "id": "0285.016",
@@ -225,7 +225,7 @@
    "id": "0285.026",
    "form": "msg",
    "jp": "ビルの名前が彫られている\n彫ってある字は……\nんー、わからないな……。",
-   "en": "The building's name is carved\nhere. The carved letters say...\nHmm, I can't make it out..."
+   "en": "The building's name is carved here.\nThe carved letters say...\nHmm, I can't make it out..."
   },
   {
    "id": "0285.027",

@@ -377,7 +377,7 @@
    "speaker": "Ayumu",
    "voice": 5919,
    "jp": "んー、この警備の状況だと\n部外者は犯行しづらいとは思うかな……",
-   "en": "Hmm, with security like this, I think it'd\nbe hard for an outsider to pull it off,\nmaybe..."
+   "en": "Hmm, with security like this,\nI think it'd be hard for an outsider to\npull it off, maybe..."
   },
   {
    "id": "0352.047",
@@ -525,7 +525,7 @@
    "id": "0352.066",
    "form": "msg",
    "jp": "（いろいろと、展示物に関する説明が\n書かれているみたいですね）",
-   "en": "(Looks like there are all kinds of\nexplanations of the exhibits written\nhere.)"
+   "en": "(Looks like there are all kinds of\nexplanations of the exhibits\nwritten here.)"
   },
   {
    "id": "0352.067",

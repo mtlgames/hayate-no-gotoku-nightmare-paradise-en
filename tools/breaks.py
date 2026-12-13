@@ -23,6 +23,7 @@ import fit  # noqa: E402
 # purpose: prepositions and conjunctions at a line end are ordinary English and were not flagged.
 WEAK = {"i", "a", "an", "the", "my", "your", "kind", "sort", "no", "all", "oh", "i'm", "i'll", "i've", "i'd",
         "mr.", "ms.", "mrs.", "dr."}
+TITLES = {"mr.", "ms.", "mrs.", "dr.", "st."}
 STUB = 6  # batches.STUB
 END = re.compile(r"[.!?…~♪)」』]+[\"']?$")
 
@@ -34,6 +35,8 @@ def toks(word):
 def break_cost(prev, nxt):
     """Penalty for a break between word prev (ends a line) and nxt (starts the next)."""
     p = toks(prev)
+    if p in TITLES:
+        return 80                                  # "Ms. / Katsura": a title is not a sentence end
     if END.search(prev):
         return -40                                 # after a sentence end: best
     if prev.endswith((",", ";", ":", "—", "--")):
@@ -72,7 +75,24 @@ def weak_breaks(en, box=None, widths=None):
         w = a.split()
         if len(w) >= 2 and END.search(w[-2]) and not END.search(w[-1]):
             out.append(f"{w[-2]} {w[-1]} /")
+    for a, b in zip(lines, lines[1:]):
+        if stranded_end(a, b):
+            out.append(f"/ {b.split()[0]} (sentence end)")
+    if orphan(lines):
+        out.append(f"/ {lines[-1].strip()} (one-word last line)")
     return out
+
+
+def stranded_end(a, b):
+    """A sentence's last word pushed to the start of the next line: "I beg / ye. Forever..." (round-3 visual QA)."""
+    wa, wb = a.split(), b.split()
+    return (len(wa) >= 1 and len(wb) >= 2 and END.search(wb[0]) and toks(wb[0]) not in TITLES
+            and not END.search(wa[-1]) and not wa[-1].endswith((",", ";", ":", "—", "--")))
+
+
+def orphan(lines):
+    """One word alone on the last line under a fuller line: "...of the whole tennis / court..."."""
+    return len(lines) >= 2 and len(lines[-1].split()) == 1 and len(lines[-2].split()) >= 3
 
 
 def rebreak(en, box, widths):
@@ -102,6 +122,12 @@ def rebreak(en, box, widths):
                     cost += 60
                 if early(rows[i], rows[i + 1], i, box, widths):
                     cost += 30
+                if stranded_end(rows[i], rows[i + 1]):
+                    cost += 70
+            if orphan(rows):
+                cost += 55
+            if k > 1:                              # a one-word line anywhere ("me, / whenever...", "Hayate, / ...")
+                cost += 55 * sum(len(r.split()) == 1 for r in rows[:-1])
             if best is None or cost < best[0]:
                 best = (cost, "\n".join(rows))
     return best[1] if best else None

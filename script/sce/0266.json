@@ -53,7 +53,7 @@
    "speaker": "Sakuya",
    "voice": 4785,
    "jp": "ハヤテ、そのお札を\n伊澄さんに投げるんや！\nお札を使ってこの状況を打破できるはずや！",
-   "en": "Hayate, throw that talisman to\nIsumi-san! She oughta be able\nto break outta this with it!"
+   "en": "Hayate, throw that talisman to Isumi-san!\nShe oughta be able to break outta this\nwith it!"
   },
   {
    "id": "0266.007",
@@ -128,7 +128,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "なんだかんだ言っても\n助かりましたね。\n伊澄さん、お怪我はないですか？",
-   "en": "Whatever else, we made it\nout. Isumi-san, are you hurt?"
+   "en": "Whatever else, we made it out.\nIsumi-san, are you hurt?"
   },
   {
    "id": "0266.017",

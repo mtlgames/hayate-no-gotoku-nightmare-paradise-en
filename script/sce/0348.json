@@ -520,7 +520,7 @@
    "speaker": "Sakuya",
    "voice": 5902,
    "jp": "持ち主の女怪盗はこの服を着て\n９９９回の盗みに成功しましたが\n１０００回目で失敗……",
-   "en": "\"Its owner, a female phantom\nthief, pulled off 999 heists in this\noutfit, but failed on the 1000th...\""
+   "en": "\"Its owner, a female phantom thief,\npulled off 999 heists in this outfit,\nbut failed on the 1000th...\""
   },
   {
    "id": "0348.066",
@@ -528,7 +528,7 @@
    "speaker": "Sakuya",
    "voice": 5903,
    "jp": "その悔しさが取り憑いて\n呪いの服になりました……やて",
-   "en": "\"...and her bitter regret possessed\nit, turning it into a cursed\ngarment.\" That's what it says."
+   "en": "\"...and her bitter regret possessed it,\nturning it into a cursed garment.\"\nThat's what it says."
   },
   {
    "id": "0348.067",
@@ -603,7 +603,7 @@
    "speaker": "Sakuya",
    "voice": 5908,
    "jp": "怪盗は盗む事こそが生き甲斐やしな。\nうーん、難しい事はわからへんけど、\nよく見ると、何かの発信器やなこれ。",
-   "en": "Stealing's what a phantom thief lives\nfor. I dunno the tricky stuff, but it\nlooks like some kinda transmitter."
+   "en": "Stealing's what a phantom thief lives for.\nI dunno the tricky stuff,\nbut it looks like some kinda transmitter."
   },
   {
    "id": "0348.077",
@@ -616,7 +616,7 @@
    "id": "0348.078",
    "form": "msg",
    "jp": "（いろいろと、展示物に関する説明が\n書かれているみたいですね）",
-   "en": "(Looks like there are all kinds of\nexplanations of the exhibits written\nhere.)"
+   "en": "(Looks like there are all kinds of\nexplanations of the exhibits\nwritten here.)"
   },
   {
    "id": "0348.079",

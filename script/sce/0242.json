@@ -53,7 +53,7 @@
    "speaker": "Hinagiku",
    "voice": 4374,
    "jp": "ちがうわよ。\n手にマメができないように\nテーピングをしてるのよ。",
-   "en": "No, silly. I'm taping my hands so I don't get\nblisters."
+   "en": "No, silly. I'm taping my hands so I don't\nget blisters."
   },
   {
    "id": "0242.004",
@@ -158,7 +158,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あれ、ヒナギクさんがいない……。\nどこに行っちゃったんだろう……）",
-   "en": "(Huh, Hinagiku-san's\ngone... Where did she go...?)"
+   "en": "(Huh, Hinagiku-san's gone...\nWhere did she go...?)"
   },
   {
    "id": "0242.018",

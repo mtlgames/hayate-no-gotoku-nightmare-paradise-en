@@ -100,7 +100,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……マリアさん？\nどうしたんですか、こんなところで。\n何か見つかったんですか？",
-   "en": "...Maria-san? What are you doing\nhere? Did you find something?"
+   "en": "...Maria-san? What are you doing here?\nDid you find something?"
   },
   {
    "id": "0184.010",
@@ -138,7 +138,7 @@
    "speaker": "Maria",
    "voice": 3550,
    "jp": "……特に何かが\nあるわけではないんです。\nただ、楽しそうだなと思って……。",
-   "en": "...There's nothing in particular about\nit. I just thought they looked happy..."
+   "en": "...There's nothing in particular about it.\nI just thought they looked happy..."
   },
   {
    "id": "0184.015",

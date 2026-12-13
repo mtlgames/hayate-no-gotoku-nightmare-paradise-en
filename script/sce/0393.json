@@ -258,7 +258,7 @@
    "speaker": "Ayumu",
    "voice": 6740,
    "jp": "せっかく遺跡の前まで来たのに\n……一歩も中に入れないなんて\nひどすぎないかな〜っ！？",
-   "en": "We came all the way to the ruins...\nand we can't even set one foot\ninside? Isn't that way too mean?!"
+   "en": "We came all the way to the ruins...\nand we can't even set one foot inside?\nIsn't that way too mean?!"
   },
   {
    "id": "0393.032",
@@ -561,7 +561,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6799,
    "jp": "しかも、生け贄用の衣装まで\n喜んで受け取ってくれるとはな。",
-   "en": "And they even took the sacrificial outfit\nhappily."
+   "en": "And they even took the sacrificial\noutfit happily."
   },
   {
    "id": "0393.071",
@@ -599,7 +599,7 @@
    "id": "0393.075",
    "form": "msg",
    "jp": "（いかにも、遺跡って感じですね。\nここに秘宝があるのかな……。）",
-   "en": "(These really look like proper\nruins. Is the treasure here...?)"
+   "en": "(These really look like proper ruins.\nIs the treasure here...?)"
   },
   {
    "id": "0393.076",

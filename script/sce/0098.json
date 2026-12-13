@@ -68,7 +68,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（この西沢さんは\nお嬢様の夢の中の存在、本物じゃない）",
-   "en": "(This Nishizawa-san exists in milady's\ndream. She's not the real one.)"
+   "en": "(This Nishizawa-san exists in\nmilady's dream. She's not the real one.)"
   },
   {
    "id": "0098.009",
@@ -91,7 +91,7 @@
    "speaker": "Nagi",
    "voice": 1933,
    "jp": "ええい！\n何をまごまごしておるのだ！\nこうなったら私がやる！",
-   "en": "Gah! What are you dithering\nabout?! Fine, then I'll do it!"
+   "en": "Gah! What are you dithering about?!\nFine, then I'll do it!"
   },
   {
    "id": "0098.012",
@@ -200,7 +200,7 @@
    "speaker": "(narrator/system)",
    "voice": 1943,
    "jp": "モンスターはおどろきとまどっている。\n先制攻撃のチャーンス！",
-   "en": "The monster is stunned and\nconfused. A chance for a first strike!"
+   "en": "The monster is stunned and confused.\nA chance for a first strike!"
   },
   {
    "id": "0098.026",
@@ -223,7 +223,7 @@
    "speaker": "Nagi",
    "voice": 1940,
    "jp": "ヤツの前まで、押していってくれ。\n重くて動けん",
-   "en": "Push me over in front of\nher. It's too heavy to move."
+   "en": "Push me over in front of her.\nIt's too heavy to move."
   },
   {
    "id": "0098.029",

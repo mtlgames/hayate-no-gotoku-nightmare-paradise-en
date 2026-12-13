@@ -411,7 +411,7 @@
    "speaker": "Maria",
    "voice": 2713,
    "jp": "ええ。クラウス司祭には、\n見つかりませんでしたと素直に言います。\nそれでは、私はこれで……。",
-   "en": "Yes. I'll just tell Father Klaus\nhonestly that I couldn't find\nit. Well then, I'll be going..."
+   "en": "Yes. I'll just tell Father Klaus honestly\nthat I couldn't find it.\nWell then, I'll be going..."
   },
   {
    "id": "0155.052",
@@ -483,7 +483,7 @@
    "speaker": "Maria",
    "voice": 2716,
    "jp": "そんなはずありません。\nもう一回かけてあげます。\n『痛いの痛いの飛んでけー！』",
-   "en": "That can't be. I'll cast it\nagain. \"Pain, pain, go away!\""
+   "en": "That can't be. I'll cast it again.\n\"Pain, pain, go away!\""
   },
   {
    "id": "0155.061",
@@ -515,7 +515,7 @@
    "speaker": "(narrator/system)",
    "voice": 2756,
    "jp": "ハヤテは宝箱を開けた。\nビキニアーマーを手に入れた。",
-   "en": "Hayate opened the treasure\nchest. Obtained the Bikini Armor."
+   "en": "Hayate opened the treasure chest.\nObtained the Bikini Armor."
   },
   {
    "id": "0155.065",

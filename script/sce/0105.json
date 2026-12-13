@@ -67,7 +67,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とはいえ、\nやっぱり戦うのは僕なんだろうな。\nお嬢様は僕が守らないと！）",
-   "en": "(Still, I bet I'm the one who'll end up\nfighting. I have to protect milady!)"
+   "en": "(Still, I bet I'm the one who'll end\nup fighting. I have to protect milady!)"
   },
   {
    "id": "0105.009",
@@ -182,7 +182,7 @@
    "speaker": "Nagi",
    "voice": 2154,
    "jp": "どうやら、ラスボスは私だ。\nさあ、私と戦え！\nハヤテ！",
-   "en": "It seems the final boss is\nme. Now, fight me, Hayate!"
+   "en": "It seems the final boss is me.\nNow, fight me, Hayate!"
   }
  ]
 }

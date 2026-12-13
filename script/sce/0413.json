@@ -389,7 +389,7 @@
    "speaker": "Ayumu",
    "voice": 7202,
    "jp": "うまく行きすぎると思ってたら、\n最後にちゃんとオチが\nあったんだね……。",
-   "en": "I figured things were going too\nwell. So there was a punchline\nwaiting at the end after all..."
+   "en": "I figured things were going too well.\nSo there was a punchline waiting at\nthe end after all..."
   },
   {
    "id": "0413.049",
@@ -483,7 +483,7 @@
    "id": "0413.060",
    "form": "msg",
    "jp": "（……あ、あれ、\n通路の床が元に戻ってる？）",
-   "en": "(...Huh? The floor of the passage is back to\nnormal?)"
+   "en": "(...Huh? The floor of the passage is back\nto normal?)"
   },
   {
    "id": "0413.061",
@@ -551,7 +551,7 @@
    "speaker": "Hayate",
    "voice": 7238,
    "jp": "秘宝の間に戻りましょう。\n西沢さんが待ってます！",
-   "en": "Let's go back to the treasure\nchamber. Nishizawa-san is waiting!"
+   "en": "Let's go back to the treasure chamber.\nNishizawa-san is waiting!"
   },
   {
    "id": "0413.070",

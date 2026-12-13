@@ -30,7 +30,7 @@
    "speaker": "Nagi",
    "voice": 3380,
    "jp": "ま、マリア！？\nだ、抱きつくな！\nく、苦しいっ！",
-   "en": "M-Maria?! D-Don't hug\nme! I-I can't breathe!"
+   "en": "M-Maria?! D-Don't hug me!\nI-I can't breathe!"
   },
   {
    "id": "0171.004",
@@ -171,7 +171,7 @@
    "speaker": "Ayumu",
    "voice": 3397,
    "jp": "ヒナさんがそんなミスを！？\nなぜだかニヤニヤが\n止まらないよー。",
-   "en": "Hina-san made a mistake like that?!\nFor some reason I can't stop grinning,\nI guess!"
+   "en": "Hina-san made a mistake like that?!\nFor some reason I can't stop\ngrinning, I guess!"
   },
   {
    "id": "0171.022",
@@ -330,7 +330,7 @@
    "speaker": "Hinagiku",
    "voice": 3403,
    "jp": "わ、私から手を握ったりするわけ\nないじゃないっ！？",
-   "en": "Wh-Why would I ever be the one to hold\nyour hand?!"
+   "en": "Wh-Why would I ever be the one\nto hold your hand?!"
   },
   {
    "id": "0171.043",

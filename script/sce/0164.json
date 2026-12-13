@@ -7,7 +7,7 @@
    "speaker": "Ayumu",
    "voice": 3183,
    "jp": "よーし！\n次は南棟だねっ！\n行こう、ハヤテ君！",
-   "en": "Alright! The South Wing is\nnext! Let's go, Hayate-kun!"
+   "en": "Alright! The South Wing is next!\nLet's go, Hayate-kun!"
   },
   {
    "id": "0164.001",
@@ -374,7 +374,7 @@
    "speaker": "Nagi",
    "voice": 3225,
    "jp": "床にも何もなかったぞ。\n争った形跡すらない。",
-   "en": "There was nothing on the floor\neither. Not even signs of a struggle."
+   "en": "There was nothing on the floor either.\nNot even signs of a struggle."
   },
   {
    "id": "0164.049",
@@ -662,7 +662,7 @@
    "speaker": "Maria",
    "voice": 3215,
    "jp": "残るはお前たちだけ。\nこれが最後の警告だ。\n城から立ち去るべし……。",
-   "en": "\"Only you remain. This is the final\nwarning. Leave the castle...\""
+   "en": "\"Only you remain. This is the final warning.\nLeave the castle...\""
   },
   {
    "id": "0164.087",

@@ -53,7 +53,7 @@
    "speaker": "Nagi",
    "voice": 2465,
    "jp": "どこかに入り口があるはずだ！\n探すぞ、ハヤテ！",
-   "en": "There must be an entrance\nsomewhere! Let's find it, Hayate!"
+   "en": "There must be an entrance somewhere!\nLet's find it, Hayate!"
   },
   {
    "id": "0146.004",
@@ -151,7 +151,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あれは伊澄さんと西沢さん……\nまた、やってるのか？）",
-   "en": "(That's Isumi-san and\nNishizawa-san... Are they at it again?)"
+   "en": "(That's Isumi-san and Nishizawa-san...\nAre they at it again?)"
   },
   {
    "id": "0146.017",

@@ -44,7 +44,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、伊澄さんはいないみたいだ……\n他をあたってみるか……",
-   "en": "But Isumi-san doesn't seem to be\nhere... I'll try somewhere else..."
+   "en": "But Isumi-san doesn't seem to be here...\nI'll try somewhere else..."
   },
   {
    "id": "0336.003",
@@ -81,7 +81,7 @@
    "speaker": "Isumi",
    "voice": 5687,
    "jp": "そうでした、私としたことが\nついつい惹かれてしまって……",
-   "en": "That is right. How careless of\nme. I was simply drawn in..."
+   "en": "That is right. How careless of me.\nI was simply drawn in..."
   },
   {
    "id": "0336.008",
@@ -183,7 +183,7 @@
    "id": "0336.021",
    "form": "msg",
    "jp": "（いろいろと、展示物に関する説明が\n書かれているみたいですね）",
-   "en": "(Looks like there are all kinds of\nexplanations of the exhibits written\nhere.)"
+   "en": "(Looks like there are all kinds of\nexplanations of the exhibits\nwritten here.)"
   },
   {
    "id": "0336.022",

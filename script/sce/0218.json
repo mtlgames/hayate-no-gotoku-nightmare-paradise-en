@@ -31,7 +31,7 @@
    "speaker": "Maria",
    "voice": 4018,
    "jp": "意外に素直な犯人ですね……。\nまさか本当に姿を現すとは……。",
-   "en": "What an unexpectedly obliging\nculprit... I never thought he'd\nactually show himself..."
+   "en": "What an unexpectedly obliging culprit...\nI never thought he'd actually\nshow himself..."
   },
   {
    "id": "0218.004",
@@ -39,7 +39,7 @@
    "speaker": "Hayate",
    "voice": 3975,
    "jp": "ダメモトで言ってみた\nつもりだったんですけど……。",
-   "en": "I only said it on the off\nchance it might work..."
+   "en": "I only said it on the off chance\nit might work..."
   },
   {
    "id": "0218.005",
@@ -313,7 +313,7 @@
    "id": "0218.039",
    "form": "msg",
    "jp": "（こ、ここはいったい……？\n僕は本当に死んだ……のか？）",
-   "en": "(Wh-Where on earth am\nI...? Did I really... die?)"
+   "en": "(Wh-Where on earth am I...?\nDid I really... die?)"
   },
   {
    "id": "0218.040",

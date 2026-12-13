@@ -74,7 +74,7 @@
    "speaker": "Maria",
    "voice": 1052,
    "jp": "いえ、今、誰かの声が聞こえました……\nそう、この声……",
-   "en": "Oh, I just heard someone's\nvoice... Yes, this voice..."
+   "en": "Oh, I just heard someone's voice...\nYes, this voice..."
   },
   {
    "id": "0074.010",
@@ -272,7 +272,7 @@
    "speaker": "Maria",
    "voice": 1064,
    "jp": "いえ、そんな事言われましても……\nそうですね……うーん……",
-   "en": "Well, even if you ask me\nthat... Let me see... Hmm..."
+   "en": "Well, even if you ask me that...\nLet me see... Hmm..."
   },
   {
    "id": "0074.035",
@@ -1064,7 +1064,7 @@
    "speaker": "Mikage?",
    "voice": 950,
    "jp": "ぬしは、わちきが認めたんじゃ、\nわちきの物語の主として。",
-   "en": "I have chosen ye, boy, to\nbe the lead of my story."
+   "en": "I have chosen ye, boy,\nto be the lead of my story."
   },
   {
    "id": "0074.134",
@@ -1072,7 +1072,7 @@
    "speaker": "Mikage?",
    "voice": 789,
    "jp": "じゃから、一緒におってくりゃれ。\nずっと一緒に……。",
-   "en": "So stay with me, I beg\nye. Forever, together..."
+   "en": "So stay with me, I beg ye.\nForever, together..."
   },
   {
    "id": "0074.135",
@@ -1136,7 +1136,7 @@
    "speaker": "Maria",
    "voice": 1091,
    "jp": "ですけど……\nあなたにもいるはずですよ。\n現実で好きな人、心配してる人が。",
-   "en": "But... you must have someone\ntoo. Someone in the real world\nyou love, who worries about you."
+   "en": "But... you must have someone too.\nSomeone in the real world you love,\nwho worries about you."
   },
   {
    "id": "0074.143",
@@ -1352,7 +1352,7 @@
    "speaker": "Mikage?",
    "voice": 804,
    "jp": "『全部……外に出たいって……もっと、\nもっと……いろんな事がしてみたいって……\n私の想い……』",
-   "en": "\"All of them... wanting to go\noutside... wanting to try more\nand more things... my feelings...\""
+   "en": "\"All of them... wanting to go outside...\nwanting to try more and more things...\nmy feelings...\""
   },
   {
    "id": "0074.170",
@@ -1456,7 +1456,7 @@
    "speaker": "Mikage?",
    "voice": 814,
    "jp": "『……物語は物語……本当じゃないもの。』",
-   "en": "\"...Stories are just\nstories... They aren't real.\""
+   "en": "\"...Stories are just stories...\nThey aren't real.\""
   },
   {
    "id": "0074.183",
@@ -1592,7 +1592,7 @@
    "speaker": "Mikage?",
    "voice": 827,
    "jp": "だから、一緒におってくりゃれ……。\nずっと、ずっと……",
-   "en": "So stay with me, I beg\nye... Forever and ever..."
+   "en": "So stay with me, I beg ye...\nForever and ever..."
   },
   {
    "id": "0074.200",
@@ -1792,7 +1792,7 @@
    "speaker": "Hayate",
    "voice": 912,
    "jp": "あの、冷たい、ていうか苦しいです……\n早く、出して………！",
-   "en": "Um, it's cold, or rather, I can't\nbreathe... Let me out, quick...!"
+   "en": "Um, it's cold, or rather, I can't breathe...\nLet me out, quick...!"
   },
   {
    "id": "0074.225",
@@ -2064,7 +2064,7 @@
    "speaker": "Mikage?",
    "voice": 847,
    "jp": "『寂しくて泣いていた私を\nいつも心配してくれてた、執事のじいや……』",
-   "en": "\"The old butler who always worried about\nme, whenever I cried because I was\nlonely...\""
+   "en": "\"The old butler who always\nworried about me,\nwhenever I cried because I was lonely...\""
   },
   {
    "id": "0074.259",
@@ -2136,7 +2136,7 @@
    "speaker": "Maria",
    "voice": 1115,
    "jp": "……夢の物語、楽しかったですよ。\n私と同じ想いがあふれてました。",
-   "en": "...Your dream stories were\nfun. They were overflowing\nwith the same feelings I have."
+   "en": "...Your dream stories were fun.\nThey were overflowing with the same\nfeelings I have."
   },
   {
    "id": "0074.268",

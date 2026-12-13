@@ -182,7 +182,7 @@
    "speaker": "Izumi?",
    "voice": 6368,
    "jp": "ふふふふふ〜。\nどうするつもりかって？\n聞きたい？　聞きたい？",
-   "en": "Hehehehe~. What are we going to\ndo? Wanna know? Wanna know?"
+   "en": "Hehehehe~. What are we going to do?\nWanna know? Wanna know?"
   },
   {
    "id": "0370.024",
@@ -374,7 +374,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あの〜、すみません、\nもう少しマシな例はないでしょうか。\n猿はちょっと……。",
-   "en": "...Um, excuse me, but isn't there a nicer\ncomparison? A monkey is a bit..."
+   "en": "...Um, excuse me, but isn't there\na nicer comparison? A monkey is a bit..."
   },
   {
    "id": "0370.049",
@@ -474,7 +474,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ずいぶん流されてしまいましたね\n……って、ああっ！？",
-   "en": "We got carried pretty far\ndownstream... Wait, ah?!"
+   "en": "We got carried pretty far downstream...\nWait, ah?!"
   },
   {
    "id": "0370.062",
@@ -489,7 +489,7 @@
    "speaker": "Ayumu",
    "voice": 6359,
    "jp": "こ、これは！？　もしかして\nあれが遺跡じゃないかなっ！？",
-   "en": "Wh-What's this?! Could that\nbe... the ruins, maybe?!"
+   "en": "Wh-What's this?! Could that be...\nthe ruins, maybe?!"
   },
   {
    "id": "0370.064",

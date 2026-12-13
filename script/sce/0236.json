@@ -96,7 +96,7 @@
    "speaker": "Sakuya",
    "voice": 4347,
    "jp": "まぁ、ナギをその気にさすんは\n難しいやろうな……。",
-   "en": "Well, gettin' Nagi in the mood is gonna be\ntough..."
+   "en": "Well, gettin'\nNagi in the mood is gonna be tough..."
   },
   {
    "id": "0236.010",
@@ -229,7 +229,7 @@
    "id": "0236.027",
    "form": "msg",
    "jp": "ここからだと\nテニスコート全体がよく見えるな……。",
-   "en": "From here I can see the whole tennis\ncourt..."
+   "en": "From here I can see\nthe whole tennis court..."
   },
   {
    "id": "0236.028",

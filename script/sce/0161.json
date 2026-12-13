@@ -104,7 +104,7 @@
    "speaker": "Hinagiku",
    "voice": 3034,
    "jp": "ようこそ、三千院家ご一行様。",
-   "en": "Welcome, honored guests of the Sanzenin\nfamily."
+   "en": "Welcome, honored guests of\nthe Sanzenin family."
   },
   {
    "id": "0161.014",
@@ -212,7 +212,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ご心配おかけして、すみません。\nでも、本当に大丈夫です！\n僕の体は頑丈ですし！",
-   "en": "Sorry to worry you. But I'm really\nfine! My body's tough, after all!"
+   "en": "Sorry to worry you. But I'm really fine!\nMy body's tough, after all!"
   },
   {
    "id": "0161.028",
@@ -472,7 +472,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……それなら、僕も手伝いますよ。\n僕の仕事でもありますから！",
-   "en": "...In that case, I'll help\ntoo. It's my job as well!"
+   "en": "...In that case, I'll help too.\nIt's my job as well!"
   },
   {
    "id": "0161.062",

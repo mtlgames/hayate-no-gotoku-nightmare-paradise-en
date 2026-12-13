@@ -104,7 +104,7 @@
    "speaker": "Klaus?",
    "voice": 3670,
    "jp": "……非常事態だと？\nどういうことだ？",
-   "en": "...An emergency, you\nsay? What do you mean?"
+   "en": "...An emergency, you say?\nWhat do you mean?"
   },
   {
    "id": "0193.011",
@@ -349,7 +349,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おかしいな、どこに行ったんだろう？\nって、まさか……！",
-   "en": "That's strange, where did she\ngo? Wait, don't tell me...!"
+   "en": "That's strange, where did she go?\nWait, don't tell me...!"
   },
   {
    "id": "0193.044",

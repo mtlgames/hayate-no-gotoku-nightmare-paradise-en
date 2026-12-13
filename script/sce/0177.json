@@ -313,7 +313,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えぇっ！？\n確かに聞こえたんですけど……\nまさか……亡霊！？",
-   "en": "Whaaat?! I definitely heard\nit... Don't tell me... a ghost?!"
+   "en": "Whaaat?! I definitely heard it...\nDon't tell me... a ghost?!"
   },
   {
    "id": "0177.039",
@@ -468,7 +468,7 @@
    "id": "0177.059",
    "form": "msg",
    "jp": "（周辺の農村の風景でしょうか？）",
-   "en": "(Is it a landscape of the surrounding farm\nvillages?)"
+   "en": "(Is it a landscape of the surrounding\nfarm villages?)"
   }
  ]
 }

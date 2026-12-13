@@ -113,7 +113,7 @@
    "speaker": "Maria",
    "voice": 3497,
    "jp": "この先は行き止まりのようです。\n引き返しますか？",
-   "en": "It looks like this is a dead\nend. Shall we turn back?"
+   "en": "It looks like this is a dead end.\nShall we turn back?"
   },
   {
    "id": "0179.013",
@@ -171,7 +171,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ？　ここの壁だけ\n音の響きが違います。",
-   "en": "Huh? Only this part of the wall sounds\ndifferent."
+   "en": "Huh? Only this part of the wall\nsounds different."
   },
   {
    "id": "0179.021",

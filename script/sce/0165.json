@@ -129,7 +129,7 @@
    "speaker": "Maria",
    "voice": 3248,
    "jp": "怒ってません！\n考えごとをしていただけです！\nまったくもう、ハヤテ君は……。",
-   "en": "I'm not angry! I was just\nthinking! Honestly, Hayate-kun..."
+   "en": "I'm not angry! I was just thinking!\nHonestly, Hayate-kun..."
   },
   {
    "id": "0165.017",
@@ -365,7 +365,7 @@
    "speaker": "Nagi",
    "voice": 3256,
    "jp": "窓にも何もなかったぞ。\n指紋くらいあるかも知れんが、\n調べる道具などないしな。",
-   "en": "There was nothing at the window\neither. There might be fingerprints,\nbut we have no tools to check for them."
+   "en": "There was nothing at the window either.\nThere might be fingerprints,\nbut we have no tools to check for them."
   },
   {
    "id": "0165.048",
@@ -661,7 +661,7 @@
    "speaker": "Maria",
    "voice": 3215,
    "jp": "残るはお前たちだけ。\nこれが最後の警告だ。\n城から立ち去るべし……。",
-   "en": "\"Only you remain. This is the final\nwarning. Leave the castle...\""
+   "en": "\"Only you remain. This is the final warning.\nLeave the castle...\""
   },
   {
    "id": "0165.087",

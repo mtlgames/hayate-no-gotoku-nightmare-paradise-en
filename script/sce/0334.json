@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず\n万博会場に来てはみたけど……",
-   "en": "Well, I came to the fairgrounds for now,\nbut..."
+   "en": "Well, I came to the fairgrounds\nfor now, but..."
   },
   {
    "id": "0334.001",
@@ -146,7 +146,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええと……ぜ、ぜんぜん\n万博じゃないんですけど……",
-   "en": "Um... Th-This isn't a World's Fair at all,\nthough..."
+   "en": "Um... Th-This isn't a World's Fair at\nall, though..."
   },
   {
    "id": "0334.017",
@@ -192,7 +192,7 @@
    "speaker": "Nagi",
    "voice": 5731,
    "jp": "当然、まずは\n私の一押しのパビリオンだ！",
-   "en": "Naturally, to my top-recommended pavilion\nfirst!"
+   "en": "Naturally, to my top-recommended\npavilion first!"
   },
   {
    "id": "0334.023",
@@ -231,14 +231,14 @@
    "speaker": "Nagi",
    "voice": 5734,
    "jp": "名付けて……メカニカルデストロイ・\nアンジェリーナ８号なのだ！",
-   "en": "I call it... Mechanical Destroy Angelina No.\n8!"
+   "en": "I call it...\nMechanical Destroy Angelina No. 8!"
   },
   {
    "id": "0334.028",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様らしいというか……\nでも、形がエイトとは……\n嫌な予感がする……）",
-   "en": "(That's so like milady... But shaped like\nEight... I have a bad\nfeeling about this...)"
+   "en": "(That's so like milady...\nBut shaped like Eight...\nI have a bad feeling about this...)"
   },
   {
    "id": "0334.029",
@@ -383,7 +383,7 @@
    "speaker": "Nagi",
    "voice": 5744,
    "jp": "この者がロボットの\n開発主任の桂先生だ\n詳しい事はなんでも……",
-   "en": "This is the robot's chief developer, Ms.\nKatsura. For details, anything you..."
+   "en": "This is the robot's chief developer,\nMs. Katsura. For details, anything you..."
   },
   {
    "id": "0334.047",
@@ -398,7 +398,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ！！　そ、そんな……\n桂先生、一応、主任じゃ……",
-   "en": "Whaaat?! B-But... Ms.\nKatsura, you're the chief, technically..."
+   "en": "Whaaat?! B-But... Ms. Katsura, you're\nthe chief, technically..."
   },
   {
    "id": "0334.049",
@@ -421,7 +421,7 @@
    "speaker": "Yukiji?",
    "voice": 5776,
    "jp": "そーいうわけだからー\nあんたたち、やっといて。",
-   "en": "So yeah, that's how it\nis. You girls handle it."
+   "en": "So yeah, that's how it is.\nYou girls handle it."
   },
   {
    "id": "0334.052",
@@ -452,7 +452,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "と、とにかく、聞き込み聞き込み！\nえっと、皆さん！",
-   "en": "A-Anyway, time to ask\naround! Um, everyone!"
+   "en": "A-Anyway, time to ask around!\nUm, everyone!"
   },
   {
    "id": "0334.056",

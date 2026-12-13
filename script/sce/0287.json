@@ -37,7 +37,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず、桂先生に\nまだ怪盗義賊団は来ていないことを\n報告しにいこう……。",
-   "en": "For now, I'll go report to Ms.\nKatsura that the Phantom Thieves\nhaven't shown up yet..."
+   "en": "For now, I'll go report to Ms. Katsura that\nthe Phantom Thieves haven't shown\nup yet..."
   },
   {
    "id": "0287.002",
@@ -125,7 +125,7 @@
    "speaker": "Yukiji?",
    "voice": 7462,
    "jp": "甘い！　そんなのお見通しよ！\n最新鋭の警備システム解禁！！",
-   "en": "Too naive! I saw that coming a mile away!\nActivate the state-of-the-art security\nsystem!!"
+   "en": "Too naive! I saw that coming a mile away!\nActivate the state-of-the-art\nsecurity system!!"
   },
   {
    "id": "0287.013",
@@ -249,7 +249,7 @@
    "speaker": "Sakuya",
    "voice": 4971,
    "jp": "捕まえてええで……\nギブアップや……\nみんな捕まってしもうた……",
-   "en": "Go ahead and arrest me... I give\nup... Everybody got caught..."
+   "en": "Go ahead and arrest me... I give up...\nEverybody got caught..."
   },
   {
    "id": "0287.029",
@@ -332,7 +332,7 @@
    "speaker": "Sakuya",
    "voice": 4977,
    "jp": "せやな！　ほな、行くで！\nウチの助けをみんな待ってるんや！",
-   "en": "Yeah, you're right! Okay, let's go!\nEverybody's waitin' for me to come save\n'em!"
+   "en": "Yeah, you're right! Okay, let's go!\nEverybody's waitin'\nfor me to come save 'em!"
   },
   {
    "id": "0287.040",

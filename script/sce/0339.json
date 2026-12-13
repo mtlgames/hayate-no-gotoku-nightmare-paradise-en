@@ -294,7 +294,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ぼ、僕はただの探偵助手で……",
-   "en": "Huh? W-Well, I'm just a detective's\nassistant..."
+   "en": "Huh? W-Well, I'm just\na detective's assistant..."
   },
   {
    "id": "0339.036",
@@ -355,7 +355,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうなんです……\n伊澄さんを見失ってしまって……\n探しているところなんです……",
-   "en": "That's right... I lost sight of\nIsumi-san... so I'm looking for her now..."
+   "en": "That's right... I lost sight of Isumi-san...\nso I'm looking for her now..."
   },
   {
    "id": "0339.044",
@@ -363,7 +363,7 @@
    "speaker": "Hinagiku",
    "voice": 5795,
    "jp": "そ、そうだったの……\nハヤテ君もいろいろ大変なのね……",
-   "en": "I-I see... You've got your hands full too,\nHayate-kun..."
+   "en": "I-I see... You've got your hands full\ntoo, Hayate-kun..."
   },
   {
    "id": "0339.045",

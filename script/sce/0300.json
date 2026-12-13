@@ -153,7 +153,7 @@
    "speaker": "Ayumu",
    "voice": 5027,
    "jp": "伊澄さん、はっきり言いすぎかな……",
-   "en": "Isumi-san, isn't that a little too blunt,\nmaybe...?"
+   "en": "Isumi-san, isn't that a little too\nblunt, maybe...?"
   },
   {
    "id": "0300.020",
@@ -441,7 +441,7 @@
    "speaker": "Sakuya",
    "voice": 5076,
    "jp": "お、さっそくロープが降りてきた\nさすが、今のゲームは親切やな\nもう助かったやないか！",
-   "en": "Oh, a rope's comin' down\nalready! Games these days sure\nare considerate. We're saved!"
+   "en": "Oh, a rope's comin' down already!\nGames these days sure are considerate.\nWe're saved!"
   },
   {
    "id": "0300.058",
@@ -703,7 +703,7 @@
    "speaker": "Sakuya",
    "voice": 5088,
    "jp": "だって、ウチらは\nこれからも、怪盗と警察官や……\n一緒には行かれへんて",
-   "en": "'Cause from here on, we're still a phantom\nthief and a cop... We can't go together."
+   "en": "'Cause from here on, we're still\na phantom thief and a cop...\nWe can't go together."
   },
   {
    "id": "0300.092",

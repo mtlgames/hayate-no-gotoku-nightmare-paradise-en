@@ -69,14 +69,14 @@
    "speaker": "Sakuya",
    "voice": 4918,
    "jp": "当てずっぽうで言ってみただけや！\nまぁ、がんばりや！　人生いろいろや！",
-   "en": "Just a lucky guess! Well, hang in\nthere! Life's full of ups and downs!"
+   "en": "Just a lucky guess! Well, hang in there!\nLife's full of ups and downs!"
   },
   {
    "id": "0276.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういう咲夜さんも\n目の下にクマができてますよ。",
-   "en": "You've got bags under your eyes too,\nSakuya-san."
+   "en": "You've got bags under your eyes\ntoo, Sakuya-san."
   },
   {
    "id": "0276.008",
@@ -222,7 +222,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（二人は、あまり寝てないのか。\n昨日の夜、何かあったのかな？\nもう少し聞いてみよう）",
-   "en": "(So those two didn't get much\nsleep. Did something happen last\nnight? I'll ask a little more.)"
+   "en": "(So those two didn't get much sleep.\nDid something happen last night?\nI'll ask a little more.)"
   },
   {
    "id": "0276.027",
@@ -275,7 +275,7 @@
    "speaker": "Nagi",
    "voice": 4905,
    "jp": "だが、なぜだか無性に\nこの感動をハヤテにも伝えなければ\nいけない気がするのだ……",
-   "en": "But for some reason, I feel an overwhelming\nurge to share this thrill with you,\nHayate..."
+   "en": "But for some reason,\nI feel an overwhelming urge to share this\nthrill with you, Hayate..."
   },
   {
    "id": "0276.034",
@@ -298,7 +298,7 @@
    "speaker": "Nagi",
    "voice": 4907,
    "jp": "気にするな、どうせ、明日には\n後継機が手に入る予定だからな。\n大事に使うのだぞ！",
-   "en": "Never mind that. I'm getting\nthe successor model tomorrow\nanyway. Take good care of it!"
+   "en": "Never mind that. I'm getting the successor\nmodel tomorrow anyway.\nTake good care of it!"
   },
   {
    "id": "0276.037",

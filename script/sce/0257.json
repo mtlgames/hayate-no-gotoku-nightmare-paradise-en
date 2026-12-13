@@ -69,7 +69,7 @@
    "speaker": "Maria",
    "voice": 4611,
    "jp": "咲夜さん、ナギ、反省は後でいいですから\n早く逃げましょう！\n追っ手がすぐそこまできてますよ。",
-   "en": "Sakuya-san, Nagi, you can do your\nsoul-searching later. Let's hurry and\nescape! Our pursuers are right behind us."
+   "en": "Sakuya-san, Nagi, you can do your\nsoul-searching later. Let's hurry\nand escape! They're right behind us."
   },
   {
    "id": "0257.009",
@@ -85,7 +85,7 @@
    "speaker": "Hinagiku",
    "voice": 4607,
    "jp": "何をモタモタしてるの！\n出口はこっちよ！",
-   "en": "What are you dawdling\nfor?! The exit's this way!"
+   "en": "What are you dawdling for?!\nThe exit's this way!"
   },
   {
    "id": "0257.011",
@@ -285,7 +285,7 @@
    "speaker": "Yukiji?",
    "voice": 4633,
    "jp": "日本語に訳すとそういうことかな。\nちゃんと犯行予告もきてるぞ！\nほら、これだ！",
-   "en": "Yeah, I guess that's what it'd be,\ntranslated. And they even sent a calling\ncard! Look, here it is!"
+   "en": "Yeah, I guess that's what it'd be,\ntranslated. And they even sent\na calling card! Look, here it is!"
   },
   {
    "id": "0257.037",

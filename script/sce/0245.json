@@ -37,7 +37,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "テニスコート脇に来たけど……\nあ、桂先生がいる……",
-   "en": "I came to courtside... Oh, there's Ms.\nKatsura..."
+   "en": "I came to courtside...\nOh, there's Ms. Katsura..."
   },
   {
    "id": "0245.002",
@@ -96,7 +96,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ところで、桂先生は\n誰と組んで出るんですか？",
-   "en": "By the way, Ms. Katsura, who\nare you teaming up with?"
+   "en": "By the way, Ms. Katsura,\nwho are you teaming up with?"
   },
   {
    "id": "0245.010",
@@ -163,7 +163,7 @@
    "id": "0245.018",
    "form": "msg",
    "jp": "ここからだと\nテニスコート全体がよく見えるな……。",
-   "en": "From here I can see the whole tennis\ncourt..."
+   "en": "From here I can see\nthe whole tennis court..."
   },
   {
    "id": "0245.019",
