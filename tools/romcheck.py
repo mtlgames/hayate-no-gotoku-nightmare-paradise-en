@@ -12,7 +12,9 @@
 - cmn.bin: the same PAC entries; only HED0 (data.lba's table) and sub 5 (cmn5 strings) changed.
 - data.lba: the same file count; only script files (script/sce/*.json sources), string-table files
   (script/tab/*.json source + copies; inside a PAC only the table's own sub) and the font TTHs (engfont.STYLES)
-  changed. The other archives are untouched (their bytes are compared through the ISO check).
+  changed, plus the lettered textures (tools/gfx.py SPECS: that file, or only its PAC sub). data2/data3 likewise
+  when SPECS letters a texture there. The other archives are untouched (their bytes are compared through the ISO
+  check).
 - PARAM.SFO: only TITLE differs.
 Exit 1 on any problem."""
 import argparse
@@ -25,13 +27,15 @@ sys.path.insert(0, str(ROOT / "tools"))
 import build  # noqa: E402
 import eboot  # noqa: E402
 import engfont  # noqa: E402
+import gfx  # noqa: E402
 import iso9660  # noqa: E402
 import lba  # noqa: E402
 import romdiff  # noqa: E402
 import sfo  # noqa: E402
 import text  # noqa: E402
 
-CHANGED_OK = {build.EBOOT_PATH, build.SFO_PATH, lba.ISO_DATA + "cmn.bin", lba.ISO_DATA + "data.lba"}
+ARCHES = sorted({"data"} | {gfx.locate(n)[0] for n in gfx.SPECS})    # archives the build may change
+CHANGED_OK = {build.EBOOT_PATH, build.SFO_PATH, lba.ISO_DATA + "cmn.bin"} | {lba.ISO_DATA + a + ".lba" for a in ARCHES}
 
 
 def iso_files(path):
@@ -46,9 +50,25 @@ def read_file(path, where):
         return f.read(size)
 
 
+def allowed_gfx(arch):
+    """{file index: None or set of PAC subs} the lettered textures (gfx.SPECS) of one archive."""
+    out = {}
+    for name in gfx.SPECS:
+        a, f, sub, _ = gfx.locate(name)
+        if a != arch:
+            continue
+        if sub is None:
+            out[f] = None
+        elif out.get(f, set()) is not None:
+            out.setdefault(f, set()).add(sub)
+    return out
+
+
 def allowed_data():
     """{data.lba index: None (any change) or set of PAC sub indices that may change}."""
     out = {int(i): None for i in engfont.STYLES}
+    for f, subs in allowed_gfx("data").items():
+        out[f] = None if subs is None or out.get(f, set()) is None else out.get(f, set()) | subs
     for rel, doc in text.load_docs().items():
         if rel.startswith("sce/"):
             out[int(doc["source"].split("/")[1])] = None
@@ -114,27 +134,28 @@ def check_cmn(old, new):
     return [f"cmn.bin: sub {k} changed" for k in changed if k not in (0, 5)]
 
 
-def check_data(old_cmn, old, new_cmn, new):
-    a = lba.files(read=lambda fn: {"cmn.bin": old_cmn, "data.lba": old}[fn], names=["data"])["data"]
-    b = lba.files(read=lambda fn: {"cmn.bin": new_cmn, "data.lba": new}[fn], names=["data"])["data"]
+def check_data(old_cmn, old, new_cmn, new, arch="data"):
+    fn = arch + ".lba"
+    a = lba.files(read=lambda n: {"cmn.bin": old_cmn, fn: old}[n], names=[arch])[arch]
+    b = lba.files(read=lambda n: {"cmn.bin": new_cmn, fn: new}[n], names=[arch])[arch]
     if len(a) != len(b):
-        return [f"data.lba: {len(b)} files, original {len(a)}"]
-    ok = allowed_data()
+        return [f"{fn}: {len(b)} files, original {len(a)}"]
+    ok = allowed_data() if arch == "data" else allowed_gfx(arch)
     errs, changed = [], []
     for i, (x, y) in enumerate(zip(a, b)):
         if x == y:
             continue
         changed.append(i)
         if i not in ok:
-            errs.append(f"data.lba file {i:04d} changed (no script, table or font there)")
+            errs.append(f"{fn} file {i:04d} changed (no script, table, font or lettered texture there)")
         elif ok[i] is not None:
             sx, sy = lba.pac_split(x), lba.pac_split(y)
             if sx is None or sy is None or len(sx) != len(sy):
-                errs.append(f"data.lba file {i:04d}: PAC entry count differs or does not parse")
+                errs.append(f"{fn} file {i:04d}: PAC entry count differs or does not parse")
                 continue
-            errs += [f"data.lba file {i:04d} sub {k} changed (not a table sub)"
+            errs += [f"{fn} file {i:04d} sub {k} changed (not a table or lettered texture sub)"
                      for k in range(len(sx)) if sx[k] != sy[k] and k not in ok[i]]
-    print(f"data.lba: {len(changed)} of {len(a)} files changed")
+    print(f"{fn}: {len(changed)} of {len(a)} files changed")
     return errs
 
 
@@ -153,7 +174,9 @@ def check(new=build.OUT, orig=build.ORIG):
     errs += check_eboot(both(build.EBOOT_PATH)[1], build.writes_log(Path(new)))
     old_cmn, new_cmn = both(lba.ISO_DATA + "cmn.bin")
     errs += check_cmn(old_cmn, new_cmn)
-    errs += check_data(old_cmn, both(lba.ISO_DATA + "data.lba")[0], new_cmn, both(lba.ISO_DATA + "data.lba")[1])
+    for arch in ARCHES:
+        errs += check_data(old_cmn, both(lba.ISO_DATA + arch + ".lba")[0], new_cmn,
+                           both(lba.ISO_DATA + arch + ".lba")[1], arch)
     errs += check_sfo(*both(build.SFO_PATH))
     return errs
 

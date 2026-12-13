@@ -42,6 +42,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | Narrator | ナレーション, meta asides | wry, deadpan aside to the player |
 
 ## Characters (official English spellings)
+Speaker plates (graphics, tools/gfx.py PLATE_NAMES) also show 泉 Izumi (Izumi Segawa; not a table row: 泉 is also
+"spring" in dialogue) and 天の声 Heavenly Voice (dialogue: "the voice from the heavens").
+
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 綾崎ハヤテ | Hayate Ayasaki | | protagonist, butler | |
@@ -103,6 +106,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 借金執事 | Debt Butler | | Hayate's nickname (his huge debt) | |
 | 執事騎士 | Butler Knight | | | |
 | エイト | Eight | | the robot from the series | |
+| 美希 | Miki | | Miki Hanabishi (speaker plate) | |
+| 理沙 | Risa | | Risa Asakaze (speaker plate) | |
 | 怪盗義賊団 | Phantom Thieves | | Sakuya's dream: her gang of Robin Hood-style thieves ("noble" where the line stresses it) | |
 | 怪盗 | phantom thief / phantom thieves | | | |
 | 宝物庫 | Treasure Vault / vault | | 宝物安置所/安置室 too; "the vault" in dialogue | |

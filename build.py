@@ -20,6 +20,7 @@ import check_rom  # noqa: E402
 import eboot  # noqa: E402
 import engfont  # noqa: E402
 import fit  # noqa: E402
+import gfx  # noqa: E402
 import iso9660  # noqa: E402
 import lba  # noqa: E402
 import marker as marker_mod  # noqa: E402
@@ -67,6 +68,7 @@ def apply_edits(cmn, archives, marker=None, qa=None):
     eboot.WRITES. Text: every script/ entry with a non-empty `en`, or with `marker` (a width factor) every game-text
     entry as marker text (tools/marker.py; EBOOT and SFO strings stay English there)."""
     widths = engfont.apply(archives["data"])
+    gfx_changed = gfx.apply(archives)
     codec = text.Codec(lang="en")
     base = (lambda e: e.get("en") or None) if marker is None else marker_mod.pick_factory(widths, codec.enc, marker)
     if marker is None:
@@ -87,7 +89,7 @@ def apply_edits(cmn, archives, marker=None, qa=None):
     strings = [(e["id"], t) for e in docs["eboot.json"]["entries"] if (t := sys_pick(e)) is not None]
     elf = text.eboot_patch(elf, strings, orig=orig_elf, put=eboot.put, spill=eboot.spill)
     title = sys_pick(docs["sfo.json"]["entries"][0])
-    return cmn, changed | {"data"}, elf, title
+    return cmn, changed | {"data"} | gfx_changed, elf, title
 
 
 def build(out=OUT, repack_all=False, iso=ORIG, edits=True, marker=None, qa=None):
