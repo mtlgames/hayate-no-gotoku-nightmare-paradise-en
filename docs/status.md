@@ -237,7 +237,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
       the data3 Romantic Stone plates / 3D charms): `loadlog.py --find data:21,data3:303,data3:216,...` over the
       regen logs names the scenes that load them (data3 216/228/230/251 loaded in no regen scene).
   - work/tex/all PNGs of data_0023_003_1 / data_0026_003_1 are stale noise; `tth.decode` reads them fine.
-  - Then: regen, full `tour.py` (English) + JP twin, `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob
+  - Regen on build e0eb8a1+ done (435/435). Full English `tour.py --iso build/hayate_np_en.iso --out work/qa/tour
+    --jobs 4` done: 349 scripts, 946 sheets (work/qa/tour/sheets/<NNNN>/sheet*.png). 30 scripts "fail" the same way
+    on the original ISO (`tour.py <those> --iso rom/hayate_np.iso --out work/qa/tour_jp_dlg`, same exit codes and
+    crash frames): endings 0081-0084/0086 and 0330 end on a blank frame; the \clearbook / chapter-end scripts
+    (0107-0115, 0169-0174, 0229-0234, 0269-0274, 0326-0332, 0362, 0376, 0380) hit a memory exception at the same PC
+    after their dialogue (warp context: the book state a real playthrough has). Not translation bugs; their sheets
+    hold the dialogue before the stop. work/qa/tour_jp_dlg so far holds only those 36 scripts.
+  - Then: full JP twin tour (`tour.py --iso rom/hayate_np.iso --out work/qa/tour_jp_dlg --jobs 4`, ~1 h), `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob
     "*sheet*.png" --build build/hayate_np_en.iso`, plus menu/scene proof shots (work/qa/shots, full frames, div 1)
     in the manifest; review chunks with the skill's `scripts/review_agent.py` (agent claude) and
     docs/visual-qa-brief.md (written); `qa_gate.py check` exits 0.
