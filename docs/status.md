@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (graphics text: logo, title menu, pause headers, HUD, map select, extras titles + carousel, button bars, staff roll, item art done; trial leftovers + full tour next; see
+- **Phase:** 8. QA in the emulator, in progress (graphics text done incl. FA tabs + save icons; visual-QA gate round 1 running: menus reviewed + fixed, dialogue chunks in review; see
   "Phase 8 progress"; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
@@ -231,7 +231,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
     0x088AC2B8 (docs/re/debug.md). regen: a scene's SystemExit fails that scene, not the run. items_bookN rows:
     `fast` + Start at 320.
   - docs/visual-qa-brief.md written (standing non-bugs for this game).
+  - Visual-QA gate (this session): manifest work/qa/manifest.tsv = work/qa/tour (`--glob "*sheet*.png"`): the 946
+    dialogue sheets + work/qa/tour/menus/<scene>/sheet.png (English | original pairs of every named scene's proof
+    shot, `sheet.py SHOT --compare work/qa/tour_jp/SHOT --div 1`). Reviews: `tools/review.py visual CHUNK` (review
+    agent claude, JP twins named in the prompt) -> work/qa/vqa/<chunk>.md -> work/qa/verdicts/<chunk>.tsv.
+    `regen.py --iso rom/hayate_np.iso --shots work/qa/tour_jp --states work/states_jp --runs work/qa/regen_jp`
+    makes JP reference shots without touching English states (work/qa/tour_jp had stale marker-build shots: all
+    named scenes regenerated from the original ISO).
+  - Menu round 1 (84 sheets, 18 issues) fixed in 58384c3: FA panel tab titles (data_0021_000_3), save-data icons
+    in the EBOOT (3 PNGs + their li length words, eboot.SAVE_ICONS; PPSSPP's save dialog showed the JP logo),
+    cast credit lines (one size, <= 206 px: they ran off their brush strokes), bar icon gaps (fit.BAR_LEAD),
+    volume "Low" x -10 (eboot OPT_LOW_SITES), capture misses (pause_keywords row dropped: duplicate of
+    pause_storymap; notice_item 220 frames; dream4_intro 1800: only timing, the scene goes on).
 - **Next (phase 8, QA in the emulator):**
+  - In flight: full JP twin tour (work/qa/tour_jp_dlg), dialogue review round 1 (chunks chunk_3cf4b3ca3d77_*),
+    named-scene regen on build 370166e5 (EN) + menus sheets to rebuild and re-review. Then fix issues, re-tour
+    English in full on the final build (`tour.py --iso build/hayate_np_en.iso --out work/qa/tour --jobs 4`),
+    `qa_gate.py init ... --build build/hayate_np_en.iso`, review what changed, `qa_gate.py check` exit 0.
   - Graphics text left (any gfx change makes every tour sheet stale for `qa_gate.py scope`):
     - Find where the "not yet seen" rows above are drawn (HUD Keywords/Items, map select, Inventory, gag sign,
       the data3 Romantic Stone plates / 3D charms): `loadlog.py --find data:21,data3:303,data3:216,...` over the
