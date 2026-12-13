@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release in progress. Done this session (build e81603d8): story pass 2 over all 27 chapters with
+- **Phase:** 9. Release, done (v1.0 zip built and verified; publishing is the owner's step). Done this session (build e81603d8): story pass 2 over all 27 chapters with
   the harness's review agent (antigravity:gemini-4-neon-high via `tools/agent_cli.py`, D12; reports
   work/qa/story/reports, Critical/Important judged against the JP: ~70 fixed in work/tl/fix_p9s_*.tsv, the rest
   rejected; story manifest re-inited on the final text, verdicts work/qa/story/verdicts/zz_p9.tsv; `qa_gate.py check`
@@ -14,14 +14,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Round-6 visual QA: full re-tour done on e81603d8 (`work/qa/cover/missing/r6.sh`: regen 434/434, tour_r6 entries,
   r6m1..m6, tour_m70r6, menupairs 85/85), synced into work/qa/tour with `work/rel/sync.py` (whole dirs per job);
   hotfix b97a6400 = e81603d8 + 0089.082 only (round-6 review: "Alooone..." broke the ひとーり/ふたーり count), jobs
-  0089 + 0089e05 (the only ones showing it) re-toured into cover/tour_r6h and synced. 534 sheets reviewed ok so far
-  (chunks_r6/b1, b2; one reviewer misread overridden in verdicts/zz_r6_overrides.tsv). **Blocked on quota:** the
-  Antigravity CLI hit its individual quota (429, resets ~3 h after 2026-12-14 ~07:40); then
-  `qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts --size 30 --out-dir work/qa/chunks_r6/b3` and
-  `ls work/qa/chunks_r6/b3/*.txt | xargs -P 6 -n 1 python -X utf8 tools/review.py visual` for the ~1,020 left;
-  fix, `qa_gate.py waive work/qa/manifest.tsv "<b97a6400 = e81603d8 + 0089.082; 0089/0089e05 re-toured>"`, check;
-  then `tools/release.py --version 1.0`; never `gh release create`. New tour stops vs round 5: 0089e05 and 0330 end
-  on a blank frame (timing; same sheet counts; 0330 also ends blank on the JP).
+  0089 + 0089e05 (the only ones showing it) re-toured into cover/tour_r6h and synced. Round-6 review finished: all
+  2,749 sheets have a current verdict (chunks_r6/b1..b5); 6 reviewer flags looked at and overridden with reasons in
+  verdicts/zz_r6_overrides.tsv (0076 "cold...!", 0413 and 0373e01 moon gaps, Items header, Options Slow/Mid/Fast
+  fixed columns). `tools/review.py` twin(): sheets_m70 now point at their JP twins (without it the reviewer went
+  looking with a shell command and plan mode refused). Hotfix staleness waived in the manifest (one string; 0089.082
+  checked on b97a6400 via work/qa/hot0089). `qa_gate.py check ... --polish docs/polish.md` exit 0.
+  **Release done:** `python -X utf8 tools/release.py --version 1.0` exit 0 on b97a6400: build, tests, smoke, jpscan 0,
+  both gates, textcover 16,370/16,400 (30 waived), boxes 0, polish all ticked, romcheck ok, patch re-applied and
+  audited (no original data) -> `release/Hayate_NP_EN_v1.0.zip` (Hayate_NP_EN_v1.0.xdelta + release-readme.md).
+  Not published: `gh release create` is the owner's call. Tour stops noted, not bugs: 0089e05 and 0330 end on a
+  blank frame (timing; same sheet counts; 0330 also ends blank on the JP).
   Earlier: phase 8 done (visual-QA rounds 1-5, `qa_gate.py check` exit 0 on dc2d0481); polish pass done (a2e6dfc); graphics text done incl. FA tabs + save icons; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
@@ -445,7 +448,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   PSP system save/load/message dialogs are drawn by PPSSPP (English buttons), not game text; the script map in
   `docs/re/debug.md` (which file is which ending) is from op positions and shots, still to confirm against the
   extracted text (script/sce/0081-0086.json).
-- **Waiting on the user:** none blocking (owner answers are in docs/decisions.md D1-D7). Non-blocking, defaults taken:
+- **Waiting on the user:** none blocking (owner answers are in docs/decisions.md D1-D12). Non-blocking, defaults taken:
+  - Publishing v1.0: `release/Hayate_NP_EN_v1.0.zip` is built and verified; attaching it to a GitHub release is
+    left to you.
   - Title logo: a new English logo (D10), not a copy of the official US series logo art; "2nd season" dropped.
   - Background signage painted into 3D rooms and scenery (おでん lantern, 消火栓, talismans, grave, unreadable notices;
     graphics.md last row) stays Japanese by default (diegetic, mostly unreadable at game resolution); item pictures,

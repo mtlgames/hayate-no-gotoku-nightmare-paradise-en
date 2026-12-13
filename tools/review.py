@@ -66,9 +66,10 @@ Read every sheet with your Read tool (one image per call). Return as your final 
 def twin(path):
     """The original ISO's twin of a QA sheet: dialogue tour -> work/qa/tour_jp_dlg, menu pairs hold their own."""
     p = Path(path).as_posix()
-    if "work/qa/tour/sheets/" in p:
-        jp = ROOT / p.replace("work/qa/tour/sheets/", "work/qa/tour_jp_dlg/sheets/")
-        return jp.relative_to(ROOT).as_posix() if jp.exists() else "(no twin)"
+    for tour in ("work/qa/tour/sheets/", "work/qa/tour/sheets_m70/"):  # m70: the same scenes, mashed every 70 frames
+        if tour in p:
+            jp = ROOT / p.replace(tour, "work/qa/tour_jp_dlg/sheets/")
+            return jp.relative_to(ROOT).as_posix() if jp.exists() else "(no twin)"
     return "(left | right = English | original in the sheet itself)"
 
 
