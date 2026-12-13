@@ -322,6 +322,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     warp stalls on \ending, JP too; phase 9 playtest must see it), 24 dream-3 destination names (same text shown
     elsewhere), cmn5.023, d0058-12.004/13.001/13.003 (docs/text_unshown.tsv). inkbox: booksel centred
     (work/qa/inkbox.txt).
+  - **Round 5 (running):** build 7a13f3b9 (TYPE_DELAY, fix_vqa4, CAST_CAP 190; smoke ok). Driver
+    work/qa/cover/missing/r5.sh (log work/qa/r5_driver.log): regen, `tour.py --entries --cover` -> cover/tour_r5,
+    the six `--missing` lists (work/qa/cover/missing/miss*.txt; miss5s `--split 3`, miss6s `--split 1`) ->
+    cover/tour_r5m1..m6, mash-70 set -> work/qa/tour_m70r5, menupairs. Then: copy each key dir whole into
+    work/qa/tour/sheets (tour_r5, then r5m1..m6 in order; m70 into sheets_m70), `qa_gate.py init work/qa/manifest.tsv
+    work/qa/tour --glob "*sheet*.png" --build build/hayate_np_en.iso`, `todo --size 30 --out-dir work/qa/chunks_r5`,
+    review (`xargs -P 6 -n 1 tools/review.py visual`), fix, `qa_gate.py check` exit 0. Textcover already passes
+    (`textcover.py work/qa/cover work/qa/cover/tour_r4/strings.tsv --waive docs/text_unshown.tsv`: 0 failing).
+    Round-4 results: 2,185 ok, 19 issues, all handled (8 FA timing -> TYPE_DELAY, 5 lines fix_vqa4, credits cap,
+    0236/0239 breaks, story viewer margin accepted in work/qa/verdicts/recheck_r4.tsv).
   - **Round-4 visual QA** (manifest re-inited on 167e3b14: 2,724 sheets, chunks work/qa/chunks_r4, 74 chunks,
     `ls work/qa/chunks_r4/*.txt | xargs -P 6 -n 1 python -X utf8 tools/review.py visual`, log work/qa/vqa_r4.log).
     Issues so far: FA-debate lines (they advance on their own) shown whole only briefly / cut in the capture:
