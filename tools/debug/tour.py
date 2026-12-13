@@ -102,7 +102,7 @@ def sheets(out, key):
     return len(os.listdir(dst)) if r.returncode == 0 else f'sheet.py failed: {r.stderr.strip()[-200:]}'
 
 
-def one(iso, out, job, mash, sheets_only, strings=None):
+def one(iso, out, job, mash, sheets_only, strings=None, poll=0):
     n, k = job[:2]
     key = name(n, k)
     if k is None:
@@ -113,6 +113,8 @@ def one(iso, out, job, mash, sheets_only, strings=None):
     else:
         pc, ids = job[2]
         frames, setup = (len(ids) + 8) * mash, f'fast,sce:{n},entry:{k}'
+    if poll:
+        setup += f',poll:{poll}'
     code, msg = 0, 'sheets only'
     if not sheets_only:
         d = os.path.join(out, key)
@@ -179,6 +181,8 @@ def main(argv=None):
                     help='instead: one job per run of unseen message ids in FILE (textcover output), dirs NNNNmIII')
     ap.add_argument('--split', type=int, default=0,
                     help='--missing: also start a new job every N ids of a run (runs crossing scene jumps)')
+    ap.add_argument('--poll', type=int, default=0,
+                    help='frames between load checks before the pc write (warp poll:N; default 2 for msg:, 20 else)')
     a = ap.parse_args(argv)
     jobs = missing_jobs(a.missing, a.split) if a.missing else parse(a.files, a.entries)
     done = set()
@@ -201,7 +205,7 @@ def main(argv=None):
         strings.write(os.path.join(a.out, 'strings.tsv'))
     rows = []
     with cf.ThreadPoolExecutor(a.jobs) as ex:
-        futs = [ex.submit(one, a.iso, a.out, j, a.mash, a.sheets_only, strings) for j in jobs]
+        futs = [ex.submit(one, a.iso, a.out, j, a.mash, a.sheets_only, strings, a.poll) for j in jobs]
         for f in cf.as_completed(futs):
             r = f.result()
             rows.append(r)

@@ -170,8 +170,13 @@ def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='
                 return 1, 'the prologue load never came'
             s.off_exec(SCE_LOAD)
             t = s.f
+            # msg: must land before the script runs into a blocking op (look mode): poll every 2 frames. Everything
+            # else keeps 20: an entry:/pc: write that early comes before the room has loaded and hangs on Now Loading
+            # (visual QA round 5: 0121e07, 0182e04, ...), and plain runs shift their first line against the mash.
+            poll = 2 if any(x.startswith('msg:') for x in setup) else 20
+            poll = next((int(x[5:]) for x in setup if x.startswith('poll:')), poll)   # poll:N overrides
             while (got := loaded_sce(s)) != want and s.f - t < 1200:
-                s.wait(2)   # pc:/msg:/entry: must land before the script runs into a blocking op (look mode)
+                s.wait(poll)
             if got != want:
                 return 1, f'loaded script {got[:0x14].hex() if got else None} is not {target:04d}'
         for x in setup:
