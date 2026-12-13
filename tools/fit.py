@@ -130,6 +130,7 @@ def bar_labels(s):
 # empty start of the next pad (work/qa/barzoom.png, from work/qa/stress/extras_sound_bgm/final.png)
 BAR_SLACK = 12
 LAST_SLACK = 8   # JP 戻る ends at x 471 in extras_sound (work/qa/warp_jp/extras_sound/final.png)
+BAR_LEAD = 3     # px between a bar icon and its English label (bar_pad)
 # bars no probed scene draws (textprobe over the 27 menu scenes, work/qa/probe_en): cmn5.004 Pick/Play/Back ends
 # 11 px past 戻る, which would cut 3 px of "k" if it is drawn at x 45 like cmn5.001; docs/status.md
 BAR_UNSEEN = {"cmn5.004"}
@@ -176,14 +177,20 @@ def bar_pad(jp, en, widths):
     if [p for p, _ in j] != [p for p, _ in t]:
         return en
     # pad against the running pen: a label wider than its slot (Pick 34 px > 選択 32) is paid back by the next pads,
-    # so every label starts at its JP label's x (the extras bars ran 7 px right and cut "Back" at the screen edge)
+    # so every label starts at its JP label's x (the extras bars ran 7 px right and cut "Back" at the screen edge),
+    # plus BAR_LEAD: JP glyphs have ~3 px of bearing in their cells, the English ones none, so "Change" touched its
+    # R icon (visual QA, extras_sound_bgm); not the last label (LAST_SLACK, the screen edge). A first label right at
+    # the string start (an icon before it) gets a space.
     out, jp_x, en_x = [], 0, 0
     for k, ((p, jl), (_, tl)) in enumerate(zip(j, t)):
+        if k == 0 and p == 0 and tl:
+            tl = " " + tl
         jp_x, en_x = jp_x + 16 * p, en_x + 16 * p
         en_x += measure(tl, widths)[0][0]
         jp_x += 16 * len(jl)
         if k < len(j) - 1:
-            gap = max(0, jp_x - en_x)
+            lead = BAR_LEAD if k + 1 < len(j) - 1 else 0     # the last label keeps its JP x: screen edge
+            gap = max(0, jp_x + lead - en_x)
             n_sp = round(gap % 16 / widths[" "])
             tl += " " * n_sp + "　" * (gap // 16)   # 　: 16 px in one glyph (bar glyph cap)
             en_x += n_sp * widths[" "] + 16 * (gap // 16)

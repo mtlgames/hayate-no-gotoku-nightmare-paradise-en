@@ -90,6 +90,7 @@ def apply_edits(cmn, archives, marker=None, qa=None):
     elf = eboot.patch(orig_elf, widths)
     strings = [(e["id"], t) for e in docs["eboot.json"]["entries"] if (t := sys_pick(e)) is not None]
     elf = text.eboot_patch(elf, strings, orig=orig_elf, put=eboot.put, spill=eboot.spill)
+    elf = eboot.save_icons(elf, orig_elf, logo.save_icon)
     title = sys_pick(docs["sfo.json"]["entries"][0])
     return cmn, changed | {"data"} | gfx_changed, elf, title
 

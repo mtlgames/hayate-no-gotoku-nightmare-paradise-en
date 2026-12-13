@@ -36,15 +36,21 @@ class BarPad(unittest.TestCase):
         self.assertEqual([p for p, _ in labels], [2, 2, 2])
         self.assertEqual(labels[-1][1], "Back")             # the last label: no icon after it, no padding
         self.assertEqual(labels[0][1], "Pick")              # 34 px: wider than 選択 already, no pad
-        # every label starts at its JP label's x: OK's pad pays back Pick's 2 px (running pen)
-        start = 2 * 16 + fit.measure("Pick", w)[0][0] + 2 * 16 + fit.measure(labels[1][1], w)[0][0] + 2 * 16
+        # every label starts at its JP label's x (+ BAR_LEAD but the last): OK's pad pays back Pick's 2 px
+        ok = 2 * 16 + fit.measure("Pick", w)[0][0] + 2 * 16
+        self.assertLessEqual(abs(ok - 4 * 16 - 32 - fit.BAR_LEAD), w[" "] // 2)
+        start = ok + fit.measure(labels[1][1], w)[0][0] + 2 * 16
         self.assertLessEqual(abs(start - 6 * 16 - 2 * 32), w[" "] // 2)
+
+    def test_first_label_after_an_icon_gets_a_space(self):
+        out = fit.bar_pad("連続再生　　戻る", "Play All　　Back", engfont.char_widths())
+        self.assertTrue(out.startswith(" Play All"))
 
     def test_whole_cells_pad_with_a_full_width_space(self):
         w = engfont.char_widths()
         out = fit.bar_pad("キャラ変更　　戻る", "Hi　　Back", w)
         self.assertIn("Hi ", out.replace("　　Back", ""))
-        self.assertEqual(out.count("　"), 2 + (80 - fit.measure("Hi", w)[0][0]) // 16)
+        self.assertEqual(out.count("　"), 2 + (80 + fit.BAR_LEAD - fit.measure(" Hi", w)[0][0]) // 16)
 
     def test_mismatched_runs_unchanged(self):
         self.assertEqual(fit.bar_pad("　選択", "Pick", engfont.char_widths()), "Pick")

@@ -4,6 +4,8 @@ name overrides it). Each scene gets work/states/<name>.ppst and a proof shot wor
 the run fails (exit 1) on any scene that crashes, fails its proof or ends on a blank frame.
 
     python -X utf8 tools/debug/regen.py [--iso build/hayate_np_en.iso] [--jobs 3] [--only 'pause_*,s0096'] [--no-files]
+    JP reference shots without touching the English states: --iso rom/hayate_np.iso --shots work/qa/tour_jp
+        --states work/states_jp --runs work/qa/regen_jp
 
 Run it after engine, font or graphics changes (savestates carry old code and VRAM). Summary: work/qa/regen/regen.tsv.
 Stop a run by killing this python first (its emulators die with it)."""
@@ -28,14 +30,14 @@ def all_scenes(no_files=False):
     return out
 
 
-def one(iso, name, kw, root):
+def one(iso, name, kw, root, states, shots):
     out = os.path.join(root, name)
     for attempt in range(3):   # PPSSPPHeadless can fail to start under load (0xC0000142): retry driver errors only
         t = time.time()
         loads = []             # every archive load: <out>/loads.tsv (frame, archive 1-4, file); loadlog.py reads it
         try:
-            code, msg = warp.run_scene(iso, out, state_out=os.path.join(ROOT, 'work', 'states', f'{name}.ppst'),
-                                       shot_out=os.path.join(ROOT, 'work', 'qa', 'shots', f'{name}.png'),
+            code, msg = warp.run_scene(iso, out, state_out=os.path.join(states, f'{name}.ppst'),
+                                       shot_out=os.path.join(shots, f'{name}.png'),
                                        hooks=[(warp.LOADER, lambda s, r: loads.append((s.f, r['a2'], r['a3'])))],
                                        **kw)
             with open(os.path.join(out, 'loads.tsv'), 'w', encoding='utf-8') as fo:
@@ -54,17 +56,24 @@ def main(argv=None):
     ap.add_argument('--jobs', type=int, default=3)
     ap.add_argument('--only', help="comma list of names or globs")
     ap.add_argument('--no-files', action='store_true', help='skip the per-file sNNNN scenes')
+    ap.add_argument('--states', default=os.path.join(ROOT, 'work', 'states'), help='state dir (default work/states)')
+    ap.add_argument('--shots', default=os.path.join(ROOT, 'work', 'qa', 'shots'),
+                    help='proof shot dir (default work/qa/shots; the JP reference: work/qa/tour_jp)')
+    ap.add_argument('--runs', default=os.path.join(ROOT, 'work', 'qa', 'regen'),
+                    help='per-scene run dirs + regen.tsv (default work/qa/regen)')
     a = ap.parse_args(argv)
+    for d in (a.states, a.shots):
+        os.makedirs(d, exist_ok=True)
     scenes = all_scenes(a.no_files)
     if a.only:
         pats = a.only.split(',')
         scenes = {k: v for k, v in scenes.items() if any(fnmatch.fnmatch(k, p) for p in pats)}
         if not scenes: sys.exit(f'--only {a.only}: no scene matches')
-    root = os.path.join(ROOT, 'work', 'qa', 'regen')
+    root = a.runs
     os.makedirs(root, exist_ok=True)
     rows = []
     with cf.ThreadPoolExecutor(a.jobs) as ex:
-        futs = [ex.submit(one, a.iso, k, v, root) for k, v in scenes.items()]
+        futs = [ex.submit(one, a.iso, k, v, root, a.states, a.shots) for k, v in scenes.items()]
         for f in cf.as_completed(futs):
             r = f.result(); rows.append(r)
             print(f'{"ok  " if r[1] == 0 else "FAIL"} {r[0]}\t{r[3]:.0f}s\t{r[2][:160]}', flush=True)

@@ -188,7 +188,35 @@ CODE_SITES = [
     0x088C448C, 0x088C4508, 0x088C4590,          # dialogue glyph pool: count, bitmap, drawn list
     0x088C44B4, 0x088C44CC,                      # dialogue glyph pool: alloc / memset jal to a trampoline
     0x088A43EC, 0x088A43F8,                      # script arena size, capacity
+    0x088AA5A4, 0x088AA608, 0x088AA65C,          # options: the volume rows' "Low" x (OPT_LOW_SITES)
 ]
+OPT_LOW_SITES = (0x088AA5A4, 0x088AA608, 0x088AA65C)
+OPT_LOW_X = 0x089398B8   # .rodata float -10.0
+
+
+# Save-data icons: 144x80 PNGs in .rodata that the game hands to the save utility (the Japanese logo; seen in the
+# PPSSPP save dialog). File offset -> (PNG length, file offsets of the `li a2, LENGTH` words that pass it, grey). The
+# address is built by lui/addiu, so the English PNG goes in place, no longer than the JP one, and the li words get its
+# length. 0x148B40 (480x272 save background) is art without text: left alone.
+SAVE_ICONS = {0x13A600: (0x31F1, (0x527A0, 0x5288C), True),
+              0x13D800: (0x6802, (0x52844,), False),
+              0x144040: (0x4ADF, (0x52804,), False)}
+LI_A2 = 0x24060000       # addiu a2, zero, imm
+
+
+def save_icons(elf, orig, make):
+    """Write the English save icons: make(jp_png, grey, limit) -> PNG bytes (logo.save_icon). -> the ELF (bytes)."""
+    elf = bytearray(elf)
+    for off, (n, lis, grey) in SAVE_ICONS.items():
+        jp = bytes(orig[off:off + n])
+        assert jp.startswith(b"\x89PNG\r\n\x1a\n") and jp.endswith(b"IEND\xaeB`\x82"), f"save icon {off:#x} moved"
+        png = make(jp, grey, n)
+        assert len(png) <= n
+        put(elf, off, png + bytes(n - len(png)), "save_icon", orig)
+        for at in lis:
+            assert struct.unpack_from("<I", orig, at)[0] == LI_A2 | n, f"save icon length word {at:#x}"
+            put(elf, at, struct.pack("<I", LI_A2 | len(png)), "save_icon", orig)
+    return bytes(elf)
 
 
 def string_pointer_words(elf, ranges):
@@ -208,13 +236,15 @@ def allowed_ranges(elf, string_ranges):
     """[range of file offsets] the build may write in the original ELF, worked out from the ELF itself (not from the
     write log): CODE_SITES and TICKERS words, the cave (code, width table, string room) and its frame-list terminator,
     the relocation entries silenced by the cave cut, the UTF-8 string ranges (text.EBOOT_RANGES) and the pointer words
-    into them (a spilled string is repointed there)."""
+    into them (a spilled string is repointed there), the save icons and their length words (SAVE_ICONS)."""
     term, start, end = cave(elf)
     spans = [(SEG0_OFF + s - BASE, 4) for s in CODE_SITES + sorted(TICKERS)]
     spans += [(SEG0_OFF + term, 4), (SEG0_OFF + start, end - start)]
     spans += [(o + 4, 4) for o, r_off, info in relocs(elf) if term <= r_off < end and info & 0xFF]
     spans += [(lo, hi - lo) for lo, hi in string_ranges]
     spans += [(at, 4) for at in string_pointer_words(elf, string_ranges)]
+    spans += [(off, n) for off, (n, _, _) in SAVE_ICONS.items()]
+    spans += [(at, 4) for _, lis, _ in SAVE_ICONS.values() for at in lis]
     return [range(a, a + n) for a, n in spans]
 
 
@@ -464,6 +494,10 @@ def patch(elf, widths):
     # grows the big scripts past it (0089 at 2x JP width: 65,176 bytes) and New Game hangs on Now Loading.
     words += [(0x088A43EC, "lui $a2, 1", f"lui $a2, {SCE_ARENA >> 16:#x}"),     # alloc size
               (0x088A43F8, "lui $v1, 1", f"lui $v1, {SCE_ARENA >> 16:#x}")]     # capacity
+    # options screen: the volume rows' 小 label sits at x 0.0, 31 px before the stars; "Low" filled it and touched the
+    # first star (visual QA, title_options). x = -10.0 from .rodata's float pool (0x089398B8; $s4 = 0x08940000 from
+    # 0x088AA59C on), one lwc1 in place of each row's mtc1 $zero.
+    words += [(site, "mtc1 $zero, $f12", f"lwc1 $f12, {OPT_LOW_X - 0x08940000:#x}($s4)") for site in OPT_LOW_SITES]
     for site, n in TICKERS.items():
         if f"{site:08x}" not in CAPS_OFF and "all" not in CAPS_OFF:
             words.append((site, "addiu $a1, $zero, 0x40", f"addiu $a1, $zero, {n:#x}"))

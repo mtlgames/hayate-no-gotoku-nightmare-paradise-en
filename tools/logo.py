@@ -152,6 +152,23 @@ def icon0(png):
     return out.getvalue()
 
 
+def save_icon(png, grey=False, limit=None):
+    """A 144x80 save-data icon embedded in the EBOOT (eboot.SAVE_ICONS): like icon0, greyscale for the grey one, and
+    no longer than `limit` bytes (fewer palette colours until it fits). -> PNG bytes."""
+    import io
+    from PIL import ImageFilter
+    im = Image.open(io.BytesIO(png)).convert("RGBA")
+    bg = im.filter(ImageFilter.GaussianBlur(16))
+    bg.alpha_composite(fit(full(), im.width - 6, im.height - 4), (3, 2))
+    rgb = bg.convert("L").convert("RGB") if grey else bg.convert("RGB")
+    for colours in (None, 256, 128, 64, 32):
+        out = io.BytesIO()
+        (rgb if colours is None else rgb.quantize(colours, dither=Image.Dither.NONE)).save(out, "PNG", optimize=True)
+        if limit is None or len(out.getvalue()) <= limit:
+            return out.getvalue()
+    raise ValueError(f"save icon over {limit} bytes even at 32 colours")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", type=Path, default=ROOT / "work" / "gfx" / "logo.png")

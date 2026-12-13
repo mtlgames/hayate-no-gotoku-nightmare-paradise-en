@@ -125,6 +125,19 @@ ROWS = {
 # runs off the right edge (seen: the cast lines at 254 px). Wider slots are cleared whole and lettered in their middle.
 CAP = 220
 RIGHT_SLACK = 4
+# tex 9's cast lines (24 px rows) sit on brush strokes about 215 px wide: a wider line ran off the stroke onto the
+# film strip (visual QA, work/qa/tour/menus/credits_72). They get at most CAST_CAP, all in one smaller size (the two
+# longest are squeezed a little: Ayumu 224 -> 206 px).
+CAST_CAP = 206
+CAST_SIZE = 12
+
+
+def _is_cast(n, h):
+    return n == 9 and h == 24
+
+
+def _fit_size(n, h, t):
+    return CAST_SIZE if _is_cast(n, h) else _size(n, h)
 
 
 def _slots():
@@ -137,7 +150,8 @@ def _slots():
             for x0, x1, t, *src in slots:
                 # the text's own width (so the line stays centred where the JP one was), at most the slot and CAP;
                 # headers: + a star and a gap on each side
-                w = min(x1 - x0, CAP, _text_w(t, _size(n, h)) + (2 * (STAR[2] + _STAR_GAP) if n in HEADERS else 0))
+                w = min(x1 - x0, CAST_CAP if _is_cast(n, h) else CAP,
+                        _text_w(t, _fit_size(n, h, t)) + (2 * (STAR[2] + _STAR_GAP) if n in HEADERS else 0))
                 out.append((n, x0 + (x1 - x0 - w) // 2, y, w, min(h, _H[n] - y), t, src[0] if src else None,
                             x0, x1 - x0))
     return out
@@ -185,7 +199,7 @@ def specs():
     get a star on each side)."""
     out = {}
     for n, x, y, w, h, t, _, cx, cw in _slots():
-        size = _size(n, h)
+        size = _fit_size(n, h, t)
         name = f"data_0071_002_{n}"
         out.setdefault(name, []).append({"rect": (cx, y, cw, h), "under": "clear", "art": "none"})
         if n in HEADERS:

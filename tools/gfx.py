@@ -47,6 +47,9 @@ for _n in range(13, 20):
                                      {"rect": (336, 128, 96, 24), "text": "Items", "size": 16, "align": "left"}]
 SPECS["data_0021_000_2"] = [{"rect": (57, 81, 66, 14), "text": "Keywords", "size": 12, "align": "left"},
                             {"rect": (57, 97, 66, 14), "text": "Items", "size": 12, "align": "left"}]
+# FA panel tab titles キーワード / アイテム (big, right-aligned at the tab's right end; JP ink x 4-85).
+SPECS["data_0021_000_3"] = [{"rect": (0, 256, 88, 23), "text": "Keywords", "size": 16, "align": "right"},
+                            {"rect": (0, 279, 88, 23), "text": "Items", "size": 16, "align": "right"}]
 
 # Map select frame title 場所選択 (one frame per window style; 0014 has none): text on art, so inpainted.
 # Rects = the JP glyphs (measured) + 3 px, widened on the band; 0013's sits in a gap of the frame line.

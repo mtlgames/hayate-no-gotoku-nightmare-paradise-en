@@ -5,6 +5,9 @@ that has no reviewer subagents. Writes the pairs file, runs the skill's review_a
     python -X utf8 tools/review.py story work/qa/story/chapters/NN_x.txt [SPEC]   story pass of one chapter ->
                                           work/qa/story/reports/NN_x.md (then qa_gate.py verdict)
     python -X utf8 tools/review.py minors NAME ..   file a batch report's Minors in docs/polish.md
+    python -X utf8 tools/review.py visual work/qa/chunks/chunk_X.txt [SPEC]   visual QA of one qa_gate todo chunk
+                                          (brief docs/visual-qa-brief.md, JP twins named) -> work/qa/vqa/<chunk>.md
+                                          -> work/qa/verdicts/<chunk>.tsv
 
 -> work/review/NAME.txt (pairs), work/review/NAME.md (the reviewer's report). --report: the translator's report
 (unverified claims) to show the reviewer. Exit 1 when the reviewer returned nothing.
@@ -47,6 +50,46 @@ def story(chapter, spec):
                           cwd=ROOT).returncode
 
 
+VISUAL = """You are the read-only visual-QA reviewer for this repo ({root}).
+Read docs/visual-qa-brief.md and follow it; glossary.md has the names. Your chunk ({n} sheets, id<TAB>path, then the
+original ISO's twin of each sheet when one exists: compare against it whenever something looks wrong; a twin may
+have a different page count, since English pages break differently):
+{rows}
+Read every sheet with your Read tool (one image per call). Return as your final message only the verdict lines
+`id<TAB>ok|issue<TAB>note`, one per id above, then the brief's short summary.
+"""
+
+
+def twin(path):
+    """The original ISO's twin of a QA sheet: dialogue tour -> work/qa/tour_jp_dlg, menu pairs hold their own."""
+    p = Path(path).as_posix()
+    if "work/qa/tour/sheets/" in p:
+        jp = ROOT / p.replace("work/qa/tour/sheets/", "work/qa/tour_jp_dlg/sheets/")
+        return jp.relative_to(ROOT).as_posix() if jp.exists() else "(no twin)"
+    return "(left | right = English | original in the sheet itself)"
+
+
+def visual(chunk, spec):
+    """One visual-QA chunk (qa_gate.py todo --out-dir) -> work/qa/vqa/<chunk>.md -> work/qa/verdicts/<chunk>.tsv."""
+    chunk = (ROOT / chunk).resolve()
+    rows = []
+    for line in chunk.read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            sid, path = line.split("\t")[:2]
+            rel = Path(path).resolve().relative_to(ROOT).as_posix() if Path(path).is_absolute() else path
+            rows.append(f"{sid}\t{rel}\ttwin: {twin(rel)}")
+    out = ROOT / "work/qa/vqa"
+    out.mkdir(parents=True, exist_ok=True)
+    md = out / f"{chunk.stem}.md"
+    prompt = VISUAL.format(root=ROOT.as_posix(), n=len(rows), rows="\n".join(rows))
+    rc = subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/review_agent.py"), spec,
+                         "--out", str(md)], input=prompt, text=True, encoding="utf-8", cwd=ROOT).returncode
+    if rc:
+        return rc
+    return subprocess.call([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/qa_gate.py"), "verdict", str(md),
+                            str(ROOT / "work/qa/verdicts" / f"{chunk.stem}.tsv")], cwd=ROOT)
+
+
 def minors(name):
     """Append the report's Minor items to docs/polish.md as `- [ ] id - note (review NAME)`, once per report."""
     md = (ROOT / f"work/review/{name}.md").read_text(encoding="utf-8")
@@ -71,6 +114,8 @@ def main(argv):
         return max(minors(n) for n in args[1:])
     if args[:1] == ["story"]:
         return story(args[1], args[2] if len(args) > 2 else "claude:claude-opus-5-5:high")
+    if args[:1] == ["visual"]:
+        return visual(args[1], args[2] if len(args) > 2 else "claude:claude-opus-5-5:high")
     spec = "claude:claude-opus-5-5:high"
     report = ""
     if "--spec" in args:
