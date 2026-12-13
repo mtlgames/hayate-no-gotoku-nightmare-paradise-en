@@ -22,6 +22,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.append(HERE)
 import warp  # noqa: E402
+import cover  # noqa: E402
 
 ROOT = warp.ROOT
 sys.path.append(os.path.join(ROOT, 'tools'))
@@ -51,17 +52,26 @@ def sheets(out, n):
     return len(os.listdir(dst)) if r.returncode == 0 else f'sheet.py failed: {r.stderr.strip()[-200:]}'
 
 
-def one(iso, out, n, mash, sheets_only):
+def one(iso, out, n, mash, sheets_only, strings=None):
     frames = (messages(n) + 8) * mash
     code, msg = 0, 'sheets only'
     if not sheets_only:
         d = os.path.join(out, f'{n:04d}')
         for attempt in range(3):   # PPSSPPHeadless can fail to start under load (0xC0000142)
+            lg = None
+            if strings:            # --cover: text coverage log (tools/debug/cover.py)
+                if os.path.exists(os.path.join(d, 'log.txt')):
+                    os.remove(os.path.join(d, 'log.txt'))
+                lg = cover.Logger(strings, os.path.join(d, 'log.txt'))
             try:
-                code, msg = warp.run_scene(iso, d, f'fast,sce:{n}', frames=frames, mash=mash, shot_every=mash)
+                code, msg = warp.run_scene(iso, d, f'fast,sce:{n}', frames=frames, mash=mash, shot_every=mash,
+                                           hooks=lg.hooks() if lg else ())
                 break
             except Exception as e:  # noqa: BLE001
                 code, msg = 3, f'driver error: {e!r}'
+            finally:
+                if lg:
+                    lg.close()
     return n, code, msg, frames, sheets(out, n)
 
 
@@ -81,12 +91,18 @@ def main(argv=None):
     ap.add_argument('--jobs', type=int, default=3)
     ap.add_argument('--mash', type=int, default=90)
     ap.add_argument('--sheets-only', action='store_true')
+    ap.add_argument('--cover', action='store_true',
+                    help='log text coverage to <out>/<NNNN>/log.txt + <out>/strings.tsv (tools/debug/cover.py)')
     a = ap.parse_args(argv)
     print('tour of', os.path.abspath(a.iso), flush=True)
     os.makedirs(a.out, exist_ok=True)
+    strings = None
+    if a.cover:
+        strings = cover.Strings(a.iso)
+        strings.write(os.path.join(a.out, 'strings.tsv'))
     rows = []
     with cf.ThreadPoolExecutor(a.jobs) as ex:
-        futs = [ex.submit(one, a.iso, a.out, n, a.mash, a.sheets_only) for n in parse(a.files)]
+        futs = [ex.submit(one, a.iso, a.out, n, a.mash, a.sheets_only, strings) for n in parse(a.files)]
         for f in cf.as_completed(futs):
             r = f.result()
             rows.append(r)

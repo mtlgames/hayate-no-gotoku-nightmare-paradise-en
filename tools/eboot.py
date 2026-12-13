@@ -184,6 +184,13 @@ def pointer_words(elf, vaddr):
 MSG_X0_SITE = 0x088C45BC
 MSG_X0 = ("lwc1 $f3, 0x64fc($v0)", "lwc1 $f3, 0x61d8($v0)")
 
+# Book select (booksel): the six "Enter X's Dream" rows start at x -65.0 from centre (.rodata 0x08939F2C, shared), a
+# left-aligned list the JP centred on screen (ink 167-310). English rows are ~50 px wider (ink to 359): the row x load
+# at 0x08889540 points at .rodata's -90.0 (0x089391D0) instead, so the block centres again. ELF words hold the
+# offsets before relocation (RAM = 0x08934000 + lo16, as MSG_X0): 0x5f2c -> 0x51d0.
+BOOKSEL_X_SITE = 0x08889540
+BOOKSEL_X = ("lwc1 $f12, 0x5f2c($s5)", "lwc1 $f12, 0x51d0($s5)")
+
 
 # Instruction words the build may rewrite, by runtime address. Written out here on purpose, apart from patch(): romcheck
 # checks every logged write against allowed_ranges(), so a write at a wrong address fails even when its original bytes
@@ -197,6 +204,7 @@ CODE_SITES = [
     0x088A43EC, 0x088A43F8,                      # script arena size, capacity
     0x088AA5A4, 0x088AA608, 0x088AA65C,          # options: the volume rows' "Low" x (OPT_LOW_SITES)
     MSG_X0_SITE,                                 # dialogue window line start x (MSG_X0)
+    BOOKSEL_X_SITE,                              # book select rows' x (BOOKSEL_X)
 ]
 OPT_LOW_SITES = (0x088AA5A4, 0x088AA608, 0x088AA65C)
 OPT_LOW_X = 0x089398B8   # .rodata float -10.0
@@ -507,6 +515,7 @@ def patch(elf, widths):
     # 0x088AA59C on), one lwc1 in place of each row's mtc1 $zero.
     words += [(site, "mtc1 $zero, $f12", f"lwc1 $f12, {OPT_LOW_X - 0x08940000:#x}($s4)") for site in OPT_LOW_SITES]
     words.append((MSG_X0_SITE, *MSG_X0))
+    words.append((BOOKSEL_X_SITE, *BOOKSEL_X))
     for site, n in TICKERS.items():
         if f"{site:08x}" not in CAPS_OFF and "all" not in CAPS_OFF:
             words.append((site, "addiu $a1, $zero, 0x40", f"addiu $a1, $zero, {n:#x}"))
