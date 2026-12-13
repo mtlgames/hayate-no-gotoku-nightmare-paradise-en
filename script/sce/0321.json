@@ -89,7 +89,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、それはともかく\n次の捜査なんですけど。\nどのパビリオンに行きましょう？",
-   "en": "A-Anyway, about our next move\nin the investigation. Which\npavilion should we go to?"
+   "en": "A-Anyway, about our next\nmove in the investigation.\nWhich pavilion should we go to?"
   },
   {
    "id": "0321.012",
@@ -97,7 +97,7 @@
    "speaker": "Ayumu",
    "voice": 5426,
    "jp": "はーい、提案です！\nこの先のパビリオン、私のお薦め！\n行って損はないと思いまーす！",
-   "en": "Okaaay, I have a suggestion! The\npavilion up ahead is my top pick!\nI don't think you'll regret going!"
+   "en": "Okaaay, I have a suggestion!\nThe pavilion up ahead is my top pick!\nI don't think you'll regret going!"
   },
   {
    "id": "0321.013",
@@ -142,7 +142,7 @@
    "speaker": "Ayumu",
    "voice": 5428,
    "jp": "そうそう！　こういう時は\nまず気分を変えて、それから\n捜査をするのがいいと思うな。",
-   "en": "Yeah, yeah! At times like this, I\nthink it's best to refresh your mood\nfirst, then investigate, maybe?"
+   "en": "Yeah, yeah! At times like this, I think\nit's best to refresh your mood first,\nthen investigate, maybe?"
   },
   {
    "id": "0321.019",

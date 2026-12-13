@@ -103,7 +103,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ！　\n誰かが倒れてます！\n……ワタル君にサキさんです！",
-   "en": "Ah! Someone's collapsed! ...It's\nWataru-kun and Saki-san!"
+   "en": "Ah! Someone's collapsed!\n...It's Wataru-kun and Saki-san!"
   },
   {
    "id": "0199.009",
@@ -125,7 +125,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは……ニンニクの首飾り！\nやっぱり真犯人は吸血鬼！？",
-   "en": "This is... a garlic necklace! So the\nreal culprit is a vampire after all?!"
+   "en": "This is... a garlic necklace! So the real\nculprit is a vampire after all?!"
   },
   {
    "id": "0199.012",
@@ -171,7 +171,7 @@
    "speaker": "Hinagiku",
    "voice": 3707,
    "jp": "あの影は私達を襲った影に\n間違いないわ！",
-   "en": "That's definitely the\nshadow that attacked us!"
+   "en": "That's definitely the shadow that\nattacked us!"
   },
   {
    "id": "0199.018",

@@ -13,7 +13,7 @@
    "id": "0414.001",
    "form": "msg",
    "jp": "（い、いけない。\nお嬢様の心が折れかかっている！）",
-   "en": "(Th-This is bad. Milady's\nspirit is about to break!)"
+   "en": "(Th-This is bad.\nMilady's spirit is about to break!)"
   },
   {
    "id": "0414.002",
@@ -58,7 +58,7 @@
    "speaker": "Ayumu",
    "voice": 7256,
    "jp": "ぜ、ぜんぜん効いてない……\nっていうか、気づいてすらもらえて\nないんじゃないかな！？",
-   "en": "I-It's not working at all... Actually,\nisn't it like they didn't even notice?!"
+   "en": "I-It's not working at all... Actually, isn't it\nlike they didn't even notice?!"
   },
   {
    "id": "0414.008",
@@ -82,7 +82,7 @@
    "speaker": "Hayate",
    "voice": 7262,
    "jp": "困りましたね。\nいったいどうすれば……。",
-   "en": "This is a problem. What\non earth should we do..."
+   "en": "This is a problem.\nWhat on earth should we do..."
   },
   {
    "id": "0414.011",
@@ -122,7 +122,7 @@
    "speaker": "Nagi",
    "voice": 7279,
    "jp": "……こ、このバカハヤテ！\nなぜもっと早く助けに\n来ないのだっ！",
-   "en": "...Y-You idiot Hayate! Why\ndidn't you come save me sooner?!"
+   "en": "...Y-You idiot Hayate!\nWhy didn't you come save me sooner?!"
   },
   {
    "id": "0414.016",

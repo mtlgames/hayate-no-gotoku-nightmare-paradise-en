@@ -52,7 +52,7 @@
    "speaker": "Maria",
    "voice": 3345,
    "jp": "どうやら、ずっと大広間に\nいたみたいなんです。",
-   "en": "It seems she was in the\ngreat hall the entire time."
+   "en": "It seems she was in the great hall\nthe entire time."
   },
   {
    "id": "0172.007",
@@ -178,7 +178,7 @@
    "speaker": "Sakuya",
    "voice": 3425,
    "jp": "えらいで、ナギ！\nマリアさんも、ええ主を持ったな！",
-   "en": "Good on ya, Nagi! Maria-san,\nya got yourself a fine master!"
+   "en": "Good on ya, Nagi! Maria-san, ya got\nyourself a fine master!"
   },
   {
    "id": "0172.023",
@@ -194,7 +194,7 @@
    "speaker": "Nagi",
    "voice": 3411,
    "jp": "気を取り直して……\nマリアに捧げる\nサプライズパーティーを開催する！",
-   "en": "Let's start over... I hereby open the\nsurprise party in Maria's honor!"
+   "en": "Let's start over... I hereby open\nthe surprise party in Maria's honor!"
   },
   {
    "id": "0172.025",
@@ -202,7 +202,7 @@
    "speaker": "Nagi",
    "voice": 3355,
    "jp": "マリア、いつもありがとう。\nこれは私からの感謝の気持ちだ。\nありがたく受け取るがいい！",
-   "en": "Maria, thank you for everything. This\nis my gratitude. Accept it with thanks!"
+   "en": "Maria, thank you for everything. This is\nmy gratitude. Accept it with thanks!"
   },
   {
    "id": "0172.026",
@@ -225,7 +225,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "僕もいつかマリアさんみたいに\nお嬢様にサプライズパーティーを\n開いてほしいですね〜。",
-   "en": "Someday I'd like milady to throw me a\nsurprise party too, like Maria-san~"
+   "en": "Someday I'd like milady to throw me\na surprise party too, like Maria-san~"
   },
   {
    "id": "0172.029",
@@ -255,7 +255,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわぁっ！　脳天に直撃したぁ！\nフラフラする……だんだん視界が\nぼやけて……えっ？　えぇっ！？",
-   "en": "Waah! Right on the noggin! I'm\nall woozy... My vision's getting\nblurry... Huh? Whaaat?!"
+   "en": "Waah! Right on the noggin! I'm all woozy...\nMy vision's getting blurry... Huh?\nWhaaat?!"
   },
   {
    "id": "0172.033",
@@ -322,7 +322,7 @@
    "speaker": "(narrator/system)",
    "voice": 3363,
    "jp": "かくして、迷探偵ハヤテの\n悪夢は果てしなく\n続いていくのだった……。",
-   "en": "And so, the nightmare of Hayate, the\ngreat defective, went on without end..."
+   "en": "And so, the nightmare of Hayate, the great\ndefective, went on without end..."
   }
  ]
 }

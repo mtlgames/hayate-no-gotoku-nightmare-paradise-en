@@ -38,7 +38,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、またそんな\nサスペンスじみたことを……。",
-   "en": "Th-There you go with the\nsuspense-drama talk again..."
+   "en": "Th-There you go with the suspense-drama\ntalk again..."
   },
   {
    "id": "0163.005",
@@ -159,7 +159,7 @@
    "speaker": "Nagi",
    "voice": 3167,
    "jp": "い、いや、そこのハムスターが\nどーしても南棟へ行きたいと言うから、\n仕方なくあとを追ったのだ！",
-   "en": "W-Well, the Hamster here was just\ndying to go to the South Wing, so I\nhad no choice but to follow her!"
+   "en": "W-Well, the Hamster here was just\ndying to go to the South Wing,\nso I had no choice but to follow her!"
   },
   {
    "id": "0163.021",
@@ -175,7 +175,7 @@
    "speaker": "Nagi",
    "voice": 3168,
    "jp": "う、うるさいうるさい！！\nそれよりこれだ、これ！\nこれを見るのだ！",
-   "en": "Sh-Shut up, shut up!! More\nimportantly, this! Look at this!"
+   "en": "Sh-Shut up, shut up!!\nMore importantly, this! Look at this!"
   },
   {
    "id": "0163.023",
@@ -265,7 +265,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0163.035",
@@ -318,7 +318,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "みなさんの携帯もですか？\nおかしいな……。\n今朝は使えてたハズ……？",
-   "en": "Everyone's phones too? That's strange...\nThey should have\nworked this morning...?"
+   "en": "Everyone's phones too? That's strange...\nThey should've worked this morning...?"
   },
   {
    "id": "0163.042",
@@ -561,7 +561,7 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   }
  ]
 }

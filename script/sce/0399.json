@@ -38,7 +38,7 @@
    "speaker": "Klaus?",
    "voice": 6869,
    "jp": "いかにも。私は通りすがりの\n密猟者監視委員、\nクラウスだ。",
-   "en": "Indeed. I am Klaus, an\nanti-poaching inspector who\nmerely happened to be passing by."
+   "en": "Indeed.\nI am Klaus, an anti-poaching inspector\nwho merely happened to be passing by."
   },
   {
    "id": "0399.002",
@@ -135,7 +135,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何かって……もしかして\nさっきの魔除けのことでしょうか？",
-   "en": "Something... You mean the\namulet from earlier, maybe?"
+   "en": "Something... You mean the amulet from\nearlier, maybe?"
   },
   {
    "id": "0399.015",
@@ -242,7 +242,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "罠、か……。\n確かに、見れば見るほど怪しい\n台座だな……。",
-   "en": "A trap, huh... The more I look at it, the\nmore suspicious this pedestal gets..."
+   "en": "A trap, huh... The more I look at it,\nthe more suspicious this pedestal gets..."
   },
   {
    "id": "0399.029",
@@ -287,7 +287,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はぁ、それがその……\nどう説明したものやら……。",
-   "en": "W-Well, about that... I'm\nnot sure how to explain it..."
+   "en": "W-Well, about that...\nI'm not sure how to explain it..."
   },
   {
    "id": "0399.035",
@@ -399,7 +399,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ああ！\n通路を塞いでいた壁が崩れて\nその先に通路が……！",
-   "en": "Ah! The wall blocking the\npassage is crumbling, and\nthere's a corridor beyond it...!"
+   "en": "Ah! The wall blocking\nthe passage is crumbling,\nand there's a corridor beyond it...!"
   },
   {
    "id": "0399.050",
@@ -430,7 +430,7 @@
    "speaker": "Ayumu",
    "voice": 6841,
    "jp": "ひ、ヒナさん！\nヒナさんが……穴の向こう側に！！",
-   "en": "H-Hina-san! Hina-san's... on\nthe other side of the hole!!"
+   "en": "H-Hina-san! Hina-san's...\non the other side of the hole!!"
   },
   {
    "id": "0399.054",
@@ -530,7 +530,7 @@
    "speaker": "Ayumu",
    "voice": 6846,
    "jp": "そうだね……。\nでも、この部屋、変わってる。\n今までの通路とは雰囲気が違うみたい。",
-   "en": "Yeah... But this room's kind\nof strange. It feels different\nfrom the passages so far."
+   "en": "Yeah... But this room's kind of strange.\nIt feels different from the passages\nso far."
   },
   {
    "id": "0399.067",
@@ -553,7 +553,7 @@
    "speaker": "Ayumu",
    "voice": 6848,
    "jp": "そ、その部屋の中央に\nこれ見よがしに置かれてるのは\nなんなのかなっ！？",
-   "en": "Wh-What's that thing sitting\nright in the middle of the\nroom, showing off like that?!"
+   "en": "Wh-What's that thing sitting\nright in the middle of the room,\nshowing off like that?!"
   },
   {
    "id": "0399.070",

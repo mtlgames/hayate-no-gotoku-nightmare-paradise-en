@@ -124,7 +124,7 @@
    "speaker": "Nagi",
    "voice": 6788,
    "jp": "……ちっ、違うぞっ！\n私たちは道に迷ってなど\nいないからなっ！",
-   "en": "...Th-That's not it! We\nare absolutely not lost!"
+   "en": "...Th-That's not it!\nWe are absolutely not lost!"
   },
   {
    "id": "0395.014",
@@ -154,7 +154,7 @@
    "speaker": "Maria",
    "voice": 6774,
    "jp": "ハヤテ君、見ての通り、\nこの先で道が三つに\n分かれているんです。",
-   "en": "Hayate-kun, as you can see, the\npath ahead splits three ways."
+   "en": "Hayate-kun, as you can see,\nthe path ahead splits three ways."
   },
   {
    "id": "0395.018",
@@ -170,14 +170,14 @@
    "speaker": "Hinagiku",
    "voice": 6809,
    "jp": "すっかり\n行き詰まっちゃってるんだけど……。\nハヤテ君、なにかいい案はない？",
-   "en": "We're completely stuck... Hayate-kun,\ndo you have any good ideas?"
+   "en": "We're completely stuck...\nHayate-kun, do you have any good ideas?"
   },
   {
    "id": "0395.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "仕掛け、ですか……。\nあれ、ということは\nもしかして……。",
-   "en": "A mechanism, huh... Wait,\nthen does that mean..."
+   "en": "A mechanism, huh...\nWait, then does that mean..."
   },
   {
    "id": "0395.021",
@@ -185,7 +185,7 @@
    "speaker": "Ayumu",
    "voice": 6749,
    "jp": "こ、これかなっ？\nこの魔除けを使えば\nいいんじゃないかなっ？",
-   "en": "I-Is it this, maybe? Couldn't\nwe use this amulet, maybe?"
+   "en": "I-Is it this, maybe?\nCouldn't we use this amulet, maybe?"
   },
   {
    "id": "0395.022",
@@ -232,7 +232,7 @@
    "speaker": "Hinagiku",
    "voice": 6760,
    "jp": "そうね、罠は怖いし……\nここはみんなで協力して\n切り抜けたほうが良さそうね。",
-   "en": "Right, the traps are scary... I\nthink we'd better all work\ntogether to get through this."
+   "en": "Right, the traps are scary...\nI think we'd better all work together to\nget through this."
   },
   {
    "id": "0395.028",

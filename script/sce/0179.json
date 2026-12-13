@@ -24,7 +24,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "東廊下に来ましたが、\n……静まり返ってますね。",
-   "en": "We've reached the East\nCorridor, but... it's dead silent."
+   "en": "We've reached the East Corridor, but...\nit's dead silent."
   },
   {
    "id": "0179.001",
@@ -53,7 +53,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ひぇっ！　\n今、嗚き声が……！\nま、まさか……化け猫！？",
-   "en": "Eek! Just now, a cry...! D-Don't\ntell me... a ghost cat?!"
+   "en": "Eek! Just now, a cry...! D-Don't tell me...\na ghost cat?!"
   },
   {
    "id": "0179.005",
@@ -98,7 +98,7 @@
    "speaker": "Maria",
    "voice": 3496,
    "jp": "私は何も見えませんでした。\n気のせいじゃありません？",
-   "en": "I didn't see anything. Isn't\nit just your imagination?"
+   "en": "I didn't see anything.\nIsn't it just your imagination?"
   },
   {
    "id": "0179.011",
@@ -120,7 +120,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "闇雲に探すよりも\nもう少し情報を集めることにします。",
-   "en": "Rather than searching blindly, I'll\ngather a little more information."
+   "en": "Rather than searching blindly,\nI'll gather a little more information."
   },
   {
    "id": "0179.014",
@@ -164,14 +164,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、この先は行き止まりです。\n隠し扉でもない限り……。",
-   "en": "But this is a dead end. Unless\nthere's some hidden door..."
+   "en": "But this is a dead end.\nUnless there's some hidden door..."
   },
   {
    "id": "0179.020",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ？　ここの壁だけ\n音の響きが違います。",
-   "en": "Huh? Only this part of the\nwall sounds different."
+   "en": "Huh? Only this part of the wall sounds\ndifferent."
   },
   {
    "id": "0179.021",
@@ -193,7 +193,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "おそらくそうだと思います。\nベニヤ板で出来ているようなので、\n簡単に破れそうですけど……。",
-   "en": "I think there probably is. It\nlooks like it's made of plywood,\nso it should break easily, but..."
+   "en": "I think there probably is.\nIt looks like it's made of plywood,\nso it should break easily, but..."
   },
   {
    "id": "0179.024",

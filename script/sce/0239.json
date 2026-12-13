@@ -69,7 +69,7 @@
    "speaker": "Hinagiku",
    "voice": 4367,
    "jp": "ダブルスは、二人で一つのコートを\n守備するわけだから、一人当たりの\n守備範囲が狭くなるわよね？",
-   "en": "In doubles, two people cover\none court, so each player has\nless ground to cover, right?"
+   "en": "In doubles, two people cover one court,\nso each player has less ground to cover,\nright?"
   },
   {
    "id": "0239.006",
@@ -77,7 +77,7 @@
    "speaker": "Hinagiku",
    "voice": 4368,
    "jp": "ということは、シングルスと違って\n力任せに打ち込んでも、返球される\n可能性が高いの。",
-   "en": "Which means that, unlike singles,\neven if you smash it with all your\nstrength, it's likely to come back."
+   "en": "Which means that, unlike singles, even\nif you smash it with all your strength,\nit's likely to come back."
   },
   {
    "id": "0239.007",
@@ -114,7 +114,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね。\nさすがに、ずっと練習してたので\n疲れました……",
-   "en": "Good idea. After practicing all\nthis time, I'm pretty tired..."
+   "en": "Good idea. After practicing all this time,\nI'm pretty tired..."
   },
   {
    "id": "0239.012",
@@ -165,7 +165,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（自分から休憩と言いだしたのに\n一人で練習をしている……。）",
-   "en": "(She's the one who said to take a\nbreak, but she's practicing alone...)"
+   "en": "(She's the one who said to take a break,\nbut she's practicing alone...)"
   },
   {
    "id": "0239.019",
@@ -190,7 +190,7 @@
    "id": "0239.022",
    "form": "msg",
    "jp": "（車両止めがありますけど……\nテニスコートに車が突入なんて話\n夢でもありえないですよね。）",
-   "en": "(There are bollards here... but a car\ncrashing into a tennis court? That\ncouldn't happen even in a dream.)"
+   "en": "(There are bollards here...\nbut a car crashing into a tennis court?\nThat couldn't happen even in a dream.)"
   },
   {
    "id": "0239.023",

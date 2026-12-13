@@ -155,7 +155,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "振り回されるこっちの身にも、\nなってください……。",
-   "en": "Please try putting yourself in the\nshoes of the one being dragged about..."
+   "en": "Please try putting yourself in the shoes of\nthe one being dragged about..."
   },
   {
    "id": "0095.021",
@@ -171,7 +171,7 @@
    "speaker": "Mikage?",
    "voice": 587,
    "jp": "では、おぬしの\n次の物語での活躍を\n楽しみにしておるぞ！",
-   "en": "Then I shall look forward to your\nexploits in the next tale, boy!"
+   "en": "Then I shall look forward to your exploits\nin the next tale, boy!"
   },
   {
    "id": "0095.023",
@@ -208,7 +208,7 @@
    "speaker": "Sakuya",
    "voice": 1813,
    "jp": "十二単や！　けっこう似合うやろ？",
-   "en": "It's a junihitoe! Looks\npretty good on me, right?"
+   "en": "It's a junihitoe!\nLooks pretty good on me, right?"
   },
   {
    "id": "0095.028",
@@ -223,7 +223,7 @@
    "speaker": "Sakuya",
    "voice": 1814,
    "jp": "ホンマか？\n最初に披露したのが\nハヤテでよかったわ。",
-   "en": "Seriously? Glad you're the first\none I got to show it off to, Hayate."
+   "en": "Seriously? Glad you're the first one I got to\nshow it off to, Hayate."
   },
   {
    "id": "0095.030",
@@ -246,7 +246,7 @@
    "speaker": "Sakuya",
    "voice": 1816,
    "jp": "さっき目を覚ましたらな、\nなぜかこの格好で寝てたんや。\n不思議やろ？",
-   "en": "When I woke up a bit ago, I\nwas sleepin' in this getup for\nsome reason. Weird, right?"
+   "en": "When I woke up a bit ago, I was sleepin'\nin this getup for some reason.\nWeird, right?"
   },
   {
    "id": "0095.033",
@@ -254,7 +254,7 @@
    "speaker": "Sakuya",
    "voice": 1817,
    "jp": "でもな、さっきからな\n肩のあたりがズーンと\n重いような気がするんや。",
-   "en": "But ya know, for a while now my\nshoulders have felt real heavy,\nlike somethin's weighin' 'em down."
+   "en": "But ya know, for a while now\nmy shoulders have felt real heavy,\nlike somethin's weighin' 'em down."
   },
   {
    "id": "0095.034",
@@ -313,7 +313,7 @@
    "speaker": "Sakuya",
    "voice": 1820,
    "jp": "………",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0095.042",
@@ -401,7 +401,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（咲夜さん、必ず\n夢から救い出してみせます……）",
-   "en": "(Sakuya-san, I promise I'll\nrescue you from that dream...)"
+   "en": "(Sakuya-san, I promise I'll rescue you from\nthat dream...)"
   },
   {
    "id": "0095.054",
@@ -438,7 +438,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ね、寝言か……ビックリした\n僕は、咲夜さんの夢の中で\n何をしているんだ？",
-   "en": "Sh-She's talking in her sleep...\nThat startled me. What am I\ndoing in Sakuya-san's dream?"
+   "en": "Sh-She's talking in her sleep...\nThat startled me.\nWhat am I doing in Sakuya-san's dream?"
   },
   {
    "id": "0095.059",
@@ -582,7 +582,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『折りたたみ自転車』\nですね……。",
-   "en": "This is the \"Pocket Folding\nBike\" from the dream..."
+   "en": "This is the \"Pocket Folding Bike\" from\nthe dream..."
   },
   {
    "id": "0095.078",
@@ -622,7 +622,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
+   "en": "(Maybe I should try dressing one of\nthe other dress forms in it...)"
   },
   {
    "id": "0095.083",
@@ -638,7 +638,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
+   "en": "(It IS a dress form, after all.\nMaybe I ought to put something on it?)"
   },
   {
    "id": "0095.085",
@@ -678,7 +678,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
+   "en": "(Maybe I should try dressing one of\nthe other dress forms in it...)"
   },
   {
    "id": "0095.090",
@@ -694,7 +694,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
+   "en": "(It IS a dress form, after all.\nMaybe I ought to put something on it?)"
   }
  ]
 }

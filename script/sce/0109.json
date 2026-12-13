@@ -77,7 +77,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いやあ、\nそこは何と言いますか。\nイベント上お世話になったというか……。",
-   "en": "Well, how should I put it... You\nhelped us out, event-wise..."
+   "en": "Well, how should I put it...\nYou helped us out, event-wise..."
   },
   {
    "id": "0109.010",
@@ -139,7 +139,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いったいどこに、\n気づくポイントがあったんだろう？）",
-   "en": "(Where on earth was the\nclue that gave it away?)"
+   "en": "(Where on earth was the clue that gave it\naway?)"
   },
   {
    "id": "0109.018",
@@ -162,7 +162,7 @@
    "speaker": "Nagi",
    "voice": 2218,
    "jp": "お嬢様勇者は、もう古い！\n今度はお嬢様遊び人となって、\n新たな人生をスタートするのだ！",
-   "en": "Lady Hero is old news! Now I'll become a\nLady Jester and start a whole new life!"
+   "en": "Lady Hero is old news! Now I'll become\na Lady Jester and start a whole new life!"
   },
   {
    "id": "0109.021",

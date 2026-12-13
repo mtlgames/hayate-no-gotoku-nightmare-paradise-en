@@ -169,7 +169,7 @@
    "speaker": "Isumi",
    "voice": 1826,
    "jp": "感じます……\nこのハリセンに、強い何かが……！",
-   "en": "I sense it... Something\npowerful in this harisen...!"
+   "en": "I sense it...\nSomething powerful in this harisen...!"
   },
   {
    "id": "0092.023",
@@ -205,7 +205,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "しかも何だか思いきり\nメイドさんが入ってます！",
-   "en": "And there's a whole lot\nof maid mixed in, too!"
+   "en": "And there's a whole lot of maid mixed\nin, too!"
   },
   {
    "id": "0092.028",
@@ -243,7 +243,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい！　なんていうか……\n似合ってると思います、すごく。",
-   "en": "Y-Yes! How should I put it... I\nthink it suits you really well."
+   "en": "Y-Yes! How should I put it...\nI think it suits you really well."
   },
   {
    "id": "0092.033",
@@ -421,7 +421,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（伊澄さん、必ず\n夢から救い出してみせます……）",
-   "en": "(Isumi-san, I promise I'll\nsave you from the dream...)"
+   "en": "(Isumi-san, I promise I'll save you from\nthe dream...)"
   },
   {
    "id": "0092.057",
@@ -458,7 +458,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ね、寝言か……ビックリした\n僕は、伊澄さんの夢の中で\n何をしているんだ？",
-   "en": "Sh-She's talking in her sleep...\nThat startled me. What am I\ndoing in Isumi-san's dream?"
+   "en": "Sh-She's talking in her sleep...\nThat startled me.\nWhat am I doing in Isumi-san's dream?"
   },
   {
    "id": "0092.062",
@@ -562,7 +562,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『ロボットの起動キー』\nですね……。",
-   "en": "This is the \"Robot Start\nKey\" from the dream..."
+   "en": "This is the \"Robot Start Key\" from\nthe dream..."
   },
   {
    "id": "0092.076",
@@ -586,7 +586,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『ゆきだおれ一郎のメガネ』\nですね……。",
-   "en": "This is \"Yukidaore Ichiro's\nGlasses\" from the dream..."
+   "en": "This is \"Yukidaore Ichiro's Glasses\" from\nthe dream..."
   },
   {
    "id": "0092.079",
@@ -594,7 +594,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『ヒーローの変身ベルト』\nですね……。",
-   "en": "This is the \"Hero Transform\nBelt\" from the dream..."
+   "en": "This is the \"Hero Transform Belt\" from\nthe dream..."
   },
   {
    "id": "0092.080",
@@ -642,7 +642,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
+   "en": "(Maybe I should try dressing one of\nthe other dress forms in it...)"
   },
   {
    "id": "0092.086",
@@ -658,7 +658,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
+   "en": "(It IS a dress form, after all.\nMaybe I ought to put something on it?)"
   },
   {
    "id": "0092.088",
@@ -698,7 +698,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
+   "en": "(Maybe I should try dressing one of\nthe other dress forms in it...)"
   },
   {
    "id": "0092.093",
@@ -714,7 +714,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
+   "en": "(It IS a dress form, after all.\nMaybe I ought to put something on it?)"
   }
  ]
 }

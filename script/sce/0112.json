@@ -46,7 +46,7 @@
    "speaker": "Nagi",
    "voice": 2265,
    "jp": "うむ、その、なんだ……。\nやっぱり、お前も仲間にしてやろうと、\n思い直してな。",
-   "en": "Mm, well, you see... I've\nreconsidered and decided to let\nyou join our party after all."
+   "en": "Mm, well, you see...\nI've reconsidered and decided to let you\njoin our party after all."
   },
   {
    "id": "0112.006",
@@ -132,7 +132,7 @@
    "speaker": "Nagi",
    "voice": 2269,
    "jp": "そんなに嬉しいか、\nハムスター！\nそうだろう、そうだろう。",
-   "en": "Are you that happy, Hamster? Of\ncourse you are, of course you are."
+   "en": "Are you that happy, Hamster?\nOf course you are, of course you are."
   },
   {
    "id": "0112.017",
@@ -163,7 +163,7 @@
    "speaker": "Nagi",
    "voice": 2271,
    "jp": "いーや、まだまだだ。\nすくなくとも強化人間程度の能力を、\n身につけなくては話にならん。",
-   "en": "Nope, that's nothing. You need at\nleast the abilities of an Enhanced\nHuman, or we're not even talking."
+   "en": "Nope, that's nothing. You need at least\nthe abilities of an Enhanced Human,\nor we're not even talking."
   },
   {
    "id": "0112.021",

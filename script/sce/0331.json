@@ -122,7 +122,7 @@
    "speaker": "Isumi",
    "voice": 5525,
    "jp": "みなさんはロボットの部品を\n取り戻そうとしていたのですね……",
-   "en": "You were all trying to get the\nrobot's parts back, were you not..."
+   "en": "You were all trying to get the robot's parts\nback, were you not..."
   },
   {
    "id": "0331.016",
@@ -176,7 +176,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……でも\n個別予算があったんでしょ？",
-   "en": "Uh-huh... But you had your\nown budget, didn't you?"
+   "en": "Uh-huh...\nBut you had your own budget, didn't you?"
   },
   {
    "id": "0331.023",
@@ -184,7 +184,7 @@
    "speaker": "Izumi?",
    "voice": 5540,
    "jp": "桂ちゃんが\n予算を手にしたらどうなるか\nハヤ太くんにもわかるよね？",
-   "en": "You can guess what happens when\nKatsura-chan gets her hands on a\nbudget, right, Hayata-kun?"
+   "en": "You can guess what happens when\nKatsura-chan gets her hands on\na budget, right, Hayata-kun?"
   },
   {
    "id": "0331.024",
@@ -230,7 +230,7 @@
    "speaker": "Yukiji?",
    "voice": 5579,
    "jp": "なにいってるの、コレは経費よ！\nお酒を飲むのも経費で落としてるだけなの！",
-   "en": "What are you talking about? It's a\nbusiness expense! I'm just writing\nmy drinks off as expenses!"
+   "en": "What are you talking about?\nIt's a business expense! I'm just writing\nmy drinks off as expenses!"
   },
   {
    "id": "0331.030",
@@ -299,7 +299,7 @@
    "speaker": "Klaus?",
    "voice": 5614,
    "jp": "綾崎……\nロボットが出来なかったとして\nお嬢様の機嫌はどうなる？",
-   "en": "Ayasaki... Suppose the robot\nwere never completed. What\nwould become of milady's mood?"
+   "en": "Ayasaki...\nSuppose the robot were never completed.\nWhat would become of milady's mood?"
   },
   {
    "id": "0331.039",
@@ -329,14 +329,14 @@
    "speaker": "Klaus?",
    "voice": 5616,
    "jp": "そういうことだよ、綾崎君\n我々の命に関わる問題なのだよ……",
-   "en": "Precisely, Ayasaki-kun. It is a\nmatter of life and death for us all..."
+   "en": "Precisely, Ayasaki-kun. It is a matter of\nlife and death for us all..."
   },
   {
    "id": "0331.043",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（な、なんか……\nすごい言われようですね……）",
-   "en": "(Th-That's... quite a\nthing to say about her...)"
+   "en": "(Th-That's...\nquite a thing to say about her...)"
   },
   {
    "id": "0331.044",
@@ -413,7 +413,7 @@
    "speaker": "(narrator/system)",
    "voice": 5625,
    "jp": "かくして、万博より悪は去り\n平和は守られたのであった。",
-   "en": "And so evil departed the World's\nFair, and peace was preserved."
+   "en": "And so evil departed the World's Fair,\nand peace was preserved."
   }
  ]
 }

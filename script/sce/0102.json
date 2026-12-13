@@ -77,7 +77,7 @@
    "speaker": "Yukiji?",
    "voice": 2068,
    "jp": "我こそは、\n魔王の懐刀、桂雪路！\nここを通りたくば、私を倒して行け！",
-   "en": "I am the Demon Lord's Right-Hand\nBlade, Yukiji Katsura! If you wish\nto pass, you must defeat me first!"
+   "en": "I am the Demon Lord's Right-Hand Blade,\nYukiji Katsura! If you wish to pass,\nyou must defeat me first!"
   },
   {
    "id": "0102.010",
@@ -92,7 +92,7 @@
    "speaker": "Yukiji?",
    "voice": 2069,
    "jp": "いやあ、\nなんかダンジョンの奥にいた魔王とさ、\n屋台で一緒に飲むことになっちゃって……。",
-   "en": "Well, y'see, I ended up drinking\nwith the Demon Lord from the back\nof the dungeon at a food stall..."
+   "en": "Well, y'see, I ended up drinking with\nthe Demon Lord from the back of\nthe dungeon at a food stall..."
   },
   {
    "id": "0102.012",
@@ -130,7 +130,7 @@
    "speaker": "Yukiji?",
    "voice": 2071,
    "jp": "だって、世界の半分よ。世界の半分。\n中国とか入ってたら、\n飲茶・点心、全席食べ放題だよ！",
-   "en": "Well, it's half the world. HALF the\nworld. If it includes China, that's\nall-you-can-eat dim sum and banquets!"
+   "en": "Well, it's half the world. HALF the world.\nIf it includes China, that's\nall-you-can-eat dim sum and banquets!"
   },
   {
    "id": "0102.017",
@@ -224,7 +224,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お嬢様。",
-   "en": "Yes, Milady?"
+   "en": "Yes, Milady."
   },
   {
    "id": "0102.029",
@@ -239,7 +239,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とは言え、\nいくら桂先生が相手でも、\n倒してしまうのは……）",
-   "en": "(Even so, even if it's Ms. Katsura,\ndefeating her would be...)"
+   "en": "(Even so, even if it's Ms.\nKatsura, defeating her would be...)"
   }
  ]
 }

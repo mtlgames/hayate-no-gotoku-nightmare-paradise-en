@@ -44,7 +44,7 @@
    "speaker": "Maria",
    "voice": 3727,
    "jp": "気のせいでしょうか……。\n部屋の雰囲気が少し\n変わったような気が……。",
-   "en": "Is it just my imagination...? I\nfeel like the room's atmosphere\nhas changed a little..."
+   "en": "Is it just my imagination...?\nI feel like the room's atmosphere has\nchanged a little..."
   },
   {
    "id": "0206.002",
@@ -67,7 +67,7 @@
    "speaker": "Tama?",
    "voice": 3766,
    "jp": "（お嬢が行方不明と聞いて、\n城中を探しまわってんだよ。）",
-   "en": "(I heard Missy's gone missin', so I've\nbeen searchin' all over the castle.)"
+   "en": "(I heard Missy's gone missin',\nso I've been searchin' all over the castle.)"
   },
   {
    "id": "0206.005",
@@ -235,7 +235,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "えぇっ！？　命を！？\nそこまでの財宝っていったい……。",
-   "en": "Whaaat?! Their life?! What kind\nof treasure is worth that...?"
+   "en": "Whaaat?! Their life?!\nWhat kind of treasure is worth that...?"
   },
   {
    "id": "0206.027",
@@ -281,7 +281,7 @@
    "speaker": "Klaus?",
    "voice": 3721,
    "jp": "私も捜査に加わりましょう。\n皆さんは西塔へ！\n私は東塔を探します！",
-   "en": "I too shall join the search. All\nof you, to the West Tower! I\nshall search the East Tower!"
+   "en": "I too shall join the search.\nAll of you, to the West Tower!\nI shall search the East Tower!"
   },
   {
    "id": "0206.033",
@@ -395,7 +395,7 @@
    "id": "0206.048",
    "form": "msg",
    "jp": "（周辺の農村の風景でしょうか？）",
-   "en": "(Is it a landscape of the\nsurrounding farm villages?)"
+   "en": "(Is it a landscape of the surrounding farm\nvillages?)"
   }
  ]
 }

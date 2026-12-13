@@ -75,7 +75,7 @@
    "speaker": "Nagi",
    "voice": 2595,
    "jp": "見ていろ！\nハムスター幻人、全滅だ！",
-   "en": "Watch this! Hamster-Man,\ntotal annihilation!"
+   "en": "Watch this!\nHamster-Man, total annihilation!"
   },
   {
    "id": "0153.010",
@@ -199,7 +199,7 @@
    "speaker": "Hayate",
    "voice": 2577,
    "jp": "はい、お嬢様。",
-   "en": "Yes, Milady?"
+   "en": "Yes, Milady."
   },
   {
    "id": "0153.026",
@@ -215,7 +215,7 @@
    "speaker": "(narrator/system)",
    "voice": 2611,
    "jp": "ハヤテは、\n魔物のエサ（コンソメ味）を使った。",
-   "en": "Hayate used the Monster\nChow (consommé flavor)."
+   "en": "Hayate used the Monster Chow (consommé\nflavor)."
   },
   {
    "id": "0153.028",
@@ -263,7 +263,7 @@
    "speaker": "Nagi",
    "voice": 2601,
    "jp": "やったぞ、ハヤテ！\nさあ、とどめの一撃！\n頭だ！！",
-   "en": "You did it, Hayate! Now, the\nfinishing blow! Go for the head!!"
+   "en": "You did it, Hayate! Now, the finishing\nblow! Go for the head!!"
   },
   {
    "id": "0153.034",
@@ -415,7 +415,7 @@
    "speaker": "Nagi",
    "voice": 2608,
    "jp": "ウム！　仲間にしたハムスターを、\n預かってもらえるのだ。",
-   "en": "Mm! He looks after the\nHamsters you recruit."
+   "en": "Mm!\nHe looks after the Hamsters you recruit."
   },
   {
    "id": "0153.053",
@@ -431,7 +431,7 @@
    "speaker": "Nagi",
    "voice": 2609,
    "jp": "わかったな、そこのハムスター！\nハムスターじいさんのところまで、\nダッシュだ、ダッシュ！",
-   "en": "Got that, Hamster? Off to Old\nMan Hamster's place! Run, run!"
+   "en": "Got that, Hamster? Off to\nOld Man Hamster's place! Run, run!"
   },
   {
    "id": "0153.055",
@@ -469,7 +469,7 @@
    "speaker": "Hayate",
    "voice": 2590,
    "jp": "はい、お嬢様。",
-   "en": "Yes, Milady?"
+   "en": "Yes, Milady."
   },
   {
    "id": "0153.060",

@@ -37,7 +37,7 @@
    "speaker": "(narrator/system)",
    "voice": 3770,
    "jp": "入手した地下牢の鍵で、\n地下牢のドアが……開いた！",
-   "en": "With the Dungeon Key in hand, the\ndoor to the dungeon... opened!"
+   "en": "With the Dungeon Key in hand,\nthe door to the dungeon... opened!"
   },
   {
    "id": "0203.001",
@@ -53,7 +53,7 @@
    "speaker": "Maria",
    "voice": 3743,
    "jp": "物音がします！\n誰かがいるようです！\nハヤテ君、灯りを！",
-   "en": "I hear something! Someone's\nin here! Hayate-kun, a light!"
+   "en": "I hear something! Someone's in here!\nHayate-kun, a light!"
   },
   {
    "id": "0203.003",
@@ -82,7 +82,7 @@
    "speaker": "Maria",
    "voice": 3744,
    "jp": "縛られているようです。\n早く助けないと！",
-   "en": "They seem to be tied up. We\nhave to help them, quickly!"
+   "en": "They seem to be tied up.\nWe have to help them, quickly!"
   },
   {
    "id": "0203.007",
@@ -119,7 +119,7 @@
    "speaker": "Sakuya",
    "voice": 3793,
    "jp": "せや。気が付いた時には、\n縛られて、ここに\n閉じこめられてたんや。",
-   "en": "Yeah. By the time I came to, I\nwas tied up and locked in here."
+   "en": "Yeah. By the time I came to,\nI was tied up and locked in here."
   },
   {
    "id": "0203.012",
@@ -127,7 +127,7 @@
    "speaker": "Ayumu",
    "voice": 3774,
    "jp": "私もびっくりしたよ〜。\nちらっと見えたのは、\n黒いマント姿の男で……。",
-   "en": "It scared me too~. What I caught a\nglimpse of was a man in a black cape..."
+   "en": "It scared me too~. What I caught\na glimpse of was a man in a black cape..."
   },
   {
    "id": "0203.013",
@@ -173,7 +173,7 @@
    "speaker": "Maria",
    "voice": 3746,
    "jp": "本当に犯人が吸血鬼なら、\nこんな回りくどいことはせずに\n手っ取り早く血を吸うはずです。",
-   "en": "If the culprit were really a\nvampire, it would skip all this\nfuss and just drink their blood."
+   "en": "If the culprit were really a vampire,\nit would skip all this fuss and just drink\ntheir blood."
   },
   {
    "id": "0203.019",

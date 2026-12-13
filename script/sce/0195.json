@@ -84,7 +84,7 @@
    "speaker": "Nagi",
    "voice": 3635,
    "jp": "いや、別に大丈夫だが？\nそれより、待ってるのも飽きたから、\n早く呼びに来てくれよな。",
-   "en": "Hm? I'm perfectly fine. More\nimportantly, I'm tired of waiting,\nso hurry up and come get me."
+   "en": "Hm? I'm perfectly fine.\nMore importantly, I'm tired of waiting,\nso hurry up and come get me."
   },
   {
    "id": "0195.008",
@@ -168,7 +168,7 @@
    "id": "0195.019",
    "form": "msg",
    "jp": "（周辺の農村の風景でしょうか？）",
-   "en": "(Is it a landscape of the\nsurrounding farm villages?)"
+   "en": "(Is it a landscape of the surrounding farm\nvillages?)"
   }
  ]
 }

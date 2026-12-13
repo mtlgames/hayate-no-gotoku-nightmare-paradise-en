@@ -24,7 +24,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここが、部室かぁ……\nでも、誰もいないみたいだな……",
-   "en": "So this is the club room... But\nit looks like nobody's here..."
+   "en": "So this is the club room...\nBut it looks like nobody's here..."
   },
   {
    "id": "0283.001",
@@ -54,7 +54,7 @@
    "id": "0283.005",
    "form": "msg",
    "jp": "（怪盗義賊団の手がかりになるかもしれない\n念のために持っていきますか。）",
-   "en": "(This might be a clue to the\nPhantom Thieves. Maybe\nI'll take one, just in case.)"
+   "en": "(This might be a clue to\nthe Phantom Thieves.\nMaybe I'll take one, just in case.)"
   },
   {
    "id": "0283.006",

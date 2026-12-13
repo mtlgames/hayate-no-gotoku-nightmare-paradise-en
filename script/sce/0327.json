@@ -75,7 +75,7 @@
    "speaker": "Nagi",
    "voice": 5560,
    "jp": "巨大ロボットに立ち向かう\n正義の味方……必殺技でロボットと戦い\nヒロインを救い出す……",
-   "en": "A hero of justice who stands up to a\ngiant robot... fights it with a special\nmove and rescues the heroine..."
+   "en": "A hero of justice who stands up to a giant\nrobot... fights it with a special move and\nrescues the heroine..."
   },
   {
    "id": "0327.010",
@@ -129,7 +129,7 @@
    "speaker": "Nagi",
    "voice": 5563,
    "jp": "よし、それじゃ私は行くぞ！\nまたロボットの作り直しだな！",
-   "en": "Right, I'm off, then! Time\nto rebuild the robot!"
+   "en": "Right, I'm off, then!\nTime to rebuild the robot!"
   },
   {
    "id": "0327.017",
@@ -252,7 +252,7 @@
    "speaker": "Isumi",
    "voice": 5525,
    "jp": "みなさんはロボットの部品を\n取り戻そうとしていたのですね……",
-   "en": "You were all trying to get the\nrobot's parts back, were you not..."
+   "en": "You were all trying to get the robot's parts\nback, were you not..."
   },
   {
    "id": "0327.033",
@@ -306,7 +306,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……でも\n個別予算があったんでしょ？",
-   "en": "Uh-huh... But you had your\nown budget, didn't you?"
+   "en": "Uh-huh...\nBut you had your own budget, didn't you?"
   },
   {
    "id": "0327.040",
@@ -314,7 +314,7 @@
    "speaker": "Izumi?",
    "voice": 5540,
    "jp": "桂ちゃんが\n予算を手にしたらどうなるか\nハヤ太くんにもわかるよね？",
-   "en": "You can guess what happens when\nKatsura-chan gets her hands on a\nbudget, right, Hayata-kun?"
+   "en": "You can guess what happens when\nKatsura-chan gets her hands on\na budget, right, Hayata-kun?"
   },
   {
    "id": "0327.041",
@@ -360,7 +360,7 @@
    "speaker": "Yukiji?",
    "voice": 5579,
    "jp": "なにいってるの、コレは経費よ！\nお酒を飲むのも経費で落としてるだけなの！",
-   "en": "What are you talking about? It's a\nbusiness expense! I'm just writing\nmy drinks off as expenses!"
+   "en": "What are you talking about?\nIt's a business expense! I'm just writing\nmy drinks off as expenses!"
   },
   {
    "id": "0327.047",
@@ -429,7 +429,7 @@
    "speaker": "Klaus?",
    "voice": 5546,
    "jp": "綾崎……\nロボットが出来なかったとしたら\nお嬢様の機嫌はどうなる？",
-   "en": "Ayasaki... If the robot were\nnever completed, what would\nbecome of milady's mood?"
+   "en": "Ayasaki... If the robot were never\ncompleted, what would become of\nmilady's mood?"
   },
   {
    "id": "0327.056",
@@ -459,14 +459,14 @@
    "speaker": "Klaus?",
    "voice": 5548,
    "jp": "そういうことだ。　これは\n我々の命に関わる問題なのだよ……",
-   "en": "Precisely. This is a matter\nof life and death for us all..."
+   "en": "Precisely. This is a matter of life and death\nfor us all..."
   },
   {
    "id": "0327.060",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（な、なんか……\nすごい言われようですね……）",
-   "en": "(Th-That's... quite a\nthing to say about her...)"
+   "en": "(Th-That's...\nquite a thing to say about her...)"
   },
   {
    "id": "0327.061",

@@ -88,7 +88,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0223.012",
@@ -162,14 +162,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いたたた……転んだときに\n手首をひねってしまったみたいだ……）",
-   "en": "(Ow, ow, ow... Looks like I\ntwisted my wrist when I fell...)"
+   "en": "(Ow, ow, ow... Looks like I twisted my wrist\nwhen I fell...)"
   },
   {
    "id": "0223.022",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも、これは夢なんだし…\n僕さえガマンすれば……）",
-   "en": "(But this is a dream... As\nlong as I just tough it out...)"
+   "en": "(But this is a dream...\nAs long as I just tough it out...)"
   },
   {
    "id": "0223.023",
@@ -281,7 +281,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（本当は、少しでも\n痛みを軽減するためですけど……）",
-   "en": "(Really, it's to ease the\npain even a little...)"
+   "en": "(Really, it's to ease the pain even\na little...)"
   },
   {
    "id": "0223.038",
@@ -334,7 +334,7 @@
    "speaker": "(narrator/system)",
    "voice": 4168,
    "jp": "こうして、練習に明け暮れる\n毎日が過ぎ去り……\n大会当日の朝がやってきた。",
-   "en": "And so, the days of nonstop\npractice passed by... until the\nmorning of the tournament arrived."
+   "en": "And so, the days of nonstop practice\npassed by... until the morning of\nthe tournament arrived."
   }
  ]
 }

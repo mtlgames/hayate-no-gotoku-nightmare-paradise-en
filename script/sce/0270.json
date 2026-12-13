@@ -37,7 +37,7 @@
    "speaker": "Sakuya",
    "voice": 4817,
    "jp": "大丈夫も大丈夫や！\nこの通りピンピンしとるで。",
-   "en": "All right? Better than all\nright! See? Fit as a fiddle."
+   "en": "All right? Better than all right! See?\nFit as a fiddle."
   },
   {
    "id": "0270.005",
@@ -82,7 +82,7 @@
    "speaker": "Sakuya",
    "voice": 4820,
    "jp": "まぁ、平たくいうとそうやけど……\nただ、自分に伝えたいことがあってな……\n一人で来てもらいたかったんや……",
-   "en": "Well, to put it plain, yeah... But\nthere's something I wanted to tell\nya... so I needed ya to come alone..."
+   "en": "Well, to put it plain, yeah... But there's\nsomething I wanted to tell ya...\nso I needed ya to come alone..."
   },
   {
    "id": "0270.011",
@@ -105,14 +105,14 @@
    "speaker": "Nagi",
    "voice": 4830,
    "jp": "ハヤテが私たちをなかなか\n捕まえられないから\n鍛えようと思ってな……",
-   "en": "You're having so much trouble\ncatching us, Hayate, that I\nthought I'd toughen you up..."
+   "en": "You're having so much trouble catching us,\nHayate, that I thought I'd toughen\nyou up..."
   },
   {
    "id": "0270.014",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え？　き、鍛える？\n何かイヤな予感がする……",
-   "en": "Huh? T-Toughen me up? I've\ngot a bad feeling about this..."
+   "en": "Huh? T-Toughen me up?\nI've got a bad feeling about this..."
   },
   {
    "id": "0270.015",
@@ -143,7 +143,7 @@
    "speaker": "Tama?",
    "voice": 4836,
    "jp": "グッドイブニング、ハヤテ！\nまさか、堂々とお前をヤれる日が\n来るとはな！？",
-   "en": "Good evening, Hayate! Who'd have\nthought the day would come when I\ncould take you out fair and square?!"
+   "en": "Good evening, Hayate! Who'd have thought\nthe day would come when I could take you\nout fair and square?!"
   },
   {
    "id": "0270.019",
@@ -195,7 +195,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "よ、よくないですって！\nこ、こっちに来るな！　タマ！",
-   "en": "I-It's not good at all! D-Don't\ncome over here, Tama!"
+   "en": "I-It's not good at all!\nD-Don't come over here, Tama!"
   },
   {
    "id": "0270.026",

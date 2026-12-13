@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 6056,
    "jp": "伊澄さんに咲夜さん……\nお二人とも呪いのアイテムに\n取り憑かれてしまって……",
-   "en": "Isumi-san and Sakuya-san... both\npossessed by cursed items..."
+   "en": "Isumi-san and Sakuya-san...\nboth possessed by cursed items..."
   },
   {
    "id": "0360.001",
@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 6057,
    "jp": "このまま、パビリオンから\n出るとまずいですよね？",
-   "en": "It'd be bad if they left the\npavilion like this, right?"
+   "en": "It'd be bad if they left the pavilion like\nthis, right?"
   },
   {
    "id": "0360.002",
@@ -129,7 +129,7 @@
    "speaker": "Sakuya",
    "voice": 6085,
    "jp": "あ、あかん！？\n迎撃装置が働いたみたいやで！",
-   "en": "Aw, man?! Looks like an\ninterception system kicked in!"
+   "en": "Aw, man?! Looks like an interception\nsystem kicked in!"
   },
   {
    "id": "0360.017",
@@ -313,7 +313,7 @@
    "speaker": "Sakuya",
    "voice": 6085,
    "jp": "あ、あかん！？\n迎撃装置が働いたみたいやで！",
-   "en": "Aw, man?! Looks like an\ninterception system kicked in!"
+   "en": "Aw, man?! Looks like an interception\nsystem kicked in!"
   },
   {
    "id": "0360.040",

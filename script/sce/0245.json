@@ -37,14 +37,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "テニスコート脇に来たけど……\nあ、桂先生がいる……",
-   "en": "I came to courtside... Oh,\nthere's Ms. Katsura..."
+   "en": "I came to courtside... Oh, there's Ms.\nKatsura..."
   },
   {
    "id": "0245.002",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "瀬川さんたちから聞いたんですが、\n桂先生も大会に出場するって本当ですか？",
-   "en": "I heard from Segawa-san and the\nothers... Are you really entering\nthe tournament too, Ms. Katsura?"
+   "en": "I heard from Segawa-san and the others...\nAre you really entering the tournament\ntoo, Ms. Katsura?"
   },
   {
    "id": "0245.003",
@@ -134,7 +134,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（な、なんか意外と強敵……\nなのかな？）",
-   "en": "(Wh-Which makes them... surprisingly\ntough opponents, maybe?)"
+   "en": "(Wh-Which makes them...\nsurprisingly tough opponents, maybe?)"
   },
   {
    "id": "0245.015",
@@ -157,13 +157,13 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（な、なんか意外と強敵……\nなのかな？）",
-   "en": "(Wh-Which makes them... surprisingly\ntough opponents, maybe?)"
+   "en": "(Wh-Which makes them...\nsurprisingly tough opponents, maybe?)"
   },
   {
    "id": "0245.018",
    "form": "msg",
    "jp": "ここからだと\nテニスコート全体がよく見えるな……。",
-   "en": "From here I can see the\nwhole tennis court..."
+   "en": "From here I can see the whole tennis\ncourt..."
   },
   {
    "id": "0245.019",

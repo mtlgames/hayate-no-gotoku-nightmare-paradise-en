@@ -24,7 +24,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここが、僕たちが通っている学校……\n雰囲気は白皇学院に近いな……",
-   "en": "So this is the school we go\nto... The atmosphere is a\nlot like Hakuo Academy..."
+   "en": "So this is the school we go to...\nThe atmosphere is a lot like\nHakuo Academy..."
   },
   {
    "id": "0276.001",
@@ -76,7 +76,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういう咲夜さんも\n目の下にクマができてますよ。",
-   "en": "You've got bags under your\neyes too, Sakuya-san."
+   "en": "You've got bags under your eyes too,\nSakuya-san."
   },
   {
    "id": "0276.008",
@@ -130,7 +130,7 @@
    "speaker": "Sakuya",
    "voice": 4921,
    "jp": "ええやないか！\nナギはホンマにお嬢様なんやから！",
-   "en": "Ah, what's the harm? Nagi\nreally is a fancy young lady!"
+   "en": "Ah, what's the harm?\nNagi really is a fancy young lady!"
   },
   {
    "id": "0276.015",
@@ -138,7 +138,7 @@
    "speaker": "Nagi",
    "voice": 4898,
    "jp": "咲夜だって、十分、お嬢様ではないか？",
-   "en": "Aren't you plenty fancy a\nyoung lady yourself, Sakuya?"
+   "en": "Aren't you plenty fancy a young lady\nyourself, Sakuya?"
   },
   {
    "id": "0276.016",
@@ -192,7 +192,7 @@
    "speaker": "Nagi",
    "voice": 4901,
    "jp": "そうなのか。奇遇だな。\n実は私たちもほとんど寝てないのだ。\nなあ、咲夜？",
-   "en": "Is that so? What a coincidence. Actually,\nwe hardly slept either. Right, Sakuya?"
+   "en": "Is that so? What a coincidence. Actually, we\nhardly slept either. Right, Sakuya?"
   },
   {
    "id": "0276.023",
@@ -200,7 +200,7 @@
    "speaker": "Sakuya",
    "voice": 4923,
    "jp": "な、なにゆうてんねん！\nそのことは秘密やで！",
-   "en": "Wh-What're ya saying?! That's\nsupposed to be a secret!"
+   "en": "Wh-What're ya saying?!\nThat's supposed to be a secret!"
   },
   {
    "id": "0276.024",
@@ -252,7 +252,7 @@
    "speaker": "Nagi",
    "voice": 4904,
    "jp": "うむ、今、話題の……\nモンスターの肉を焼きながら\n世界を旅して回る料理人猫の物語だ！",
-   "en": "Mm, it's the hot new title... the\nstory of a chef cat who travels\nthe world grilling monster meat!"
+   "en": "Mm, it's the hot new title...\nthe story of a chef cat who travels\nthe world grilling monster meat!"
   },
   {
    "id": "0276.031",
@@ -275,7 +275,7 @@
    "speaker": "Nagi",
    "voice": 4905,
    "jp": "だが、なぜだか無性に\nこの感動をハヤテにも伝えなければ\nいけない気がするのだ……",
-   "en": "But for some reason, I feel an\noverwhelming urge to share\nthis thrill with you, Hayate..."
+   "en": "But for some reason, I feel an overwhelming\nurge to share this thrill with you,\nHayate..."
   },
   {
    "id": "0276.034",
@@ -340,7 +340,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん\n怪盗義賊団ってご存知ですか？",
-   "en": "Sakuya-san, have you heard\nof the Phantom Thieves?"
+   "en": "Sakuya-san, have you heard of\nthe Phantom Thieves?"
   },
   {
    "id": "0276.043",
@@ -348,7 +348,7 @@
    "speaker": "Sakuya",
    "voice": 4924,
    "jp": "か、怪盗義賊団？\nし、しらんで、そんな名前！　初耳や！\nなんでそんなこと聞くんや？",
-   "en": "Ph-Phantom Thieves? N-Never\nheard of 'em! First I've heard that\nname! Why're ya asking me that?"
+   "en": "Ph-Phantom Thieves? N-Never heard of 'em!\nFirst I've heard that name!\nWhy're ya asking me that?"
   },
   {
    "id": "0276.044",
@@ -370,7 +370,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ……そ、そのハリセン\nこ、黄金色に輝いてますね……\nそれってもしかして……",
-   "en": "Ah... Th-That harisen... It's\nsh-shining gold... Could that be..."
+   "en": "Ah... Th-That harisen...\nIt's sh-shining gold... Could that be..."
   },
   {
    "id": "0276.047",
@@ -378,7 +378,7 @@
    "speaker": "Sakuya",
    "voice": 4926,
    "jp": "こ、これか？　そこで拾ったんや！\nたまたまや、たまたま。\nそ、そうや！　ハヤテにあげるわ！",
-   "en": "Th-This? I picked it up over there!\nTotal coincidence, I swear. Oh, I\nknow! I'll give it to ya, Hayate!"
+   "en": "Th-This? I picked it up over there!\nTotal coincidence, I swear. Oh, I know!\nI'll give it to ya, Hayate!"
   },
   {
    "id": "0276.048",

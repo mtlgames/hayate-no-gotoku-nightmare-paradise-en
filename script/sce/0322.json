@@ -99,7 +99,7 @@
    "speaker": "Nagi",
    "voice": 5453,
    "jp": "ハヤテを助けたい……とか\nそういうのではなくてだな……\nじ、自分の万博だからだな……その",
-   "en": "It's not that I want to help Hayate\nor... anything like that... I-It's\nbecause it's my World's Fair... so..."
+   "en": "It's not that I want to help Hayate or...\nanything like that...\nI-It's because it's my World's Fair... so..."
   },
   {
    "id": "0322.013",
@@ -198,7 +198,7 @@
    "speaker": "Nagi",
    "voice": 6143,
    "jp": "………",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0322.026",
@@ -206,7 +206,7 @@
    "speaker": "Maria",
    "voice": 5446,
    "jp": "………",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0322.027",
@@ -222,7 +222,7 @@
    "speaker": "Nagi",
    "voice": 5457,
    "jp": "私も一緒に捜査しようと思うのだが\nその……",
-   "en": "I was thinking I'd join the\ninvestigation too, so, um..."
+   "en": "I was thinking I'd join the investigation\ntoo, so, um..."
   },
   {
    "id": "0322.029",
@@ -251,7 +251,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、いや、まあ……\n少しくらいはそうじゃないかと……",
-   "en": "Huh? W-Well... I mean... maybe\njust a little, I'd think..."
+   "en": "Huh? W-Well... I mean...\nmaybe just a little, I'd think..."
   },
   {
    "id": "0322.033",
@@ -289,7 +289,7 @@
    "speaker": "Nagi",
    "voice": 5458,
    "jp": "よーし、それじゃ\n伊澄・ナギ探偵団の結成だな！\nさっそく捜査を開始するぞ！",
-   "en": "All right! Then the Isumi & Nagi\nDetective Squad is formed! We\nbegin the investigation at once!"
+   "en": "All right! Then the Isumi &\nNagi Detective Squad is formed!\nWe begin the investigation at once!"
   },
   {
    "id": "0322.038",
@@ -297,7 +297,7 @@
    "speaker": "Nagi",
    "voice": 5459,
    "jp": "まずは、この先にある\n私のオススメパビリオン、その二だ！",
-   "en": "First up, just ahead: my\nrecommended pavilion, number two!"
+   "en": "First up, just ahead:\nmy recommended pavilion, number two!"
   },
   {
    "id": "0322.039",

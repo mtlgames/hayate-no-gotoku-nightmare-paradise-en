@@ -22,7 +22,7 @@
    "speaker": "Maria",
    "voice": 3123,
    "jp": "ナギ、危ないですよ！\nこんな薄暗いところで走ると……。",
-   "en": "Nagi, it's dangerous! Running\nin a dim place like this..."
+   "en": "Nagi, it's dangerous!\nRunning in a dim place like this..."
   },
   {
    "id": "0162.003",
@@ -37,7 +37,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、待ってください……！\n……追いかけましょう、マリアさん！",
-   "en": "Ah, please wait...! ...Let's\ngo after her, Maria-san!"
+   "en": "Ah, please wait...!\n...Let's go after her, Maria-san!"
   },
   {
    "id": "0162.005",
@@ -113,7 +113,7 @@
    "speaker": "Nagi",
    "voice": 3142,
    "jp": "あ、あぁ。私は大丈夫だ……。\nそれより、これ……。",
-   "en": "Y-Yeah. I'm fine... More\nimportantly, look at this..."
+   "en": "Y-Yeah. I'm fine...\nMore importantly, look at this..."
   },
   {
    "id": "0162.015",
@@ -203,7 +203,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0162.027",
@@ -248,7 +248,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お二人の携帯もですか？\nおかしいな……。\n今朝は使えてたハズ……？",
-   "en": "Both of yours too? That's strange...\nThey should have\nworked this morning...?"
+   "en": "Both of yours too? That's strange...\nThey should've worked this morning...?"
   },
   {
    "id": "0162.033",
@@ -507,7 +507,7 @@
    "speaker": "Maria",
    "voice": 3137,
    "jp": "と、言うことは、\n咲夜さんまで行方知れずに？！",
-   "en": "Which means... Sakuya-san\nhas gone missing too?!"
+   "en": "Which means...\nSakuya-san has gone missing too?!"
   },
   {
    "id": "0162.067",
@@ -537,7 +537,7 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   }
  ]
 }

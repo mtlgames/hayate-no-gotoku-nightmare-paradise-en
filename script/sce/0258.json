@@ -14,7 +14,7 @@
    "speaker": "Sakuya",
    "voice": 4658,
    "jp": "自分、どうしたんや？\nいきなり、そないな質問して……",
-   "en": "What's with you? Hitting me with a\nquestion like that outta nowhere..."
+   "en": "What's with you? Hitting me with\na question like that outta nowhere..."
   },
   {
    "id": "0258.002",
@@ -58,7 +58,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "咲夜さん、確か昨日の夜は\nお嬢様と電話してたと\n言ってましたよね。",
-   "en": "Sakuya-san, you said you were on the\nphone with milady last night, didn't you?"
+   "en": "Sakuya-san, you said you were on the phone\nwith milady last night, didn't you?"
   },
   {
    "id": "0258.008",
@@ -157,7 +157,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ええと、この場合……\n普通はウソという物では……",
-   "en": "U-Um, in this case... wouldn't\nthat normally be called a lie..."
+   "en": "U-Um, in this case...\nwouldn't that normally be called a lie..."
   },
   {
    "id": "0258.021",
@@ -195,7 +195,7 @@
    "speaker": "Sakuya",
    "voice": 4670,
    "jp": "そういうもんや！\nそれが関西に生まれた女の宿命や！",
-   "en": "That's how it works! It's the\ndestiny of every gal born in Kansai!"
+   "en": "That's how it works! It's the destiny of\nevery gal born in Kansai!"
   },
   {
    "id": "0258.026",

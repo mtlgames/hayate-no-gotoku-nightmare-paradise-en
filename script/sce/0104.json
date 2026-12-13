@@ -114,7 +114,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（しかも、魔法の名前からして\n何かイヤな予感が……）",
-   "en": "(And just from the spell's name, I\nhave a bad feeling about this...)"
+   "en": "(And just from the spell's name,\nI have a bad feeling about this...)"
   },
   {
    "id": "0104.015",
@@ -222,7 +222,7 @@
    "speaker": "Nagi",
    "voice": 2137,
    "jp": "大丈夫か？\nなんだか頼りないなあ……。",
-   "en": "Are you all right? You're\nnot very reliable, are you..."
+   "en": "Are you all right?\nYou're not very reliable, are you..."
   },
   {
    "id": "0104.029",
@@ -337,7 +337,7 @@
    "speaker": "Nagi",
    "voice": 2142,
    "jp": "ウム！\nとりあえず変身してみただけだ！\n特に意味はない！",
-   "en": "Mm! I just transformed for the heck\nof it! It doesn't mean anything!"
+   "en": "Mm! I just transformed for the heck of it!\nIt doesn't mean anything!"
   },
   {
    "id": "0104.044",

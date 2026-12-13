@@ -7,7 +7,7 @@
    "speaker": "Maria",
    "voice": 6568,
    "jp": "ハヤテ君、\nコンサートの第２ステージを、\n秘宝の間で今からやりますよ〜♪",
-   "en": "Hayate-kun, I'm doing the\nsecond stage of the concert in\nthe treasure chamber now~!"
+   "en": "Hayate-kun, I'm doing the second\nstage of the concert in the treasure\nchamber now~!"
   },
   {
    "id": "0376.001",
@@ -36,7 +36,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "伊澄さん！　どこにいるんですか？\nそれに皆さんの姿も見えませんけど…！！",
-   "en": "Isumi-san! Where are you? And I\ncan't see anyone else either...!!"
+   "en": "Isumi-san! Where are you?\nAnd I can't see anyone else either...!!"
   },
   {
    "id": "0376.005",
@@ -52,7 +52,7 @@
    "speaker": "Maria",
    "voice": 6569,
    "jp": "ハヤテ君。今日から貴方は、\n私のマネージャーですよ。",
-   "en": "Hayate-kun. Starting\ntoday, you're my manager."
+   "en": "Hayate-kun.\nStarting today, you're my manager."
   },
   {
    "id": "0376.007",

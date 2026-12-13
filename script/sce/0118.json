@@ -38,7 +38,7 @@
    "speaker": "Nagi",
    "voice": 2348,
    "jp": "うむ、だが、ハヤテよ。\n何か足りないとはおもわぬか？",
-   "en": "Mm. But tell me, Hayate. Don't\nyou feel something is missing?"
+   "en": "Mm. But tell me, Hayate.\nDon't you feel something is missing?"
   },
   {
    "id": "0118.002",
@@ -61,7 +61,7 @@
    "speaker": "Nagi",
    "voice": 2350,
    "jp": "弓矢を構えたとてつもなく強い機械\nなどが徘徊しているモノではないのか？",
-   "en": "Shouldn't there be some\nridiculously strong machine with a\nbow and arrow wandering around?"
+   "en": "Shouldn't there be some ridiculously strong\nmachine with a bow and arrow wandering\naround?"
   },
   {
    "id": "0118.005",
@@ -97,7 +97,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "『このあたりは俺のナワバリだ、\n近づくヤツは破壊、破壊、破壊……』",
-   "en": "\"This here's my turf. Anyone\nwho comes near gets destroyed,\ndestroyed, destroyed...\""
+   "en": "\"This here's my turf.\nAnyone who comes near gets destroyed,\ndestroyed, destroyed...\""
   },
   {
    "id": "0118.010",

@@ -181,7 +181,7 @@
    "speaker": "Hinagiku",
    "voice": 6924,
    "jp": "鷲ノ宮さん……良かった、\n見つかったのね。",
-   "en": "Saginomiya-san... Thank\ngoodness, we found you."
+   "en": "Saginomiya-san...\nThank goodness, we found you."
   },
   {
    "id": "0407.021",
@@ -292,14 +292,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ああ！\n通路を塞いでいた壁が崩れて\nその先に通路が……！",
-   "en": "Ah! The wall blocking the\npassage is crumbling, and\nthere's a corridor beyond it...!"
+   "en": "Ah! The wall blocking\nthe passage is crumbling,\nand there's a corridor beyond it...!"
   },
   {
    "id": "0407.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "やった！\n皆さん、これで先へ進めますよ！",
-   "en": "We did it! Everyone,\nnow we can go on ahead!"
+   "en": "We did it!\nEveryone, now we can go on ahead!"
   },
   {
    "id": "0407.037",

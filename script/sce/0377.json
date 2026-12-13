@@ -59,7 +59,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわっ！　後半の疑問は無視ですか？\nそれに無理です！\n僕、武闘派とか向いてないので…！",
-   "en": "Whoa! You're ignoring the second\nquestion? Besides, I can't! I'm\nnot cut out to be a fighter...!"
+   "en": "Whoa! You're ignoring the second question?\nBesides, I can't!\nI'm not cut out to be a fighter...!"
   },
   {
    "id": "0377.008",
@@ -106,7 +106,7 @@
    "speaker": "Klaus?",
    "voice": 6590,
    "jp": "ここから、あの植物の『つる』を\n掴んでジャンプし、\n向こう側に飛び移る戦いです。",
-   "en": "A contest in which you grab the \"vines\"\nof those plants, jump from here, and\nswing across to the other side."
+   "en": "A contest in which you grab the \"vines\" of\nthose plants, jump from here,\nand swing across to the other side."
   },
   {
    "id": "0377.014",
@@ -137,7 +137,7 @@
    "speaker": "Klaus?",
    "voice": 6592,
    "jp": "それを全てつたい、\n最後にあるゴールテープを\n先に切った方がえらい！ってことで。",
-   "en": "Swing along every one of them, and\nwhoever breaks the finish tape at the\nend first is the winner! That is the idea."
+   "en": "Swing along every one of them, and whoever\nbreaks the finish tape at the end first is\nthe winner! That is the idea."
   },
   {
    "id": "0377.018",

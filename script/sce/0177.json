@@ -170,7 +170,7 @@
    "speaker": "Maria",
    "voice": 3483,
    "jp": "その時に命を落とした方の\n亡霊が、夜な夜なお城中を\n徘徊しているという噂も……。",
-   "en": "There are rumors that the ghost\nof the person who died wanders\nthe castle night after night..."
+   "en": "There are rumors that the ghost of\nthe person who died wanders the castle\nnight after night..."
   },
   {
    "id": "0177.020",
@@ -283,7 +283,7 @@
    "speaker": "(narrator/system)",
    "voice": 3519,
    "jp": "謎の美人姉妹に秘められた過去！\nまさにいかにもな展開！",
-   "en": "The hidden past of the\nmysterious beautiful sisters!\nWhat a textbook plot twist!"
+   "en": "The hidden past of the mysterious\nbeautiful sisters!\nWhat a textbook plot twist!"
   },
   {
    "id": "0177.035",
@@ -321,7 +321,7 @@
    "speaker": "Sakuya",
    "voice": 3515,
    "jp": "自分らもついてへんな〜。\nこんな曰くありげな城で\n休暇過ごそうなんて思わんと、",
-   "en": "You folks sure are outta luck.\nInstead of thinkin' of spendin' your\nvacation in a creepy castle like this,"
+   "en": "You folks sure are outta luck.\nInstead of thinkin' of spendin'\nyour vacation in a creepy castle like this,"
   },
   {
    "id": "0177.040",
@@ -435,7 +435,7 @@
    "speaker": "Nagi",
    "voice": 3509,
    "jp": "ハムスターの話を聞いている\n時間などない。\nヒナギクを探さなくてはっ！",
-   "en": "There's no time to listen to the\nHamster. We have to find Hinagiku!"
+   "en": "There's no time to listen to the Hamster.\nWe have to find Hinagiku!"
   },
   {
    "id": "0177.055",
@@ -443,7 +443,7 @@
    "speaker": "Maria",
    "voice": 3489,
    "jp": "そうですね。\nまずは、西廊下と東廊下を\n探してみましょう。",
-   "en": "That's right. First, let's search the\nWest Corridor and the East Corridor."
+   "en": "That's right. First, let's search\nthe West Corridor and the East Corridor."
   },
   {
    "id": "0177.056",
@@ -468,7 +468,7 @@
    "id": "0177.059",
    "form": "msg",
    "jp": "（周辺の農村の風景でしょうか？）",
-   "en": "(Is it a landscape of the\nsurrounding farm villages?)"
+   "en": "(Is it a landscape of the surrounding farm\nvillages?)"
   }
  ]
 }

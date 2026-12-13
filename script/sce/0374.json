@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0374.001",
@@ -37,7 +37,7 @@
    "speaker": "Ayumu",
    "voice": 6505,
    "jp": "マリアさんまで……。\n二人とも、やっぱりおかしいよ？",
-   "en": "Even you, Maria-san... You're\nboth acting weird, you know?"
+   "en": "Even you, Maria-san...\nYou're both acting weird, you know?"
   },
   {
    "id": "0374.005",
@@ -98,7 +98,7 @@
    "speaker": "Maria",
    "voice": 6527,
    "jp": "西沢さん、よろしいんですか？\nナギが先に秘宝を見つけてしまうかも\nしれませんよ？",
-   "en": "Nishizawa-san, are you sure? Nagi\nmight find the treasure first, you know."
+   "en": "Nishizawa-san, are you sure? Nagi might\nfind the treasure first, you know."
   },
   {
    "id": "0374.013",
@@ -275,7 +275,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、え〜と……はい、というか、\nすぐに合流できるとは\n思いますけど……",
-   "en": "Uh, um... Yes, sort of... though I\nthink we'll meet up with her soon..."
+   "en": "Uh, um... Yes, sort of... though I think we'll\nmeet up with her soon..."
   },
   {
    "id": "0374.036",

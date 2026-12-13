@@ -63,7 +63,7 @@
    "speaker": "Nagi",
    "voice": 3911,
    "jp": "もう一度、南棟を調査する！",
-   "en": "We're investigating the\nSouth Wing one more time!"
+   "en": "We're investigating the South Wing one\nmore time!"
   },
   {
    "id": "0213.008",
@@ -87,7 +87,7 @@
    "speaker": "Nagi",
    "voice": 3889,
    "jp": "まだ私は『こ、この○○は！』とか\n『犯人はこの中にいる！』とか\n言ってないのだ！",
-   "en": "And I haven't gotten to say\n\"Wh-Why, this ___ is...!\" or\n\"The culprit is among us!\" yet!"
+   "en": "And I haven't gotten to say \"Wh-Why,\nthis ___ is...!\"\nor \"The culprit is among us!\" yet!"
   },
   {
    "id": "0213.011",
@@ -95,13 +95,13 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0213.012",
    "form": "msg",
    "jp": "（犯人がこの中に居てもらっては、\n困るんですけど……。）",
-   "en": "(It would be a problem if the\nculprit were among us, though...)"
+   "en": "(It would be a problem if the culprit were\namong us, though...)"
   },
   {
    "id": "0213.013",
@@ -187,7 +187,7 @@
    "id": "0213.023",
    "form": "msg",
    "jp": "（まぁ、ワタル君が\n白い影を見たそうなので、\n何かいるのは間違いないですが……。）",
-   "en": "(Well, Wataru-kun said he saw a\nwhite shadow there, so\nsomething's definitely around...)"
+   "en": "(Well, Wataru-kun said he\nsaw a white shadow there,\nso something's definitely around...)"
   },
   {
    "id": "0213.024",
@@ -211,7 +211,7 @@
    "speaker": "Nagi",
    "voice": 3897,
    "jp": "……なんだよ、もぉ！\n例えお前たちが来なくとも……。",
-   "en": "...What, come on! Even\nif you two won't come..."
+   "en": "...What, come on!\nEven if you two won't come..."
   },
   {
    "id": "0213.027",
@@ -227,7 +227,7 @@
    "speaker": "Nagi",
    "voice": 3898,
    "jp": "……いいのか！？\n私は、一人でも……。",
-   "en": "...Is that all right?! I'll\ngo alone, you know..."
+   "en": "...Is that all right?!\nI'll go alone, you know..."
   },
   {
    "id": "0213.029",
@@ -235,7 +235,7 @@
    "speaker": "Hayate",
    "voice": 3869,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0213.030",
@@ -243,7 +243,7 @@
    "speaker": "Maria",
    "voice": 3881,
    "jp": "……予想通り、\n廊下の手前で止まって、\nこっちを見てますね……。",
-   "en": "...Just as I expected, she's\nstopped at the near end of the\ncorridor and is looking this way..."
+   "en": "...Just as I expected,\nshe's stopped at the near end of\nthe corridor and is looking this way..."
   },
   {
    "id": "0213.031",

@@ -259,14 +259,29 @@ Updated at the end of every session. Keep it to what the next session needs; his
     windows' left frames all end before x 65 (JP shots, work/qa/scratch_dreamboxes.png). 0417 end card + moved text
     start added to docs/visual-qa-brief.md standing non-bugs. Regen on d8e1e0d: 434/434 ok.
   - `tools/debug/menupairs.py`: rebuilds work/qa/tour/menus/<scene>/sheet.png (EN | JP pair) for every named scene.
-- **Next (phase 8, QA in the emulator):**
-  - Round 2 (build d8e1e0d, 5215d3c9): full English tour into work/qa/tour_d8 (log work/qa/tour_d8.log), JP twin
-    sheets re-cut at 0.2% (`tour.py --iso rom/hayate_np.iso --out work/qa/tour_jp_dlg --sheets-only`), menu
-    pairs rebuilt and the 26 changed ones in review (work/qa/chunks/chunk_r2_menus.txt). Then: replace
-    work/qa/tour/sheets with work/qa/tour_d8/sheets, `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob
-    "*sheet*.png" --build build/hayate_np_en.iso`, `todo --out-dir work/qa/chunks`, `tools/review.py visual` per
-    chunk, fix issues, until `qa_gate.py check` exits 0. Capture-timing items from round 1 (0211, 0215, 0413
-    sheet_5, 0415 sheets 2-4): look at them in the new tour; `--mash 70` re-tour if still cut.
+  - Round 2 (build d8e1e0d): full tour work/qa/tour_d8 (same stops as the JP twin, plus 0085: an ending, final
+    frame blank after its dialogue like 0081-0084/0086; "...I see." now shown), JP twin sheets re-cut at 0.2% (949),
+    menu pairs: 26 changed, 25 ok. Dialogue: 31 chunks, 868 ok, 43 issues (work/qa/vqa/round2_issues.txt), fixed
+    in the working tree after it:
+    - `tools/breaks.py` (new): line-break lint + re-breaker (weak line ends "I / a / the / kind / no / all / Oh",
+      capitalised name pairs, "didn't / ya", a sentence's first word stranded at a line end); 1,476 entries
+      re-broken, 97 left with no better break. `--early` lists clause lines the next word would still fit on
+      (~4,000, most mirror the JP layout: report only; re-breaking them all made lines worse).
+    - Hand breaks: 0096.036, 0098.029, 0157.030, 0162.032/0163.041, 0257.007, 0259.019, 0317.095, 0327.055.
+      Cause: batches.autowrap balances a paragraph wider than the box into narrow lines ("please stand / back"):
+      give rows whose lines fit, or autowrap re-breaks them.
+    - milady after "..." (12: "That's... milady and", "I'm taking... milady back", "Could it be... milady's",
+      "Is that... milady?"); 0309.001 back to "Milady" (addressed); "Yes, Milady?" -> "." where JP is はい、お嬢様。;
+      dots-only "......" lines -> "..." (glossary rule), 72 rows in work/tl/fix_vqa2b.tsv.
+    - 0368.034: my round-1 shortening hit the wrong id (meant 0368.044) and gave Hayate the narration: restored.
+    - Not issues: 0257 line 3 ends at x ~380 in the frame (reviewer guessed 444); fit's widths run ~5% wide.
+  - Round 3 next (build b2a45b2c = working tree after the fixes above, smoke ok, check ok): full tour
+    (`tour.py --iso build/hayate_np_en.iso --out work/qa/tour_r3 --jobs 4`, ~1 h), replace work/qa/tour/sheets with
+    its sheets, `menupairs.py` after a regen (names scenes; text-only change, so regen only if menus show dialogue:
+    fa_block*), `qa_gate.py init ... --build build/hayate_np_en.iso`, `todo --out-dir work/qa/chunks`, review with
+    `ls chunks | xargs -P 4 tools/review.py visual`, mark round-2 issues fixed in work/qa/verdicts/recheck_*.tsv
+    after looking at the new sheets. Capture timing: 0408 sheet / 0409 sheet_2 (round 2), 0211, 0215, 0413 sheet_5,
+    0415 sheets 2-4 (round 1): `tour.py THOSE --mash 70 --out work/qa/tour_m70`, look, verdict.
   - Round-1 dialogue issues (done in d8e1e0d, kept for reference; work/qa/vqa/round1_dialogue_issues.txt):
     - **Page-advance moon** (0089 sheet_7, 0223, 0224, 0239, 0243, 0317 x3, 0319 x2): the box's moon ornament
       sits at screen x 409-437, y 226-254 (lines 2-3; work/qa/scratch_moon.png from work/qa/tour/0317/f000450.png);

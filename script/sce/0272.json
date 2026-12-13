@@ -29,7 +29,7 @@
    "speaker": "Sakuya",
    "voice": 4817,
    "jp": "大丈夫も大丈夫や！\nこの通りピンピンしとるで。",
-   "en": "All right? Better than all\nright! See? Fit as a fiddle."
+   "en": "All right? Better than all right! See?\nFit as a fiddle."
   },
   {
    "id": "0272.004",
@@ -74,7 +74,7 @@
    "speaker": "Sakuya",
    "voice": 4820,
    "jp": "まぁ、平たくいうとそうやけど……\nただ、自分に伝えたいことがあってな……\n一人で来てもらいたかったんや……",
-   "en": "Well, to put it plain, yeah... But\nthere's something I wanted to tell\nya... so I needed ya to come alone..."
+   "en": "Well, to put it plain, yeah... But there's\nsomething I wanted to tell ya...\nso I needed ya to come alone..."
   },
   {
    "id": "0272.010",
@@ -97,7 +97,7 @@
    "speaker": "Sakuya",
    "voice": 4854,
    "jp": "ウチらは、これからも\n怪盗、続けていくってことや！",
-   "en": "We're gonna keep on with the\nphantom thief gig from here on out!"
+   "en": "We're gonna keep on with the phantom\nthief gig from here on out!"
   },
   {
    "id": "0272.013",
@@ -136,7 +136,7 @@
    "speaker": "Sakuya",
    "voice": 4856,
    "jp": "伊澄さん！　頼むで！\nウチらは泥棒で\nハヤテは警察なんや！",
-   "en": "Isumi-san! C'mon, please! We're\nthieves, and Hayate's a cop!"
+   "en": "Isumi-san! C'mon, please!\nWe're thieves, and Hayate's a cop!"
   },
   {
    "id": "0272.018",
@@ -175,7 +175,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0272.023",

@@ -120,7 +120,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とりあえず、ラケットがあれば\n練習できるかな……）",
-   "en": "(Well, with a racket I\ncan at least practice...)"
+   "en": "(Well, with a racket I can at least\npractice...)"
   },
   {
    "id": "0238.013",
@@ -142,7 +142,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とりあえず、ラケットがあれば\n練習できるかな……）",
-   "en": "(Well, with a racket I\ncan at least practice...)"
+   "en": "(Well, with a racket I can at least\npractice...)"
   },
   {
    "id": "0238.016",
@@ -164,7 +164,7 @@
    "speaker": "Wataru?",
    "voice": 4356,
    "jp": "おう、借金執事じゃねーか\n何か用か？",
-   "en": "Oh, if it ain't the Debt\nButler. Whaddaya want?"
+   "en": "Oh, if it ain't the Debt Butler.\nWhaddaya want?"
   },
   {
    "id": "0238.019",
@@ -193,7 +193,7 @@
    "speaker": "Wataru?",
    "voice": 4357,
    "jp": "ふーん、それで\nオレにナギがハマってしまうような\nスポ根アニメを用意しろってゆーのか？",
-   "en": "Huh. So you want me to dig up a\nsports anime Nagi'll get hooked on?"
+   "en": "Huh. So you want me to dig up a sports\nanime Nagi'll get hooked on?"
   },
   {
    "id": "0238.023",
@@ -253,7 +253,7 @@
    "speaker": "Wataru?",
    "voice": 4361,
    "jp": "ああ、伊澄のテニスウェア……\nい、いや、ナギのためだからな！\n待ってろよ！",
-   "en": "Yeah, Isumi in tennis wear... I-I\nmean, it's for Nagi's sake! Just wait!"
+   "en": "Yeah, Isumi in tennis wear...\nI-I mean, it's for Nagi's sake! Just wait!"
   },
   {
    "id": "0238.031",
@@ -269,7 +269,7 @@
    "speaker": "Wataru?",
    "voice": 4363,
    "jp": "これから準備するビデオと\n一緒に返してくれればいいからさ。\nじゃあな。",
-   "en": "She can just return 'em along with the\nones I'm about to get ready. Later."
+   "en": "She can just return 'em along with the ones\nI'm about to get ready. Later."
   },
   {
    "id": "0238.033",
@@ -289,7 +289,7 @@
    "id": "0238.035",
    "form": "msg",
    "jp": "（普段、余り気にしませんでしたが\nそもそも、シャンデリア自体、\n高級品ですよね。）",
-   "en": "(I never really noticed it\nbefore, but a chandelier is a\nluxury item in itself, isn't it?)"
+   "en": "(I never really noticed it before, but\na chandelier is a luxury item in itself,\nisn't it?)"
   }
  ]
 }

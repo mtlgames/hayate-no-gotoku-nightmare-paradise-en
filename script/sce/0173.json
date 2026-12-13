@@ -204,7 +204,7 @@
    "speaker": "Sakuya",
    "voice": 3425,
    "jp": "えらいで、ナギ！\nマリアさんも、ええ主を持ったな！",
-   "en": "Good on ya, Nagi! Maria-san,\nya got yourself a fine master!"
+   "en": "Good on ya, Nagi! Maria-san, ya got\nyourself a fine master!"
   },
   {
    "id": "0173.026",
@@ -220,7 +220,7 @@
    "speaker": "Nagi",
    "voice": 3411,
    "jp": "気を取り直して……\nマリアに捧げる\nサプライズパーティーを開催する！",
-   "en": "Let's start over... I hereby open the\nsurprise party in Maria's honor!"
+   "en": "Let's start over... I hereby open\nthe surprise party in Maria's honor!"
   },
   {
    "id": "0173.028",
@@ -228,7 +228,7 @@
    "speaker": "Nagi",
    "voice": 3355,
    "jp": "マリア、いつもありがとう。\nこれは私からの感謝の気持ちだ。\nありがたく受け取るがいい！",
-   "en": "Maria, thank you for everything. This\nis my gratitude. Accept it with thanks!"
+   "en": "Maria, thank you for everything. This is\nmy gratitude. Accept it with thanks!"
   },
   {
    "id": "0173.029",
@@ -303,7 +303,7 @@
    "speaker": "Isumi",
    "voice": 3433,
    "jp": "どうやら、私とハヤテさま\nにしか見えないようですけれども。",
-   "en": "It seems only you and I\ncan see it, Hayate-sama."
+   "en": "It seems only you and I can see it,\nHayate-sama."
   },
   {
    "id": "0173.039",
@@ -348,7 +348,7 @@
    "speaker": "Isumi",
    "voice": 3436,
    "jp": "あの霊はどうやら\n押し付けられた借金を返済するため\nこのお城の執事となったようです。",
-   "en": "It seems that spirit became\nthis castle's butler to repay a\ndebt that was forced upon him."
+   "en": "It seems that spirit became this castle's\nbutler to repay a debt that was forced\nupon him."
   },
   {
    "id": "0173.045",
@@ -363,7 +363,7 @@
    "speaker": "Isumi",
    "voice": 3437,
    "jp": "ですが、主人に恵まれ、\n楽しい人生を送ったようですね。",
-   "en": "But it seems he was blessed with a\ngood master and lived a happy life."
+   "en": "But it seems he was blessed with a good\nmaster and lived a happy life."
   },
   {
    "id": "0173.047",

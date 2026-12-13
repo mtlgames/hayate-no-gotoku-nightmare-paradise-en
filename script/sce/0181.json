@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……誰か居る……。\nって、あれはクラウスさん！？",
-   "en": "...Someone's here... Wait,\nisn't that Klaus-san?!"
+   "en": "...Someone's here...\nWait, isn't that Klaus-san?!"
   },
   {
    "id": "0181.001",
@@ -105,7 +105,7 @@
    "speaker": "Klaus?",
    "voice": 3528,
    "jp": "この城では、よくあることなのだ。\n……怪物狩人で冷却飲物を\n忘れることくらい……。",
-   "en": "It happens all the time in this castle.\n...About as often as forgetting your\nCool Drinks on a monster hunt..."
+   "en": "It happens all the time in this castle.\n...About as often as forgetting\nyour Cool Drinks on a monster hunt..."
   },
   {
    "id": "0181.011",
@@ -128,7 +128,7 @@
    "speaker": "Klaus?",
    "voice": 3530,
    "jp": "この城は、呪われているのだ。\n某大作ＲＰＧ８の姫君ばりに……。",
-   "en": "This castle is cursed. Rather like the\nprincess of a certain epic RPG VIII..."
+   "en": "This castle is cursed. Rather like\nthe princess of a certain epic RPG VIII..."
   },
   {
    "id": "0181.014",
@@ -143,7 +143,7 @@
    "speaker": "Klaus?",
    "voice": 3531,
    "jp": "一応、忠告しておくぞ。\n一刻も早く、この城から離れるのだ。",
-   "en": "Consider yourself warned. Leave\nthis castle as soon as possible."
+   "en": "Consider yourself warned.\nLeave this castle as soon as possible."
   },
   {
    "id": "0181.016",
@@ -211,7 +211,7 @@
    "speaker": "Klaus?",
    "voice": 3536,
    "jp": "……何だ綾崎ハヤテか。\n驚いて、本を落としてしまった\nではないか。",
-   "en": "...Oh, it is only Hayate Ayasaki. You\nstartled me into dropping my book."
+   "en": "...Oh, it is only Hayate Ayasaki.\nYou startled me into dropping my book."
   },
   {
    "id": "0181.025",
@@ -241,7 +241,7 @@
    "speaker": "Klaus?",
    "voice": 3538,
    "jp": "そんなことより、\nさっきの忠告を忘れずに、\n早く、立ち去ったほうがいい。",
-   "en": "More importantly, do not forget my\nwarning. You had best leave quickly."
+   "en": "More importantly, do not forget\nmy warning. You had best leave quickly."
   },
   {
    "id": "0181.029",
@@ -271,7 +271,7 @@
    "speaker": "Klaus?",
    "voice": 3540,
    "jp": "うむ。しかし、皆で\n固まって調べても効率が悪い。\n私は別行動を取らせていただく。",
-   "en": "Indeed. However, searching all\nbunched together is inefficient.\nI shall act separately."
+   "en": "Indeed. However, searching\nall bunched together is inefficient.\nI shall act separately."
   },
   {
    "id": "0181.033",
@@ -329,7 +329,7 @@
    "speaker": "Ayumu",
    "voice": 3522,
    "jp": "えっと……西塔の鍵だね！\nやったね、ハヤテ君！\n一歩前進じゃないかなっ！",
-   "en": "Um... It's the West Tower Key!\nNice going, Hayate-kun! That's\na step forward, isn't it?"
+   "en": "Um... It's the West Tower Key!\nNice going, Hayate-kun!\nThat's a step forward, isn't it?"
   },
   {
    "id": "0181.041",
@@ -374,7 +374,7 @@
    "id": "0181.047",
    "form": "msg",
    "jp": "（この屋敷の主人の\nご先祖様の絵でしょうか？）",
-   "en": "(Is this a painting of the master\nof this house's ancestor?)"
+   "en": "(Is this a painting of the master of this\nhouse's ancestor?)"
   },
   {
    "id": "0181.048",

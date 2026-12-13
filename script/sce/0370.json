@@ -30,7 +30,7 @@
    "speaker": "Ayumu",
    "voice": 6345,
    "jp": "『発見？　まあ当たり前にまだ\nてか、される訳ないじゃんみたいな。』",
-   "en": "\"Discovered? Like, obviously not yet. I\nmean, as if anyone ever would, y'know?\""
+   "en": "\"Discovered? Like, obviously not yet.\nI mean, as if anyone ever would, y'know?\""
   },
   {
    "id": "0370.004",
@@ -45,7 +45,7 @@
    "speaker": "Ayumu",
    "voice": 6346,
    "jp": "う〜ん……やっぱり\n私たちだけで遺跡を探すなんて\n無理なのかな〜？",
-   "en": "Hmm... I guess finding the\nruins all by ourselves is just\nimpossible after all, huh~?"
+   "en": "Hmm...\nI guess finding the ruins all by ourselves\nis just impossible after all, huh~?"
   },
   {
    "id": "0370.006",
@@ -59,7 +59,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん、向こうに現地の方らしい\n人影が見えます！\n道を聞いてみましょう！",
-   "en": "Nishizawa-san, I see someone\nover there who looks like a\nlocal! Let's ask for directions!"
+   "en": "Nishizawa-san, I see someone over\nthere who looks like a local!\nLet's ask for directions!"
   },
   {
    "id": "0370.008",
@@ -259,7 +259,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫です！\n西沢さんは、この僕が\n必ず守ってみせます！！",
-   "en": "It's all right! I'll protect you no\nmatter what, Nishizawa-san!!"
+   "en": "It's all right! I'll protect you no matter\nwhat, Nishizawa-san!!"
   },
   {
    "id": "0370.034",
@@ -367,14 +367,14 @@
    "speaker": "(narrator/system)",
    "voice": 6391,
    "jp": "ハヤテは木の枝へと飛び上がり、\n枝から枝へ、まるで猿のごとくに\n飛び移ってゆく……！！",
-   "en": "Hayate leaps up into the\nbranches and swings from branch\nto branch, just like a monkey...!!"
+   "en": "Hayate leaps up into the branches\nand swings from branch to branch,\njust like a monkey...!!"
   },
   {
    "id": "0370.048",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あの〜、すみません、\nもう少しマシな例はないでしょうか。\n猿はちょっと……。",
-   "en": "...Um, excuse me, but isn't there a\nnicer comparison? A monkey is a bit..."
+   "en": "...Um, excuse me, but isn't there a nicer\ncomparison? A monkey is a bit..."
   },
   {
    "id": "0370.049",
@@ -382,14 +382,14 @@
    "speaker": "Ayumu",
    "voice": 6356,
    "jp": "すごいよ、ハヤテ君……。\nまるで映画のクモ男さんみたい。",
-   "en": "That's amazing, Hayate-kun... You're\njust like Spider-Guy in the movies."
+   "en": "That's amazing, Hayate-kun...\nYou're just like Spider-Guy in the movies."
   },
   {
    "id": "0370.050",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西沢さん……マシな例えを\nありがとうございま……",
-   "en": "Nishizawa-san... Thank\nyou for the nicer compari..."
+   "en": "Nishizawa-san...\nThank you for the nicer compari..."
   },
   {
    "id": "0370.051",
@@ -459,7 +459,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ、はぁ、はぁ……\nに、西沢さんっ、\n大丈夫ですか！？",
-   "en": "Hah, hah, hah... N-Nishizawa-san,\nare you all right?!"
+   "en": "Hah, hah, hah...\nN-Nishizawa-san, are you all right?!"
   },
   {
    "id": "0370.060",
@@ -587,7 +587,7 @@
    "speaker": "Sakuya",
    "voice": 6390,
    "jp": "お〜、そいつは助かるなぁ。\nほな、お願いしよか？",
-   "en": "Ooh, that'd be a real help. Okay,\nguess we'll take ya up on it?"
+   "en": "Ooh, that'd be a real help.\nOkay, guess we'll take ya up on it?"
   },
   {
    "id": "0370.077",

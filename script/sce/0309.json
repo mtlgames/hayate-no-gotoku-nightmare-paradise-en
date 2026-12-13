@@ -23,7 +23,7 @@
    "speaker": "Nagi",
    "voice": 5136,
    "jp": "どうした、ハヤテ？\n渡したゲームでもやっていたのか？",
-   "en": "What's the matter, Hayate? Were\nyou playing the game I gave you?"
+   "en": "What's the matter, Hayate?\nWere you playing the game I gave you?"
   },
   {
    "id": "0309.003",
@@ -45,7 +45,7 @@
    "speaker": "Sakuya",
    "voice": 5144,
    "jp": "なんや？　どうしたん\n急に黙りこくって……",
-   "en": "What? What's up, goin' all\nquiet on me all of a sudden..."
+   "en": "What? What's up,\ngoin' all quiet on me all of a sudden..."
   },
   {
    "id": "0309.006",
@@ -83,7 +83,7 @@
    "speaker": "Hayate",
    "voice": 5128,
    "jp": "咲夜さん。\n昨日の夜のことを\nもう少し聞きたいんですけど？",
-   "en": "Sakuya-san. I'd like to hear a\nlittle more about last night."
+   "en": "Sakuya-san. I'd like to hear a little more\nabout last night."
   },
   {
    "id": "0309.012",
@@ -151,7 +151,7 @@
    "speaker": "Sakuya",
    "voice": 5148,
    "jp": "ウ、ウチは何もしらん！\nナギ、先に行ってるで！\n遅刻せえへんようにな！",
-   "en": "I-I don't know nothin'! Nagi, I'm\ngoin' on ahead! Don't be late, now!"
+   "en": "I-I don't know nothin'! Nagi, I'm goin' on\nahead! Don't be late, now!"
   },
   {
    "id": "0309.021",

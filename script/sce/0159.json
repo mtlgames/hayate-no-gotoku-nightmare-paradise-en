@@ -31,7 +31,7 @@
    "speaker": "Isumi",
    "voice": 2966,
    "jp": "それでは魔王のイメージを、\n思い浮かべてください。",
-   "en": "Now, please picture the\nDemon Lord in your minds."
+   "en": "Now, please picture the Demon Lord in\nyour minds."
   },
   {
    "id": "0159.004",
@@ -53,7 +53,7 @@
    "id": "0159.006",
    "form": "msg",
    "jp": "（え！　ひょっとして、お嬢様。\nまだ魔王の設定考えてないんじゃ……。\nあてが外れたかな？）",
-   "en": "(What?! Milady, don't tell me you\nhaven't even made up the\nDemon Lord yet... Did I bet wrong?)"
+   "en": "(What?! Milady, don't tell me you haven't\neven made up the Demon Lord yet...\nDid I bet wrong?)"
   },
   {
    "id": "0159.007",
@@ -77,7 +77,7 @@
    "speaker": "Hayate",
    "voice": 2951,
    "jp": "ひょっとしたら、\n知ってる人かもしれませんよ。\n今までだって、そうだったじゃないですか。",
-   "en": "It might be someone you know. It's\nbeen that way so far, hasn't it?"
+   "en": "It might be someone you know.\nIt's been that way so far, hasn't it?"
   },
   {
    "id": "0159.010",
@@ -221,7 +221,7 @@
    "speaker": "Nagi",
    "voice": 2986,
    "jp": "謙遜するな！\n助かったぞ、伊澄。",
-   "en": "Don't be modest! You\nwere a great help, Isumi."
+   "en": "Don't be modest!\nYou were a great help, Isumi."
   },
   {
    "id": "0159.028",

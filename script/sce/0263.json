@@ -21,7 +21,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "昨日、ニュースで見たんですけど\n実はメンバーは女性らしいんですよ。",
-   "en": "I saw it on the news\nyesterday, and apparently the\nmembers are actually women."
+   "en": "I saw it on the news yesterday,\nand apparently the members are actually\nwomen."
   },
   {
    "id": "0263.003",
@@ -140,14 +140,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（うーん、ヒナギクさんに\n上手く逃げられてしまった……\n仕方がない、仕切り直すか……）",
-   "en": "(Hmm, Hinagiku-san gave me the\nslip... Oh well, time to start over...)"
+   "en": "(Hmm, Hinagiku-san gave me the slip...\nOh well, time to start over...)"
   },
   {
    "id": "0263.019",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って……クラウスさんに約束したのに\n結局、遅刻するんですね、僕……",
-   "en": "Wait... I promised Klaus-san, and I'm\nstill going to be late after all, aren't I..."
+   "en": "Wait... I promised Klaus-san, and I'm still\ngoing to be late after all, aren't I..."
   },
   {
    "id": "0263.020",
@@ -193,7 +193,7 @@
    "speaker": "Maria",
    "voice": 4713,
    "jp": "あの……前から思ってたんですけど\n人のものを盗むのって\nあんまりよくないと思いますけど……",
-   "en": "Um... I've been thinking this for a\nwhile, but I don't think stealing\nother people's things is very nice..."
+   "en": "Um... I've been thinking this for a while,\nbut I don't think stealing other people's\nthings is very nice..."
   },
   {
    "id": "0263.026",
@@ -233,7 +233,7 @@
    "speaker": "Sakuya",
    "voice": 4722,
    "jp": "マリアさんも人がわるいわぁ、\nきちんと準備してるやないか……",
-   "en": "Aw, Maria-san, you're a sly one. Ya\nwent and got everything ready..."
+   "en": "Aw, Maria-san, you're a sly one.\nYa went and got everything ready..."
   },
   {
    "id": "0263.031",
@@ -248,7 +248,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ヒナギクさんを探しに部室に来てみたら\nとんでもないところに出くわしたぞ……）",
-   "en": "(I came to the club room looking\nfor Hinagiku-san, and I've\nstumbled onto something huge...)"
+   "en": "(I came to the club room looking for\nHinagiku-san, and I've stumbled onto\nsomething huge...)"
   },
   {
    "id": "0263.033",
@@ -278,7 +278,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ま、まずい！　見つかった！\n　いったん逃げよう！）",
-   "en": "(Uh-oh! They found me! I'd\nbetter get out of here for now!)"
+   "en": "(Uh-oh! They found me!\nI'd better get out of here for now!)"
   }
  ]
 }

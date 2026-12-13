@@ -38,7 +38,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは……\nヒナギクさんに西沢さん……",
-   "en": "That's... Hinagiku-san\nand Nishizawa-san..."
+   "en": "That's...\nHinagiku-san and Nishizawa-san..."
   },
   {
    "id": "0303.002",
@@ -210,13 +210,13 @@
    "speaker": "Sakuya",
    "voice": 5011,
    "jp": "これで、皆そろったな！\nよし、脱出やで！",
-   "en": "That's everybody together! All\nright, time to bust outta here!"
+   "en": "That's everybody together!\nAll right, time to bust outta here!"
   },
   {
    "id": "0303.024",
    "form": "msg",
    "jp": "（ここから、ビルの周りが\n一望できるようですね。）",
-   "en": "(Looks like you can see all\naround the building from here.)"
+   "en": "(Looks like you can see all around\nthe building from here.)"
   },
   {
    "id": "0303.025",

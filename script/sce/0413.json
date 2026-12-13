@@ -39,7 +39,7 @@
    "speaker": "Ayumu",
    "voice": 7185,
    "jp": "……ごめんね、ハヤテ君。\n私、素直に喜べないよ。",
-   "en": "...I'm sorry, Hayate-kun. I\njust can't be happy about it."
+   "en": "...I'm sorry, Hayate-kun.\nI just can't be happy about it."
   },
   {
    "id": "0413.005",
@@ -63,7 +63,7 @@
    "speaker": "Hayate",
    "voice": 7215,
    "jp": "そうですね……。\nヒナギクさんがいなかったら、\n僕たち、ここまで来られたかどうか……。",
-   "en": "That's true... Without\nHinagiku-san, I don't know if\nwe'd have made it this far..."
+   "en": "That's true...\nWithout Hinagiku-san, I don't know if\nwe'd have made it this far..."
   },
   {
    "id": "0413.008",
@@ -165,7 +165,7 @@
    "speaker": "Ayumu",
    "voice": 7191,
    "jp": "う、うん、ありがとう。\nヒナさんのおかげだよ……。",
-   "en": "Y-Yeah, thank you. It's all\nthanks to you, Hina-san..."
+   "en": "Y-Yeah, thank you.\nIt's all thanks to you, Hina-san..."
   },
   {
    "id": "0413.021",
@@ -181,7 +181,7 @@
    "speaker": "Hayate",
    "voice": 7220,
    "jp": "ええっ！？\nヒナギクさん、\nもう行っちゃうんですか？",
-   "en": "What?! Hinagiku-san,\nyou're leaving already?"
+   "en": "What?!\nHinagiku-san, you're leaving already?"
   },
   {
    "id": "0413.023",
@@ -189,7 +189,7 @@
    "speaker": "Hinagiku",
    "voice": 7248,
    "jp": "……私がここに残ってると\nいろいろ不都合じゃない？",
-   "en": "...Wouldn't it be awkward in all\nsorts of ways if I stuck around?"
+   "en": "...Wouldn't it be awkward in all sorts of\nways if I stuck around?"
   },
   {
    "id": "0413.024",
@@ -349,7 +349,7 @@
    "speaker": "Hayate",
    "voice": 7229,
    "jp": "『開封後はお早めにご使用下さい。\n保存は日の当たらない涼しい場所で』\n……。",
-   "en": "\"Use promptly after opening. Store\nin a cool place away from sunlight\"..."
+   "en": "\"Use promptly after opening. Store in\na cool place away from sunlight\"..."
   },
   {
    "id": "0413.044",
@@ -483,7 +483,7 @@
    "id": "0413.060",
    "form": "msg",
    "jp": "（……あ、あれ、\n通路の床が元に戻ってる？）",
-   "en": "(...Huh? The floor of the\npassage is back to normal?)"
+   "en": "(...Huh? The floor of the passage is back to\nnormal?)"
   },
   {
    "id": "0413.061",
@@ -511,7 +511,7 @@
    "speaker": "Hayate",
    "voice": 7236,
    "jp": "ヒナギクさん！\nよかった、無事だったんですね！",
-   "en": "Hinagiku-san! Thank\ngoodness, you're safe!"
+   "en": "Hinagiku-san!\nThank goodness, you're safe!"
   },
   {
    "id": "0413.065",
@@ -535,7 +535,7 @@
    "speaker": "Hayate",
    "voice": 7237,
    "jp": "ヒナギクさん、やりましたよ！\nついに秘宝を見つけました！",
-   "en": "Hinagiku-san, we did it! We\nfinally found the treasure!"
+   "en": "Hinagiku-san, we did it!\nWe finally found the treasure!"
   },
   {
    "id": "0413.068",

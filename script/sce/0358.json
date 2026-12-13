@@ -41,7 +41,7 @@
    "id": "0358.005",
    "form": "msg",
    "jp": "（事件の解決なのか……\nそれとも、楽しめればいいのか……）",
-   "en": "(Is it about solving the case... or\nis it enough just to have fun...?)"
+   "en": "(Is it about solving the case...\nor is it enough just to have fun...?)"
   },
   {
    "id": "0358.006",
@@ -69,13 +69,13 @@
    "id": "0358.009",
    "form": "msg",
    "jp": "（ここは、もう少し近づくまで\n様子を見よう……それにしても\n何かを狙っているようだ……）",
-   "en": "(I'll watch him until he gets a\nlittle closer... Still, he seems\nto be after something...)"
+   "en": "(I'll watch him until he\ngets a little closer...\nStill, he seems to be after something...)"
   },
   {
    "id": "0358.010",
    "form": "msg",
    "jp": "（いったい、何を狙っているんだ？\n思い当たる物といえば……）",
-   "en": "(What on earth is he after? The\nonly thing I can think of is...)"
+   "en": "(What on earth is he after?\nThe only thing I can think of is...)"
   },
   {
    "id": "0358.011",
@@ -391,7 +391,7 @@
    "speaker": "Hayate",
    "voice": 1736,
    "jp": "……………。",
-   "en": "..............."
+   "en": "..."
   },
   {
    "id": "0358.051",

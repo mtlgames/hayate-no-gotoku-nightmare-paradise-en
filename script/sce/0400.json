@@ -54,7 +54,7 @@
    "speaker": "Hinagiku",
    "voice": 6852,
    "jp": "私はこの右の道を。\nハヤテ君は真ん中ね。\n歩は左の道をお願い。",
-   "en": "I'll take the right path. Hayate-kun,\nyou take the middle. Ayumu, you\ntake the left path, please."
+   "en": "I'll take the right path.\nHayate-kun, you take the middle.\nAyumu, you take the left path, please."
   },
   {
    "id": "0400.004",
@@ -69,7 +69,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "二人とも気をつけてください。\n何かあったら、\n大声で呼んでくださいね。",
-   "en": "Both of you, please be careful. If\nanything happens, call out loudly, okay?"
+   "en": "Both of you, please be careful. If anything\nhappens, call out loudly, okay?"
   },
   {
    "id": "0400.006",

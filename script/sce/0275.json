@@ -60,14 +60,14 @@
    "speaker": "Klaus?",
    "voice": 4882,
    "jp": "ん、ハヤテではないか\nこんなところで何をしている？",
-   "en": "Hm? Is that you, Hayate? What\nare you doing in a place like this?"
+   "en": "Hm? Is that you, Hayate?\nWhat are you doing in a place like this?"
   },
   {
    "id": "0275.006",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いやぁ、ちょっと登校前に\n散歩をしようかと思いまして……",
-   "en": "Oh, I just thought I'd take a\nlittle walk before school..."
+   "en": "Oh, I just thought I'd take a little walk\nbefore school..."
   },
   {
    "id": "0275.007",
@@ -98,7 +98,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（えええ！！　く、クラウスさんが\n先生ですか！！　ってことは……\nヤブ蛇だったか……）",
-   "en": "(Whaaat?! K-Klaus-san is a\nteacher?! Which means... I should\nhave let sleeping dogs lie...)"
+   "en": "(Whaaat?! K-Klaus-san is a teacher?!\nWhich means...\nI should have let sleeping dogs lie...)"
   },
   {
    "id": "0275.011",
@@ -166,7 +166,7 @@
    "speaker": "Klaus?",
    "voice": 4889,
    "jp": "見ざる、言わざる、聞かざる……\n余計なことは詮索しないほうが\n長生きはできるものだ……",
-   "en": "See no evil, speak no evil, hear no\nevil... He who does not pry into\nneedless matters lives longer..."
+   "en": "See no evil, speak no evil, hear no evil...\nHe who does not pry into needless\nmatters lives longer..."
   },
   {
    "id": "0275.020",
@@ -256,7 +256,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（宿題？　宿題ってことは学生だよな。\nそうか昼間は学生で夜は刑事なんだな。\nそういう設定か。）",
-   "en": "(Homework? Homework means I'm a\nstudent. I see, student by day and\ndetective by night. So that's the setup.)"
+   "en": "(Homework? Homework means\nI'm a student. I see, student by day and\ndetective by night. So that's the setup.)"
   },
   {
    "id": "0275.032",

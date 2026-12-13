@@ -50,7 +50,7 @@
    "speaker": "Ayumu",
    "voice": 604,
    "jp": "あれ〜、ハヤテ君。\n絶体絶命のピンチは？",
-   "en": "Huh~? Hayate-kun. What\nabout our desperate pinch?"
+   "en": "Huh~? Hayate-kun.\nWhat about our desperate pinch?"
   },
   {
    "id": "0090.007",
@@ -95,7 +95,7 @@
    "speaker": "Mikage?",
    "voice": 611,
    "jp": "もう少し喜ばんか！\nこのわちきが褒めておるのじゃぞ？",
-   "en": "Show a little more joy! 'Tis I\nwho am praising ye, after all!"
+   "en": "Show a little more joy!\n'Tis I who am praising ye, after all!"
   },
   {
    "id": "0090.013",
@@ -387,7 +387,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さん、必ず\n夢から救い出してみせます……）",
-   "en": "(Nishizawa-san, I promise I'll\nrescue you from this dream...)"
+   "en": "(Nishizawa-san, I promise I'll rescue you\nfrom this dream...)"
   },
   {
    "id": "0090.052",
@@ -417,14 +417,14 @@
    "speaker": "Ayumu",
    "voice": 7368,
    "jp": "……食べ物の独り占めは\n……むにゃむにゃ……。",
-   "en": "...No hogging all the\nfood... *mumble mumble*..."
+   "en": "...No hogging all the food...\n*mumble mumble*..."
   },
   {
    "id": "0090.056",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ね、寝言か……ビックリした\n僕は、西沢さんの夢の中で\n何をしているんだ？",
-   "en": "Sh-She's talking in her sleep...\nThat startled me. What am I\ndoing in Nishizawa-san's dream?"
+   "en": "Sh-She's talking in her sleep...\nThat startled me. What am I doing in\nNishizawa-san's dream?"
   },
   {
    "id": "0090.057",
@@ -568,7 +568,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『ロマンチックストーン甲』\nですね……。",
-   "en": "This is \"Romantic Stone\nA\" from the dream..."
+   "en": "This is \"Romantic Stone A\" from\nthe dream..."
   },
   {
    "id": "0090.076",
@@ -608,7 +608,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
+   "en": "(Maybe I should try dressing one of\nthe other dress forms in it...)"
   },
   {
    "id": "0090.081",
@@ -624,7 +624,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
+   "en": "(It IS a dress form, after all.\nMaybe I ought to put something on it?)"
   },
   {
    "id": "0090.083",
@@ -664,7 +664,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
+   "en": "(Maybe I should try dressing one of\nthe other dress forms in it...)"
   },
   {
    "id": "0090.088",
@@ -680,7 +680,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
+   "en": "(It IS a dress form, after all.\nMaybe I ought to put something on it?)"
   }
  ]
 }

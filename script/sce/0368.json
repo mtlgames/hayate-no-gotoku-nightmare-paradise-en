@@ -59,7 +59,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "マリアさん、その格好は\nもしかして……\nお買い物ですか？",
-   "en": "Maria-san, that outfit... Could\nit be... you're out shopping?"
+   "en": "Maria-san, that outfit... Could it be...\nyou're out shopping?"
   },
   {
    "id": "0368.008",
@@ -90,7 +90,7 @@
    "speaker": "Maria",
    "voice": 6279,
    "jp": "そうそう、忘れてましたわ。\nネギも買って帰らないと。\nそうね……やっぱり徳田ネギかしら？",
-   "en": "Oh, that's right, I almost forgot.\nI need to buy leeks too. Let's\nsee... Tokuda leeks, I suppose?"
+   "en": "Oh, that's right, I almost forgot.\nI need to buy leeks too. Let's see...\nTokuda leeks, I suppose?"
   },
   {
    "id": "0368.012",
@@ -258,14 +258,14 @@
    "speaker": "Maria",
    "voice": 6289,
    "jp": "くっ……油断しましたわ。\nさすがハヤテ君、私の動揺を誘って\n隙を作るなんて……。",
-   "en": "Ngh... I let my guard down. As\nexpected of you, Hayate-kun,\nrattling me to make an opening..."
+   "en": "Ngh... I let my guard down.\nAs expected of you, Hayate-kun,\nrattling me to make an opening..."
   },
   {
    "id": "0368.034",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……いや、動揺を誘ったつもりは\nないんですが……。",
-   "en": "And so, relying on the map, the two set\noff for the ruins where the treasure\nslept—deep in South America."
+   "en": "...Well, I didn't actually\nmean to rattle you..."
   },
   {
    "id": "0368.035",
@@ -312,7 +312,7 @@
    "speaker": "Maria",
    "voice": 6292,
    "jp": "その地図は差し上げますわ。\nでは、現地でお会いしましょう。",
-   "en": "You may keep the map. Well\nthen, we'll see you there."
+   "en": "You may keep the map.\nWell then, we'll see you there."
   },
   {
    "id": "0368.041",
@@ -351,7 +351,7 @@
    "speaker": "Ayumu",
    "voice": 6250,
    "jp": "……ふぇえ〜、やっと着いたよ。\n疲れたぁ〜っ、\n私、足がガクガクだよぉ。",
-   "en": "...Phew~, we finally made it. I'm\nso tired~. My legs are all wobbly."
+   "en": "...Phew~, we finally made it. I'm so tired~.\nMy legs are all wobbly."
   },
   {
    "id": "0368.046",

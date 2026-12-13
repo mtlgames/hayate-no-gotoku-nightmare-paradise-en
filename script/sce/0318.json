@@ -22,7 +22,7 @@
    "speaker": "Sakuya",
    "voice": 5357,
    "jp": "自分、なんで立ち入り禁止の\n万博敷地内にいるんや！？",
-   "en": "What're ya doing on the World's\nFair grounds? They're off-limits!"
+   "en": "What're ya doing on the World's Fair\ngrounds? They're off-limits!"
   },
   {
    "id": "0318.003",
@@ -30,7 +30,7 @@
    "speaker": "Sakuya",
    "voice": 5358,
    "jp": "まだ、開幕前やで！\nいっぺん事情をやな……ん？",
-   "en": "It ain't even open yet! C'mon,\nlet's hear your side of... Huh?"
+   "en": "It ain't even open yet!\nC'mon, let's hear your side of... Huh?"
   },
   {
    "id": "0318.004",
@@ -100,7 +100,7 @@
    "speaker": "Sakuya",
    "voice": 5362,
    "jp": "当然や！\nまぁ、ウチは警備の方やけどな。",
-   "en": "Course! Though I'm on the\nsecurity side of things."
+   "en": "Course! Though I'm on the security side of\nthings."
   },
   {
    "id": "0318.013",
@@ -201,14 +201,14 @@
    "speaker": "Sakuya",
    "voice": 5371,
    "jp": "ウチら関西人にとって……\nボケの象徴として、ツッコミ心を\nくすぐられるものなんやー！",
-   "en": "For us Kansai folk... he's the symbol\nof the funny man, the guy who makes\nya itch to deliver the punchline!"
+   "en": "For us Kansai folk... he's the symbol of\nthe funny man, the guy who makes ya itch\nto deliver the punchline!"
   },
   {
    "id": "0318.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "微妙に、いろいろな\n問題もはらんでいそうですけど……",
-   "en": "That seems like it might raise all\nsorts of subtle issues, though..."
+   "en": "That seems like it might raise all sorts of\nsubtle issues, though..."
   },
   {
    "id": "0318.027",
@@ -216,7 +216,7 @@
    "speaker": "Sakuya",
    "voice": 5372,
    "jp": "とにかくや、ウチは捜査に戻るで\nほな、また後でな！",
-   "en": "Anyway, I'm gettin' back to the\ninvestigation. Catch ya later!"
+   "en": "Anyway, I'm gettin' back to\nthe investigation. Catch ya later!"
   }
  ]
 }

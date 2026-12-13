@@ -212,7 +212,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ、あからさまに\n『さわるなキケン』って\n書いてありますが……）",
-   "en": "(I-It says \"DANGER: DO\nNOT TOUCH\" right on it...)"
+   "en": "(I-It says \"DANGER:\nDO NOT TOUCH\" right on it...)"
   },
   {
    "id": "0356.025",
@@ -323,7 +323,7 @@
    "speaker": "Isumi",
    "voice": 5946,
    "jp": "それはわかりません……\nだれかの忘れ物でしょうか……",
-   "en": "I do not know... Perhaps\nsomeone left it behind..."
+   "en": "I do not know...\nPerhaps someone left it behind..."
   },
   {
    "id": "0356.040",
@@ -377,7 +377,7 @@
    "speaker": "Nagi",
    "voice": 5960,
    "jp": "うむ、この警備の状況だと\n部外者の犯行は難しいとは思うが……",
-   "en": "Mm. With security like this, I'd\nsay an outsider would have a\nhard time pulling it off, but..."
+   "en": "Mm. With security like this,\nI'd say an outsider would have a hard\ntime pulling it off, but..."
   },
   {
    "id": "0356.047",
@@ -488,7 +488,7 @@
    "id": "0356.061",
    "form": "msg",
    "jp": "（いろいろと、展示物に関する説明が\n書かれているみたいですね）",
-   "en": "(Looks like there are all\nkinds of explanations of\nthe exhibits written here.)"
+   "en": "(Looks like there are all kinds of\nexplanations of the exhibits written\nhere.)"
   },
   {
    "id": "0356.062",

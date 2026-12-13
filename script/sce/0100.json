@@ -117,7 +117,7 @@
    "speaker": "Maria",
    "voice": 1973,
    "jp": "なんでも、\nとてつもない威力を誇る装備だとか。",
-   "en": "Apparently it's equipment\nof tremendous power."
+   "en": "Apparently it's equipment of tremendous\npower."
   },
   {
    "id": "0100.015",
@@ -131,7 +131,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、まさか……、お嬢様の、\n武装神姫のことじゃないですよね？",
-   "en": "Y-You don't mean... Milady's\nBusou Shinki, do you?"
+   "en": "Y-You don't mean...\nmilady's Busou Shinki, do you?"
   },
   {
    "id": "0100.017",
@@ -208,7 +208,7 @@
    "speaker": "Nagi",
    "voice": 1993,
    "jp": "それはつまり、\n毒の沼地に入って、\n一歩一歩、調べるコマンドを試せと……。",
-   "en": "So what you're saying is, we wade\ninto the poison swamp and try the\nSearch command one step at a time..."
+   "en": "So what you're saying is,\nwe wade into the poison swamp and try\nthe Search command one step at a time..."
   },
   {
    "id": "0100.027",
@@ -263,7 +263,7 @@
    "speaker": "Nagi",
    "voice": 1997,
    "jp": "勇気凛々、装備はギンギン！\nジェットの音色を轟かせ！\n武装神姫ナギ。ナンバー１！！",
-   "en": "Bold of heart, armor fully charged!\nLet the jets roar their song! Busou\nShinki Nagi, Number One!!"
+   "en": "Bold of heart, armor fully charged!\nLet the jets roar their song!\nBusou Shinki Nagi, Number One!!"
   },
   {
    "id": "0100.034",
@@ -286,7 +286,7 @@
    "speaker": "Nagi",
    "voice": 1999,
    "jp": "重くて一歩も動けん。\nどうしよう？",
-   "en": "It's so heavy I can't take a\nsingle step. What do I do?"
+   "en": "It's so heavy I can't take a single step.\nWhat do I do?"
   },
   {
    "id": "0100.037",
@@ -398,14 +398,14 @@
    "speaker": "Maria",
    "voice": 1982,
    "jp": "………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0100.052",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0100.053",

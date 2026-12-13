@@ -67,7 +67,7 @@
    "speaker": "Hinagiku",
    "voice": 5785,
    "jp": "は、ハヤテ君！？\nど、どうしてここへ？",
-   "en": "H-Hayate-kun?! Wh-What\nare you doing here?"
+   "en": "H-Hayate-kun?!\nWh-What are you doing here?"
   },
   {
    "id": "0343.006",
@@ -118,7 +118,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、その……これって\n学校の展示……ですよね？",
-   "en": "No, it's just... this is a\nschool exhibit... isn't it?"
+   "en": "No, it's just... this is a school exhibit...\nisn't it?"
   },
   {
    "id": "0343.013",
@@ -141,7 +141,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まあ、確かに未来の学校の姿\nといえばそうかもしれませんが……",
-   "en": "Well, I suppose you could call it a\nvision of the school of the future..."
+   "en": "Well, I suppose you could call it a vision of\nthe school of the future..."
   },
   {
    "id": "0343.016",
@@ -209,7 +209,7 @@
    "speaker": "Hinagiku",
    "voice": 5793,
    "jp": "歩！？　何でここにいるの？\n部外者は立ち入り禁止なのよ？",
-   "en": "Ayumu?! Why are you here? Outsiders\naren't allowed in, you know!"
+   "en": "Ayumu?! Why are you here?\nOutsiders aren't allowed in, you know!"
   },
   {
    "id": "0343.025",
@@ -217,7 +217,7 @@
    "speaker": "Ayumu",
    "voice": 5778,
    "jp": "もちろん、取材ですよ。\nほら、報道の自由ってやつかな。",
-   "en": "Covering a story, of course.\nYou know, freedom of the\npress and all that, I guess?"
+   "en": "Covering a story, of course.\nYou know, freedom of the press and\nall that, I guess?"
   },
   {
    "id": "0343.026",
@@ -264,7 +264,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ぼ、僕はただの探偵助手で……",
-   "en": "Huh? W-Well, I'm just a\ndetective's assistant..."
+   "en": "Huh? W-Well, I'm just a detective's\nassistant..."
   },
   {
    "id": "0343.032",
@@ -295,7 +295,7 @@
    "speaker": "Ayumu",
    "voice": 5781,
    "jp": "……ヒナさん……\n私の事、心配してくれてるんだね……",
-   "en": "...Hina-san... You're\nworried about me, huh..."
+   "en": "...Hina-san...\nYou're worried about me, huh..."
   },
   {
    "id": "0343.036",
@@ -340,7 +340,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これは……\n『ヒーローの変身ベルト』\nみたいですね。",
-   "en": "This is... it looks like a\n\"Hero Transform Belt.\""
+   "en": "This is...\nit looks like a \"Hero Transform Belt.\""
   },
   {
    "id": "0343.042",
@@ -512,7 +512,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（って、それはいいんですけど……\n結局、手がかりとか推理とかは……）",
-   "en": "(That's all well and good... but\nwhat about clues, or deductions...?)"
+   "en": "(That's all well and good...\nbut what about clues, or deductions...?)"
   },
   {
    "id": "0343.065",

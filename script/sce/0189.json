@@ -45,7 +45,7 @@
    "speaker": "Wataru?",
    "voice": 3650,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0189.003",
@@ -133,7 +133,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それよりワタル君。\nこの城で起きていることについて、\n何かご存じありませんか？",
-   "en": "More importantly, Wataru-kun. Do\nyou know anything about what's\nbeen happening in this castle?"
+   "en": "More importantly, Wataru-kun.\nDo you know anything about what's been\nhappening in this castle?"
   },
   {
    "id": "0189.015",
@@ -193,7 +193,7 @@
    "speaker": "Wataru?",
    "voice": 3658,
    "jp": "そういや、同じかわかんねーけど、\n前に東塔のあたりで、黒ずくめの\n人影を見たことがあるな。",
-   "en": "Come to think of it, dunno if it's the same\none, but I once saw somebody dressed all\nin black around the East Tower."
+   "en": "Come to think of it, dunno if it's the same\none, but I once saw somebody dressed\nall in black around the East Tower."
   },
   {
    "id": "0189.023",
@@ -223,7 +223,7 @@
    "speaker": "Wataru?",
    "voice": 3650,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0189.027",
@@ -321,7 +321,7 @@
    "speaker": "Wataru?",
    "voice": 3666,
    "jp": "二手のほうが効率もいいし、\nとりあえずオレたちは\n時計回りに他の棟へ行ってみる。",
-   "en": "Splitting up's more efficient,\nso for now we'll check the\nother wings, going clockwise."
+   "en": "Splitting up's more efficient,\nso for now we'll check the other wings,\ngoing clockwise."
   },
   {
    "id": "0189.040",
@@ -335,7 +335,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "これで、西塔と東塔の\nカギが揃ったぞ……！",
-   "en": "Now I have both the West\nTower and East Tower keys...!"
+   "en": "Now I have both the West Tower and\nEast Tower keys...!"
   },
   {
    "id": "0189.042",
@@ -357,7 +357,7 @@
    "speaker": "Maria",
    "voice": 3627,
    "jp": "えぇ。今は隣の部屋で、\n調査中ですわ。",
-   "en": "Yes. She's investigating the\nroom next door right now."
+   "en": "Yes. She's investigating the room next door\nright now."
   },
   {
    "id": "0189.045",
@@ -403,7 +403,7 @@
    "id": "0189.051",
    "form": "msg",
    "jp": "（あ、時計がありますね。\n今の時間は……あれ。）",
-   "en": "(Oh, there's a clock. The\ntime right now is... Huh?)"
+   "en": "(Oh, there's a clock. The time right now is...\nHuh?)"
   },
   {
    "id": "0189.052",
@@ -427,7 +427,7 @@
    "id": "0189.055",
    "form": "msg",
    "jp": "（お城の探索に役に立つかもしれませんし\n一応、持っていきますか。）",
-   "en": "(It might be useful for exploring the\ncastle, so I'll take it just in case.)"
+   "en": "(It might be useful for exploring the castle,\nso I'll take it just in case.)"
   },
   {
    "id": "0189.056",
@@ -469,13 +469,13 @@
    "id": "0189.062",
    "form": "msg",
    "jp": "なになに\n『世界の名城シリーズ\n〜メイドさんは見た！〜』",
-   "en": "Let's see... \"Great Castles of the\nWorld Series ~The Maid Saw It All!~\""
+   "en": "Let's see... \"Great Castles of\nthe World Series ~The Maid Saw It All!~\""
   },
   {
    "id": "0189.063",
    "form": "msg",
    "jp": "（え、えーと、平日の午後にやっていそうな\nサスペンスドラマのような\nタイトルですが……。）",
-   "en": "(Uh, umm, that sounds like the\ntitle of some suspense drama that\nairs on weekday afternoons...)"
+   "en": "(Uh, umm, that sounds like the title of\nsome suspense drama that airs on\nweekday afternoons...)"
   },
   {
    "id": "0189.064",

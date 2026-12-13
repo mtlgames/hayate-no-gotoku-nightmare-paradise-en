@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あっ、ヒナギクさん。\n救急箱を取り出して\nどうしたんですか？",
-   "en": "Ah, Hinagiku-san. What's\nwith the first-aid kit?"
+   "en": "Ah, Hinagiku-san.\nWhat's with the first-aid kit?"
   },
   {
    "id": "0242.001",
@@ -53,14 +53,14 @@
    "speaker": "Hinagiku",
    "voice": 4374,
    "jp": "ちがうわよ。\n手にマメができないように\nテーピングをしてるのよ。",
-   "en": "No, silly. I'm taping my\nhands so I don't get blisters."
+   "en": "No, silly. I'm taping my hands so I don't get\nblisters."
   },
   {
    "id": "0242.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、そうなんですか……\nさすが、ヒナギクさんは\nマメなんですね。　ははは……。",
-   "en": "Oh, I see... You sure have it all\nwrapped up, Hinagiku-san. Hahaha..."
+   "en": "Oh, I see... You sure have it all wrapped up,\nHinagiku-san. Hahaha..."
   },
   {
    "id": "0242.005",
@@ -182,7 +182,7 @@
    "id": "0242.021",
    "form": "msg",
    "jp": "（お、今回の大会のポスターが貼ってある……\nどれどれ……）",
-   "en": "(Oh, there's a poster for the\ntournament... Let's see...)"
+   "en": "(Oh, there's a poster for the tournament...\nLet's see...)"
   },
   {
    "id": "0242.022",

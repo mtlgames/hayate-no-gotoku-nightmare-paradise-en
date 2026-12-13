@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ん、クラウスさんがいるぞ……\n伊澄さんを見かけたりしてないかな……",
-   "en": "Hm, there's Klaus-san... I\nwonder if he's seen Isumi-san..."
+   "en": "Hm, there's Klaus-san...\nI wonder if he's seen Isumi-san..."
   },
   {
    "id": "0335.001",
@@ -67,7 +67,7 @@
    "speaker": "Klaus?",
    "voice": 5710,
    "jp": "そういえば、さっき\n伊澄お嬢様が歴史パビリオンに\n一人で入っていったようだが……",
-   "en": "Come to think of it, Lady Isumi\nappeared to enter the History\nPavilion alone a short while ago..."
+   "en": "Come to think of it, Lady Isumi appeared to\nenter the History Pavilion alone a short\nwhile ago..."
   },
   {
    "id": "0335.006",
@@ -119,7 +119,7 @@
    "speaker": "Klaus?",
    "voice": 5713,
    "jp": "ん、綾崎ハヤテではないか。\n捜査は順調かね？",
-   "en": "Hm, if it isn't Hayate Ayasaki. Is\nthe investigation going smoothly?"
+   "en": "Hm, if it isn't Hayate Ayasaki.\nIs the investigation going smoothly?"
   },
   {
    "id": "0335.013",
@@ -177,7 +177,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そこかぁ、パーフェクトストライク\n執事アターック！！",
-   "en": "There you are! Perfect\nStrike Butler Attaaack!!"
+   "en": "There you are!\nPerfect Strike Butler Attaaack!!"
   },
   {
    "id": "0335.021",
@@ -214,7 +214,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（タマには気の毒だけど……\nココは強引にでも聞き出すしかない……）",
-   "en": "(I feel bad for Tama... but I have no\nchoice but to force it out of him...)"
+   "en": "(I feel bad for Tama... but I have no choice\nbut to force it out of him...)"
   },
   {
    "id": "0335.026",
@@ -337,7 +337,7 @@
    "speaker": "Isumi",
    "voice": 5683,
    "jp": "まあ、いい子ですね。\nささ、コレをお持ちください\nその代わり……",
-   "en": "My, what a good boy. Here,\nplease take this. In exchange..."
+   "en": "My, what a good boy.\nHere, please take this. In exchange..."
   },
   {
    "id": "0335.042",
@@ -360,7 +360,7 @@
    "speaker": "Tama?",
    "voice": 5770,
    "jp": "うーん、仕方ねえか……\nこっちも、手に入れた部品を\nさっさと持って行かねえといけねぇからな……",
-   "en": "Hmm, guess I got no choice... I\ngotta hurry and haul off the\nparts I got my paws on, anyway..."
+   "en": "Hmm, guess I got no choice...\nI gotta hurry and haul off the parts I got\nmy paws on, anyway..."
   },
   {
    "id": "0335.045",

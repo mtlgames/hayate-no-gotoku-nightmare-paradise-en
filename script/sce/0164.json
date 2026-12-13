@@ -60,7 +60,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……ふと気になったんですが、\nみなさんだけで\nこの城を管理しているんですか？",
-   "en": "...I just wondered, but do you all\nmanage this castle on your own?"
+   "en": "...I just wondered, but do you all manage\nthis castle on your own?"
   },
   {
    "id": "0164.008",
@@ -68,7 +68,7 @@
    "speaker": "Isumi",
    "voice": 3190,
    "jp": "いえ、私たち以外にも、\n雑務をこなす使用人さんが\nいますけど……。",
-   "en": "No, besides us, there is also a\nservant who handles the chores..."
+   "en": "No, besides us, there is also a servant who\nhandles the chores..."
   },
   {
    "id": "0164.009",
@@ -90,7 +90,7 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0164.012",
@@ -199,7 +199,7 @@
    "speaker": "Nagi",
    "voice": 3222,
    "jp": "うむ、これで過半数だ。\n……さぁ、ハムスター。\n民主主義を始めようか。",
-   "en": "Mm, that makes a majority. ...Now,\nHamster. Let us begin democracy."
+   "en": "Mm, that makes a majority.\n...Now, Hamster. Let us begin democracy."
   },
   {
    "id": "0164.026",
@@ -222,7 +222,7 @@
    "speaker": "Maria",
    "voice": 3198,
    "jp": "さぁ、では始めましょうか。\nナギ達は、床に何か落ちていないか\n調べてください。",
-   "en": "Well then, shall we begin? Nagi,\nall of you, please check whether\nanything has fallen on the floor."
+   "en": "Well then, shall we begin?\nNagi, all of you, please check whether\nanything has fallen on the floor."
   },
   {
    "id": "0164.029",
@@ -351,7 +351,7 @@
    "speaker": "Maria",
    "voice": 3205,
    "jp": "本棚の本も学術書ばかりですし、\n残念ながら、あまり手がかりには\nなりそうもありませんね。",
-   "en": "The books on the shelf are all\nscholarly works too. Unfortunately,\nthey don't look like much of a clue."
+   "en": "The books on the shelf are all scholarly\nworks too. Unfortunately, they don't\nlook like much of a clue."
   },
   {
    "id": "0164.046",
@@ -434,7 +434,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0164.057",
@@ -508,7 +508,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0164.067",
@@ -516,7 +516,7 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0164.068",
@@ -693,7 +693,7 @@
    "speaker": "Maria",
    "voice": 3217,
    "jp": "可能性とすれば、\n複数犯の犯行……。",
-   "en": "If that's possible, it would be the\nwork of more than one culprit..."
+   "en": "If that's possible, it would be the work of\nmore than one culprit..."
   },
   {
    "id": "0164.091",
@@ -709,7 +709,7 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0164.093",

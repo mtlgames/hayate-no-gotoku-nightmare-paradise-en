@@ -74,7 +74,7 @@
    "speaker": "Wataru?",
    "voice": 3591,
    "jp": "掃除の邪魔になるから、\n用がないなら、出てってくれ。",
-   "en": "You're in the way of my cleaning. If\nya got no business here, get out."
+   "en": "You're in the way of my cleaning.\nIf ya got no business here, get out."
   },
   {
    "id": "0185.007",
@@ -96,7 +96,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、何もご存じないんですか？\n結構、大きな悲嗚だったと\n思うんですが……。",
-   "en": "Wait, you don't know anything about\nit? I think it was a pretty loud scream..."
+   "en": "Wait, you don't know anything about it?\nI think it was a pretty loud scream..."
   },
   {
    "id": "0185.010",
@@ -172,7 +172,7 @@
    "speaker": "Wataru?",
    "voice": 3598,
    "jp": "……この城、見た目どおり\n怪奇現象がよく起こるんだよ。\nそういや、この辺でも白い影を見たな。",
-   "en": "...Just like it looks, weird stuff happens\nhere all the time. Come to think of it, I\nsaw a white shadow around here too."
+   "en": "...Just like it looks, weird stuff happens\nhere all the time. Come to think of it,\nI saw a white shadow around here too."
   },
   {
    "id": "0185.020",
@@ -239,7 +239,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いや、失踪事件と聞いても、\n動じてなかったので、少し……。",
-   "en": "Well, you didn't seem shaken at\nall when you heard about a\ndisappearance, so I was a little..."
+   "en": "Well, you didn't seem shaken at all when\nyou heard about a disappearance,\nso I was a little..."
   },
   {
    "id": "0185.029",
@@ -254,7 +254,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、いえ、そうではなくて、\n理由が気になりまして……！",
-   "en": "Ah, no, it's not that, I\nwas just curious why...!"
+   "en": "Ah, no, it's not that,\nI was just curious why...!"
   },
   {
    "id": "0185.031",
@@ -262,7 +262,7 @@
    "speaker": "Wataru?",
    "voice": 3604,
    "jp": "さっきも言ったろ？\nイタズラに決まってるって。\nだからだよ。",
-   "en": "Didn't I tell ya already? It's\ngotta be a prank. That's why."
+   "en": "Didn't I tell ya already?\nIt's gotta be a prank. That's why."
   },
   {
    "id": "0185.032",
@@ -352,14 +352,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0185.044",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0185.045",
@@ -403,7 +403,7 @@
    "speaker": "Isumi",
    "voice": 3575,
    "jp": "これは、東塔の鍵ですね。\nさすがハヤテさま、お手柄です。",
-   "en": "This is the East Tower Key. As\nexpected of Hayate-sama, well done."
+   "en": "This is the East Tower Key.\nAs expected of Hayate-sama, well done."
   },
   {
    "id": "0185.051",
@@ -442,7 +442,7 @@
    "id": "0185.056",
    "form": "msg",
    "jp": "（あ、時計がありますね。\n今の時間は……あれ。）",
-   "en": "(Oh, there's a clock. The\ntime right now is... Huh?)"
+   "en": "(Oh, there's a clock. The time right now is...\nHuh?)"
   },
   {
    "id": "0185.057",
@@ -466,7 +466,7 @@
    "id": "0185.060",
    "form": "msg",
    "jp": "（お城の探索に役に立つかもしれませんし\n一応、持っていきますか。）",
-   "en": "(It might be useful for exploring the\ncastle, so I'll take it just in case.)"
+   "en": "(It might be useful for exploring the castle,\nso I'll take it just in case.)"
   },
   {
    "id": "0185.061",
@@ -508,13 +508,13 @@
    "id": "0185.067",
    "form": "msg",
    "jp": "なになに\n『世界の名城シリーズ\n〜メイドさんは見た！〜』",
-   "en": "Let's see... \"Great Castles of the\nWorld Series ~The Maid Saw It All!~\""
+   "en": "Let's see... \"Great Castles of\nthe World Series ~The Maid Saw It All!~\""
   },
   {
    "id": "0185.068",
    "form": "msg",
    "jp": "（え、えーと、平日の午後にやっていそうな\nサスペンスドラマのような\nタイトルですが……。）",
-   "en": "(Uh, umm, that sounds like the\ntitle of some suspense drama that\nairs on weekday afternoons...)"
+   "en": "(Uh, umm, that sounds like the title of\nsome suspense drama that airs on\nweekday afternoons...)"
   },
   {
    "id": "0185.069",

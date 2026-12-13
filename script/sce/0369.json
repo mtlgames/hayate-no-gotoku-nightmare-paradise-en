@@ -14,7 +14,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね。\nお嬢様たちに、先を越されないように\nしなければ……。",
-   "en": "Right. We can't let milady and the\nothers get there ahead of us..."
+   "en": "Right. We can't let milady and the others\nget there ahead of us..."
   },
   {
    "id": "0369.002",
@@ -115,14 +115,14 @@
    "speaker": "Ayumu",
    "voice": 6299,
    "jp": "ひぇぇぇぇ〜〜っ！？\nに、肉食動物って……\nものすごいピンチじゃないかな！？",
-   "en": "Eeeeeek?! C-Carnivore... Isn't\nthat a super huge crisis?!"
+   "en": "Eeeeeek?! C-Carnivore...\nIsn't that a super huge crisis?!"
   },
   {
    "id": "0369.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん、確かですか？\nよく見たら『シカでした』って\nことはないですか？",
-   "en": "Hinagiku-san, are you sure? It\nwon't be a case of \"It Was a Deer\"\nonce you look closer, will it?"
+   "en": "Hinagiku-san, are you sure?\nIt won't be a case of \"It Was a Deer\" once\nyou look closer, will it?"
   },
   {
    "id": "0369.016",
@@ -130,7 +130,7 @@
    "speaker": "Hinagiku",
    "voice": 6315,
    "jp": "それはわからないけど……\nでも、ただならぬ気配を感じるの。\n油断はできないわ。",
-   "en": "I can't say for sure... but I\ncan sense something ominous.\nWe can't let our guard down."
+   "en": "I can't say for sure...\nbut I can sense something ominous.\nWe can't let our guard down."
   },
   {
    "id": "0369.017",
@@ -191,7 +191,7 @@
    "speaker": "Hinagiku",
    "voice": 6317,
    "jp": "あれは……この地に君臨する\n最強の肉食獣、\nジャングルの王者タマ！！",
-   "en": "That's... the mightiest carnivore\nreigning over this land, the King\nof the Jungle, Tama!!"
+   "en": "That's... the mightiest carnivore reigning\nover this land, the King of the Jungle,\nTama!!"
   },
   {
    "id": "0369.025",
@@ -214,7 +214,7 @@
    "speaker": "Tama?",
    "voice": 6332,
    "jp": "ぐるるるるる……。\n（訳：今なら、ジャングルの女王様の\n権利がもれなくついてくるよ〜！）",
-   "en": "Grrrrrr... (Translation: Sign up\nnow, and you get the title of Queen\nof the Jungle, absolutely free!)"
+   "en": "Grrrrrr... (Translation: Sign up now, and\nyou get the title of Queen of the Jungle,\nabsolutely free!)"
   },
   {
    "id": "0369.028",
@@ -259,7 +259,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫です。\n西沢さんは、\n僕が必ず守ります！",
-   "en": "It's all right. I'll protect you no\nmatter what, Nishizawa-san!"
+   "en": "It's all right. I'll protect you no matter\nwhat, Nishizawa-san!"
   },
   {
    "id": "0369.034",
@@ -282,7 +282,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はいっ！\n──さあ来い、ジャングルの王者！\n僕が相手だ！！",
-   "en": "Right! —Come on, King of the\nJungle! I'm your opponent!!"
+   "en": "Right! —Come on, King of the Jungle!\nI'm your opponent!!"
   },
   {
    "id": "0369.037",
@@ -290,7 +290,7 @@
    "speaker": "Tama?",
    "voice": 6333,
    "jp": "がぉぉぉぉおおぅっ！！\n（訳：オマエに用はねーんだよ！\nさっきのねーちゃんと話させろ！！）",
-   "en": "Graaaaoooowr!! (Translation: I\ngot no business with you! Lemme\ntalk to that babe from before!!)"
+   "en": "Graaaaoooowr!!\n(Translation: I got no business with you!\nLemme talk to that babe from before!!)"
   },
   {
    "id": "0369.038",
@@ -298,7 +298,7 @@
    "speaker": "Hinagiku",
    "voice": 6320,
    "jp": "え、え……私っ？\nど、どうしてこっちに\n向かってくるのっ！？",
-   "en": "Wh-What... me? Wh-Why\nis it coming at me?!"
+   "en": "Wh-What... me?\nWh-Why is it coming at me?!"
   },
   {
    "id": "0369.039",
@@ -321,7 +321,7 @@
    "speaker": "Tama?",
    "voice": 6334,
    "jp": "……ぐおおおおおっ！！\n（訳：や、やられたぁ〜〜っ！！）",
-   "en": "...Gwoooooooh!! (Translation:\nY-You got meee!!)"
+   "en": "...Gwoooooooh!!\n(Translation: Y-You got meee!!)"
   },
   {
    "id": "0369.042",
@@ -344,7 +344,7 @@
    "speaker": "Hinagiku",
    "voice": 6321,
    "jp": "え、ええ……っていうか、\n私、結果的になにも\nしてないんだけど……。",
-   "en": "Y-Yeah... I mean, in the end, I\ndidn't actually do anything..."
+   "en": "Y-Yeah... I mean, in the end,\nI didn't actually do anything..."
   },
   {
    "id": "0369.045",
@@ -375,7 +375,7 @@
    "speaker": "Tama?",
    "voice": 6337,
    "jp": "ぐるぅ……。\n（訳：王者の証として、\nこれを受け取るがいい。）",
-   "en": "Grruu... (Translation: As proof\nof your reign, accept this.)"
+   "en": "Grruu... (Translation: As proof of\nyour reign, accept this.)"
   },
   {
    "id": "0369.049",
@@ -406,7 +406,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん、いいじゃないですか。\nなんの役に立つかわからないけど、\nここは受け取っておきましょう。",
-   "en": "Come on, Hinagiku-san. We\ndon't know what it'll be good\nfor, but let's take it for now."
+   "en": "Come on, Hinagiku-san.\nWe don't know what it'll be good for,\nbut let's take it for now."
   },
   {
    "id": "0369.053",
@@ -516,7 +516,7 @@
    "speaker": "Hinagiku",
    "voice": 6329,
    "jp": "……なに言ってるのよ。\nそれに、喜ぶのはまだ早いわ。",
-   "en": "...What are you saying? Besides,\nit's too early to celebrate."
+   "en": "...What are you saying?\nBesides, it's too early to celebrate."
   },
   {
    "id": "0369.067",

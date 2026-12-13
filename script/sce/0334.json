@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず\n万博会場に来てはみたけど……",
-   "en": "Well, I came to the\nfairgrounds for now, but..."
+   "en": "Well, I came to the fairgrounds for now,\nbut..."
   },
   {
    "id": "0334.001",
@@ -87,7 +87,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "すみません、お嬢様\n準備に手間取りまして……",
-   "en": "I'm sorry, Milady. The\npreparations took a while..."
+   "en": "I'm sorry, Milady.\nThe preparations took a while..."
   },
   {
    "id": "0334.009",
@@ -131,7 +131,7 @@
    "speaker": "Nagi",
    "voice": 5727,
    "jp": "いいか、この万博は三千院ナギの個人万博！\nその名もナギスポなんだからな！",
-   "en": "Listen, this World's Fair is Nagi\nSanzenin's personal World's\nFair! Its name is the Nagi Fair!"
+   "en": "Listen, this World's Fair is\nNagi Sanzenin's personal World's Fair!\nIts name is the Nagi Fair!"
   },
   {
    "id": "0334.015",
@@ -146,7 +146,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええと……ぜ、ぜんぜん\n万博じゃないんですけど……",
-   "en": "Um... Th-This isn't a World's\nFair at all, though..."
+   "en": "Um... Th-This isn't a World's Fair at all,\nthough..."
   },
   {
    "id": "0334.017",
@@ -192,7 +192,7 @@
    "speaker": "Nagi",
    "voice": 5731,
    "jp": "当然、まずは\n私の一押しのパビリオンだ！",
-   "en": "Naturally, to my\ntop-recommended pavilion first!"
+   "en": "Naturally, to my top-recommended pavilion\nfirst!"
   },
   {
    "id": "0334.023",
@@ -223,7 +223,7 @@
    "speaker": "Nagi",
    "voice": 5733,
    "jp": "フランス中の優秀な技術者の\n技術を結集して造り上げた至高の結晶だ！",
-   "en": "The supreme fruit of the combined skills\nof the finest engineers in all of France!"
+   "en": "The supreme fruit of the combined skills of\nthe finest engineers in all of France!"
   },
   {
    "id": "0334.027",
@@ -231,7 +231,7 @@
    "speaker": "Nagi",
    "voice": 5734,
    "jp": "名付けて……メカニカルデストロイ・\nアンジェリーナ８号なのだ！",
-   "en": "I call it... Mechanical\nDestroy Angelina No. 8!"
+   "en": "I call it... Mechanical Destroy Angelina No.\n8!"
   },
   {
    "id": "0334.028",
@@ -292,7 +292,7 @@
    "speaker": "Nagi",
    "voice": 5738,
    "jp": "うむ、まずは現場でもある\nロボの中に案内するぞ！",
-   "en": "Mm! First I'll show you inside the\nrobot, which is also the crime scene!"
+   "en": "Mm! First I'll show you inside the robot,\nwhich is also the crime scene!"
   },
   {
    "id": "0334.n04",
@@ -336,7 +336,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、畳とちゃぶ台まであるのは\nどうかと……。",
-   "en": "But I'm not sure about the\ntatami and the low table..."
+   "en": "But I'm not sure about the tatami and\nthe low table..."
   },
   {
    "id": "0334.041",
@@ -344,7 +344,7 @@
    "speaker": "Nagi",
    "voice": 5741,
    "jp": "分かってないな、ハヤテ……\nそれが大正ロマンというものなのだ！",
-   "en": "You don't get it, Hayate... That's\nwhat they call Taisho Romance!"
+   "en": "You don't get it, Hayate...\nThat's what they call Taisho Romance!"
   },
   {
    "id": "0334.042",
@@ -398,7 +398,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええっ！！　そ、そんな……\n桂先生、一応、主任じゃ……",
-   "en": "Whaaat?! B-But... Ms. Katsura,\nyou're the chief, technically..."
+   "en": "Whaaat?! B-But... Ms.\nKatsura, you're the chief, technically..."
   },
   {
    "id": "0334.049",
@@ -707,7 +707,7 @@
    "speaker": "Hinagiku",
    "voice": 5656,
    "jp": "なんで私が！\nこれはお姉ちゃんの管轄！",
-   "en": "Why would I?! This is my\nsister's department!"
+   "en": "Why would I?!\nThis is my sister's department!"
   },
   {
    "id": "0334.089",
@@ -723,7 +723,7 @@
    "speaker": "Hinagiku",
    "voice": 5657,
    "jp": "それより！\nまた、あなたたちのミスで\nロボが暴走したんでしょう？",
-   "en": "Never mind that! The robot went\nhaywire because of another one\nof your mistakes, didn't it?"
+   "en": "Never mind that!\nThe robot went haywire because of\nanother one of your mistakes, didn't it?"
   },
   {
    "id": "0334.091",
@@ -905,7 +905,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様にあやまらないと！\nせっかくのアトラクションを\n台無しにする所でした……",
-   "en": "I have to apologize to milady! I\nnearly ruined her prize attraction..."
+   "en": "I have to apologize to milady!\nI nearly ruined her prize attraction..."
   },
   {
    "id": "0334.115",
@@ -913,7 +913,7 @@
    "speaker": "Nagi",
    "voice": 5747,
    "jp": "な、なんてダイナミックな動きなのだ！\nこのロボットがあれば\nナギスポは世界を席巻できる！",
-   "en": "Wh-What dynamic movement!\nWith this robot, the Nagi\nFair can conquer the world!"
+   "en": "Wh-What dynamic movement!\nWith this robot,\nthe Nagi Fair can conquer the world!"
   },
   {
    "id": "0334.116",
@@ -1021,7 +1021,7 @@
    "id": "0334.130",
    "form": "msg",
    "jp": "（エッフェル塔が描かれている……\nやっぱり、ここはフランスなんでしょうか？）",
-   "en": "(There's a drawing of the Eiffel\nTower... So this really is France?)"
+   "en": "(There's a drawing of the Eiffel Tower...\nSo this really is France?)"
   },
   {
    "id": "0334.131",

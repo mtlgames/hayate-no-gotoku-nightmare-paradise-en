@@ -68,14 +68,14 @@
    "speaker": "Isumi",
    "voice": 4780,
    "jp": "ありがとうございます、ハヤテさま。\nさぁ、警備ロボットさん、お静かに……",
-   "en": "Thank you very much,\nHayate-sama. Now then, Mister\nSecurity Robots, please be quiet..."
+   "en": "Thank you very much, Hayate-sama.\nNow then, Mister Security Robots,\nplease be quiet..."
   },
   {
    "id": "0266.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ふ、普通にロボットのカメラに\nお札を貼っていってますね……",
-   "en": "Sh-She's just sticking talismans on the\nrobots' cameras, plain and simple..."
+   "en": "Sh-She's just sticking talismans on\nthe robots' cameras, plain and simple..."
   },
   {
    "id": "0266.010",

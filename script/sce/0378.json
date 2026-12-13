@@ -45,7 +45,7 @@
    "speaker": "Sakuya",
    "voice": 6604,
    "jp": "典型的な巻き込まれ型主人公やと\n思うとったら、\nゲームではちいとアクティブやないか！",
-   "en": "I figured you were your typical\nswept-along protagonist, but in the\ngame you're pretty proactive, huh!"
+   "en": "I figured you were your typical swept-along\nprotagonist, but in the game you're\npretty proactive, huh!"
   },
   {
    "id": "0378.006",
@@ -98,14 +98,14 @@
    "speaker": "Sakuya",
    "voice": 6607,
    "jp": "そうと決まれば、\nさっそくコンビ結成や。\n今日は激流下りが混んどるんや！",
-   "en": "Now that that's settled, let's\nform our duo right away. The\nrapids run's packed today!"
+   "en": "Now that that's settled,\nlet's form our duo right away.\nThe rapids run's packed today!"
   },
   {
    "id": "0378.013",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ちょちょ、ちょっと！\n勝手に話を進めないで下さい！",
-   "en": "W-W-Wait a second! Please\ndon't decide things on your own!"
+   "en": "W-W-Wait a second!\nPlease don't decide things on your own!"
   },
   {
    "id": "0378.014",
@@ -205,7 +205,7 @@
    "speaker": "(narrator/system)",
    "voice": 6615,
    "jp": "そして、ジャングルの人気者\n咲夜とハヤテは、今日も元気に\n激流を下っています―。",
-   "en": "And so Sakuya and Hayate, the\njungle's favorite duo, are cheerfully\nriding the rapids again today—"
+   "en": "And so Sakuya and Hayate,\nthe jungle's favorite duo, are cheerfully\nriding the rapids again today—"
   },
   {
    "id": "0378.027",

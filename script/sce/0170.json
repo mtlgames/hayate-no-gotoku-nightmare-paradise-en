@@ -125,7 +125,7 @@
    "speaker": "Nagi",
    "voice": 3352,
    "jp": "余興はここまでだ！\n実はマリアをびっくりさせることが\nあるのだ！",
-   "en": "Enough of the sideshow! The truth is, I\nhave something to surprise Maria with!"
+   "en": "Enough of the sideshow! The truth is,\nI have something to surprise Maria with!"
   },
   {
    "id": "0170.016",
@@ -179,7 +179,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まぁまぁ。パーティーの準備も\nしてあるようですし、\nせっかくですから、乾杯を……。",
-   "en": "Now, now. It looks like the\nparty's all set up, so while\nwe're at it, let's make a toast..."
+   "en": "Now, now.\nIt looks like the party's all set up,\nso while we're at it, let's make a toast..."
   },
   {
    "id": "0170.023",
@@ -276,7 +276,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（えっ……？\n今……僕の頬に\nマリアさんの唇が……！）",
-   "en": "(Huh...? Just now... Maria-san's\nlips... on my cheek...!)"
+   "en": "(Huh...? Just now... Maria-san's lips...\non my cheek...!)"
   },
   {
    "id": "0170.036",

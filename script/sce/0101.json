@@ -38,7 +38,7 @@
    "speaker": "Nagi",
    "voice": 2020,
    "jp": "私はナギ。\nお嬢様勇者だ。\nこっちは執事騎士のハヤテ。",
-   "en": "I am Nagi, the Lady Hero. And\nthis is Hayate, the Butler Knight."
+   "en": "I am Nagi, the Lady Hero.\nAnd this is Hayate, the Butler Knight."
   },
   {
    "id": "0101.005",
@@ -162,7 +162,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お嬢様。",
-   "en": "Yes, Milady?"
+   "en": "Yes, Milady."
   },
   {
    "id": "0101.021",
@@ -224,7 +224,7 @@
    "speaker": "Yukiji?",
    "voice": 2041,
    "jp": "このダンジョンの奥にいた人からね、\n世界の半分をあげるから、\n手下にならないかって言われて……。",
-   "en": "The guy at the back of this\ndungeon said he'd give me half the\nworld if I became his minion, so..."
+   "en": "The guy at the back of this dungeon said\nhe'd give me half the world if I became\nhis minion, so..."
   },
   {
    "id": "0101.029",
@@ -240,7 +240,7 @@
    "speaker": "Yukiji?",
    "voice": 2042,
    "jp": "いや、だって、世界の半分だよ！\n運がよければ、ラスベガスとか、\nハワイとか入ってるかもよ！",
-   "en": "Well, c'mon, it's half the\nworld! If you're lucky, it might\nhave Las Vegas or Hawaii in it!"
+   "en": "Well, c'mon, it's half the world!\nIf you're lucky,\nit might have Las Vegas or Hawaii in it!"
   },
   {
    "id": "0101.031",
@@ -263,7 +263,7 @@
    "speaker": "Yukiji?",
    "voice": 2043,
    "jp": "でも、待遇もけっこういいんだよ。\nお客さん来るまではヒマしてていいし、\n時給けっこう高いし……。",
-   "en": "But the perks are pretty good, too. I\nget to slack off until visitors show\nup, and the hourly pay's pretty high..."
+   "en": "But the perks are pretty good, too.\nI get to slack off until visitors show up,\nand the hourly pay's pretty high..."
   },
   {
    "id": "0101.034",
@@ -468,7 +468,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（いくら相手が桂先生とはいえ、\n流石にこれは可哀想かも。\n助け舟を出すべきかな？）",
-   "en": "(Even if it's Ms. Katsura, this\nmight be a little cruel. Should\nI throw her a lifeline?)"
+   "en": "(Even if it's Ms.\nKatsura, this might be a little cruel.\nShould I throw her a lifeline?)"
   }
  ]
 }

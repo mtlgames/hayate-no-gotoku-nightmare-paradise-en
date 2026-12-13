@@ -169,7 +169,7 @@
    "speaker": "Hinagiku",
    "voice": 1800,
    "jp": "ち、違うの、\nこれはその、\n起きたらここに置いてあって、",
-   "en": "Th-This isn't what it looks like! It\nwas just lying here when I woke up,"
+   "en": "Th-This isn't what it looks like!\nIt was just lying here when I woke up,"
   },
   {
    "id": "0091.023",
@@ -298,7 +298,7 @@
    "speaker": "Hinagiku",
    "voice": 1809,
    "jp": "じゃあ、着替えようかな。\nハヤテ君が褒めてくれたから\nちょっと残念だけど。",
-   "en": "Then I guess I'll change. It's a\nlittle disappointing, though, since\nyou complimented me, Hayate-kun."
+   "en": "Then I guess I'll change.\nIt's a little disappointing, though,\nsince you complimented me, Hayate-kun."
   },
   {
    "id": "0091.040",
@@ -430,7 +430,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ね、寝言か……ビックリした\n僕は、ヒナギクさんの夢の中で\n何をしているんだ？",
-   "en": "Sh-She was talking in her sleep...\nThat startled me. What am I\ndoing in Hinagiku-san's dream?"
+   "en": "Sh-She was talking in her sleep...\nThat startled me. What am I doing in\nHinagiku-san's dream?"
   },
   {
    "id": "0091.058",
@@ -519,7 +519,7 @@
    "speaker": "Hinagiku",
    "voice": 7387,
    "jp": "ごめんね、ハヤテ君\nもう少し休ませて……。",
-   "en": "Sorry, Hayate-kun. Let\nme rest a little longer..."
+   "en": "Sorry, Hayate-kun.\nLet me rest a little longer..."
   },
   {
    "id": "0091.070",
@@ -614,7 +614,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
+   "en": "(Maybe I should try dressing one of\nthe other dress forms in it...)"
   },
   {
    "id": "0091.082",
@@ -630,7 +630,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
+   "en": "(It IS a dress form, after all.\nMaybe I ought to put something on it?)"
   },
   {
    "id": "0091.084",
@@ -670,7 +670,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
+   "en": "(Maybe I should try dressing one of\nthe other dress forms in it...)"
   },
   {
    "id": "0091.089",
@@ -686,7 +686,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
+   "en": "(It IS a dress form, after all.\nMaybe I ought to put something on it?)"
   }
  ]
 }

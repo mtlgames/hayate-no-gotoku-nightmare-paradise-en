@@ -39,7 +39,7 @@
    "speaker": "Hayate",
    "voice": 1572,
    "jp": "い、いえ、別に疲れてたって\nわけじゃなくて……\n今はすっごく元気ですし……",
-   "en": "N-No, it's not that I was tired... I'm\nfeeling great right now, actually..."
+   "en": "N-No, it's not that I was tired...\nI'm feeling great right now, actually..."
   },
   {
    "id": "0080.005",
@@ -231,7 +231,7 @@
    "speaker": "Nagi",
    "voice": 1621,
    "jp": "とくにその本は\n初期の代表作だな。",
-   "en": "That book in particular is one\nof her best-known early works."
+   "en": "That book in particular is one of her\nbest-known early works."
   },
   {
    "id": "0080.029",
@@ -247,7 +247,7 @@
    "speaker": "Nagi",
    "voice": 1622,
    "jp": "こういうのは一般常識だからな、\n私の執事ならば知っておいて\nほしいものだ……",
-   "en": "This sort of thing is common\nknowledge, you know. I'd\nexpect my butler to know it..."
+   "en": "This sort of thing is common knowledge,\nyou know.\nI'd expect my butler to know it..."
   },
   {
    "id": "0080.031",
@@ -269,7 +269,7 @@
    "speaker": "Nagi",
    "voice": 1623,
    "jp": "おかしいな、ずっと前から\n知っているはずなんだが……。",
-   "en": "That's odd. I'm sure I've\nknown it for ages..."
+   "en": "That's odd.\nI'm sure I've known it for ages..."
   },
   {
    "id": "0080.034",
@@ -389,7 +389,7 @@
    "speaker": "Mikage?",
    "voice": 1605,
    "jp": "『ごめんなさいっていうのは、\nキミが伝えてくれただろうけど、\nもうひとつ、言い忘れてたから……、』",
-   "en": "\"I'm sure you passed on my\n'I'm sorry,' but there was one\nmore thing I forgot to say...\""
+   "en": "\"I'm sure you passed on my 'I'm sorry,' but\nthere was one more thing I forgot to\nsay...\""
   },
   {
    "id": "0080.049",
@@ -469,7 +469,7 @@
    "speaker": "Maria",
    "voice": 1595,
    "jp": "あらあら、お客様がこんなにいっぱい…\nハヤテ君、お出迎えをお願いしますわ",
-   "en": "My, my, so many guests... Hayate-kun,\nplease go and greet them."
+   "en": "My, my, so many guests...\nHayate-kun, please go and greet them."
   },
   {
    "id": "0080.059",
@@ -485,7 +485,7 @@
    "speaker": "Nagi",
    "voice": 1628,
    "jp": "こらハヤテ！\nごまかすなーー！\n誰からの手紙だったのだーー！？",
-   "en": "Hey, Hayate! Don't you dodge the\nquestion! Who was that letter frooom?!"
+   "en": "Hey, Hayate! Don't you dodge the question!\nWho was that letter frooom?!"
   },
   {
    "id": "0080.061",

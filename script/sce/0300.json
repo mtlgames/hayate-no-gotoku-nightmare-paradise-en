@@ -46,7 +46,7 @@
    "speaker": "Sakuya",
    "voice": 5056,
    "jp": "そうやった、\nハヤテが仲間になったんやった。\n警察を裏切って泥棒になったんやで！",
-   "en": "Oh yeah, Hayate joined our crew. He\nbetrayed the cops and turned thief!"
+   "en": "Oh yeah, Hayate joined our crew.\nHe betrayed the cops and turned thief!"
   },
   {
    "id": "0300.006",
@@ -153,7 +153,7 @@
    "speaker": "Ayumu",
    "voice": 5027,
    "jp": "伊澄さん、はっきり言いすぎかな……",
-   "en": "Isumi-san, isn't that a\nlittle too blunt, maybe...?"
+   "en": "Isumi-san, isn't that a little too blunt,\nmaybe...?"
   },
   {
    "id": "0300.020",
@@ -223,7 +223,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "イタタタタ……\n穴におちたみたいだけど……\nここはどこだろう……？",
-   "en": "Ow, ow, ow, ow... Looks like I\nfell down a hole... Where am I...?"
+   "en": "Ow, ow, ow, ow... Looks like I fell down\na hole... Where am I...?"
   },
   {
    "id": "0300.029",
@@ -321,7 +321,7 @@
    "speaker": "Sakuya",
    "voice": 5068,
    "jp": "本当の悪党が許せないからやな。",
-   "en": "'Cause I can't stand the\nreal crooks, I guess."
+   "en": "'Cause I can't stand the real crooks,\nI guess."
   },
   {
    "id": "0300.042",
@@ -488,7 +488,7 @@
    "speaker": "Isumi",
    "voice": 5039,
    "jp": "あの……ロープを柱に結び付けて\nハヤテさまにのぼってきてもらうのは\nいかかでしょうか？",
-   "en": "Um... What if we tie the rope to a\npillar and have Hayate-sama climb up?"
+   "en": "Um... What if we tie the rope to a pillar and\nhave Hayate-sama climb up?"
   },
   {
    "id": "0300.064",
@@ -563,7 +563,7 @@
    "speaker": "Nagi",
    "voice": 5053,
    "jp": "二人とも無事で良かった。\nよし、早く逃げるぞ！",
-   "en": "I'm glad you're both safe. All\nright, let's hurry and escape!"
+   "en": "I'm glad you're both safe.\nAll right, let's hurry and escape!"
   },
   {
    "id": "0300.074",
@@ -587,7 +587,7 @@
    "speaker": "Sakuya",
    "voice": 5080,
    "jp": "いや、少し疲れてな……\nウチは少し休んでから行くで。",
-   "en": "Nah, I'm just a little tired... I'll\nrest a bit and then catch up."
+   "en": "Nah, I'm just a little tired...\nI'll rest a bit and then catch up."
   },
   {
    "id": "0300.077",
@@ -611,7 +611,7 @@
    "speaker": "Sakuya",
    "voice": 5082,
    "jp": "わぁ！　わぁ！　ハヤテ！\nいきなりなにすんねん！",
-   "en": "Whoa! Whoa! Hayate! What're\nya doin' all of a sudden?!"
+   "en": "Whoa! Whoa! Hayate!\nWhat're ya doin' all of a sudden?!"
   },
   {
    "id": "0300.080",
@@ -665,7 +665,7 @@
    "speaker": "Sakuya",
    "voice": 5085,
    "jp": "そ、そか……\nそ、それじゃ、屋上までやで。",
-   "en": "O-Oh, okay... Th-Then\njust till the roof, got it?"
+   "en": "O-Oh, okay...\nTh-Then just till the roof, got it?"
   },
   {
    "id": "0300.087",
@@ -673,7 +673,7 @@
    "speaker": "Sakuya",
    "voice": 5086,
    "jp": "どうやら屋上についたな\nあ、ありがとなハヤテ。",
-   "en": "Looks like we made it to the\nroof. Th-Thanks, Hayate."
+   "en": "Looks like we made it to the roof.\nTh-Thanks, Hayate."
   },
   {
    "id": "0300.088",

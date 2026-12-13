@@ -52,7 +52,7 @@
    "speaker": "Maria",
    "voice": 3345,
    "jp": "どうやら、ずっと大広間に\nいたみたいなんです。",
-   "en": "It seems she was in the\ngreat hall the entire time."
+   "en": "It seems she was in the great hall\nthe entire time."
   },
   {
    "id": "0169.007",
@@ -99,7 +99,7 @@
    "speaker": "Nagi",
    "voice": 3352,
    "jp": "余興はここまでだ！\n実はマリアをびっくりさせることが\nあるのだ！",
-   "en": "Enough of the sideshow! The truth is, I\nhave something to surprise Maria with!"
+   "en": "Enough of the sideshow! The truth is,\nI have something to surprise Maria with!"
   },
   {
    "id": "0169.013",
@@ -153,7 +153,7 @@
    "speaker": "Nagi",
    "voice": 3355,
    "jp": "マリア、いつもありがとう。\nこれは私からの感謝の気持ちだ。\nありがたく受け取るがいい！",
-   "en": "Maria, thank you for everything. This\nis my gratitude. Accept it with thanks!"
+   "en": "Maria, thank you for everything. This is\nmy gratitude. Accept it with thanks!"
   },
   {
    "id": "0169.020",
@@ -277,7 +277,7 @@
    "speaker": "(narrator/system)",
    "voice": 3363,
    "jp": "かくして、迷探偵ハヤテの\n悪夢は果てしなく\n続いていくのだった……。",
-   "en": "And so, the nightmare of Hayate, the\ngreat defective, went on without end..."
+   "en": "And so, the nightmare of Hayate, the great\ndefective, went on without end..."
   }
  ]
 }

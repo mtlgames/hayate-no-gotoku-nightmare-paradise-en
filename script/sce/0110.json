@@ -23,7 +23,7 @@
    "speaker": "Sakuya",
    "voice": 2230,
    "jp": "なんや、\nお嬢様勇者に、\n借金執事やないか。",
-   "en": "Well, if it ain't the Lady\nHero and the Debt Butler."
+   "en": "Well, if it ain't the Lady Hero and\nthe Debt Butler."
   },
   {
    "id": "0110.003",
@@ -53,7 +53,7 @@
    "speaker": "Sakuya",
    "voice": 2232,
    "jp": "礼なら、\n言葉よりモノがええな。",
-   "en": "If you're thankin' me, I'd\nrather have stuff than words."
+   "en": "If you're thankin' me,\nI'd rather have stuff than words."
   },
   {
    "id": "0110.007",
@@ -84,7 +84,7 @@
    "speaker": "Sakuya",
    "voice": 2234,
    "jp": "せや！\nこの部屋で商売始めようか思ってな。\n名づけてボッタクル商店！",
-   "en": "Yup! I'm thinkin' of startin' a\nbusiness in this room. I'm\ncallin' it the Rip-Off Emporium!"
+   "en": "Yup! I'm thinkin' of startin'\na business in this room.\nI'm callin' it the Rip-Off Emporium!"
   },
   {
    "id": "0110.011",
@@ -107,7 +107,7 @@
    "speaker": "Sakuya",
    "voice": 2235,
    "jp": "ルールは簡単や。\nダンジョンで拾ったアイテムを買い取り、\nウチが仕入れ値の十倍で売る！",
-   "en": "The rules are simple. I buy the\nitems ya find in the dungeon, and\nsell 'em for ten times what I paid!"
+   "en": "The rules are simple.\nI buy the items ya find in the dungeon,\nand sell 'em for ten times what I paid!"
   },
   {
    "id": "0110.014",
@@ -137,7 +137,7 @@
    "speaker": "Sakuya",
    "voice": 2236,
    "jp": "と、言う訳や。\n２人とも協力してや！",
-   "en": "So that's the deal. C'mon,\nyou two, help me out!"
+   "en": "So that's the deal.\nC'mon, you two, help me out!"
   },
   {
    "id": "0110.018",

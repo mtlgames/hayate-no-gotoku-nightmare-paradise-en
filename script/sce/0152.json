@@ -117,7 +117,7 @@
    "speaker": "(narrator/system)",
    "voice": 2545,
    "jp": "執事スキル発動。\nハヤテはナギを守る壁になった。",
-   "en": "Butler skill activated. Hayate\nbecame a wall to protect Nagi."
+   "en": "Butler skill activated.\nHayate became a wall to protect Nagi."
   },
   {
    "id": "0152.015",
@@ -125,7 +125,7 @@
    "speaker": "(enemy)",
    "voice": 2494,
    "jp": "そらそらそら！\nサンドバッグにしてやる！",
-   "en": "Take that, and that, and that! I'll\nmake a punching bag out of you!"
+   "en": "Take that, and that, and that!\nI'll make a punching bag out of you!"
   },
   {
    "id": "0152.016",
@@ -147,7 +147,7 @@
    "speaker": "(enemy)",
    "voice": 2495,
    "jp": "いいザマだ。\nこのまま一気に決めてやる！",
-   "en": "Serves you right. Now I'll\nfinish you off in one go!"
+   "en": "Serves you right.\nNow I'll finish you off in one go!"
   },
   {
    "id": "0152.019",
@@ -227,7 +227,7 @@
    "speaker": "Nagi",
    "voice": 2529,
    "jp": "流石、\n赤い夕陽のバラバラスパナだな。\n見事、バラバラだぞ！",
-   "en": "As expected of the Breakdown Wrench\nof the Crimson Sunset.\nIt broke him down beautifully!"
+   "en": "As expected of the Breakdown Wrench of\nthe Crimson Sunset.\nIt broke him down beautifully!"
   },
   {
    "id": "0152.029",
@@ -259,7 +259,7 @@
    "speaker": "Nagi",
    "voice": 2531,
    "jp": "フン！\nまあ勇者ナギだからな、当然だ！",
-   "en": "Hmph! Well, I am Nagi the\nhero, after all. Of course I did!"
+   "en": "Hmph! Well, I am Nagi the hero, after all.\nOf course I did!"
   },
   {
    "id": "0152.033",
@@ -273,7 +273,7 @@
    "speaker": "Nagi",
    "voice": 2532,
    "jp": "さあ、次に進むぞ。\nハヤテ！\n次のフロアも勇者ナギにお任せなのだ！",
-   "en": "Now, onward, Hayate! Leave the\nnext floor to Nagi the hero too!"
+   "en": "Now, onward, Hayate! Leave the next floor\nto Nagi the hero too!"
   },
   {
    "id": "0152.035",
@@ -351,7 +351,7 @@
    "speaker": "Nagi",
    "voice": 2534,
    "jp": "流石、\n赤い夕陽のバラバラスパナだな。\n見事、バラバラだぞ！",
-   "en": "As expected of the Breakdown Wrench\nof the Crimson Sunset.\nIt broke him down beautifully!"
+   "en": "As expected of the Breakdown Wrench of\nthe Crimson Sunset.\nIt broke him down beautifully!"
   },
   {
    "id": "0152.045",
@@ -391,7 +391,7 @@
    "speaker": "Hayate",
    "voice": 2516,
    "jp": "あの……\nところで、お嬢様。\n変身はしない方が……",
-   "en": "Um... By the way, Milady. Maybe\nyou shouldn't transform..."
+   "en": "Um... By the way, Milady.\nMaybe you shouldn't transform..."
   },
   {
    "id": "0152.050",
@@ -459,7 +459,7 @@
    "speaker": "Nagi",
    "voice": 2540,
    "jp": "さあ、次に進むぞ。\nハヤテ！\n次のフロアも勇者ナギにお任せなのだ！",
-   "en": "Now, onward, Hayate! Leave the\nnext floor to Nagi the hero too!"
+   "en": "Now, onward, Hayate! Leave the next floor\nto Nagi the hero too!"
   },
   {
    "id": "0152.059",
@@ -520,7 +520,7 @@
    "form": "msg",
    "speaker": "(enemy)",
    "jp": "………",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0152.067",

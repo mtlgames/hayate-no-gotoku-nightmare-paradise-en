@@ -46,7 +46,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……『レンタル現地人ガイド。\n格安料金であなたを\n夢の大冒険にご案内』……。",
-   "en": "...\"Rent-a-Local Guides.\nBargain rates to lead you on the\nadventure of your dreams\"..."
+   "en": "...\"Rent-a-Local Guides.\nBargain rates to lead you on\nthe adventure of your dreams\"..."
   },
   {
    "id": "0388.004",
@@ -227,7 +227,7 @@
    "speaker": "Wataru?",
    "voice": 6724,
    "jp": "お礼に、ガイド料金は\n格安にしとくからな。",
-   "en": "As thanks, I'll give you a\nbargain rate on the guide fee."
+   "en": "As thanks, I'll give you a bargain rate on\nthe guide fee."
   },
   {
    "id": "0388.028",
@@ -243,7 +243,7 @@
    "speaker": "Sakuya",
    "voice": 6711,
    "jp": "自分、すっかり世話になったな。\nお礼にサービスしたるさかいな！",
-   "en": "You really bailed us out, pal. I'll give\nya the deluxe service as thanks!"
+   "en": "You really bailed us out, pal.\nI'll give ya the deluxe service as thanks!"
   },
   {
    "id": "0388.030",
@@ -278,7 +278,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも、咲夜さんが霊感を発揮して\n伊澄さんの道案内だと……\nこれは最悪だな。）",
-   "en": "(But if Sakuya-san does the spirit\nsensing and Isumi-san does the\ndirections... that's the worst.)"
+   "en": "(But if Sakuya-san does the spirit sensing\nand Isumi-san does the directions...\nthat's the worst.)"
   },
   {
    "id": "0388.035",
@@ -292,7 +292,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（だったら、西沢さんと僕だけで\n遺跡に向かったほうが、結果的には\n安全な気もするなぁ……。）",
-   "en": "(Then again, it might actually be\nsafer if Nishizawa-san and I\nhead to the ruins by ourselves...)"
+   "en": "(Then again, it might actually be safer if\nNishizawa-san and I head to the ruins by\nourselves...)"
   },
   {
    "id": "0388.037",
@@ -307,7 +307,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あの、僕\n友達と一緒に来てるんで、\n相談してからまた来ます。",
-   "en": "...Um, I came here with friends, so I'll\ntalk it over with them and come back."
+   "en": "...Um, I came here with friends, so I'll talk\nit over with them and come back."
   },
   {
    "id": "0388.039",

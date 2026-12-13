@@ -30,14 +30,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ、はぁ、はぁ……。\n逃げられたか……。\n一体、あの人影は何者だろう？",
-   "en": "*pant*, *pant*... It got away... Who\non earth was that shadowy figure?"
+   "en": "*pant*, *pant*... It got away...\nWho on earth was that shadowy figure?"
   },
   {
    "id": "0188.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "亡霊……？\nでも、もし本当に亡霊なら\n足音はしないよな……。",
-   "en": "A ghost...? But if it really were a\nghost, it wouldn't make footsteps..."
+   "en": "A ghost...? But if it really were a ghost,\nit wouldn't make footsteps..."
   },
   {
    "id": "0188.002",
@@ -68,7 +68,7 @@
    "speaker": "Nagi",
    "voice": 3630,
    "jp": "いや、気にするな。\nそれより、お前まで居なくなるかと、\n少し心配したぞ。",
-   "en": "No, don't worry about it. More\nimportantly, I was a little\nworried you'd disappear too."
+   "en": "No, don't worry about it.\nMore importantly, I was a little worried\nyou'd disappear too."
   },
   {
    "id": "0188.006",
@@ -90,7 +90,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……あの影は、\n犯人なんでしょうか？\nそれとも、亡霊なんでしょうか……？",
-   "en": "...Was that shadow the\nculprit? Or was it a ghost...?"
+   "en": "...Was that shadow the culprit?\nOr was it a ghost...?"
   },
   {
    "id": "0188.009",
@@ -98,7 +98,7 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0188.010",
@@ -121,7 +121,7 @@
    "speaker": "Maria",
    "voice": 3615,
    "jp": "（試したいことがあります。\nしばらく、何も言わずに\n聞いていてください。）",
-   "en": "(There's something I want to\ntry. Please just listen for a\nwhile without saying anything.)"
+   "en": "(There's something I want to try.\nPlease just listen for a while without\nsaying anything.)"
   },
   {
    "id": "0188.013",
@@ -311,7 +311,7 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0188.038",

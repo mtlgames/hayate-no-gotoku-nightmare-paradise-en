@@ -75,7 +75,7 @@
    "speaker": "Nagi",
    "voice": 5560,
    "jp": "巨大ロボットに立ち向かう\n正義の味方……必殺技でロボットと戦い\nヒロインを救い出す……",
-   "en": "A hero of justice who stands up to a\ngiant robot... fights it with a special\nmove and rescues the heroine..."
+   "en": "A hero of justice who stands up to a giant\nrobot... fights it with a special move and\nrescues the heroine..."
   },
   {
    "id": "0329.010",
@@ -129,7 +129,7 @@
    "speaker": "Nagi",
    "voice": 5563,
    "jp": "よし、それじゃ私は行くぞ！\nまたロボットの作り直しだな！",
-   "en": "Right, I'm off, then! Time\nto rebuild the robot!"
+   "en": "Right, I'm off, then!\nTime to rebuild the robot!"
   },
   {
    "id": "0329.017",
@@ -184,7 +184,7 @@
    "speaker": "Hinagiku",
    "voice": 5593,
    "jp": "ハヤテ君！　どうしたの？\nもうギブアップ？",
-   "en": "Hayate-kun! What's\nwrong? Giving up already?"
+   "en": "Hayate-kun! What's wrong?\nGiving up already?"
   },
   {
    "id": "0329.024",
@@ -199,14 +199,14 @@
    "speaker": "Hinagiku",
    "voice": 5594,
    "jp": "ダメよ。やっと、こんな素敵な\n教育パビリオンが完成して\n今日から、テニスし放題なんだから。",
-   "en": "No way. This wonderful Education\nPavilion is finally finished, and\nfrom today on, it's unlimited tennis!"
+   "en": "No way. This wonderful Education Pavilion\nis finally finished, and from today on,\nit's unlimited tennis!"
   },
   {
    "id": "0329.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ま、まさか、ヒナギクさんの\nパビリオンの目的って……）",
-   "en": "(D-Don't tell me the real purpose\nof Hinagiku-san's pavilion is...)"
+   "en": "(D-Don't tell me the real purpose of\nHinagiku-san's pavilion is...)"
   },
   {
    "id": "0329.027",
@@ -244,7 +244,7 @@
    "speaker": "Hinagiku",
    "voice": 5596,
    "jp": "あ、勘違いしないで。\n１５分休憩したら、再開よ！",
-   "en": "Oh, don't get the wrong idea. After\na 15-minute break, we start again!"
+   "en": "Oh, don't get the wrong idea.\nAfter a 15-minute break, we start again!"
   },
   {
    "id": "0329.032",
@@ -281,7 +281,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "もう、ファイトは\n一発も残っていませんよ……",
-   "en": "I don't have a single ounce\nof fight left in me..."
+   "en": "I don't have a single ounce of fight left\nin me..."
   },
   {
    "id": "0329.037",

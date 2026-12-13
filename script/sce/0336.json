@@ -88,14 +88,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ここは、歴史パビリオン……\n伊澄さんは、歴史に興味があるのか……）",
-   "en": "(This is the History Pavilion... So\nIsumi-san is interested in history...)"
+   "en": "(This is the History Pavilion...\nSo Isumi-san is interested in history...)"
   },
   {
    "id": "0336.009",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、よく見ると、人類の未来の\n展示が魔法少女やスーパーヒーローの\n展示になってますけど！？",
-   "en": "Wait, looking closely, the \"Future\nof Humanity\" exhibit is all\nmagical girls and superheroes?!"
+   "en": "Wait, looking closely,\nthe \"Future of Humanity\" exhibit is\nall magical girls and superheroes?!"
   },
   {
    "id": "0336.010",
@@ -183,7 +183,7 @@
    "id": "0336.021",
    "form": "msg",
    "jp": "（いろいろと、展示物に関する説明が\n書かれているみたいですね）",
-   "en": "(Looks like there are all\nkinds of explanations of\nthe exhibits written here.)"
+   "en": "(Looks like there are all kinds of\nexplanations of the exhibits written\nhere.)"
   },
   {
    "id": "0336.022",

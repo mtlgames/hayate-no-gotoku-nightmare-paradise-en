@@ -91,7 +91,7 @@
    "speaker": "(narrator/system)",
    "voice": 2356,
    "jp": "戦うのは、この執事だけどな。",
-   "en": "Though the one doing the\nfighting is this butler."
+   "en": "Though the one doing the fighting is this\nbutler."
   },
   {
    "id": "0116.009",
@@ -177,7 +177,7 @@
    "speaker": "Klaus?",
    "voice": 2333,
    "jp": "そこの工具箱に、機械の魔物に対抗できる\n『バラバラスパナ』がございます。",
-   "en": "In that toolbox there is a\n\"Breakdown Wrench,\" which can\nstand up to the machine monsters."
+   "en": "In that toolbox there is a \"Breakdown\nWrench,\" which can stand up to\nthe machine monsters."
   },
   {
    "id": "0116.020",
@@ -201,7 +201,7 @@
    "speaker": "Klaus?",
    "voice": 2333,
    "jp": "そこの工具箱に、機械の魔物に対抗できる\n『バラバラスパナ』がございます。",
-   "en": "In that toolbox there is a\n\"Breakdown Wrench,\" which can\nstand up to the machine monsters."
+   "en": "In that toolbox there is a \"Breakdown\nWrench,\" which can stand up to\nthe machine monsters."
   },
   {
    "id": "0116.023",
@@ -287,7 +287,7 @@
    "id": "0116.035",
    "form": "msg",
    "jp": "うーん、通路の奥までは\nまだ、だいぶ距離がありそうだ……。",
-   "en": "Hmm, it looks like there's still quite a\nway to go to the end of this passage..."
+   "en": "Hmm, it looks like there's still quite a way\nto go to the end of this passage..."
   },
   {
    "id": "0116.036",

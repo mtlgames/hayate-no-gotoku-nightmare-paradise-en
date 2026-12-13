@@ -83,7 +83,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "クラウス司祭……。\n入り口にいたはずじゃ……！",
-   "en": "Father Klaus... Weren't\nyou at the entrance...?!"
+   "en": "Father Klaus...\nWeren't you at the entrance...?!"
   },
   {
    "id": "0126.008",
@@ -91,7 +91,7 @@
    "speaker": "Klaus?",
    "voice": 2358,
    "jp": "ハッハッハ……。気にするな、綾崎。\nこの世界ではよくあることだ。",
-   "en": "Hah hah hah... Think nothing\nof it, Ayasaki. It happens all\nthe time in this world."
+   "en": "Hah hah hah...\nThink nothing of it, Ayasaki.\nIt happens all the time in this world."
   },
   {
    "id": "0126.009",
@@ -106,14 +106,14 @@
    "speaker": "Klaus?",
    "voice": 2378,
    "jp": "それは、そうとお嬢様。\nこのあたりには、\n恐ろしい魔獣が住むといいます。",
-   "en": "Be that as it may, Milady. They say a\nfearsome beast dwells in these parts."
+   "en": "Be that as it may, Milady. They say\na fearsome beast dwells in these parts."
   },
   {
    "id": "0126.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ま、魔獣……\nなんか、嫌な予感がするぞ……）",
-   "en": "(A b-beast... I've got a\nbad feeling about this...)"
+   "en": "(A b-beast...\nI've got a bad feeling about this...)"
   },
   {
    "id": "0126.012",

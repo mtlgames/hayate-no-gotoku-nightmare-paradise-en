@@ -38,7 +38,7 @@
    "speaker": "Sakuya",
    "voice": 2093,
    "jp": "へっへー。うちなー、\n魔王の所へ行く抜け道知っとるんやけど、\n興味あらへん？",
-   "en": "Heh heh. See, I know a shortcut to the\nDemon Lord's place. Ya interested?"
+   "en": "Heh heh. See, I know a shortcut to\nthe Demon Lord's place. Ya interested?"
   },
   {
    "id": "0103.005",
@@ -60,7 +60,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、何にも！\nお嬢様、せっかくだし\n案内してもらいましょうか？",
-   "en": "No, nothing at all! Milady,\nsince she's offering, shall we\nhave her show us the way?"
+   "en": "No, nothing at all!\nMilady, since she's offering,\nshall we have her show us the way?"
   },
   {
    "id": "0103.008",
@@ -106,7 +106,7 @@
    "speaker": "Sakuya",
    "voice": 2097,
    "jp": "んー、そやな。\n面白そうやったからかな？",
-   "en": "Hmm, lemme think. 'Cause\nit looked like fun, I guess?"
+   "en": "Hmm, lemme think.\n'Cause it looked like fun, I guess?"
   },
   {
    "id": "0103.014",
@@ -122,7 +122,7 @@
    "speaker": "Sakuya",
    "voice": 2098,
    "jp": "そや。\nもちろん礼ももらうで。\n魔王倒してからで、ええけど。",
-   "en": "Yup. 'Course, I'm gonna want\na reward. After ya beat the\nDemon Lord's fine, though."
+   "en": "Yup. 'Course, I'm gonna want a reward.\nAfter ya beat the Demon Lord's fine,\nthough."
   },
   {
    "id": "0103.016",
@@ -315,7 +315,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "毎度のことなんですが。\nそれでどうするおつもりなんですか？",
-   "en": "This happens every time, but... what\nexactly are you planning to do now?"
+   "en": "This happens every time, but...\nwhat exactly are you planning to do now?"
   },
   {
    "id": "0103.041",

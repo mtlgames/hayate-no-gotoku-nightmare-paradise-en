@@ -38,7 +38,7 @@
    "speaker": "Nagi",
    "voice": 2374,
    "jp": "うむ、ハヤテよ……\nコレで、また敵が強くなったわけだな。",
-   "en": "Mm, Hayate... So that means the\nenemies just got stronger again."
+   "en": "Mm, Hayate... So that means the enemies\njust got stronger again."
   },
   {
    "id": "0127.002",
@@ -72,7 +72,7 @@
    "id": "0127.006",
    "form": "msg",
    "jp": "うーん、通路の奥までは\nまだ、だいぶ距離がありそうだ……。",
-   "en": "Hmm, it looks like there's still quite a\nway to go to the end of this passage..."
+   "en": "Hmm, it looks like there's still quite a way\nto go to the end of this passage..."
   },
   {
    "id": "0127.007",

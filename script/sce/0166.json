@@ -29,7 +29,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ウケてませんっ！\n本当に亡霊にさらわれたかと思って、\n本気で心配したんですよ。",
-   "en": "It did not! I thought you'd\nreally been snatched by a\nghost. I was seriously worried!"
+   "en": "It did not! I thought you'd really\nbeen snatched by a ghost.\nI was seriously worried!"
   },
   {
    "id": "0166.004",
@@ -53,7 +53,7 @@
    "speaker": "Sakuya",
    "voice": 3286,
    "jp": "この城にまつわる伝説に\n乗っかって、失踪事件起こしたら、\n盛り上がる思ってな。",
-   "en": "I figured if we stage a\ndisappearance ridin' on this castle's\nlegend, it'd really liven things up."
+   "en": "I figured if we stage a disappearance\nridin' on this castle's legend,\nit'd really liven things up."
   },
   {
    "id": "0166.007",
@@ -84,7 +84,7 @@
    "speaker": "Sakuya",
    "voice": 3288,
    "jp": "あんまりナギを責めるなや。\nマリアさんを喜ばそう思うて、\n張り切ったんやから。",
-   "en": "Don't be too hard on Nagi. She\nwent all out 'cause she wanted\nto make Maria-san happy."
+   "en": "Don't be too hard on Nagi.\nShe went all out 'cause she wanted to\nmake Maria-san happy."
   },
   {
    "id": "0166.011",
@@ -144,7 +144,7 @@
    "speaker": "Sakuya",
    "voice": 3290,
    "jp": "それがな、ずっとあいつらの姿を\n見てへんねん。",
-   "en": "See, I haven't seen hide nor hair\nof those guys this whole time."
+   "en": "See, I haven't seen hide nor hair of those\nguys this whole time."
   },
   {
    "id": "0166.019",
@@ -410,7 +410,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……それじゃあ、お嬢様は\n他のみなさんと一緒に\n亡霊にさらわれた……？",
-   "en": "...Then milady was carried off by a\nghost, along with everyone else...?"
+   "en": "...Then milady was carried off by a ghost,\nalong with everyone else...?"
   },
   {
    "id": "0166.054",
@@ -561,7 +561,7 @@
    "speaker": "Maria",
    "voice": 3280,
    "jp": "そうですわね。\n弱音なんてはいてる\n場合じゃないですわね。",
-   "en": "You're right. This is no\ntime for me to be whining."
+   "en": "You're right.\nThis is no time for me to be whining."
   },
   {
    "id": "0166.074",

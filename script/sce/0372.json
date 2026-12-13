@@ -7,7 +7,7 @@
    "speaker": "Ayumu",
    "voice": 6425,
    "jp": "こっちの道で、正解なのかな？\n私、不安だよ…",
-   "en": "Is this the right path, I\nwonder? I'm worried..."
+   "en": "Is this the right path, I wonder?\nI'm worried..."
   },
   {
    "id": "0372.001",
@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "中庸の美っていう言葉が\nありますし、\n真ん中の道が一番無難ですかね。",
-   "en": "There's that saying about the\ngolden mean, so maybe the\nmiddle path is the safest bet."
+   "en": "There's that saying about the golden mean,\nso maybe the middle path is\nthe safest bet."
   },
   {
    "id": "0372.004",
@@ -161,7 +161,7 @@
    "speaker": "Nagi",
    "voice": 6465,
    "jp": "四上博史と狭末涼子の\nラブストーリーだ。",
-   "en": "A love story with Hiroshi\nYonkami and Ryoko Semasue."
+   "en": "A love story with Hiroshi Yonkami and\nRyoko Semasue."
   },
   {
    "id": "0372.021",
@@ -335,7 +335,7 @@
    "speaker": "Nagi",
    "voice": 6469,
    "jp": "油断したところを、\n一気に抜き去るのだっ！",
-   "en": "and the moment you drop your\nguard, we'll overtake you in one go!"
+   "en": "and the moment you drop your guard,\nwe'll overtake you in one go!"
   },
   {
    "id": "0372.044",
@@ -404,7 +404,7 @@
    "speaker": "Ayumu",
    "voice": 6432,
    "jp": "ナギちゃんは抜き去るって言ってたけど、\nこの道が正しいとは限らないのに、\n先を急いで良いことあるのかな…。",
-   "en": "Nagi-chan said she'd overtake us, but\nthis path might not be right. Is\nrushing ahead a good idea, I wonder...?"
+   "en": "Nagi-chan said she'd overtake us,\nbut this path might not be right.\nIs rushing ahead a good idea, I wonder...?"
   },
   {
    "id": "0372.053",
@@ -611,7 +611,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（本当にこの世界は……。\n息つく暇が全くないなぁ……）",
-   "en": "(Honestly, this world... There's no\ntime to even catch my breath...)"
+   "en": "(Honestly, this world... There's no time to\neven catch my breath...)"
   },
   {
    "id": "0372.080",

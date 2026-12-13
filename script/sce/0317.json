@@ -20,7 +20,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それにしても、ここは\nなにかのアトラクション施設かな？",
-   "en": "Still, is this some kind\nof amusement facility?"
+   "en": "Still, is this some kind of amusement\nfacility?"
   },
   {
    "id": "0317.003",
@@ -72,7 +72,7 @@
    "speaker": "Nagi",
    "voice": 5334,
    "jp": "うむ、ハヤテにお嬢様と\n呼ばれるのも悪くはない……\nが、お前は伊澄の助手ではないのか？",
-   "en": "Mm, being called \"Milady\" by\nyou isn't so bad, Hayate... but\naren't you Isumi's assistant?"
+   "en": "Mm, being called \"Milady\" by\nyou isn't so bad, Hayate...\nbut aren't you Isumi's assistant?"
   },
   {
    "id": "0317.010",
@@ -147,7 +147,7 @@
    "speaker": "Maria",
    "voice": 5330,
    "jp": "仕方ありませんね……\n事務所で待ちましょうか？",
-   "en": "It can't be helped... Shall\nwe wait at the office?"
+   "en": "It can't be helped...\nShall we wait at the office?"
   },
   {
    "id": "0317.020",
@@ -213,7 +213,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、先生がその調子だと\n僕も困ってしまいます\nほら、あのスゴい薬を……",
-   "en": "Huh? Professor, if you're like\nthis, then I'm in trouble too! You\nknow, that amazing potion..."
+   "en": "Huh? Professor, if you're like this,\nthen I'm in trouble too!\nYou know, that amazing potion..."
   },
   {
    "id": "0317.029",
@@ -271,7 +271,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だ、ダメだ……\n仮に伊澄さんが研究者だったとして\n夢を叶えられる気がしないぞ……",
-   "en": "N-No good... Even supposing Isumi-san\nwere a researcher, I don't feel like I\ncould make her dream come true..."
+   "en": "N-No good... Even supposing Isumi-san\nwere a researcher, I don't feel like I could\nmake her dream come true..."
   },
   {
    "id": "0317.037",
@@ -286,7 +286,7 @@
    "speaker": "(narrator/system)",
    "voice": 5351,
    "jp": "考えないほうが\n精神衛生上よいのではないか？",
-   "en": "Wouldn't it be better for your\nmental health not to think about it?"
+   "en": "Wouldn't it be better for your mental\nhealth not to think about it?"
   },
   {
    "id": "0317.039",
@@ -479,7 +479,7 @@
    "speaker": "Nagi",
    "voice": 5339,
    "jp": "遅かったな、伊澄\nずいぶん待ったぞ。",
-   "en": "You're late, Isumi. I've\nbeen waiting forever."
+   "en": "You're late, Isumi.\nI've been waiting forever."
   },
   {
    "id": "0317.065",
@@ -525,7 +525,7 @@
    "speaker": "Nagi",
    "voice": 5341,
    "jp": "うむ、もうすぐ万国博覧会が\n開催されるのは知っているな。",
-   "en": "Mm. You know the World's\nFair is about to open, yes?"
+   "en": "Mm. You know the World's Fair is about to\nopen, yes?"
   },
   {
    "id": "0317.071",
@@ -633,7 +633,7 @@
    "speaker": "Nagi",
    "voice": 5347,
    "jp": "このままでは、万博の開催も\n危ぶまれるからな……",
-   "en": "At this rate, the World's\nFair may not even open..."
+   "en": "At this rate, the World's Fair may not even\nopen..."
   },
   {
    "id": "0317.085",
@@ -717,7 +717,7 @@
    "speaker": "Nagi",
    "voice": 5349,
    "jp": "うむ……では、私は一足先に\n会場で待っているから。\n用意が出来たら来るのだぞ！",
-   "en": "Mm... I'll go on ahead and\nwait at the fairgrounds,\nthen. Come once you're ready!"
+   "en": "Mm... I'll go on ahead and wait\nat the fairgrounds, then.\nCome once you're ready!"
   },
   {
    "id": "0317.096",

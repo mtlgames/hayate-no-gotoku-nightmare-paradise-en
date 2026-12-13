@@ -52,7 +52,7 @@
    "speaker": "Nagi",
    "voice": 3085,
    "jp": "何を寝ぼけたこと言ってるのだ？\nこないだ買った城に、\n旅行に来たのではないか。",
-   "en": "What are you half asleep for?\nWe came on a trip to the castle I\nbought the other day, didn't we?"
+   "en": "What are you half asleep for?\nWe came on a trip to the castle I bought\nthe other day, didn't we?"
   },
   {
    "id": "0161.007",
@@ -104,7 +104,7 @@
    "speaker": "Hinagiku",
    "voice": 3034,
    "jp": "ようこそ、三千院家ご一行様。",
-   "en": "Welcome, honored guests\nof the Sanzenin family."
+   "en": "Welcome, honored guests of the Sanzenin\nfamily."
   },
   {
    "id": "0161.014",
@@ -205,7 +205,7 @@
    "speaker": "Maria",
    "voice": 3051,
    "jp": "ならいいのですが……。\n無理はしないでくださいね。",
-   "en": "If that's all, then... Please\ndon't push yourself, okay?"
+   "en": "If that's all, then...\nPlease don't push yourself, okay?"
   },
   {
    "id": "0161.027",
@@ -250,7 +250,7 @@
    "speaker": "Maria",
    "voice": 3054,
    "jp": "せっかく素敵なお城にいるのですし、\nティータイムにしない手は\nないと思いませんか？",
-   "en": "We're in such a lovely castle,\nafter all. Wouldn't it be a\nshame not to have a tea time?"
+   "en": "We're in such a lovely castle, after all.\nWouldn't it be a shame not to have\na tea time?"
   },
   {
    "id": "0161.033",
@@ -273,7 +273,7 @@
    "speaker": "Hinagiku",
    "voice": 3035,
    "jp": "……うん、いい香り……。\nすみません、マリアさん。\n私たちまで……。",
-   "en": "...Mm, it smells wonderful... I'm\nsorry, Maria-san. Including us too..."
+   "en": "...Mm, it smells wonderful...\nI'm sorry, Maria-san. Including us too..."
   },
   {
    "id": "0161.036",
@@ -305,7 +305,7 @@
    "speaker": "Sakuya",
    "voice": 3111,
    "jp": "お！　\n伊澄さんがツッコむなんて、\n珍しいやないかー！",
-   "en": "Oh! Isumi-san doin' the\nstraight-man bit? That's a rare one!"
+   "en": "Oh! Isumi-san doin' the straight-man bit?\nThat's a rare one!"
   },
   {
    "id": "0161.040",
@@ -344,7 +344,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あはははは……。\nお嬢様、ずいぶんとご機嫌ですね。",
-   "en": "A-Ahahaha... Milady\ncertainly is in a good mood."
+   "en": "A-Ahahaha...\nMilady certainly is in a good mood."
   },
   {
    "id": "0161.045",
@@ -390,7 +390,7 @@
    "speaker": "Klaus?",
    "voice": 3045,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0161.051",
@@ -542,7 +542,7 @@
    "speaker": "Nagi",
    "voice": 3094,
    "jp": "実はだな……。\nマリアが『全世界メイド選手権』で\n見事優勝したのだ！！",
-   "en": "The truth is... Maria won the\n\"World Maid Championship\"!!"
+   "en": "The truth is... Maria won the \"World\nMaid Championship\"!!"
   },
   {
    "id": "0161.071",
@@ -565,7 +565,7 @@
    "speaker": "Maria",
    "voice": 3065,
    "jp": "そうだったんですか……！\nで、でも、私は身に覚えが\nないのですけど……。",
-   "en": "So that's what this was...! B-But I\ndon't remember entering anything..."
+   "en": "So that's what this was...! B-But I don't\nremember entering anything..."
   },
   {
    "id": "0161.074",
@@ -628,7 +628,7 @@
    "speaker": "Nagi",
    "voice": 3100,
    "jp": "でも、私はマリアが\n世界一のメイドだと確信していた！\nだから……。",
-   "en": "But I was sure that Maria is the\nbest maid in the world! So..."
+   "en": "But I was sure that Maria is the best maid\nin the world! So..."
   },
   {
    "id": "0161.082",
@@ -793,7 +793,7 @@
    "speaker": "Maria",
    "voice": 3075,
    "jp": "ふふ。ありがとうハヤテ君。\nでも、世界一の称号を頂いた以上、\nやっぱり働かないと、ね。",
-   "en": "Hehe. Thank you, Hayate-kun. But\nnow that I've been named the world's\nbest, I really should work, you know?"
+   "en": "Hehe. Thank you, Hayate-kun.\nBut now that I've been named the world's\nbest, I really should work, you know?"
   },
   {
    "id": "0161.103",
@@ -975,7 +975,7 @@
    "speaker": "Maria",
    "voice": 3083,
    "jp": "……何でしょうか……。\n胸騒ぎがしますわ……。",
-   "en": "...What is this...? I have a\nbad feeling about this..."
+   "en": "...What is this...?\nI have a bad feeling about this..."
   }
  ]
 }

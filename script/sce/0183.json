@@ -130,7 +130,7 @@
    "speaker": "Nagi",
    "voice": 3562,
    "jp": "よーし、いよいよ私の出番だな！\nこの事件、私が見事に\n解決してみせよう！",
-   "en": "Very well, at last it's my turn! I\nshall solve this case brilliantly!"
+   "en": "Very well, at last it's my turn!\nI shall solve this case brilliantly!"
   },
   {
    "id": "0183.014",
@@ -138,7 +138,7 @@
    "speaker": "Nagi",
    "voice": 3563,
    "jp": "じっちゃんの名にかけ……\nたくはないか。よく考えたら。\n私の祖父はあのジジイだった。",
-   "en": "On my grandpa's good na... Actually,\nmaybe not. Come to think of it, my\ngrandfather is that old geezer."
+   "en": "On my grandpa's good na...\nActually, maybe not. Come to think of it,\nmy grandfather is that old geezer."
   },
   {
    "id": "0183.015",
@@ -163,7 +163,7 @@
    "id": "0183.018",
    "form": "msg",
    "jp": "（周辺の農村の風景でしょうか？）",
-   "en": "(Is it a landscape of the\nsurrounding farm villages?)"
+   "en": "(Is it a landscape of the surrounding farm\nvillages?)"
   }
  ]
 }

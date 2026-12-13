@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 6119,
    "jp": "結局、手に入れたのは\n変な名前のモーターだけ……",
-   "en": "In the end, all I got was a\nmotor with a weird name..."
+   "en": "In the end, all I got was a motor with\na weird name..."
   },
   {
    "id": "0362.001",
@@ -23,7 +23,7 @@
    "speaker": "(narrator/system)",
    "voice": 6117,
    "jp": "神は時に残酷な運命を\n少年に課すものだ。",
-   "en": "At times, the gods impose a\ncruel fate upon a young man."
+   "en": "At times, the gods impose a cruel fate upon\na young man."
   },
   {
    "id": "0362.003",
@@ -31,13 +31,13 @@
    "speaker": "Hayate",
    "voice": 6092,
    "jp": "残酷な運命なんか\nいらないんですけど……ん？",
-   "en": "I could do without the\ncruel fate, thanks... Hm?"
+   "en": "I could do without the cruel fate, thanks...\nHm?"
   },
   {
    "id": "0362.004",
    "form": "msg",
    "jp": "（あれは、クラウスさんだ……\n　いったい何をしようとしているんだろう）",
-   "en": "(That's Klaus-san... What\non earth is he trying to do?)"
+   "en": "(That's Klaus-san...\nWhat on earth is he trying to do?)"
   },
   {
    "id": "0362.005",
@@ -127,7 +127,7 @@
    "speaker": "Nagi",
    "voice": 6145,
    "jp": "ハヤテ！　お前には失望した……\n私のために、たとえ火の中、水の中\n犯人を捕まえてくれると思ってい……",
-   "en": "Hayate! I'm disappointed in you... I\nthought that for me you'd go through\nfire and water to catch the culprit..."
+   "en": "Hayate! I'm disappointed in you...\nI thought that for me you'd go through\nfire and water to catch the culprit..."
   },
   {
    "id": "0362.017",
@@ -263,7 +263,7 @@
    "speaker": "Maria",
    "voice": 6139,
    "jp": "そ、それ、セキュリティ装置ですよ！？\nセキュリティの内容はパビリオンごとに\n違うのでわかりませんが……",
-   "en": "Th-That's a security device! Every\npavilion's security is different,\nso I can't say what it does..."
+   "en": "Th-That's a security device!\nEvery pavilion's security is different,\nso I can't say what it does..."
   },
   {
    "id": "0362.034",
@@ -325,7 +325,7 @@
    "speaker": "Isumi",
    "voice": 6115,
    "jp": "全ては、パビリオン制作者の\n想いからのようです……。",
-   "en": "It all seems to come from the\nfeelings of the pavilion's creator..."
+   "en": "It all seems to come from the feelings of\nthe pavilion's creator..."
   },
   {
    "id": "0362.042",

@@ -22,7 +22,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれ？　ここは……？\n真っ暗で何も見えませんね……",
-   "en": "Huh? Wh-Where am I...? It's\npitch dark, I can't see a thing..."
+   "en": "Huh? Wh-Where am I...?\nIt's pitch dark, I can't see a thing..."
   },
   {
    "id": "0326.003",
@@ -92,7 +92,7 @@
    "speaker": "Wataru?",
    "voice": 5521,
    "jp": "しょうがねえなー。\nじゃあ、今の話に上書きするかぁ……。",
-   "en": "Oh well, can't be helped. Guess\nI'll record over that last show..."
+   "en": "Oh well, can't be helped.\nGuess I'll record over that last show..."
   },
   {
    "id": "0326.012",

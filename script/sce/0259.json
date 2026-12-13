@@ -84,7 +84,7 @@
    "speaker": "Maria",
    "voice": 4690,
    "jp": "ハヤテ君、おはようござい……\nあれ、どうかなさいました？",
-   "en": "Good morning, Hayate-kun... Oh\nmy, is something the matter?"
+   "en": "Good morning, Hayate-kun...\nOh my, is something the matter?"
   },
   {
    "id": "0259.011",
@@ -153,7 +153,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そういうわけだと言われましても\nあの……お嬢様……",
-   "en": "Even if you say \"that's\nhow it is\"... Um... Milady..."
+   "en": "Even if you say \"that's how it is\"...\nUm... Milady..."
   },
   {
    "id": "0259.020",

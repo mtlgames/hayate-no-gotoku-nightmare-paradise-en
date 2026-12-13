@@ -22,7 +22,7 @@
    "speaker": "Nagi",
    "voice": 4751,
    "jp": "その声は咲夜か？\nここだ！　早く助けてくれ！",
-   "en": "That voice... Sakuya? Over\nhere! Hurry up and save me!"
+   "en": "That voice... Sakuya? Over here!\nHurry up and save me!"
   },
   {
    "id": "0264.003",
@@ -106,7 +106,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええいこうなったら！\n強行突破です！　お嬢様〜〜！",
-   "en": "Ah, forget it! I'll force my\nway through! Milady~!!"
+   "en": "Ah, forget it! I'll force my way through!\nMilady~!!"
   },
   {
    "id": "0264.014",
@@ -145,7 +145,7 @@
    "speaker": "Sakuya",
    "voice": 4767,
    "jp": "礼は後でええて\nまずは、機械を止めるんや！",
-   "en": "Thank me later! First,\nstop those machines!"
+   "en": "Thank me later!\nFirst, stop those machines!"
   },
   {
    "id": "0264.019",
@@ -190,7 +190,7 @@
    "speaker": "Sakuya",
    "voice": 4768,
    "jp": "表向き『携帯ゲーム機』に見えるけど\n実は高機能なコンピュータ端末なんやで！",
-   "en": "It looks like a \"Handheld Console\"\non the outside, but it's actually a\nhigh-powered computer terminal!"
+   "en": "It looks like a \"Handheld Console\"\non the outside, but it's actually\na high-powered computer terminal!"
   },
   {
    "id": "0264.025",

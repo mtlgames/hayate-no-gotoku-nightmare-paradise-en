@@ -29,14 +29,14 @@
    "speaker": "Nagi",
    "voice": 1853,
    "jp": "何を事故のショックで、\n記憶喪失になった主人公（美形）\nみたいなことを言っておるのだ？",
-   "en": "Why are you talking like the\nhero (gorgeous) who lost\nhis memory in an accident?"
+   "en": "Why are you talking like\nthe hero (gorgeous)\nwho lost his memory in an accident?"
   },
   {
    "id": "0096.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、いえ……\n記憶は失ってませんが、\nここは、どこなんですか？",
-   "en": "Ah, no... I haven't lost my\nmemory, but where are we?"
+   "en": "Ah, no... I haven't lost my memory,\nbut where are we?"
   },
   {
    "id": "0096.005",
@@ -44,7 +44,7 @@
    "speaker": "Nagi",
    "voice": 1854,
    "jp": "ここは世界を支配する、\n魔王のダンジョンだぞ。",
-   "en": "This is the dungeon of the\nDemon Lord who rules the world."
+   "en": "This is the dungeon of the Demon Lord who\nrules the world."
   },
   {
    "id": "0096.006",
@@ -98,7 +98,7 @@
    "speaker": "(narrator/system)",
    "voice": 1894,
    "jp": "つまりは……\n４階建てマンションに押し入り……。",
-   "en": "In other words... breaking into a\nfour-story apartment building..."
+   "en": "In other words... breaking into\na four-story apartment building..."
   },
   {
    "id": "0096.013",
@@ -211,7 +211,7 @@
    "speaker": "Nagi",
    "voice": 1864,
    "jp": "魔王の謀略を阻止すべく、\n立ち上がった２人……\nそれが我々勇者様ご一行なのだ。",
-   "en": "Two people rose up to thwart the\nDemon Lord's schemes... We are that\nparty: the noble hero and company!"
+   "en": "Two people rose up to thwart\nthe Demon Lord's schemes... We are that\nparty: the noble hero and company!"
   },
   {
    "id": "0096.028",
@@ -271,14 +271,14 @@
    "speaker": "Nagi",
    "voice": 1868,
    "jp": "ウム！　見ていろ、ハヤテ！\n鋼のネトゲ廃人と呼ばれた私にかかれば、\n魔王の１人や２人、赤子も同然だ！",
-   "en": "Mm! Watch me, Hayate! For me, the one\nthey call the Fullmetal MMO Junkie, a\nDemon Lord or two is child's play!"
+   "en": "Mm! Watch me, Hayate! For me, the one\nthey call the Fullmetal MMO Junkie,\na Demon Lord or two is child's play!"
   },
   {
    "id": "0096.036",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そうか、\nお嬢様が大活躍して、\n魔王を倒せばハッピーエンドなんだな。）",
-   "en": "(I see. If milady gets to shine and defeats\nthe Demon Lord, that's\nthe happy ending.)"
+   "en": "(I see. If milady gets to shine and\ndefeats the Demon Lord, that's the\nhappy ending.)"
   },
   {
    "id": "0096.037",
@@ -339,7 +339,7 @@
    "speaker": "Nagi",
    "voice": 1872,
    "jp": "お前が着ているのは、\n元祖執事セバスチャンが愛用したという、\n『伝説の執事服』。",
-   "en": "What you're wearing is the \"Legendary\nButler Suit,\" said to be the favorite\nof Sebastian, the original butler."
+   "en": "What you're wearing is the \"Legendary\nButler Suit,\" said to be the favorite of\nSebastian, the original butler."
   },
   {
    "id": "0096.045",
@@ -376,7 +376,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……\n普段から良く着られている\nお洋服に見えますが……。",
-   "en": "Um... It looks like the\noutfit you always wear..."
+   "en": "Um... It looks like the outfit you always\nwear..."
   },
   {
    "id": "0096.050",
@@ -384,7 +384,7 @@
    "speaker": "Nagi",
    "voice": 1875,
    "jp": "ふふふ……\nこれが、その証拠だ、よく見ろ！",
-   "en": "Hehehe... Here's the\nproof. Take a good look!"
+   "en": "Hehehe... Here's the proof.\nTake a good look!"
   },
   {
    "id": "0096.051",
@@ -408,7 +408,7 @@
    "speaker": "Nagi",
    "voice": 1878,
    "jp": "水が呼ぶ火が呼ぶ風が呼ぶ、\n攻略情報キボンヌと私を呼ぶ、\n武装神姫ナギ！ただ今参上なのだ！",
-   "en": "Water calls, fire calls, wind calls, and\n\"walkthrough plz\" calls me! Busou\nShinki Nagi, here at your service!"
+   "en": "Water calls, fire calls, wind calls,\nand \"walkthrough plz\" calls me!\nBusou Shinki Nagi, here at your service!"
   },
   {
    "id": "0096.054",
@@ -446,7 +446,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "でも、お嬢様。\n変身の時に一瞬裸になるのは、\nはしたないですよ。",
-   "en": "But, Milady, being naked for an\ninstant during the transformation\nis rather unladylike."
+   "en": "But, Milady, being naked for an instant\nduring the transformation is rather\nunladylike."
   },
   {
    "id": "0096.059",
@@ -499,7 +499,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！\n大きなお友達ではありませんが、\nわかりました。",
-   "en": "Yes! I'm not one of the\nbig kids, but understood."
+   "en": "Yes! I'm not one of the big kids,\nbut understood."
   },
   {
    "id": "0096.066",
@@ -537,7 +537,7 @@
    "speaker": "Nagi",
    "voice": 1886,
    "jp": "絶対も可憐もない！\n私に出来て、\nお前に出来ないはずはないのだ！",
-   "en": "Absolutely, schmabsolutely! If I\ncan do it, there's no way you can't!"
+   "en": "Absolutely, schmabsolutely!\nIf I can do it, there's no way you can't!"
   },
   {
    "id": "0096.071",
@@ -575,7 +575,7 @@
    "speaker": "Nagi",
    "voice": 1888,
    "jp": "ムム……残念だ。\n武装神姫ハーマイオニーとして、\nせっかく商品化できるチャンスなのに。",
-   "en": "Hmm... What a shame. It was the\nperfect chance to get you made into\nmerchandise as Busou Shinki Hermione."
+   "en": "Hmm... What a shame. It was the perfect\nchance to get you made into merchandise\nas Busou Shinki Hermione."
   },
   {
    "id": "0096.076",
@@ -627,7 +627,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お嬢様。",
-   "en": "Yes, Milady?"
+   "en": "Yes, Milady."
   },
   {
    "id": "0096.083",

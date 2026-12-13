@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 636,
    "jp": "ここがあの子の夢の中？\nでも、とくに何も変わらないような……。",
-   "en": "So this is that girl's dream? But\nnothing really seems any different..."
+   "en": "So this is that girl's dream?\nBut nothing really seems any different..."
   },
   {
    "id": "0075.001",
@@ -29,14 +29,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢さまたちの、六つの夢物語……\n今までその中で、いろんな冒険を\n繰り広げましたけど）",
-   "en": "(The six Tales of milady and the\nothers... I've been through all\nkinds of adventures in them...)"
+   "en": "(The six Tales of milady and the others...\nI've been through all kinds of adventures\nin them...)"
   },
   {
    "id": "0075.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢さまやみなさんが\n夢の中で僕を助けてくれた。\nその中で一番、僕を助けてくれた人……）",
-   "en": "(Milady and everyone helped me in\ntheir dreams. And of them all, the\none who helped me the most...)"
+   "en": "(Milady and everyone helped me in\ntheir dreams. And of them all,\nthe one who helped me the most...)"
   },
   {
    "id": "0075.005",
@@ -153,7 +153,7 @@
    "speaker": "Hinagiku",
    "voice": 1176,
    "jp": "ありがとう、歩……\n必ず戻ってくるから！",
-   "en": "Thank you, Ayumu... I'll\ncome back, I promise!"
+   "en": "Thank you, Ayumu...\nI'll come back, I promise!"
   },
   {
    "id": "0075.020",
@@ -185,7 +185,7 @@
    "speaker": "Mikage?",
    "voice": 929,
    "jp": "何をしてもだめじゃ。\nおぬしを助けてくれる人なぞおらん。\n一緒にいられるのはわちきだけじゃ……。",
-   "en": "'Tis no use, whatever ye do. No\none will come to save ye. I am the\nonly one who can be with ye..."
+   "en": "'Tis no use, whatever ye do.\nNo one will come to save ye.\nI am the only one who can be with ye..."
   },
   {
    "id": "0075.024",
@@ -249,7 +249,7 @@
    "speaker": "Mikage?",
    "voice": 932,
    "jp": "なんでじゃ！？\nここはわちきの夢、なんで貴様が\nこられるのじゃ！？",
-   "en": "How?! This is my dream! How\ncould ye of all people come here?!"
+   "en": "How?! This is my dream!\nHow could ye of all people come here?!"
   },
   {
    "id": "0075.032",
@@ -425,7 +425,7 @@
    "speaker": "Hinagiku",
    "voice": 1192,
    "jp": "あなたも、幸せな物語を\nどこかで望んでいたんじゃないの？",
-   "en": "Weren't you wishing for a\nhappy story somewhere, too?"
+   "en": "Weren't you wishing for a happy story\nsomewhere, too?"
   },
   {
    "id": "0075.054",
@@ -433,7 +433,7 @@
    "speaker": "Hayate",
    "voice": 897,
    "jp": "僕もそう思います。\nあなたの物語を\nいくつも見てきましたけど……。",
-   "en": "I think so too. I've seen a\ngood many of your stories..."
+   "en": "I think so too.\nI've seen a good many of your stories..."
   },
   {
    "id": "0075.055",
@@ -625,7 +625,7 @@
    "speaker": "Hayate",
    "voice": 902,
    "jp": "だめです、\n書庫のあちこちから声が聞こえて……\nどこにいるかぜんぜん分かりません！",
-   "en": "It's no good. Her voice is coming\nfrom all over the library... I\ncan't tell where she is at all!"
+   "en": "It's no good. Her voice is coming\nfrom all over the library...\nI can't tell where she is at all!"
   },
   {
    "id": "0075.079",
@@ -897,7 +897,7 @@
    "speaker": "Mikage?",
    "voice": 773,
    "jp": "『ううん、外より楽しい世界で、\nいろいろな事ができる……』",
-   "en": "\"No, I can do all sorts of things, in a\nworld that's more fun than outside...\""
+   "en": "\"No, I can do all sorts of things, in a world\nthat's more fun than outside...\""
   },
   {
    "id": "0075.113",
@@ -969,7 +969,7 @@
    "speaker": "Mikage?",
    "voice": 948,
    "jp": "六つのころから体が弱くての、\nずっと家の中に閉じ込められておった……\nじゃから……",
-   "en": "I was sickly from the age of six, ye\nsee, and kept shut up inside the\nhouse all that time... And so..."
+   "en": "I was sickly from the age of six, ye see,\nand kept shut up inside the house\nall that time... And so..."
   },
   {
    "id": "0075.122",
@@ -1161,7 +1161,7 @@
    "speaker": "Mikage?",
    "voice": 795,
    "jp": "わちきは、一人じゃ……\nわちきのこと、想うてくれる者なんぞ……！",
-   "en": "I am alone... There is no\none who thinks of me...!"
+   "en": "I am alone...\nThere is no one who thinks of me...!"
   },
   {
    "id": "0075.146",
@@ -1321,7 +1321,7 @@
    "speaker": "Mikage?",
    "voice": 803,
    "jp": "『全部……あの物語は私の想い。』",
-   "en": "\"All of them... those\nstories are my feelings.\""
+   "en": "\"All of them...\nthose stories are my feelings.\""
   },
   {
    "id": "0075.166",
@@ -1345,7 +1345,7 @@
    "speaker": "Mikage?",
    "voice": 953,
    "jp": "『マリアの物語は……私の家族……\nお父様、お母様への愛情……。』",
-   "en": "\"Maria's story is... my love for my\nfamily... for Father and Mother...\""
+   "en": "\"Maria's story is... my love for my family...\nfor Father and Mother...\""
   },
   {
    "id": "0075.169",
@@ -1369,7 +1369,7 @@
    "speaker": "Mikage?",
    "voice": 957,
    "jp": "『歩の物語は……\nロマンティックな冒険がしたい……\n探究心……。』",
-   "en": "\"Ayumu's story is... my spirit\nof discovery... wanting to go\non a romantic adventure...\""
+   "en": "\"Ayumu's story is...\nmy spirit of discovery... wanting to go on\na romantic adventure...\""
   },
   {
    "id": "0075.172",
@@ -1377,7 +1377,7 @@
    "speaker": "Mikage?",
    "voice": 1240,
    "jp": "『そして、ヒナギクの物語は……\n思いっきり体を動かして\n競い合いたいという競争心……。』",
-   "en": "\"And Hinagiku's story is... my\ncompetitive spirit... wanting to move as\nhard as I can and compete with others...\""
+   "en": "\"And Hinagiku's story is... my competitive\nspirit... wanting to move as hard as I can\nand compete with others...\""
   },
   {
    "id": "0075.173",
@@ -1385,7 +1385,7 @@
    "speaker": "Mikage?",
    "voice": 811,
    "jp": "『そう、全部私の想いを託した……\nそんな物語たちだったわ……』",
-   "en": "\"Yes, every one of them was a\nstory I put my feelings into...\""
+   "en": "\"Yes, every one of them was a story I put\nmy feelings into...\""
   },
   {
    "id": "0075.174",
@@ -1433,7 +1433,7 @@
    "speaker": "Mikage?",
    "voice": 815,
    "jp": "『どんなに想いを込めても、\n物語を書いても……\nそれが本当にかなうわけ、ないもの……！』",
-   "en": "\"However much heart I put into them,\nhowever many stories I write... they\ncould never come true...!\""
+   "en": "\"However much heart I put into them,\nhowever many stories I write...\nthey could never come true...!\""
   },
   {
    "id": "0075.180",
@@ -1481,7 +1481,7 @@
    "speaker": "Mikage?",
    "voice": 820,
    "jp": "どんなに他の子を呼んでも、\nそいで仲良うなれるはずもない……\nわちきは物語を見とる、そんだけじゃ……",
-   "en": "However many other girls I call in,\nI can never truly be their friend... I\nonly watch the story. That is all..."
+   "en": "However many other girls I call in,\nI can never truly be their friend...\nI only watch the story. That is all..."
   },
   {
    "id": "0075.186",
@@ -1497,7 +1497,7 @@
    "speaker": "Mikage?",
    "voice": 822,
    "jp": "自分で忘れとうて……忘れとったんじゃ……！",
-   "en": "I wanted to forget... so\nI made myself forget...!"
+   "en": "I wanted to forget...\nso I made myself forget...!"
   },
   {
    "id": "0075.188",
@@ -1545,7 +1545,7 @@
    "speaker": "Mikage?",
    "voice": 825,
    "jp": "心の奥にしまっとった辛さ、\n悲しさ、いろいろあった……\nわちきと一緒じゃ……。",
-   "en": "The pain, the sorrow ye kept\nlocked deep in your heart, all\nof it... Ye are just like me..."
+   "en": "The pain, the sorrow ye kept locked\ndeep in your heart, all of it...\nYe are just like me..."
   },
   {
    "id": "0075.194",
@@ -1873,7 +1873,7 @@
    "speaker": "Hayate",
    "voice": 1168,
    "jp": "わかりました、ヒナギクさん。\nあの……ミカゲさんの気持ち、分かります。",
-   "en": "Understood, Hinagiku-san. Um... I\nunderstand how you feel, Mikage-san."
+   "en": "Understood, Hinagiku-san. Um...\nI understand how you feel, Mikage-san."
   },
   {
    "id": "0075.235",
@@ -1993,7 +1993,7 @@
    "speaker": "Mikage?",
    "voice": 847,
    "jp": "『寂しくて泣いていた私を\nいつも心配してくれてた、執事のじいや……』",
-   "en": "\"The old butler who always\nworried about me, whenever I\ncried because I was lonely...\""
+   "en": "\"The old butler who always worried about\nme, whenever I cried because I was\nlonely...\""
   },
   {
    "id": "0075.250",
@@ -2089,7 +2089,7 @@
    "speaker": "Hayate",
    "voice": 702,
    "jp": "だから……あなたの世界で……\n本当にあなたが大切にしている\n人たちの所で……。",
-   "en": "So... in your own world... with\nthe people you truly hold dear..."
+   "en": "So... in your own world...\nwith the people you truly hold dear..."
   },
   {
    "id": "0075.262",
@@ -2273,7 +2273,7 @@
    "speaker": "Mikage?",
    "voice": 868,
    "jp": "起きたら、みんな忘れちゃうんだ……\nこれは夢だもの。",
-   "en": "When you wake up, you'll all\nforget... Because this is a dream."
+   "en": "When you wake up, you'll all forget...\nBecause this is a dream."
   },
   {
    "id": "0075.285",

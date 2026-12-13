@@ -159,7 +159,7 @@
    "speaker": "Isumi",
    "voice": 5936,
    "jp": "すごいです、この部屋……\n大きな機械がたくさんあります。",
-   "en": "This room is amazing... There\nare so many large machines."
+   "en": "This room is amazing...\nThere are so many large machines."
   },
   {
    "id": "0352.018",
@@ -212,7 +212,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（あ、あからさまに\n『さわるなキケン』って\n書いてありますが……）",
-   "en": "(I-It says \"DANGER: DO\nNOT TOUCH\" right on it...)"
+   "en": "(I-It says \"DANGER:\nDO NOT TOUCH\" right on it...)"
   },
   {
    "id": "0352.025",
@@ -323,7 +323,7 @@
    "speaker": "Isumi",
    "voice": 5946,
    "jp": "それはわかりません……\nだれかの忘れ物でしょうか……",
-   "en": "I do not know... Perhaps\nsomeone left it behind..."
+   "en": "I do not know...\nPerhaps someone left it behind..."
   },
   {
    "id": "0352.040",
@@ -377,7 +377,7 @@
    "speaker": "Ayumu",
    "voice": 5919,
    "jp": "んー、この警備の状況だと\n部外者は犯行しづらいとは思うかな……",
-   "en": "Hmm, with security like this, I\nthink it'd be hard for an\noutsider to pull it off, maybe..."
+   "en": "Hmm, with security like this, I think it'd\nbe hard for an outsider to pull it off,\nmaybe..."
   },
   {
    "id": "0352.047",
@@ -392,7 +392,7 @@
    "speaker": "Ayumu",
    "voice": 5920,
    "jp": "あ、そうだ、ハヤテ君！\nあっちにおもしろい所があったよ！",
-   "en": "Oh, right, Hayate-kun! I\nfound a fun spot over there!"
+   "en": "Oh, right, Hayate-kun!\nI found a fun spot over there!"
   },
   {
    "id": "0352.049",
@@ -422,7 +422,7 @@
    "speaker": "Ayumu",
    "voice": 5922,
    "jp": "あのね、ハヤテ君……\n私ね、冒険にあこがれてるんだ。",
-   "en": "You know, Hayate-kun... I've\nalways dreamed of adventure."
+   "en": "You know, Hayate-kun...\nI've always dreamed of adventure."
   },
   {
    "id": "0352.053",
@@ -437,7 +437,7 @@
    "speaker": "Ayumu",
    "voice": 5923,
    "jp": "うん、誰も見つけていない遺跡探しや\n秘宝を手に入れたり……\nわくわくするような冒険がしたいの……",
-   "en": "Yeah. Finding undiscovered ruins,\ngetting hidden treasures... I want an\nadventure that makes my heart pound..."
+   "en": "Yeah. Finding undiscovered ruins, getting\nhidden treasures... I want an adventure\nthat makes my heart pound..."
   },
   {
    "id": "0352.055",
@@ -460,7 +460,7 @@
    "speaker": "Ayumu",
    "voice": 5925,
    "jp": "どうしてかな……こうしてると\nずーっと前から、知り合いのような……\nそんな気がして……",
-   "en": "So why is it, I wonder... Being\nlike this, it feels like we've\nknown each other forever..."
+   "en": "So why is it, I wonder...\nBeing like this, it feels like we've known\neach other forever..."
   },
   {
    "id": "0352.058",
@@ -482,7 +482,7 @@
    "speaker": "Ayumu",
    "voice": 5926,
    "jp": "自転車……みたいだけど\nなんかすごいデザインだね……",
-   "en": "It's... a bicycle, I guess? But\nthe design is kind of amazing..."
+   "en": "It's... a bicycle, I guess?\nBut the design is kind of amazing..."
   },
   {
    "id": "0352.061",
@@ -525,7 +525,7 @@
    "id": "0352.066",
    "form": "msg",
    "jp": "（いろいろと、展示物に関する説明が\n書かれているみたいですね）",
-   "en": "(Looks like there are all\nkinds of explanations of\nthe exhibits written here.)"
+   "en": "(Looks like there are all kinds of\nexplanations of the exhibits written\nhere.)"
   },
   {
    "id": "0352.067",

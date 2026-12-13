@@ -37,7 +37,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれは……サキさん？\nこんなところで、\n何やってるんだろう。",
-   "en": "Is that... Saki-san? What's\nshe doing in a place like this?"
+   "en": "Is that... Saki-san?\nWhat's she doing in a place like this?"
   },
   {
    "id": "0186.002",
@@ -112,7 +112,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうなんです。\nそれで今、南棟を調べてる\n最中なんです。",
-   "en": "That's right. So now we're in the\nmiddle of searching the South Wing."
+   "en": "That's right. So now we're in the middle of\nsearching the South Wing."
   },
   {
    "id": "0186.012",
@@ -164,7 +164,7 @@
    "speaker": "Saki?",
    "voice": 3586,
    "jp": "南棟は、\n洗濯物のかわきが悪いんです。\n……お城の南側だっていうのに！",
-   "en": "Laundry won't dry in the South\nWing. ...Even though it's the\nsouth side of the castle!"
+   "en": "Laundry won't dry in the South Wing.\n...Even though it's the south side of\nthe castle!"
   },
   {
    "id": "0186.019",

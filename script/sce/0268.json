@@ -53,7 +53,7 @@
    "speaker": "Sakuya",
    "voice": 4811,
    "jp": "ハヤテ、そのインカム型マイクを\nヒナギクさんに向って投げるんや！\nヒナギクさんならそれを使って脱出できる！",
-   "en": "Hayate, throw that headset mic\nto Hinagiku-san! Hinagiku-san\ncan use it to escape!"
+   "en": "Hayate,\nthrow that headset mic to Hinagiku-san!\nHinagiku-san can use it to escape!"
   },
   {
    "id": "0268.007",
@@ -76,7 +76,7 @@
    "speaker": "Sakuya",
    "voice": 4812,
    "jp": "何、ゆうてんねん！\nいつものやらんかい！",
-   "en": "What're ya saying?! Just\ndo your usual thing!"
+   "en": "What're ya saying?!\nJust do your usual thing!"
   },
   {
    "id": "0268.010",
@@ -145,7 +145,7 @@
    "speaker": "Hinagiku",
    "voice": 4808,
    "jp": "また、歌ってしまったわ……\n私にもイメージってものがあるのに……",
-   "en": "I ended up singing again... And I\nhave an image to keep up, too..."
+   "en": "I ended up singing again...\nAnd I have an image to keep up, too..."
   },
   {
    "id": "0268.019",

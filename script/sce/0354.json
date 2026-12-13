@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず、ロボット前に\n来てはみたけど……",
-   "en": "Well, I came over to the\nrobot for now, but..."
+   "en": "Well, I came over to the robot for now,\nbut..."
   },
   {
    "id": "0354.001",
@@ -67,7 +67,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず、ロボット前に\n来てはみたけど……",
-   "en": "Well, I came over to the\nrobot for now, but..."
+   "en": "Well, I came over to the robot for now,\nbut..."
   },
   {
    "id": "0354.006",
@@ -96,7 +96,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（桂先生とはいえ\n現場主任だから真面目に心配してるんだな。）",
-   "en": "(She may be Ms. Katsura, but she's the\nsite supervisor, so she really is worried.)"
+   "en": "(She may be Ms. Katsura, but she's the site\nsupervisor, so she really is worried.)"
   },
   {
    "id": "0354.010",
@@ -104,7 +104,7 @@
    "speaker": "Yukiji?",
    "voice": 5911,
    "jp": "このままだと、私の地位が、名誉が\n成功報酬が……",
-   "en": "At this rate, my position, my\nhonor, my success bonus..."
+   "en": "At this rate, my position, my honor,\nmy success bonus..."
   },
   {
    "id": "0354.011",
@@ -118,7 +118,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あの……桂先生？\nなにかお困りですか？",
-   "en": "U-Um... Ms. Katsura? Is\nsomething troubling you?"
+   "en": "U-Um... Ms. Katsura?\nIs something troubling you?"
   },
   {
    "id": "0354.013",
@@ -133,7 +133,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ええと、聞いたのは\n僕なんですけど……\nまぁ、僕は捜査をしてまして……",
-   "en": "Um, I'm the one who asked... Well,\nI'm conducting an investigation..."
+   "en": "Um, I'm the one who asked...\nWell, I'm conducting an investigation..."
   },
   {
    "id": "0354.015",

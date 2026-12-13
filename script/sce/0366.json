@@ -50,7 +50,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いいえ！\nなんともないですよ。\n僕はもうぜんっぜん元気ですっ！",
-   "en": "N-No! I'm perfectly fine. I'm\ntotally, completely full of energy!"
+   "en": "N-No! I'm perfectly fine.\nI'm totally, completely full of energy!"
   },
   {
    "id": "0366.007",
@@ -81,14 +81,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（まあ、夢なんだけど……。\nそうか、僕と西沢さんは同じ学校の\nクラスメートなのか……。）",
-   "en": "(Well, it is a dream... So,\nNishizawa-san and I are classmates\nat the same school here...)"
+   "en": "(Well, it is a dream...\nSo, Nishizawa-san and I are classmates\nat the same school here...)"
   },
   {
    "id": "0366.011",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（どうやら西沢さんの夢は\nごく普通の内容みたいだ。\n危険なこともなさそうだし）",
-   "en": "(It looks like Nishizawa-san's dream\nis a perfectly ordinary one. Nothing\ndangerous about it, either.)"
+   "en": "(It looks like Nishizawa-san's\ndream is a perfectly ordinary one.\nNothing dangerous about it, either.)"
   },
   {
    "id": "0366.012",
@@ -126,7 +126,7 @@
    "speaker": "Ayumu",
    "voice": 6207,
    "jp": "……ああ〜〜〜〜っ！！\nい、いいのかなっ、\nこんなに幸せでいいのかなっ！？",
-   "en": "...Aaaaaah!! I-Is this okay?! Am I\nreally allowed to be this happy?!"
+   "en": "...Aaaaaah!! I-Is this okay?!\nAm I really allowed to be this happy?!"
   },
   {
    "id": "0366.017",
@@ -186,14 +186,14 @@
    "speaker": "Ayumu",
    "voice": 6210,
    "jp": "えぇっ？　え、えっと、\nう、ううん、そんなことっ、\nあ、あるようなないような……。",
-   "en": "Huh?! Uh, um, n-no, not really, I\nmean, m-maybe kinda, maybe not..."
+   "en": "Huh?! Uh, um, n-no, not really, I mean,\nm-maybe kinda, maybe not..."
   },
   {
    "id": "0366.025",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ちょっと待っててください。\n……はい、\n熱いから気をつけてくださいね。",
-   "en": "Wait here a second. ...Here\nyou go. It's hot, so be careful."
+   "en": "Wait here a second. ...Here you go.\nIt's hot, so be careful."
   },
   {
    "id": "0366.026",
@@ -217,14 +217,14 @@
    "speaker": "Ayumu",
    "voice": 6213,
    "jp": "……はぁぁぁ〜っ、\nやっぱりこれだよ、これっ！\n庶民の味だよねぇ〜〜〜っ！！",
-   "en": "...Haaaah~! This is it, this is the\nstuff! The taste of the common folk~!!"
+   "en": "...Haaaah~! This is it, this is the stuff!\nThe taste of the common folk~!!"
   },
   {
    "id": "0366.029",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さん、すごく嬉しそうだけど\n……まさか、焼き芋をゲットして\nハッピーエンドって事はないよな？）",
-   "en": "(Nishizawa-san looks thrilled... but\nthe happy ending can't be just getting\na baked sweet potato, can it?)"
+   "en": "(Nishizawa-san looks thrilled...\nbut the happy ending can't be just\ngetting a baked sweet potato, can it?)"
   },
   {
    "id": "0366.030",
@@ -239,7 +239,7 @@
    "speaker": "Ayumu",
    "voice": 6214,
    "jp": "えっ？　あ、本当だ。\nなにか書いてある。\nなにかな……？",
-   "en": "Huh? Oh, you're right. Something's\nwritten on it. What could it be...?"
+   "en": "Huh? Oh, you're right. Something's written\non it. What could it be...?"
   },
   {
    "id": "0366.032",
@@ -247,7 +247,7 @@
    "speaker": "Ayumu",
    "voice": 6215,
    "jp": "こっ、これは……！？　伝説の秘宝\n『ロマンチックストーン』の\n隠し場所を示した地図……っ！！",
-   "en": "Wh-What is this?! It's a map showing\nwhere the legendary treasure, the\n\"Romantic Stone,\" is hidden...!!"
+   "en": "Wh-What is this?! It's a map showing\nwhere the legendary treasure,\nthe \"Romantic Stone,\" is hidden...!!"
   },
   {
    "id": "0366.033",
@@ -330,7 +330,7 @@
    "speaker": "Ayumu",
    "voice": 6219,
    "jp": "いや〜、冒険だね、\nアドベンチャーだね、\nわくわくするねぇ〜〜っ！",
-   "en": "Woo~, it's a quest, it's an\nadventure! How exciting~!!"
+   "en": "Woo~, it's a quest, it's an adventure!\nHow exciting~!!"
   },
   {
    "id": "0366.044",
@@ -504,7 +504,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "では、とにかく出発しましょう！\nまずは地図を探さないと！",
-   "en": "Well then, let's set off! First\nwe have to find the map!"
+   "en": "Well then, let's set off!\nFirst we have to find the map!"
   },
   {
    "id": "0366.067",
@@ -527,7 +527,7 @@
    "speaker": "Ayumu",
    "voice": 6232,
    "jp": "……焼き芋、もう一本だけ\n食べてもいいかな？\n緊張したらお腹すいちゃったよ……。",
-   "en": "...Can I have just one more baked\nsweet potato, maybe? Getting\nnervous made me hungry..."
+   "en": "...Can I have just one more\nbaked sweet potato, maybe?\nGetting nervous made me hungry..."
   },
   {
    "id": "0366.070",

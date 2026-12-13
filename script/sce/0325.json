@@ -13,7 +13,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "犯人はつかまらず\nパビリオンの部品も行方不明……。",
-   "en": "The culprit wasn't caught, and the\npavilion parts are still missing..."
+   "en": "The culprit wasn't caught,\nand the pavilion parts are still missing..."
   },
   {
    "id": "0325.002",
@@ -194,7 +194,7 @@
    "speaker": "Isumi",
    "voice": 4207,
    "jp": "…………",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0325.026",

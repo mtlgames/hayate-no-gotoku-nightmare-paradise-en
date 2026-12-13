@@ -39,7 +39,7 @@
    "speaker": "Tama?",
    "voice": 2649,
    "jp": "う、うるさいうるさいうるさい！\nとにかく、お前は地獄行き決定だ！",
-   "en": "Sh-Shut up, shut up, shut up! Either\nway, you're going straight to hell!"
+   "en": "Sh-Shut up, shut up, shut up!\nEither way, you're going straight to hell!"
   },
   {
    "id": "0154.005",
@@ -153,7 +153,7 @@
    "id": "0154.019",
    "form": "msg",
    "jp": "（僕のピンチをお嬢様の機転が救う。\nこれで、いいはずだよな？\nでも、お嬢様、楽しんでないような……。）",
-   "en": "(Milady's quick wits save me in a pinch.\nThat should be right, shouldn't it? But\nshe doesn't seem to be enjoying it...)"
+   "en": "(Milady's quick wits save me in a pinch.\nThat should be right, shouldn't it?\nBut she doesn't seem to be enjoying it...)"
   },
   {
    "id": "0154.020",
@@ -351,7 +351,7 @@
    "speaker": "Nagi",
    "voice": 2645,
    "jp": "心配せずとも、\nこの先男泣きできる熱いバトルが、\nいくらでも待っているぞ！",
-   "en": "No need to worry! Plenty of\nhot-blooded battles worthy\nof manly tears await you!"
+   "en": "No need to worry!\nPlenty of hot-blooded battles worthy of\nmanly tears await you!"
   },
   {
    "id": "0154.045",
@@ -425,7 +425,7 @@
    "id": "0154.054",
    "form": "msg",
    "jp": "（お、食いついた……\n後はタイミングか……）",
-   "en": "(Oh, he took the bait... Now\nit's all about timing...)"
+   "en": "(Oh, he took the bait...\nNow it's all about timing...)"
   }
  ]
 }

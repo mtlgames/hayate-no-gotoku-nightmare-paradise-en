@@ -67,7 +67,7 @@
    "speaker": "Hinagiku",
    "voice": 4291,
    "jp": "だいたい、賞品のために\nスポーツをするなんて不純じゃない。",
-   "en": "Besides, playing sports for a\nprize is impure, don't you think?"
+   "en": "Besides, playing sports for a prize is\nimpure, don't you think?"
   },
   {
    "id": "0229.009",
@@ -82,7 +82,7 @@
    "speaker": "Hinagiku",
    "voice": 4292,
    "jp": "強いて言うなら…\n美しい思い出、かしら？",
-   "en": "If I had to name one... a\nbeautiful memory, maybe?"
+   "en": "If I had to name one...\na beautiful memory, maybe?"
   },
   {
    "id": "0229.011",
@@ -157,7 +157,7 @@
    "speaker": "Nagi",
    "voice": 4297,
    "jp": "ところでハヤテ、\n次の大会には、\n私も出場しようと思うのだが……",
-   "en": "By the way, Hayate, I'm thinking I'll\nenter the next tournament myself..."
+   "en": "By the way, Hayate, I'm thinking I'll enter\nthe next tournament myself..."
   },
   {
    "id": "0229.021",
@@ -201,7 +201,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい、お嬢様。",
-   "en": "Yes, Milady?"
+   "en": "Yes, Milady."
   }
  ]
 }

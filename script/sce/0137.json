@@ -54,7 +54,7 @@
    "speaker": "Nagi",
    "voice": 2020,
    "jp": "私はナギ。\nお嬢様勇者だ。\nこっちは執事騎士のハヤテ。",
-   "en": "I am Nagi, the Lady Hero. And\nthis is Hayate, the Butler Knight."
+   "en": "I am Nagi, the Lady Hero.\nAnd this is Hayate, the Butler Knight."
   },
   {
    "id": "0137.004",
@@ -101,7 +101,7 @@
    "speaker": "Maria",
    "voice": 2416,
    "jp": "さきほど、実の姉を探しているという、\n女性剣士さんとお会いしました。",
-   "en": "A little while ago, I met a\nswordswoman who said she was\nlooking for her own big sister."
+   "en": "A little while ago,\nI met a swordswoman who said she was\nlooking for her own big sister."
   },
   {
    "id": "0137.010",
@@ -125,7 +125,7 @@
    "speaker": "Maria",
    "voice": 2438,
    "jp": "魔王に魂を売り渡し、\nこの洞窟で中ボスをやっている\nそうなのです……。",
-   "en": "...has sold her soul to the\nDemon Lord and is working as a\nmid-boss in these caves, it seems..."
+   "en": "...has sold her soul to the Demon Lord and\nis working as a mid-boss in these caves,\nit seems..."
   },
   {
    "id": "0137.013",
@@ -148,7 +148,7 @@
    "speaker": "Maria",
    "voice": 2420,
    "jp": "何を言うんです！\n実の姉と妹が戦うなんて……。",
-   "en": "How can you say that?! Sister\nagainst sister, fighting each other..."
+   "en": "How can you say that?! Sister against\nsister, fighting each other..."
   },
   {
    "id": "0137.016",

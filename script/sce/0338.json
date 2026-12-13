@@ -166,7 +166,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ、これって……\n見覚えがある部品……というか……",
-   "en": "Huh, this is... a part I've\nseen before... or rather..."
+   "en": "Huh, this is... a part I've seen before...\nor rather..."
   },
   {
    "id": "0338.019",
@@ -204,14 +204,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "だ、だめですよっ！\nこれは大切な証拠品です！",
-   "en": "N-No, you can't! This\nis important evidence!"
+   "en": "N-No, you can't!\nThis is important evidence!"
   },
   {
    "id": "0338.024",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、咲夜さん警察の人でしょ！\nそういうのはいけませんよ……",
-   "en": "I mean, Sakuya-san, you're with the\npolice! You can't do things like that..."
+   "en": "I mean, Sakuya-san, you're with the police!\nYou can't do things like that..."
   },
   {
    "id": "0338.025",
@@ -249,7 +249,7 @@
    "speaker": "Sakuya",
    "voice": 5825,
    "jp": "………",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0338.030",
@@ -278,7 +278,7 @@
    "speaker": "Isumi",
    "voice": 5800,
    "jp": "あら、ハヤテさま？\nいかがなさいました？",
-   "en": "Oh my, Hayate-sama? Is\nsomething the matter?"
+   "en": "Oh my, Hayate-sama?\nIs something the matter?"
   },
   {
    "id": "0338.034",
@@ -397,7 +397,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（って、それはいいんですけど……\n結局、手がかりとか推理とかは……）",
-   "en": "(That's all well and good... but\nwhat about clues, or deductions...?)"
+   "en": "(That's all well and good...\nbut what about clues, or deductions...?)"
   },
   {
    "id": "0338.050",
@@ -412,7 +412,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "何かの鍵でしょうか……\nグリップには見覚えのある顔が……",
-   "en": "Some kind of key...? There's\na familiar face on the grip..."
+   "en": "Some kind of key...?\nThere's a familiar face on the grip..."
   },
   {
    "id": "0338.052",

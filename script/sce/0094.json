@@ -27,7 +27,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0094.004",
@@ -78,7 +78,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "きっと、今までの全てが夢だったんです！\n本当は他のみんな、ただ寝てるだけで……\nそうに決まってます……",
-   "en": "I bet everything up to now was a\ndream! Everyone else is really just\nsleeping... That has to be it..."
+   "en": "I bet everything up to now was a dream!\nEveryone else is really just sleeping...\nThat has to be it..."
   },
   {
    "id": "0094.011",
@@ -175,7 +175,7 @@
    "speaker": "Mikage?",
    "voice": 540,
    "jp": "もう、わちきの夢を見ることはないから\n娘たちを眠らせてあげるとよい……。",
-   "en": "They shall dream my dreams no\nmore, so ye may let the girls sleep..."
+   "en": "They shall dream my dreams no more,\nso ye may let the girls sleep..."
   },
   {
    "id": "0094.024",
@@ -198,7 +198,7 @@
    "speaker": "Mikage?",
    "voice": 542,
    "jp": "ふふふ……それまでは\n夢の世界を存分に楽しむことじゃな。",
-   "en": "Ufufu... Until then, enjoy the world\nof dreams to your heart's content."
+   "en": "Ufufu... Until then, enjoy the world of\ndreams to your heart's content."
   },
   {
    "id": "0094.027",
@@ -251,7 +251,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あはは、ちょっと見回りで……\nそれよりお嬢様、まだ夜ですよ？",
-   "en": "Ah, ahaha, just making my\nrounds... More importantly,\nMilady, it's still night, you know."
+   "en": "Ah, ahaha, just making my rounds...\nMore importantly, Milady,\nit's still night, you know."
   },
   {
    "id": "0094.034",
@@ -617,7 +617,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『魔王雪路の像』\nですね……。",
-   "en": "This is the \"Statue of Demon Lord\nYukiji\" from the dream..."
+   "en": "This is the \"Statue of Demon Lord Yukiji\"\nfrom the dream..."
   },
   {
    "id": "0094.083",
@@ -633,7 +633,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『巨大な石柱』\nですね……。",
-   "en": "This is the \"Giant Stone\nPillar\" from the dream..."
+   "en": "This is the \"Giant Stone Pillar\" from\nthe dream..."
   },
   {
    "id": "0094.085",
@@ -681,7 +681,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
+   "en": "(Maybe I should try dressing one of\nthe other dress forms in it...)"
   },
   {
    "id": "0094.091",
@@ -697,7 +697,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
+   "en": "(It IS a dress form, after all.\nMaybe I ought to put something on it?)"
   },
   {
    "id": "0094.093",
@@ -737,7 +737,7 @@
    "speaker": "Hayate",
    "voice": 265,
    "jp": "（他のトルソーに\n着せ替えてみましょうか……。）",
-   "en": "(Maybe I should try dressing one\nof the other dress forms in it...)"
+   "en": "(Maybe I should try dressing one of\nthe other dress forms in it...)"
   },
   {
    "id": "0094.098",
@@ -753,7 +753,7 @@
    "speaker": "Hayate",
    "voice": 263,
    "jp": "（やっぱり、トルソーですから\n何かを着せたほうが\n良いんでしょうか？）",
-   "en": "(It IS a dress form, after all. Maybe\nI ought to put something on it?)"
+   "en": "(It IS a dress form, after all.\nMaybe I ought to put something on it?)"
   }
  ]
 }

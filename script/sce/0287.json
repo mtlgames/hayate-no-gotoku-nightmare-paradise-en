@@ -30,14 +30,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここが、宝物安置所か……\nまだ、咲夜さんたちは\n来ていないみたいだ……。",
-   "en": "So this is the treasure vault...\nLooks like Sakuya-san and the\nothers haven't come yet..."
+   "en": "So this is the treasure vault...\nLooks like Sakuya-san and the others\nhaven't come yet..."
   },
   {
    "id": "0287.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "とりあえず、桂先生に\nまだ怪盗義賊団は来ていないことを\n報告しにいこう……。",
-   "en": "For now, I'll go report to Ms.\nKatsura that the Phantom\nThieves haven't shown up yet..."
+   "en": "For now, I'll go report to Ms.\nKatsura that the Phantom Thieves\nhaven't shown up yet..."
   },
   {
    "id": "0287.002",
@@ -45,7 +45,7 @@
    "speaker": "Sakuya",
    "voice": 4964,
    "jp": "なんや！\n思っとったより全然楽勝やったな！\n余裕で今日のお宝の部屋に忍びこめたで！",
-   "en": "Hah! That was way easier than I\nfigured! We snuck into tonight's\ntreasure room, no sweat!"
+   "en": "Hah! That was way easier than I figured!\nWe snuck into tonight's treasure room,\nno sweat!"
   },
   {
    "id": "0287.003",
@@ -69,7 +69,7 @@
    "speaker": "Nagi",
    "voice": 4962,
    "jp": "こんな、簡単なミッションは初めてだな。\nさあ、早く宝とやらを手に入れて\n帰るとしよう！",
-   "en": "This is the easiest mission I've\never had. Come, let us grab this\nso-called treasure and go home!"
+   "en": "This is the easiest mission I've ever had.\nCome, let us grab this so-called treasure\nand go home!"
   },
   {
    "id": "0287.006",
@@ -109,7 +109,7 @@
    "speaker": "Yukiji?",
    "voice": 7461,
    "jp": "はーっはっはっはー！\nお前たちは袋のネズミ同然！",
-   "en": "Ha-ha-ha-haaa! You're\nas good as rats in a trap!"
+   "en": "Ha-ha-ha-haaa!\nYou're as good as rats in a trap!"
   },
   {
    "id": "0287.011",
@@ -117,7 +117,7 @@
    "speaker": "Sakuya",
    "voice": 4965,
    "jp": "あかん！　みんな逃げるんや！\nバラバラで逃げて後で合流や！",
-   "en": "Aw, man! Everybody run! Split\nup, and we'll meet up later!"
+   "en": "Aw, man! Everybody run!\nSplit up, and we'll meet up later!"
   },
   {
    "id": "0287.012",
@@ -125,7 +125,7 @@
    "speaker": "Yukiji?",
    "voice": 7462,
    "jp": "甘い！　そんなのお見通しよ！\n最新鋭の警備システム解禁！！",
-   "en": "Too naive! I saw that coming a mile\naway! Activate the\nstate-of-the-art security system!!"
+   "en": "Too naive! I saw that coming a mile away!\nActivate the state-of-the-art security\nsystem!!"
   },
   {
    "id": "0287.013",
@@ -157,7 +157,7 @@
    "speaker": "Sakuya",
    "voice": 4966,
    "jp": "み、みんな、大丈夫か！\n今、助けにいくからな！",
-   "en": "Y-You guys okay?! Hang\non, I'm comin' to help!"
+   "en": "Y-You guys okay?!\nHang on, I'm comin' to help!"
   },
   {
    "id": "0287.017",
@@ -165,7 +165,7 @@
    "speaker": "Sakuya",
    "voice": 4967,
    "jp": "あかん！　睡眠ガスや！\nこ、こんな時に！\n敵さんもなかなかやるやないか！",
-   "en": "Aw, man! Sleeping gas! N-Now of all\ntimes! These guys are pretty good, huh!"
+   "en": "Aw, man! Sleeping gas! N-Now of all times!\nThese guys are pretty good, huh!"
   },
   {
    "id": "0287.018",
@@ -181,7 +181,7 @@
    "speaker": "Sakuya",
    "voice": 4968,
    "jp": "すまん、みんな！\n必ずあとで助けるからな！\n今は堪忍やで！",
-   "en": "Sorry, guys! I'll come back and save\nya, I swear! Forgive me for now!"
+   "en": "Sorry, guys! I'll come back and save ya,\nI swear! Forgive me for now!"
   },
   {
    "id": "0287.020",
@@ -332,7 +332,7 @@
    "speaker": "Sakuya",
    "voice": 4977,
    "jp": "せやな！　ほな、行くで！\nウチの助けをみんな待ってるんや！",
-   "en": "Yeah, you're right! Okay,\nlet's go! Everybody's waitin'\nfor me to come save 'em!"
+   "en": "Yeah, you're right! Okay, let's go!\nEverybody's waitin' for me to come save\n'em!"
   },
   {
    "id": "0287.040",

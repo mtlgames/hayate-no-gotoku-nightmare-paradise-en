@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 636,
    "jp": "ここがあの子の夢の中？\nでも、とくに何も変わらないような……。",
-   "en": "So this is that girl's dream? But\nnothing really seems any different..."
+   "en": "So this is that girl's dream?\nBut nothing really seems any different..."
   },
   {
    "id": "0072.001",
@@ -695,7 +695,7 @@
    "speaker": "Mikage?",
    "voice": 773,
    "jp": "『ううん、外より楽しい世界で、\nいろいろな事ができる……』",
-   "en": "\"No, I can do all sorts of things, in a\nworld that's more fun than outside...\""
+   "en": "\"No, I can do all sorts of things, in a world\nthat's more fun than outside...\""
   },
   {
    "id": "0072.087",
@@ -759,7 +759,7 @@
    "speaker": "Mikage?",
    "voice": 779,
    "jp": "六つのころから体が弱くての、\nずっと家の中に閉じ込められておった……\nじゃから……。",
-   "en": "I was sickly from the age of six, ye\nsee, and kept shut up inside the\nhouse all that time... And so..."
+   "en": "I was sickly from the age of six, ye see,\nand kept shut up inside the house\nall that time... And so..."
   },
   {
    "id": "0072.095",
@@ -879,7 +879,7 @@
    "speaker": "Hayate",
    "voice": 670,
    "jp": "ミカゲさんにだっているでしょう。\nミカゲさんを心配してくれる人が。",
-   "en": "Even you must have someone. Someone\nwho worries about you, Mikage-san."
+   "en": "Even you must have someone. Someone who\nworries about you, Mikage-san."
   },
   {
    "id": "0072.110",
@@ -911,7 +911,7 @@
    "speaker": "Mikage?",
    "voice": 795,
    "jp": "わちきは、一人じゃ……\nわちきのこと、想うてくれる者なんぞ……！",
-   "en": "I am alone... There is no\none who thinks of me...!"
+   "en": "I am alone...\nThere is no one who thinks of me...!"
   },
   {
    "id": "0072.114",
@@ -1055,7 +1055,7 @@
    "speaker": "Mikage?",
    "voice": 803,
    "jp": "『全部……あの物語は私の想い。』",
-   "en": "\"All of them... those\nstories are my feelings.\""
+   "en": "\"All of them...\nthose stories are my feelings.\""
   },
   {
    "id": "0072.132",
@@ -1079,7 +1079,7 @@
    "speaker": "Mikage?",
    "voice": 806,
    "jp": "『マリアの物語は……私の家族……\nお父様、お母様への想い……』",
-   "en": "\"Maria's story is... my feelings for my\nfamily... for Father and Mother...\""
+   "en": "\"Maria's story is... my feelings for\nmy family... for Father and Mother...\""
   },
   {
    "id": "0072.135",
@@ -1087,7 +1087,7 @@
    "speaker": "Mikage?",
    "voice": 809,
    "jp": "『ヒナギクの物語は……\nお友達と思いきりスポーツしたり、\n競い合いたいという想い……』",
-   "en": "\"Hinagiku's story is... my wish to\nplay sports with friends with all my\nmight, and compete with them...\""
+   "en": "\"Hinagiku's story is...\nmy wish to play sports with friends with\nall my might, and compete with them...\""
   },
   {
    "id": "0072.136",
@@ -1119,7 +1119,7 @@
    "speaker": "Mikage?",
    "voice": 811,
    "jp": "『そう、全部私の想いを託した……\nそんな物語たちだったわ……』",
-   "en": "\"Yes, every one of them was a\nstory I put my feelings into...\""
+   "en": "\"Yes, every one of them was a story I put\nmy feelings into...\""
   },
   {
    "id": "0072.140",
@@ -1143,7 +1143,7 @@
    "speaker": "Mikage?",
    "voice": 812,
    "jp": "『あの子は私の夢。\n籠の中にいる少女の夢。』",
-   "en": "\"That girl is my dream. The\ndream of a girl in a cage.\""
+   "en": "\"That girl is my dream.\nThe dream of a girl in a cage.\""
   },
   {
    "id": "0072.143",
@@ -1175,7 +1175,7 @@
    "speaker": "Mikage?",
    "voice": 815,
    "jp": "『どんなに想いを込めても、\n物語を書いても……\nそれが本当にかなうわけ、ないもの……！』",
-   "en": "\"However much heart I put into them,\nhowever many stories I write... they\ncould never come true...!\""
+   "en": "\"However much heart I put into them,\nhowever many stories I write...\nthey could never come true...!\""
   },
   {
    "id": "0072.147",
@@ -1223,7 +1223,7 @@
    "speaker": "Mikage?",
    "voice": 820,
    "jp": "どんなに他の子を呼んでも、\nそいで仲良うなれるはずもない……\nわちきは物語を見とる、そんだけじゃ……",
-   "en": "However many other girls I call in,\nI can never truly be their friend... I\nonly watch the story. That is all..."
+   "en": "However many other girls I call in,\nI can never truly be their friend...\nI only watch the story. That is all..."
   },
   {
    "id": "0072.153",
@@ -1239,7 +1239,7 @@
    "speaker": "Mikage?",
    "voice": 822,
    "jp": "自分で忘れとうて……忘れとったんじゃ……！",
-   "en": "I wanted to forget... so\nI made myself forget...!"
+   "en": "I wanted to forget...\nso I made myself forget...!"
   },
   {
    "id": "0072.155",
@@ -1287,7 +1287,7 @@
    "speaker": "Mikage?",
    "voice": 825,
    "jp": "心の奥にしまっとった辛さ、\n悲しさ、いろいろあった……\nわちきと一緒じゃ……。",
-   "en": "The pain, the sorrow ye kept\nlocked deep in your heart, all\nof it... Ye are just like me..."
+   "en": "The pain, the sorrow ye kept locked\ndeep in your heart, all of it...\nYe are just like me..."
   },
   {
    "id": "0072.161",
@@ -1543,7 +1543,7 @@
    "speaker": "Mikage?",
    "voice": 833,
    "jp": "おぬしはわちきと一緒じゃ……\n他の誰にもやらん！！",
-   "en": "Ye belong with me... I'll\ngive ye to no one else!!"
+   "en": "Ye belong with me...\nI'll give ye to no one else!!"
   },
   {
    "id": "0072.193",
@@ -1743,7 +1743,7 @@
    "speaker": "Mikage?",
    "voice": 847,
    "jp": "『寂しくて泣いていた私を\nいつも心配してくれてた、執事のじいや……』",
-   "en": "\"The old butler who always\nworried about me, whenever I\ncried because I was lonely...\""
+   "en": "\"The old butler who always worried about\nme, whenever I cried because I was\nlonely...\""
   },
   {
    "id": "0072.218",
@@ -1839,7 +1839,7 @@
    "speaker": "Hayate",
    "voice": 702,
    "jp": "だから……あなたの世界で……\n本当にあなたが大切にしている\n人たちの所で……。",
-   "en": "So... in your own world... with\nthe people you truly hold dear..."
+   "en": "So... in your own world...\nwith the people you truly hold dear..."
   },
   {
    "id": "0072.230",
@@ -1991,7 +1991,7 @@
    "speaker": "Mikage?",
    "voice": 868,
    "jp": "起きたら、みんな忘れちゃうんだ……\nこれは夢だもの。",
-   "en": "When you wake up, you'll all\nforget... Because this is a dream."
+   "en": "When you wake up, you'll all forget...\nBecause this is a dream."
   },
   {
    "id": "0072.249",
@@ -2039,7 +2039,7 @@
    "speaker": "Hayate",
    "voice": 710,
    "jp": "それでも僕は……、\nミカゲさんのことを覚えていると思います。",
-   "en": "Even so... I think I'll\nremember you, Mikage-san."
+   "en": "Even so...\nI think I'll remember you, Mikage-san."
   },
   {
    "id": "0072.255",

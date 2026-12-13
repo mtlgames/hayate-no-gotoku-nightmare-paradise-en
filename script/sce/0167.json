@@ -22,7 +22,7 @@
    "speaker": "Hinagiku",
    "voice": 3302,
    "jp": "ナギ本人のアイディアよ。\n絶対にウケるから\nって、説得されて仕方なく……。",
-   "en": "It was Nagi's own idea. She talked\nme into it, saying it'd be a\nguaranteed hit, so I had no choice..."
+   "en": "It was Nagi's own idea.\nShe talked me into it, saying it'd be\na guaranteed hit, so I had no choice..."
   },
   {
    "id": "0167.003",
@@ -76,7 +76,7 @@
    "speaker": "Hinagiku",
    "voice": 3305,
    "jp": "あんまりナギを責めないであげて。\nマリアさんを喜ばそうと思って、\n張り切ったんだから。",
-   "en": "Don't be too hard on Nagi. She\nwent all out because she wanted\nto make Maria-san happy."
+   "en": "Don't be too hard on Nagi.\nShe went all out because she wanted to\nmake Maria-san happy."
   },
   {
    "id": "0167.010",
@@ -220,7 +220,7 @@
    "speaker": "Maria",
    "voice": 3319,
    "jp": "落ち着いて下さい！\nそうと決まった訳じゃ……。",
-   "en": "Please calm down! We\ndon't know that for sure..."
+   "en": "Please calm down!\nWe don't know that for sure..."
   },
   {
    "id": "0167.029",
@@ -410,7 +410,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……それじゃあ、お嬢様は\n他のみなさんと一緒に\n亡霊にさらわれた……？",
-   "en": "...Then milady was carried off by a\nghost, along with everyone else...?"
+   "en": "...Then milady was carried off by a ghost,\nalong with everyone else...?"
   },
   {
    "id": "0167.054",
@@ -561,7 +561,7 @@
    "speaker": "Maria",
    "voice": 3280,
    "jp": "そうですわね。\n弱音なんてはいてる\n場合じゃないですわね。",
-   "en": "You're right. This is no\ntime for me to be whining."
+   "en": "You're right.\nThis is no time for me to be whining."
   },
   {
    "id": "0167.074",

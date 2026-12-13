@@ -52,7 +52,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも、ここまで、\n魔王のヒントが皆無だぞ……。\n一体、だれが魔王なんだ……。）",
-   "en": "(But so far, we don't have a single\nhint about the Demon Lord... Who\non earth is it...?)"
+   "en": "(But so far, we don't have a single\nhint about the Demon Lord...\nWho on earth is it...?)"
   },
   {
    "id": "0149.004",
@@ -82,14 +82,14 @@
    "speaker": "Nagi",
    "voice": 2455,
    "jp": "魔王はもう目の前だ。\nあと少しだぞ。",
-   "en": "The Demon Lord is right in front\nof us. Just a little further."
+   "en": "The Demon Lord is right in front of us.\nJust a little further."
   },
   {
    "id": "0149.008",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "魔王か……。\n一体どんなヤツなんでしょうね？",
-   "en": "The Demon Lord, huh... I\nwonder what kind of guy he is?"
+   "en": "The Demon Lord, huh...\nI wonder what kind of guy he is?"
   },
   {
    "id": "0149.009",
@@ -104,7 +104,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（序盤から出てて、意外な人物……？\nひょっとして、僕！？）",
-   "en": "(Someone who's been around\nsince the start, and a\nsurprise...? Could it be... me?!)"
+   "en": "(Someone who's been around since\nthe start, and a surprise...?\nCould it be... me?!)"
   },
   {
    "id": "0149.011",
@@ -163,7 +163,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ははは……そうですよね。\nアノ大魔王が出てくるわけ……、\nないですよね？",
-   "en": "Hahaha... Of course. There's\nno way the Great Demon Lord\nAchoo would show up... right?"
+   "en": "Hahaha... Of course. There's no way\nthe Great Demon Lord Achoo would show\nup... right?"
   },
   {
    "id": "0149.019",
@@ -193,7 +193,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（も、もしかして……\nお嬢様の夢って……。）",
-   "en": "(C-Could it be... Milady's dream is...)"
+   "en": "(C-Could it be... milady's dream is...)"
   },
   {
    "id": "0149.023",
@@ -238,7 +238,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ま、負けませんよ。\nお嬢様は僕が倒しますよ！",
-   "en": "I-I won't lose. I'll be the\none to defeat you, Milady!"
+   "en": "I-I won't lose.\nI'll be the one to defeat you, Milady!"
   },
   {
    "id": "0149.029",

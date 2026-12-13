@@ -63,7 +63,7 @@
    "speaker": "Nagi",
    "voice": 3887,
    "jp": "もう一度、北棟を調査する！",
-   "en": "We're investigating the\nNorth Wing one more time!"
+   "en": "We're investigating the North Wing one\nmore time!"
   },
   {
    "id": "0212.008",
@@ -87,7 +87,7 @@
    "speaker": "Nagi",
    "voice": 3889,
    "jp": "まだ私は『こ、この○○は！』とか\n『犯人はこの中にいる！』とか\n言ってないのだ！",
-   "en": "And I haven't gotten to say\n\"Wh-Why, this ___ is...!\" or\n\"The culprit is among us!\" yet!"
+   "en": "And I haven't gotten to say \"Wh-Why,\nthis ___ is...!\"\nor \"The culprit is among us!\" yet!"
   },
   {
    "id": "0212.011",
@@ -95,13 +95,13 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0212.012",
    "form": "msg",
    "jp": "（犯人がこの中に居てもらっては、\n困るんですけど……。）",
-   "en": "(It would be a problem if the\nculprit were among us, though...)"
+   "en": "(It would be a problem if the culprit were\namong us, though...)"
   },
   {
    "id": "0212.013",
@@ -211,7 +211,7 @@
    "speaker": "Nagi",
    "voice": 3897,
    "jp": "……なんだよ、もぉ！\n例えお前たちが来なくとも……。",
-   "en": "...What, come on! Even\nif you two won't come..."
+   "en": "...What, come on!\nEven if you two won't come..."
   },
   {
    "id": "0212.027",
@@ -227,7 +227,7 @@
    "speaker": "Nagi",
    "voice": 3898,
    "jp": "……いいのか！？\n私は、一人でも……。",
-   "en": "...Is that all right?! I'll\ngo alone, you know..."
+   "en": "...Is that all right?!\nI'll go alone, you know..."
   },
   {
    "id": "0212.029",
@@ -235,7 +235,7 @@
    "speaker": "Hayate",
    "voice": 3869,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0212.030",
@@ -243,7 +243,7 @@
    "speaker": "Maria",
    "voice": 3881,
    "jp": "……予想通り、\n廊下の手前で止まって、\nこっちを見てますね……。",
-   "en": "...Just as I expected, she's\nstopped at the near end of the\ncorridor and is looking this way..."
+   "en": "...Just as I expected,\nshe's stopped at the near end of\nthe corridor and is looking this way..."
   },
   {
    "id": "0212.031",
@@ -299,7 +299,7 @@
    "speaker": "Nagi",
    "voice": 3900,
    "jp": "お、大物……？\nそ、それはどのくらい大物なのだ？",
-   "en": "A-A big one...? J-Just\nhow big are we talking?"
+   "en": "A-A big one...?\nJ-Just how big are we talking?"
   },
   {
    "id": "0212.038",

@@ -84,7 +84,7 @@
    "speaker": "Nagi",
    "voice": 2396,
    "jp": "私はナギ。\nお嬢様勇者だ。\nこっちは執事騎士のハヤテ。",
-   "en": "I am Nagi, the Lady Hero. And\nthis is Hayate, the Butler Knight."
+   "en": "I am Nagi, the Lady Hero.\nAnd this is Hayate, the Butler Knight."
   },
   {
    "id": "0129.008",
@@ -137,7 +137,7 @@
    "speaker": "Nagi",
    "voice": 2398,
    "jp": "どうした、ハヤテ？\n何を驚いているのだ？",
-   "en": "What's wrong, Hayate? What\nare you so surprised about?"
+   "en": "What's wrong, Hayate?\nWhat are you so surprised about?"
   },
   {
    "id": "0129.015",
@@ -260,7 +260,7 @@
    "speaker": "Nagi",
    "voice": 2400,
    "jp": "よし、ハヤテ！\n毒の沼地に戻るぞ！",
-   "en": "All right, Hayate! Back\nto the poison swamp!"
+   "en": "All right, Hayate!\nBack to the poison swamp!"
   },
   {
    "id": "0129.031",

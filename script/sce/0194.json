@@ -90,7 +90,7 @@
    "speaker": "Tama?",
    "voice": 3691,
    "jp": "獲物を待ち伏せしてんだよ。\n……どちらかと言えば、\nモンスターハ……。",
-   "en": "I'm lyin' in wait for prey. ...If\nanything, it's more like Monster Hun..."
+   "en": "I'm lyin' in wait for prey. ...If anything,\nit's more like Monster Hun..."
   },
   {
    "id": "0194.009",
@@ -142,7 +142,7 @@
    "speaker": "Tama?",
    "voice": 3694,
    "jp": "まったく……。\nで？　その黒い影ってのは何なんだ？",
-   "en": "Honestly... So? What's\nthis black shadow thing?"
+   "en": "Honestly... So?\nWhat's this black shadow thing?"
   },
   {
    "id": "0194.016",
@@ -172,7 +172,7 @@
    "speaker": "Tama?",
    "voice": 3696,
    "jp": "アホゥ！\nお嬢を一人ぼっちにするなんざ、\n執事失格じゃねーのか！！",
-   "en": "Ya idiot! Leavin' Missy all alone? Ain't\nthat a total failure as a butler?!"
+   "en": "Ya idiot! Leavin' Missy all alone?\nAin't that a total failure as a butler?!"
   },
   {
    "id": "0194.020",
@@ -180,7 +180,7 @@
    "speaker": "Tama?",
    "voice": 3697,
    "jp": "今すぐ戻れ！\nダッシュで戻れ！\n怖がってたらどうすんだよ！",
-   "en": "Get back there right now! Run\nback! What if she's scared?!"
+   "en": "Get back there right now! Run back!\nWhat if she's scared?!"
   },
   {
    "id": "0194.021",
@@ -214,7 +214,7 @@
    "id": "0194.025",
    "form": "msg",
    "jp": "（それぞれ、別人ですし\nこのお城の、歴代の主の肖像画ですかね？）",
-   "en": "(They're all different people... Portraits\nof this castle's past masters, I wonder?)"
+   "en": "(They're all different people... Portraits of\nthis castle's past masters, I wonder?)"
   }
  ]
 }

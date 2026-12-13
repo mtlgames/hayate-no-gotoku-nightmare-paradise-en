@@ -171,7 +171,7 @@
    "speaker": "Ayumu",
    "voice": 3397,
    "jp": "ヒナさんがそんなミスを！？\nなぜだかニヤニヤが\n止まらないよー。",
-   "en": "Hina-san made a mistake\nlike that?! For some reason I\ncan't stop grinning, I guess!"
+   "en": "Hina-san made a mistake like that?!\nFor some reason I can't stop grinning,\nI guess!"
   },
   {
    "id": "0171.022",
@@ -195,7 +195,7 @@
    "speaker": "Nagi",
    "voice": 3411,
    "jp": "気を取り直して……\nマリアに捧げる\nサプライズパーティーを開催する！",
-   "en": "Let's start over... I hereby open the\nsurprise party in Maria's honor!"
+   "en": "Let's start over... I hereby open\nthe surprise party in Maria's honor!"
   },
   {
    "id": "0171.025",
@@ -203,7 +203,7 @@
    "speaker": "Nagi",
    "voice": 3355,
    "jp": "マリア、いつもありがとう。\nこれは私からの感謝の気持ちだ。\nありがたく受け取るがいい！",
-   "en": "Maria, thank you for everything. This\nis my gratitude. Accept it with thanks!"
+   "en": "Maria, thank you for everything. This is\nmy gratitude. Accept it with thanks!"
   },
   {
    "id": "0171.026",
@@ -278,7 +278,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（えっ……？\nヒナギクさんが僕の手を……\n握ってる……？）",
-   "en": "(Huh...? Hinagiku-san\nis... holding my hand...?)"
+   "en": "(Huh...? Hinagiku-san is...\nholding my hand...?)"
   },
   {
    "id": "0171.036",
@@ -330,7 +330,7 @@
    "speaker": "Hinagiku",
    "voice": 3403,
    "jp": "わ、私から手を握ったりするわけ\nないじゃないっ！？",
-   "en": "Wh-Why would I ever be the\none to hold your hand?!"
+   "en": "Wh-Why would I ever be the one to hold\nyour hand?!"
   },
   {
    "id": "0171.043",
@@ -398,7 +398,7 @@
    "speaker": "Maria",
    "voice": 3408,
    "jp": "まあまあヒナギクさん、\n今日はせっかくのパーティーなんですし……。",
-   "en": "Now, now, Hinagiku-san. It's\na party today, after all..."
+   "en": "Now, now, Hinagiku-san.\nIt's a party today, after all..."
   },
   {
    "id": "0171.052",

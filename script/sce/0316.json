@@ -69,7 +69,7 @@
    "id": "0316.008",
    "form": "msg",
    "jp": "（咲夜さんが心配だ。\n急いで指定の場所に行こう……）",
-   "en": "(I'm worried about Sakuya-san. I'd\nbetter hurry to the place it names...)"
+   "en": "(I'm worried about Sakuya-san.\nI'd better hurry to the place it names...)"
   },
   {
    "id": "0316.009",
@@ -77,7 +77,7 @@
    "speaker": "Hayate",
    "voice": 5291,
    "jp": "すみません、桂先生\nちょっと、出かけてきます！！",
-   "en": "Sorry, Ms. Katsura, I'm\nstepping out for a bit!!"
+   "en": "Sorry, Ms.\nKatsura, I'm stepping out for a bit!!"
   },
   {
    "id": "0316.010",
@@ -91,13 +91,13 @@
    "speaker": "Hayate",
    "voice": 5291,
    "jp": "すみません、桂先生\nちょっと、出かけてきます！！",
-   "en": "Sorry, Ms. Katsura, I'm\nstepping out for a bit!!"
+   "en": "Sorry, Ms.\nKatsura, I'm stepping out for a bit!!"
   },
   {
    "id": "0316.012",
    "form": "msg",
    "jp": "（西沢さんが心配だ。\n急いで指定の場所に行こう……）",
-   "en": "(I'm worried about Nishizawa-san. I'd\nbetter hurry to the place it names...)"
+   "en": "(I'm worried about Nishizawa-san.\nI'd better hurry to the place it names...)"
   },
   {
    "id": "0316.013",
@@ -105,13 +105,13 @@
    "speaker": "Hayate",
    "voice": 5291,
    "jp": "すみません、桂先生\nちょっと、出かけてきます！！",
-   "en": "Sorry, Ms. Katsura, I'm\nstepping out for a bit!!"
+   "en": "Sorry, Ms.\nKatsura, I'm stepping out for a bit!!"
   },
   {
    "id": "0316.014",
    "form": "msg",
    "jp": "（伊澄さんが心配だ。\n急いで指定の場所に行こう……）",
-   "en": "(I'm worried about Isumi-san. I'd\nbetter hurry to the place it names...)"
+   "en": "(I'm worried about Isumi-san.\nI'd better hurry to the place it names...)"
   },
   {
    "id": "0316.015",
@@ -119,13 +119,13 @@
    "speaker": "Hayate",
    "voice": 5291,
    "jp": "すみません、桂先生\nちょっと、出かけてきます！！",
-   "en": "Sorry, Ms. Katsura, I'm\nstepping out for a bit!!"
+   "en": "Sorry, Ms.\nKatsura, I'm stepping out for a bit!!"
   },
   {
    "id": "0316.016",
    "form": "msg",
    "jp": "（マリアさんが心配だ。\n急いで指定の場所に行こう……）",
-   "en": "(I'm worried about Maria-san. I'd\nbetter hurry to the place it names...)"
+   "en": "(I'm worried about Maria-san.\nI'd better hurry to the place it names...)"
   },
   {
    "id": "0316.017",
@@ -133,13 +133,13 @@
    "speaker": "Hayate",
    "voice": 5291,
    "jp": "すみません、桂先生\nちょっと、出かけてきます！！",
-   "en": "Sorry, Ms. Katsura, I'm\nstepping out for a bit!!"
+   "en": "Sorry, Ms.\nKatsura, I'm stepping out for a bit!!"
   },
   {
    "id": "0316.018",
    "form": "msg",
    "jp": "（ヒナギクさんが心配だ。\n急いで指定の場所に行こう……）",
-   "en": "(I'm worried about Hinagiku-san. I'd\nbetter hurry to the place it names...)"
+   "en": "(I'm worried about Hinagiku-san.\nI'd better hurry to the place it names...)"
   },
   {
    "id": "0316.019",
@@ -147,7 +147,7 @@
    "speaker": "Hayate",
    "voice": 5291,
    "jp": "すみません、桂先生\nちょっと、出かけてきます！！",
-   "en": "Sorry, Ms. Katsura, I'm\nstepping out for a bit!!"
+   "en": "Sorry, Ms.\nKatsura, I'm stepping out for a bit!!"
   },
   {
    "id": "0316.020",
@@ -165,7 +165,7 @@
    "id": "0316.022",
    "form": "msg",
    "jp": "（どうする、ハヤテ……\n西沢さんの所へ行くべきか……",
-   "en": "(What'll it be, Hayate... Should\nI go to Nishizawa-san...?)"
+   "en": "(What'll it be, Hayate...\nShould I go to Nishizawa-san...?)"
   },
   {
    "id": "0316.023",
@@ -183,7 +183,7 @@
    "id": "0316.025",
    "form": "msg",
    "jp": "（どうする、ハヤテ……\nヒナギクさんの所へ行くべきか……",
-   "en": "(What'll it be, Hayate... Should\nI go to Hinagiku-san...?)"
+   "en": "(What'll it be, Hayate...\nShould I go to Hinagiku-san...?)"
   },
   {
    "id": "0316.026",

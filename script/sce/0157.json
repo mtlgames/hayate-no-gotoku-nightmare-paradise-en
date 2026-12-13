@@ -85,7 +85,7 @@
    "speaker": "Yukiji?",
    "voice": 2850,
    "jp": "えええ！\n魅力的な提案だと思うんだけどなー。\n時給もけっこういいんだよ",
-   "en": "Whaaat?! I thought it was a\npretty attractive offer. The\nhourly pay's pretty good, too."
+   "en": "Whaaat?! I thought it was\na pretty attractive offer.\nThe hourly pay's pretty good, too."
   },
   {
    "id": "0157.011",
@@ -237,13 +237,13 @@
    "speaker": "Nagi",
    "voice": 2839,
    "jp": "フム……そうだな、\n活躍が見られなかったのは残念だが、\nたまにはこういうのもいいだろう。",
-   "en": "Hmm... You're right. It's a shame I\ndidn't get to see you shine, but this\nsort of thing is nice once in a while."
+   "en": "Hmm... You're right. It's a shame I didn't\nget to see you shine, but this sort of\nthing is nice once in a while."
   },
   {
    "id": "0157.030",
    "form": "msg",
    "jp": "（あれ？\n活躍が……見られなかった？\nお嬢様が、活躍するんじゃなくて？）",
-   "en": "(Huh? She didn't get to see... me shine?\nNot that she didn't\nget to shine herself?)"
+   "en": "(Huh? She didn't get to see...\nme shine? Not that she didn't\nget to shine herself?)"
   },
   {
    "id": "0157.031",
@@ -251,7 +251,7 @@
    "speaker": "Nagi",
    "voice": 2840,
    "jp": "何、気にするな。\n次に活躍すればいいのだ。",
-   "en": "Don't worry about it. You\ncan just shine next time."
+   "en": "Don't worry about it.\nYou can just shine next time."
   },
   {
    "id": "0157.032",
@@ -339,7 +339,7 @@
    "speaker": "Nagi",
    "voice": 2844,
    "jp": "世界征服だ！\nハヤテ！\n魔王の世界を侵略するぞ！",
-   "en": "World conquest, Hayate! We're\ninvading the Demon Lord's world!"
+   "en": "World conquest, Hayate!\nWe're invading the Demon Lord's world!"
   },
   {
    "id": "0157.043",

@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（コート脇に来たけど……\nあれは、瀬川さんたちだ……）",
-   "en": "(I came over to courtside... and\nthat's Segawa-san and the others...)"
+   "en": "(I came over to courtside...\nand that's Segawa-san and the others...)"
   },
   {
    "id": "0241.001",
@@ -53,7 +53,7 @@
    "speaker": "Risa or Miki?",
    "voice": 4386,
    "jp": "生徒会主催の大会だから\n私たちが準備をするのは当然だろ？",
-   "en": "It's a tournament run by the\nstudent council, so naturally\nwe're the ones preparing it, right?"
+   "en": "It's a tournament run by the student\ncouncil, so naturally we're the ones\npreparing it, right?"
   },
   {
    "id": "0241.004",
@@ -128,7 +128,7 @@
    "id": "0241.013",
    "form": "msg",
    "jp": "ここからだと\nテニスコート全体がよく見えるな……。",
-   "en": "From here I can see the\nwhole tennis court..."
+   "en": "From here I can see the whole tennis\ncourt..."
   },
   {
    "id": "0241.014",

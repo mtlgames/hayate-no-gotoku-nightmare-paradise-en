@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここは控え室前だけど……\n話をできそうな人はいないな……",
-   "en": "I'm outside the locker room... but\nthere's no one around to talk to..."
+   "en": "I'm outside the locker room...\nbut there's no one around to talk to..."
   },
   {
    "id": "0244.001",
@@ -103,7 +103,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "桂先生は、お金や賞品がかかると\n神がかったパワーを発揮するからな。\nなんとか、勝つ方法を考えないと……",
-   "en": "When money or prizes are on the line,\nMs. Katsura shows godlike power. I\nneed to think of some way to win..."
+   "en": "When money or prizes are on the line, Ms.\nKatsura shows godlike power.\nI need to think of some way to win..."
   },
   {
    "id": "0244.011",

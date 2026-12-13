@@ -66,7 +66,7 @@
    "speaker": "Sakuya",
    "voice": 4345,
    "jp": "なんや、ハヤテやないか。\nこないなところでどないしたんや？",
-   "en": "Well, if it ain't Hayate. What're\nya doin' in a place like this?"
+   "en": "Well, if it ain't Hayate.\nWhat're ya doin' in a place like this?"
   },
   {
    "id": "0236.006",
@@ -96,7 +96,7 @@
    "speaker": "Sakuya",
    "voice": 4347,
    "jp": "まぁ、ナギをその気にさすんは\n難しいやろうな……。",
-   "en": "Well, gettin' Nagi in the\nmood is gonna be tough..."
+   "en": "Well, gettin' Nagi in the mood is gonna be\ntough..."
   },
   {
    "id": "0236.010",
@@ -155,7 +155,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そういえば、ワタル君は\nビデオを返してもらうために\nお屋敷に来るってマリアさんが……）",
-   "en": "(Come to think of it, Maria-san\nsaid Wataru-kun was coming to the\nmansion to get his videos back...)"
+   "en": "(Come to think of it,\nMaria-san said Wataru-kun was coming\nto the mansion to get his videos back...)"
   },
   {
    "id": "0236.018",
@@ -215,7 +215,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そういうわけでもないんですが……\nとりあえず、お屋敷にもどってみるか……）",
-   "en": "(It's not that I'm not... Anyway, I'd\nbetter head back to the mansion...)"
+   "en": "(It's not that I'm not... Anyway, I'd better\nhead back to the mansion...)"
   },
   {
    "id": "0236.026",
@@ -229,7 +229,7 @@
    "id": "0236.027",
    "form": "msg",
    "jp": "ここからだと\nテニスコート全体がよく見えるな……。",
-   "en": "From here I can see the\nwhole tennis court..."
+   "en": "From here I can see the whole tennis\ncourt..."
   },
   {
    "id": "0236.028",

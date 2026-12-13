@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 3814,
    "jp": "ちょ、ちょっと待って下さい！\nアテはあるんですか？",
-   "en": "W-Wait a second, please! Do\nyou have any idea where to go?"
+   "en": "W-Wait a second, please!\nDo you have any idea where to go?"
   },
   {
    "id": "0211.003",
@@ -87,7 +87,7 @@
    "speaker": "Sakuya",
    "voice": 3848,
    "jp": "おーっと！\nなぜか露出度の高い\nコスプレ衣装があるで！",
-   "en": "Whoa there! For some reason, there's a\nreal skimpy cosplay outfit right here!"
+   "en": "Whoa there! For some reason, there's a real\nskimpy cosplay outfit right here!"
   },
   {
    "id": "0211.011",
@@ -143,7 +143,7 @@
    "speaker": "Maria",
    "voice": 3832,
    "jp": "迷ってる時間はありませんよ。\n一刻を争う事態なのですから。",
-   "en": "There's no time to hesitate. Every\nsecond counts in a situation like this."
+   "en": "There's no time to hesitate. Every second\ncounts in a situation like this."
   },
   {
    "id": "0211.018",
@@ -191,7 +191,7 @@
    "speaker": "Hayate",
    "voice": 3823,
    "jp": "あれ？　どうしましたお嬢様？\nぴたりと足が止まったようですが…",
-   "en": "Huh? What's wrong, Milady? You\nstopped dead in your tracks..."
+   "en": "Huh? What's wrong, Milady?\nYou stopped dead in your tracks..."
   },
   {
    "id": "0211.024",
@@ -263,7 +263,7 @@
    "speaker": "Sakuya",
    "voice": 3854,
    "jp": "そうと決まれば、さっそく\n南棟へレッツゴーや！",
-   "en": "Then it's settled! To the\nSouth Wing, let's go!"
+   "en": "Then it's settled!\nTo the South Wing, let's go!"
   },
   {
    "id": "0211.033",
@@ -287,7 +287,7 @@
    "speaker": "Sakuya",
    "voice": 3856,
    "jp": "自分みたいな若手芸人は\n南の棟からバンジーでもして、\nウケをとるしかないやろ。",
-   "en": "A rookie comedian like you's\ngotta bungee jump off the South\nWing or somethin' to get a laugh."
+   "en": "A rookie comedian like you's gotta bungee\njump off the South Wing or somethin' to\nget a laugh."
   },
   {
    "id": "0211.036",
@@ -319,7 +319,7 @@
    "speaker": "Hayate",
    "voice": 3829,
    "jp": "も、もしかしたら、失踪ではなく\nヒナギクさんは南の島で\n楽しく過ごしてるかもしれません。",
-   "en": "M-Maybe she didn't disappear at\nall, and Hinagiku-san is having a\ngreat time on a southern island."
+   "en": "M-Maybe she didn't disappear at all,\nand Hinagiku-san is having a great time\non a southern island."
   },
   {
    "id": "0211.040",
@@ -359,7 +359,7 @@
    "speaker": "Sakuya",
    "voice": 3857,
    "jp": "なんや、それ？\n新手のギャグのつもりか？\nもっと修行をせんかい！",
-   "en": "What's that s'posed to be? Some\nnew kinda gag? Go train some more!"
+   "en": "What's that s'posed to be? Some new kinda\ngag? Go train some more!"
   },
   {
    "id": "0211.045",

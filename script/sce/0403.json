@@ -53,7 +53,7 @@
    "speaker": "Maria",
    "voice": 6895,
    "jp": "わかりません。\nこっちの方から悲嗚が聞こえたのは\n確かなんですけど……。",
-   "en": "I don't know. I'm sure I heard a\nscream from this direction, though..."
+   "en": "I don't know. I'm sure I heard a scream from\nthis direction, though..."
   },
   {
    "id": "0403.004",
@@ -91,7 +91,7 @@
    "speaker": "Maria",
    "voice": 6898,
    "jp": "ここに何かをはめ込めば……\nこの通路の先に行けるのでは\nないでしょうか？",
-   "en": "If we fit something in here... perhaps\nwe could go further down this passage?"
+   "en": "If we fit something in here... perhaps we\ncould go further down this passage?"
   },
   {
    "id": "0403.009",
@@ -137,14 +137,14 @@
    "speaker": "Maria",
    "voice": 6902,
    "jp": "先ほど、この通路の手前で\nすれ違ったんですが、\n何かを探しているようでしたわ。",
-   "en": "I passed her just before this\npassage a little while ago. She\nseemed to be looking for something."
+   "en": "I passed her just before this\npassage a little while ago.\nShe seemed to be looking for something."
   },
   {
    "id": "0403.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まさか……咲夜さんも秘宝を？",
-   "en": "Don't tell me... Sakuya-san\nis after the treasure too?"
+   "en": "Don't tell me...\nSakuya-san is after the treasure too?"
   },
   {
    "id": "0403.016",
@@ -228,7 +228,7 @@
    "speaker": "Maria",
    "voice": 6905,
    "jp": "ええ……。\n恐らく、この壁の向こうに。",
-   "en": "No... I believe she's on the\nother side of this wall."
+   "en": "No... I believe she's on the other side of\nthis wall."
   },
   {
    "id": "0403.027",
@@ -370,7 +370,7 @@
    "speaker": "Nagi",
    "voice": 6911,
    "jp": "な、泣いてなどいない！\nそれより……は、早く\nこいつらを何とかしてくれ！",
-   "en": "I-I am not crying! More\nimportantly... h-hurry up and do\nsomething about these people!"
+   "en": "I-I am not crying! More importantly...\nh-hurry up and do something about these\npeople!"
   },
   {
    "id": "0403.046",

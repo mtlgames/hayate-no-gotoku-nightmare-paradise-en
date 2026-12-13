@@ -54,7 +54,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とても安心できないんですが……。\n危険なこともあるかもしれないし、\n様子を見てきたほうがいいかな。）",
-   "en": "(I can't relax at all, though... It\nmight be dangerous, so maybe I\nshould go check things out first.)"
+   "en": "(I can't relax at all, though...\nIt might be dangerous, so maybe I should\ngo check things out first.)"
   },
   {
    "id": "0393.005",
@@ -69,14 +69,14 @@
    "speaker": "Ayumu",
    "voice": 6807,
    "jp": "ええっ！？\nそんなのダメだよ！\n一人じゃ危ないよっ？",
-   "en": "What?! No way! It's\ndangerous alone, isn't it?"
+   "en": "What?! No way!\nIt's dangerous alone, isn't it?"
   },
   {
    "id": "0393.007",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫です。\nちょっと見てくるだけですから。\nすぐに戻りますよ。",
-   "en": "It's fine. I'm just taking a\nquick look. I'll be right back."
+   "en": "It's fine. I'm just taking a quick look.\nI'll be right back."
   },
   {
    "id": "0393.008",
@@ -212,7 +212,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "た、大変だ！\n西沢さんと咲夜さんが\n原住民に捕まってる！！",
-   "en": "Th-This is bad! Nishizawa-san\nand Sakuya-san have been\ncaptured by the natives!!"
+   "en": "Th-This is bad!\nNishizawa-san and Sakuya-san have been\ncaptured by the natives!!"
   },
   {
    "id": "0393.026",
@@ -234,7 +234,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うわあっ！？\nい、い、伊澄さん……いつの間に\n僕の後ろに！？",
-   "en": "Whoa?! I-I-Isumi-san... When\ndid you get behind me?!"
+   "en": "Whoa?! I-I-Isumi-san...\nWhen did you get behind me?!"
   },
   {
    "id": "0393.029",
@@ -242,7 +242,7 @@
    "speaker": "Isumi",
    "voice": 6813,
    "jp": "妙な胸騒ぎがしたものですから、\nその木の陰に隠れていたのです……。",
-   "en": "I had a strange sense of foreboding, so I\nwas hiding in the shadow of that tree..."
+   "en": "I had a strange sense of foreboding, so\nI was hiding in the shadow of that tree..."
   },
   {
    "id": "0393.030",
@@ -281,7 +281,7 @@
    "speaker": "Risa or Miki?",
    "voice": 6778,
    "jp": "なんだ。\nそれを早く言いなさいよ。",
-   "en": "Oh, is that all? You\nshould've said so sooner."
+   "en": "Oh, is that all?\nYou should've said so sooner."
   },
   {
    "id": "0393.035",
@@ -366,7 +366,7 @@
    "speaker": "Izumi?",
    "voice": 6817,
    "jp": "にはは。\nハヤ太くん、いいものあげるよ。",
-   "en": "Nihaha. Hayata-kun, I've\ngot something nice for you."
+   "en": "Nihaha. Hayata-kun, I've got something\nnice for you."
   },
   {
    "id": "0393.046",
@@ -521,7 +521,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……仕方ないですね。\nでは西沢さん、行きましょう！",
-   "en": "...I guess it can't be helped. Well\nthen, Nishizawa-san, let's go!"
+   "en": "...I guess it can't be helped.\nWell then, Nishizawa-san, let's go!"
   },
   {
    "id": "0393.066",
@@ -561,7 +561,7 @@
    "speaker": "Miki or Risa?",
    "voice": 6799,
    "jp": "しかも、生け贄用の衣装まで\n喜んで受け取ってくれるとはな。",
-   "en": "And they even took the\nsacrificial outfit happily."
+   "en": "And they even took the sacrificial outfit\nhappily."
   },
   {
    "id": "0393.071",
@@ -605,7 +605,7 @@
    "id": "0393.076",
    "form": "msg",
    "jp": "（随分と昔の遺跡なんでしょうか？\n壁が風化してボロボロですね……。）",
-   "en": "(I wonder how old these ruins are. The\nwalls are all weathered and crumbling...)"
+   "en": "(I wonder how old these ruins are. The walls\nare all weathered and crumbling...)"
   }
  ]
 }

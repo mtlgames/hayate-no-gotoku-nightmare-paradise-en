@@ -130,7 +130,7 @@
    "speaker": "Sakuya",
    "voice": 6412,
    "jp": "……なあ、伊澄さん。\nこのへんの原住民って、もしかして\nウンパルンパ族ちゃうか？",
-   "en": "...Hey, Isumi-san. Ain't the natives\naround here the Oompa-Loompa\nTribe, by any chance?"
+   "en": "...Hey, Isumi-san.\nAin't the natives around here\nthe Oompa-Loompa Tribe, by any chance?"
   },
   {
    "id": "0371.017",
@@ -301,7 +301,7 @@
    "speaker": "Sakuya",
    "voice": 6415,
    "jp": "なっ、なんやそら！？\n自分、相方を見捨てると\nろくなことにならへんでぇ！？",
-   "en": "Wh-What the heck?! Ditch your\ncomedy partner and nothin' good's\ngonna come of it, ya know?!"
+   "en": "Wh-What the heck?!\nDitch your comedy partner and nothin'\ngood's gonna come of it, ya know?!"
   },
   {
    "id": "0371.039",
@@ -339,7 +339,7 @@
    "speaker": "Sakuya",
    "voice": 6416,
    "jp": "ん……ちょい待ち。\n伊澄さん、この川って\nもしかして……。",
-   "en": "Hm... Hang on a sec. Isumi-san,\nthis river, could it be..."
+   "en": "Hm... Hang on a sec.\nIsumi-san, this river, could it be..."
   },
   {
    "id": "0371.044",
@@ -502,7 +502,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ、はぁ、はぁ……\nみ、皆さん、\n大丈夫ですか！？",
-   "en": "Hah, hah, hah... A-Are\nyou all right, everyone?!"
+   "en": "Hah, hah, hah...\nA-Are you all right, everyone?!"
   },
   {
    "id": "0371.065",

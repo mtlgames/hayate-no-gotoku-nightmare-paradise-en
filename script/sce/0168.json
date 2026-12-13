@@ -68,7 +68,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そ、そこまで念入りに！？\n相当準備に準備を重ねている\n感じが余計たち悪いですね……。",
-   "en": "Sh-She went that far?! Somehow,\nall that careful preparation\nmakes it even worse..."
+   "en": "Sh-She went that far?!\nSomehow, all that careful preparation\nmakes it even worse..."
   },
   {
    "id": "0168.009",
@@ -228,7 +228,7 @@
    "speaker": "Maria",
    "voice": 3319,
    "jp": "落ち着いて下さい！\nそうと決まった訳じゃ……。",
-   "en": "Please calm down! We\ndon't know that for sure..."
+   "en": "Please calm down!\nWe don't know that for sure..."
   },
   {
    "id": "0168.030",
@@ -402,7 +402,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……それじゃあ、お嬢様は\n他のみなさんと一緒に\n亡霊にさらわれた……？",
-   "en": "...Then milady was carried off by a\nghost, along with everyone else...?"
+   "en": "...Then milady was carried off by a ghost,\nalong with everyone else...?"
   },
   {
    "id": "0168.053",
@@ -560,7 +560,7 @@
    "speaker": "Maria",
    "voice": 3280,
    "jp": "そうですわね。\n弱音なんてはいてる\n場合じゃないですわね。",
-   "en": "You're right. This is no\ntime for me to be whining."
+   "en": "You're right.\nThis is no time for me to be whining."
   },
   {
    "id": "0168.074",

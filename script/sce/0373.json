@@ -30,7 +30,7 @@
    "speaker": "Nagi",
    "voice": 6491,
    "jp": "う、うるさいっ！\n私はどこかの小動物みたいに\n震えてなんかいないぞっ！",
-   "en": "Sh-Shut up! I'm not shaking like a\ncertain small animal I could name!"
+   "en": "Sh-Shut up! I'm not shaking like a certain\nsmall animal I could name!"
   },
   {
    "id": "0373.004",
@@ -54,7 +54,7 @@
    "speaker": "Nagi",
    "voice": 6493,
    "jp": "こ、怖がってなどいないぞっ。\nこ、この三千院ファミリーのボスが\nこの程度の闇を恐れるはずが……。\n",
-   "en": "I-I'm not scared. Th-The boss of the\nSanzenin Family could never be afraid\nof a little darkness like this..."
+   "en": "I-I'm not scared. Th-The boss of\nthe Sanzenin Family could never be\nafraid of a little darkness like this..."
   },
   {
    "id": "0373.007",
@@ -144,7 +144,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "遺跡といえば、秘宝を守る怪物です。\nミイラ男やドラゴン、そして\n……ぴょんぴょん飛び跳ねるゾンビ！",
-   "en": "And ruins mean monsters\nguarding the treasure. Mummies,\ndragons, and... hopping zombies!"
+   "en": "And ruins mean monsters guarding\nthe treasure. Mummies, dragons, and...\nhopping zombies!"
   },
   {
    "id": "0373.019",
@@ -159,7 +159,7 @@
    "speaker": "Nagi",
    "voice": 6143,
    "jp": "………………。",
-   "en": "........."
+   "en": "..."
   },
   {
    "id": "0373.021",

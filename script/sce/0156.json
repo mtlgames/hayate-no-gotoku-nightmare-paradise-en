@@ -79,7 +79,7 @@
    "speaker": "Hinagiku",
    "voice": 2776,
    "jp": "どきなさい、ハヤテ君！\nお姉ちゃんを殺して、私も死ぬの！",
-   "en": "Out of the way, Hayate-kun! I'll\nkill my sister, and then myself!"
+   "en": "Out of the way, Hayate-kun!\nI'll kill my sister, and then myself!"
   },
   {
    "id": "0156.011",
@@ -87,7 +87,7 @@
    "speaker": "Hayate",
    "voice": 2764,
    "jp": "うわあ、\n何か思い詰めちゃってませんか！",
-   "en": "Whoa, haven't you gone a\nlittle off the deep end?!"
+   "en": "Whoa, haven't you gone a little off\nthe deep end?!"
   },
   {
    "id": "0156.012",
@@ -167,7 +167,7 @@
    "speaker": "Hayate",
    "voice": 2768,
    "jp": "行きましょう、お嬢様。\nここで出来ることは、\n何もありません。",
-   "en": "Let's go, Milady. There's\nnothing we can do here."
+   "en": "Let's go, Milady.\nThere's nothing we can do here."
   },
   {
    "id": "0156.022",

@@ -38,7 +38,7 @@
    "speaker": "Nagi",
    "voice": 2423,
    "jp": "うむ。気をつけろ、ハヤテ。\nどんなイベントが起こるか、分からんぞ。",
-   "en": "Mm. Be careful, Hayate. There's no\ntelling what event might happen."
+   "en": "Mm. Be careful, Hayate. There's no telling\nwhat event might happen."
   },
   {
    "id": "0136.002",
@@ -77,7 +77,7 @@
    "speaker": "Nagi",
    "voice": 2020,
    "jp": "私はナギ。\nお嬢様勇者だ。\nこっちは執事騎士のハヤテ。",
-   "en": "I am Nagi, the Lady Hero. And\nthis is Hayate, the Butler Knight."
+   "en": "I am Nagi, the Lady Hero.\nAnd this is Hayate, the Butler Knight."
   },
   {
    "id": "0136.007",
@@ -130,7 +130,7 @@
    "speaker": "Nagi",
    "voice": 2398,
    "jp": "どうした、ハヤテ？\n何を驚いているのだ？",
-   "en": "What's wrong, Hayate? What\nare you so surprised about?"
+   "en": "What's wrong, Hayate?\nWhat are you so surprised about?"
   },
   {
    "id": "0136.014",

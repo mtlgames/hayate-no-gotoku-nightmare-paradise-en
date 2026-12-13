@@ -29,7 +29,7 @@
    "speaker": "Isumi",
    "voice": 5406,
    "jp": "なにやら、後ろの方から気配が……",
-   "en": "I sense something... from\nsomewhere behind us..."
+   "en": "I sense something...\nfrom somewhere behind us..."
   },
   {
    "id": "0319.004",
@@ -105,7 +105,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ヒナギクさんって\nナギスポの技術主任その二だって\n言われてたよなぁ……）",
-   "en": "(Hinagiku-san was supposed to\nbe Technical Chief Number Two\nof the Nagi Fair, wasn't she...?)"
+   "en": "(Hinagiku-san was supposed to be\nTechnical Chief Number Two of\nthe Nagi Fair, wasn't she...?)"
   },
   {
    "id": "0319.014",
@@ -127,7 +127,7 @@
    "speaker": "Hinagiku",
    "voice": 5391,
    "jp": "気になることねぇ……\nそういえば、盗まれるものは\n金属系のものが多い気がするの……",
-   "en": "Bothering me, huh... Come to\nthink of it, I feel like most of the\nstolen things are made of metal..."
+   "en": "Bothering me, huh...\nCome to think of it, I feel like most of\nthe stolen things are made of metal..."
   },
   {
    "id": "0319.017",
@@ -142,7 +142,7 @@
    "speaker": "Hinagiku",
    "voice": 5392,
    "jp": "『やはり』って……\nなにか、思うところでもあるの？",
-   "en": "\"Just as you thought\"? Do\nyou have something in mind?"
+   "en": "\"Just as you thought\"?\nDo you have something in mind?"
   },
   {
    "id": "0319.019",
@@ -209,7 +209,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そうですね……ヒナギクさんも\nナギスポの成功を願っている一人\nなんですよね……）",
-   "en": "(That's right... Hinagiku-san\nis one of the people hoping\nthe Nagi Fair will succeed...)"
+   "en": "(That's right...\nHinagiku-san is one of the people hoping\nthe Nagi Fair will succeed...)"
   },
   {
    "id": "0319.028",
@@ -264,7 +264,7 @@
    "speaker": "Ayumu",
    "voice": 5375,
    "jp": "もちろん、取材ですよ\nほら、報道の自由ってやつかな。",
-   "en": "I'm covering the story, of course. You\nknow, freedom of the press, I guess?"
+   "en": "I'm covering the story, of course.\nYou know, freedom of the press, I guess?"
   },
   {
    "id": "0319.035",
@@ -272,7 +272,7 @@
    "speaker": "Ayumu",
    "voice": 5376,
    "jp": "私、これでも新聞記者なんだから。",
-   "en": "I may not look it, but I'm\na newspaper reporter!"
+   "en": "I may not look it,\nbut I'm a newspaper reporter!"
   },
   {
    "id": "0319.036",
@@ -326,7 +326,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、ぼ、僕はただの探偵助手で……",
-   "en": "Huh? W-Well, I'm just a\ndetective's assistant..."
+   "en": "Huh? W-Well, I'm just a detective's\nassistant..."
   },
   {
    "id": "0319.043",

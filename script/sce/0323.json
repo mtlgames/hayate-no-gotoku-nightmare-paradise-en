@@ -13,7 +13,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "犯人はつかまらず\nパビリオンの部品も行方不明……。",
-   "en": "The culprit wasn't caught, and the\npavilion parts are still missing..."
+   "en": "The culprit wasn't caught,\nand the pavilion parts are still missing..."
   },
   {
    "id": "0323.002",
@@ -194,7 +194,7 @@
    "speaker": "Isumi",
    "voice": 4207,
    "jp": "…………",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0323.026",
@@ -462,7 +462,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、さすがにこの状況で\n落ち着ける人は……くっ\n揺れが激しく……",
-   "en": "N-No one could stay calm in\na situation like... Ngh, the\nshaking's getting worse..."
+   "en": "N-No one could stay calm\nin a situation like...\nNgh, the shaking's getting worse..."
   },
   {
    "id": "0323.062",

@@ -156,7 +156,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（結局、肝心のことは\n聞き出せなかった……）",
-   "en": "(In the end, I couldn't get the\nimportant part out of her...)"
+   "en": "(In the end, I couldn't get the important\npart out of her...)"
   },
   {
    "id": "0261.021",
@@ -170,7 +170,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って……クラウスさんに約束したのに\n結局、遅刻するんですね、僕……",
-   "en": "Wait... I promised Klaus-san, and I'm\nstill going to be late after all, aren't I..."
+   "en": "Wait... I promised Klaus-san, and I'm still\ngoing to be late after all, aren't I..."
   },
   {
    "id": "0261.023",
@@ -216,7 +216,7 @@
    "speaker": "Maria",
    "voice": 4713,
    "jp": "あの……前から思ってたんですけど\n人のものを盗むのって\nあんまりよくないと思いますけど……",
-   "en": "Um... I've been thinking this for a\nwhile, but I don't think stealing\nother people's things is very nice..."
+   "en": "Um... I've been thinking this for a while,\nbut I don't think stealing other people's\nthings is very nice..."
   },
   {
    "id": "0261.029",
@@ -256,7 +256,7 @@
    "speaker": "Sakuya",
    "voice": 4722,
    "jp": "マリアさんも人がわるいわぁ、\nきちんと準備してるやないか……",
-   "en": "Aw, Maria-san, you're a sly one. Ya\nwent and got everything ready..."
+   "en": "Aw, Maria-san, you're a sly one.\nYa went and got everything ready..."
   },
   {
    "id": "0261.034",
@@ -301,7 +301,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ま、まずい！　見つかった！\n　いったん逃げよう！）",
-   "en": "(Uh-oh! They found me! I'd\nbetter get out of here for now!)"
+   "en": "(Uh-oh! They found me!\nI'd better get out of here for now!)"
   }
  ]
 }

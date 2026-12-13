@@ -47,7 +47,7 @@
    "speaker": "Isumi",
    "voice": 4074,
    "jp": "……道案内を感謝します。\n亡霊退治は私にお任せください。",
-   "en": "...Thank you for showing me\nthe way. Please leave the\nexorcism of the ghost to me."
+   "en": "...Thank you for showing me the way.\nPlease leave the exorcism of the ghost\nto me."
   },
   {
    "id": "0218.006",
@@ -79,7 +79,7 @@
    "speaker": "(narrator/system)",
    "voice": 4092,
    "jp": "一子相伝『術式八葉』の力を\n受けた継いだ光の巫女、伊澄。",
-   "en": "Isumi, the Priestess of Light, heir to the\npower of the \"Eight Leaves Arts,\"\npassed down to one child per generation."
+   "en": "Isumi, the Priestess of Light, heir to\nthe power of the \"Eight Leaves Arts,\"\npassed down to one child per generation."
   },
   {
    "id": "0218.010",
@@ -95,7 +95,7 @@
    "speaker": "Isumi",
    "voice": 4076,
    "jp": "亡霊の存在は感じるのですが、\n道に迷ってばかりで、霊に\nたどり着くことができませんでした。",
-   "en": "I can sense the ghost's presence,\nbut I kept getting lost, and I\ncould not reach the spirit."
+   "en": "I can sense the ghost's presence,\nbut I kept getting lost,\nand I could not reach the spirit."
   },
   {
    "id": "0218.012",
@@ -111,7 +111,7 @@
    "speaker": "Isumi",
    "voice": 4078,
    "jp": "では、失礼して……。\n護符の準備を。\nよいしょ、よいしょ。",
-   "en": "Now then, if you will excuse\nme... I shall prepare the\ntalismans. Heave-ho, heave-ho."
+   "en": "Now then, if you will excuse me...\nI shall prepare the talismans.\nHeave-ho, heave-ho."
   },
   {
    "id": "0218.014",
@@ -229,7 +229,7 @@
    "speaker": "Hayate",
    "voice": 3981,
    "jp": "お嬢様を……\n返してもらいますっ！！",
-   "en": "I'm taking... Milady back!!"
+   "en": "I'm taking... milady back!!"
   },
   {
    "id": "0218.029",
@@ -293,7 +293,7 @@
    "speaker": "(narrator/system)",
    "voice": 4046,
    "jp": "絶体絶命のピンチ！\n黒マントの攻撃を受けたハヤテは、\n屋上からまっ逆さまに……！",
-   "en": "A desperate predicament! Struck\nby the black cape's attack, Hayate\nfalls headfirst off the roof...!"
+   "en": "A desperate predicament!\nStruck by the black cape's attack,\nHayate falls headfirst off the roof...!"
   },
   {
    "id": "0218.037",
@@ -587,7 +587,7 @@
    "speaker": "Hayate",
    "voice": 3993,
    "jp": "家族の肖像画が見えます。\n応接間で見上げた時は、\n見えなかったのに……",
-   "en": "I can see the family portrait.\nWhen I looked up at it in the\ndrawing room, I couldn't see it..."
+   "en": "I can see the family portrait.\nWhen I looked up at it in the drawing\nroom, I couldn't see it..."
   },
   {
    "id": "0218.075",
@@ -603,7 +603,7 @@
    "speaker": "Maria",
    "voice": 4027,
    "jp": "……それは、その家族に仕える\nメイドさんの姿ですわ。",
-   "en": "...That's the figure of the\nmaid who served that family."
+   "en": "...That's the figure of the maid who served\nthat family."
   },
   {
    "id": "0218.077",
@@ -667,7 +667,7 @@
    "speaker": "Hayate",
    "voice": 3998,
    "jp": "い、いましたっ！\n望遠鏡をのぞいてみてください！",
-   "en": "Th-There she is! Please\nlook through the telescope!"
+   "en": "Th-There she is!\nPlease look through the telescope!"
   },
   {
    "id": "0218.085",
@@ -707,7 +707,7 @@
    "speaker": "Klaus?",
    "voice": 4015,
    "jp": "あぁん？\n今何か聞こえたが……。\nただの負け犬の遠ぼえか。",
-   "en": "Hmm? I thought I heard\nsomething just now... Merely\nthe howling of a loser, it seems."
+   "en": "Hmm?\nI thought I heard something just now...\nMerely the howling of a loser, it seems."
   },
   {
    "id": "0218.090",

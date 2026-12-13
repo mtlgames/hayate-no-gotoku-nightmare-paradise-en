@@ -37,14 +37,14 @@
    "speaker": "(narrator/system)",
    "voice": 3769,
    "jp": "入手した西塔の鍵で、\n西塔のドアが……開いた！",
-   "en": "With the West Tower Key in hand, the\ndoor to the West Tower... opened!"
+   "en": "With the West Tower Key in hand,\nthe door to the West Tower... opened!"
   },
   {
    "id": "0202.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "うぅ……さむっ！\n西塔は、思いのほか空気が\n冷たいような……。",
-   "en": "Ugh... Cold! The air in the West\nTower is chillier than I expected..."
+   "en": "Ugh... Cold! The air in the West Tower is\nchillier than I expected..."
   },
   {
    "id": "0202.002",
@@ -82,7 +82,7 @@
    "speaker": "Hinagiku",
    "voice": 3779,
    "jp": "だ、大丈夫だから。\n早くナギを……！！",
-   "en": "I-I'm fine, really. Let's\nhurry and find Nagi...!!"
+   "en": "I-I'm fine, really.\nLet's hurry and find Nagi...!!"
   },
   {
    "id": "0202.007",
@@ -104,7 +104,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "念のため、僕が先頭に立ちます。\n足下に気をつけて下さい。",
-   "en": "Just in case, I'll take the\nlead. Please watch your step."
+   "en": "Just in case, I'll take the lead.\nPlease watch your step."
   },
   {
    "id": "0202.010",
@@ -254,7 +254,7 @@
    "speaker": "Maria",
    "voice": 3738,
    "jp": "ハヤテ君、私……\nあなたにずっと\n言いたいことが……。",
-   "en": "Hayate-kun, I... There's something I've\nwanted to tell you for a long time..."
+   "en": "Hayate-kun, I... There's something\nI've wanted to tell you for a long time..."
   },
   {
    "id": "0202.030",
@@ -268,7 +268,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（薄暗い部屋で、男女が\n二人っきり……これは、\nまさかの展開なのか！？）",
-   "en": "(A man and a woman alone together\nin a dim room... Could this be the\ntwist I never expected?!)"
+   "en": "(A man and a woman alone together in a dim\nroom... Could this be the twist I never\nexpected?!)"
   },
   {
    "id": "0202.032",

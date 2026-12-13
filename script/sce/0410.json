@@ -39,7 +39,7 @@
    "speaker": "Ayumu",
    "voice": 7065,
    "jp": "迷ったあげくに、私たちは\n謎の少年マハラジャが支配する\n王宮にたどり着いて……。",
-   "en": "And after wandering around lost,\nwe'd end up at a palace ruled by a\nmysterious boy Maharaja..."
+   "en": "And after wandering around lost,\nwe'd end up at a palace ruled by\na mysterious boy Maharaja..."
   },
   {
    "id": "0410.005",
@@ -63,13 +63,13 @@
    "speaker": "Ayumu",
    "voice": 7068,
    "jp": "最後には、トロッコに乗って\n地下の線路を大爆走しちゃったり\nするんじゃないのかなっ？",
-   "en": "And in the end, we'd go racing\ndown underground tracks in a\nmine cart, I bet, don't you think?"
+   "en": "And in the end, we'd go racing down\nunderground tracks in a mine cart, I bet,\ndon't you think?"
   },
   {
    "id": "0410.008",
    "form": "msg",
    "jp": "（あ、西沢さん……\n二作目も見てるんだ。）",
-   "en": "(Ah, Nishizawa-san... You've\nseen the second movie too.)"
+   "en": "(Ah, Nishizawa-san...\nYou've seen the second movie too.)"
   },
   {
    "id": "0410.009",
@@ -77,7 +77,7 @@
    "speaker": "Ayumu",
    "voice": 7069,
    "jp": "冒険はしてみたいけど……\nさすがにそこまでいっちゃうと、\n少し怖いような気もするよね……。",
-   "en": "I do want to go on an adventure...\nbut if it goes that far, it's kind\nof a little scary, right...?"
+   "en": "I do want to go on an adventure...\nbut if it goes that far,\nit's kind of a little scary, right...?"
   },
   {
    "id": "0410.010",
@@ -189,7 +189,7 @@
    "speaker": "Ayumu",
    "voice": 7072,
    "jp": "え……ええっ！？\nそれって、大丈夫なのかなっ？\n危険なんじゃないのかなっ！？",
-   "en": "Wh... What?! Is that really okay, I\nwonder? Isn't it dangerous, maybe?!"
+   "en": "Wh... What?! Is that really okay, I wonder?\nIsn't it dangerous, maybe?!"
   },
   {
    "id": "0410.024",
@@ -275,7 +275,7 @@
    "speaker": "Ayumu",
    "voice": 7077,
    "jp": "は、ハヤテ君……\n気持ちはうれしいんだけど、それって\nちょっと早すぎないかな……？",
-   "en": "H-Hayate-kun... I'm happy you\nfeel that way, but isn't that a\nlittle too soon, maybe...?"
+   "en": "H-Hayate-kun...\nI'm happy you feel that way, but isn't\nthat a little too soon, maybe...?"
   },
   {
    "id": "0410.035",

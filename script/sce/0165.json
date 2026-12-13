@@ -67,7 +67,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さすがの伊澄さんでも、\n自分が管理している城では\n迷わない……かも知れませんし。",
-   "en": "Even Isumi-san might not get lost in a\ncastle she manages herself... maybe."
+   "en": "Even Isumi-san might not get lost in\na castle she manages herself... maybe."
   },
   {
    "id": "0165.009",
@@ -114,7 +114,7 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0165.015",
@@ -205,7 +205,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（い、伊澄さんが\nそれを言っては……。）",
-   "en": "(I-Isumi-san, you're not the\none who gets to say that...)"
+   "en": "(I-Isumi-san, you're not the one who gets\nto say that...)"
   },
   {
    "id": "0165.027",
@@ -342,7 +342,7 @@
    "speaker": "Maria",
    "voice": 3205,
    "jp": "本棚の本も学術書ばかりですし、\n残念ながら、あまり手がかりには\nなりそうもありませんね。",
-   "en": "The books on the shelf are all\nscholarly works too. Unfortunately,\nthey don't look like much of a clue."
+   "en": "The books on the shelf are all scholarly\nworks too. Unfortunately, they don't\nlook like much of a clue."
   },
   {
    "id": "0165.045",
@@ -433,7 +433,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0165.057",
@@ -507,7 +507,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0165.067",
@@ -515,7 +515,7 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0165.068",
@@ -692,7 +692,7 @@
    "speaker": "Maria",
    "voice": 3217,
    "jp": "可能性とすれば、\n複数犯の犯行……。",
-   "en": "If that's possible, it would be the\nwork of more than one culprit..."
+   "en": "If that's possible, it would be the work of\nmore than one culprit..."
   },
   {
    "id": "0165.091",
@@ -708,7 +708,7 @@
    "speaker": "Maria",
    "voice": 3138,
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0165.093",

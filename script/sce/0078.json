@@ -7,7 +7,7 @@
    "speaker": "Hayate",
    "voice": 636,
    "jp": "ここがあの子の夢の中？\nでも、とくに何も変わらないような……。",
-   "en": "So this is that girl's dream? But\nnothing really seems any different..."
+   "en": "So this is that girl's dream?\nBut nothing really seems any different..."
   },
   {
    "id": "0078.001",
@@ -29,14 +29,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢さまたちの、六つの夢物語……\n今までその中で、いろんな冒険を\n繰り広げましたけど）",
-   "en": "(The six Tales of milady and the\nothers... I've been through all\nkinds of adventures in them...)"
+   "en": "(The six Tales of milady and the others...\nI've been through all kinds of adventures\nin them...)"
   },
   {
    "id": "0078.004",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢さまやみなさんが\n夢の中で僕を助けてくれた。\nその中で一番、僕を助けてくれた人……）",
-   "en": "(Milady and everyone helped me in\ntheir dreams. And of them all, the\none who helped me the most...)"
+   "en": "(Milady and everyone helped me in\ntheir dreams. And of them all,\nthe one who helped me the most...)"
   },
   {
    "id": "0078.005",
@@ -129,7 +129,7 @@
    "speaker": "Hinagiku",
    "voice": 1533,
    "jp": "私には聞こえないけど……\n歩！　ハヤテ君が歩を呼んでいるなら\nすぐに行ってあげないと！",
-   "en": "I can't hear it, but... Ayumu! If\nHayate-kun is calling you, you\nhave to go to him right now!"
+   "en": "I can't hear it, but... Ayumu!\nIf Hayate-kun is calling you,\nyou have to go to him right now!"
   },
   {
    "id": "0078.017",
@@ -137,7 +137,7 @@
    "speaker": "Ayumu",
    "voice": 1458,
    "jp": "そうだね…\nヒナさん行ってくる！\nハヤテ君！　待っててね！",
-   "en": "You're right... Hina-san, I'm\ngoing! Hayate-kun! Wait for me!"
+   "en": "You're right... Hina-san, I'm going!\nHayate-kun! Wait for me!"
   },
   {
    "id": "0078.018",
@@ -153,7 +153,7 @@
    "speaker": "Mikage?",
    "voice": 929,
    "jp": "何をしてもだめじゃ。\nおぬしを助けてくれる人なぞおらん。\n一緒にいられるのはわちきだけじゃ……。",
-   "en": "'Tis no use, whatever ye do. No\none will come to save ye. I am the\nonly one who can be with ye..."
+   "en": "'Tis no use, whatever ye do.\nNo one will come to save ye.\nI am the only one who can be with ye..."
   },
   {
    "id": "0078.020",
@@ -217,7 +217,7 @@
    "speaker": "Mikage?",
    "voice": 932,
    "jp": "なんでじゃ！？\nここはわちきの夢、なんで貴様が\nこられるのじゃ！？",
-   "en": "How?! This is my dream! How\ncould ye of all people come here?!"
+   "en": "How?! This is my dream!\nHow could ye of all people come here?!"
   },
   {
    "id": "0078.028",
@@ -265,7 +265,7 @@
    "speaker": "Ayumu",
    "voice": 1463,
    "jp": "そ、それは……ちょっと困るかな……",
-   "en": "Th-That would be... kind\nof a problem, I guess..."
+   "en": "Th-That would be...\nkind of a problem, I guess..."
   },
   {
    "id": "0078.034",
@@ -289,7 +289,7 @@
    "speaker": "Ayumu",
    "voice": 1464,
    "jp": "夢の続きは\nもちろん見たいけど……。",
-   "en": "Of course I'd like to see the\nrest of my dream, but..."
+   "en": "Of course I'd like to see the rest of\nmy dream, but..."
   },
   {
    "id": "0078.037",
@@ -409,7 +409,7 @@
    "speaker": "Ayumu",
    "voice": 1472,
    "jp": "ほら、ジャングルも遺跡も、\nあなたがこの場所から抜け出したいって\n願いが表れてる場所だと思ったんだ。",
-   "en": "See, the jungle and the ruins... I\nthought they were places that showed\nyour wish to escape from here."
+   "en": "See, the jungle and the ruins...\nI thought they were places that showed\nyour wish to escape from here."
   },
   {
    "id": "0078.052",
@@ -417,7 +417,7 @@
    "speaker": "Hayate",
    "voice": 897,
    "jp": "僕もそう思います。\nあなたの物語を\nいくつも見てきましたけど……。",
-   "en": "I think so too. I've seen a\ngood many of your stories..."
+   "en": "I think so too.\nI've seen a good many of your stories..."
   },
   {
    "id": "0078.053",
@@ -609,7 +609,7 @@
    "speaker": "Hayate",
    "voice": 902,
    "jp": "だめです、\n書庫のあちこちから声が聞こえて……\nどこにいるかぜんぜん分かりません！",
-   "en": "It's no good. Her voice is coming\nfrom all over the library... I\ncan't tell where she is at all!"
+   "en": "It's no good. Her voice is coming\nfrom all over the library...\nI can't tell where she is at all!"
   },
   {
    "id": "0078.077",
@@ -761,7 +761,7 @@
    "speaker": "Hayate",
    "voice": 1344,
    "jp": "書庫の向こうに、また書庫ですか……？",
-   "en": "Past the library... there's\nanother library...?"
+   "en": "Past the library...\nthere's another library...?"
   },
   {
    "id": "0078.096",
@@ -857,7 +857,7 @@
    "speaker": "Mikage?",
    "voice": 773,
    "jp": "『ううん、外より楽しい世界で、\nいろいろな事ができる……』",
-   "en": "\"No, I can do all sorts of things, in a\nworld that's more fun than outside...\""
+   "en": "\"No, I can do all sorts of things, in a world\nthat's more fun than outside...\""
   },
   {
    "id": "0078.108",
@@ -929,7 +929,7 @@
    "speaker": "Mikage?",
    "voice": 948,
    "jp": "六つのころから体が弱くての、\nずっと家の中に閉じ込められておった……\nじゃから……",
-   "en": "I was sickly from the age of six, ye\nsee, and kept shut up inside the\nhouse all that time... And so..."
+   "en": "I was sickly from the age of six, ye see,\nand kept shut up inside the house\nall that time... And so..."
   },
   {
    "id": "0078.117",
@@ -1041,7 +1041,7 @@
    "speaker": "Ayumu",
    "voice": 1481,
    "jp": "ロマンチックなお話だね。\n私も読んでみたいかも。",
-   "en": "What a romantic story. I kind\nof want to read it too, maybe."
+   "en": "What a romantic story.\nI kind of want to read it too, maybe."
   },
   {
    "id": "0078.131",
@@ -1121,7 +1121,7 @@
    "speaker": "Mikage?",
    "voice": 795,
    "jp": "わちきは、一人じゃ……\nわちきのこと、想うてくれる者なんぞ……！",
-   "en": "I am alone... There is no\none who thinks of me...!"
+   "en": "I am alone...\nThere is no one who thinks of me...!"
   },
   {
    "id": "0078.141",
@@ -1305,7 +1305,7 @@
    "speaker": "Mikage?",
    "voice": 803,
    "jp": "『全部……あの物語は私の想い。』",
-   "en": "\"All of them... those\nstories are my feelings.\""
+   "en": "\"All of them...\nthose stories are my feelings.\""
   },
   {
    "id": "0078.164",
@@ -1329,7 +1329,7 @@
    "speaker": "Mikage?",
    "voice": 953,
    "jp": "『マリアの物語は……私の家族……\nお父様、お母様への愛情……。』",
-   "en": "\"Maria's story is... my love for my\nfamily... for Father and Mother...\""
+   "en": "\"Maria's story is... my love for my family...\nfor Father and Mother...\""
   },
   {
    "id": "0078.167",
@@ -1369,7 +1369,7 @@
    "speaker": "Mikage?",
    "voice": 811,
    "jp": "『そう、全部私の想いを託した……\nそんな物語たちだったわ……』",
-   "en": "\"Yes, every one of them was a\nstory I put my feelings into...\""
+   "en": "\"Yes, every one of them was a story I put\nmy feelings into...\""
   },
   {
    "id": "0078.172",
@@ -1425,7 +1425,7 @@
    "speaker": "Mikage?",
    "voice": 1538,
    "jp": "『どんなに想いを込めても、\n物語を書いても……\nそれが本当にかなうわけ、ないもの……！』",
-   "en": "\"However much heart I put into them,\nhowever many stories I write... they\ncould never come true...!\""
+   "en": "\"However much heart I put into them,\nhowever many stories I write...\nthey could never come true...!\""
   },
   {
    "id": "0078.179",
@@ -1473,7 +1473,7 @@
    "speaker": "Mikage?",
    "voice": 820,
    "jp": "どんなに他の子を呼んでも、\nそいで仲良うなれるはずもない……\nわちきは物語を見とる、そんだけじゃ……",
-   "en": "However many other girls I call in,\nI can never truly be their friend... I\nonly watch the story. That is all..."
+   "en": "However many other girls I call in,\nI can never truly be their friend...\nI only watch the story. That is all..."
   },
   {
    "id": "0078.185",
@@ -1489,7 +1489,7 @@
    "speaker": "Mikage?",
    "voice": 822,
    "jp": "自分で忘れとうて……忘れとったんじゃ……！",
-   "en": "I wanted to forget... so\nI made myself forget...!"
+   "en": "I wanted to forget...\nso I made myself forget...!"
   },
   {
    "id": "0078.187",
@@ -1537,7 +1537,7 @@
    "speaker": "Mikage?",
    "voice": 825,
    "jp": "心の奥にしまっとった辛さ、\n悲しさ、いろいろあった……\nわちきと一緒じゃ……。",
-   "en": "The pain, the sorrow ye kept\nlocked deep in your heart, all\nof it... Ye are just like me..."
+   "en": "The pain, the sorrow ye kept locked\ndeep in your heart, all of it...\nYe are just like me..."
   },
   {
    "id": "0078.193",
@@ -1641,7 +1641,7 @@
    "speaker": "Mikage?",
    "voice": 1539,
    "jp": "冒険家でも、探検家でも、\nおぬしの望むまんまの役で、\nええんじゃから……。",
-   "en": "An adventurer, an explorer... whatever\nrole ye wish for, I'll gladly give..."
+   "en": "An adventurer, an explorer... whatever role\nye wish for, I'll gladly give..."
   },
   {
    "id": "0078.206",
@@ -1857,7 +1857,7 @@
    "speaker": "Ayumu",
    "voice": 1503,
    "jp": "ハヤテ君が直接言ってあげることが\nあの子にとって一番いいんだよ。",
-   "en": "Hearing it straight from you is the\nbest thing for her, Hayate-kun."
+   "en": "Hearing it straight from you is the best\nthing for her, Hayate-kun."
   },
   {
    "id": "0078.233",
@@ -1865,7 +1865,7 @@
    "speaker": "Hayate",
    "voice": 1527,
    "jp": "わかりました、西沢さん。\nあの……ミカゲさんの気持ち、分かります。",
-   "en": "Understood, Nishizawa-san. Um... I\nunderstand how you feel, Mikage-san."
+   "en": "Understood, Nishizawa-san. Um...\nI understand how you feel, Mikage-san."
   },
   {
    "id": "0078.234",
@@ -1873,7 +1873,7 @@
    "speaker": "Hayate",
    "voice": 1256,
    "jp": "僕にもつらい事はありました。\nでも、今は……この現実が好きなんです。",
-   "en": "I've been through hard times too. But\nnow... I love the real world I live in."
+   "en": "I've been through hard times too.\nBut now... I love the real world I live in."
   },
   {
    "id": "0078.235",
@@ -1993,7 +1993,7 @@
    "speaker": "Mikage?",
    "voice": 847,
    "jp": "『寂しくて泣いていた私を\nいつも心配してくれてた、執事のじいや……』",
-   "en": "\"The old butler who always\nworried about me, whenever I\ncried because I was lonely...\""
+   "en": "\"The old butler who always worried about\nme, whenever I cried because I was\nlonely...\""
   },
   {
    "id": "0078.250",
@@ -2065,7 +2065,7 @@
    "speaker": "Ayumu",
    "voice": 1504,
    "jp": "……夢の物語、面白かったよ。\nあなたの想いがあふれてて……",
-   "en": "...Your dream stories were fun. They\nwere overflowing with your feelings..."
+   "en": "...Your dream stories were fun. They were\noverflowing with your feelings..."
   },
   {
    "id": "0078.259",
@@ -2097,7 +2097,7 @@
    "speaker": "Hayate",
    "voice": 1047,
    "jp": "だから……あなたの世界で……\n本当にあなたが大切にしている\n人たちの所で……",
-   "en": "So... in your own world... with\nthe people you truly hold dear..."
+   "en": "So... in your own world...\nwith the people you truly hold dear..."
   },
   {
    "id": "0078.263",
@@ -2209,7 +2209,7 @@
    "speaker": "Ayumu",
    "voice": 1509,
    "jp": "私、思うんだ。\n自分の中に閉じこもってても、\n誰も助けに来てくれないって。",
-   "en": "You know what I think? If you\nshut yourself away inside, no\none's going to come and help you."
+   "en": "You know what I think?\nIf you shut yourself away inside,\nno one's going to come and help you."
   },
   {
    "id": "0078.277",
@@ -2297,7 +2297,7 @@
    "speaker": "Mikage?",
    "voice": 868,
    "jp": "起きたら、みんな忘れちゃうんだ……\nこれは夢だもの。",
-   "en": "When you wake up, you'll all\nforget... Because this is a dream."
+   "en": "When you wake up, you'll all forget...\nBecause this is a dream."
   },
   {
    "id": "0078.288",
@@ -2417,7 +2417,7 @@
    "speaker": "Ayumu",
    "voice": 1516,
    "jp": "夢の中でハヤテ君と過ごしたこと……\n寂しがりやの女の子を救った、\n冒険家歩の物語。",
-   "en": "My time with you in the dream,\nHayate-kun... The tale of Ayumu the\nAdventurer, who saved a lonely girl."
+   "en": "My time with you in the dream,\nHayate-kun... The tale of Ayumu\nthe Adventurer, who saved a lonely girl."
   },
   {
    "id": "0078.303",

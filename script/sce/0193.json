@@ -67,7 +67,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（居たのか、クラウスさん。\n……全然、気付かなかった。）",
-   "en": "(So Klaus-san was here. ...I\ndidn't notice him at all.)"
+   "en": "(So Klaus-san was here.\n...I didn't notice him at all.)"
   },
   {
    "id": "0193.006",
@@ -195,14 +195,14 @@
    "speaker": "Klaus?",
    "voice": 3677,
    "jp": "亡霊の仕業かはわからんが、\n身の安全を考えれば、これ以上の\n深入りはしないほうがよかろう。",
-   "en": "Whether it is a ghost's doing I\ncannot say, but for your own safety,\nyou had best not dig any deeper."
+   "en": "Whether it is a ghost's doing I cannot say,\nbut for your own safety,\nyou had best not dig any deeper."
   },
   {
    "id": "0193.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0193.024",
@@ -217,7 +217,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まだと言われましても……。\n皆さんが見つかってませんし……。",
-   "en": "Even if you say \"still\"... We\nhaven't found everyone yet..."
+   "en": "Even if you say \"still\"...\nWe haven't found everyone yet..."
   },
   {
    "id": "0193.026",
@@ -292,7 +292,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0193.036",
@@ -320,7 +320,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………。",
-   "en": "......"
+   "en": "..."
   },
   {
    "id": "0193.040",
@@ -364,7 +364,7 @@
    "speaker": "Maria",
    "voice": 3686,
    "jp": "……あら、お一人ですか？\n話声が聞こえたと\n思ったんですけど……？",
-   "en": "...Oh, you're by yourself? I\nthought I heard voices...?"
+   "en": "...Oh, you're by yourself?\nI thought I heard voices...?"
   },
   {
    "id": "0193.046",
@@ -394,7 +394,7 @@
    "speaker": "Maria",
    "voice": 3627,
    "jp": "えぇ。今は隣の部屋で、\n調査中ですわ。",
-   "en": "Yes. She's investigating the\nroom next door right now."
+   "en": "Yes. She's investigating the room next door\nright now."
   },
   {
    "id": "0193.050",
@@ -446,7 +446,7 @@
    "id": "0193.057",
    "form": "msg",
    "jp": "（この屋敷の主人の\nご先祖様の絵でしょうか？）",
-   "en": "(Is this a painting of the master\nof this house's ancestor?)"
+   "en": "(Is this a painting of the master of this\nhouse's ancestor?)"
   },
   {
    "id": "0193.058",

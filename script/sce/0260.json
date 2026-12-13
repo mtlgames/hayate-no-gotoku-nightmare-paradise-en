@@ -97,7 +97,7 @@
    "speaker": "Ayumu",
    "voice": 4710,
    "jp": "あっ、あ、ちがう、ちがう！\nなんでもない……かな、えへへ",
-   "en": "Ah, n-no, no, that's wrong! It's\nnothing... I guess? Ehehe..."
+   "en": "Ah, n-no, no, that's wrong! It's nothing...\nI guess? Ehehe..."
   },
   {
    "id": "0260.013",
@@ -119,14 +119,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（結局、肝心な所が聞けなかった……\n仕方がない……\n放課後にまた聞いてみるか）",
-   "en": "(In the end, I couldn't ask her the\nimportant part... Oh well... I'll\ntry asking again after school.)"
+   "en": "(In the end, I couldn't ask her\nthe important part... Oh well...\nI'll try asking again after school.)"
   },
   {
    "id": "0260.016",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って……クラウスさんに約束したのに\n結局、遅刻するんですね、僕……",
-   "en": "Wait... I promised Klaus-san, and I'm\nstill going to be late after all, aren't I..."
+   "en": "Wait... I promised Klaus-san, and I'm still\ngoing to be late after all, aren't I..."
   },
   {
    "id": "0260.017",
@@ -172,7 +172,7 @@
    "speaker": "Maria",
    "voice": 4713,
    "jp": "あの……前から思ってたんですけど\n人のものを盗むのって\nあんまりよくないと思いますけど……",
-   "en": "Um... I've been thinking this for a\nwhile, but I don't think stealing\nother people's things is very nice..."
+   "en": "Um... I've been thinking this for a while,\nbut I don't think stealing other people's\nthings is very nice..."
   },
   {
    "id": "0260.023",
@@ -212,7 +212,7 @@
    "speaker": "Sakuya",
    "voice": 4722,
    "jp": "マリアさんも人がわるいわぁ、\nきちんと準備してるやないか……",
-   "en": "Aw, Maria-san, you're a sly one. Ya\nwent and got everything ready..."
+   "en": "Aw, Maria-san, you're a sly one.\nYa went and got everything ready..."
   },
   {
    "id": "0260.028",
@@ -227,7 +227,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（西沢さんを探しに部室に来てみたら\nとんでもないところに出くわしたぞ……）",
-   "en": "(I came to the club room looking\nfor Nishizawa-san, and I've\nstumbled onto something huge...)"
+   "en": "(I came to the club room looking for\nNishizawa-san, and I've stumbled onto\nsomething huge...)"
   },
   {
    "id": "0260.030",
@@ -257,7 +257,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ま、まずい！　見つかった！\n　いったん逃げよう！）",
-   "en": "(Uh-oh! They found me! I'd\nbetter get out of here for now!)"
+   "en": "(Uh-oh! They found me!\nI'd better get out of here for now!)"
   }
  ]
 }

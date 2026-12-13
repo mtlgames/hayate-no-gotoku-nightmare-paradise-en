@@ -151,7 +151,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "西塔？\nヒナギクさんはそこに\nいるんでしょうか？",
-   "en": "The West Tower? Could\nHinagiku-san be there?"
+   "en": "The West Tower?\nCould Hinagiku-san be there?"
   },
   {
    "id": "0178.018",
@@ -180,7 +180,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "仕方がないですね。\n他へ行ってみましょうか？",
-   "en": "It can't be helped. Shall\nwe try somewhere else?"
+   "en": "It can't be helped.\nShall we try somewhere else?"
   },
   {
    "id": "0178.022",
@@ -188,7 +188,7 @@
    "speaker": "Maria",
    "voice": 3494,
    "jp": "では、反対側の\n東廊下に行ってみましょう。",
-   "en": "Then let's try the East\nCorridor on the other side."
+   "en": "Then let's try the East Corridor on\nthe other side."
   }
  ]
 }

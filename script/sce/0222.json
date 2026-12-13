@@ -50,7 +50,7 @@
    "speaker": "Tama?",
    "voice": 4164,
    "jp": "何いきなり声かけてんだ！\nてめぇのせいで木から\n落ちちゃったじゃねーかよ！",
-   "en": "What's the big idea, callin' out\nto me outta nowhere?! You\nmade me fall outta the tree!"
+   "en": "What's the big idea,\ncallin' out to me outta nowhere?!\nYou made me fall outta the tree!"
   },
   {
    "id": "0222.007",
@@ -109,14 +109,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（タマを助けたときに\n手首をひねってしまったみたいだ……）",
-   "en": "(Looks like I twisted my\nwrist when I saved Tama...)"
+   "en": "(Looks like I twisted my wrist when I saved\nTama...)"
   },
   {
    "id": "0222.015",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（でも、これは夢だし\nきっと大会には、痛みもなく\nスッキリしているはず……だよね？）",
-   "en": "(But this is a dream, so by the\ntournament it'll surely be all\nbetter and painless... right?)"
+   "en": "(But this is a dream, so by the tournament\nit'll surely be all better and painless...\nright?)"
   },
   {
    "id": "0222.016",
@@ -325,7 +325,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（本当は、少しでも\n痛みを軽減するためですけど……）",
-   "en": "(Really, it's to ease the\npain even a little...)"
+   "en": "(Really, it's to ease the pain even\na little...)"
   },
   {
    "id": "0222.044",
@@ -378,7 +378,7 @@
    "speaker": "(narrator/system)",
    "voice": 4168,
    "jp": "こうして、練習に明け暮れる\n毎日が過ぎ去り……\n大会当日の朝がやってきた。",
-   "en": "And so, the days of nonstop\npractice passed by... until the\nmorning of the tournament arrived."
+   "en": "And so, the days of nonstop practice\npassed by... until the morning of\nthe tournament arrived."
   }
  ]
 }

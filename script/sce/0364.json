@@ -7,7 +7,7 @@
    "speaker": "Hinagiku",
    "voice": 6185,
    "jp": "お、落ちちゃう！\nた、高いところは、だ、ダメ……",
-   "en": "I-I'm gonna fall! H-Heights\nare... n-no good..."
+   "en": "I-I'm gonna fall! H-Heights are...\nn-no good..."
   },
   {
    "id": "0364.001",
@@ -15,7 +15,7 @@
    "speaker": "Ayumu",
    "voice": 6178,
    "jp": "ハヤテ君、私たち絶体絶命かなっ！",
-   "en": "Hayate-kun, we're in a\nreal pinch here, I guess!"
+   "en": "Hayate-kun, we're in a real pinch here,\nI guess!"
   },
   {
    "id": "0364.002",
@@ -23,7 +23,7 @@
    "speaker": "Hayate",
    "voice": 6181,
    "jp": "ヒナギクさんと西沢さんを\n助けなきゃいけないのに……\nこれじゃ防戦一方だ……",
-   "en": "I have to save Hinagiku-san\nand Nishizawa-san, but... all\nI can do is defend like this..."
+   "en": "I have to save Hinagiku-san\nand Nishizawa-san, but...\nall I can do is defend like this..."
   },
   {
    "id": "0364.003",
@@ -67,7 +67,7 @@
    "id": "0364.008",
    "form": "msg",
    "jp": "（問題は、どっちから\n助け出すか……）",
-   "en": "(The question is, which\none to rescue first...)"
+   "en": "(The question is,\nwhich one to rescue first...)"
   },
   {
    "id": "0364.009",
@@ -115,7 +115,7 @@
    "speaker": "Hayate",
    "voice": 6162,
    "jp": "必殺……シャイニングストライク\n執事キーーーック！",
-   "en": "Special move... Shining\nStrike Butler Kiiiick!"
+   "en": "Special move...\nShining Strike Butler Kiiiick!"
   },
   {
    "id": "0364.015",
@@ -235,7 +235,7 @@
    "speaker": "Hayate",
    "voice": 6162,
    "jp": "必殺……シャイニングストライク\n執事キーーーック！",
-   "en": "Special move... Shining\nStrike Butler Kiiiick!"
+   "en": "Special move...\nShining Strike Butler Kiiiick!"
   },
   {
    "id": "0364.030",

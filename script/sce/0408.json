@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 6957,
    "jp": "西沢さん！　危険です！！\n来ないでください！",
-   "en": "Nishizawa-san! It's\ndangerous!! Please stay back!"
+   "en": "Nishizawa-san! It's dangerous!!\nPlease stay back!"
   },
   {
    "id": "0408.002",
@@ -55,7 +55,7 @@
    "speaker": "Nagi",
    "voice": 6994,
    "jp": "だ、大丈夫だ。\n昨日の夜、ちょっとゲームを\nしすぎたかもしれん……。",
-   "en": "I-I'm fine. I might have played a\nfew too many games last night..."
+   "en": "I-I'm fine. I might have played a few too\nmany games last night..."
   },
   {
    "id": "0408.007",
@@ -111,7 +111,7 @@
    "speaker": "Hayate",
    "voice": 6962,
    "jp": "それ全部、某ゲーム中の\nメニューですよね？\n結局ゲームじゃないですか。",
-   "en": "Those are all menu options in a\ncertain game, aren't they? So\nit's still just games after all."
+   "en": "Those are all menu options in\na certain game, aren't they?\nSo it's still just games after all."
   },
   {
    "id": "0408.014",
@@ -271,7 +271,7 @@
    "speaker": "Hayate",
    "voice": 6970,
    "jp": "お嬢様、相変わらずですね。\nマフィアのボスになっても、\nゲーム好きなのは一緒なんですね。",
-   "en": "Milady, you never change. Even as a\nmafia boss, you still love your games."
+   "en": "Milady, you never change. Even as a mafia\nboss, you still love your games."
   },
   {
    "id": "0408.034",
@@ -279,7 +279,7 @@
    "speaker": "Hayate",
    "voice": 6971,
    "jp": "マフィアのボスなら、なおさら\n体力が必要なんじゃないですか？\nちゃんと運動しましょうよ〜",
-   "en": "If you're a mafia boss, don't you\nneed stamina all the more? Let's\nget some proper exercise, okay?"
+   "en": "If you're a mafia boss,\ndon't you need stamina all the more?\nLet's get some proper exercise, okay?"
   },
   {
    "id": "0408.035",
@@ -335,7 +335,7 @@
    "speaker": "Maria",
    "voice": 6989,
    "jp": "その地図をこちらへ。\nさもないと、西沢さんの胸に\n風穴が空きますよ",
-   "en": "Hand that map over. Otherwise,\nNishizawa-san is getting a hole\nthrough her chest."
+   "en": "Hand that map over.\nOtherwise, Nishizawa-san is getting\na hole through her chest."
   },
   {
    "id": "0408.042",
@@ -359,7 +359,7 @@
    "speaker": "Hayate",
    "voice": 6974,
    "jp": "くっ……仕方ありませんね。\nわかりました。\n地図をお渡しします。",
-   "en": "Ugh... It can't be helped. All\nright. I'll hand over the map."
+   "en": "Ugh... It can't be helped. All right.\nI'll hand over the map."
   },
   {
    "id": "0408.045",
@@ -423,7 +423,7 @@
    "speaker": "Hayate",
    "voice": 6977,
    "jp": "え、え〜っと……\nど、どうしたんでしょうね。\nあは、ははは……。",
-   "en": "Uh, w-well... Wh-What's the\nmatter indeed? Aha, hahaha..."
+   "en": "Uh, w-well... Wh-What's the matter indeed?\nAha, hahaha..."
   },
   {
    "id": "0408.053",
