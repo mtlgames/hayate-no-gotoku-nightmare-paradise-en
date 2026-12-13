@@ -2,8 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (graphics text done incl. FA tabs + save icons; visual-QA round 1 done: menus fixed + ok, 40 dialogue issues to fix (moon ornament overlap, milady, breaks); see
-  "Phase 8 progress"; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
+- **Phase:** 8. QA in the emulator, in progress (graphics text done incl. FA tabs + save icons; visual-QA round 1
+  done and its dialogue issues fixed in d8e1e0d (moon: x0 65 + lines 2-3 <= 340 px; milady; breaks); round 2 =
+  full re-tour + review on that build, see "Phase 8 progress"; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
   data.lba changed), `batches.py lint` 17,223 entries 0 problems, `fit.py check` 0. Phase 6: story pass 27/27, 410
@@ -249,12 +250,24 @@ Updated at the end of every session. Keep it to what the next session needs; his
     without the `sheets/` prefix, 0138-0146...: those sheets show up again in `qa_gate.py todo`).
   - tour.py sheets now keep a tile at 0.2% changed pixels (CHANGED; was 1%): 0085.002 "...I see." after "..." was
     dropped from the sheet although drawn. All sheets need `--sheets-only` again (EN and JP twin).
+  - Round-1 dialogue fixes (d8e1e0d): dialogue window line start x 75 -> 65 (eboot.MSG_X0: the constructor's lwc1
+    points at the pool's -175.0); boxes.tsv `rest=340` = lines 2-3 budget (moon ornament x 409-437, bobs y ~219-254),
+    read by fit.line_limit and batches.autowrap; 292 entries reflowed (breaks kept only after sentence ends; "Demon
+    Lord", "Breakdown Wrench", "awfully creepy" kept on one line), 31 four-line entries shortened, 173 "Milady" ->
+    "milady" when referred to (kept: vocatives 0229.014 / 0412.019 / 0375.012, title-case choice labels d0051/d0055,
+    "Demon Lord Milady"). Fix files work/tl/fix_vqa1*.tsv. Seen in game: work/qa/tour_x0 (0089, 0317). Dream
+    windows' left frames all end before x 65 (JP shots, work/qa/scratch_dreamboxes.png). 0417 end card + moved text
+    start added to docs/visual-qa-brief.md standing non-bugs. Regen on d8e1e0d: 434/434 ok.
+  - `tools/debug/menupairs.py`: rebuilds work/qa/tour/menus/<scene>/sheet.png (EN | JP pair) for every named scene.
 - **Next (phase 8, QA in the emulator):**
-  - In flight when this session ended: full English tour on build 370166e5 into work/qa/tour_new (old 1% sheets;
-    frames are what matters). After it: `tour.py --out work/qa/tour_new --sheets-only` and the same for
-    work/qa/tour_jp_dlg (new threshold), copy work/qa/tour_new/sheets over work/qa/tour/sheets, `qa_gate.py init
-    work/qa/manifest.tsv work/qa/tour --glob "*sheet*.png" --build build/hayate_np_en.iso`, review `todo`.
-  - Round-1 dialogue issues to fix (work/qa/vqa/round1_dialogue_issues.txt):
+  - Round 2 (build d8e1e0d, 5215d3c9): full English tour into work/qa/tour_d8 (log work/qa/tour_d8.log), JP twin
+    sheets re-cut at 0.2% (`tour.py --iso rom/hayate_np.iso --out work/qa/tour_jp_dlg --sheets-only`), menu
+    pairs rebuilt and the 26 changed ones in review (work/qa/chunks/chunk_r2_menus.txt). Then: replace
+    work/qa/tour/sheets with work/qa/tour_d8/sheets, `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob
+    "*sheet*.png" --build build/hayate_np_en.iso`, `todo --out-dir work/qa/chunks`, `tools/review.py visual` per
+    chunk, fix issues, until `qa_gate.py check` exits 0. Capture-timing items from round 1 (0211, 0215, 0413
+    sheet_5, 0415 sheets 2-4): look at them in the new tour; `--mash 70` re-tour if still cut.
+  - Round-1 dialogue issues (done in d8e1e0d, kept for reference; work/qa/vqa/round1_dialogue_issues.txt):
     - **Page-advance moon** (0089 sheet_7, 0223, 0224, 0239, 0243, 0317 x3, 0319 x2): the box's moon ornament
       sits at screen x 409-437, y 226-254 (lines 2-3; work/qa/scratch_moon.png from work/qa/tour/0317/f000450.png);
       msg lines run to x 435 (360 px from x0 75). Estimate (work/qa/vqa/moon_estimate.py, full greedy reflow):
