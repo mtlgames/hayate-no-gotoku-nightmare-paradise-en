@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (see "Phase 8 progress"; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
+- **Phase:** 8. QA in the emulator, in progress (graphics text: title menu, pause headers, HUD, map select done; see
+  "Phase 8 progress"; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
   data.lba changed), `batches.py lint` 17,223 entries 0 problems, `fit.py check` 0. Phase 6: story pass 27/27, 410
@@ -165,16 +166,30 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `gfx.apply`, romcheck allows exactly those files/subs (and their archive: `ARCHES`). `gfx.py show NAME` writes a
     before|after PNG to work/gfx/show. Done: speaker name plates data_0013-0019_000_0 (19 names, checked in game in
     the 0089 tour: English, centred). 天の声 = "Heavenly Voice", 泉 Izumi (glossary note).
+  - gfx.py grew (this session): `cells` specs (a label built from per-glyph sprites at a fixed pitch: each letter
+    goes whole into one cell, even tracking searched), `PATCHES` (layout UV records in a PAC sub, old bytes asserted;
+    `targets()` feeds romcheck), `inpaint` (text on art: the rect is filled by diffusion from its border, then
+    lettered), colour sampling per texture over all its labels (`_sample`: outline = depth-1 colour, fill = the
+    stroke core; `sample: lum` + `swap` for text on opaque bands). Layout records: 8 floats = 4 UV corners over a
+    power-of-two texture size, then x, y; scratch finder idea: scan PAC subs for that pattern.
+  - Done and seen in game (cold boot, build/hayate_np_en.iso): title menu data_0003/0004_000_0 (New Game /
+    Continue / Options / Extras; the selected label is per-glyph cells, Continue's か/ら records repointed to free
+    cells; shots work/qa/gfx/title_sheet*.png); pause headers data_0022-0028_003_1 (Menu, Items, Keywords, Options,
+    Story Map; shots work/qa/gfx/hud_sheet.png, dream styles 2/4/5/6).
+  - Done, checked only in `gfx.py show` (not yet seen in game): HUD Keywords/Items data_0013-0019_000_1 +
+    data_0021_000_2 (layout rects 336,104/128 96x24; which screen draws them is unknown: dungeon look HUD?), map
+    select frame title "Destination" data_0013/15-18_000_3, map select screen data3_0303_000_1 (Destination + OK/Back;
+    likely the real-world room select: scene room_select, ~25 min premash, run it in the background), pause item
+    list label 所持アイテム -> "Inventory" data_0022_000_0 (not visible in pause_items' final frame).
 - **Next (phase 8, QA in the emulator):**
-  - Graphics text first (any gfx change makes every tour sheet stale for `qa_gate.py scope`): add SPECS for the
+  - Graphics text first (any gfx change makes every tour sheet stale for `qa_gate.py scope`): remaining
     docs/re/graphics.md groups: title logo (data_0001_000_5,6,9-13; 0003_000_1; 0064-0069_000_1; data2_0374-0381;
-    ICON0.PNG), title menu data_0003_000_0, HUD キーワード/アイテム data_0013-0019_000_1 + data_0021_000_2, map
-    select data_0013/15-18_000_3 + data3_0303_000_1, pause headers data_0022-0028_003_1 (オプション header seen JP in
-    the options screen), item label data_0022_000_0, extras titles data_0057-0062 (+ glyph strip 0057_000_11),
-    credits data_0071_002_5-14 (D3), gag sign data_0020_048/050, demo card data2_0372/0373, item art, puzzle props,
-    boot splash legal line. 8bpp/large art (logo) may need a redraw PNG rather than lettering rects: extend gfx.py
-    (an `image` spec: a PNG under gfx/ quantized to the palette). Check each with `gfx.py show` and a zoomed
-    cold-boot shot.
+    ICON0.PNG), extras titles data_0057-0062 (+ glyph strip 0057_000_11: check the layout records, it may be a
+    cells case), credits data_0071_002_5-14 (D3), gag sign data_0020_048/050, demo card data2_0372/0373, item art,
+    puzzle props, boot splash legal line. 8bpp/large art (logo) needs a redraw PNG rather than lettering rects:
+    extend gfx.py (an `image` spec: a PNG under gfx/ quantized to the palette). Check each with `gfx.py show` and a
+    zoomed cold-boot shot; find where the "not yet seen" rows above are drawn and shoot them.
+  - work/tex/all PNGs of data_0023_003_1 / data_0026_003_1 are stale noise; `tth.decode` reads them fine.
   - Then: regen, full `tour.py` (English) + JP twin, `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob
     "*sheet*.png" --build build/hayate_np_en.iso`, plus menu/scene proof shots (work/qa/shots, full frames, div 1)
     in the manifest; review chunks with the skill's `scripts/review_agent.py` (agent claude) and

@@ -89,7 +89,8 @@ Speaker plates (graphics, tools/gfx.py PLATE_NAMES) also show 泉 Izumi (Izumi S
 |---|---|---|---|---|
 | 夢の本 | Dream Book | | item names: ナギの夢の本 = "Dream Book: Nagi" (the 180 px list); in dialogue "Nagi's Dream Book" | |
 | 夢物語 | Tale | | story extras banner (130 px): ナギの夢物語 = "Nagi's Tale" | |
-| キーワード | keyword | | the second kind of collectible (pause menu) | |
+| 場所選択 | Destination | | map select title (graphics, tools/gfx.py) | |
+| 所持アイテム | Inventory | | pause item list label (graphics) | || キーワード | keyword | | the second kind of collectible (pause menu) | |
 | 執事 | butler | | | |
 | 生徒会長 | student council president / President | | Hinagiku | |
 | 生徒会長さん | Madam President / Miss President | | as a form of address (not "president-san") | |
