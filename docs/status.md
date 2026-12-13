@@ -10,13 +10,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
   agent playtest on rc1 (dc2d0481) of the prologue (cold boot, title Options, New Game to free roam), all six
   dreams (to or through the first FA in dreams 3, 4, 6) and all six endings: every report line fixed or ruled in
   docs/bugs.md (fixes work/tl/fix_p9_play.tsv; real bugs found: dream-1 map-select title still 場所選択 (gfx data
-  0014, now Destination), Options "High" past the frame (now Lo/Hi), autosave notice breaks). **Next:** round-6
-  visual QA: the full re-tour `work/qa/cover/missing/r6.sh` (log work/qa/r6_driver.log, "R6 ALL DONE") is running
-  on e81603d8; then copy tour_r6 + r6m1..m6 into work/qa/tour/sheets and tour_m70r6 into sheets_m70 (as round 5),
-  `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob "*sheet*.png" --build build/hayate_np_en.iso`,
-  `todo --size 30 --out-dir work/qa/chunks_r6`, review with `ls work/qa/chunks_r6/*.txt | xargs -P 6 -n 1 python
-  -X utf8 tools/review.py visual` (antigravity), fix, check; textcover on the new cover dirs; then
-  `tools/release.py --version 1.0`; never `gh release create`.
+  0014, now Destination), Options "High" past the frame (now Lo/Hi), autosave notice breaks).
+  Round-6 visual QA: full re-tour done on e81603d8 (`work/qa/cover/missing/r6.sh`: regen 434/434, tour_r6 entries,
+  r6m1..m6, tour_m70r6, menupairs 85/85), synced into work/qa/tour with `work/rel/sync.py` (whole dirs per job);
+  hotfix b97a6400 = e81603d8 + 0089.082 only (round-6 review: "Alooone..." broke the ひとーり/ふたーり count), jobs
+  0089 + 0089e05 (the only ones showing it) re-toured into cover/tour_r6h and synced. 534 sheets reviewed ok so far
+  (chunks_r6/b1, b2; one reviewer misread overridden in verdicts/zz_r6_overrides.tsv). **Blocked on quota:** the
+  Antigravity CLI hit its individual quota (429, resets ~3 h after 2026-12-14 ~07:40); then
+  `qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts --size 30 --out-dir work/qa/chunks_r6/b3` and
+  `ls work/qa/chunks_r6/b3/*.txt | xargs -P 6 -n 1 python -X utf8 tools/review.py visual` for the ~1,020 left;
+  fix, `qa_gate.py waive work/qa/manifest.tsv "<b97a6400 = e81603d8 + 0089.082; 0089/0089e05 re-toured>"`, check;
+  then `tools/release.py --version 1.0`; never `gh release create`. New tour stops vs round 5: 0089e05 and 0330 end
+  on a blank frame (timing; same sheet counts; 0330 also ends blank on the JP).
   Earlier: phase 8 done (visual-QA rounds 1-5, `qa_gate.py check` exit 0 on dc2d0481); polish pass done (a2e6dfc); graphics text done incl. FA tabs + save icons; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
