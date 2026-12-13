@@ -308,7 +308,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     that the entry-0 tour never shows (hub talks 0087/0090-0095, look-mode branches). Test (0087:31, 0091:e, 0120:2):
     all ran, 62/64 .. all target messages shown (cover log). These messages have had no visual QA yet.
   - **Running now:** build 167e3b14 (polish text; smoke ok): `tour.py --entries --iso build/hayate_np_en.iso --out
-    work/qa/cover/tour_r4 --jobs 6 --cover` (1,536 jobs, log work/qa/tour_r4.log).
+    work/qa/cover/tour_r4 --jobs 6 --cover` (1,536 jobs, log work/qa/tour_r4.log), and the JP twin of the entries
+    (`tour.py 72-420:e --iso rom/hayate_np.iso --out work/qa/tour_jp_dlg --jobs 5`, log work/qa/tour_jp_entries.log).
+    Place names now count: cover.py hooks the 0x80C/0x804 op handlers (test 0116: n00-n03 logged).
   - **Next:** after it: the JP twin of the entry jobs (`tour.py 72-420:e --iso rom/hayate_np.iso --out
     work/qa/tour_jp_dlg --jobs 6`: `A-B:e` runs only the entries), copy tour_r4 sheets into work/qa/tour/sheets, `--mash 70` set into sheets_m70,
     `qa_gate.py init ... --build`, review changed sheets (`tools/review.py visual`), recheck_r3.tsv for round-3
