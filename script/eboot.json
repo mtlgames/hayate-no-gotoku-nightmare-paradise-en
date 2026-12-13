@@ -445,9 +445,10 @@
   {
    "id": "eboot.132684",
    "form": "utf8",
-   "max": 11,
+   "max": 31,
    "jp": "歩の夢",
-   "en": "Ayumu Dream"
+   "en": "Ayumu's Dream",
+   "notes": "slot holds 11 bytes: the build moves it to the EBOOT string room (tools/eboot.py spill); max = room budget"
   },
   {
    "id": "eboot.132690",

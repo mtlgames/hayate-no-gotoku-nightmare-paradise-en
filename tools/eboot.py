@@ -15,11 +15,23 @@ byte per font cell at the cave start.
   - second text object 0x088C3xxx: x (+0x15C) += pitch (+0x180) * scale (+0x174), at 0x088C331C; the glyph's sprite
     is at (sp) and keeps the cell at +0x284 (set by 0x0881F154).
 
-    python -X utf8 tools/eboot.py check      # assemble the patches against work/elf/eboot.elf, print the cave map
+Strings (phase 7): text.eboot_patch writes each UTF-8 string into its NUL slot through put(); a string longer than its
+slot goes to the string room at the cave's end (STR_ROOM bytes) by spill(), which repoints every R_MIPS_32 word that
+held the slot's address and fails if code reaches the slot any other way (a LO16 immediate). The vacated slot is zeroed.
+
+Every byte the build changes goes through put(), which logs (file offset, original bytes, new bytes, writer) in WRITES;
+tools/romcheck.py hands the log to romdiff.check against the original ELF.
+
+The shipped EBOOT.BIN is a `~PSP` encrypted ELF: load() decrypts the dump's copy (pyeboot; the same bytes as PPSSPP's
+dump work/elf/eboot.elf without its 340 trailing bytes) and sign() re-encrypts the patched ELF (tag D91605F0, as
+sign_np does). A PSP or Vita boots only the signed file.
+
+    python -X utf8 tools/eboot.py check      # assemble the patches against the original ELF, print the cave map
 """
 import os
 import struct
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,6 +41,9 @@ SEG0_OFF = 0xC0          # file offset of segment 0 (vaddr 0)
 NCELLS = 3 * 784
 SPACE = 1797             # the English space cell: tools/engfont.py FIRST (its CHARS start at ' ')
 CAVE_SIZE = 0x1000
+STR_ROOM = 0x100         # the cave's last bytes: strings that outgrew their slot (spill)
+ISO = ROOT / "rom" / "hayate_np.iso"
+EBOOT_PATH = "PSP_GAME/SYSDIR/EBOOT.BIN"
 POOL = int(os.environ.get("HNP_POOL", 160))   # dialogue window glyph sprites (JP: 96; a 3-line English page ~130)
 REL_TYPE = 0x700000A0
 SCE_ARENA = 0x20000      # script arena bytes (JP 0x10000); build checks every sce file + 0x44 fits
@@ -79,10 +94,95 @@ CAPS = {
 }
 
 
-def load():
-    if not ELF.is_file():
-        raise SystemExit(f"{ELF} missing: dump it with PPSSPP (docs/skill-gotchas.md, platform-psp.md EBOOT dump)")
-    return ELF.read_bytes()
+def _pyeboot(fn, data, *args):
+    import pyeboot
+    with tempfile.TemporaryDirectory() as d:
+        src, dst = os.path.join(d, "in.bin"), os.path.join(d, "out.bin")
+        with open(src, "wb") as f:
+            f.write(data)
+        fn(src, dst, *args)
+        with open(dst, "rb") as f:
+            return f.read()
+
+
+def decrypt(signed):
+    import pyeboot
+    return _pyeboot(pyeboot.decrypt, signed)
+
+
+def sign(elf):
+    """Plain ELF -> `~PSP` EBOOT.BIN; checked by decrypting it back."""
+    import pyeboot
+    out = _pyeboot(pyeboot.sign, elf, "1")
+    if out[:4] != b"~PSP" or decrypt(out) != bytes(elf):
+        raise RuntimeError("pyeboot.sign: not a ~PSP file that decrypts back to the ELF")
+    return out
+
+
+def load(iso=ISO):
+    """The original plain ELF, decrypted from the dump's EBOOT.BIN."""
+    import iso9660
+    with open(iso, "rb") as f:
+        sector, ln = {p.lstrip("/"): (s, n) for p, s, n, _ in iso9660.listing(f)}[EBOOT_PATH]
+        f.seek(sector * 2048)
+        signed = f.read(ln)
+    return decrypt(signed)
+
+
+WRITES = []      # (file offset, original bytes, new bytes, writer): every change the build makes to the ELF
+
+
+def put(elf, off, data, by, orig):
+    """elf[off:] = data, logged with orig's bytes there (orig: the clean original ELF, never the work buffer)."""
+    data = bytes(data)
+    WRITES.append((off, bytes(orig[off:off + len(data)]), data, by))
+    elf[off:off + len(data)] = data
+
+
+def writes_text():
+    return "".join(f"{o:X} {a.hex()} {b.hex()} {by}\n" for o, a, b, by in WRITES)
+
+
+def seg_vaddrs(elf):
+    phoff, = struct.unpack_from("<I", elf, 0x1C)
+    n, = struct.unpack_from("<H", elf, 0x2C)
+    return [struct.unpack_from("<8I", elf, phoff + 32 * k)[2] for k in range(n)]
+
+
+def pointer_words(elf, vaddr):
+    """File offsets of the R_MIPS_32 words that hold vaddr (relative to segment 0). Fails if a LO16 immediate
+    reaches it too (code that builds the address would bypass a repointed word)."""
+    segs = seg_vaddrs(elf)
+    out = []
+    lo = hi_lo(vaddr)[1] & 0xFFFF
+    for _, r_off, info in relocs(elf):
+        t, ofs_base, addr_base = info & 0xFF, info >> 8 & 0xFF, info >> 16 & 0xFF
+        at = SEG0_OFF + segs[ofs_base] + r_off
+        w, = struct.unpack_from("<I", elf, at)
+        if t == 2 and addr_base == 0 and w == vaddr:
+            out.append(at)
+        assert not (t == 6 and addr_base == 0 and w & 0xFFFF == lo and w >> 26 in (9, 13)), \
+            f"code at {at:#x} builds {vaddr:#x} with a lo16 immediate: cannot spill"
+    return out
+
+
+SPILL = {}       # patch() sets {"at": next free vaddr, "end": room end vaddr}
+
+
+def spill(elf, orig, slot, n, data, by):
+    """Move the string at file offset slot (n bytes with its NUL padding) to the string room: write data + NUL there,
+    repoint every word that held the slot's address, zero the slot."""
+    old = slot - SEG0_OFF
+    words = pointer_words(orig, old)
+    assert words, f"{slot:#x}: no R_MIPS_32 word points at it"
+    at = SPILL["at"]
+    blob = data + b"\0"
+    assert at + len(blob) <= SPILL["end"], f"{by}: string room full"
+    put(elf, SEG0_OFF + at, blob, by, orig)
+    SPILL["at"] = at + len(blob)
+    for w in words:
+        put(elf, w, struct.pack("<I", at), by + " ptr", orig)
+    put(elf, slot, b"\0" * n, by + " slot", orig)
 
 
 def sections(elf):
@@ -164,13 +264,16 @@ TABLE_ADDR = None
 def patch(elf, widths):
     """-> patched ELF bytes. widths: {cell: advance px} for the English cells (other cells keep the window's pitch)."""
     global TABLE_ADDR
+    clean = bytes(elf)
     elf = bytearray(elf)
+    WRITES.clear()
     term, start, end = cave(elf)
+    SPILL.update(at=end - STR_ROOM, end=end)
     # cut the frame list and silence relocations into the cut part
-    struct.pack_into("<I", elf, SEG0_OFF + term, 0)
+    put(elf, SEG0_OFF + term, bytes(4), "cave terminator", clean)
     for o, r_off, info in relocs(elf):
         if term <= r_off < end and info & 0xFF:
-            struct.pack_into("<I", elf, o + 4, info & ~0xFF)
+            put(elf, o + 4, struct.pack("<I", info & ~0xFF), "cave reloc off", clean)
     TABLE_ADDR = BASE + start
     table = bytearray(NCELLS)            # 0 = keep the window's pitch (JP cells)
     for c, w in widths.items():
@@ -195,7 +298,7 @@ def patch(elf, widths):
         body = body.replace("{done}", "done") + f"\ndone:\n j {back:#x}\n nop"
         code = asm(body, code_at)
         blob += code
-        elf[so:so + 4] = asm(f"j {code_at:#x}", site)
+        put(elf, so, asm(f"j {code_at:#x}", site), f"vwf hook {site:#x}", clean)
         code_at += len(code)
     # R1 word wrap (docs/re/vwf.md): an object with a wrap width (+0x60 > 0; the FA answer panel's description) breaks
     # the line at 0x08850D7C when (pen - line start) + pitch x scale passes it, glyph by glyph, mid-word in English.
@@ -250,7 +353,7 @@ def patch(elf, widths):
         j 0x08850D84
         add.s $f0, $f20, $f0
     """, code_at)
-    elf[so:so + 4] = asm(f"j {code_at:#x}", 0x08850D7C)
+    put(elf, so, asm(f"j {code_at:#x}", 0x08850D7C), "word wrap hook", clean)
     blob += code
     code_at += len(code)
     # dialogue window glyph pool (constructor 0x088C43xx): POOL sprites of 0x2A0 bytes instead of 0x60
@@ -302,7 +405,7 @@ def patch(elf, widths):
         """, code_at)
         so = SEG0_OFF + 0x088526A0 - BASE        # seh $s4, $a1 (MIPS32r2: keystone can't assemble it)
         assert bytes(elf[so:so + 4]) == struct.pack("<I", 0x7C05A620), elf[so:so + 4].hex()
-        elf[so:so + 4] = asm(f"j {code_at:#x}", 0x088526A0)
+        put(elf, so, asm(f"j {code_at:#x}", 0x088526A0), "caps hook", clean)
         blob += code
         code_at += len(code)
     # script arena (script manager +0x1350: base, capacity, used): one sce file + 0x44 must fit, 64 KB in JP. English
@@ -316,10 +419,9 @@ def patch(elf, widths):
         so = SEG0_OFF + site - BASE
         at = site - BASE if old.startswith("jal") else site
         assert bytes(elf[so:so + 4]) == asm(old, at), (hex(site), old, elf[so:so + 4].hex())
-        elf[so:so + 4] = asm(new, at)
-    assert BASE + start + len(blob) <= BASE + end, "cave full"
-    o = SEG0_OFF + start
-    elf[o:o + len(blob)] = blob
+        put(elf, so, asm(new, at), f"word {site:#x}", clean)
+    assert start + len(blob) <= end - STR_ROOM, "cave full"
+    put(elf, SEG0_OFF + start, blob, "cave code", clean)
     return bytes(elf)
 
 

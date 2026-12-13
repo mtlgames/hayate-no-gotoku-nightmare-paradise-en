@@ -2,12 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert and QA, not started (phase 6 done: all 17,223 entries in English, `batches.py lint` 0 problems,
-  every batch reviewed, story pass 27/27 chapters, `qa_gate.py check work/qa/story/manifest.tsv
-  work/qa/story/verdicts` exits 0, Critical/Important fixed; 410 Minor items open in docs/polish.md). Phase 5 width
-  gate: every group in docs/boxes.tsv measured in game with a shot,
-  `boxes.py work/text.tsv docs/boxes.tsv` exits 0, `fit.py check` 0 problems. Last builds: `build/hayate_np_en.iso`
-  (smoke ok), `build/marker.iso` (factor 1), `build/stress.iso` (`--marker 2.5`), `build/wrap.iso` (FA panel test).
+- **Phase:** 8. QA in the emulator, not started (phase 7 done: full build with every script/ entry, EBOOT strings, SFO
+  title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
+  `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
+  data.lba changed), `batches.py lint` 17,223 entries 0 problems, `fit.py check` 0. Phase 6: story pass 27/27, 410
+  Minor items open in docs/polish.md). Last builds: `build/hayate_np_en.iso` (full English, signed, smoke ok),
+  `build/marker.iso` (factor 1), `build/stress.iso` (`--marker 2.5`), `build/wrap.iso` (FA panel test): the last three
+  predate phase 7 (unsigned plain-ELF EBOOT).
 - **Done:**
   - Step 0: template wired, hooks (`core.hooksPath tools/hooks`), `tools/check.py`, PPSSPP v2.0 + xdelta3 in `tools/`,
     selfcheck passes (`--mash-key circle`), `tools/routes/boot.txt` reaches the title menu, smoke passes, guard canary blocked.
@@ -128,14 +129,31 @@ Updated at the end of every session. Keep it to what the next session needs; his
     "Y-Yes, Milady!" copied by dup_key onto は、はい！ answers to Maria/Isumi/Hinagiku, 0220.020, 0225.018, 0072.239,
     0074.210, 0380.031); sheets regenerated after review got `fixed` lines in verdicts/zz_regen.tsv.
     Lesson: a dup_key copy carries its first copy's address term into other scenes; check copies' context.
-  - Phase 7 notes: eboot.132684 (歩の夢, 11-byte slot) is "Ayumu Dream": relocate the string to say "Ayumu's Dream";
-    eboot.132588 / 0076.220 keep a trailing 　 (present now; edit tools strip it, so write it with `batches.py fix`).
-- **Next (phase 7):**
-  - Build with the full script (`build.py`), EBOOT/SFO strings inserted, eboot.132684 relocation, EBOOT signing;
-    regen states and visual QA tour; polish pass over docs/polish.md (Minor items) alongside.
-  - Button bars: the build must pad each English label to its JP label width (VWF moves labels off their icons):
-    implement in phase 7 insertion (fit.bar_labels gives the slots); `opt_value` budgets differ per row (45 px is the
-    smallest).
+  - eboot.132588 / 0076.220 keep a trailing 　 (edit tools strip it, so write it with `batches.py fix`).
+  - Phase 7 (insert and check):
+    - EBOOT: `eboot.load()` decrypts the dump's EBOOT.BIN with pyeboot (= work/elf/eboot.elf minus its 340 trailing
+      bytes; the build no longer needs the dumped ELF), `eboot.sign()` re-signs (`~PSP`, decrypt-back checked). The
+      67 UTF-8 strings go in through `text.eboot_patch(..., put=eboot.put, spill=eboot.spill)`. Every ELF write goes
+      through `eboot.put` -> `build/<stem>.eboot_writes.txt`.
+    - String room: the last 0x100 bytes of the .eh_frame cave (`eboot.STR_ROOM`). eboot.132684 "Ayumu's Dream" (slot
+      11 bytes) lives there: its one reader is the save-title pointer table at file 0x13A5A8 (R_MIPS_32 words, segment
+      1 relative); `pointer_words` repoints them and fails if a LO16 immediate builds the address. The entry's `max` in
+      script/eboot.json is now the room budget (31) so lint measures it.
+    - PARAM.SFO TITLE from script/sfo.json. Button bars: `fit.bar_pad` pads each label but the last to its JP width
+      (spaces, then 　 for whole 16 px: the bar glyph cap is 40; d0058-13.002 pads to 38). In game:
+      work/qa/warp/extras_sound_bgm/final.png, every label next to its icon.
+    - `tools/romcheck.py` + `tools/romdiff.py` (copied from the skill); `tools/check.py` now always runs
+      `batches.py lint` and `fit.py check`. Not covered by romcheck: what the sce/table edits do inside a changed file
+      (test_text roundtrips cover the format) and the archives' unchanged files only through the ISO file compare.
+- **Next (phase 8, QA in the emulator):**
+  - `tools/debug/regen.py --iso build/hayate_np_en.iso --jobs 4` (states + shots on the English build), then the
+    visual QA tour per `references/emulator-qa.md`: contact sheets per chapter, dialogue crops at `--zoom 2`,
+    read-only verdicts via the skill's `scripts/review_agent.py` (agent claude), `qa_gate.py check` exits 0.
+  - Graphics text (docs/re/graphics.md survey, D5): title logo, menu headers (サウンド鑑賞, キャラクター etc. still
+    JP in work/qa/warp/extras_sound_bgm/final.png), HUD, credits: redraw per `references/graphics.md`; then
+    `inkbox.py` on choice/centred boxes, stress saves, `textcover.py`.
+  - Polish pass over docs/polish.md (410 Minor items) alongside.
+  - `opt_value` budgets differ per row (45 px is the smallest).
   - Pause scenes' routes press Start at a fixed frame: on long text (stress build) they land mid-typing and miss the
     proof. Mash circle before Start in scenes.tsv when QA needs them on English builds.
   - Phase 6 notes: punctuation-only lines (~300, ………, ！？) need English punctuation (batches.py `needs_english`

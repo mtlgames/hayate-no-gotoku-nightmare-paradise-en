@@ -27,6 +27,27 @@ class WordWrap(unittest.TestCase):
         self.assertTrue(all(w <= 160 for w in px))
 
 
+class BarPad(unittest.TestCase):
+    def test_labels_reach_their_jp_width(self):
+        w = engfont.char_widths()
+        jp = "　　選択　　決定　　戻る"
+        out = fit.bar_pad(jp, "　　Pick　　OK　　Back", w)
+        labels = fit.bar_labels(out)
+        self.assertEqual([p for p, _ in labels], [2, 2, 2])
+        for _, lab in labels[:-1]:
+            self.assertLessEqual(abs(fit.measure(lab, w)[0][0] - 32), w[" "] // 2 + 1, lab)
+        self.assertEqual(labels[-1][1], "Back")             # the last label: no icon after it, no padding
+
+    def test_whole_cells_pad_with_a_full_width_space(self):
+        w = engfont.char_widths()
+        out = fit.bar_pad("キャラ変更　　戻る", "Hi　　Back", w)
+        self.assertIn("Hi ", out.replace("　　Back", ""))
+        self.assertEqual(out.count("　"), 2 + (80 - fit.measure("Hi", w)[0][0]) // 16)
+
+    def test_mismatched_runs_unchanged(self):
+        self.assertEqual(fit.bar_pad("　選択", "Pick", engfont.char_widths()), "Pick")
+
+
 class Groups(unittest.TestCase):
     def test_item_texts_have_their_extra_boxes(self):
         e = {"jp": "x", "id": "d0050-0.032"}

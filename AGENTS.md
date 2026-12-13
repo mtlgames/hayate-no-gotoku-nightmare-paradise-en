@@ -4,7 +4,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Commands (run from repo root)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone; pre-commit runs the check)
-- Build:    `python -X utf8 build.py` -> build/hayate_np_en.iso (checks the dump against `rom.sha1` first; needs the plain EBOOT `work/elf/eboot.elf`; `--marker` marker text, `--qa ID=TEXT` one-line overrides; edits go in `apply_edits`: font `tools/engfont.py`, code `tools/eboot.py`, text)
+- Build:    `python -X utf8 build.py` -> build/hayate_np_en.iso + `.eboot_writes.txt` (checks the dump against `rom.sha1` first; decrypts and re-signs EBOOT.BIN with pyeboot; `--marker` marker text, `--qa ID=TEXT` one-line overrides; edits go in `apply_edits`: font `tools/engfont.py`, code + EBOOT strings `tools/eboot.py` (every write through `eboot.put`), text, SFO title)
+- ROM check: `python -X utf8 tools/romcheck.py [ISO]` (file set, EBOOT write log via romdiff, archive leaves, SFO; tests/test_build.py runs it on a temp build)
 - Probe:    `python -X utf8 tools/debug/textprobe.py SCENE.. [--iso build/marker.iso]` (every text object drawn, + shots); fit lint `python -X utf8 tools/fit.py check`
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Text:     `python -X utf8 tools/text.py dump|check|speakers` (script/ JSON from the dump, never overwrites without `--force`; build inserts every non-empty `en`)

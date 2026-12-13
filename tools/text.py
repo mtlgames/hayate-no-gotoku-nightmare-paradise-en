@@ -397,16 +397,24 @@ def load_docs(root=SCRIPT):
             for p in sorted(root.rglob("*.json"))}
 
 
-def eboot_patch(elf, entries):
-    """elf with each (id, text) written into its NUL slot; ValueError when a text outgrows its slot."""
+def eboot_patch(elf, entries, orig=None, put=None, spill=None):
+    """elf with each (id, text) written into its NUL slot. A text that outgrows its slot goes to
+    spill(out, orig, slot offset, slot bytes, data, id) when given (tools/eboot.py: the string room), else
+    ValueError. put(out, off, data, id, orig) does each write (default: plain). orig: the clean original ELF (its slots
+    are the ids; default elf)."""
+    orig = elf if orig is None else orig
     out = bytearray(elf)
-    slots = {f"eboot.{o:06x}": (o, n) for o, n, _ in eboot_slots(elf)}
+    put = put or (lambda buf, off, data, by, _orig: buf.__setitem__(slice(off, off + len(data)), data))
+    slots = {f"eboot.{o:06x}": (o, n) for o, n, _ in eboot_slots(orig)}
     for eid, t in entries:
         o, n = slots[eid]
         b = t.encode("utf-8")
         if len(b) >= n:
-            raise ValueError(f"{eid}: {len(b)} bytes, slot holds {n - 1}")
-        out[o:o + n] = b + b"\0" * (n - len(b))
+            if spill is None:
+                raise ValueError(f"{eid}: {len(b)} bytes, slot holds {n - 1}")
+            spill(out, orig, o, n, b, eid)
+            continue
+        put(out, o, b + b"\0" * (n - len(b)), eid, orig)
     return bytes(out)
 
 

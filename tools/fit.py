@@ -147,6 +147,35 @@ def bar_problems(e, g, widths):
     return out
 
 
+def bar_ids(boxes=None):
+    """{entry id: glyph cap} of the button-bar strings (a group whose boxes.tsv note has `bar`)."""
+    boxes = boxes or read_boxes()
+    out = {}
+    for rel, i, e in entries():
+        for g in groups(rel, i, e):
+            b = boxes.get(g)
+            if b and "bar" in tags(b):
+                out[e["id"]] = int(b["glyphs"] or 0)
+    return out
+
+
+def bar_pad(jp, en, widths):
+    """The build's bar layout: each English label but the last gets padding to its JP label's width (16 px a JP
+    cell; ASCII spaces, then 　 for whole 16 px), so the labels after it stay next to their icons (the icons are drawn
+    at fixed x; VWF would pull them left).
+    A label wider than its slot gets none (bar_problems allows BAR_SLACK). en unchanged if its 　 runs differ."""
+    j, t = bar_labels(jp), bar_labels(en)
+    if [p for p, _ in j] != [p for p, _ in t]:
+        return en
+    out = []
+    for k, ((p, jl), (_, tl)) in enumerate(zip(j, t)):
+        if k < len(j) - 1:
+            gap = max(0, 16 * len(jl) - measure(tl, widths)[0][0])
+            tl += " " * round(gap % 16 / widths[" "]) + "　" * (gap // 16)   # 　: 16 px in one glyph (bar glyph cap)
+        out.append("　" * p + tl)
+    return "".join(out) + en[len(en.rstrip("　")):]
+
+
 def problems(boxes=None):
     boxes = boxes or read_boxes()
     widths = {ch: w for ch, w in engfont.char_widths().items()}

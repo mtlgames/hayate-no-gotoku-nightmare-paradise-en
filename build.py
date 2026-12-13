@@ -19,14 +19,17 @@ sys.path.insert(0, str(ROOT / "tools"))
 import check_rom  # noqa: E402
 import eboot  # noqa: E402
 import engfont  # noqa: E402
+import fit  # noqa: E402
 import iso9660  # noqa: E402
 import lba  # noqa: E402
 import marker as marker_mod  # noqa: E402
+import sfo  # noqa: E402
 import text  # noqa: E402
 
 ORIG = ROOT / "rom" / "hayate_np.iso"
 OUT = ROOT / "build" / "hayate_np_en.iso"
-EBOOT_PATH = "PSP_GAME/SYSDIR/EBOOT.BIN"
+EBOOT_PATH = eboot.EBOOT_PATH
+SFO_PATH = "PSP_GAME/PARAM.SFO"
 
 
 def reader(iso):
@@ -42,14 +45,32 @@ def reader(iso):
     return read
 
 
+def bar_padded(base):
+    """pick wrapper: button-bar strings get their labels padded to the JP label widths (fit.bar_pad)."""
+    bars, cw = fit.bar_ids(), engfont.char_widths()
+
+    def pick(e):
+        t = base(e)
+        if t is None or e["id"] not in bars:
+            return t
+        t = fit.bar_pad(e["jp"], t, cw)
+        cap = bars[e["id"]]
+        assert not cap or len(t.replace("\n", "")) <= cap, f"{e['id']}: padded bar {len(t)} glyphs, cap {cap}"
+        return t
+    return pick
+
+
 def apply_edits(cmn, archives, marker=None, qa=None):
-    """Edit the unpacked files in place; return (cmn bytes, names of the archives changed, EBOOT ELF bytes).
-    Font: the English glyph set in every style (tools/engfont.py). EBOOT: the VWF hooks (tools/eboot.py), plain ELF
-    for now (signing: phase 7). Text: every script/ entry with a non-empty `en`, or with `marker` (a width factor)
-    every entry as marker text (tools/marker.py). The EBOOT strings wait for phase 7."""
+    """Edit the unpacked files in place; return (cmn bytes, names of the archives changed, plain EBOOT ELF bytes,
+    PARAM.SFO TITLE or None). Font: the English glyph set in every style (tools/engfont.py). EBOOT: the VWF hooks
+    (tools/eboot.py) and the UTF-8 strings (script/eboot.json; too long for a slot: eboot.spill), every write logged in
+    eboot.WRITES. Text: every script/ entry with a non-empty `en`, or with `marker` (a width factor) every game-text
+    entry as marker text (tools/marker.py; EBOOT and SFO strings stay English there)."""
     widths = engfont.apply(archives["data"])
     codec = text.Codec(lang="en")
     base = (lambda e: e.get("en") or None) if marker is None else marker_mod.pick_factory(widths, codec.enc, marker)
+    if marker is None:
+        base = bar_padded(base)
     qa = qa or {}
     only = os.environ.get("HNP_ONLY", "")     # bisecting: only entries whose id starts with one of these (comma list)
     keep = (lambda e: True) if not only else (lambda e: e["id"].startswith(tuple(only.split(","))))
@@ -60,7 +81,13 @@ def apply_edits(cmn, archives, marker=None, qa=None):
         if rel.startswith("sce/"):
             n = len(archives["data"][int(doc["source"].split("/")[1])])
             assert n + 0x44 <= eboot.SCE_ARENA, f"{rel}: {n} bytes, script arena {eboot.SCE_ARENA:#x}"
-    return cmn, changed | {"data"}, eboot.patch(eboot.load(), widths)
+    sys_pick = lambda e: qa.get(e["id"], (e.get("en") or None) if keep(e) else None)  # noqa: E731
+    orig_elf = eboot.load()
+    elf = eboot.patch(orig_elf, widths)
+    strings = [(e["id"], t) for e in docs["eboot.json"]["entries"] if (t := sys_pick(e)) is not None]
+    elf = text.eboot_patch(elf, strings, orig=orig_elf, put=eboot.put, spill=eboot.spill)
+    title = sys_pick(docs["sfo.json"]["entries"][0])
+    return cmn, changed | {"data"}, elf, title
 
 
 def build(out=OUT, repack_all=False, iso=ORIG, edits=True, marker=None, qa=None):
@@ -68,20 +95,28 @@ def build(out=OUT, repack_all=False, iso=ORIG, edits=True, marker=None, qa=None)
     read = reader(iso)
     cmn = read("cmn.bin")
     archives = lba.files(read=read)
-    elf = None
+    elf = title = None
     if edits:
-        cmn, changed, elf = apply_edits(cmn, archives, marker, qa)
+        cmn, changed, elf, title = apply_edits(cmn, archives, marker, qa)
     else:
         changed = set()
     names = set(lba.ARCHIVES) if repack_all else changed - {"cmn"}  # "cmn": only cmn.bin's own text changed
     repl = lba.pack(cmn, {n: archives[n] for n in names})
     if not repack_all and not changed:
         repl.pop(lba.ISO_DATA + "cmn.bin")
-    if elf is not None:
-        repl[EBOOT_PATH] = elf
     out.parent.mkdir(parents=True, exist_ok=True)
+    if elf is not None:
+        repl[EBOOT_PATH] = eboot.sign(elf)
+        writes_log(out).write_text(eboot.writes_text(), encoding="utf-8")
+    if title is not None:
+        repl[SFO_PATH] = sfo.set_str(text.iso_file(SFO_PATH, iso), "TITLE", title)
     iso9660.patch(str(iso), str(out), repl)
     return sorted(repl)
+
+
+def writes_log(out):
+    """The EBOOT write log saved next to a built image (tools/romcheck.py reads it)."""
+    return out.with_name(out.stem + ".eboot_writes.txt")
 
 
 def sha1(path):
