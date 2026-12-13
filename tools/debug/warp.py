@@ -10,6 +10,7 @@ A scene (tools/debug/scenes.tsv row) is: setup, route, frames, proof.
            title      boot to the title menu (tools/routes/boot.txt); every setup starts with it
            extras     during boot, set the system data's clear flag (+0x80) and every open flag (+0x28..+0x7F):
                       title menu gets おまけ, every CG / story / animation / sound entry is open
+           fast       text speed Fast (system data +0x18: 0 Slow, 1 Mid, 2 Fast; options > Text Speed)
            sce:N      はじめから, and the game's first script load (data.lba 0089, the prologue) becomes file N:
                       the game sets N up as it does the prologue (room, then the script from entry 0)
            items      every item of every book owned (pause menu > アイテム lists them all)
@@ -100,6 +101,8 @@ def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='
             d = s.r32(SYS_DATA)
             s.write(d + 0x28, b'\xff' * 0x58)
             s.w32(d + 0x80, 1)
+        if 'fast' in setup:
+            s.w8(s.r32(SYS_DATA) + 0x18, 2)
         s.route(BOOT_B)
         if target is not None:
             want = sce_header(target)
