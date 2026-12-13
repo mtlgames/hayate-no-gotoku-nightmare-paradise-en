@@ -14,7 +14,10 @@ A scene (tools/debug/scenes.tsv row) is: setup, route, frames, proof.
            sce:N      はじめから, and the game's first script load (data.lba 0089, the prologue) becomes file N:
                       the game sets N up as it does the prologue (room, then the script from entry 0)
            items      every item of every book owned (pause menu > アイテム lists them all)
+           tab:N      the item/keyword table load (data.lba 0050) becomes file N (51-56: dream books 1-6)
            pc:OFF     continue the script at file offset OFF (hex, an instruction start) right after the load
+           entry:K    continue at the script's entry K, read from the loaded script's own header (works on any
+                      build: pc: maps JP offsets by their bytes, which fails where English moved the code's operands)
            pclate:OFF the same at the route's '|' (after its first part: the room has loaded by then)
            jumplate:F:E  at the route's '|', queue a script jump to file F entry E (manager +0x1538/+0x1534, state
                       2, what sceJump 0x088A1608 does): takes in a dungeon's look mode (pointer), not in the
@@ -48,6 +51,7 @@ SCE_LOAD = 0x088AC2B8
 SCE_MGR = 0x089FBDF4
 SYS_DATA = 0x089FBDE0
 PROLOGUE = 89
+TABLES = 50     # data.lba 0050: the real world's item/keyword table; 0051-0056 = dream books 1-6
 SCE_DIR = os.path.join(ROOT, 'work', 'lba', 'data')
 SCENES = os.path.join(HERE, 'scenes.tsv')
 BOOT_A = '900 -;10 circle;590 -'          # boot.txt up to the logo (system data is loaded by then)
@@ -119,6 +123,12 @@ def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='
     for addr, fn in hooks:
         s.on_exec(addr, fn)
     swapped = []
+    tab = next((int(x[4:]) for x in setup if x.startswith('tab:')), None)
+    if tab is not None:     # tab:N: the item/keyword table load (data.lba 0050, the real world's) becomes file N
+        def on_tab(s, r):   # (51-56 = the dream books' tables, loaded otherwise only on entering that dream)
+            if r['a2'] == 1 and r['a3'] == TABLES:
+                s.set_reg('a3', tab)
+        s.on_exec(LOADER, on_tab)
 
     def on_load(s, r):      # at SCE_LOAD: s1 = a2 = the data.lba file the script manager loads
         if r['s1'] == PROLOGUE and not swapped:
@@ -152,6 +162,13 @@ def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='
                 th = s.r32(s.r32(SCE_MGR) + 0x10)
                 base = s.r32(th + 0x18)
                 s.w32(th + 0x28, base + map_pc(s, target, int(x[3:], 16), base))
+            if x.startswith('entry:'):   # continue at script entry K: table[K] + 2 of the loaded script's header
+                th = s.r32(s.r32(SCE_MGR) + 0x10)   # (header +8 entry count, table at 0x20; the build relocates it)
+                base = s.r32(th + 0x18)
+                k = int(x[6:])
+                if not k < s.r32(base + 8):
+                    raise SystemExit(f'entry:{k}: the loaded script has {s.r32(base + 8)} entries')
+                s.w32(th + 0x28, base + s.r32(base + 0x20 + 4 * k) + 2)
         g = s.r32(SYS_DATA) + 0x484
         for x in setup:
             if x.startswith('book:'):   # current book (0 = the real world, 1-6 the dreams)

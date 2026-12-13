@@ -307,9 +307,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     entry count, table at 0x20) into dirs NNNNeKK; `--list` prints the jobs. 1,187 entry jobs hold 9,070 messages
     that the entry-0 tour never shows (hub talks 0087/0090-0095, look-mode branches). Test (0087:31, 0091:e, 0120:2):
     all ran, 62/64 .. all target messages shown (cover log). These messages have had no visual QA yet.
-  - **Running now:** build 167e3b14 (polish text; smoke ok): `tour.py --entries --iso build/hayate_np_en.iso --out
-    work/qa/cover/tour_r4 --jobs 6 --cover` (1,536 jobs, log work/qa/tour_r4.log), and the JP twin of the entries
-    (`tour.py 72-420:e --iso rom/hayate_np.iso --out work/qa/tour_jp_dlg --jobs 5`, log work/qa/tour_jp_entries.log).
+  - **Round 4 tour** (build 167e3b14): `tour.py --entries --cover` into work/qa/cover/tour_r4 (logs
+    work/qa/tour_r4.log, r4c.log; r4b died on a locked log.txt, its jobs ran unprinted: judge by final.png). JP twin
+    of the entries done (work/qa/tour_jp_dlg, 221 stops = the same \clearbook/ending stops). 258 English entry jobs
+    failed `pc:` (map_pc finds the JP bytes only where English didn't move the operands): new warp setup
+    `entry:K` reads entry K from the loaded script's own header; tour.py uses it. `tour.py --skip LOG` resumes.
+    Dream item/keyword tables: new warp setup `tab:N` swaps the table load (data 0050 -> 005N; `book:N` alone kept
+    the real-world table), cover_scenes rows use it: d0051-0056 all shown (work/qa/cover/scenes_r5).
     Place names now count: cover.py hooks the 0x80C/0x804 op handlers (test 0116: n00-n03 logged).
   - **Next:** after it: the JP twin of the entry jobs (`tour.py 72-420:e --iso rom/hayate_np.iso --out
     work/qa/tour_jp_dlg --jobs 6`: `A-B:e` runs only the entries), copy tour_r4 sheets into work/qa/tour/sheets, `--mash 70` set into sheets_m70,

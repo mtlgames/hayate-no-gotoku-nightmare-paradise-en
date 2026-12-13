@@ -87,16 +87,20 @@ def one(iso, out, job, mash, sheets_only, strings=None):
         frames, setup = (messages(n) + 8) * mash, f'fast,sce:{n}'
     else:
         pc, ids = job[2]
-        frames, setup = (len(ids) + 8) * mash, f'fast,sce:{n},pc:{pc:x}'
+        frames, setup = (len(ids) + 8) * mash, f'fast,sce:{n},entry:{k}'
     code, msg = 0, 'sheets only'
     if not sheets_only:
         d = os.path.join(out, key)
         for attempt in range(3):   # PPSSPPHeadless can fail to start under load (0xC0000142)
             lg = None
             if strings:            # --cover: text coverage log (tools/debug/cover.py)
-                if os.path.exists(os.path.join(d, 'log.txt')):
-                    os.remove(os.path.join(d, 'log.txt'))
-                lg = cover.Logger(strings, os.path.join(d, 'log.txt'))
+                try:
+                    if os.path.exists(os.path.join(d, 'log.txt')):
+                        os.remove(os.path.join(d, 'log.txt'))
+                    lg = cover.Logger(strings, os.path.join(d, 'log.txt'))
+                except OSError as e:   # a log still held open (an earlier run's process): this job fails
+                    code, msg = 3, f'cover log: {e}'
+                    break
             try:
                 code, msg = warp.run_scene(iso, d, setup, frames=frames, mash=mash, shot_every=mash,
                                            hooks=lg.hooks() if lg else ())
@@ -144,8 +148,16 @@ def main(argv=None):
     ap.add_argument('--entries', action='store_true',
                     help='also run every script entry >= 1 that holds messages (dirs NNNNeKK: warp sce:N,pc:<entry>)')
     ap.add_argument('--list', action='store_true', help='print the jobs (file, entry, pc, messages) and stop')
+    ap.add_argument('--skip', metavar='LOG', action='append', default=[],
+                    help='skip jobs a tour log already lists as finished (resume an interrupted tour)')
     a = ap.parse_args(argv)
     jobs = parse(a.files, a.entries)
+    done = set()
+    for p in a.skip:
+        with open(p, encoding='utf-8') as f:
+            done |= {ln.split('\t', 1)[0] for ln in f if '\t' in ln}
+    if done:
+        jobs = [j for j in jobs if name(*j[:2]) not in done]
     if a.list:
         for j in jobs:
             print(name(*j[:2]), f'{j[2][0]:x}\t{len(j[2][1])}\t{j[2][1][0]}' if len(j) > 2 else 'entry 0', sep='\t')

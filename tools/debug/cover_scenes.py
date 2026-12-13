@@ -3,8 +3,10 @@ D = lambda n, step='8 down;24 -': ';'.join([step] * n)
 OPEN = '10 down;30 -;10 down;30 -;10 down;30 -;10 circle;300 -'
 rows = []
 for b in range(0, 7):
-    # a dream's item/keyword tables load only inside it: book N from a dream script (sce:96, as items_bookN)
-    setup, pre = ((f'fast,sce:96,book:{b},items', '320 -;10 start;120 -;') if b else ('sce:87,items', '200 -;10 start;120 -;'))
+    # a dream's item/keyword tables load only on entering it: book N from a dream script (sce:96, as items_bookN)
+    # with tab:5N swapping the table load (book:N alone shows the real world's table, data 0050)
+    setup, pre = ((f'fast,sce:96,book:{b},tab:{50 + b},items', '320 -;10 start;120 -;') if b
+                  else ('sce:87,items', '200 -;10 start;120 -;'))
     rows.append((f'cov_items_b{b}', setup, pre + '10 circle;180 -;' + D(90, '8 down;40 -'),
                  '30', '0', '', f'scroll the item list of book {b}: every name + description'))
     rows.append((f'cov_kw_b{b}', setup, pre + '10 down;20 -;10 circle;180 -;' + D(90, '8 down;40 -'),
