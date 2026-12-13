@@ -5,7 +5,9 @@ Two sources, one id space (`strings.tsv` = id<TAB>hex address, written per build
          start - 8; the thread PC +0x28 sat on an earlier op on every call seen). The loaded file is told by its header
          (first 0x20 bytes: not touched by the rebuild), the message by the range of its text in the *built* image's
          sce file. Address = file << 20 | text start.
-  R1     every other string the game draws (place names, string tables, cmn.bin sub 5): the R1 renderer 0x08850CC0 at
+  place  sce place names (ops 0x80C / 0x804): their op handlers 0x088B3234 / 0x088B2A90 (the banner is not drawn
+         by R1), matched by text start in the built file to the place entry's R1-style address below.
+  R1     every other string the game draws (string tables, cmn.bin sub 5): the R1 renderer 0x08850CC0 at
          a line's first glyph; the line is decoded and matched by its text (whitespace dropped) against the first
          line of each entry's English. Address = 0x80000000 + entry index. Duplicate first lines cover each other.
 The EBOOT strings are drawn by the PSP system dialogs (PPSSPP), not by R1: list them in docs/text_unshown.tsv.
@@ -33,6 +35,8 @@ import lba  # noqa: E402
 import text  # noqa: E402
 
 MSG_OP = 0x088B1168
+PLACE_80C = 0x088B3234   # script op handlers, a0 = script thread (dispatcher 0x088B4034 / 0x088B4370)
+PLACE_804 = 0x088B2A90
 R1 = 0x08850CC0
 R1_BASE = 0x80000000
 CODEC = text.Codec(lang='en')
@@ -74,6 +78,7 @@ class Strings:
             spans.sort()
             self.msgs[bytes(d[:0x20])] = (i, [s[0] for s in spans], spans)
         self.lines = {}                    # normalized first line -> [address]
+        addr = {}
         k = 0
         for rel, doc in docs.items():
             if rel in ('eboot.json', 'sfo.json'):
@@ -88,6 +93,17 @@ class Strings:
                 k += 1
                 self.rows.append((e['id'], a))
                 self.lines.setdefault(key, []).append(a)
+                addr[e['id']] = a
+        # place names (ops 0x80C / 0x804) by their text start in the built sce file: the banner is not drawn by R1
+        self.places = {}                   # header bytes -> [(text start, address)]
+        for rel, doc in docs.items():
+            if rel.startswith('sce/'):
+                i = int(doc['source'].split('/')[1])
+                d = data[i]
+                ps = [(e['start'], addr[e['id']]) for e in text.sce_slots(CODEC, d, f'{i:04d}')
+                      if e['form'] == 'place' and e['id'] in addr]
+                if ps:
+                    self.places[bytes(d[:0x20])] = ps
 
     def write(self, path):
         os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
@@ -133,8 +149,18 @@ class Logger:
         for a in self.s.lines.get(norm(line_at(s, ptr)), ()):
             self.emit(a)
 
+    def on_place(self, s, r):
+        """Place-name op handlers (0x80C: text at the thread PC; 0x804: one word, then text): the entry whose text
+        starts within 8 bytes after the PC."""
+        th = r['a0']
+        base, pc = s.r32(th + 0x18), s.r32(th + 0x28)
+        for start, a in self.s.places.get(bytes(s.mem(base, 0x20)), ()):
+            if 0 <= start - (pc - base) <= 8:
+                self.emit(a)
+                return
+
     def hooks(self):
-        return [(MSG_OP, self.on_msg), (R1, self.on_r1)]
+        return [(MSG_OP, self.on_msg), (R1, self.on_r1), (PLACE_80C, self.on_place), (PLACE_804, self.on_place)]
 
     def close(self):
         self.f.close()
