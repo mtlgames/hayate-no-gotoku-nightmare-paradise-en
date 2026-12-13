@@ -34,7 +34,7 @@ import romdiff  # noqa: E402
 import sfo  # noqa: E402
 import text  # noqa: E402
 
-ARCHES = sorted({"data"} | {gfx.locate(n)[0] for n in gfx.SPECS})    # archives the build may change
+ARCHES = sorted({"data"} | {t[0] for t in gfx.targets()})    # archives the build may change
 CHANGED_OK = {build.EBOOT_PATH, build.SFO_PATH, lba.ISO_DATA + "cmn.bin"} | {lba.ISO_DATA + a + ".lba" for a in ARCHES}
 
 
@@ -53,8 +53,7 @@ def read_file(path, where):
 def allowed_gfx(arch):
     """{file index: None or set of PAC subs} the lettered textures (gfx.SPECS) of one archive."""
     out = {}
-    for name in gfx.SPECS:
-        a, f, sub, _ = gfx.locate(name)
+    for a, f, sub in gfx.targets():
         if a != arch:
             continue
         if sub is None:

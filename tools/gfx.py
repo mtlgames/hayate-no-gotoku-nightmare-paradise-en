@@ -32,6 +32,42 @@ PLATE = [{"rect": (0, 24 * i, 128, 24), "text": t, "size": 16 if len(t) < 10 els
 
 SPECS = {f"data_{n:04d}_000_0": PLATE for n in range(13, 20)}
 
+# Title menu (data 0003 sub 0 image 0, layout in sub 1). Grey labels: one 88x24 rect each. Yellow (selected) labels:
+# one 24x24 cell per JP glyph, drawn 17 px apart (layout x -160 + 17k); つづきから reused はじめから's か/ら cells,
+# so PATCHES points Continue's か/ら records (static, selected, and the selected bounce frames: layout sub 1 offsets
+# below) at free cells (328,112) and (328,160).
+TITLE_MENU = [("New Game", (0, 144), [(208, 112), (232, 112), (256, 112), (280, 112), (304, 112)]),
+              ("Continue", (0, 168), [(208, 136), (232, 136), (256, 136), (328, 112), (328, 160)]),
+              ("Options", (88, 144), [(208, 160), (232, 160), (256, 160), (280, 160), (304, 160)]),
+              ("Extras", (88, 168), [(280, 136), (304, 136), (328, 136)])]
+for _n in (3, 4):  # data 0004 = the same title PAC (subs 0-8 identical)
+    SPECS[f"data_{_n:04d}_000_0"] = (
+        [{"rect": (x, y, 88, 24), "text": t, "size": 15, "align": "left"} for t, (x, y), _ in TITLE_MENU]
+        + [{"cells": c, "text": t, "size": 16, "pitch": 17, "start": 4} for t, _, c in TITLE_MENU])
+
+
+def _uv_rect(x, y, w=24, h=24, tw=512, th=256):
+    """A layout record's 8 UV floats (4 corners) for a texture rect."""
+    import struct
+    u0, u1, v0, v1 = x / tw, (x + w) / tw, y / th, (y + h) / th
+    return struct.pack("<8f", u0, v0, u1, v0, u0, v1, u1, v1)
+
+
+# Layout patches: name archive_file_sub -> [(offset in the sub, old bytes, new bytes)].
+_CONT_KA = [0x8e0, 0x16d0] + list(range(0x2eb0, 0x3e71, 0x240))
+PATCHES = {f"data_{_n:04d}_001": [(o + d, _uv_rect(*old), _uv_rect(*new)) for o in _CONT_KA
+                                  for d, old, new in ((0, (280, 112), (328, 112)), (0x70, (304, 112), (328, 160)))]
+           for _n in (3, 4)}
+
+
+def targets():
+    """Every (archive, file, sub or None) the build changes here: SPECS textures and PATCHES layouts."""
+    out = {locate(n)[:3] for n in SPECS}
+    for n in PATCHES:
+        a, f, s = n.split("_")
+        out.add((a, int(f), int(s)))
+    return sorted(out, key=str)
+
 
 def locate(name):
     """-> (archive, file index, PAC sub or None, image index)."""
@@ -78,7 +114,58 @@ def _ring(cov_hi_shape_cov, r):
     return out
 
 
+def _cell_layout(spec, ch):
+    """Glyph cells drawn `pitch` px apart: give each letter to the one cell whose window holds its whole ink
+    (+ the outline ring), moving a letter right to the next cell start when none does. -> per cell coverage."""
+    size, text, pitch, n = spec["size"], spec["text"], spec["pitch"], len(spec["cells"])
+    cw, r = spec.get("cw", 24), spec.get("ring", 1)
+    font = ImageFont.truetype(str(FONT[spec.get("weight", "bold")]), size * OVER)
+
+    def place(start, track):
+        x, placed = float(start), [[] for _ in range(n)]
+        for c in text:
+            if c != " ":
+                l, _, rr, _ = (v / OVER for v in font.getbbox(c))
+                a, b = x + l - r, x + rr + r
+                k = next((k for k in range(n) if pitch * k <= a and b <= pitch * k + cw), None)
+                if k is None:
+                    return None
+                placed[k].append((c, x - pitch * k))
+            x += font.getlength(c) / OVER + track
+        return placed
+
+    # the smallest even letter spacing change (then the start nearest the wanted one) that fits every letter
+    tries = sorted(((abs(t), abs(s - spec.get("start", 2)), s, t) for t in np.arange(-1.5, 4.01, 0.25)
+                    for s in np.arange(0, 9, 0.5)))
+    placed = next((p for *_, s, t in tries if (p := place(s, t))), None)
+    if placed is None:
+        raise ValueError(f"{text!r} does not fit {n} cells at {size} px")
+    out = []
+    for chars in placed:
+        im = Image.new("L", (cw * OVER, ch * OVER), 0)
+        for c, cx in chars:
+            ImageDraw.Draw(im).text((cx * OVER, ch * OVER / 2 + spec.get("dy", 0) * OVER), c, font=font, fill=255,
+                                    anchor="lm")
+        out.append(np.asarray(im, dtype=np.float32).reshape(ch, OVER, cw, OVER).mean(axis=(1, 3)) / 255)
+    return out
+
+
 def letter(pal, idx, w, spec):
+    """Letter spec's rect, or each of its glyph cells (`cells`: see _cell_layout)."""
+    if not spec.get("cells"):
+        return _letter_rect(pal, idx, w, spec)
+    cw, ch = spec.get("cw", 24), spec.get("ch", 24)
+    full = np.frombuffer(bytes(idx), dtype=np.uint8).reshape(-1, w)
+    used = np.unique(np.concatenate([full[y:y + ch, x:x + cw].reshape(-1) for x, y in spec["cells"]]))
+    lum = {i: sum(pal[i][:3]) for i in used if pal[i][3] > 200}     # colours from the JP cells, not per cell
+    fill, edge = pal[max(lum, key=lum.get)], pal[min(lum, key=lum.get)]
+    for (cx, cy), cov in zip(spec["cells"], _cell_layout(spec, ch)):
+        idx = _letter_rect(pal, idx, w, dict(spec, rect=(cx, cy, cw, ch), cov=cov, cells=None,
+                                             fill=spec.get("fill") or fill, outline=spec.get("outline") or edge))
+    return idx
+
+
+def _letter_rect(pal, idx, w, spec):
     """Clear spec's rect (the background index: the rect's most common index at its border) and letter its text."""
     x0, y0, rw, rh = spec["rect"]
     full = np.frombuffer(bytes(idx), dtype=np.uint8).reshape(-1, w).copy()
@@ -89,10 +176,12 @@ def letter(pal, idx, w, spec):
     lum = {i: sum(pal[i][:3]) for i in opaque}
     fill = np.array(spec.get("fill") or pal[max(lum, key=lum.get)], dtype=np.float32)
     edge = np.array(spec.get("outline") or pal[min(lum, key=lum.get)], dtype=np.float32)
-    border = np.concatenate([box[0], box[-1], box[:, 0], box[:, -1]])
+    border =np.concatenate([box[0], box[-1], box[:, 0], box[:, -1]])
     bg = np.bincount(border).argmax()
-    cov, _ = _coverage(spec["size"], spec["text"], spec.get("weight", "bold"), rw, rh, spec.get("align", "center"),
-                       spec.get("dx", 0), spec.get("dy", 0))
+    cov = spec.get("cov")
+    if cov is None:
+        cov, _ = _coverage(spec["size"], spec["text"], spec.get("weight", "bold"), rw, rh,
+                           spec.get("align", "center"), spec.get("dx", 0), spec.get("dy", 0))
     ring = _ring(cov, spec.get("ring", 1)) if spec.get("ring", 1) else cov
     a_fill, a_ring = cov, ring * (1 - cov)
     alpha = a_fill + a_ring
@@ -132,6 +221,15 @@ def apply(archives):
     for name, specs in SPECS.items():
         put_tth(archives, name, edit(get_tth(archives, name), locate(name)[3], specs))
         changed.add(locate(name)[0])
+    for name, edits in PATCHES.items():
+        a, f, s = name.split("_")
+        tex = f"{name}_0"                               # locate() form: archive_file_sub_image
+        d = bytearray(get_tth(archives, tex))
+        for off, old, new in edits:
+            assert d[off:off + len(old)] == old, f"{name} +{off:#x}: not the expected bytes"
+            d[off:off + len(new)] = new
+        put_tth(archives, tex, bytes(d))
+        changed.add(a)
     return changed
 
 
