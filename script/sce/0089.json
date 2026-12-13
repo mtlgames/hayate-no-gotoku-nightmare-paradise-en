@@ -153,7 +153,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "そうですね、\nまさか三千院家のお屋敷に\nこんな書庫があったなんて……。",
-   "en": "It really is. Who'd have thought the\nSanzenin mansion had a library like this..."
+   "en": "It really is. Who'd have\nthought the Sanzenin mansion\nhad a library like this..."
   },
   {
    "id": "0089.020",
@@ -185,7 +185,7 @@
    "speaker": "Maria",
    "voice": 374,
    "jp": "敷地内に造られたまま\n忘れ去られた建物や部屋が\n数多くあるんですよ。",
-   "en": "so the grounds are full of buildings and\nrooms that were built and then forgotten."
+   "en": "so the grounds are full of\nbuildings and rooms that were\nbuilt and then forgotten."
   },
   {
    "id": "0089.024",
@@ -938,7 +938,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "今のお嬢様……ですよね？",
-   "en": "That was Milady... wasn't it?"
+   "en": "That was milady... wasn't it?"
   },
   {
    "id": "0089.121",
@@ -959,7 +959,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "と、とにかく……\nお嬢様を……",
-   "en": "A-Anyway... I'd better go after Milady..."
+   "en": "A-Anyway... I'd better go after milady..."
   },
   {
    "id": "0089.124",
@@ -1046,7 +1046,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あの……。\nお嬢様のお友達ですか？",
-   "en": "Um... Are you a friend of Milady's?"
+   "en": "Um... Are you a friend of milady's?"
   },
   {
    "id": "0089.136",

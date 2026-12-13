@@ -127,7 +127,7 @@
    "speaker": "Hinagiku",
    "voice": 7125,
    "jp": "この中央の道は、他の道と比べると\nほんの少しだけ幅が広いわ。\nきっと、この道が正しいのよ。",
-   "en": "The center path is just a tiny bit wider\nthan the others. I'm sure it's the right one."
+   "en": "The center path is just a tiny\nbit wider than the others.\nI'm sure it's the right one."
   },
   {
    "id": "0411.016",
@@ -397,7 +397,7 @@
    "speaker": "Maria",
    "voice": 7137,
    "jp": "皆さん、どうぞ右の道へ。\n私は一人だけで\n中央の通路を進みます。",
-   "en": "All of you, please take the right path. I'll\ngo down the center passage all by myself."
+   "en": "All of you, please take the\nright path. I'll go down the\ncenter passage all by myself."
   },
   {
    "id": "0411.050",
@@ -413,7 +413,7 @@
    "speaker": "Hayate",
    "voice": 7115,
    "jp": "一人で遺跡をうろつくなんて\n危険すぎますよ！\nどうしてそんなことを……。",
-   "en": "Wandering around the ruins alone is way\ntoo dangerous! Why would you do that...?"
+   "en": "Wandering around the ruins\nalone is way too dangerous!\nWhy would you do that...?"
   },
   {
    "id": "0411.052",

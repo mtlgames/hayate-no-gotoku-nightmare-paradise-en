@@ -6,14 +6,14 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とりあえず、お嬢様の件は\nあの作戦が上手くいってくれれば……）",
-   "en": "(As for Milady... I just hope\nthat plan works out...)"
+   "en": "(As for milady... I just hope\nthat plan works out...)"
   },
   {
    "id": "0220.001",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はぁ……でも\n本当にお嬢様はやる気になって\nくれるんでしょうか……",
-   "en": "Sigh... But will Milady really\nget fired up about this?"
+   "en": "Sigh... But will milady really\nget fired up about this?"
   },
   {
    "id": "0220.002",
@@ -333,7 +333,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ヒナギクさんと、毎日テニスの練習か…\nけ…結構、大変そうだなあ……）",
-   "en": "(Tennis practice with Hinagiku-san every\nday, huh... Th-That sounds pretty rough...)"
+   "en": "(Tennis practice with\nHinagiku-san every day, huh...\nTh-That sounds pretty rough...)"
   }
  ]
 }

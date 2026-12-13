@@ -181,16 +181,18 @@ def _widths():
 
 def autowrap(entry, en):
     """Dialogue (box msg) is pre-wrapped (the window has no auto-wrap): a line wider than the box is broken at word
-    ends here, greedily; the translator's own \\n stay. check and merge run the wrapped text."""
+    ends here, greedily; the translator's own \\n stay. Line 1 gets the box's line_max, later lines its `rest` budget
+    (the moon ornament, docs/boxes.tsv). check and merge run the wrapped text."""
     if entry.get("box") != "msg":
         return en
-    lim, w = int(_boxes()["msg"]["line_max"]), _widths()
+    b, w = _boxes()["msg"], _widths()
+    first, rest = pxfit.line_limit(b, 0), pxfit.line_limit(b, 1)
 
-    def greedy(para, limit):
+    def greedy(para, top, l1, l2):
         rows, cur = [], ""
         for word in para.split(" "):
             trial = f"{cur} {word}" if cur else word
-            if cur and pxfit.measure(trial, w)[0][0] > limit:
+            if cur and pxfit.measure(trial, w)[0][0] > (l1 if top and not rows else l2):
                 rows.append(cur)
                 cur = word
             else:
@@ -199,18 +201,19 @@ def autowrap(entry, en):
 
     out = []
     for para in en.split(NEWLINE):
-        if pxfit.measure(para, w)[0][0] <= lim:
+        top = not out
+        if pxfit.measure(para, w)[0][0] <= (first if top else rest):
             out.append(para)
             continue
-        rows = greedy(para, lim)
-        lo, hi = 1, lim            # balance: the narrowest width that still takes as few lines (no stub last line)
+        rows = greedy(para, top, first, rest)
+        lo, hi = 1, max(first, rest)  # balance: the narrowest width that still takes as few lines (no stub last line)
         while lo < hi:
             mid = (lo + hi) // 2
-            if len(greedy(para, mid)) <= len(rows):
+            if len(greedy(para, top, min(first, mid), min(rest, mid))) <= len(rows):
                 hi = mid
             else:
                 lo = mid + 1
-        out += greedy(para, lo)
+        out += greedy(para, top, min(first, lo), min(rest, lo))
     return NEWLINE.join(out)
 
 

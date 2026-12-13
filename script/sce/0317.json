@@ -34,7 +34,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "遠くに見えるのは……\nえ、エッフェル塔！？\nし、しかも、建造途中！？",
-   "en": "What's that in the distance... Th-The\nEiffel Tower?! A-And it's only half built?!"
+   "en": "What's that in the distance... Th-The Eiffel\nTower?! A-And it's only half built?!"
   },
   {
    "id": "0317.005",
@@ -198,7 +198,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さぁ、世紀の大研究者として\nこの実験を成し遂げましょう！！",
-   "en": "Now, as the greatest researcher of the\ncentury, let us complete this experiment!!"
+   "en": "Now, as the greatest\nresearcher of the century, let\nus complete this experiment!!"
   },
   {
    "id": "0317.027",
@@ -717,7 +717,7 @@
    "speaker": "Nagi",
    "voice": 5349,
    "jp": "うむ……では、私は一足先に\n会場で待っているから。\n用意が出来たら来るのだぞ！",
-   "en": "Mm... I'll go on ahead and wait at the\nfairgrounds, then. Come once you're ready!"
+   "en": "Mm... I'll go on ahead and\nwait at the fairgrounds,\nthen. Come once you're ready!"
   },
   {
    "id": "0317.096",

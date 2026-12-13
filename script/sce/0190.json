@@ -105,7 +105,7 @@
    "speaker": "Saki?",
    "voice": 3642,
    "jp": "え？　そ、そんな、\nいつも一緒というわけでは……！\n別々の仕事がありますし……。",
-   "en": "Huh? N-No, it's not like we're always\ntogether...! We each have our own work..."
+   "en": "Huh? N-No, it's not like\nwe're always together...! We\neach have our own work..."
   },
   {
    "id": "0190.011",
@@ -224,7 +224,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（確かに、\nお嬢様を一人にするなんて、\n軽率だったかも……。）",
-   "en": "(It's true, leaving Milady alone\nmight have been careless...)"
+   "en": "(It's true, leaving milady alone\nmight have been careless...)"
   },
   {
    "id": "0190.027",

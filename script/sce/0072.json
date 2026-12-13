@@ -79,7 +79,7 @@
    "speaker": "Hayate",
    "voice": 640,
    "jp": "確かにお嬢様は\nお屋敷にこもりがちですし……。",
-   "en": "Well, it's true Milady tends to\nshut herself up in the mansion..."
+   "en": "Well, it's true milady tends to\nshut herself up in the mansion..."
   },
   {
    "id": "0072.010",
@@ -143,7 +143,7 @@
    "speaker": "Nagi",
    "voice": 877,
    "jp": "何か今、すごく失礼な事を\n言われた気がする……\nハヤテに。",
-   "en": "I feel like someone just said something\nvery rude about me... Hayate, to be exact."
+   "en": "I feel like someone just said something very\nrude about me... Hayate, to be exact."
   },
   {
    "id": "0072.018",
@@ -351,7 +351,7 @@
    "speaker": "Hayate",
    "voice": 654,
    "jp": "分かってるんじゃないですか？\nお話を作ってきたミカゲさんなら……。",
-   "en": "You know already, don't you? You've been\nmaking stories all this time, Mikage-san..."
+   "en": "You know already, don't you?\nYou've been making stories\nall this time, Mikage-san..."
   },
   {
    "id": "0072.044",
@@ -367,7 +367,7 @@
    "speaker": "Hayate",
    "voice": 655,
    "jp": "僕が見てきたお嬢様たちの夢物語。\nそれはお嬢様たちの望みがこもってました。\nでも……。",
-   "en": "The Tales of Milady and the others\nthat I've seen... They were filled\nwith what the girls wish for. But..."
+   "en": "The Tales of milady and the others\nthat I've seen... They were filled\nwith what the girls wish for. But..."
   },
   {
    "id": "0072.046",
@@ -399,7 +399,7 @@
    "speaker": "Hayate",
    "voice": 657,
    "jp": "じゃあ、どうしてお嬢様たちを\n夢の中に招いたんですか？",
-   "en": "Then why did you invite Milady\nand the others into the dreams?"
+   "en": "Then why did you invite milady\nand the others into the dreams?"
   },
   {
    "id": "0072.050",
@@ -1111,7 +1111,7 @@
    "speaker": "Mikage?",
    "voice": 810,
    "jp": "『そして歩の物語は……\n大好きな人と一緒に\nロマンティックな冒険をしたいって想い……』",
-   "en": "\"And Ayumu's story is... my wish to go on a\nromantic adventure with someone I love...\""
+   "en": "\"And Ayumu's story is... my wish\nto go on a romantic adventure\nwith someone I love...\""
   },
   {
    "id": "0072.139",
@@ -1175,7 +1175,7 @@
    "speaker": "Mikage?",
    "voice": 815,
    "jp": "『どんなに想いを込めても、\n物語を書いても……\nそれが本当にかなうわけ、ないもの……！』",
-   "en": "\"No matter how much I put my heart into\nthem, no matter how many stories I write...\nthey could never really come true...!\""
+   "en": "\"However much heart I put into them,\nhowever many stories I write... they\ncould never come true...!\""
   },
   {
    "id": "0072.147",
@@ -1263,7 +1263,7 @@
    "speaker": "Hayate",
    "voice": 686,
    "jp": "僕だって、あなたにとっては\n他の人でしょう！？\n一緒にいてもどうしようもないですよ！",
-   "en": "I'm just another person to you too, aren't\nI?! Keeping me here won't change anything!"
+   "en": "I'm just another person to\nyou too, aren't I?! Keeping me\nhere won't change anything!"
   },
   {
    "id": "0072.158",
@@ -1287,7 +1287,7 @@
    "speaker": "Mikage?",
    "voice": 825,
    "jp": "心の奥にしまっとった辛さ、\n悲しさ、いろいろあった……\nわちきと一緒じゃ……。",
-   "en": "The pain, the sorrow ye kept locked deep in\nyour heart, all of it... Ye are just like me..."
+   "en": "The pain, the sorrow ye kept\nlocked deep in your heart, all\nof it... Ye are just like me..."
   },
   {
    "id": "0072.161",
@@ -1743,7 +1743,7 @@
    "speaker": "Mikage?",
    "voice": 847,
    "jp": "『寂しくて泣いていた私を\nいつも心配してくれてた、執事のじいや……』",
-   "en": "\"The old butler who always worried about\nme, whenever I cried because I was lonely...\""
+   "en": "\"The old butler who always\nworried about me, whenever I\ncried because I was lonely...\""
   },
   {
    "id": "0072.218",
@@ -1751,7 +1751,7 @@
    "speaker": "Mikage?",
    "voice": 848,
    "jp": "お父様とお母様も……ずっと忙しくて、\n一緒にいられなかったけど……私を\n想ってくれてないわけじゃなかった……",
-   "en": "Father and Mother were always busy,\ntoo... we could never be together... but it\nwasn't that they didn't care about me..."
+   "en": "Father and Mother were always busy, too...\nwe could never be together... but it\nwasn't that they didn't care about me..."
   },
   {
    "id": "0072.219",

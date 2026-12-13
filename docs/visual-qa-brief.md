@@ -43,7 +43,12 @@ Standing non-bugs, `ok`:
 - help bars and item/keyword descriptions are tickers: a long one scrolls sideways and may be cut at the box edge
   mid-scroll;
 - the speaker plate "???" for unknown speakers; "Heavenly Voice" for 天の声;
-- honorifics (-san, -kun, -sama) and "Milady" are rulings, not errors (glossary.md).
+- honorifics (-san, -kun, -sama) and "Milady" are rulings, not errors (glossary.md): "Milady" when Hayate speaks to
+  her (also third-person polite address), "milady" mid-sentence when he speaks about her;
+- script 0417's end card "2009年春発売予定" (a trial-version leftover: no script jumps to 0417, only the debug warp
+  reaches it) stays Japanese;
+- English dialogue starts 10 px left of the original's (x 65, not 75) on purpose: lines 2-3 stop short of the moon
+  ornament at the box's right end. Text touching or under the moon is an issue.
 
 ## Verdicts
 Write your verdict lines once you have read every sheet, one line per id in the chunk:

@@ -37,7 +37,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あ、あれは\nお嬢様とマリアさん……",
-   "en": "Ah, that's Milady and Maria-san..."
+   "en": "Ah, that's milady and Maria-san..."
   },
   {
    "id": "0334.002",
@@ -238,7 +238,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様らしいというか……\nでも、形がエイトとは……\n嫌な予感がする……）",
-   "en": "(That's so like Milady... But shaped like\nEight... I have a bad feeling about this...)"
+   "en": "(That's so like milady... But shaped like\nEight... I have a bad\nfeeling about this...)"
   },
   {
    "id": "0334.029",
@@ -269,7 +269,7 @@
    "speaker": "Nagi",
    "voice": 5736,
    "jp": "だが、各パビリオンの中で一番最初に\n部品をごっそり盗まれてしまったのだ……",
-   "en": "But of all the pavilions, it was the very\nfirst to have its parts stolen wholesale..."
+   "en": "But of all the pavilions, it\nwas the very first to have\nits parts stolen wholesale..."
   },
   {
    "id": "0334.033",
@@ -284,7 +284,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "と、とにかく……\nそうなると最初の被害者として\nお話を聞かなきゃいけませんね……",
-   "en": "A-Anyway... In that case, as the first\nvictim, we'll need to hear what you know..."
+   "en": "A-Anyway... In that case, as\nthe first victim, we'll need\nto hear what you know..."
   },
   {
    "id": "0334.035",
@@ -905,7 +905,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様にあやまらないと！\nせっかくのアトラクションを\n台無しにする所でした……",
-   "en": "I have to apologize to Milady! I\nnearly ruined her prize attraction..."
+   "en": "I have to apologize to milady! I\nnearly ruined her prize attraction..."
   },
   {
    "id": "0334.115",
@@ -913,7 +913,7 @@
    "speaker": "Nagi",
    "voice": 5747,
    "jp": "な、なんてダイナミックな動きなのだ！\nこのロボットがあれば\nナギスポは世界を席巻できる！",
-   "en": "Wh-What dynamic movement! With this\nrobot, the Nagi Fair can conquer the world!"
+   "en": "Wh-What dynamic movement!\nWith this robot, the Nagi\nFair can conquer the world!"
   },
   {
    "id": "0334.116",

@@ -53,7 +53,7 @@
    "id": "0159.006",
    "form": "msg",
    "jp": "（え！　ひょっとして、お嬢様。\nまだ魔王の設定考えてないんじゃ……。\nあてが外れたかな？）",
-   "en": "(What?! Milady, don't tell me you\nhaven't even made up the Demon\nLord yet... Did I bet wrong?)"
+   "en": "(What?! Milady, don't tell me you\nhaven't even made up the\nDemon Lord yet... Did I bet wrong?)"
   },
   {
    "id": "0159.007",
@@ -85,7 +85,7 @@
    "speaker": "Nagi",
    "voice": 2980,
    "jp": "バカだなあ、ハヤテ。\n身内に魔王がいたら、\n近所で噂になるだろう。",
-   "en": "You're such a fool, Hayate. If we had a\nDemon Lord in the family, the whole\nneighborhood would be gossiping about it."
+   "en": "You're such a fool, Hayate. If we had\na Demon Lord in the family, the whole\nneighborhood would gossip about it."
   },
   {
    "id": "0159.011",
@@ -125,7 +125,7 @@
    "speaker": "Hayate",
    "voice": 2954,
    "jp": "ほら、お嬢様。\n魔王はきっと、アノ人ですよ",
-   "en": "Come on, Milady. The Demon\nLord must be THAT person."
+   "en": "Come on, Milady. The Demon Lord\nmust be THAT person."
   },
   {
    "id": "0159.016",

@@ -281,7 +281,7 @@
    "id": "0116.034",
    "form": "msg",
    "jp": "辺りはがれきの山だし\nこの壁も今にも崩れそうだぞ……。",
-   "en": "There's rubble everywhere, and this wall\nlooks like it could come down any second..."
+   "en": "There's rubble everywhere,\nand this wall looks like it\ncould come down any second..."
   },
   {
    "id": "0116.035",
@@ -299,7 +299,7 @@
    "id": "0116.037",
    "form": "msg",
    "jp": "（こうならないように\n僕がお嬢様を守ってみせます！）",
-   "en": "(I'll protect Milady so that\nthis never happens to her!)"
+   "en": "(I'll protect milady so that\nthis never happens to her!)"
   }
  ]
 }

@@ -67,7 +67,7 @@
    "speaker": "(narrator/system)",
    "voice": 1893,
    "jp": "本作はフィクションでーす。\n某国民的ＲＰＧも、\n某国民的ヒゲのおじさんも関係ありません。",
-   "en": "This is a work of fiction. It has nothing\nto do with a certain beloved national RPG\nor a certain beloved mustached plumber."
+   "en": "This is a work of fiction. It has nothing to\ndo with a certain beloved national RPG or\na certain beloved mustached plumber."
   },
   {
    "id": "0096.009",
@@ -82,7 +82,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（なるほど、\nここはお嬢様の好きな\nファンタジーＲＰＧの世界なのか。）",
-   "en": "(I see. So this is the fantasy\nRPG world Milady loves.)"
+   "en": "(I see. So this is the fantasy\nRPG world milady loves.)"
   },
   {
    "id": "0096.011",
@@ -196,7 +196,7 @@
    "speaker": "Nagi",
    "voice": 1863,
    "jp": "いいか、地上波アニメの様々な規制も、\n『見せられないよ』君による放送規制も、\n実はすべて魔王の仕業なのだ！",
-   "en": "Listen. All the restrictions on broadcast\nanime, the censoring by that \"Can't Show\nYou!\" guy... it's all the Demon Lord's doing!"
+   "en": "Listen. The limits on broadcast anime,\nthe censoring by that \"Can't Show You!\"\nguy... it's all the Demon Lord's doing!"
   },
   {
    "id": "0096.026",
@@ -278,7 +278,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そうか、\nお嬢様が大活躍して、\n魔王を倒せばハッピーエンドなんだな。）",
-   "en": "(I see. If Milady gets to shine and defeats\nthe Demon Lord, that's the happy ending.)"
+   "en": "(I see. If milady gets to shine and defeats\nthe Demon Lord, that's\nthe happy ending.)"
   },
   {
    "id": "0096.037",
@@ -369,7 +369,7 @@
    "speaker": "Nagi",
    "voice": 1874,
    "jp": "そして、私にはだな、\n伝説の勇者『食パンくわえた少女』ご用達、\n『伝説の白皇学院指定制服』がある……",
-   "en": "And I have the \"Legendary Hakuo Academy\nUniform,\" worn by the legendary hero \"Girl\nRunning Late with Toast in Her Mouth\"..."
+   "en": "And I have the \"Legendary Hakuo\nAcademy Uniform,\" worn by the hero \"Girl\nRunning Late with Toast in Her Mouth\"..."
   },
   {
    "id": "0096.049",
@@ -643,7 +643,7 @@
    "speaker": "(narrator/system)",
    "voice": 1900,
    "jp": "武装神姫ナギは特別設定です。\n本家武装神姫とは、\nあんまり関わりありません。",
-   "en": "Busou Shinki Nagi is a special edition. She\nhas little to do with the real Busou Shinki."
+   "en": "Busou Shinki Nagi is a special\nedition. She has little to do\nwith the real Busou Shinki."
   },
   {
    "id": "0096.085",

@@ -101,7 +101,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（このお城、今まで\n来た事もなかったはずなのに……\n何だか前にも来た事があるような。）\n",
-   "en": "(I've never been to this castle before...\nand yet somehow I feel like I've been here.)"
+   "en": "(I've never been to this castle before...\nand yet somehow I feel\nlike I've been here.)"
   },
   {
    "id": "0082.013",
@@ -164,7 +164,7 @@
    "speaker": "Maria",
    "voice": 1669,
    "jp": "昨日は色々あって、お城で\n楽しめませんでしたからね、\n今日はハヤテ君に思う存分付き合って……",
-   "en": "So much happened yesterday that I couldn't\nenjoy the castle, so today, Hayate-kun,\nyou'll keep me company as much as I like..."
+   "en": "So much happened yesterday that I couldn't\nenjoy the castle, so today, Hayate-kun,\nyou'll keep me company all I like..."
   },
   {
    "id": "0082.021",

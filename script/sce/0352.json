@@ -377,7 +377,7 @@
    "speaker": "Ayumu",
    "voice": 5919,
    "jp": "んー、この警備の状況だと\n部外者は犯行しづらいとは思うかな……",
-   "en": "Hmm, with security like this, I think it'd be\nhard for an outsider to pull it off, maybe..."
+   "en": "Hmm, with security like this, I\nthink it'd be hard for an\noutsider to pull it off, maybe..."
   },
   {
    "id": "0352.047",
@@ -460,7 +460,7 @@
    "speaker": "Ayumu",
    "voice": 5925,
    "jp": "どうしてかな……こうしてると\nずーっと前から、知り合いのような……\nそんな気がして……",
-   "en": "So why is it, I wonder... Being like this, it\nfeels like we've known each other forever..."
+   "en": "So why is it, I wonder... Being\nlike this, it feels like we've\nknown each other forever..."
   },
   {
    "id": "0352.058",
@@ -525,7 +525,7 @@
    "id": "0352.066",
    "form": "msg",
    "jp": "（いろいろと、展示物に関する説明が\n書かれているみたいですね）",
-   "en": "(Looks like there are all kinds of\nexplanations of the exhibits written here.)"
+   "en": "(Looks like there are all\nkinds of explanations of\nthe exhibits written here.)"
   },
   {
    "id": "0352.067",

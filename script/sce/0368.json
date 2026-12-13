@@ -227,7 +227,7 @@
    "speaker": "Maria",
    "voice": 6287,
    "jp": "あ、あの、すみません、\nそのコードネームを連呼するのは\nやめていただけませんか……？",
-   "en": "U-Um, excuse me, but would you please stop\nrepeating that code name over and over...?"
+   "en": "U-Um, excuse me, but would\nyou please stop repeating that\ncode name over and over...?"
   },
   {
    "id": "0368.030",
@@ -265,7 +265,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……いや、動揺を誘ったつもりは\nないんですが……。",
-   "en": "...Well, I didn't actually\nmean to rattle you..."
+   "en": "And so, relying on the map, the two set\noff for the ruins where the treasure\nslept—deep in South America."
   },
   {
    "id": "0368.035",
@@ -304,7 +304,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さすがはお嬢様……。\n簡単に秘宝を譲っては\nくれないみたいですね。",
-   "en": "As expected of Milady... It looks like she\nwon't hand over the treasure that easily."
+   "en": "As expected of milady... It looks like she\nwon't hand over the treasure that easily."
   },
   {
    "id": "0368.040",
@@ -343,7 +343,7 @@
    "speaker": "(narrator/system)",
    "voice": 6263,
    "jp": "こうして二人は、地図を頼りに\nお宝が眠る遺跡の場所――\n南米の奥地へと旅立ったのであった。",
-   "en": "And so, relying on the map, the two set\noff for the ruins where the treasure\nslept—deep in the heart of South America."
+   "en": "And so, relying on the map, the two set\noff for the ruins where the treasure\nslept—deep in South America."
   },
   {
    "id": "0368.045",

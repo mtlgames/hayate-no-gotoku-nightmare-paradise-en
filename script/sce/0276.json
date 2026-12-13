@@ -24,7 +24,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ここが、僕たちが通っている学校……\n雰囲気は白皇学院に近いな……",
-   "en": "So this is the school we go to... The\natmosphere is a lot like Hakuo Academy..."
+   "en": "So this is the school we go\nto... The atmosphere is a\nlot like Hakuo Academy..."
   },
   {
    "id": "0276.001",
@@ -84,7 +84,7 @@
    "speaker": "Sakuya",
    "voice": 4919,
    "jp": "せ、せやな……ウチも\n昨日の夜はいろいろあってな！\nま、なにがあったかは聞かんといてな。",
-   "en": "Y-Yeah... A lotta stuff happened to me last\nnight too! But don't go asking what, okay?"
+   "en": "Y-Yeah... A lotta stuff\nhappened to me last night too!\nBut don't go asking what, okay?"
   },
   {
    "id": "0276.009",
@@ -115,7 +115,7 @@
    "speaker": "Nagi",
    "voice": 4897,
    "jp": "お嬢様？　なぜ、私をお嬢様と呼ぶのだ？\nただのクラスメイトではないか、ハヤテ？",
-   "en": "Milady? Why do you call me \"Milady\"?\nWe're just classmates, aren't we, Hayate?"
+   "en": "Milady? Why do you call me \"Milady\"?\nWe're just classmates,\naren't we, Hayate?"
   },
   {
    "id": "0276.013",
@@ -237,7 +237,7 @@
    "speaker": "Nagi",
    "voice": 4903,
    "jp": "し、知るわけないではないか！\nちなみに昨日の夜はずっとゲームを\nしてたのだ。　これで。",
-   "en": "O-Of course I haven't! And for the record, I\nwas playing games all last night. With this."
+   "en": "O-Of course I haven't! And for\nthe record, I was playing games\nall last night. With this."
   },
   {
    "id": "0276.029",
@@ -275,7 +275,7 @@
    "speaker": "Nagi",
    "voice": 4905,
    "jp": "だが、なぜだか無性に\nこの感動をハヤテにも伝えなければ\nいけない気がするのだ……",
-   "en": "But for some reason, I feel an overwhelming\nurge to share this thrill with you, Hayate..."
+   "en": "But for some reason, I feel an\noverwhelming urge to share\nthis thrill with you, Hayate..."
   },
   {
    "id": "0276.034",
@@ -327,13 +327,13 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（せっかく、お嬢様が来たし\nまず、お嬢様の話をきいてみたいな……。）",
-   "en": "(Since Milady's here, I'd like to\nhear what she has to say first...)"
+   "en": "(Since milady's here, I'd like to\nhear what she has to say first...)"
   },
   {
    "id": "0276.041",
    "form": "msg",
    "jp": "（もう一度、\nお嬢様に話をきいてみようかな……。）",
-   "en": "(Maybe I should ask Milady\nabout it one more time...)"
+   "en": "(Maybe I should ask milady\nabout it one more time...)"
   },
   {
    "id": "0276.042",

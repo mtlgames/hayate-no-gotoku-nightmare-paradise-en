@@ -63,7 +63,7 @@
    "speaker": "Hayate",
    "voice": 3920,
    "jp": "本当ですか！？\n……と、とりあえずお嬢様を\n呼んできます！",
-   "en": "Really?! ...F-For now, I'll go call Milady!"
+   "en": "Really?! ...F-For now, I'll go call milady!"
   },
   {
    "id": "0214.008",
@@ -127,7 +127,7 @@
    "speaker": "Maria",
    "voice": 3943,
    "jp": "それこそ、亡霊の仕業じゃないと\n不可能に思えるくらいに……。",
-   "en": "So much so that it seems impossible\nunless it really was the work of a ghost..."
+   "en": "So much so that it seems impossible unless\nit really was the work of a ghost..."
   },
   {
    "id": "0214.016",
@@ -199,7 +199,7 @@
    "speaker": "Maria",
    "voice": 3948,
    "jp": "ナギが誘拐犯とも\n思えませんし、必然的に\n導き出される答えは……。",
-   "en": "And I can't imagine Nagi is the kidnapper,\nso the answer we inevitably arrive at is..."
+   "en": "And I can't imagine Nagi is\nthe kidnapper, so the answer\nwe inevitably arrive at is..."
   },
   {
    "id": "0214.025",
@@ -207,7 +207,7 @@
    "speaker": "Hayate",
    "voice": 3927,
    "jp": "ということは、\nまさか、お嬢様の狂言……？",
-   "en": "So that means... don't tell\nme Milady staged it all...?"
+   "en": "So that means... don't tell\nme milady staged it all...?"
   },
   {
    "id": "0214.026",
@@ -287,7 +287,7 @@
    "speaker": "Hayate",
    "voice": 3931,
    "jp": "あ、お嬢様！　そう言えば、\nこんな事件が起きてるのに、\nほとんど怖がっていませんね！",
-   "en": "Ah, Milady! Come to think of it, even with\nall this going on, she's hardly scared at all!"
+   "en": "Ah, Milady! Come to think of\nit, even with all this going\non, she's hardly scared at all!"
   },
   {
    "id": "0214.036",

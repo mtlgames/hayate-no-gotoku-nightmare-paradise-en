@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 3974,
    "jp": "お嬢様とクラウスさんを\n解放しろ！",
-   "en": "Release Milady and Klaus-san!"
+   "en": "Release milady and Klaus-san!"
   },
   {
    "id": "0216.002",
@@ -31,7 +31,7 @@
    "speaker": "Maria",
    "voice": 4018,
    "jp": "意外に素直な犯人ですね……。\nまさか本当に姿を現すとは……。",
-   "en": "What an unexpectedly obliging culprit... I\nnever thought he'd actually show himself..."
+   "en": "What an unexpectedly obliging\nculprit... I never thought he'd\nactually show himself..."
   },
   {
    "id": "0216.004",
@@ -143,7 +143,7 @@
    "speaker": "Hayate",
    "voice": 3980,
    "jp": "お嬢様を取り戻すまでは\nここを動きません！",
-   "en": "I'm not moving from this\nspot until I get Milady back!"
+   "en": "I'm not moving from this\nspot until I get milady back!"
   },
   {
    "id": "0216.018",
@@ -183,7 +183,7 @@
    "speaker": "Hayate",
    "voice": 3982,
    "jp": "お嬢様のためなら\n関係ありません！",
-   "en": "When it's for Milady, that doesn't matter!"
+   "en": "When it's for milady, that doesn't matter!"
   },
   {
    "id": "0216.023",
@@ -257,7 +257,7 @@
    "id": "0216.032",
    "form": "msg",
    "jp": "（お嬢様の声がする……！）",
-   "en": "(I hear Milady's voice...!)"
+   "en": "(I hear milady's voice...!)"
   },
   {
    "id": "0216.033",
@@ -397,7 +397,7 @@
    "speaker": "Klaus?",
    "voice": 4010,
    "jp": "目的は、この城に眠る財宝です。\n亡霊伝説で脅かせば、\n貴様たちは立ち去るはずだと……。",
-   "en": "My goal was the treasure that sleeps in\nthis castle. I thought frightening you with\nthe ghost legend would make you leave..."
+   "en": "My goal was the treasure sleeping in\nthis castle. I thought scaring you with\nthe ghost legend would make you leave..."
   },
   {
    "id": "0216.051",
@@ -437,7 +437,7 @@
    "speaker": "Hayate",
    "voice": 3990,
    "jp": "ということは、\nどうやら、財宝の在り処は\n謎のままのようですね。",
-   "en": "So that means the treasure's\nwhereabouts are still a mystery, it seems."
+   "en": "So that means the treasure's whereabouts\nare still a mystery, it seems."
   },
   {
    "id": "0216.056",
@@ -477,7 +477,7 @@
    "speaker": "Maria",
    "voice": 4026,
    "jp": "そこに、年代物の望遠鏡が\n設置してありますよね？\nのぞいてみて下さい。",
-   "en": "There's an antique telescope set up over\nthere, right? Please take a look through it."
+   "en": "There's an antique telescope\nset up over there, right?\nPlease take a look through it."
   },
   {
    "id": "0216.061",
@@ -573,7 +573,7 @@
    "speaker": "Hayate",
    "voice": 3997,
    "jp": "お嬢様にとっての、\nマリアさんのように……。",
-   "en": "Just like Maria-san is to Milady..."
+   "en": "Just like Maria-san is to milady..."
   },
   {
    "id": "0216.073",

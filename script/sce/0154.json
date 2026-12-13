@@ -45,7 +45,7 @@
    "id": "0154.005",
    "form": "msg",
    "jp": "（さて、どうしよう。\n普通に戦ってもいいけど、\n絵的に動物虐待だな。）",
-   "en": "(Now, what to do? I could just fight him\nnormally, but it'd look like animal abuse.)"
+   "en": "(Now, what to do? I could\njust fight him normally, but\nit'd look like animal abuse.)"
   },
   {
    "id": "0154.006",
@@ -279,7 +279,7 @@
    "id": "0154.035",
    "form": "msg",
    "jp": "（そういえば、ここはお嬢様の夢だった。\nある程度、お嬢様の思い通りになるはず）",
-   "en": "(Come to think of it, this is\nMilady's dream. Things should go\nmore or less the way she wants.)"
+   "en": "(Come to think of it, this is\nmilady's dream. Things should go\nmore or less the way she wants.)"
   },
   {
    "id": "0154.036",
@@ -303,7 +303,7 @@
    "speaker": "Nagi",
    "voice": 2642,
    "jp": "おお、やっぱりハヤテも男の子だな！\nこれ以上の強敵がいないと、\n張り合いがないか。そうだろう、そうだろう。",
-   "en": "Ooh, you're a boy after all, Hayate!\nWithout even stronger enemies, there's\nno challenge, right? Of course, of course."
+   "en": "Ooh, you're a boy after all, Hayate!\nWithout stronger enemies, there's no\nchallenge, right? Of course, of course."
   },
   {
    "id": "0154.039",
@@ -319,7 +319,7 @@
    "speaker": "Nagi",
    "voice": 2643,
    "jp": "安心しろ、ハヤテ！\nどうせ、この先、大魔王とか神様とかが、\nデカスゴなボスが待ち構えているはずだ！",
-   "en": "Don't worry, Hayate! Further on there's\nsure to be some huge, awesome boss\nwaiting, like a Great Demon Lord or a god!"
+   "en": "Don't worry, Hayate! Further on there's\nsure to be a huge, awesome boss waiting,\nlike a Great Demon Lord or a god!"
   },
   {
    "id": "0154.041",
@@ -351,7 +351,7 @@
    "speaker": "Nagi",
    "voice": 2645,
    "jp": "心配せずとも、\nこの先男泣きできる熱いバトルが、\nいくらでも待っているぞ！",
-   "en": "No need to worry! Plenty of hot-blooded\nbattles worthy of manly tears await you!"
+   "en": "No need to worry! Plenty of\nhot-blooded battles worthy\nof manly tears await you!"
   },
   {
    "id": "0154.045",

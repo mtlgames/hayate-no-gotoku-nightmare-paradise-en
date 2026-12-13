@@ -178,6 +178,13 @@ def pointer_words(elf, vaddr):
     return out
 
 
+# Dialogue window (R3) line start x, from screen centre: the constructor loads -165.0 (.rodata 0x0893A4FC, read only
+# there) into window+0x164 at 0x088C45BC. English lines reached the moon ornament at the box's right end (visual QA
+# round 1), so the load points at the pool's -175.0 (0x0893A1D8, same lui): x0 75 -> 65; the left swirl ends ~x 55.
+MSG_X0_SITE = 0x088C45BC
+MSG_X0 = ("lwc1 $f3, 0x64fc($v0)", "lwc1 $f3, 0x61d8($v0)")
+
+
 # Instruction words the build may rewrite, by runtime address. Written out here on purpose, apart from patch(): romcheck
 # checks every logged write against allowed_ranges(), so a write at a wrong address fails even when its original bytes
 # match. A new hook or word patch goes in both places.
@@ -189,6 +196,7 @@ CODE_SITES = [
     0x088C44B4, 0x088C44CC,                      # dialogue glyph pool: alloc / memset jal to a trampoline
     0x088A43EC, 0x088A43F8,                      # script arena size, capacity
     0x088AA5A4, 0x088AA608, 0x088AA65C,          # options: the volume rows' "Low" x (OPT_LOW_SITES)
+    MSG_X0_SITE,                                 # dialogue window line start x (MSG_X0)
 ]
 OPT_LOW_SITES = (0x088AA5A4, 0x088AA608, 0x088AA65C)
 OPT_LOW_X = 0x089398B8   # .rodata float -10.0
@@ -498,6 +506,7 @@ def patch(elf, widths):
     # first star (visual QA, title_options). x = -10.0 from .rodata's float pool (0x089398B8; $s4 = 0x08940000 from
     # 0x088AA59C on), one lwc1 in place of each row's mtc1 $zero.
     words += [(site, "mtc1 $zero, $f12", f"lwc1 $f12, {OPT_LOW_X - 0x08940000:#x}($s4)") for site in OPT_LOW_SITES]
+    words.append((MSG_X0_SITE, *MSG_X0))
     for site, n in TICKERS.items():
         if f"{site:08x}" not in CAPS_OFF and "all" not in CAPS_OFF:
             words.append((site, "addiu $a1, $zero, 0x40", f"addiu $a1, $zero, {n:#x}"))

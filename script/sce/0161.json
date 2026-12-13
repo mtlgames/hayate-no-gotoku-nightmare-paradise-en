@@ -89,7 +89,7 @@
    "speaker": "Sakuya",
    "voice": 3109,
    "jp": "そらそーや。\n昔々、どっかの貴族の\n居城だったっちゅう建物やからな。",
-   "en": "Well, duh. Way back when, this place was\nthe home of some noble or other, ya know."
+   "en": "Well, duh. Way back when,\nthis place was the home of\nsome noble or other, ya know."
   },
   {
    "id": "0161.012",
@@ -190,7 +190,7 @@
    "speaker": "Maria",
    "voice": 3050,
    "jp": "……ハヤテ君？\nさっきから様子が変ですけど、\n大丈夫ですか？",
-   "en": "...Hayate-kun? You've been acting\nstrange for a while now. Are you all right?"
+   "en": "...Hayate-kun? You've been acting strange\nfor a while now. Are you all right?"
   },
   {
    "id": "0161.025",
@@ -427,7 +427,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（何だろう……？\n城内から、視線を\n感じたような……。）",
-   "en": "(What was that...? It felt like someone\nwas watching me from inside the castle...)"
+   "en": "(What was that...? It felt like someone was\nwatching me from inside the castle...)"
   },
   {
    "id": "0161.056",
@@ -573,7 +573,7 @@
    "speaker": "Nagi",
    "voice": 3096,
    "jp": "ふっふっふ。当然だ！\n私がマリアの働きぶりを動画に収め、\n勝手に応募したのだからな！",
-   "en": "Hmhmhm. Naturally! I filmed Maria at\nwork and sent in an entry without asking!"
+   "en": "Hmhmhm. Naturally! I filmed Maria at work\nand sent in an entry without asking!"
   },
   {
    "id": "0161.075",

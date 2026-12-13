@@ -5,7 +5,7 @@
    "id": "0359.000",
    "form": "msg",
    "jp": "（結局、あれ以外、\n事件の手がかりになる事は\n何も見つかりませんでした……）",
-   "en": "(In the end, apart from that, we found\nnothing that could be a clue to the case...)"
+   "en": "(In the end, apart from that,\nwe found nothing that could\nbe a clue to the case...)"
   },
   {
    "id": "0359.001",
@@ -365,7 +365,7 @@
    "speaker": "Hinagiku",
    "voice": 6054,
    "jp": "オチもなにも、そうでなかったら\n今頃、誰かに捕まってるわよ？",
-   "en": "Punchline or not, if they weren't, somebody\nwould have caught them by now, you know?"
+   "en": "Punchline or not, if they\nweren't, somebody would have\ncaught them by now, you know?"
   },
   {
    "id": "0359.048",
@@ -671,7 +671,7 @@
    "speaker": "Hinagiku",
    "voice": 6054,
    "jp": "オチもなにも、そうでなかったら\n今頃、誰かに捕まってるわよ？",
-   "en": "Punchline or not, if they weren't, somebody\nwould have caught them by now, you know?"
+   "en": "Punchline or not, if they\nweren't, somebody would have\ncaught them by now, you know?"
   },
   {
    "id": "0359.087",
@@ -693,7 +693,7 @@
    "id": "0359.089",
    "form": "msg",
    "jp": "（いまいち、釈然としないけど……\n捜査をすすめるか……）",
-   "en": "(Something doesn't sit right, but... I'd\nbetter press on with the investigation...)"
+   "en": "(Something doesn't sit\nright, but... I'd better press\non with the investigation...)"
   },
   {
    "id": "0359.090",

@@ -96,7 +96,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あれ？\nお嬢様がいるのは分かるんですが\nなぜ、マリアさんがここに？",
-   "en": "Huh? I can see why Milady is here,\nbut why are you here, Maria-san?"
+   "en": "Huh? I can see why milady is here,\nbut why are you here, Maria-san?"
   },
   {
    "id": "0219.013",
@@ -112,7 +112,7 @@
    "speaker": "Hinagiku",
    "voice": 4104,
    "jp": "オープンな大会にするために\nハヤテ君がみんなに\n声をかけてくれたんじゃない。",
-   "en": "Hayate-kun, you're the one who invited\neveryone, to make it an open tournament."
+   "en": "Hayate-kun, you're the one\nwho invited everyone, to\nmake it an open tournament."
   },
   {
    "id": "0219.015",
@@ -293,7 +293,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（うーん、後でお嬢様に\n大会への参加を促す必要が\nあるかもしれませんね。）",
-   "en": "(Hmm, I may need to nudge Milady\ninto entering the tournament later.)"
+   "en": "(Hmm, I may need to nudge milady\ninto entering the tournament later.)"
   },
   {
    "id": "0219.039",
@@ -340,7 +340,7 @@
    "speaker": "Hinagiku",
    "voice": 4110,
    "jp": "それはそうとして、ハヤテくんは\nもちろん、大会に出るわよね？",
-   "en": "That aside, you're entering the\ntournament, of course. Right, Hayate-kun?"
+   "en": "That aside, you're entering\nthe tournament, of course.\nRight, Hayate-kun?"
   },
   {
    "id": "0219.045",

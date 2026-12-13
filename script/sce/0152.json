@@ -109,7 +109,7 @@
    "speaker": "Hayate",
    "voice": 2506,
    "jp": "お嬢様は僕が守る！",
-   "en": "I'll protect Milady!"
+   "en": "I'll protect milady!"
   },
   {
    "id": "0152.014",
@@ -227,7 +227,7 @@
    "speaker": "Nagi",
    "voice": 2529,
    "jp": "流石、\n赤い夕陽のバラバラスパナだな。\n見事、バラバラだぞ！",
-   "en": "As expected of the Breakdown\nWrench of the Crimson Sunset.\nIt broke him down beautifully!"
+   "en": "As expected of the Breakdown Wrench\nof the Crimson Sunset.\nIt broke him down beautifully!"
   },
   {
    "id": "0152.029",
@@ -351,7 +351,7 @@
    "speaker": "Nagi",
    "voice": 2534,
    "jp": "流石、\n赤い夕陽のバラバラスパナだな。\n見事、バラバラだぞ！",
-   "en": "As expected of the Breakdown\nWrench of the Crimson Sunset.\nIt broke him down beautifully!"
+   "en": "As expected of the Breakdown Wrench\nof the Crimson Sunset.\nIt broke him down beautifully!"
   },
   {
    "id": "0152.045",
@@ -451,7 +451,7 @@
    "id": "0152.057",
    "form": "msg",
    "jp": "（でも、いいのかな？\nせっかく、\nお嬢様が得意なＲＰＧの世界なのに）",
-   "en": "(But is that really okay? This is an RPG\nworld, the kind Milady is best at...)"
+   "en": "(But is that really okay? This is an RPG\nworld, the kind milady is best at...)"
   },
   {
    "id": "0152.058",

@@ -29,7 +29,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢さまたちの、六つの夢物語……\n今までその中で、いろんな冒険を\n繰り広げましたけど）",
-   "en": "(The six Tales of Milady and the\nothers... I've been through all\nkinds of adventures in them...)"
+   "en": "(The six Tales of milady and the\nothers... I've been through all\nkinds of adventures in them...)"
   },
   {
    "id": "0075.004",
@@ -289,7 +289,7 @@
    "speaker": "Mikage?",
    "voice": 934,
    "jp": "だ、誰が来たって一緒じゃ！\nハヤテは絶対に夢から出さん！\nハヤテはわちきのもんじゃ！",
-   "en": "I-It matters not who comes! I'll never let\nHayate out of this dream! Hayate is mine!"
+   "en": "I-It matters not who comes!\nI'll never let Hayate out of\nthis dream! Hayate is mine!"
   },
   {
    "id": "0075.037",
@@ -473,7 +473,7 @@
    "speaker": "Hayate",
    "voice": 657,
    "jp": "じゃあ、どうしてお嬢様たちを\n夢の中に招いたんですか？",
-   "en": "Then why did you invite Milady\nand the others into the dreams?"
+   "en": "Then why did you invite milady\nand the others into the dreams?"
   },
   {
    "id": "0075.060",
@@ -649,7 +649,7 @@
    "speaker": "Hinagiku",
    "voice": 1197,
    "jp": "私たち、\n夢のなかでいくつも困難を\n乗り越えたコンビじゃない。",
-   "en": "We're a team that got through plenty of\ntrouble together in the dreams, aren't we?"
+   "en": "We're a team that got through\nplenty of trouble together in\nthe dreams, aren't we?"
   },
   {
    "id": "0075.082",
@@ -1433,7 +1433,7 @@
    "speaker": "Mikage?",
    "voice": 815,
    "jp": "『どんなに想いを込めても、\n物語を書いても……\nそれが本当にかなうわけ、ないもの……！』",
-   "en": "\"No matter how much I put my heart into\nthem, no matter how many stories I write...\nthey could never really come true...!\""
+   "en": "\"However much heart I put into them,\nhowever many stories I write... they\ncould never come true...!\""
   },
   {
    "id": "0075.180",
@@ -1521,7 +1521,7 @@
    "speaker": "Hayate",
    "voice": 686,
    "jp": "僕だって、あなたにとっては\n他の人でしょう！？\n一緒にいてもどうしようもないですよ！",
-   "en": "I'm just another person to you too, aren't\nI?! Keeping me here won't change anything!"
+   "en": "I'm just another person to\nyou too, aren't I?! Keeping me\nhere won't change anything!"
   },
   {
    "id": "0075.191",
@@ -1545,7 +1545,7 @@
    "speaker": "Mikage?",
    "voice": 825,
    "jp": "心の奥にしまっとった辛さ、\n悲しさ、いろいろあった……\nわちきと一緒じゃ……。",
-   "en": "The pain, the sorrow ye kept locked deep in\nyour heart, all of it... Ye are just like me..."
+   "en": "The pain, the sorrow ye kept\nlocked deep in your heart, all\nof it... Ye are just like me..."
   },
   {
    "id": "0075.194",
@@ -1993,7 +1993,7 @@
    "speaker": "Mikage?",
    "voice": 847,
    "jp": "『寂しくて泣いていた私を\nいつも心配してくれてた、執事のじいや……』",
-   "en": "\"The old butler who always worried about\nme, whenever I cried because I was lonely...\""
+   "en": "\"The old butler who always\nworried about me, whenever I\ncried because I was lonely...\""
   },
   {
    "id": "0075.250",
@@ -2001,7 +2001,7 @@
    "speaker": "Mikage?",
    "voice": 848,
    "jp": "お父様とお母様も……ずっと忙しくて、\n一緒にいられなかったけど……私を\n想ってくれてないわけじゃなかった……",
-   "en": "Father and Mother were always busy,\ntoo... we could never be together... but it\nwasn't that they didn't care about me..."
+   "en": "Father and Mother were always busy, too...\nwe could never be together... but it\nwasn't that they didn't care about me..."
   },
   {
    "id": "0075.251",
@@ -2385,7 +2385,7 @@
    "speaker": "Hinagiku",
    "voice": 1233,
    "jp": "一生懸命にボールを追いかけた日々を\nそして、私のために頑張ってくれる人が\nいること……。",
-   "en": "The days I chased the ball with\neverything I had... and that there's\nsomeone who works so hard for my sake..."
+   "en": "The days I chased the ball with everything\nI had... and that there's someone who\nworks so hard for my sake..."
   },
   {
    "id": "0075.299",

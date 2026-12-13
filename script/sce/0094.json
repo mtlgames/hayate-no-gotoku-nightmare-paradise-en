@@ -6,7 +6,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それでは……\nお嬢様の夢の中へ……",
-   "en": "And now... into Milady's dream..."
+   "en": "And now... into milady's dream..."
   },
   {
    "id": "0094.001",
@@ -221,7 +221,7 @@
    "speaker": "Mikage?",
    "voice": 544,
    "jp": "さて、次なる夢は\nどんな物語になるかのぉ。\nわちきは楽しみにしておるぞ……。",
-   "en": "Now, what sort of tale will the next dream\nbe, I wonder? I am looking forward to it..."
+   "en": "Now, what sort of tale will\nthe next dream be, I wonder?\nI am looking forward to it..."
   },
   {
    "id": "0094.030",
@@ -356,7 +356,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "大丈夫ですよ。　きっといつか、\nこんなドレスの似合うレディになれますよ。",
-   "en": "Don't worry. I'm sure someday you'll be a\nlady who looks perfect in a dress like this."
+   "en": "Don't worry. I'm sure someday\nyou'll be a lady who looks\nperfect in a dress like this."
   },
   {
    "id": "0094.048",
@@ -497,7 +497,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ね、寝言か……ビックリした\n僕は、お嬢様の夢の中で\n何をしているんだ？",
-   "en": "S-Sleep talk... That startled me.\nWhat am I doing in Milady's dream?"
+   "en": "S-Sleep talk... That startled me.\nWhat am I doing in milady's dream?"
   },
   {
    "id": "0094.067",
@@ -534,7 +534,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……お嬢様は夢の中で\n何をしているんだ？",
-   "en": "...What is Milady doing in her dream?"
+   "en": "...What is milady doing in her dream?"
   },
   {
    "id": "0094.072",
@@ -617,7 +617,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『魔王雪路の像』\nですね……。",
-   "en": "This is the \"Statue of Demon\nLord Yukiji\" from the dream..."
+   "en": "This is the \"Statue of Demon Lord\nYukiji\" from the dream..."
   },
   {
    "id": "0094.083",

@@ -85,6 +85,7 @@ def read_boxes(path=BOXES):
         kv = dict(re.findall(r"(\w+)=(\d+)", note))
         rows[f[0]] = {"wrap": f[1], "line_max": f[2], "shot": f[3], "note": note,
                       "lines": int(kv["lines"]) if "lines" in kv else None,
+                      "rest": int(kv["rest"]) if "rest" in kv else None,
                       "glyphs": int(kv["glyphs"]) if "glyphs" in kv else None}
     return rows
 
@@ -215,6 +216,11 @@ def tags(b):
     return set(re.findall(r"[A-Za-z_]+", b["note"]))
 
 
+def line_limit(b, k):
+    """px budget of line k (0-based) in box b: line_max for line 1, `rest=N` (if set) for the lines after it."""
+    return b["rest"] if k and b.get("rest") else int(b["line_max"])
+
+
 def box_problems(e, en, g, b, widths):
     out = []
     if b is None:
@@ -231,8 +237,9 @@ def box_problems(e, en, g, b, widths):
     else:
         px, n = measure(en.rstrip("\n"), widths)
         for k, w in enumerate(px):
-            if w > lim:
-                out.append(f"{e['id']} ({g}): line {k + 1} is {w} px, box {lim}")
+            cap = line_limit(b, k)
+            if w > cap:
+                out.append(f"{e['id']} ({g}): line {k + 1} is {w} px, box {cap}")
     if b["lines"] and len(px) > b["lines"]:
         out.append(f"{e['id']} ({g}): {len(px)} lines, box {b['lines']}")
     if b["glyphs"] and n > b["glyphs"]:

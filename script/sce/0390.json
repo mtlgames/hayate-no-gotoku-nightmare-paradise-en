@@ -61,7 +61,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（ここでお嬢様と鉢合わせしたら\nヒナギクさん、気まずいんじゃ\nないかな……。）",
-   "en": "(If we run into Milady here, things\nmight get awkward for Hinagiku-san...)"
+   "en": "(If we run into milady here, things\nmight get awkward for Hinagiku-san...)"
   },
   {
    "id": "0390.006",
@@ -113,7 +113,7 @@
    "speaker": "Ayumu",
    "voice": 6737,
    "jp": "カンパンだよ。\n携帯食と言えばこれだよね〜！\nハヤテ君も食べる？",
-   "en": "Hardtack! When it comes to field rations,\nthis is it, right? Want some, Hayate-kun?"
+   "en": "Hardtack! When it comes to\nfield rations, this is it, right?\nWant some, Hayate-kun?"
   },
   {
    "id": "0390.013",
@@ -445,7 +445,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "一時はどうなることかと\n思いましたけど、これで遺跡の中を\n調べられますね！",
-   "en": "For a moment I didn't know what would\nhappen, but now we can explore the ruins!"
+   "en": "For a moment I didn't know\nwhat would happen, but now\nwe can explore the ruins!"
   },
   {
    "id": "0390.056",

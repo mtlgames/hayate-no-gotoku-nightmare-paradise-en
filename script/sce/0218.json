@@ -15,7 +15,7 @@
    "speaker": "Hayate",
    "voice": 3974,
    "jp": "お嬢様とクラウスさんを\n解放しろ！",
-   "en": "Release Milady and Klaus-san!"
+   "en": "Release milady and Klaus-san!"
   },
   {
    "id": "0218.002",
@@ -31,7 +31,7 @@
    "speaker": "Maria",
    "voice": 4018,
    "jp": "意外に素直な犯人ですね……。\nまさか本当に姿を現すとは……。",
-   "en": "What an unexpectedly obliging culprit... I\nnever thought he'd actually show himself..."
+   "en": "What an unexpectedly obliging\nculprit... I never thought he'd\nactually show himself..."
   },
   {
    "id": "0218.004",
@@ -63,7 +63,7 @@
    "speaker": "Isumi",
    "voice": 4075,
    "jp": "実は私、徐霊の依頼を受け、\nこのお城に一番乗りしていました。",
-   "en": "Actually, I was hired to exorcise a spirit, so\nI was the very first to arrive at this castle."
+   "en": "Actually, I was hired to exorcise\na spirit, so I was the very first\nto arrive at this castle."
   },
   {
    "id": "0218.008",
@@ -111,7 +111,7 @@
    "speaker": "Isumi",
    "voice": 4078,
    "jp": "では、失礼して……。\n護符の準備を。\nよいしょ、よいしょ。",
-   "en": "Now then, if you will excuse me... I shall\nprepare the talismans. Heave-ho, heave-ho."
+   "en": "Now then, if you will excuse\nme... I shall prepare the\ntalismans. Heave-ho, heave-ho."
   },
   {
    "id": "0218.014",
@@ -181,7 +181,7 @@
    "speaker": "Hayate",
    "voice": 4068,
    "jp": "ここはやはり、僕が！\n亡霊じゃないならば、\n僕にだって勝機はあります。",
-   "en": "Then it's up to me after all! If it's not a\nghost, then even I have a chance of winning."
+   "en": "Then it's up to me after all!\nIf it's not a ghost, then even\nI have a chance of winning."
   },
   {
    "id": "0218.023",
@@ -213,7 +213,7 @@
    "speaker": "Hayate",
    "voice": 4069,
    "jp": "だ、誰がっ！\nお嬢様を取り戻すまでは\nここを動きません！",
-   "en": "L-Like I would! I'm not moving from\nthis spot until I get Milady back!"
+   "en": "L-Like I would! I'm not moving from\nthis spot until I get milady back!"
   },
   {
    "id": "0218.027",
@@ -253,7 +253,7 @@
    "speaker": "Hayate",
    "voice": 4070,
    "jp": "僕は命を賭けても、\nお嬢様を助け出します！",
-   "en": "I'll rescue Milady, even\nif it costs me my life!"
+   "en": "I'll rescue milady, even\nif it costs me my life!"
   },
   {
    "id": "0218.032",
@@ -327,7 +327,7 @@
    "id": "0218.041",
    "form": "msg",
    "jp": "（お嬢様の声がする……！）",
-   "en": "(I hear Milady's voice...!)"
+   "en": "(I hear milady's voice...!)"
   },
   {
    "id": "0218.042",
@@ -499,7 +499,7 @@
    "speaker": "Hayate",
    "voice": 4072,
    "jp": "あの地縛霊は、僕たちから\nこのお城の財宝を守ろうと\nしていたんでしょうか…？",
-   "en": "Was that earthbound spirit trying to\nprotect this castle's treasure from us...?"
+   "en": "Was that earthbound spirit\ntrying to protect this\ncastle's treasure from us...?"
   },
   {
    "id": "0218.064",
@@ -547,7 +547,7 @@
    "speaker": "Maria",
    "voice": 4026,
    "jp": "そこに、年代物の望遠鏡が\n設置してありますよね？\nのぞいてみて下さい。",
-   "en": "There's an antique telescope set up over\nthere, right? Please take a look through it."
+   "en": "There's an antique telescope\nset up over there, right?\nPlease take a look through it."
   },
   {
    "id": "0218.070",
@@ -643,7 +643,7 @@
    "speaker": "Hayate",
    "voice": 3997,
    "jp": "お嬢様にとっての、\nマリアさんのように……。",
-   "en": "Just like Maria-san is to Milady..."
+   "en": "Just like Maria-san is to milady..."
   },
   {
    "id": "0218.082",

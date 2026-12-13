@@ -46,7 +46,7 @@
    "speaker": "Nagi",
    "voice": 2265,
    "jp": "うむ、その、なんだ……。\nやっぱり、お前も仲間にしてやろうと、\n思い直してな。",
-   "en": "Mm, well, you see... I've reconsidered and\ndecided to let you join our party after all."
+   "en": "Mm, well, you see... I've\nreconsidered and decided to let\nyou join our party after all."
   },
   {
    "id": "0112.006",
@@ -116,7 +116,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様は、\n言い出したら聞かないので、\nあきらめて世界を目指しましょう。",
-   "en": "Once Milady says something,\nshe won't listen, so let's just\ngive up and aim for the world."
+   "en": "Once milady says something,\nshe won't listen, so let's just\ngive up and aim for the world."
   },
   {
    "id": "0112.015",

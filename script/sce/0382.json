@@ -48,7 +48,7 @@
    "speaker": "Nagi",
    "voice": 6661,
    "jp": "こうしてはいられない！\nマリア、さっそく行動開始だ！\nヒナギクにも連絡しておけ！",
-   "en": "We can't just sit here! Maria, we begin\noperations at once! Contact Hinagiku too!"
+   "en": "We can't just sit here! Maria,\nwe begin operations at once!\nContact Hinagiku too!"
   },
   {
    "id": "0382.004",
@@ -63,7 +63,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "お嬢様たち、\nなにを話してるんだろう？",
-   "en": "What are Milady and\nMaria-san talking about?"
+   "en": "What are milady and\nMaria-san talking about?"
   },
   {
    "id": "0382.006",

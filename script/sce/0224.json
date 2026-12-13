@@ -319,7 +319,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "じゃ、僕はお嬢様とも戦うことに\nなるんですね……。",
-   "en": "Then I'll be playing against Milady too..."
+   "en": "Then I'll be playing against milady too..."
   },
   {
    "id": "0224.042",
@@ -334,7 +334,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、お嬢様とじゃないんですか！？",
-   "en": "Huh, not with Milady?!"
+   "en": "Huh, not with milady?!"
   },
   {
    "id": "0224.044",
@@ -433,7 +433,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（どうしたんだ……まさか\n僕の手首のケガのことを？\nでも、もう治っているし……）",
-   "en": "(What was that...? Could she know about\nmy wrist injury? But it's already healed...)"
+   "en": "(What was that...? Could she\nknow about my wrist injury?\nBut it's already healed...)"
   },
   {
    "id": "0224.057",
@@ -622,7 +622,7 @@
    "speaker": "Hinagiku",
    "voice": 4199,
    "jp": "あれだけ練習したんだから\n信じなくっちゃ。\n私たちなら、きっと勝てるって",
-   "en": "We practiced so much, so we have to\nbelieve. Believe that we can win, for sure."
+   "en": "We practiced so much, so\nwe have to believe. Believe\nthat we can win, for sure."
   },
   {
    "id": "0224.082",

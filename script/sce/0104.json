@@ -152,7 +152,7 @@
    "speaker": "Isumi",
    "voice": 2120,
    "jp": "この魔法は、\n誰かが思い描いた人物や\n場所に瞬間移動できます。",
-   "en": "This spell teleports you to any person or\nplace that someone pictures in their mind."
+   "en": "This spell teleports you to any\nperson or place that someone\npictures in their mind."
   },
   {
    "id": "0104.020",
@@ -168,7 +168,7 @@
    "speaker": "Isumi",
    "voice": 2121,
    "jp": "ですから、お２人のどちらかが、\n魔王のことをイメージしてくだされば\nその場所に瞬間移動できます。",
-   "en": "So if either of you pictures the Demon\nLord, I can teleport you to where he is."
+   "en": "So if either of you pictures the Demon Lord,\nI can teleport you to where he is."
   },
   {
    "id": "0104.022",
@@ -367,7 +367,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（そうか……。\nここはお嬢様の夢の中……。\n魔王もお嬢様が思い描いた人物だ。）",
-   "en": "(I see... This is Milady's dream... The Demon\nLord is someone Milady imagined, too.)"
+   "en": "(I see... This is milady's\ndream... The Demon Lord is\nsomeone milady imagined, too.)"
   },
   {
    "id": "0104.048",
@@ -382,7 +382,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様が、\n具体的に魔王のことをイメージすれば、\nそれがこの世界の魔王になるのかも）",
-   "en": "(If Milady pictures the Demon Lord\nclearly, maybe that will become\nthe Demon Lord of this world.)"
+   "en": "(If milady pictures the Demon Lord\nclearly, maybe that will become\nthe Demon Lord of this world.)"
   },
   {
    "id": "0104.050",

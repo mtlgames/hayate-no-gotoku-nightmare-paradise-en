@@ -50,7 +50,7 @@
    "speaker": "Tama?",
    "voice": 4164,
    "jp": "何いきなり声かけてんだ！\nてめぇのせいで木から\n落ちちゃったじゃねーかよ！",
-   "en": "What's the big idea, callin' out to me outta\nnowhere?! You made me fall outta the tree!"
+   "en": "What's the big idea, callin' out\nto me outta nowhere?! You\nmade me fall outta the tree!"
   },
   {
    "id": "0222.007",
@@ -72,7 +72,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ていうか、なんで\n勝手にお屋敷の外を\n出歩いてるんだよ。",
-   "en": "And anyway, why are you wandering\naround outside the mansion on your own?"
+   "en": "And anyway, why are you wandering around\noutside the mansion on your own?"
   },
   {
    "id": "0222.010",
@@ -102,7 +102,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "まぁ、タマもお嬢様を\n心配しているのか……\nくっ……",
-   "en": "Well, so Tama's worried\nabout Milady too... Ngh..."
+   "en": "Well, so Tama's worried\nabout milady too... Ngh..."
   },
   {
    "id": "0222.014",
@@ -153,7 +153,7 @@
    "speaker": "Hinagiku",
    "voice": 4148,
    "jp": "もちろん、バッチリよ！\nさ、大会まであと１週間しかないわ。\n今日も練習頑張りましょう。",
-   "en": "All planned out, of course! Come on,\nthere's only one week left until the\ntournament. Let's work hard again today."
+   "en": "All planned out, of course! Come on, there's\nonly one week left until the tournament.\nLet's work hard again today."
   },
   {
    "id": "0222.021",

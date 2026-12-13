@@ -94,7 +94,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "あのー、どなたでしょうか？\nここには三千院家の人以外、\nいないはずですが……。",
-   "en": "Um, who might you be? There shouldn't be\nanyone here but the Sanzenin household..."
+   "en": "Um, who might you be? There\nshouldn't be anyone here but\nthe Sanzenin household..."
   },
   {
    "id": "0087.013",
@@ -191,7 +191,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "それじゃ、お嬢様たちが\n眠ってしまったのは\nあなたの仕業なんですね！",
-   "en": "Then you're the one who put\nMilady and the others to sleep!"
+   "en": "Then you're the one who put\nmilady and the others to sleep!"
   },
   {
    "id": "0087.026",
@@ -260,7 +260,7 @@
    "speaker": "Mikage?",
    "voice": 509,
    "jp": "おぬしも娘らと同じ夢を見られれば……\n娘らの夢の登場人物になれるのじゃ。",
-   "en": "If ye can dream the same dreams as the\ngirls... ye can become a character in them."
+   "en": "If ye can dream the same\ndreams as the girls... ye can\nbecome a character in them."
   },
   {
    "id": "0087.035",
@@ -515,7 +515,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "つまり、コレを……\nお嬢様のところに\n持って行って……",
-   "en": "So I'm supposed to...\ntake this... to Milady..."
+   "en": "So I'm supposed to...\ntake this... to milady..."
   },
   {
    "id": "0087.069",
@@ -539,7 +539,7 @@
    "speaker": "Mikage?",
    "voice": 529,
    "jp": "フム……。\nこれはまた随分派手で愉快な夢じゃ、\n最初の物語には適役かのう。",
-   "en": "Hmm. Quite a flashy, amusing dream, this.\nWell suited for the first story, methinks."
+   "en": "Hmm. Quite a flashy, amusing dream, this.\nWell suited for the\nfirst story, methinks."
   },
   {
    "id": "0087.072",
@@ -561,7 +561,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "い、いえ、そのー。\nたとえお嬢様とは言え……、\n人の夢に入るのって、抵抗ありますね。",
-   "en": "N-No, it's just... Even if it's Milady... I\nfeel uneasy going into someone's dream."
+   "en": "N-No, it's just... Even if it's milady... I\nfeel uneasy going into someone's dream."
   },
   {
    "id": "0087.075",

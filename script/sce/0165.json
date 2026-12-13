@@ -30,7 +30,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢様が言いたいのは、\nそういうことじゃないと\n思うんですが……。）",
-   "en": "(I don't think that's what\nMilady was getting at...)"
+   "en": "(I don't think that's what\nmilady was getting at...)"
   },
   {
    "id": "0165.004",
@@ -38,7 +38,7 @@
    "speaker": "Nagi",
    "voice": 3253,
    "jp": "で、でもほら、\n伊澄はあんまりそういうの\n得意じゃないだろ？",
-   "en": "B-But, you know, Isumi, you're not\nexactly good at that sort of thing, right?"
+   "en": "B-But, you know, Isumi, you're not exactly\ngood at that sort of thing, right?"
   },
   {
    "id": "0165.005",
@@ -311,7 +311,7 @@
    "speaker": "Maria",
    "voice": 3202,
    "jp": "ゴホッ、ゴホッ……本棚の一番上から\n本を取ろうとしたんですが、\n手が滑ってしまって……。",
-   "en": "*Cough, cough*... I tried to take a book\nfrom the top shelf, but my hand slipped..."
+   "en": "*Cough, cough*... I tried to\ntake a book from the top\nshelf, but my hand slipped..."
   },
   {
    "id": "0165.041",
