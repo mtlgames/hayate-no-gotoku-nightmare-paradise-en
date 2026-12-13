@@ -2,9 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (visual-QA rounds 1-3 done, polish pass done (a2e6dfc), round-4
-  tour incl. script entries running on build 167e3b14; text-coverage gate built (tools/debug/cover.py), 9,700/16,400 shown; see "Phase 8
-  progress" **Next**; graphics text done incl. FA tabs + save icons; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
+- **Phase:** 8. QA in the emulator, done (docs/status.json passes; visual-QA rounds 1-5 done, `qa_gate.py check`
+  exit 0 on build dc2d0481, textcover 0 failing; see "Phase 8 progress" Round 5). **Next: phase 9, Release**
+  (agent playtest of every chapter on the release candidate incl. the 0080 ending selector, `qa_gate.py scope`,
+  `tools/release.py --version 1.0`; never `gh release create`). Earlier: polish pass done (a2e6dfc); graphics text done incl. FA tabs + save icons; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
   data.lba changed), `batches.py lint` 17,223 entries 0 problems, `fit.py check` 0. Phase 6: story pass 27/27, 410
@@ -318,11 +319,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - **Coverage 16,223/16,400 + 93 waived** (work/qa/cover: tour_r4, tour_m1-m6, scenes_r5-r11): left only the voice
     list lines d0058-8/9 (runs cov_voice / cov_voice_ayumu / cov_voice_mikage were still logging; rerun
     `cover.py scenes --scenes <those rows>` if they died). Message-jump tour: `tour.py --missing TEXTCOVER_OUT
-    [--split N]` warps `msg:IDX` (dirs NNNNmIII; JP twins in work/qa/tour_jp_dlg). Waived: 0080 (63, epilogue: the
-    warp stalls on \ending, JP too; phase 9 playtest must see it), 24 dream-3 destination names (same text shown
+    [--split N]` warps `msg:IDX` (dirs NNNNmIII; JP twins in work/qa/tour_jp_dlg). Waived: 24 dream-3 destination names (same text shown
     elsewhere), cmn5.023, d0058-12.004/13.001/13.003 (docs/text_unshown.tsv). inkbox: booksel centred
     (work/qa/inkbox.txt).
-  - **Round 5 (running):** build 7a13f3b9 (TYPE_DELAY, fix_vqa4, CAST_CAP 190; smoke ok). Driver
+  - **Round 5 (done, phase 8 passes):** 47 chunks, 1,326 ok, 59 issues, all handled: reshots clean (load-poll fix:
+    poll 20 frames except `msg:` jumps), 4 lines fixed (work/tl/fix_vqa5.tsv, fix_vqa5b.tsv), re-toured and reviewed
+    on ce7e7b95/dc2d0481 (chunks_r5b/r5c); manual rechecks in work/qa/verdicts/recheck_r5.tsv (0417 end card is the
+    2009 trial leftover, standing non-bug). Final gate: `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`
+    exit 0 (2,763 sheets, build dc2d0481 waived as a text-only hotfix over the toured 7a13f3b9); textcover
+    16,370/16,400 shown, 30 waived, 0 failing (the 63 0080 waivers dropped: entry jobs show 0080 now).
+    Tour stops left as the game's own: 0080e02 and 0085 final frame blank, CPU-stuck FA/clearbook jobs (same on JP).
+    History of the round: build 7a13f3b9 (TYPE_DELAY, fix_vqa4, CAST_CAP 190; smoke ok). Driver
     work/qa/cover/missing/r5.sh (log work/qa/r5_driver.log): regen, `tour.py --entries --cover` -> cover/tour_r5,
     the six `--missing` lists (work/qa/cover/missing/miss*.txt; miss5s `--split 3`, miss6s `--split 1`) ->
     cover/tour_r5m1..m6, mash-70 set -> work/qa/tour_m70r5, menupairs. Then: copy each key dir whole into

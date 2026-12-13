@@ -9,7 +9,6 @@ exported once per box (ALSO). Widths: tools/engfont.py.
     python -X utf8 tools/fit.py export [OUT.tsv] [--marker]  # id, group, jp, en (default work/text.tsv) for boxes.py
     python -X utf8 tools/fit.py check                        # every non-empty en against its group's px budget
 """
-import csv
 import json
 import re
 import sys
@@ -263,10 +262,9 @@ def export(out, marker=False):
                          en.replace("\n", "\\n")])
     out.parent.mkdir(parents=True, exist_ok=True)
     with open(out, "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f, delimiter="\t", quoting=csv.QUOTE_NONE, escapechar=None, lineterminator="\n")
-        for r in rows:
-            assert all("\t" not in x for x in r)
-            w.writerow(r)
+        for r in rows:    # plain TSV, no quoting (csv's QUOTE_NONE refuses a '"' in a field on Python 3.12+)
+            assert all("\t" not in x and "\n" not in x for x in r)
+            f.write("\t".join(r) + "\n")
     names = sorted({r[1] for r in rows})
     print(f"{out}: {len(rows)} strings, {len(names)} groups: {' '.join(names)}")
 
