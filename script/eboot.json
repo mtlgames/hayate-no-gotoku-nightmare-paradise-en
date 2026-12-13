@@ -83,7 +83,7 @@
    "form": "utf8",
    "max": 251,
    "jp": "このゲームはオートセーブ機能に対応しています。\nメモリースティック デュオ™アクセスランプ点滅中に、メモリースティック™を抜いたり、本体の電源を切ったりしないで下さい。",
-   "en": "This game supports autosave.\nWhile the Memory Stick Duo access lamp is flashing,\ndo not remove the Memory Stick or turn off the power."
+   "en": "This game supports autosave.\nWhile the Memory Stick Duo access lamp is flashing, do not remove the Memory Stick or turn off the power."
   },
   {
    "id": "eboot.12fec0",
@@ -174,7 +174,7 @@
    "form": "utf8",
    "max": 223,
    "jp": "オートセーブをオンにします。\nメモリースティック デュオ™アクセスランプ点滅中に、メモリースティック™を抜いたり、本体の電源を切ったりしないで下さい。",
-   "en": "Autosave will be turned ON.\nWhile the Memory Stick Duo access lamp is flashing,\ndo not remove the Memory Stick or turn off the power."
+   "en": "Autosave will be turned ON.\nWhile the Memory Stick Duo access lamp is flashing, do not remove the Memory Stick or turn off the power."
   },
   {
    "id": "eboot.1305f8",

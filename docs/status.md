@@ -2,10 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, done (docs/status.json passes; visual-QA rounds 1-5 done, `qa_gate.py check`
-  exit 0 on build dc2d0481, textcover 0 failing; see "Phase 8 progress" Round 5). **Next: phase 9, Release**
-  (agent playtest of every chapter on the release candidate incl. the 0080 ending selector, `qa_gate.py scope`,
-  `tools/release.py --version 1.0`; never `gh release create`). Earlier: polish pass done (a2e6dfc); graphics text done incl. FA tabs + save icons; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
+- **Phase:** 9. Release in progress. Done this session (build e81603d8): story pass 2 over all 27 chapters with
+  the harness's review agent (antigravity:gemini-4-neon-high via `tools/agent_cli.py`, D12; reports
+  work/qa/story/reports, Critical/Important judged against the JP: ~70 fixed in work/tl/fix_p9s_*.tsv, the rest
+  rejected; story manifest re-inited on the final text, verdicts work/qa/story/verdicts/zz_p9.tsv; `qa_gate.py check`
+  on it exits 0); 163 new polish Minors ticked (128 fixed work/tl/fix_p9_minors.tsv, 35 waived with reasons);
+  agent playtest on rc1 (dc2d0481) of the prologue (cold boot, title Options, New Game to free roam), all six
+  dreams (to or through the first FA in dreams 3, 4, 6) and all six endings: every report line fixed or ruled in
+  docs/bugs.md (fixes work/tl/fix_p9_play.tsv; real bugs found: dream-1 map-select title still 場所選択 (gfx data
+  0014, now Destination), Options "High" past the frame (now Lo/Hi), autosave notice breaks). **Next:** round-6
+  visual QA: the full re-tour `work/qa/cover/missing/r6.sh` (log work/qa/r6_driver.log, "R6 ALL DONE") is running
+  on e81603d8; then copy tour_r6 + r6m1..m6 into work/qa/tour/sheets and tour_m70r6 into sheets_m70 (as round 5),
+  `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob "*sheet*.png" --build build/hayate_np_en.iso`,
+  `todo --size 30 --out-dir work/qa/chunks_r6`, review with `ls work/qa/chunks_r6/*.txt | xargs -P 6 -n 1 python
+  -X utf8 tools/review.py visual` (antigravity), fix, check; textcover on the new cover dirs; then
+  `tools/release.py --version 1.0`; never `gh release create`.
+  Earlier: phase 8 done (visual-QA rounds 1-5, `qa_gate.py check` exit 0 on dc2d0481); polish pass done (a2e6dfc); graphics text done incl. FA tabs + save icons; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
   data.lba changed), `batches.py lint` 17,223 entries 0 problems, `fit.py check` 0. Phase 6: story pass 27/27, 410
