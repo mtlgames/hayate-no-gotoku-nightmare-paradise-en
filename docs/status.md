@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (graphics text: logo, title menu, pause headers, HUD, map select, extras titles + carousel, button bars, staff roll done; item art next; see
+- **Phase:** 8. QA in the emulator, in progress (graphics text: logo, title menu, pause headers, HUD, map select, extras titles + carousel, button bars, staff roll, item art done; trial leftovers + full tour next; see
   "Phase 8 progress"; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
@@ -212,10 +212,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `warp.py` `pc:`/`pclate:` now take JP offsets and map them to the loaded (grown English) script, so
     credits_72-79 warp on English builds. Seen in game: work/qa/credits_en (credits_72, 150 frames, sheets2/),
     JP twin work/qa/credits_jp.
+  - Item art (this session): gfx.py `textpic(lines, angle, shear, stack, ring)` = a `pic` of lettering (rotated,
+    slanted, one letter per row), `under: "erase"` = repaint only the JP strokes (`erase` mask fn of RGBA: `_dark`,
+    `_grey`, `_off`; grown by `grow`) by diffusion from the rest of the rect. Done: data2_0002 (Monster Chow /
+    Consommé), 0011 (封 -> SEAL), 0021 (御守護 -> stacked LUCK), 0044 (Mixed Doubles / Tennis Cup); data3_0230 (3D
+    charms, LUCK), data3_0216/0251 Romantic Stone 乙/甲 -> B/A (the script's names). Seen in game: the item list
+    picture, work/qa/items_en/sheet.png (setup `fast,sce:96,book:N,items`, Start at 320: plain 200 misses the pause
+    on English text). data3 plates only in `gfx.py show` (3D rooms not located). data3_0228_000_1 ○×開/○×? plaques
+    stay JP (no dialogue names them, the second kanji is unreadable: background signage default).
 - **Next (phase 8, QA in the emulator):**
   - Graphics text left (any gfx change makes every tour sheet stale for `qa_gate.py scope`):
-    - Item art (data2_0002/0011/0021/0044, data3_0230: tth.parse fails on it, a different container), puzzle props
-      (data3_0216/0251/0228_000_1), match the script's English names.
     - Demo cards data2_0372/0373 ("release spring 2009") and trial title data_0002_000_0: trial leftovers; check
       whether retail ever draws them (textcover/drawlog), translate only if reached.
     - Find where the "not yet seen" rows above are drawn (HUD Keywords/Items, map select, Inventory, gag sign).

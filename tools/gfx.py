@@ -208,6 +208,99 @@ PATCHES["data_0071_003"] = lambda archives: credits.patches(get_tth(archives, "d
                                                             get_tth(archives, "data_0071_003_0"))
 
 
+def textpic(lines, angle=0, shear=0, weight="bold", ring=1, stack=False, gap=0, dy=0):
+    """-> a `pic` (w, h -> RGBA): lines [(text, size, fill RGB, outline RGB)] centred in the box, one under the other
+    (`gap` px apart), each letter of a `stack` line on its own row (vertical labels), outlined by `ring` px, then
+    sheared (`shear` = x shift per px up: a slant) and turned `angle` degrees anticlockwise about the box centre."""
+    def pic(w, h):
+        big = (w * OVER, h * OVER)
+        rows = []                                   # (text, font, colour pair, height)
+        for text, size, fill, edge in lines:
+            font = ImageFont.truetype(str(FONT[weight]), size * OVER)
+            for t in (list(text) if stack else [text]):
+                rows.append((t, font, fill, edge, size * OVER * (1.0 if stack else 1.15)))
+        total = sum(r[4] for r in rows) + gap * OVER * (len(rows) - 1)
+        y = big[1] / 2 - total / 2 + dy * OVER
+        layers = {}
+        for t, font, fill, edge, rh in rows:
+            key = (fill, edge)
+            im = layers.setdefault(key, Image.new("L", big, 0))
+            ImageDraw.Draw(im).text((big[0] / 2, y + rh / 2), t, font=font, fill=255, anchor="mm")
+            y += rh + gap * OVER
+        out = np.zeros((h, w, 4), np.float32)
+        for (fill, edge), im in layers.items():
+            if shear:
+                im = im.transform(big, Image.AFFINE, (1, shear, -shear * big[1] / 2, 0, 1, 0), Image.BICUBIC)
+            if angle:
+                im = im.rotate(angle, Image.BICUBIC)
+            cov = np.asarray(im, dtype=np.float32).reshape(h, OVER, w, OVER).mean(axis=(1, 3)) / 255
+            rng = _ring(cov, ring) if ring else cov
+            a_fill, a_ring = cov, rng * (1 - cov)
+            alpha = np.clip(a_fill + a_ring, 0, 1)
+            rgb = np.array(fill, np.float32) * a_fill[..., None] + np.array(edge, np.float32) * a_ring[..., None]
+            col = np.where(alpha[..., None] > 0, rgb / np.maximum(alpha, 1e-6)[..., None], 0)
+            # over the layers before (premultiplied)
+            out[..., :3] = col * alpha[..., None] + out[..., :3] * (1 - alpha[..., None])
+            out[..., 3] = alpha + out[..., 3] * (1 - alpha)
+        rgb = np.where(out[..., 3:] > 0, out[..., :3] / np.maximum(out[..., 3:], 1e-6), 0)
+        return Image.fromarray(np.concatenate([rgb, out[..., 3:] * 255], -1).clip(0, 255).astype(np.uint8), "RGBA")
+    return pic
+
+
+def _dark(lum):
+    """erase mask: pixels darker than lum (0-255, mean of RGB) and opaque."""
+    return lambda px: (px[..., :3].mean(-1) < lum) & (px[..., 3] > 128)
+
+
+def _off(ref, tol):
+    """erase mask: opaque pixels further than tol (RGB distance) from every colour in ref."""
+    ref = np.array(ref, np.float32)
+    return lambda px: (np.sqrt(((px[..., None, :3] - ref) ** 2).sum(-1)).min(-1) > tol) & (px[..., 3] > 128)
+
+
+# Item pictures (data2 0002/0011/0021/0044, the pause item list and the FA answer panel) and the 3D props named in
+# dialogue (data3: Romantic Stones 0216/0251, the charms 0230), lettered as the script names them (d0051-d0056).
+def _grey(tol):
+    """erase mask: opaque pixels with max-min RGB below tol (white / grey / black lettering on colour)."""
+    return lambda px: (np.ptp(px[..., :3], -1) < tol) & (px[..., 3] > 128)
+
+
+_INK = (24, 24, 24)
+SPECS["data2_0002_0"] = [
+    dict(rect=(18, 26, 82, 26), under="erase", erase=_grey(40),
+         pic=textpic([("Monster Chow", 11, (250, 250, 250), _INK)], angle=4)),
+    dict(rect=(44, 60, 50, 30), under="erase",
+         erase=lambda px: (px[..., 1] > px[..., 0] + 15) & (px[..., :3].mean(-1) < 170),
+         pic=textpic([("Consommé", 8, (52, 103, 72), (250, 250, 230))], angle=-18, ring=0)),
+]
+SPECS["data2_0011_0"] = [dict(rect=(30, 28, 66, 62), under="erase", erase=_dark(110), grow=1,
+                              pic=textpic([("SEAL", 19, _INK, _INK)], ring=0))]
+# おそろいのお守り: 御守護 on each charm -> LUCK, stacked like the JP column (each charm leans its own way).
+SPECS["data2_0021_0"] = [
+    dict(rect=(28, 55, 28, 40), under="erase", erase=lambda px: (px[..., 0] > 200) & (px[..., 1] > 55),
+         pic=textpic([("LUCK", 8, (240, 128, 14), (240, 128, 14))], stack=True, angle=15, ring=0)),
+    dict(rect=(72, 52, 24, 41), under="erase",
+         erase=lambda px: (px[..., 0] > 120) & (px[..., 0] > px[..., 2] + 60),
+         pic=textpic([("LUCK", 8, (195, 192, 47), (195, 192, 47))], stack=True, angle=4, ring=0)),
+]
+# the same charms in 3D (red and purple cloth, 128x128): 御守護 between the vines.
+SPECS["data3_0230_000_0"] = [
+    dict(rect=(20, 17, 26, 42), under="erase", erase=lambda px: (px[..., 1] > 60) & (px[..., 0] > px[..., 1] + 40),
+         pic=textpic([("LUCK", 9, (158, 82, 20), (158, 82, 20))], stack=True, ring=0)),
+    dict(rect=(20, 80, 26, 42), under="erase",
+         erase=lambda px: (px[..., 2] > px[..., 0] + 5) & (px[..., :3].mean(-1) > 118),
+         pic=textpic([("LUCK", 9, (150, 130, 175), (150, 130, 175))], stack=True, ring=0)),
+]
+# Romantic Stone 乙 / 甲 plates: the kanji -> B / A (the script's names), slanted like "Stone".
+for _n, _t, _lum in ((216, "B", 60), (251, "A", 80)):
+    SPECS[f"data3_{_n:04d}_000_0"] = [dict(rect=(66, 18, 20, 21), under="erase", erase=_dark(_lum), grow=1,
+                                           pic=textpic([(_t, 15, (0, 0, 0), (0, 0, 0))], shear=0.25, ring=0))]
+SPECS["data2_0044_0"] = [dict(rect=(15, 106, 58, 25), under="erase",
+                              erase=_off([(250, 146, 146), (252, 162, 161), (253, 252, 161)], 30),
+                              pic=textpic([("Mixed Doubles", 7, (60, 150, 210), (255, 255, 255)),
+                                           ("Tennis Cup", 10, (150, 40, 110), (255, 230, 235))], gap=-1))]
+
+
 def targets():
     """Every (archive, file, sub or None) the build changes here: SPECS textures and PATCHES layouts."""
     out = {locate(n)[:3] for n in SPECS}
@@ -355,8 +448,11 @@ def _art_rect(pal, idx, w, spec):
     def rows():     # each row = its median colour over columns `ref` (x0, x1) of the texture: a vertical gradient
         ref = pv[full[y0:y0 + rh, spec["ref"][0]:spec["ref"][1]]]
         return np.broadcast_to(np.median(ref, axis=1)[:, None, :], (rh, rw, 4))
+    def erase():    # repaint only the JP strokes (spec["erase"]: RGBA h x w x 4 -> mask, grown by `grow` px)
+        hole = _ring(spec["erase"](colours[box]).astype(np.float32), spec.get("grow", 1)) > 0
+        return _diffuse(pv[box], smooth=spec.get("smooth", 200), known=~hole)
     under = {"clear": lambda: np.zeros((rh, rw, 4)), "inpaint": lambda: _diffuse(pv[box], smooth=400),
-             "keep": lambda: pv[box], "rows": rows}[spec.get("under", "keep")]()
+             "keep": lambda: pv[box], "rows": rows, "erase": erase}[spec.get("under", "keep")]()
     want = np.concatenate([p[..., :3] * alpha[..., None] + under[..., :3] * (1 - alpha[..., None]),
                            (alpha * 255 + under[..., 3] * (1 - alpha))[..., None]], axis=-1)
     d = ((want.reshape(-1, 1, 4) - pv[None]) ** 2).sum(-1)
@@ -379,13 +475,19 @@ def letter(pal, idx, w, spec):
     return idx
 
 
-def _diffuse(px, smooth=0):
+def _diffuse(px, smooth=0, known=None):
     """Fill a box (h x w x 4) from its 1 px border inward: each unknown pixel takes the mean of its known
-    4-neighbours, ring by ring (typeset.inpaint's diffusion, whole box); then `smooth` harmonic steps."""
+    4-neighbours, ring by ring (typeset.inpaint's diffusion, whole box); then `smooth` harmonic steps.
+    known: a mask of the pixels to keep (the rest is filled from them) instead of the border."""
     h, w, _ = px.shape
     cur = px.astype(np.float64).copy()
-    known = np.zeros((h, w), bool)
-    known[0], known[-1], known[:, 0], known[:, -1] = True, True, True, True
+    if known is None:
+        known = np.zeros((h, w), bool)
+        known[0], known[-1], known[:, 0], known[:, -1] = True, True, True, True
+    known = known.copy()
+    hole = ~known
+    if not known.any():
+        raise ValueError("inpaint: no known pixel in the rect")
     while not known.all():
         acc, n = np.zeros_like(cur), np.zeros((h, w))
         for dy, dx in ((1, 0), (-1, 0), (0, 1), (0, -1)):
@@ -400,8 +502,8 @@ def _diffuse(px, smooth=0):
         cur[new] = acc[new] / n[new][:, None]
         known |= new
     if smooth:      # harmonic fill (Jacobi steps on the inside): no streaks from bright border pixels (stars)
-        inside = np.zeros((h, w), bool)
-        inside[1:-1, 1:-1] = True
+        inside = hole.copy()
+        inside[0], inside[-1], inside[:, 0], inside[:, -1] = False, False, False, False
         for _ in range(smooth):
             avg = (np.roll(cur, 1, 0) + np.roll(cur, -1, 0) + np.roll(cur, 1, 1) + np.roll(cur, -1, 1)) / 4
             cur[inside] = avg[inside]
