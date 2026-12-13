@@ -2,9 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (graphics text done incl. FA tabs + save icons; visual-QA round 1
-  done and its dialogue issues fixed in d8e1e0d (moon: x0 65 + lines 2-3 <= 340 px; milady; breaks); round 2 =
-  full re-tour + review on that build, see "Phase 8 progress"; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
+- **Phase:** 8. QA in the emulator, in progress (visual-QA rounds 1-3 done, round-3 fixes committed 88049d9,
+  round 4 next on a fresh build; text-coverage gate built (tools/debug/cover.py), 9,700/16,400 shown; see "Phase 8
+  progress" **Next**; graphics text done incl. FA tabs + save icons; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
   data.lba changed), `batches.py lint` 17,223 entries 0 problems, `fit.py check` 0. Phase 6: story pass 27/27, 410
@@ -292,6 +292,28 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Graphics rows now seen in game: map select "Destination" + OK/Back (work/qa/shots/room_select.png), FA panel
     Keywords/Items tabs (fa_input, fa_input_kw). Still unseen: dream HUD Keywords/Items strip data_0013-0019_000_1,
     Inventory label data_0022_000_0 (template search of 17,829 tour frames: no hit), gag sign, data3 plates.
+  - Round-3 review done: 24 chunks (chunk_1b01ecc5f3f0_*), 605 ok, 101 issue (work/qa/vqa/round3_issues.txt), almost
+    all line breaks. Fixed in 88049d9: breaks.py now flags a sentence's last word pushed to the next line ("I beg /
+    ye."), one-word last lines, and Ms./Mr. before a line break (TITLES); the rebreaker penalises one-word lines
+    anywhere; 410 entries re-broken (work/tl/fix_vqa3a.tsv), hand fixes fix_vqa3b/3c (phrase splits "put off",
+    "off chance", "get lost", "Isumi & Nagi", quotes; "What doesn't?" in 0198/0203/0208 (JP 何がですか？ after
+    腑に落ちません), 0089.128 milady, 0257.008 line 3 shortened). Not changed: 0166/0167 "What is?" (after "That's
+    weird"), ellipsis-only tiles.
+  - **Next:** rebuild (the last build attempt failed: a PPSSPP of the list-scroll coverage test held the ISO;
+    kill it first), smoke, round-4 tour (`tour.py --out work/qa/tour_r4 --jobs 4 --cover` also refreshes coverage:
+    out dir under work/qa/cover is better: `--out work/qa/cover/tour_r4`, then copy its sheets to work/qa/tour/sheets),
+    `--mash 70` set into sheets_m70, `qa_gate.py init ... --build`, review the changed sheets (code changed:
+    booksel x, so qa_gate wants every sheet on the new build; unchanged pixels keep their verdicts), write
+    work/qa/verdicts/recheck_r3.tsv for round-3 issues whose sheet didn't change but were fixed elsewhere or are
+    non-bugs, then `qa_gate.py check` exit 0. Also menu pairs: regen + menupairs.py (booksel changed).
+  - **Coverage now** (work/qa/cover: full tour --cover on 18d655d + 85 named scenes + list scrolls): 9,700/16,400.
+    Missing: 5,432 msg (script entries other than 0: hub talks 0087/0090-0095, look-mode branches; needs a per-entry
+    run: warp `sce:N` + `pc:<entry offset>` from the header entry list, mash, `--cover`; or step the message op over
+    each slot), all 665 place names (the R1 hook never matched them although place_116 shows 0116.n00: find the
+    banner's renderer/line form with textprobe place_116), dream item/keyword tables d0051-0056 (cov_items_bN now
+    use sce:96; rerun `cover.py scenes --scenes tools/debug/cover_scenes.tsv`), voice lists d0058-5..10 (rtrigger
+    route: check), small extras rows, cmn5 x11 (000 test message, 007 dead: waive with reasons in
+    docs/text_unshown.tsv).
   - (old plan, done above) Round 3 (build b2a45b2c = working tree after the fixes above, smoke ok, check ok): full tour
     (`tour.py --iso build/hayate_np_en.iso --out work/qa/tour_r3 --jobs 4`, ~1 h), replace work/qa/tour/sheets with
     its sheets, `menupairs.py` after a regen (names scenes; text-only change, so regen only if menus show dialogue:
