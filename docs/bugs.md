@@ -65,5 +65,5 @@ Evidence: `work/playtest/pt_prologue_rc1-bugs/NNNN.png|.sheetK.png|.<state>`, pr
 - [x] step 0075-0076 - text - pause menu > Items help ticker - two copies seem to draw over each other at the wrap - "Chyou have obtained." / "Check the items yned." (ruled: not a bug: same marquee as line 59 (contact-sheet cells side by side))
 - [x] step 0000 - wording - autosave notice - fixed line breaks plus the dialog's own wrapping leave single words on lines - "While the Memory Stick Duo access lamp is / flashing, / do not remove the Memory Stick or turn off the / power." (fixed in e81603d8: eboot.12fdc4/130518: one break, as the JP)
 - [x] step 0072 - wording - 0087.058 Hayate's sigh shown as "...I see." - "...I see." (fixed in e81603d8: 0087.058)
-- [x] step 0039 - wording - dark room, 0089.082 (ひとーり, "alone") - reads like a typo for "One" - "Oooone..." (fixed in e81603d8: 0089.082)
+- [x] step 0039 - wording - dark room, 0089.082 (ひとーり, "alone") - reads like a typo for "One" - "Oooone..." (fixed: 0089.082 is a count, ひとーり/ふたーり/さんにーん = "Oneee..."/"Twooo..."/"Threeee..."; "Alooone..." in e81603d8 broke it, visual QA round 6, now "Oneee..." in work/tl/fix_vqa6.tsv)
 - [x] step 0050 - wording - library, Nagi 0089.154 - her うん comes out as a stray "Yes." - "You really are hopeless without me, aren't you? Yes." (fixed in e81603d8: 0089.154)

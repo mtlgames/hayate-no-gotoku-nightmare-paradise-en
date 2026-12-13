@@ -22,7 +22,7 @@ def cmd(spec, prompt):
     """The command line for one review (spec antigravity:...)."""
     parts = spec.split(":")
     agy = shutil.which("agy") or "agy"
-    line = [agy, "--mode", "plan", "--disable-slash-commands"]
+    line = [agy, "--mode", "plan"]  # not --disable-slash-commands: agy then ignores --mode plan (no longer read-only)
     if len(parts) > 1 and parts[1]:
         line += ["--model", parts[1]]
     if len(parts) > 2 and parts[2]:
