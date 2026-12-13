@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (visual-QA rounds 1-3 done, round-3 fixes committed 88049d9,
-  round 4 next on a fresh build; text-coverage gate built (tools/debug/cover.py), 9,700/16,400 shown; see "Phase 8
+- **Phase:** 8. QA in the emulator, in progress (visual-QA rounds 1-3 done, polish pass done (a2e6dfc), round-4
+  tour incl. script entries running on build 167e3b14; text-coverage gate built (tools/debug/cover.py), 9,700/16,400 shown; see "Phase 8
   progress" **Next**; graphics text done incl. FA tabs + save icons; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
@@ -299,13 +299,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
     "off chance", "get lost", "Isumi & Nagi", quotes; "What doesn't?" in 0198/0203/0208 (JP 何がですか？ after
     腑に落ちません), 0089.128 milady, 0257.008 line 3 shortened). Not changed: 0166/0167 "What is?" (after "That's
     weird"), ellipsis-only tiles.
-  - **Next:** rebuild (the last build attempt failed: a PPSSPP of the list-scroll coverage test held the ISO;
-    kill it first), smoke, round-4 tour (`tour.py --out work/qa/tour_r4 --jobs 4 --cover` also refreshes coverage:
-    out dir under work/qa/cover is better: `--out work/qa/cover/tour_r4`, then copy its sheets to work/qa/tour/sheets),
-    `--mash 70` set into sheets_m70, `qa_gate.py init ... --build`, review the changed sheets (code changed:
-    booksel x, so qa_gate wants every sheet on the new build; unchanged pixels keep their verdicts), write
-    work/qa/verdicts/recheck_r3.tsv for round-3 issues whose sheet didn't change but were fixed elsewhere or are
-    non-bugs, then `qa_gate.py check` exit 0. Also menu pairs: regen + menupairs.py (booksel changed).
+  - Polish pass done (a2e6dfc): all 414 docs/polish.md items ticked (`tools/polishitems.py` lists open items with
+    the current English and the review file's detail; `tick LEDGER`); fixes work/tl/fix_polish1-13.tsv + a breaks.py
+    re-break (fix_polish_breaks.tsv); waivers name the reason (px budgets, honorific/glossary lint, passed checks).
+    `tools/pxw.py "text" ..` = px width in the game font.
+  - Script entries (new): `tour.py NNNN:K | NNNN:e | --entries` warps `fast,sce:N,pc:<table[k]+2>` (header +8 =
+    entry count, table at 0x20) into dirs NNNNeKK; `--list` prints the jobs. 1,187 entry jobs hold 9,070 messages
+    that the entry-0 tour never shows (hub talks 0087/0090-0095, look-mode branches). Test (0087:31, 0091:e, 0120:2):
+    all ran, 62/64 .. all target messages shown (cover log). These messages have had no visual QA yet.
+  - **Running now:** build 167e3b14 (polish text; smoke ok): `tour.py --entries --iso build/hayate_np_en.iso --out
+    work/qa/cover/tour_r4 --jobs 6 --cover` (1,536 jobs, log work/qa/tour_r4.log).
+  - **Next:** after it: the JP twin of the entry jobs (`tour.py 72-420:e --iso rom/hayate_np.iso --out
+    work/qa/tour_jp_dlg --jobs 6`: `A-B:e` runs only the entries), copy tour_r4 sheets into work/qa/tour/sheets, `--mash 70` set into sheets_m70,
+    `qa_gate.py init ... --build`, review changed sheets (`tools/review.py visual`), recheck_r3.tsv for round-3
+    issues fixed elsewhere, `qa_gate.py check` exit 0; regen + menupairs.py (booksel x changed); coverage:
+    `textcover.py work/qa/cover work/qa/cover/tour_r4/strings.tsv --waive docs/text_unshown.tsv`.
   - **Coverage now** (work/qa/cover: full tour --cover on 18d655d + 85 named scenes + list scrolls): 9,700/16,400.
     Missing: 5,432 msg (script entries other than 0: hub talks 0087/0090-0095, look-mode branches; needs a per-entry
     run: warp `sce:N` + `pc:<entry offset>` from the header entry list, mash, `--cover`; or step the message op over
