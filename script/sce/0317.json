@@ -213,7 +213,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "え、先生がその調子だと\n僕も困ってしまいます\nほら、あのスゴい薬を……",
-   "en": "Huh? Professor, if you're like this,\nthen I'm in trouble too!\nYou know, that amazing potion..."
+   "en": "Huh? Professor, if you're like\nthis, then I'm in trouble too! You\nknow, that amazing formula..."
   },
   {
    "id": "0317.029",
@@ -427,7 +427,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（理由になっているような\n　いないような……）",
-   "en": "(Is that a reason or isn't it...?)"
+   "en": "(Does that even count as a reason...?)"
   },
   {
    "id": "0317.058",

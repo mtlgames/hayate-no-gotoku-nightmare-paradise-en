@@ -98,7 +98,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はいっ！",
-   "en": "Got it!"
+   "en": "Yes!"
   },
   {
    "id": "0162.013",
@@ -331,7 +331,7 @@
    "speaker": "Nagi",
    "voice": 3151,
    "jp": "そういうことだ。\nさぁ、こうしていても仕方がない。\n行くぞ二人とも。",
-   "en": "That's the size of it. Now, standing\naround won't help. Let's go, you two."
+   "en": "Precisely. Now, standing around\nwon't help. Let's go, you two."
   },
   {
    "id": "0162.044",
@@ -469,7 +469,7 @@
    "speaker": "Nagi",
    "voice": 3154,
    "jp": "……もしかして、サクまで\n居なくなった……とか言わないよな？",
-   "en": "...Don't tell me Saku has\ngone missing too... right?"
+   "en": "...You're not going to tell me Saku\nhas gone missing too, are you?"
   },
   {
    "id": "0162.062",

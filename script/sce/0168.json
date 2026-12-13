@@ -349,7 +349,7 @@
    "speaker": "(narrator/system)",
    "voice": 3301,
    "jp": "とりあえず３分待ってみたが、\n何も起こらなかった。",
-   "en": "They waited three minutes for now,\nbut nothing happened."
+   "en": "They went ahead and waited three\nminutes, but nothing happened."
   },
   {
    "id": "0168.046",
@@ -455,7 +455,7 @@
    "speaker": "Maria",
    "voice": 3274,
    "jp": "情けないです……。\n命より大切なナギと、みなさんを\n守ることができなかった……。",
-   "en": "How pathetic of me... I couldn't\nprotect Nagi, who means more to me\nthan my own life, or any of you..."
+   "en": "How pathetic of me... I couldn't\nprotect Nagi, who means more to me\nthan my own life, or everyone else..."
   },
   {
    "id": "0168.060",
@@ -560,7 +560,7 @@
    "speaker": "Maria",
    "voice": 3280,
    "jp": "そうですわね。\n弱音なんてはいてる\n場合じゃないですわね。",
-   "en": "You're right.\nThis is no time for me to be whining."
+   "en": "You're right.\nThis is no time for me to lose heart."
   },
   {
    "id": "0168.074",

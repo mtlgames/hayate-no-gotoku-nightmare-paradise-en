@@ -51,12 +51,13 @@ SPECS["data_0021_000_2"] = [{"rect": (57, 81, 66, 14), "text": "Keywords", "size
 SPECS["data_0021_000_3"] = [{"rect": (0, 256, 88, 23), "text": "Keywords", "size": 16, "align": "right"},
                             {"rect": (0, 279, 88, 23), "text": "Items", "size": 16, "align": "right"}]
 
-# Map select frame title 場所選択 (one frame per window style; 0014 has none): text on art, so inpainted.
-# Rects = the JP glyphs (measured) + 3 px, widened on the band; 0013's sits in a gap of the frame line.
-MAP_TITLE = {13: (37, 15, 74, 21), 15: (92, 18, 84, 21), 16: (85, 11, 84, 24), 17: (27, 18, 84, 21),
-             18: (86, 17, 84, 21)}
+# Map select frame title 場所選択 (one frame per window style): text on art, so inpainted.
+# Rects = the JP glyphs (measured) + 3 px, widened on the band; 0013's sits in a gap of the frame line. 0014 (dream
+# 1, Nagi) has the same art as 0013 (found by the phase-9 playtest: it had been left in Japanese).
+MAP_TITLE = {13: (37, 15, 74, 21), 14: (37, 15, 74, 21), 15: (92, 18, 84, 21), 16: (85, 11, 84, 24),
+             17: (27, 18, 84, 21), 18: (86, 17, 84, 21)}
 for _n, _r in MAP_TITLE.items():
-    SPECS[f"data_{_n:04d}_000_3"] = [{"rect": _r, "text": "Destination", "size": 12 if _n == 13 else 13,
+    SPECS[f"data_{_n:04d}_000_3"] = [{"rect": _r, "text": "Destination", "size": 12 if _n in (13, 14) else 13,
                                       "inpaint": True, "sample": "lum", "swap": _n == 16}]
 
 # Map select screen (data3 0303 image 1): title banner on art; ○決定 ×戻る strip (words only, icons kept).

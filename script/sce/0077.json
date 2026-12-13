@@ -263,7 +263,7 @@
    "speaker": "Hayate",
    "voice": 896,
    "jp": "だ、そうですよ。",
-   "en": "So there you have it."
+   "en": "W-Well, so she says."
   },
   {
    "id": "0077.034",
@@ -383,7 +383,7 @@
    "speaker": "Mikage?",
    "voice": 938,
    "jp": "わちきだって、物語が好きじゃ。\n当たり前じゃ！",
-   "en": "Because I love stories too,\nof course! What else?"
+   "en": "Because I love stories\ntoo! 'Tis only natural!"
   },
   {
    "id": "0077.049",
@@ -655,7 +655,7 @@
    "speaker": "Hayate",
    "voice": 1341,
    "jp": "……はぁ。",
-   "en": "...I see."
+   "en": "...Right."
   },
   {
    "id": "0077.083",
@@ -1199,7 +1199,7 @@
    "speaker": "Mikage?",
    "voice": 795,
    "jp": "わちきは、一人じゃ……\nわちきのこと、想うてくれる者なんぞ……！",
-   "en": "I am alone...\nThere is no one who thinks of me...!"
+   "en": "I am alone... There is no\none who cares for me...!"
   },
   {
    "id": "0077.151",
@@ -1751,7 +1751,7 @@
    "speaker": "Mikage?",
    "voice": 832,
    "jp": "認めん、\nそんなん……絶対……絶対に！",
-   "en": "I'll not allow it... Never... Never, ever!"
+   "en": "I'll not accept it... Never... Never, ever!"
   },
   {
    "id": "0077.220",
@@ -1927,7 +1927,7 @@
    "speaker": "Hayate",
    "voice": 1358,
    "jp": "わかりました、伊澄さん。\nあの……ミカゲさんの気持ち、分かります。",
-   "en": "Understood, Isumi-san. Um...\nI understand how you feel, Mikage-san."
+   "en": "All right, Isumi-san. Um... I\nunderstand how you feel, Mikage-san."
   },
   {
    "id": "0077.242",
@@ -2391,7 +2391,7 @@
    "speaker": "Isumi",
    "voice": 1428,
    "jp": "信じてますから……\n心のどこかで、覚えてるって。",
-   "en": "Because I believe... that somewhere\nin your heart, you will remember."
+   "en": "Because I believe... that somewhere\nin our hearts, we will remember."
   },
   {
    "id": "0077.300",
@@ -2463,7 +2463,7 @@
    "speaker": "Isumi",
    "voice": 1432,
    "jp": "心のどこかで……絶対に。",
-   "en": "Somewhere in my heart...\nI will, without fail."
+   "en": "Somewhere in my heart...\nI will remember, without fail."
   },
   {
    "id": "0077.309",
@@ -2479,7 +2479,7 @@
    "speaker": "Isumi",
    "voice": 1434,
    "jp": "名探偵だった事も、です。",
-   "en": "Or that I was a great detective."
+   "en": "And that I was a great detective, too."
   }
  ]
 }

@@ -37,7 +37,7 @@
    "speaker": "Maria",
    "voice": 3260,
    "jp": "血文字の怪文書は、\nナギの仕業なんですか？",
-   "en": "The creepy letters in blood,\nthose were Nagi's doing?"
+   "en": "The creepy messages in blood,\nthose were Nagi's doing?"
   },
   {
    "id": "0166.005",
@@ -84,7 +84,7 @@
    "speaker": "Sakuya",
    "voice": 3288,
    "jp": "あんまりナギを責めるなや。\nマリアさんを喜ばそう思うて、\n張り切ったんやから。",
-   "en": "Don't be too hard on Nagi.\nShe went all out 'cause she wanted to\nmake Maria-san happy."
+   "en": "Don't be too hard on Nagi, Maria-san.\nShe went all out 'cause she wanted\nto make ya happy."
   },
   {
    "id": "0166.011",
@@ -220,7 +220,7 @@
    "speaker": "Maria",
    "voice": 3266,
    "jp": "落ち着いて下さい！\nまさか……そんな……。",
-   "en": "Please calm down! It can't be... that..."
+   "en": "Please calm down! Surely... that can't be..."
   },
   {
    "id": "0166.029",
@@ -341,7 +341,7 @@
    "speaker": "(narrator/system)",
    "voice": 3301,
    "jp": "とりあえず３分待ってみたが、\n何も起こらなかった。",
-   "en": "They waited three minutes for now,\nbut nothing happened."
+   "en": "They went ahead and waited three\nminutes, but nothing happened."
   },
   {
    "id": "0166.045",
@@ -463,7 +463,7 @@
    "speaker": "Maria",
    "voice": 3274,
    "jp": "情けないです……。\n命より大切なナギと、みなさんを\n守ることができなかった……。",
-   "en": "How pathetic of me... I couldn't\nprotect Nagi, who means more to me\nthan my own life, or any of you..."
+   "en": "How pathetic of me... I couldn't\nprotect Nagi, who means more to me\nthan my own life, or everyone else..."
   },
   {
    "id": "0166.061",
@@ -561,7 +561,7 @@
    "speaker": "Maria",
    "voice": 3280,
    "jp": "そうですわね。\n弱音なんてはいてる\n場合じゃないですわね。",
-   "en": "You're right.\nThis is no time for me to be whining."
+   "en": "You're right.\nThis is no time for me to lose heart."
   },
   {
    "id": "0166.074",

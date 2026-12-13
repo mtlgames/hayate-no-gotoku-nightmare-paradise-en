@@ -192,7 +192,7 @@
    "id": "d0052-0.031",
    "form": "str",
    "jp": "閉ざされた古城の東塔へと続く扉を開けるための鍵",
-   "en": "Opens the door to the east tower of the closed old castle."
+   "en": "Opens the door to the east tower of the sealed old castle."
   },
   {
    "id": "d0052-0.032",
@@ -210,7 +210,7 @@
    "id": "d0052-0.034",
    "form": "str",
    "jp": "閉ざされた塔の屋上へと続く扉を開くための鍵",
-   "en": "Opens the door to the rooftop of the closed tower."
+   "en": "Opens the door to the rooftop of the sealed tower."
   },
   {
    "id": "d0052-0.035",
@@ -222,13 +222,13 @@
    "id": "d0052-0.036",
    "form": "str",
    "jp": "閉ざされた古城の西塔へと続く扉を開けるための鍵",
-   "en": "Opens the door to the west tower of the closed old castle."
+   "en": "Opens the door to the west tower of the sealed old castle."
   },
   {
    "id": "d0052-0.037",
    "form": "str",
    "jp": "閉ざされた古城の南側へと続く扉を開けるための鍵",
-   "en": "Opens the door to the south side of the closed old castle."
+   "en": "Opens the door to the south side of the sealed old castle."
   },
   {
    "id": "d0052-0.038",

@@ -199,7 +199,7 @@
    "speaker": "Mikage?",
    "voice": 732,
    "jp": "ならええじゃろ！",
-   "en": "Then all is well!"
+   "en": "Then that settles it!"
   },
   {
    "id": "0072.025",
@@ -767,7 +767,7 @@
    "speaker": "Mikage?",
    "voice": 780,
    "jp": "わちきは家の中で、たくさんの物語を読んで……\n物語を、読むしかなかったんじゃ……。",
-   "en": "I read many, many stories in that house...\nStories were all I could do..."
+   "en": "I read many, many stories in that house...\nReading stories was all I could do..."
   },
   {
    "id": "0072.096",
@@ -911,7 +911,7 @@
    "speaker": "Mikage?",
    "voice": 795,
    "jp": "わちきは、一人じゃ……\nわちきのこと、想うてくれる者なんぞ……！",
-   "en": "I am alone...\nThere is no one who thinks of me...!"
+   "en": "I am alone... There is no\none who cares for me...!"
   },
   {
    "id": "0072.114",
@@ -1415,7 +1415,7 @@
    "speaker": "Mikage?",
    "voice": 832,
    "jp": "認めん、\nそんなん……絶対……絶対に！",
-   "en": "I'll not allow it... Never... Never, ever!"
+   "en": "I'll not accept it... Never... Never, ever!"
   },
   {
    "id": "0072.177",

@@ -90,7 +90,7 @@
    "speaker": "Ayumu",
    "voice": 1455,
    "jp": "……そうかな……",
-   "en": "...Maybe I imagined it, I guess..."
+   "en": "...Maybe I just imagined it..."
   },
   {
    "id": "0078.012",
@@ -225,7 +225,7 @@
    "speaker": "Ayumu",
    "voice": 1461,
    "jp": "ハヤテ君が呼んでくれたから！",
-   "en": "Because you called me, Hayate-kun!"
+   "en": "Because Hayate-kun called me!"
   },
   {
    "id": "0078.029",
@@ -241,7 +241,7 @@
    "speaker": "Ayumu",
    "voice": 1462,
    "jp": "うん。そうだよ。\nハヤテ君の声、\nちゃんと私に届いたから。",
-   "en": "Yep. That's right. Your voice reached\nme loud and clear, Hayate-kun."
+   "en": "Yep. That's right. Hayate-kun's voice\nreached me loud and clear."
   },
   {
    "id": "0078.031",
@@ -369,7 +369,7 @@
    "speaker": "Mikage?",
    "voice": 938,
    "jp": "わちきだって、物語が好きじゃ。\n当たり前じゃ！",
-   "en": "Because I love stories too,\nof course! What else?"
+   "en": "Because I love stories\ntoo! 'Tis only natural!"
   },
   {
    "id": "0078.047",
@@ -1009,7 +1009,7 @@
    "speaker": "Mikage?",
    "voice": 950,
    "jp": "ぬしは、わちきが認めたんじゃ、\nわちきの物語の主として。",
-   "en": "I have chosen ye, boy,\nto be the lead of my story."
+   "en": "I have chosen ye to be the lead of my story."
   },
   {
    "id": "0078.127",
@@ -1121,7 +1121,7 @@
    "speaker": "Mikage?",
    "voice": 795,
    "jp": "わちきは、一人じゃ……\nわちきのこと、想うてくれる者なんぞ……！",
-   "en": "I am alone...\nThere is no one who thinks of me...!"
+   "en": "I am alone... There is no\none who cares for me...!"
   },
   {
    "id": "0078.141",
@@ -1337,7 +1337,7 @@
    "speaker": "Mikage?",
    "voice": 1535,
    "jp": "『ヒナギクの物語は……\n思いっきり体を動かして\n競い合いたいという競争心……。』",
-   "en": "\"Hinagiku's story is... my competitive\nspirit, wanting to move my body as\nhard as I can and compete...\""
+   "en": "\"Hinagiku's story is... my\ncompetitive spirit, wanting to give\nit my all and go head-to-head...\""
   },
   {
    "id": "0078.168",
@@ -1697,7 +1697,7 @@
    "speaker": "Mikage?",
    "voice": 832,
    "jp": "認めん、\nそんなん……絶対……絶対に！",
-   "en": "I'll not allow it... Never... Never, ever!"
+   "en": "I'll not accept it... Never... Never, ever!"
   },
   {
    "id": "0078.213",
@@ -1865,7 +1865,7 @@
    "speaker": "Hayate",
    "voice": 1527,
    "jp": "わかりました、西沢さん。\nあの……ミカゲさんの気持ち、分かります。",
-   "en": "Understood, Nishizawa-san. Um...\nI understand how you feel, Mikage-san."
+   "en": "All right, Nishizawa-san. Um... I\nunderstand how you feel, Mikage-san."
   },
   {
    "id": "0078.234",
@@ -1897,7 +1897,7 @@
    "speaker": "Hayate",
    "voice": 1528,
    "jp": "西沢さんが迎えに来てくれたから。",
-   "en": "Because you came to\nget me, Nishizawa-san."
+   "en": "Because Nishizawa-san\ncame to get me."
   },
   {
    "id": "0078.238",
@@ -2353,7 +2353,7 @@
    "speaker": "Ayumu",
    "voice": 1513,
    "jp": "信じてるから……\n心のどこかで、覚えてるって。",
-   "en": "Because I believe... that somewhere\nin your heart, you'll remember."
+   "en": "Because I believe... that somewhere\nin our hearts, we'll remember."
   },
   {
    "id": "0078.295",

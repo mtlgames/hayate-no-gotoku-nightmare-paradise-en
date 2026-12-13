@@ -1,7 +1,7 @@
-"""review.py: per-batch translation review with the review agent (docs/decisions.md D7: claude), for an Orca worker
-that has no reviewer subagents. Writes the pairs file, runs the skill's review_agent.py read-only, saves the report.
+"""review.py: per-batch translation review with the review agent (docs/decisions.md D12: antigravity), for a
+harness that has no reviewer subagents. Writes the pairs file, runs tools/agent_cli.py read-only, saves the report.
 
-    python -X utf8 tools/review.py NAME bNNN [bNNN ..] [--spec claude:claude-opus-5-5:high] [--report FILE]
+    python -X utf8 tools/review.py NAME bNNN [bNNN ..] [--spec antigravity:gemini-4-neon-high] [--report FILE]
     python -X utf8 tools/review.py story work/qa/story/chapters/NN_x.txt [SPEC]   story pass of one chapter ->
                                           work/qa/story/reports/NN_x.md (then qa_gate.py verdict)
     python -X utf8 tools/review.py minors NAME ..   file a batch report's Minors in docs/polish.md
@@ -19,6 +19,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 from skill import SKILL  # noqa: E402
+
+SPEC = "antigravity:gemini-4-neon-high"  # docs/decisions.md D12 (harness setting; was claude, D7)
+AGENT = str(ROOT / "tools/agent_cli.py")  # review_agent.py + the Antigravity CLI
 
 PROMPT = """You are the read-only translation reviewer for this repo ({root}).
 Read docs/reviewer-brief.md and follow it. Inputs:
@@ -45,7 +48,7 @@ def story(chapter, spec):
     out = ROOT / "work/qa/story/reports"
     out.mkdir(parents=True, exist_ok=True)
     prompt = STORY.format(root=ROOT.as_posix(), chapter=path.relative_to(ROOT).as_posix())
-    return subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/review_agent.py"), spec,
+    return subprocess.run([sys.executable, "-X", "utf8", AGENT, spec,
                            "--out", str(out / f"{path.stem}.md")], input=prompt, text=True, encoding="utf-8",
                           cwd=ROOT).returncode
 
@@ -82,7 +85,7 @@ def visual(chunk, spec):
     out.mkdir(parents=True, exist_ok=True)
     md = out / f"{chunk.stem}.md"
     prompt = VISUAL.format(root=ROOT.as_posix(), n=len(rows), rows="\n".join(rows))
-    rc = subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/review_agent.py"), spec,
+    rc = subprocess.run([sys.executable, "-X", "utf8", AGENT, spec,
                          "--out", str(md)], input=prompt, text=True, encoding="utf-8", cwd=ROOT).returncode
     if rc:
         return rc
@@ -113,10 +116,10 @@ def main(argv):
     if args[:1] == ["minors"]:
         return max(minors(n) for n in args[1:])
     if args[:1] == ["story"]:
-        return story(args[1], args[2] if len(args) > 2 else "claude:claude-opus-5-5:high")
+        return story(args[1], args[2] if len(args) > 2 else SPEC)
     if args[:1] == ["visual"]:
-        return visual(args[1], args[2] if len(args) > 2 else "claude:claude-opus-5-5:high")
-    spec = "claude:claude-opus-5-5:high"
+        return visual(args[1], args[2] if len(args) > 2 else SPEC)
+    spec = SPEC
     report = ""
     if "--spec" in args:
         i = args.index("--spec")
@@ -139,7 +142,7 @@ def main(argv):
     n = pairs.read_text(encoding="utf-8").rstrip().rsplit("## END - ", 1)[-1]
     prompt = PROMPT.format(root=ROOT.as_posix(), pairs=pairs.relative_to(ROOT).as_posix(), n=n, report=report)
     md = out / f"{name}.md"
-    return subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/review_agent.py"), spec,
+    return subprocess.run([sys.executable, "-X", "utf8", AGENT, spec,
                            "--out", str(md)], input=prompt, text=True, encoding="utf-8", cwd=ROOT).returncode
 
 

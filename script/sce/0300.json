@@ -472,7 +472,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "引っ張ってもらうのは……\n無理みたいですね……",
-   "en": "Getting pulled up... doesn't look\nlike it's gonna happen..."
+   "en": "Getting pulled up... doesn't\nlook like it's going to happen..."
   },
   {
    "id": "0300.062",
@@ -571,7 +571,7 @@
    "speaker": "Sakuya",
    "voice": 5079,
    "jp": "あかん、先に行っててくれ！",
-   "en": "No good, you go on ahead!"
+   "en": "No good, you guys go on ahead!"
   },
   {
    "id": "0300.075",
