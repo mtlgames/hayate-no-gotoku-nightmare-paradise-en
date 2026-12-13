@@ -420,3 +420,21 @@ Reviewer Minors, fixed in one pass at the end of phase 6 (`batches.py fix`); tic
 - [ ] **Maria age joke (0411.041-053 and its repeat in 0412):** the mounting digs ("wisdom of age", "the oldest", the 0017 code name she asked not to be used in public) end in a clear angry exit.
 - [ ] **Emotional beats:** Hinagiku's "rivals in more ways than one" with Ayumu's knowing "Hee hee" is kept. So are Ayumu's wish to celebrate with Hina-san and the Romantic Stone punchline.
 - [ ] **Voices:** Ayumu's かな tic ("I wonder", "don't you think", "maybe"), Isumi's formal "Hayate-sama" with no contractions, Nagi's "Mm."/"Hmph" and "the Hamster", Sakuya's light g-drops and Klaus's pompous register all hold across the chapter.
+
+## Credits (staff roll, tools/credits.py)
+
+Name readings that are best guesses (Hepburn, D2; no official romaji found). Fix in `tools/credits.py` if a source
+turns up; tick `waived: no source` otherwise.
+- [ ] Rare or ambiguous readings: 服藤 泰如 Yasuyuki Hatto, 多田 宗寛 Munehiro Tada, 歌島 一 Hajime Utashima, 黒川 海 Kai
+  Kurokawa, 中山 尚司 Takashi Nakayama, 中嶌 真崇 Masataka Nakashima, 高野 淳 Jun Takano, 初海 健 Ken Hatsumi, 高山 八大
+  Yahiro Takayama, 峯田 佳実 Yoshimi Mineta, 山崎 柱 Hashira Yamazaki, 濱子 麻衣 Mai Hamako, 菅野 匡信 Masanobu Kanno,
+  安慶名 伸行 Nobuyuki Agena, 小河原 健 Ken Ogawara, 米堂 謙子 Kenko Yonedo, 有泉 富三彦 Fumihiko Ariizumi, 勝沢 哲也 Tetsuya
+  Katsuzawa, 大沢 知巳 Tomomi Osawa, 栄花 卓郎 Takuro Eiga, 藤沢 理子 Riko Fujisawa, 横井川 美奈子 Minako Yokoigawa, 荻野 信子
+  Nobuko Ogino (荻 or 萩 Hagino: the pixel font is unclear), 毛塚 就子 Naruko Kezuka, 鈴木 悠羽 Yuu Suzuki, 山口 貴恵 Takae
+  Yamaguchi, 村戸 信 Makoto Murato, 久本 大 Dai Hisamoto.
+- [ ] Korean names, read in Korean, given name first: 宋 錫堈 Seok-gang Song, 柳 美貞 Mi-jeong Yu, 張 裕植 Yu-sik Jang, 李 凡善
+  Beom-seon Lee.
+- [ ] Company names from katakana: ビック・スタジオ Bic Studio, ぷらざあのっぽ Plaza Anoppo, スターダス・21 Stardus 21, ウインズ
+  Winds, エッジワークス Edge Works. 也 in the credits font looks like せ: 伸せ/卓せ/哲せ/智せ/達せ are 也 (-ya).
+- [ ] Shortened lines: 天の声（NR） → "Heavenly Voice" (the NR tag dropped to fit); 原作 畑健二郎 is split into the header
+  "Original Story" and the line "Kenjiro Hata (Weekly Shonen Sunday)" (JP second line: 週刊少年サンデー連載『ハヤテのごとく！』).

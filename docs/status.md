@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (graphics text: logo, title menu, pause headers, HUD, map select, extras titles + carousel, button bars done; credits next; see
+- **Phase:** 8. QA in the emulator, in progress (graphics text: logo, title menu, pause headers, HUD, map select, extras titles + carousel, button bars, staff roll done; item art next; see
   "Phase 8 progress"; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
@@ -202,15 +202,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (0x088619C0) bars ("Back" was missing / "Bac"); lint: the bar may end at most 8 px past the JP one (`LAST_SLACK`;
     cmn5.004 exempt, drawn nowhere found). Seen: work/qa/warp/extras_{anime,cg,sound,sound_bgm,story}/final.png.
     textprobe over 27 menu scenes on the English build (work/qa/probe_en): no other R1 object at its glyph cap.
+  - Staff roll (this session, D3): `tools/credits.py` = every line of data_0071_002_5-14 in English (headers,
+    roles, companies, cast with the actors' romaji, ~200 staff names in Hepburn; unsure readings in docs/polish.md
+    "Credits") + the layout patch of data 0071 sub 3 (ANM records found by scanning, texture by name hash): each
+    record gets its English line's width, kept centred / flush left (role labels) / flush right (company lists) as
+    the JP list was, centred lines never past the JP right end + 4 (cast brushes reach the screen edge). The header
+    stars are drawn by code at fixed JP offsets, so the star sprite (tex 5) is cleared and drawn into each header
+    sprite around its text. gfx.py: PATCHES values may be functions of the archives; `pic` art specs.
+    `warp.py` `pc:`/`pclate:` now take JP offsets and map them to the loaded (grown English) script, so
+    credits_72-79 warp on English builds. Seen in game: work/qa/credits_en (credits_72, 150 frames, sheets2/),
+    JP twin work/qa/credits_jp.
 - **Next (phase 8, QA in the emulator):**
   - Graphics text left (any gfx change makes every tour sheet stale for `qa_gate.py scope`):
-    - Credits data_0071_002_5-14 (D3): role labels (katakana, easy), companies, voice cast (official romaji), staff
-      names in kanji (romanize carefully; Hepburn, D2; flag unsure readings in docs/polish.md). Big: ~300 lines.
-      Each texture is a column of 24 px rows (one line each, yellow/white on transparent, 256 or 512 wide): 5 =
-      section headers (原作 畑健二郎, CAST, STAFF, 制作・著作, the role list), 6 = roles, 7 = roles + companies
-      (株式会社 小学館 ...), 9 = cast "character …actor" (names per glossary.md), 10-14 = staff names (not read yet).
-      Plan: one gfx.py rect spec per row (size ~16, left aligned like the JP; check where the credits layout
-      positions rows: uvscan the data 0071 PAC subs with --tw/--th of each texture), warp credits_72 to check.
     - Item art (data2_0002/0011/0021/0044, data3_0230: tth.parse fails on it, a different container), puzzle props
       (data3_0216/0251/0228_000_1), match the script's English names.
     - Demo cards data2_0372/0373 ("release spring 2009") and trial title data_0002_000_0: trial leftovers; check

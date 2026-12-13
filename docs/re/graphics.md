@@ -57,3 +57,10 @@ sprite's position, then `01 00 00 00` and the marker `53 66 9d 7f`. `tools/uvsca
 A sprite can show any rect of its texture at any quad size, so a label drawn one JP glyph per sprite can be redrawn
 as one phrase in one sprite and the others given empty quads (extras carousel, data 0057 sub 1, gfx.py `_carousel`).
 `LAY\0` subs place whole layers; label glyph sequences for the carousel live in code, not in the PAC.
+
+ANM layout (data 0071 sub 3, the staff roll): u32 count at +8, entry offsets from +0x10; an entry = u32 part count,
+then per part 0x10 bytes (the texture's name hash from the TTH table, i.e. which image of the PAC's TTH sub) and the
+0x60-byte UV + quad record. Name lines on brushes are 2-part entries (brush of tex 5 + name). The quad is the UV
+size, centred on the line's anchor; the anchors (x, y from screen centre) come from the roll script in sub 5 (`sce`
+ops 0x1801 header, 0x1802/0x1803 lines). The header stars are not in the ANM: one star record, placed by code at
+offsets fixed for the JP header widths (widening a header quad left them in place). tools/credits.py.

@@ -57,6 +57,26 @@ def sce_header(n):
     return open(p, 'rb').read(0x20)
 
 
+def map_pc(s, n, off, base):
+    """A JP file offset of sce file n -> the same instruction's offset in the loaded script at base. English text
+    grows the file, so the offset moves: find the k-th 4-aligned copy of the 24 bytecode bytes at off, as in JP."""
+    jp = open(os.path.join(SCE_DIR, f'{n:04d}.sce'), 'rb').read()
+    pat = jp[off:off + 24]
+
+    def hits(d):
+        out, q = [], d.find(pat)
+        while q != -1:
+            if q % 4 == 0:
+                out.append(q)
+            q = d.find(pat, q + 1)
+        return out
+    k = hits(jp).index(off)
+    got = hits(s.mem(base, 2 * len(jp)))
+    if len(got) <= k:
+        raise SystemExit(f'pc:{off:x}: instruction not found in the loaded {n:04d}')
+    return got[k]
+
+
 def loaded_sce(s):
     """Header bytes of the script the script thread is running, or None."""
     p = SCE_MGR
@@ -120,9 +140,10 @@ def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='
             if got != want:
                 return 1, f'loaded script {got[:0x14].hex() if got else None} is not {target:04d}'
         for x in setup:
-            if x.startswith('pc:'):   # continue the script at this file offset (an instruction start)
+            if x.startswith('pc:'):   # continue the script at this JP file offset (an instruction start)
                 th = s.r32(s.r32(SCE_MGR) + 0x10)
-                s.w32(th + 0x28, s.r32(th + 0x18) + int(x[3:], 16))
+                base = s.r32(th + 0x18)
+                s.w32(th + 0x28, base + map_pc(s, target, int(x[3:], 16), base))
         g = s.r32(SYS_DATA) + 0x484
         for x in setup:
             if x.startswith('book:'):   # current book (0 = the real world, 1-6 the dreams)
@@ -150,7 +171,8 @@ def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='
         for x in setup:
             if x.startswith('pclate:'):   # pc: after the route's first part (the room is loaded by then)
                 th = s.r32(s.r32(SCE_MGR) + 0x10)
-                s.w32(th + 0x28, s.r32(th + 0x18) + int(x[7:], 16))
+                base = s.r32(th + 0x18)
+                s.w32(th + 0x28, base + map_pc(s, target, int(x[7:], 16), base))
             if x.startswith('jumplate:'):   # FILE:ENTRY: queue a script jump (manager state 2) at the route's '|'
                 f_, e_ = (int(v) for v in x[9:].split(':'))
                 m = s.r32(SCE_MGR)

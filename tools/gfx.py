@@ -19,6 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import credits  # noqa: E402
 import lba  # noqa: E402
 import tth  # noqa: E402
 
@@ -200,6 +201,12 @@ def _carousel():
 
 PATCHES["data_0057_001"] = _carousel()
 
+# Staff roll (D3): every credit line of data_0071_002_5..14 (tools/credits.py); its layout patches need the
+# archive's own bytes (record offsets are found by scanning), so PATCHES may hold a function of the archives.
+SPECS.update(credits.specs())
+PATCHES["data_0071_003"] = lambda archives: credits.patches(get_tth(archives, "data_0071_002_0"),
+                                                            get_tth(archives, "data_0071_003_0"))
+
 
 def targets():
     """Every (archive, file, sub or None) the build changes here: SPECS textures and PATCHES layouts."""
@@ -342,7 +349,7 @@ def _art_rect(pal, idx, w, spec):
             colour = pal[np.bincount(ops).argmax()][:3]
         pic = logo.letters(spec["letters"], tuple(int(c) for c in colour), rw, rh)
     else:
-        pic = logo.ART[spec["art"]](rw, rh)
+        pic = spec["pic"](rw, rh) if spec.get("pic") else logo.ART[spec["art"]](rw, rh)
     p = np.asarray(pic, dtype=np.float32)
     alpha = p[..., 3] / 255 * spec.get("opacity", 1)
     def rows():     # each row = its median colour over columns `ref` (x0, x1) of the texture: a vertical gradient
@@ -359,7 +366,7 @@ def _art_rect(pal, idx, w, spec):
 
 def letter(pal, idx, w, spec):
     """Letter spec's rect, or each of its glyph cells (`cells`: see _cell_layout)."""
-    if spec.get("art") or spec.get("letters"):
+    if spec.get("art") or spec.get("letters") or spec.get("pic"):
         return _art_rect(pal, idx, w, spec)
     if not spec.get("cells"):
         return _letter_rect(pal, idx, w, spec)
@@ -453,7 +460,7 @@ def edit(tth_bytes, image, specs):
     idx = tth.decode(bytes(d))[image][5]
     # one fill/outline per texture for its plain rect labels, sampled over all of them
     plain = [s for s in specs if not s.get("cells") and s.get("sample") != "lum" and not s.get("fill")
-             and not s.get("art") and not s.get("letters")]
+             and not s.get("art") and not s.get("letters") and not s.get("pic")]
     if plain:
         full = np.frombuffer(bytes(idx), dtype=np.uint8).reshape(-1, w)
         fill, edge = _sample(pal, [full[y:y + rh, x:x + rw] for x, y, rw, rh in (s["rect"] for s in plain)])
@@ -469,12 +476,15 @@ def edit(tth_bytes, image, specs):
 def apply(archives):
     """Letter every SPECS texture in the unpacked archives (edited in place). -> set of archive names changed."""
     changed = set()
+    credits.prepare(get_tth(archives, "data_0071_002_0"))
     for name, specs in SPECS.items():
         put_tth(archives, name, edit(get_tth(archives, name), locate(name)[3], specs))
         changed.add(locate(name)[0])
     for name, edits in PATCHES.items():
         a, f, s = name.split("_")
         tex = f"{name}_0"                               # locate() form: archive_file_sub_image
+        if callable(edits):
+            edits = edits(archives)
         d = bytearray(get_tth(archives, tex))
         for off, old, new in edits:
             assert d[off:off + len(old)] == old, f"{name} +{off:#x}: not the expected bytes"
@@ -497,6 +507,7 @@ def main(argv=None):
     import build
     read = build.reader(build.ORIG)
     archives = lba.files(read=read)
+    credits.prepare(get_tth(archives, "data_0071_002_0"))
     a.out.mkdir(parents=True, exist_ok=True)
     for name in a.names or list(SPECS):
         old = get_tth(archives, name)
