@@ -32,10 +32,17 @@ def one(iso, name, kw, root):
     out = os.path.join(root, name)
     for attempt in range(3):   # PPSSPPHeadless can fail to start under load (0xC0000142): retry driver errors only
         t = time.time()
+        loads = []             # every archive load: <out>/loads.tsv (frame, archive 1-4, file); loadlog.py reads it
         try:
             code, msg = warp.run_scene(iso, out, state_out=os.path.join(ROOT, 'work', 'states', f'{name}.ppst'),
-                                       shot_out=os.path.join(ROOT, 'work', 'qa', 'shots', f'{name}.png'), **kw)
+                                       shot_out=os.path.join(ROOT, 'work', 'qa', 'shots', f'{name}.png'),
+                                       hooks=[(warp.LOADER, lambda s, r: loads.append((s.f, r['a2'], r['a3'])))],
+                                       **kw)
+            with open(os.path.join(out, 'loads.tsv'), 'w', encoding='utf-8') as fo:
+                fo.writelines(f'{f}\t{a}\t{i}\n' for f, a, i in loads)
             return name, code, msg, time.time() - t
+        except SystemExit as e:     # a setup the build can't take (warp.map_pc): this scene fails, the run goes on
+            return name, 1, str(e), time.time() - t
         except Exception as e:  # noqa: BLE001
             code, msg = 3, f'driver error: {e!r}'
     return name, code, msg, time.time() - t

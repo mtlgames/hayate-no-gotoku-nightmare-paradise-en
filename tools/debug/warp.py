@@ -41,6 +41,10 @@ import hnp  # noqa: E402
 
 ROOT = hnp.ROOT
 LOADER = 0x0884E934
+# The script manager's load (0x088AC258..): s1 = a2 = the data.lba file; it sizes the script's arena slot and the
+# read from that index, so the warp swaps the file here. Swapping only at LOADER (the path builder) read the target
+# with 0089's size: English 0074/0077/0078 (longer than 0089) came in cut at 0xC000.
+SCE_LOAD = 0x088AC2B8
 SCE_MGR = 0x089FBDF4
 SYS_DATA = 0x089FBDE0
 PROLOGUE = 89
@@ -71,10 +75,14 @@ def map_pc(s, n, off, base):
             q = d.find(pat, q + 1)
         return out
     k = hits(jp).index(off)
-    got = hits(s.mem(base, 2 * len(jp)))
-    if len(got) <= k:
-        raise SystemExit(f'pc:{off:x}: instruction not found in the loaded {n:04d}')
-    return got[k]
+    for _ in range(60):     # the header is in RAM before the tail of a long (English) script: wait for the tail
+        got = hits(s.mem(base, 2 * len(jp)))
+        if len(got) > k:
+            return got[k]
+        s.wait(10)
+    d = s.mem(base, 2 * len(jp))
+    raise SystemExit(f'pc:{off:x}: instruction not found in the loaded {n:04d} (JP size {len(jp):#x}, k {k}, '
+                     f'unaligned hits {[hex(q) for q in range(len(d)) if d.startswith(pat, q)][:4]})')
 
 
 def loaded_sce(s):
@@ -112,9 +120,9 @@ def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='
         s.on_exec(addr, fn)
     swapped = []
 
-    def on_load(s, r):
-        if r['a2'] == 1 and r['a3'] == PROLOGUE and not swapped:
-            s.set_reg('a3', target); swapped.append(s.f)
+    def on_load(s, r):      # at SCE_LOAD: s1 = a2 = the data.lba file the script manager loads
+        if r['s1'] == PROLOGUE and not swapped:
+            s.set_reg('s1', target); s.set_reg('a2', target); swapped.append(s.f)
     try:
         s.route(BOOT_A)
         if 'extras' in setup:
@@ -126,14 +134,14 @@ def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='
         s.route(BOOT_B)
         if target is not None:
             want = sce_header(target)
-            s.on_exec(LOADER, on_load)
+            s.on_exec(SCE_LOAD, on_load)
             s.press('circle', 10)            # はじめから (New Game)
             t = s.f
             while not swapped and s.f - t < 4000:
                 s.wait(60)
             if not swapped:
                 return 1, 'the prologue load never came'
-            s.off_exec(LOADER)
+            s.off_exec(SCE_LOAD)
             t = s.f
             while (got := loaded_sce(s)) != want and s.f - t < 1200:
                 s.wait(20)

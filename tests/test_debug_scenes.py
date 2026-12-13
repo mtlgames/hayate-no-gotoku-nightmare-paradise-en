@@ -31,7 +31,7 @@ class ScenesTsv(unittest.TestCase):
     def test_setup_tokens(self):
         for n, f in rows():
             for t in f[1].split(','):
-                ok = (t in ('title', 'extras', 'items', 'booksel')
+                ok = (t in ('title', 'extras', 'items', 'booksel', 'fast')
                       or re.fullmatch(r'sce:\d+', t) and 72 <= int(t[4:]) <= 420
                       or re.fullmatch(r'(pc|pclate):[0-9a-f]+', t) or re.fullmatch(r'book:[0-6]', t)
                       or re.fullmatch(r'jumplate:\d+:\d+', t) or re.fullmatch(r'premash:\d+', t)

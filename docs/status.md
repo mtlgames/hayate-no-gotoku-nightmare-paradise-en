@@ -220,17 +220,27 @@ Updated at the end of every session. Keep it to what the next session needs; his
     picture, work/qa/items_en/sheet.png (setup `fast,sce:96,book:N,items`, Start at 320: plain 200 misses the pause
     on English text). data3 plates only in `gfx.py show` (3D rooms not located). data3_0228_000_1 ○×開/○×? plaques
     stay JP (no dialogue names them, the second kanji is unreadable: background signage default).
+  - Load logs (this session): regen.py writes `work/qa/regen/<scene>/loads.tsv` (frame, archive 1-4, file) from a
+    loader hook; `tools/debug/loadlog.py SCENE|--setup/--route` logs one run, `loadlog.py --find data2:372,...` lists
+    the regen scenes that load given files. Boot + 9000 frames idle on the title loads only data 0/1/3/5 (no attract
+    demo, no data 2 trial title). No `li 0x174/0x175` (data2 372/373) in the code. Over the whole regen: data 2 and
+    data2 372 never load; data2 373 ("2009年春発売予定" ad) loads only in end_card = s0417, and no sceJump in any
+    script targets 0417 (targets end at 0415): trial leftovers, reachable only by the warp, left Japanese.
+  - warp.py fix: the warp swapped the file only in the path builder, so the script manager read the target with
+    0089's size; English 0074/0077/0078 (> 0xC000) came in cut and credits_74/77/78 failed. Now swapped at
+    0x088AC2B8 (docs/re/debug.md). regen: a scene's SystemExit fails that scene, not the run. items_bookN rows:
+    `fast` + Start at 320.
+  - docs/visual-qa-brief.md written (standing non-bugs for this game).
 - **Next (phase 8, QA in the emulator):**
   - Graphics text left (any gfx change makes every tour sheet stale for `qa_gate.py scope`):
-    - Demo cards data2_0372/0373 ("release spring 2009") and trial title data_0002_000_0: trial leftovers; check
-      whether retail ever draws them (textcover/drawlog), translate only if reached.
-    - Find where the "not yet seen" rows above are drawn (HUD Keywords/Items, map select, Inventory, gag sign).
+    - Find where the "not yet seen" rows above are drawn (HUD Keywords/Items, map select, Inventory, gag sign,
+      the data3 Romantic Stone plates / 3D charms): `loadlog.py --find data:21,data3:303,data3:216,...` over the
+      regen logs names the scenes that load them (data3 216/228/230/251 loaded in no regen scene).
   - work/tex/all PNGs of data_0023_003_1 / data_0026_003_1 are stale noise; `tth.decode` reads them fine.
   - Then: regen, full `tour.py` (English) + JP twin, `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob
     "*sheet*.png" --build build/hayate_np_en.iso`, plus menu/scene proof shots (work/qa/shots, full frames, div 1)
     in the manifest; review chunks with the skill's `scripts/review_agent.py` (agent claude) and
-    docs/visual-qa-brief.md (copy from `$SKILL/assets/visual-qa-brief.md`, add standing non-bugs: background
-    signage stays JP, system dialogs drawn by PPSSPP); `qa_gate.py check` exits 0.
+    docs/visual-qa-brief.md (written); `qa_gate.py check` exits 0.
   - `inkbox.py` on choice/centred boxes, stress saves, `textcover.py`.
   - Polish pass over docs/polish.md (410 Minor items) alongside.
   - System dialogs with line breaks the JP lacks (eboot.12fdc4, 12fec0, 130518, 1305f8): add the no-Memory-Stick

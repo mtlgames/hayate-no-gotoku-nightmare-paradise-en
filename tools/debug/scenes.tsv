@@ -24,12 +24,12 @@ pause_save	sce:90	300 -;10 start;120 -;10 down;20 -;10 down;20 -;10 down;20 -;10
 pause_load	sce:87	200 -;10 start;120 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 circle;180 -	30	0	label:system menu	ロード: system load dialog, no data
 pause_delete	sce:87	200 -;10 start;120 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 circle;180 -	30	0	label:system menu	データ削除: memory stick space message
 pause_title	sce:87	200 -;10 start;120 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;20 -;10 circle;120 -	30	0	label:system menu	タイトルに戻る: confirm dialog
-items_book1	sce:96,book:1,items	200 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	item list and description, dream book 1
-items_book2	sce:96,book:2,items	200 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 2
-items_book3	sce:96,book:3,items	200 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 3
-items_book4	sce:96,book:4,items	200 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 4
-items_book5	sce:96,book:5,items	200 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 5
-items_book6	sce:96,book:6,items	200 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 6
+items_book1	fast,sce:96,book:1,items	320 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	item list and description, dream book 1
+items_book2	fast,sce:96,book:2,items	320 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 2
+items_book3	fast,sce:96,book:3,items	320 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 3
+items_book4	fast,sce:96,book:4,items	320 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 4
+items_book5	fast,sce:96,book:5,items	320 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 5
+items_book6	fast,sce:96,book:6,items	320 -;10 start;120 -;10 circle;180 -	30	0	label:sce item	dream book 6
 place_116	sce:116,book:1	-	900	20	sce	dungeon exploration (point and click): place-name banner top left (0116.n00)
 dpause_b1	sce:87,book:1,items	200 -;10 start;120 -	30	0	label:system menu	dream-book 1 pause menu frame (book set by poke in the hub)
 ditems_b1	sce:87,book:1,items	200 -;10 start;120 -;10 circle;180 -;10 down;60 -	30	0	label:sce item	dream-book 1 item list, cursor on, description

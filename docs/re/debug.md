@@ -11,8 +11,12 @@ Addresses: the EBOOT module loads at 0x08804000 (`hle.module.list`), every boot.
 ## Script engine (verified by warps: every one of the 349 sce files runs, `work/qa/survey/survey_*.tsv`)
 
 - Archive loader 0x0884E934 (a0 ?, a1 out path buffer, **a2 archive** 1-4 = data/data2/data3/bgm.lba, **a3 file
-  index**). New Game loads data.lba 0089 (the prologue) ~120 frames after はじめから, after the prologue room's data3
-  files. **The warp:** an exec breakpoint there rewrites a3 on the first (1, 89) call; the game then sets the target up
+  index**) only builds the read path (`disc0:/sce_lbn0x%x_size0x%x`). New Game loads data.lba 0089 (the prologue)
+  ~120 frames after はじめから, after the prologue room's data3 files. The script manager's load 0x088AC258 takes the
+  file in a1 (s1), sizes the arena slot with 0x0884E760 (file size) and reads at arena + used + 0x40. **The warp:** an
+  exec breakpoint at 0x088AC2B8 (`warp.SCE_LOAD`) rewrites s1/a2 from 89 to the target, so size and read follow the
+  target (rewriting only the loader's a3 read the target with 0089's size: English 0074/0077/0078 came in cut at
+  0xC000 and their `pc:` warps failed); the game then sets the target up
   exactly as it does the prologue (room, then the script from entry 0). Poking a jump mid-scene instead crashed (heap
   exhausted by the prologue room: an NPC alloc returned 0).
 - u32 0x089FBDF4 -> script manager. Manager +4 state byte (1 running, 2 jump pending, 8 book select, ...; dispatched by
