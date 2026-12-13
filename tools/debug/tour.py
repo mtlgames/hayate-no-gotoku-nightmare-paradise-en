@@ -61,7 +61,29 @@ def entries(n):
 
 
 def name(n, k):
+    if isinstance(k, str):      # 'mIII': a message jump job (--missing)
+        return f'{n:04d}{k}'
     return f'{n:04d}' if k is None else f'{n:04d}e{k:02d}'
+
+
+def missing_jobs(path, split=0):
+    """--missing: textcover output (or bare ids). Every run of consecutive unseen message ids of one script becomes
+    a job that warps straight to its first message (warp msg:IDX) and mashes through the run."""
+    import re
+    ids = {}
+    for ln in open(path, encoding='utf-8'):
+        for m in re.finditer(r'\b(\d{4})\.(\d{3})\b', ln):
+            ids.setdefault(int(m[1]), set()).add(int(m[2]))
+    out = []
+    for n in sorted(ids):
+        run = []
+        for i in sorted(ids[n]) + [None]:
+            if run and (i is None or i != run[-1] + 1 or len(run) == split):
+                out.append((n, f'm{run[0]:03d}', (None, [f'{n:04d}.{j:03d}' for j in run])))
+                run = []
+            if i is not None:
+                run.append(i)
+    return out
 
 
 # A tile is kept when more than this fraction of the box crop differs from the last kept one. 0.01 (480 px of the
@@ -85,6 +107,9 @@ def one(iso, out, job, mash, sheets_only, strings=None):
     key = name(n, k)
     if k is None:
         frames, setup = (messages(n) + 8) * mash, f'fast,sce:{n}'
+    elif isinstance(k, str):
+        ids = job[2][1]
+        frames, setup = (len(ids) + 8) * mash, f'fast,sce:{n},msg:{int(k[1:])}'
     else:
         pc, ids = job[2]
         frames, setup = (len(ids) + 8) * mash, f'fast,sce:{n},entry:{k}'
@@ -150,8 +175,12 @@ def main(argv=None):
     ap.add_argument('--list', action='store_true', help='print the jobs (file, entry, pc, messages) and stop')
     ap.add_argument('--skip', metavar='LOG', action='append', default=[],
                     help='skip jobs a tour log already lists as finished (resume an interrupted tour)')
+    ap.add_argument('--missing', metavar='FILE',
+                    help='instead: one job per run of unseen message ids in FILE (textcover output), dirs NNNNmIII')
+    ap.add_argument('--split', type=int, default=0,
+                    help='--missing: also start a new job every N ids of a run (runs crossing scene jumps)')
     a = ap.parse_args(argv)
-    jobs = parse(a.files, a.entries)
+    jobs = missing_jobs(a.missing, a.split) if a.missing else parse(a.files, a.entries)
     done = set()
     for p in a.skip:
         with open(p, encoding='utf-8') as f:
@@ -160,7 +189,8 @@ def main(argv=None):
         jobs = [j for j in jobs if name(*j[:2]) not in done]
     if a.list:
         for j in jobs:
-            print(name(*j[:2]), f'{j[2][0]:x}\t{len(j[2][1])}\t{j[2][1][0]}' if len(j) > 2 else 'entry 0', sep='\t')
+            pc = f'{j[2][0]:x}' if len(j) > 2 and j[2][0] is not None else '-'
+            print(name(*j[:2]), f'{pc}\t{len(j[2][1])}\t{j[2][1][0]}' if len(j) > 2 else 'entry 0', sep='\t')
         print(len(jobs), 'jobs')
         return 0
     print('tour of', os.path.abspath(a.iso), flush=True)

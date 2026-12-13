@@ -16,6 +16,7 @@ A scene (tools/debug/scenes.tsv row) is: setup, route, frames, proof.
            items      every item of every book owned (pause menu > アイテム lists them all)
            tab:N      the item/keyword table load (data.lba 0050) becomes file N (51-56: dream books 1-6)
            pc:OFF     continue the script at file offset OFF (hex, an instruction start) right after the load
+           msg:IDX    continue at message IDX's op (header 0000 0006 IDX 0000) in the loaded script (any build)
            entry:K    continue at the script's entry K, read from the loaded script's own header (works on any
                       build: pc: maps JP offsets by their bytes, which fails where English moved the code's operands)
            pclate:OFF the same at the route's '|' (after its first part: the room has loaded by then)
@@ -89,6 +90,22 @@ def map_pc(s, n, off, base):
                      f'unaligned hits {[hex(q) for q in range(len(d)) if d.startswith(pat, q)][:4]})')
 
 
+def msg_pc(s, n, base, idx):
+    """Offset of message idx's instruction in the script loaded at base: its 4-aligned header `u16 0, u16 6, u16 idx,
+    u16 0` (docs/re/text.md), from the `0010 00F3` speaker op 12 bytes before it when there is one."""
+    pat = struct.pack('<IHH', 0x00060000, idx, 0)
+    size = 2 * os.path.getsize(os.path.join(SCE_DIR, f'{n:04d}.sce')) + 0x1000
+    for _ in range(60):     # a long (English) script's tail can still be loading
+        d = s.mem(base, size)
+        q = d.find(pat, struct.unpack_from('<I', d, 0x20)[0])
+        while q != -1 and q % 4:
+            q = d.find(pat, q + 1)
+        if q != -1:
+            return q - 12 if d[q - 12:q - 8] == b'\x10\x00\xf3\x00' else q
+        s.wait(10)
+    raise SystemExit(f'msg:{idx}: no message header in the loaded {n:04d}')
+
+
 def loaded_sce(s):
     """Header bytes of the script the script thread is running, or None."""
     p = SCE_MGR
@@ -154,7 +171,7 @@ def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='
             s.off_exec(SCE_LOAD)
             t = s.f
             while (got := loaded_sce(s)) != want and s.f - t < 1200:
-                s.wait(20)
+                s.wait(2)   # pc:/msg:/entry: must land before the script runs into a blocking op (look mode)
             if got != want:
                 return 1, f'loaded script {got[:0x14].hex() if got else None} is not {target:04d}'
         for x in setup:
@@ -169,6 +186,14 @@ def run_scene(iso, out, setup, route='', frames=60, proof='', mash=0, mash_key='
                 if not k < s.r32(base + 8):
                     raise SystemExit(f'entry:{k}: the loaded script has {s.r32(base + 8)} entries')
                 s.w32(th + 0x28, base + s.r32(base + 0x20 + 4 * k) + 2)
+            if x.startswith('poke:'):   # OFF:HEX: overwrite the loaded script at OFF (hex, an offset before any
+                th = s.r32(s.r32(SCE_MGR) + 0x10)   # text, so the same on every build) with the bytes HEX
+                off, hx = x[5:].split(':')
+                s.write(s.r32(th + 0x18) + int(off, 16), bytes.fromhex(hx))
+            if x.startswith('msg:'):   # continue at message IDX's op in the loaded script (any build)
+                th = s.r32(s.r32(SCE_MGR) + 0x10)
+                base = s.r32(th + 0x18)
+                s.w32(th + 0x28, base + msg_pc(s, target, base, int(x[4:])))
         g = s.r32(SYS_DATA) + 0x484
         for x in setup:
             if x.startswith('book:'):   # current book (0 = the real world, 1-6 the dreams)
