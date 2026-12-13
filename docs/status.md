@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, not started (phase 7 done: full build with every script/ entry, EBOOT strings, SFO
+- **Phase:** 8. QA in the emulator, in progress (see "Phase 8 progress"; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
   `romcheck.py`: EBOOT write log through romdiff 0 problems, only cmn.bin HED0/sub 5 and script/table/font leaves of
   data.lba changed), `batches.py lint` 17,223 entries 0 problems, `fit.py check` 0. Phase 6: story pass 27/27, 410
@@ -151,13 +151,36 @@ Updated at the end of every session. Keep it to what the next session needs; his
       write fails; `test_text_all_written` re-extracts the temp image and compares every sce entry and every table
       copy with en/jp (bars padded), per-table counts. `pointer_words` fails on any LO16 user. pyeboot output
       silenced (fd 1); romdiff closes its log (also a skill fix: scripts/romdiff.py).
+- **Phase 8 progress:**
+  - JP reference proof shots copied to `work/qa/tour_jp/` (from the original-ISO regen). English regen
+    (`regen.py --iso build/hayate_np_en.iso --jobs 4`) exit 0, all scenes ok (states now English; rerun after gfx
+    changes: the build changed since, plates only).
+  - `tools/debug/tour.py [NNNN|A-B..]`: dialogue tour, warp `fast,sce:N` (new warp setup `fast` = text speed Fast,
+    system data +0x18), mash circle every 90 frames with a shot just before each press, budget (messages + 8) x 90;
+    sheets `work/qa/tour/sheets/<NNNN>/sheet*.png` = dialogue-box crops (BOX 0,172,480,100) at zoom 2, `--changed
+    0.01`. 0089 alone: ~3.5 min, 15 sheets; whole run est. ~1 h at --jobs 4. Not run in full yet. JP reference tour:
+    same with `--iso rom/hayate_np.iso --out work/qa/tour_jp_dlg`.
+  - `tools/gfx.py` (graphics text, D5): SPECS = texture name -> rects with English lettering (M+ Rounded, fill +
+    outline sampled from the JP lettering, mapped to the texture's own palette; size unchanged); build.py calls
+    `gfx.apply`, romcheck allows exactly those files/subs (and their archive: `ARCHES`). `gfx.py show NAME` writes a
+    before|after PNG to work/gfx/show. Done: speaker name plates data_0013-0019_000_0 (19 names, checked in game in
+    the 0089 tour: English, centred). 天の声 = "Heavenly Voice", 泉 Izumi (glossary note).
 - **Next (phase 8, QA in the emulator):**
-  - `tools/debug/regen.py --iso build/hayate_np_en.iso --jobs 4` (states + shots on the English build), then the
-    visual QA tour per `references/emulator-qa.md`: contact sheets per chapter, dialogue crops at `--zoom 2`,
-    read-only verdicts via the skill's `scripts/review_agent.py` (agent claude), `qa_gate.py check` exits 0.
-  - Graphics text (docs/re/graphics.md survey, D5): title logo, menu headers (サウンド鑑賞, キャラクター etc. still
-    JP in work/qa/warp/extras_sound_bgm/final.png), HUD, credits: redraw per `references/graphics.md`; then
-    `inkbox.py` on choice/centred boxes, stress saves, `textcover.py`.
+  - Graphics text first (any gfx change makes every tour sheet stale for `qa_gate.py scope`): add SPECS for the
+    docs/re/graphics.md groups: title logo (data_0001_000_5,6,9-13; 0003_000_1; 0064-0069_000_1; data2_0374-0381;
+    ICON0.PNG), title menu data_0003_000_0, HUD キーワード/アイテム data_0013-0019_000_1 + data_0021_000_2, map
+    select data_0013/15-18_000_3 + data3_0303_000_1, pause headers data_0022-0028_003_1 (オプション header seen JP in
+    the options screen), item label data_0022_000_0, extras titles data_0057-0062 (+ glyph strip 0057_000_11),
+    credits data_0071_002_5-14 (D3), gag sign data_0020_048/050, demo card data2_0372/0373, item art, puzzle props,
+    boot splash legal line. 8bpp/large art (logo) may need a redraw PNG rather than lettering rects: extend gfx.py
+    (an `image` spec: a PNG under gfx/ quantized to the palette). Check each with `gfx.py show` and a zoomed
+    cold-boot shot.
+  - Then: regen, full `tour.py` (English) + JP twin, `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob
+    "*sheet*.png" --build build/hayate_np_en.iso`, plus menu/scene proof shots (work/qa/shots, full frames, div 1)
+    in the manifest; review chunks with the skill's `scripts/review_agent.py` (agent claude) and
+    docs/visual-qa-brief.md (copy from `$SKILL/assets/visual-qa-brief.md`, add standing non-bugs: background
+    signage stays JP, system dialogs drawn by PPSSPP); `qa_gate.py check` exits 0.
+  - `inkbox.py` on choice/centred boxes, stress saves, `textcover.py`.
   - Polish pass over docs/polish.md (410 Minor items) alongside.
   - System dialogs with line breaks the JP lacks (eboot.12fdc4, 12fec0, 130518, 1305f8): add the no-Memory-Stick
     boot, autosave notice and changed-stick prompts to the QA tour and look at them; real-hardware checklist item.
