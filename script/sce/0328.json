@@ -99,7 +99,7 @@
    "speaker": "Nagi",
    "voice": 5562,
    "jp": "うむ、ロボットはまた作ればいいが\n戦いまでは作ることはできないからな！",
-   "en": "Mm! A robot can always be built again,\nbut a battle like that can't be built!"
+   "en": "Mm! We can always build another robot,\nbut a battle like that\ncan't be made to order!"
   },
   {
    "id": "0328.013",
@@ -107,7 +107,7 @@
    "speaker": "Isumi",
    "voice": 5523,
    "jp": "よかったですね……ハヤテさま",
-   "en": "Isn't that wonderful... Hayate-sama."
+   "en": "How wonderful... Hayate-sama."
   },
   {
    "id": "0328.014",
@@ -183,7 +183,7 @@
    "speaker": "Isumi",
    "voice": 5580,
    "jp": "ハヤテさまのお気持ちは\n私には分かりかねます。",
-   "en": "I am afraid I cannot know\nhow you feel, Hayate-sama."
+   "en": "I really would not know\nhow you feel, Hayate-sama."
   },
   {
    "id": "0328.024",
@@ -228,7 +228,7 @@
    "speaker": "Isumi",
    "voice": 5581,
    "jp": "行ってらっしゃいませ、ハヤテさま。",
-   "en": "Have a safe trip, Hayate-sama."
+   "en": "Do take care, Hayate-sama."
   },
   {
    "id": "0328.030",

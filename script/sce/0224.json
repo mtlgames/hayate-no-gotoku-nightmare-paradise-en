@@ -174,7 +174,7 @@
    "speaker": "(enemy)",
    "voice": 4179,
    "jp": "ふげっ！",
-   "en": "Fugeh!"
+   "en": "Gweh!"
   },
   {
    "id": "0224.023",
@@ -478,7 +478,7 @@
    "speaker": "Maria",
    "voice": 4225,
    "jp": "はいっ",
-   "en": "Hai!"
+   "en": "Hup!"
   },
   {
    "id": "0224.063",
@@ -706,7 +706,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（とうとう、マッチゲームを迎えた……）",
-   "en": "(until at last, we reached match point...)"
+   "en": "(until at last, we reached\nthe deciding game...)"
   },
   {
    "id": "0224.093",

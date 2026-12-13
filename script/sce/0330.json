@@ -37,7 +37,7 @@
    "speaker": "Ayumu",
    "voice": 5603,
    "jp": "何、言ってるのかな。\nロボットをキックで倒すなんて\nさすが、ハヤテ君だよ！",
-   "en": "What are you talking about?\nTaking down a robot with a kick...\nThat's so you, Hayate-kun, right?"
+   "en": "What are you talking about?\nTaking down a robot with a kick...\nThat's so you, Hayate-kun!"
   },
   {
    "id": "0330.005",
@@ -99,7 +99,7 @@
    "speaker": "Nagi",
    "voice": 5562,
    "jp": "うむ、ロボットはまた作ればいいが\n戦いまでは作ることはできないからな！",
-   "en": "Mm! A robot can always be built again,\nbut a battle like that can't be built!"
+   "en": "Mm! We can always build another robot,\nbut a battle like that\ncan't be made to order!"
   },
   {
    "id": "0330.013",
@@ -107,7 +107,7 @@
    "speaker": "Isumi",
    "voice": 5523,
    "jp": "よかったですね……ハヤテさま",
-   "en": "Isn't that wonderful... Hayate-sama."
+   "en": "How wonderful... Hayate-sama."
   },
   {
    "id": "0330.014",
@@ -206,7 +206,7 @@
    "speaker": "Ayumu",
    "voice": 5606,
    "jp": "だって、私、新聞記者で\nパビリオンの関係者じゃないから……",
-   "en": "But I'm a newspaper reporter,\nnot someone with the pavilion..."
+   "en": "But I'm a newspaper reporter,\nnot pavilion staff..."
   },
   {
    "id": "0330.027",
@@ -289,7 +289,7 @@
    "speaker": "(narrator/system)",
    "voice": 5613,
    "jp": "かくして、轟音とともに\nパビリオンは崩壊し……\nその後、彼らを見たものは……",
-   "en": "And so, with a mighty roar,\nthe pavilion collapsed... and as for\nanyone who saw them after that..."
+   "en": "And so, with a mighty roar,\nthe pavilion collapsed... and no one\never saw them again..."
   }
  ]
 }

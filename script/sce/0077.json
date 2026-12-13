@@ -29,7 +29,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢さまたちの、六つの夢物語……。\n今までその中で、いろんな冒険を\n繰り広げましたけど。）",
-   "en": "(The six Tales of milady and the others...\nI've been through all kinds of adventures\nin them.)"
+   "en": "(The six dream tales of\nmilady and the others...\nI've had all kinds of adventures in them.)"
   },
   {
    "id": "0077.004",
@@ -231,7 +231,7 @@
    "speaker": "Mikage?",
    "voice": 932,
    "jp": "なんでじゃ！？\nここはわちきの夢、なんで貴様が\nこられるのじゃ！？",
-   "en": "How?! This is my dream!\nHow could ye of all people come here?!"
+   "en": "How?! This is my dream!\nHow could the likes of ye get in here?!"
   },
   {
    "id": "0077.030",
@@ -271,7 +271,7 @@
    "speaker": "Mikage?",
    "voice": 934,
    "jp": "だ、誰が来たって一緒じゃ！\nハヤテは絶対に夢から出さん！\nハヤテはわちきのもんじゃ！",
-   "en": "I-It matters not who comes!\nI'll never let Hayate out of\nthis dream! Hayate is mine!"
+   "en": "I-It matters not who comes!\nI will never let Hayate out of\nthis dream! Hayate is mine!"
   },
   {
    "id": "0077.035",
@@ -991,7 +991,7 @@
    "speaker": "Mikage?",
    "voice": 947,
    "jp": "それが、わちき……",
-   "en": "That is me..."
+   "en": "That... was me..."
   },
   {
    "id": "0077.125",
@@ -1231,7 +1231,7 @@
    "speaker": "Hayate",
    "voice": 1347,
    "jp": "……っていうか！\n部屋がすぐそこまで凍りついて！",
-   "en": "...Or rather! The room's\nfrozen over right up to us!"
+   "en": "...I mean, wait! The room's\nfrozen right up to us!"
   },
   {
    "id": "0077.155",
@@ -1655,7 +1655,7 @@
    "speaker": "Hayate",
    "voice": 1355,
    "jp": "ぼ、僕たち取り巻く氷が……。\n……このままじゃ……\n本当に、閉じ込められたままに……！",
-   "en": "Th-The ice around us is...\n...At this rate... we really will\nbe trapped in here for good...!"
+   "en": "Th-The ice around us... At this rate...\nwe really will be trapped\nin here for good...!"
   },
   {
    "id": "0077.208",
@@ -2479,7 +2479,7 @@
    "speaker": "Isumi",
    "voice": 1434,
    "jp": "名探偵だった事も、です。",
-   "en": "Nor that I was a great detective."
+   "en": "Or that I was a great detective."
   }
  ]
 }

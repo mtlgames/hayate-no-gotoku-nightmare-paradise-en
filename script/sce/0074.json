@@ -29,7 +29,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢さまたちの、六つの夢物語……。\n今までその中で、いろんな冒険を\n繰り広げましたけど。）",
-   "en": "(The six Tales of milady and the others...\nI've been through all kinds of adventures\nin them.)"
+   "en": "(The six dream tales of\nmilady and the others...\nI've had all kinds of adventures in them.)"
   },
   {
    "id": "0074.004",
@@ -264,7 +264,7 @@
    "speaker": "Mikage?",
    "voice": 932,
    "jp": "なんでじゃ！？\nここはわちきの夢、なんで貴様が\nこられるのじゃ！？",
-   "en": "How?! This is my dream!\nHow could ye of all people come here?!"
+   "en": "How?! This is my dream!\nHow could the likes of ye get in here?!"
   },
   {
    "id": "0074.034",
@@ -968,7 +968,7 @@
    "speaker": "Mikage?",
    "voice": 947,
    "jp": "それが、わちき……",
-   "en": "That is me..."
+   "en": "That girl... was me..."
   },
   {
    "id": "0074.122",
@@ -1208,7 +1208,7 @@
    "speaker": "Maria",
    "voice": 1092,
    "jp": "こ、凍っていますね……！",
-   "en": "I-It's frozen...!"
+   "en": "Th-They're frozen...!"
   },
   {
    "id": "0074.152",
@@ -1424,7 +1424,7 @@
    "speaker": "Maria",
    "voice": 1096,
    "jp": "気づきました、ハヤテ君？\nさっきから、花魁言葉じゃなくなってます。",
-   "en": "Did you notice, Hayate-kun?\nShe hasn't been using her\ncourtesan talk for a while now."
+   "en": "Did you notice, Hayate-kun?\nShe's stopped talking like\na courtesan for a while now."
   },
   {
    "id": "0074.179",
@@ -1960,7 +1960,7 @@
    "speaker": "Hayate",
    "voice": 917,
    "jp": "でも、今は……\n好きになれそうなんです。",
-   "en": "But now... I think I can come to love my life."
+   "en": "But now... I think I can\ncome to like the real world."
   },
   {
    "id": "0074.246",

@@ -56,7 +56,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……。",
-   "en": "O-Okay..."
+   "en": "Y-Yes...?"
   },
   {
    "id": "0324.008",
@@ -359,7 +359,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………！？",
-   "en": "......?!"
+   "en": "...?!"
   },
   {
    "id": "0324.048",
@@ -418,7 +418,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、『はい』じゃなくって……",
-   "en": "No, I don't mean \"yes\"..."
+   "en": "No, \"yes\" is not the answer here..."
   },
   {
    "id": "0324.056",
@@ -485,7 +485,7 @@
    "speaker": "Ayumu",
    "voice": 5498,
    "jp": "ど、どうしたらいいのかな？\nロボットに捕まっちゃったよ！",
-   "en": "Wh-What do I do? I got\ncaught by a robot, I guess!"
+   "en": "Wh-What do I do, I wonder?!\nA robot caught me!"
   },
   {
    "id": "0324.065",
@@ -530,7 +530,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "ヒナギクさん達が待ち伏せ……\nって事は……",
-   "en": "Hinagiku-san and the others were\nlying in wait... which means..."
+   "en": "Hinagiku-san and Nishizawa-san were\nlying in wait... which means..."
   },
   {
    "id": "0324.071",

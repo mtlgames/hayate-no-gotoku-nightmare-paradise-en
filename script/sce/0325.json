@@ -56,7 +56,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "は、はい……。",
-   "en": "O-Okay..."
+   "en": "Y-Yes...?"
   },
   {
    "id": "0325.008",
@@ -359,7 +359,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "…………！？",
-   "en": "......?!"
+   "en": "...?!"
   },
   {
    "id": "0325.048",
@@ -418,7 +418,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "いえ、『はい』じゃなくって……",
-   "en": "No, I don't mean \"yes\"..."
+   "en": "No, \"yes\" is not the answer here..."
   },
   {
    "id": "0325.056",

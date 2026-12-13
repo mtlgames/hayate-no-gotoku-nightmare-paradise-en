@@ -89,7 +89,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "こ、個人的趣味……ですか？",
-   "en": "A p-personal hobby... is it?"
+   "en": "A p-personal hobby?"
   },
   {
    "id": "0338.009",
@@ -197,7 +197,7 @@
    "speaker": "Sakuya",
    "voice": 5822,
    "jp": "これはウチが形見として大切に……",
-   "en": "So I'm gonna treasure 'em as a keepsake..."
+   "en": "So I'm gonna treasure 'em as a memento of\nthe dear departed..."
   },
   {
    "id": "0338.023",
@@ -219,7 +219,7 @@
    "speaker": "Sakuya",
    "voice": 5823,
    "jp": "わ、分かっとるわ\nちょっとボケただけやないか……",
-   "en": "I-I know that! I was just\nhamming it up a little, c'mon..."
+   "en": "I-I know that! I was just\ndoin' a bit, c'mon..."
   },
   {
    "id": "0338.026",
@@ -435,7 +435,7 @@
    "speaker": "Sakuya",
    "voice": 5826,
    "jp": "それは、ロボットの起動キーやな。",
-   "en": "That's the robot's start key."
+   "en": "That's the robot's start key, that is."
   },
   {
    "id": "0338.055",

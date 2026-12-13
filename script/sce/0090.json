@@ -50,7 +50,7 @@
    "speaker": "Ayumu",
    "voice": 604,
    "jp": "あれ〜、ハヤテ君。\n絶体絶命のピンチは？",
-   "en": "Huh~? Hayate-kun.\nWhat about our desperate pinch?"
+   "en": "Huh~? Hayate-kun, weren't we\nin a life-or-death crisis?"
   },
   {
    "id": "0090.007",
@@ -276,7 +276,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "わーわーわー！",
-   "en": "Wawawawa!"
+   "en": "La-la-la-la! Nothing to hear!"
   },
   {
    "id": "0090.037",
@@ -321,7 +321,7 @@
    "speaker": "Ayumu",
    "voice": 1849,
    "jp": "ん？　なにかな？",
-   "en": "Hm? What is it, I wonder?"
+   "en": "Hm? What's up?"
   },
   {
    "id": "0090.043",

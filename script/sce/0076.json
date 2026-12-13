@@ -29,7 +29,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢さまたちの、六つの夢物語……\n今までその中で、いろんな冒険を\n繰り広げましたけど）",
-   "en": "(The six Tales of milady and the others...\nI've been through all kinds of adventures\nin them...)"
+   "en": "(The six dream tales of milady and\nthe others... I've had all kinds of\nadventures in them...)"
   },
   {
    "id": "0076.004",
@@ -225,7 +225,7 @@
    "speaker": "Mikage?",
    "voice": 932,
    "jp": "なんでじゃ！？\nここはわちきの夢、なんで貴様が\nこられるのじゃ！？",
-   "en": "How?! This is my dream!\nHow could ye of all people come here?!"
+   "en": "How?! This is my dream!\nHow could the likes of ye get in here?!"
   },
   {
    "id": "0076.029",
@@ -257,7 +257,7 @@
    "speaker": "Mikage?",
    "voice": 934,
    "jp": "だ、誰が来たって一緒じゃ！\nハヤテは絶対に夢から出さん！\nハヤテはわちきのもんじゃ！",
-   "en": "I-It matters not who comes!\nI'll never let Hayate out of\nthis dream! Hayate is mine!"
+   "en": "I-It matters not who comes!\nI will never let Hayate out of\nthis dream! Hayate is mine!"
   },
   {
    "id": "0076.033",
@@ -273,7 +273,7 @@
    "speaker": "Mikage?",
    "voice": 935,
    "jp": "フン、まあよい。どうせ、\nぬしもわちきの夢から出られんのじゃ、\nわちきの夢の脇役を務めるがよい！",
-   "en": "Hmph, very well. Ye cannot\nleave my dream either, so ye\ncan play a supporting role in it!"
+   "en": "Hmph, very well. Ye cannot\nleave my dream either, so play\na bit part in it, then!"
   },
   {
    "id": "0076.035",
@@ -881,7 +881,7 @@
    "speaker": "Mikage?",
    "voice": 947,
    "jp": "それが、わちき……",
-   "en": "That is me..."
+   "en": "That girl... was me..."
   },
   {
    "id": "0076.111",
@@ -1681,7 +1681,7 @@
    "speaker": "Sakuya",
    "voice": 1316,
    "jp": "ええかげんにせえ！！！！！",
-   "en": "Cut it out already!!!!!"
+   "en": "That's ENOUGH already!!!!!"
   },
   {
    "id": "0076.211",

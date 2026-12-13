@@ -29,7 +29,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢さまたちの、六つの夢物語……\n今までその中で、いろんな冒険を\n繰り広げましたけど）",
-   "en": "(The six Tales of milady and the others...\nI've been through all kinds of adventures\nin them...)"
+   "en": "(The six dream tales of milady and\nthe others... I've had all kinds of\nadventures in them...)"
   },
   {
    "id": "0073.004",
@@ -217,7 +217,7 @@
    "speaker": "Mikage?",
    "voice": 932,
    "jp": "なんでじゃ！？\nここはわちきの夢、なんで貴様が\nこられるのじゃ！？",
-   "en": "How?! This is my dream!\nHow could ye of all people come here?!"
+   "en": "How?! This is my dream!\nHow could the likes of ye get in here?!"
   },
   {
    "id": "0073.028",
@@ -257,7 +257,7 @@
    "speaker": "Mikage?",
    "voice": 934,
    "jp": "だ、誰が来たって一緒じゃ！\nハヤテは絶対に夢から出さん！\nハヤテはわちきのもんじゃ！",
-   "en": "I-It matters not who comes!\nI'll never let Hayate out of\nthis dream! Hayate is mine!"
+   "en": "I-It matters not who comes!\nI will never let Hayate out of\nthis dream! Hayate is mine!"
   },
   {
    "id": "0073.033",
@@ -337,7 +337,7 @@
    "speaker": "Nagi",
    "voice": 993,
    "jp": "……本当か？",
-   "en": "...Is that so?"
+   "en": "...Is that really why?"
   },
   {
    "id": "0073.043",
@@ -369,7 +369,7 @@
    "speaker": "Nagi",
    "voice": 995,
    "jp": "私の夢は、いつもハッピーエンドだった。\nダンジョンを抜け出て、新たな冒険に旅立つ。\nそんな話ばっかりだっただろ。",
-   "en": "My dream always ended happily. Escape\nthe dungeon, set off on a new adventure.\nIt was always that kind of story."
+   "en": "My dream was all happy endings. Escape\nthe dungeon, set off on a new adventure.\nIt was always that kind of story."
   },
   {
    "id": "0073.047",
@@ -873,7 +873,7 @@
    "speaker": "Mikage?",
    "voice": 947,
    "jp": "それが、わちき……",
-   "en": "That is me..."
+   "en": "That girl... was me..."
   },
   {
    "id": "0073.110",
@@ -1049,7 +1049,7 @@
    "speaker": "Mikage?",
    "voice": 795,
    "jp": "わちきは、一人じゃ……\nわちきのこと、想うてくれる者なんぞ……！",
-   "en": "I am alone...\nThere is no one who thinks of me...!"
+   "en": "I am alone...\nThere is no one who cares about me...!"
   },
   {
    "id": "0073.132",

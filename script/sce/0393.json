@@ -69,7 +69,7 @@
    "speaker": "Ayumu",
    "voice": 6807,
    "jp": "ええっ！？\nそんなのダメだよ！\n一人じゃ危ないよっ？",
-   "en": "What?! No way!\nIt's dangerous alone, isn't it?"
+   "en": "What?! No way!\nIt's dangerous to go alone!"
   },
   {
    "id": "0393.007",
@@ -189,7 +189,7 @@
    "speaker": "Izumi?",
    "voice": 6762,
    "jp": "にはははは〜。\nそう簡単には逃がさないよ〜。",
-   "en": "Nyahahaha~ We won't let\nyou get away that easily~"
+   "en": "Nihahahaha~ We won't let\nyou get away that easily~"
   },
   {
    "id": "0393.023",
@@ -343,7 +343,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "原住民の皆さん、\nありがとうございます！",
-   "en": "Thank you very much, natives!"
+   "en": "Thank you very much, everyone!"
   },
   {
    "id": "0393.043",
@@ -444,7 +444,7 @@
    "speaker": "Izumi?",
    "voice": 6768,
    "jp": "いやぁ〜、お礼を言いたいのは\nこっちなんだけどね〜。",
-   "en": "Ahaha~ We're the ones who\nshould be thanking you, though~"
+   "en": "Oh, no~ We're the ones who\nshould be thanking you, though~"
   },
   {
    "id": "0393.056",
@@ -460,7 +460,7 @@
    "speaker": "Isumi",
    "voice": 6814,
    "jp": "あの、何か……？",
-   "en": "Um, is something...?"
+   "en": "Um, is something the matter...?"
   },
   {
    "id": "0393.058",

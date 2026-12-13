@@ -29,7 +29,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢さまたちの、六つの夢物語……\n今までその中で、いろんな冒険を\n繰り広げましたけど）",
-   "en": "(The six Tales of milady and the others...\nI've been through all kinds of adventures\nin them...)"
+   "en": "(The six dream tales of milady and\nthe others... I've had all kinds of\nadventures in them...)"
   },
   {
    "id": "0078.004",
@@ -169,7 +169,7 @@
    "speaker": "Ayumu",
    "voice": 1459,
    "jp": "ハヤテ君！　呼んだかな？",
-   "en": "Hayate-kun! You called, maybe?"
+   "en": "Hayate-kun! Did you call me, maybe?"
   },
   {
    "id": "0078.022",
@@ -217,7 +217,7 @@
    "speaker": "Mikage?",
    "voice": 932,
    "jp": "なんでじゃ！？\nここはわちきの夢、なんで貴様が\nこられるのじゃ！？",
-   "en": "How?! This is my dream!\nHow could ye of all people come here?!"
+   "en": "How?! This is my dream!\nHow could the likes of ye get in here?!"
   },
   {
    "id": "0078.028",
@@ -257,7 +257,7 @@
    "speaker": "Mikage?",
    "voice": 934,
    "jp": "だ、誰が来たって一緒じゃ！\nハヤテは絶対に夢から出さん！\nハヤテはわちきのもんじゃ！",
-   "en": "I-It matters not who comes!\nI'll never let Hayate out of\nthis dream! Hayate is mine!"
+   "en": "I-It matters not who comes!\nI will never let Hayate out of\nthis dream! Hayate is mine!"
   },
   {
    "id": "0078.033",
@@ -913,7 +913,7 @@
    "speaker": "Mikage?",
    "voice": 947,
    "jp": "それが、わちき……",
-   "en": "That is me..."
+   "en": "That girl... was me..."
   },
   {
    "id": "0078.115",
@@ -1745,7 +1745,7 @@
    "speaker": "Ayumu",
    "voice": 1496,
    "jp": "いい加減にしろーーー！",
-   "en": "Enough is enouuugh!"
+   "en": "Knock it off alreadyyy!"
   },
   {
    "id": "0078.219",
@@ -1825,7 +1825,7 @@
    "speaker": "Mikage?",
    "voice": 1540,
    "jp": "そんなん、いやじゃ……。\n楽しい時間を過ごすのじゃ！！",
-   "en": "I'll not have it... He shall have\nhis happy times here with me!!"
+   "en": "I'll not have it... We shall have\nour happy times together!!"
   },
   {
    "id": "0078.229",
@@ -2001,7 +2001,7 @@
    "speaker": "Mikage?",
    "voice": 848,
    "jp": "お父様とお母様も……ずっと忙しくて、\n一緒にいられなかったけど……私を\n想ってくれてないわけじゃなかった……",
-   "en": "Father and Mother were always busy, too...\nwe could never be together... but it\nwasn't that they didn't care about me..."
+   "en": "And Father and Mother too... always busy,\nnever together with me... but it wasn't\nthat they didn't care about me..."
   },
   {
    "id": "0078.251",
@@ -2081,7 +2081,7 @@
    "speaker": "Mikage?",
    "voice": 1542,
    "jp": "そう……そうかな……",
-   "en": "Really... You think so..."
+   "en": "Really... You think so...?"
   },
   {
    "id": "0078.261",

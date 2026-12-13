@@ -253,7 +253,7 @@
    "speaker": "Maria",
    "voice": 1795,
    "jp": "そ、そんなこと言っても\n着てみないと分からないことも\nあるじゃないですかっ！",
-   "en": "Wh-What are you saying? Some things you\njust can't know until you try them on!"
+   "en": "B-But you say that, and some things you\njust can't know until you try them on!"
   },
   {
    "id": "0093.034",
@@ -521,7 +521,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『南棟の鍵ミニチュアの塔』\nですね……。",
-   "en": "This is the \"South Tower Key miniature\ntower\" that appeared in the dream..."
+   "en": "This is the miniature\ntower from the dream...\nthe \"South Tower Key\"..."
   },
   {
    "id": "0093.070",
@@ -529,7 +529,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『西塔の鍵ミニチュアの塔』\nですね……。",
-   "en": "This is the \"West Tower Key miniature\ntower\" that appeared in the dream..."
+   "en": "This is the miniature\ntower from the dream...\nthe \"West Tower Key\"..."
   },
   {
    "id": "0093.071",
@@ -545,7 +545,7 @@
    "speaker": "Hayate",
    "voice": 266,
    "jp": "これは、夢で出てきた\n『東塔の鍵ミニチュアの塔』\nですね……。",
-   "en": "This is the \"East Tower Key miniature\ntower\" that appeared in the dream..."
+   "en": "This is the miniature\ntower from the dream...\nthe \"East Tower Key\"..."
   },
   {
    "id": "0093.073",

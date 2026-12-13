@@ -39,7 +39,7 @@
    "speaker": "Sakuya",
    "voice": 4916,
    "jp": "なんや、自分？\nまだ、こんなところにおるんか？",
-   "en": "What's this? You're still\nhanging around here?"
+   "en": "Huh, you? You're still\nhangin' around here?"
   },
   {
    "id": "0276.003",
@@ -130,7 +130,7 @@
    "speaker": "Sakuya",
    "voice": 4921,
    "jp": "ええやないか！\nナギはホンマにお嬢様なんやから！",
-   "en": "Ah, what's the harm?\nNagi really is a fancy young lady!"
+   "en": "Ah, what's the harm?\nNagi really is a proper young lady!"
   },
   {
    "id": "0276.015",
@@ -138,7 +138,7 @@
    "speaker": "Nagi",
    "voice": 4898,
    "jp": "咲夜だって、十分、お嬢様ではないか？",
-   "en": "Aren't you plenty fancy a young lady\nyourself, Sakuya?"
+   "en": "Aren't you every bit a young lady\nyourself, Sakuya?"
   },
   {
    "id": "0276.016",
@@ -146,7 +146,7 @@
    "speaker": "Sakuya",
    "voice": 4922,
    "jp": "そうやな。ウチもお嬢様やな",
-   "en": "True. I'm a fancy young lady too."
+   "en": "True. I'm a proper young lady too."
   },
   {
    "id": "0276.017",
@@ -154,7 +154,7 @@
    "speaker": "(narrator/system)",
    "voice": 4929,
    "jp": "この二人は正真正銘\nお嬢様中のお嬢様です。",
-   "en": "These two are the genuine article:\nthe fanciest of fancy young ladies."
+   "en": "These two are the genuine article:\nladies among ladies."
   },
   {
    "id": "0276.018",

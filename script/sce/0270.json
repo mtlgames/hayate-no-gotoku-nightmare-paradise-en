@@ -128,7 +128,7 @@
    "speaker": "Nagi",
    "voice": 4831,
    "jp": "ハヤテのために\nとっておきの猛獣を用意したぞ！\nほら、ハヤテがきたぞ！",
-   "en": "I've prepared a special wild beast just for\nyou, Hayate! Look, here comes Hayate!"
+   "en": "I've prepared a special wild beast just for\nyou, Hayate! Look, boy, Hayate's here!"
   },
   {
    "id": "0270.017",
@@ -150,7 +150,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "って、何で日本語しゃべってるんですか！！\n少女の夢を壊さないためにも\n普段は喋らないはずじゃ……",
-   "en": "Why are you speaking Japanese?! You're\nnot supposed to talk normally, so you\ndon't shatter a young girl's dreams..."
+   "en": "Wait, why are you talking?!\nYou're not supposed to talk, so you don't\nshatter a young girl's dreams..."
   },
   {
    "id": "0270.020",
@@ -173,14 +173,14 @@
    "speaker": "Tama?",
    "voice": 4838,
    "jp": "でも、そんな事を言っていられるのも\n今のウチだけどな……\nすぐに、楽にしてやるよ……",
-   "en": "But you can only say stuff like\nthat while you still can... I'll put\nyou out of your misery real soon..."
+   "en": "But enjoy runnin'\nyour mouth while it lasts... I'll put you\nout of your misery real soon..."
   },
   {
    "id": "0270.023",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（え、ええと、完全に\n目がイっちゃってますけど……）",
-   "en": "(U-Um, his eyes have totally gone crazy...)"
+   "en": "(U-Um, he's got a totally\ncrazed look in his eyes...)"
   },
   {
    "id": "0270.024",

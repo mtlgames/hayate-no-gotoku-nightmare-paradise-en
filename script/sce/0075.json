@@ -29,7 +29,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（お嬢さまたちの、六つの夢物語……\n今までその中で、いろんな冒険を\n繰り広げましたけど）",
-   "en": "(The six Tales of milady and the others...\nI've been through all kinds of adventures\nin them...)"
+   "en": "(The six dream tales of milady and\nthe others... I've had all kinds of\nadventures in them...)"
   },
   {
    "id": "0075.004",
@@ -249,7 +249,7 @@
    "speaker": "Mikage?",
    "voice": 932,
    "jp": "なんでじゃ！？\nここはわちきの夢、なんで貴様が\nこられるのじゃ！？",
-   "en": "How?! This is my dream!\nHow could ye of all people come here?!"
+   "en": "How?! This is my dream!\nHow could the likes of ye get in here?!"
   },
   {
    "id": "0075.032",
@@ -257,7 +257,7 @@
    "speaker": "Hinagiku",
    "voice": 1180,
    "jp": "なんでって……\nハヤテ君に呼ばれたから。",
-   "en": "How? Well... because you\ncalled me, Hayate-kun."
+   "en": "How? Well... because Hayate-kun called me."
   },
   {
    "id": "0075.033",
@@ -289,7 +289,7 @@
    "speaker": "Mikage?",
    "voice": 934,
    "jp": "だ、誰が来たって一緒じゃ！\nハヤテは絶対に夢から出さん！\nハヤテはわちきのもんじゃ！",
-   "en": "I-It matters not who comes!\nI'll never let Hayate out of\nthis dream! Hayate is mine!"
+   "en": "I-It matters not who comes!\nI will never let Hayate out of\nthis dream! Hayate is mine!"
   },
   {
    "id": "0075.037",
@@ -425,7 +425,7 @@
    "speaker": "Hinagiku",
    "voice": 1192,
    "jp": "あなたも、幸せな物語を\nどこかで望んでいたんじゃないの？",
-   "en": "Weren't you wishing for a happy story\nsomewhere, too?"
+   "en": "Deep down, weren't you wishing\nfor a happy story too?"
   },
   {
    "id": "0075.054",
@@ -585,7 +585,7 @@
    "speaker": "Hinagiku",
    "voice": 1195,
    "jp": "探しましょう！",
-   "en": "We find her, obviously!"
+   "en": "Let's find her!"
   },
   {
    "id": "0075.074",
@@ -953,7 +953,7 @@
    "speaker": "Mikage?",
    "voice": 947,
    "jp": "それが、わちき……",
-   "en": "That is me..."
+   "en": "That girl... was me..."
   },
   {
    "id": "0075.120",
@@ -1161,7 +1161,7 @@
    "speaker": "Mikage?",
    "voice": 795,
    "jp": "わちきは、一人じゃ……\nわちきのこと、想うてくれる者なんぞ……！",
-   "en": "I am alone...\nThere is no one who thinks of me...!"
+   "en": "I am alone...\nThere is no one who cares about me...!"
   },
   {
    "id": "0075.146",
@@ -2153,7 +2153,7 @@
    "speaker": "Mikage?",
    "voice": 971,
    "jp": "……やっぱり……。\n本当は、戻りたかった……。",
-   "en": "...After all... I really did want to go back..."
+   "en": "...So after all...\nI really did want to go back..."
   },
   {
    "id": "0075.270",
@@ -2177,7 +2177,7 @@
    "speaker": "Hayate",
    "voice": 706,
    "jp": "別に言い直さなくても。",
-   "en": "You don't have to say it over again."
+   "en": "You don't have to rephrase it, you know."
   },
   {
    "id": "0075.273",

@@ -52,7 +52,7 @@
    "speaker": "Nagi",
    "voice": 3085,
    "jp": "何を寝ぼけたこと言ってるのだ？\nこないだ買った城に、\n旅行に来たのではないか。",
-   "en": "What are you half asleep for?\nWe came on a trip to the castle I bought\nthe other day, didn't we?"
+   "en": "Still half asleep or something?\nWe came on a trip to the castle I bought\nthe other day, didn't we?"
   },
   {
    "id": "0161.007",
@@ -273,7 +273,7 @@
    "speaker": "Hinagiku",
    "voice": 3035,
    "jp": "……うん、いい香り……。\nすみません、マリアさん。\n私たちまで……。",
-   "en": "...Mm, it smells wonderful...\nI'm sorry, Maria-san. Including us too..."
+   "en": "...Mm, it smells wonderful...\nI'm sorry, Maria-san.\nFor treating us as well..."
   },
   {
    "id": "0161.036",
@@ -367,7 +367,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "さ、さすがにスケールが\n大きいですね……！",
-   "en": "Th-That's quite a grand\nscale, as expected...!"
+   "en": "Th-Thinking big, as always...!"
   },
   {
    "id": "0161.048",
@@ -715,7 +715,7 @@
    "speaker": "Isumi",
    "voice": 3042,
    "jp": "さすがです。",
-   "en": "As expected of you."
+   "en": "How splendid."
   },
   {
    "id": "0161.093",

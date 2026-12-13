@@ -228,7 +228,7 @@
    "id": "d0051-0.037",
    "form": "str",
    "jp": "返事のできない姿になってしまった戦士が使っていた剣。抜くときに折れた",
-   "en": "Sword of a warrior who no longer replies. It snapped when drawn."
+   "en": "Sword of a warrior now in no state to reply. It snapped when drawn."
   },
   {
    "id": "d0051-0.038",
@@ -396,13 +396,13 @@
    "id": "d0051-0.065",
    "form": "str",
    "jp": "ガンガン行こう！",
-   "en": "Go All Out!"
+   "en": "Show No Mercy!"
   },
   {
    "id": "d0051-0.066",
    "form": "str",
    "jp": "命は大事に",
-   "en": "Safety First"
+   "en": "Focus on Healing"
   },
   {
    "id": "d0051-0.067",
@@ -492,7 +492,7 @@
    "id": "d0051-0.081",
    "form": "str",
    "jp": "魔王はアノ人！？",
-   "en": "Demon Lord: Them?!"
+   "en": "Demon Lord = Them?!"
   },
   {
    "id": "d0051-0.082",
@@ -690,7 +690,7 @@
    "id": "d0051-0.114",
    "form": "str",
    "jp": "ヒナギクさんと戦うのもアレだけど、僕たちと戦ったとしても……",
-   "en": "Fighting Hinagiku-san is bad enough, but if she fought us..."
+   "en": "Hinagiku-san is bad enough, but if Ms. Katsura fought us too..."
   },
   {
    "id": "d0051-0.115",
@@ -708,7 +708,7 @@
    "id": "d0051-0.117",
    "form": "str",
    "jp": "『序盤から出てて意外な人物じゃないか？』とお嬢様が話していたな",
-   "en": "Milady said, \"Isn't it a surprise character from early on?\""
+   "en": "Milady said, \"Isn't it someone unexpected, there since the start?\""
   },
   {
    "id": "d0051-0.118",

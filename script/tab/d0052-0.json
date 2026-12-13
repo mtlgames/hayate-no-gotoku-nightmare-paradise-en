@@ -234,7 +234,7 @@
    "id": "d0052-0.038",
    "form": "str",
    "jp": "古城の先代城主が残した日記。年月がたっていて所々、読めない",
-   "en": "The diary of the castle's late lord. Age has made parts unreadable."
+   "en": "The diary of the castle's previous lord. Age has made parts unreadable."
   },
   {
    "id": "d0052-0.039",
@@ -444,7 +444,7 @@
    "id": "d0052-0.073",
    "form": "str",
    "jp": "お嬢の匂いと温もり",
-   "en": "Scent and Warmth"
+   "en": "Missy's Warm Scent"
   },
   {
    "id": "d0052-0.074",
@@ -456,7 +456,7 @@
    "id": "d0052-0.075",
    "form": "str",
    "jp": "早くクラウスを……真犯人は……",
-   "en": "Klaus, Quick! It's..."
+   "en": "Klaus! The Culprit..."
   },
   {
    "id": "d0052-0.076",
@@ -480,7 +480,7 @@
    "id": "d0052-0.079",
    "form": "str",
    "jp": "真犯人は……眼鏡の男",
-   "en": "The Man in Glasses"
+   "en": "Culprit: Glasses Man"
   },
   {
    "id": "d0052-0.080",
@@ -684,7 +684,7 @@
    "id": "d0052-0.113",
    "form": "str",
    "jp": "『白い影を見た』とワタルくんが話していたな",
-   "en": "Wataru-kun said, \"I saw a white shadow.\""
+   "en": "Wataru-kun said, \"I saw a white figure.\""
   },
   {
    "id": "d0052-0.114",

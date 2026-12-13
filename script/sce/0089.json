@@ -1128,7 +1128,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "……ナっ……",
-   "en": "...Na-..."
+   "en": "...Wh-..."
   },
   {
    "id": "0089.147",
@@ -1493,7 +1493,7 @@
    "speaker": "Hinagiku",
    "voice": 342,
    "jp": "白紙ね。",
-   "en": "It's blank."
+   "en": "Blank, all right."
   },
   {
    "id": "0089.194",
@@ -1509,7 +1509,7 @@
    "speaker": "Isumi",
    "voice": 360,
    "jp": "白紙ですね。",
-   "en": "It's blank."
+   "en": "It is blank."
   },
   {
    "id": "0089.196",
@@ -1924,7 +1924,7 @@
    "speaker": "Mikage?",
    "voice": 552,
    "jp": "あと３冊じゃな……\nこればかりは、わちきでは\n無理じゃからの……",
-   "en": "Three more books, methinks...\nThat part, alas, is beyond me..."
+   "en": "Three more books, then...\nThat part, alas, is beyond me..."
   },
   {
    "id": "0089.250",

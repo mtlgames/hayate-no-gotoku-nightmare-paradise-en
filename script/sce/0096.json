@@ -361,7 +361,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はあ……\nある意味、\n勇者ですね。",
-   "en": "Wow... In a way, you're quite the hero."
+   "en": "Uh-huh... In a way, you really are a hero."
   },
   {
    "id": "0096.048",
@@ -492,14 +492,14 @@
    "speaker": "Nagi",
    "voice": 1883,
    "jp": "大きなお友達は、\nそーゆーところはスルーするものだぞ！\n良いな、ハヤテ。",
-   "en": "The big kids in the audience just let\nthat sort of thing slide! Got it, Hayate?"
+   "en": "Grown-up fans just let that sort of\nthing slide! Got it, Hayate?"
   },
   {
    "id": "0096.065",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "はい！\n大きなお友達ではありませんが、\nわかりました。",
-   "en": "Yes! I'm not one of the big kids,\nbut understood."
+   "en": "Yes! I'm not a grown-up fan,\nbut understood."
   },
   {
    "id": "0096.066",

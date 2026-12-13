@@ -200,14 +200,14 @@
    "speaker": "Maria",
    "voice": 5638,
    "jp": "と、いうのは建前で、\nちょっと憧れてたんです、\n押しかけ、探偵見習い少女って。",
-   "en": "That's just the official reason. Truth is,\nI've always admired the self-invited girl\ndetective apprentice."
+   "en": "That's just the official reason. Truth is,\nI've always dreamed of being the girl who\nbarges in as a detective's apprentice."
   },
   {
    "id": "0332.026",
    "form": "msg",
    "speaker": "Hayate",
    "jp": "押しかけ、探偵見習い……。",
-   "en": "Self-invited girl detective apprentice..."
+   "en": "The girl who barges in as\na detective's apprentice..."
   },
   {
    "id": "0332.027",
@@ -321,7 +321,7 @@
    "form": "msg",
    "speaker": "Hayate",
    "jp": "（だ、だめだ……\n全部マリアさんのターンだ……）",
-   "en": "(I-It's hopeless... It's Maria-san's\nturn the whole time...)"
+   "en": "(I-It's hopeless... It's Maria-san's\nturn, and it never ends...)"
   },
   {
    "id": "0332.042",
