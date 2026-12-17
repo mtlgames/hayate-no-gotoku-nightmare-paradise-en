@@ -23,7 +23,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   **Release done:** `python -X utf8 tools/release.py --version 1.0` exit 0 on b97a6400: build, tests, smoke, jpscan 0,
   both gates, textcover 16,370/16,400 (30 waived), boxes 0, polish all ticked, romcheck ok, patch re-applied and
   audited (no original data) -> `release/Hayate_NP_EN_v1.0.zip` (Hayate_NP_EN_v1.0.xdelta + release-readme.md).
-  Not published: `gh release create` is the owner's call. Tour stops noted, not bugs: 0089e05 and 0330 end on a
+  Published 2026-12-17: GitHub release v1.0 (tag at 6a91845) with `Hayate_NP_EN_v1.0.zip` attached; repo kept private
+  (visibility PRIVATE, owner's call, D14). Tour stops noted, not bugs: 0089e05 and 0330 end on a
   blank frame (timing; same sheet counts; 0330 also ends blank on the JP).
   Earlier: phase 8 done (visual-QA rounds 1-5, `qa_gate.py check` exit 0 on dc2d0481); polish pass done (a2e6dfc); graphics text done incl. FA tabs + save icons; phase 7 done: full build with every script/ entry, EBOOT strings, SFO
   title, padded button bars, signed EBOOT; `tools/check.py` green: 32 tests incl. tests/test_build.py (temp build +
@@ -449,8 +450,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `docs/re/debug.md` (which file is which ending) is from op positions and shots, still to confirm against the
   extracted text (script/sce/0081-0086.json).
 - **Waiting on the user:** none blocking (owner answers are in docs/decisions.md D1-D12). Non-blocking, defaults taken:
-  - Publishing v1.0: `release/Hayate_NP_EN_v1.0.zip` is built and verified; attaching it to a GitHub release is
-    left to you.
+  - Publishing v1.0: done (GitHub release v1.0, zip attached). Repo stays private per the owner (D14); making the
+    repo public later is the owner's call.
   - Title logo: a new English logo (D10), not a copy of the official US series logo art; "2nd season" dropped.
   - Background signage painted into 3D rooms and scenery (おでん lantern, 消火栓, talismans, grave, unreadable notices;
     graphics.md last row) stays Japanese by default (diegetic, mostly unreadable at game resolution); item pictures,
